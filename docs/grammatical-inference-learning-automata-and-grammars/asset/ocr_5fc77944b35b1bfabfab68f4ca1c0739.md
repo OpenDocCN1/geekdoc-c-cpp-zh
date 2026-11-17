@@ -1,0 +1,17 @@
+# # 10.9 Conclusions of the chapter and further reading
+
+# ## 10.9.1 Bibliographical background
+
+Learning probabilistic grammars was what allowed Ray Solomonoff to introduce his ideas concerning the questions of inductive inference which led to his definitions of intrinsic complexity (Solomonoff, 1997). Jim Horning (Horning, 1969) proved that probabilistic context-free grammars were identifiable with probability one and also proposed an alternative empirical algorithm, relying on finding a (context-free) grammar giving a good compromise between the quality of the probabilities and its simplicity. This approach was followed several times since, with for example algorithm MDI by Franck Thollard et al. (Thollard, Dupont & de la Higuera, 2000).
+
+The bounds we give and use in Section 10.2 are standard in computational learning theory (Kearns & Vazirani, 1994). It should be noted that they are the simplest ones, and that further work on these questions would deserve stronger bounds, but also a more detailed analysis of the properties of the distributions one generates with automata. There are many papers and books on the topic of statistical machine learning where this sort of information can be found. PAC-learning is presented in Section 10.4.
+
+An important PAC study concerning the problem of approximating distributions, written by Naoki Abe and Manfred Warmuth (Abe & Warmuth, 1992), shows that even the seemingly simpler problem of estimating the probabilities correctly, given the structure provided by a finite non-deterministic automaton, is hard.
+
+When the structure is unknown, even for the case of DFAs, most results are negative: Michael Kearns and Leslie Valiant (Kearns & Valiant, 1989) linked the difficulty of learning DFAs with that of solving cryptographic problems believed to be intractable (a nice proof is published in Michael Kearns and Umesh Vazirani's book (Kearns & Vazirani, 1994)). Another testimony of the hardness of organisation can be found when examining the different competitions that have been organised for grammatical inference: in each case an error of 1% was allowed, but didn't seem to help.
+
+The model has been adapted by taking into account only certain types of distributions and simple PAC-learning has been considered with more success (Denis, 2001, Denis & Gilleron, 1997). If languages are defined in another way (through equations, these are then sometimes called semi-linear sets), one can obtain some positive PAC-like results (Abe, 1995).
+
+The question of identification in the limit with probability one is studied in (Angluin, 1988). The analysis in this setting of the well-known algorithm ALERGIA is given in (Carrasco & Oncina, 1994b, 1999, de la Higuera, 1998). Adaptation to a special class of context-free grammars is in (de la Higuera & Oncina, 2003), where it is also noted that weak polynomial identification in the limit (Definition 10.5.2, page 205) is insufficient. An alternative analysis can be found in (de la Higuera & Oncina, 2004).
+
+Stern-Brocot trees were used in (de la Higuera & Thollard, 2000) to identify the probabilities of a DPFA. They were introduced in the nineteenth century (Brocot, 1861, Stern, 1858), and then used in computer science (Graham, Knuth & Patashnik, 1994).

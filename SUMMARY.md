@@ -1175,6 +1175,7 @@
 +   [自主机器人致命行为治理](docs/governing-lethal-behavior-in-autonomous-robots/README.md)
 +   [GPU 高级指南 6：高级渲染技术](docs/gpu-pro-6-advanced-rendering-techniques/README.md)
 +   [Gradle 构建自动化手册](docs/gradle-build-automation-handbook/README.md)
++   [语法推断：学习自动机和文法](docs/grammatical-inference-learning-automata-and-grammars/README.md)
 +   [Gray hat C#：黑客创建与自动化安全工具指南](docs/gray-hat-c-a-hackers-guide-to-creating-and-automating-securi/README.md)
 +   [计算伟大原理 (麻省理工学院出版社)](docs/great-principles-of-computing-the-mit-press/README.md)
 +   [黑客：计算机黑客、安全测试、渗透测试与基础安全！](docs/hacking-computer-hacking-security-testing-penetration-testin/README.md)
