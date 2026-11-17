@@ -1201,6 +1201,7 @@
 +   [高性能并行编程珍珠：多核和众核编程方法 2](docs/high-performance-parallelism-pearls-multicore-and-many-core-/README.md)
 +   [高性能并行计算精粹卷一 2：多核与众核编程方法](docs/high-performance-parallelism-pearls-volume-one-vol-2-multico/README.md)
 +   [高性能并行计算宝典卷二：多核与众核编程方法](docs/high-performance-parallelism-pearls-volume-two-vol-2-multico/README.md)
++   [C# 和 .NET 高性能编程速成指南 2024](docs/high-performance-programming-c-and-net-crash-course2024/README.md)
 +   [随机波线性系统的命中概率](docs/hitting-probabilities-for-nonlinear-systems-of-stochastic-wa/README.md)
 +   [如何几乎不花钱构建自己的网站：商业与个人用途完全指南（如何开设并运营一家财务成功的……）](docs/how-to-build-your-own-web-site-with-little-or-no-money-the-c/README.md)
 +   [C++ 语言编程与面向对象编程指南](docs/how-to-code-in-the-c-language-and-learn-object-oriented-prog/README.md)
