@@ -1,0 +1,2612 @@
+- pgno: 0
+  md: '# GRADLE BUILD AUTOMATION HANDBOOK
+
+
+    Hot Recipes for Gradle Automation
+
+
+    ![](img/84aa7bc24ae5892800693acb8ed5f008_0_0.png)
+
+
+    ANDRES CESPEDS
+
+
+    Java Code Geeks'
+  merge: -1
+  img_proc: true
+- pgno: 1
+  md: '# Gradle Build Automation Handbook'
+  merge: -1
+  img_proc: true
+- pgno: 2
+  md: '# # Contents
+
+
+    # ## 1 Gradle “Hello World” Tutorial ....................................................................
+    1
+
+
+    +   1.1 What is Gradle ? ....................................................................................
+    1
+
+
+    +   1.2 Why Gradle ? I really need a build tool? ....................................................
+    1
+
+
+    +   1.3 Downloading Gradle ................................................................................
+    1
+
+
+    +   1.4 Setting environment variables ....................................................................
+    2
+
+
+    +   1.5 Hello World! Gradle ................................................................................
+    4
+
+
+    +   1.6 Gradle JVM Options ................................................................................
+    5
+
+
+    +   1.7 Gradle Basic Concepts ..............................................................................
+    5
+
+
+    +   1.8 Working with Gradle Tasks ........................................................................
+    7
+
+
+    +   1.8.1 Default Tasks ......................................................................................
+    7
+
+
+    +   1.8.2 Task Dependency .................................................................................
+    8
+
+
+    +   1.8.3 Abbreviated Task Execution ....................................................................
+    8
+
+
+    +   1.9 Conclusions ............................................................................................
+    8
+
+
+    +   1.10 Download the Gradle Scripts ......................................................................
+    8
+
+
+    # ## 2 Gradle Properties: Build and Configuration Example ....................................
+    9
+
+
+    +   2.1 Why should we use Gradle Properties? ........................................................
+    9
+
+
+    +   2.2 What do we need? ......................................................................................
+    9
+
+
+    +   2.3 Types of Gradle’s Properties .......................................................................
+    9
+
+
+    +   2.3.1 System Properties .................................................................................
+    9
+
+
+    +   2.4 Project Properties ....................................................................................
+    13
+
+
+    +   2.4.1 Gradle’s Properties, hello! ....................................................................
+    13
+
+
+    +   2.4.2 Custom Project Properties in Script ........................................................
+    14
+
+
+    +   2.4.3 Setting Properties in Command Line ........................................................
+    15
+
+
+    +   2.4.4 Setting Properties using an external file ................................................
+    15
+
+
+    +   2.5 Key Points ..............................................................................................
+    16
+
+
+    +   2.6 Download the Gradle Scripts ......................................................................
+    16'
+  merge: -1
+  img_proc: true
+- pgno: 3
+  md: '# 3 Gradle GWT Integration Example ......... 17
+
+
+    +   3.1 Introduction to Gradle GWT Integration ......... 17
+
+
+    +   3.1.1 Gradle Plugins ......... 17
+
+
+    +   3.1.2 Dependency Management ......... 17
+
+
+    +   3.1.3 Source Sets (Java Plugin) ......... 18
+
+
+    +   3.2 What do we need? ......... 18
+
+
+    +   3.3 Environment Configuration ......... 18
+
+
+    +   3.3.1 Gradle''s Installation ......... 18
+
+
+    +   3.3.2 Eclipse Gradle & GWT Plugins ......... 19
+
+
+    +   3.3.3 Install and Configure GWT SDK ......... 21
+
+
+    +   3.4 Creating GWT Project ......... 22
+
+
+    +   3.5 Setting Gradle in GWT Project ......... 24
+
+
+    +   3.6 GWT Gradle Build Script (Step by step) ......... 25
+
+
+    +   3.6.1 Plugins and Dependencies ......... 26
+
+
+    +   3.6.2 Gradle GWT Integration (Building and assembling) ......... 26
+
+
+    +   3.7 Running the Example ......... 27
+
+
+    +   3.8 Key Points ......... 29
+
+
+    +   3.9 Download the Eclipse Project ......... 30
+
+
+    # 4 Gradle SourceSets Example ......... 31
+
+
+    +   4.1 Introduction to Gradle SourceSets ......... 31
+
+
+    +   4.1.1 What is a Gradle SourceSet ? ......... 31
+
+
+    +   4.2 What do we Need? ......... 31
+
+
+    +   4.3 Environment Configuration ......... 31
+
+
+    +   4.4 Creating a Gradle Project ......... 32
+
+
+    +   4.5 Generated Build.Gradle (New SourceSet Definition) ......... 33
+
+
+    +   4.6 SourceSet''s Properties ......... 35
+
+
+    +   4.7 Assembling SourceSets in JAR Files ......... 36
+
+
+    +   4.8 Creating SourceSet Documentation ......... 39
+
+
+    +   4.9 Testing ......... 39
+
+
+    +   4.10 Final Build Gradle SourceSet Script ......... 40
+
+
+    +   4.11 Key Points ......... 41
+
+
+    +   4.12 Download the Eclipse Project ......... 41
+
+
+    # 5 Gradle OSGi Plugin Example: BNDTools Bundle Integration ......... 42
+
+
+    +   5.1 Introduction to Gradle and OSGi Integration ......... 42
+
+
+    +   5.1.1 Basic Concepts ......... 42
+
+
+    +   5.2 What do We Need? ......... 42
+
+
+    +   5.3 Environment Configuration ......... 43'
+  merge: -1
+  img_proc: true
+- pgno: 4
+  md: '+   5.4 Creating OSGi Project . . . . . . . . . . . . . . . . . . . . . . 43
+
+    +   5.5 Deploying OSGi Project . . . . . . . . . . . . . . . . . . . . . . 48
+
+    +   5.6 Gradle Integration . . . . . . . . . . . . . . . . . . . . . . . . 49
+
+    +   5.7 Running Gradle OSGi Integration . . . . . . . . . . . . . . . . . . 51
+
+    +   5.8 Testing Gradle OSGi . . . . . . . . . . . . . . . . . . . . . . . . 51
+
+    +   5.9 Key Points . . . . . . . . . . . . . . . . . . . . . . . . . . . . 52
+
+    +   5.10 Download the Eclipse Project . . . . . . . . . . . . . . . . . . . 53
+
+
+    # 6 Gradle Wrapper Example . . . . . . . . . . . . . . . . . . . . . . . 54
+
+
+    +   6.1 What''s Gradle Wrapper? . . . . . . . . . . . . . . . . . . . . . . 54
+
+    +   6.2 What we need to start? . . . . . . . . . . . . . . . . . . . . . . 54
+
+    +   6.3 Environment Configuration . . . . . . . . . . . . . . . . . . . . . 54
+
+    +   6.4 Creating Wrapper Script . . . . . . . . . . . . . . . . . . . . . . 54
+
+    +   6.5 Using Gradle Wrapper . . . . . . . . . . . . . . . . . . . . . . . 56
+
+    +   6.6 Key Points . . . . . . . . . . . . . . . . . . . . . . . . . . . . 56
+
+    +   6.7 Download the Eclipse Project . . . . . . . . . . . . . . . . . . . . 56
+
+
+    # 7 Gradle NetBeans Example . . . . . . . . . . . . . . . . . . . . . . . 57
+
+
+    +   7.1 Why use Gradle in NetBeans IDE? . . . . . . . . . . . . . . . . . . 57
+
+    +   7.2 Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . . 57
+
+    +   7.3 Installing the Gradle Plugin in NetBeans IDE . . . . . . . . . . . . 57
+
+    +   7.4 How to Start using Gradle in NetBeans? . . . . . . . . . . . . . . . 58
+
+    +   7.5 Create your first Gradle Project . . . . . . . . . . . . . . . . . . 59
+
+    +   7.6 Testing Gradle Project . . . . . . . . . . . . . . . . . . . . . . . 62
+
+    +   7.7 Key Points . . . . . . . . . . . . . . . . . . . . . . . . . . . . 63
+
+    +   7.8 Download the NetBeans Project . . . . . . . . . . . . . . . . . . . 63
+
+
+    # 8 Gradle War Plugin (& Tomcat) Example . . . . . . . . . . . . . . . . . 64
+
+
+    +   8.1 Introduction to Gradle War Plugin . . . . . . . . . . . . . . . . . .
+    64
+
+    +   8.2 What we need to start? . . . . . . . . . . . . . . . . . . . . . . . 64
+
+    +   8.3 Environment Configuration . . . . . . . . . . . . . . . . . . . . . .
+    64
+
+    +   8.4 Create Java Web Application . . . . . . . . . . . . . . . . . . . . .
+    65
+
+    +   8.5 Using Gradle WAR Plugin . . . . . . . . . . . . . . . . . . . . . . .
+    66
+
+    +   8.6 Running Example . . . . . . . . . . . . . . . . . . . . . . . . . . 67
+
+    +   8.7 Deploying WAR File . . . . . . . . . . . . . . . . . . . . . . . . . 68
+
+    +   8.8 Key Points . . . . . . . . . . . . . . . . . . . . . . . . . . . . 70
+
+    +   8.9 Download the Eclipse Project . . . . . . . . . . . . . . . . . . . . 70'
+  merge: -1
+  img_proc: true
+- pgno: 5
+  md: '# Copyright (c) Exelixis Media P.C., 2016
+
+
+    All rights reserved. Without limiting the rights under copyright reserved above,
+    no part of this publication may be reproduced, stored or introduced into a retrieval
+    system, or transmitted, in any form or by any means (electronic, mechanical, photocopying,
+    recording or otherwise), without the prior written permission of the copyright
+    owner.'
+  merge: -1
+  img_proc: true
+- pgno: 6
+  md: '# # Preface
+
+
+    Gradle is an open source build automation system that builds upon the concepts
+    of Apache Ant and Apache Maven and introduces a Groovy-based domain-specific language
+    (DSL) instead of the XML form used by Apache Maven of declaring the project configuration.
+    Gradle uses a directed acyclic graph ("DAG") to determine the order in which tasks
+    can be run.
+
+
+    Gradle was designed for multi-project builds which can grow to be quite large,
+    and supports incremental builds by intelligently determining which parts of the
+    build tree are up-to-date, so that any task dependent upon those parts will not
+    need to be re-executed. The initial plugins are primarily focused around Java,
+    Groovy and Scala development and deployment, but more languages and project workflows
+    are on the roadmap. (Source: https://en.wikipedia.org/wiki/Gradle)
+
+
+    In this ebook, we provide a compilation of Gradle examples that will help you
+    kick-start your own projects. We cover a wide range of topics, from installation
+    and configuration, to how to use various plugins and how to integrate Gradle with
+    3rd party tools. With our straightforward tutorials, you will be able to get your
+    own projects up and running in minimum time.'
+  merge: -1
+  img_proc: true
+- pgno: 7
+  md: '# About the Author
+
+
+    Andres is a Java Software Craftsman from Medellin Colombia, who strongly develops
+    on DevOps practices, RESTful Web Services, Continuous integration and delivery.
+    Andres is working to improve software process and modernizing software culture
+    on Colombia.'
+  merge: -1
+  img_proc: true
+- pgno: 8
+  md: '# Chapter 1
+
+
+    # Gradle “Hello World” Tutorial
+
+
+    In this post we’ll look at Gradle, its installation and configuration, and how
+    to automate stages of development and release of software through its base concept,
+    the Gradle tasks.
+
+
+    # 1.1 What is Gradle ?
+
+
+    Gradle is a build and automation tool, that can automate our building, testing,
+    deploying tasks and many more. Gradle is the next generation build system for
+    Java technologies that includes some advantages from older tools like ant or maven.
+    Let’s have a look:
+
+
+    +   • Allows declarative and expressive domain-specific-language (DSL). This is
+    a powerful concept because it allows us to write a custom language that is more
+    friendly than Java.
+
+    +   • Is Groovy-based. This means that your configuration is made in Groovy statements
+    instead of xml blocks, making it very easy to define the tasks to be performed.
+
+    +   • Supports legacy scripts in Ant or Maven, and has full support to Ivy repository
+    infrastructure.
+
+    +   • It’s designed to take advantage of convention over configuration.
+
+    +   • Works on non-java projects too.
+
+    +   • Easily customizable and scalable.
+
+
+    # 1.2 Why Gradle ? I really need a build tool?
+
+
+    Today, we work on large projects that need automated release process to mitigate
+    risks and failures; a building system as Gradle, permits you to structure a process
+    from the compilation to the deployment in your application server. This approach
+    has several advantages, like spending time on more important tasks for your project
+    (like modeling and coding features) and delegating repetitive tasks to Gradle,
+    or also the use of Groovy dynamic language scripts (DSL) instead of too long xml
+    files.
+
+
+    If you want to do continuous delivery and make your release process automatic,
+    Gradle is a nice tool to carry out these goals.
+
+
+    # 1.3 Downloading Gradle
+
+
+    +   • At time of this tutorial, Gradle is in your 2.3 version. You can download
+    from here.
+
+    +   • We need a JDK 1.6 before installing Gradle, if you don’t have, you can download
+    from here.'
+  merge: -1
+  img_proc: true
+- pgno: 9
+  md: '+   So, unzip the file in any directory that you choose, in this example we
+    set Gradle in C:/Desarrollo/Lib/gradle-2.3.
+
+
+    ![](img/84aa7bc24ae5892800693acb8ed5f008_9_0.png)
+
+
+    Figure 1.1: Gradle Directory Installation
+
+
+    # 1.4 Setting environment variables
+
+
+    Then, we have to set environment variables to get a full access to Gradle, so
+    create the GRADLE_HOME variable that point to the earlier directory that you set.
+
+
+    Note: The screenshots shown here are taken from Windows 8. Your version of Windows
+    may vary.'
+  merge: -1
+  img_proc: true
+- pgno: 10
+  md: '![](img/84aa7bc24ae5892800693acb8ed5f008_10_0.png)
+
+
+    Figure 1.2: Environment Variable Configuration Step By Step
+
+
+    Next, in the PATH variable add the bin directory of the Gradle installation with
+    %GRADLE_HOME%\bin, with this we can run Gradle from any directory.'
+  merge: -1
+  img_proc: true
+- pgno: 11
+  md: '![](img/84aa7bc24ae5892800693acb8ed5f008_11_0.png)
+
+
+    # Figure 1.3: Path Variable Configuration
+
+
+    To verify that Gradle was successfully installed, go to the console (cmd shell)
+    and run this command: `gradle -v`
+
+
+    ```
+
+    C:\Users\Andres>gradle -v
+
+    ****************************************************************
+
+    Gradle 2.3
+
+    ****************************************************************
+
+    Build time:   2015-02-16 05:09:33 UTC
+
+    Build number: none
+
+    Revision:     586be27bf26e3df1ee7676d1f2a3afd9157341274
+
+    Groovy:       2.3.9
+
+    Ant:          Apache Ant(TM) version 1.9.3 compiled on December 23 2013
+
+    JVM:          1.7.0_67 (Oracle Corporation 24.65-b04)
+
+    OS:           Windows 8.1 6.3 amd64
+
+    ```
+
+
+    # 1.5 Hello World! Gradle
+
+
+    The Gradle''s starting point is the build.gradle file. Any task or project starts
+    with this script. With the default naming convention, this file is called, but
+    we can define any name to our build gradle scripts.
+
+
+    In the example, the first task of gradle is called helloWorld, with using Groovy
+    language we call the Java''s method System.out.println with the Groovy''s shorter
+    equivalent println to print a short message in console.'
+  merge: -1
+  img_proc: true
+- pgno: 12
+  md: "# build.gradle\n\n```\ntask helloWorld << {\n    println 'Welcome to JCG Gradle\
+    \ Tutorial'\n}\n```\n\nTo execute the build script, go to the directory where\
+    \ you saved the file and execute the task, running this command:\n\ngradle helloWorld,\
+    \ this will be the output.\n\n```\nE:\\JavaCodeGeeks JCG\\Gradle Tutorial>gradle\
+    \ helloWorld\n:helloWorld\nWelcome to JCG Gradle Tutorial\nBUILD SUCCESSFUL\n\
+    Total time: 1.838 secs\n```\n\n# 1.6 Gradle JVM Options\n\nAs any Java based tool,\
+    \ Gradle can set JVM Options to manage the memory space and another stuff. We\
+    \ can use the environment variables GRADLE_OPTS or JAVA_OPTS, this configuration\
+    \ prevents an OutOfMemoryError setting stable values. For example, we can set\
+    \ the maximum memory allocation pool adding the value ~Xmx512m in the GRADLE_OPTS\
+    \ variable.\n\n# 1.7 Gradle Basic Concepts\n\nIn Gradle we have 2 top concepts,\
+    \ that are Projects and Tasks. Any Gradle script is made up of one or more projects,\
+    \ and every project is made up of one or more tasks.\n\n+   - A Gradle project\
+    \ is any goal what we want to do with Gradle, assemble a JAR, compile a Java project,\
+    \ run Unit tests, deploy an application.\n\n+   - A Gradle task is the minimum\
+    \ unit of work, represents an atomic piece of work. The main goal is define some\
+    \ tasks to accomplish a Project.\n\nIn our first basic task helloWorld we can\
+    \ see what happens:\n\n+   - When you execute the Gradle helloWorld, Gradle will\
+    \ look up a task with that name in the default build script build.gradle. If Gradle\
+    \ finds the task, it executes the code with the Groovy engine .\n\n+   - Every\
+    \ line of code (LOC) between the braces composes the task\n\n+   - The double\
+    \ << , is the shorthand to define a Gradle task, the longhand is thus:\n\n```\n\
+    task helloWorld {\n    doLast {\n        println 'Welcome to JCG Gradle Tutorial'\n\
+    \    }\n}\n```\n\nYes, the double << is the short form to define the doLast task's\
+    \ block. We suggest you to use the shorthand way.\n\nGradle has basic commands\
+    \ that help us to write a more readable and clean code or scripts. Every command\
+    \ have to the shorthand and longhand way to run them.\n\n+   - --help or -h :\
+    \ Prints out the helper messages.\n\n+   - --info or -i : Set the logger level\
+    \ to INFO, this level prints a high level of information."
+  merge: -1
+  img_proc: true
+- pgno: 13
+  md: '+   - --debug or -d : Set the Gradle logger level to DEBUG, this is useful
+    for troubleshooting build problems.
+
+    +   - --quiet or -q : Only shows the error messages.
+
+    +   - tasks : Show all availables tasks in the current build script, also displayed
+    the tasks defined by the plugin.
+
+    +   - --gui : Launches the Gradle GUI.
+
+
+    ![](img/84aa7bc24ae5892800693acb8ed5f008_13_0.png)
+
+
+    Figure 1.4: Gradle GUI'
+  merge: -1
+  img_proc: true
+- pgno: 14
+  md: "# 1.8 Working with Gradle Tasks\n\nIn this post we have only worked with the\
+    \ most basic concept tasks, but can we do more than just print some text on the\
+    \ screen?\n\nIf we execute the command Gradle tasks, we get the following output:\n\
+    \n```\nE:\\JavaCodeGeeks JCG\\Gradle Tutorial>gradle tasks -q\n********************************************************\n\
+    All tasks runnable from root project\n********************************************************\n\
+    \nBuild Setup tasks\n***************\ninit - Initializes a new Gradle build. [incubating]\n\
+    wrapper - Generates Gradle wrapper files. [incubating]\n\nHelp tasks\n******\n\
+    components - Displays the components produced by root project 'Gradle Tutorial'.\
+    \ [ <- incubating]\ndependencies - Displays all dependencies declared in root\
+    \ project 'Gradle Tutorial'.\ndependencyInsight - Displays the insight into a\
+    \ specific dependency in root project 'Gradle <- Tutorial'.\nhelp - Displays a\
+    \ help message.\nprojects - Displays the sub-projects of root project 'Gradle\
+    \ Tutorial'.\nproperties - Displays the properties of root project 'Gradle Tutorial'.\n\
+    tasks - Displays the tasks runnable from root project 'Gradle Tutorial'.\n\nOther\
+    \ tasks\n**********\nhelloWorld\n\nTo see all tasks and more detail, run gradle\
+    \ tasks --all\n\nTo see more detail about a task, run gradle help --task\n```\n\
+    \nDisplays the list of tasks that we do, including default tasks and in other\
+    \ tasks that we define. So, Gradle is like an agent that perform tasks to carry\
+    \ out the projects that we model.\n\n# 1.8.1 Default Tasks\n\nAnother important\
+    \ concept is the Default Tasks, which are the tasks that run if no task name indicated.\
+    \ Modify the build.gradle script like this:\n\n```\ndefaultTasks 'beforHelloWorld'\n\
+    \ntask helloWorld << {\n    println 'Welcome to JCG Gradle Tutorial'\n}\n\ntask\
+    \ beforHelloWorld << {\n    println 'Setting the previous configuration...'\n\
+    }\n```\n\nIf we run gradle in the console, it will execute the beforHelloWorld\
+    \ task.\n\n```\nE:\\JavaCodeGeeks JCG\\Gradle Tutorial>gradle\n:beforHelloWorld\n\
+    Setting the previous configuration...\n```"
+  merge: -1
+  img_proc: true
+- pgno: 15
+  md: "```\nBUILD SUCCESSFUL\n\nTotal time: 2.685 secs\n```\n\n# 1.8.2 Task Dependency\n\
+    \nThe biggest basic concept that we cover in this tutorial is task dependency.\
+    \ What does that mean? Gradle adds prevalence on execution of dependency-on task\
+    \ instead of the task that depends on it. Modify the build.gradle file as follows:\n\
+    \n```\ndefaultTasks 'beforHelloWorld'\n\ntask helloWorld << {\n    println 'Welcome\
+    \ to JCG Gradle Tutorial'\n}\n\ntask beforHelloWorld (dependsOn:helloWorld) <<\
+    \ {\n    println 'Setting the previous configuration...'\n}\n```\n\nIf we run\
+    \ gradle -q The output will be:\n\n```\nE:\\JavaCodeGeeks JCG\\Gradle Tutorial>gradle\
+    \ -q\nWelcome to JCG Gradle Tutorial\nSetting the previous configuration...\n\
+    ```\n\n# 1.8.3 Abbreviated Task Execution\n\nThe last basic and useful tip about\
+    \ Gradle tasks, is the abbreviated calling.\n\nIn Gradle, if our task's name is\
+    \ so long, we don't need to write the complete name to execute them, only specifying\
+    \ the initials in a camelCase format can execute the tasks.\n\nIf we run gradle\
+    \ -q hW the output will be:\n\n```\nE:\\JavaCodeGeeks JCG\\Gradle Tutorial>gradle\
+    \ -q hW\nWelcome to JCG Gradle Tutorial\n```\n\nGradle using regular expressions\
+    \ matches the name of task (helloWorld) and execute it.\n\n# 1.9 Conclusions\n\
+    \n+   - Gradle combining the capabilities of earlier build tools such as Ant and\
+    \ Maven allows you to create flexible and maintainable scripts that are interoperable\
+    \ with Java-based technologies.\n+   - The most important concept are the tasks,\
+    \ they are the unit of work in Gradle.\n+   - With predefined tasks we don't need\
+    \ to make everything by hand.\n+   - Gradle is a user-friendly framework, which\
+    \ can be adopted very quickly compared to its predecessors.\n\n# 1.10 Download\
+    \ the Gradle Scripts\n\n# Download\n\nYou can download the full source code of\
+    \ this example here: GradleHelloWorldTutorial"
+  merge: -1
+  img_proc: true
+- pgno: 16
+  md: '# Chapter 2
+
+
+    # Gradle Properties: Build and Configuration Example
+
+
+    In this detailed Gradle Properties tutorial, we shall see how to access several
+    default properties in Gradle, and how to set our custom properties. Also, what
+    methods are to set these properties and how Gradle processes them.
+
+
+    # 2.1 Why should we use Gradle Properties?
+
+
+    As developers, we provide high-quality code that is scalable and easy to read;
+    Gradle’s properties allow us to perform these tasks, in addition to some cases
+    optimize the compilation and execution of them.
+
+
+    # 2.2 What do we need?
+
+
+    As described in the previous example (Gradle Hello World Tutorial), we need Gradle
+    fully functional. Please review the part of the installation and then continue
+    with this example.
+
+
+    # 2.3 Types of Gradle’s Properties
+
+
+    In Gradle there are two types of properties, System properties and Project properties.
+    The first of them, are properties used to configure the JVM that supports the
+    execution of the builds, and the second type are for parameterizing variables
+    in our projects, like names, paths, and other useful approaches.
+
+
+    # 2.3.1 System Properties
+
+
+    We can set these properties via environment variables, setting the GRADLE_OPTS
+    or JAVA_OPTS values to manage, for example the Java home. Heap and PermGem Spaces,
+    or Gradle daemon activation.
+
+
+    Then, go to the environment variables in windows users, and set the GRADLE_OPTS
+    variable with the value -Dorg.gradle.daemon=true.'
+  merge: -1
+  img_proc: true
+- pgno: 17
+  md: '![](img/84aa7bc24ae5892800693acb8ed5f008_17_0.png)
+
+
+    # Figure 2.1: Gradle System Properties Configuration
+
+
+    With this property, we active a Gradle daemon that loads all the libraries and
+    essential classes for the build, and when we run Gradle, only the build is executed,
+    because the JVM and all other required libraries are already running, establishing
+    a powerful improvement.
+
+
+    See how this affects the build''s time.
+
+
+    Without daemon.'
+  merge: -1
+  img_proc: true
+- pgno: 18
+  md: '```
+
+    E:\JavaCodeGeeks JCG\Gradle Tutorial>gradle helloworld
+
+    :helloworld
+
+    Welcome to JCG Gradle Tutorial
+
+
+    BUILD SUCCESSFUL
+
+
+    Total time: 1.889 secs
+
+    E:\JavaCodeGeeks JCG\Gradle Tutorial>gradle helloworld
+
+    :helloworld
+
+    Welcome to JCG Gradle Tutorial
+
+
+    BUILD SUCCESSFUL
+
+
+    Total time: 1.857 secs
+
+    E:\JavaCodeGeeks JCG\Gradle Tutorial>gradle helloworld
+
+    :helloworld
+
+    Welcome to JCG Gradle Tutorial
+
+
+    BUILD SUCCESSFUL
+
+
+    Total time: 1.868 secs
+
+    E:\JavaCodeGeeks JCG\Gradle Tutorial>
+
+    ```
+
+
+    Figure 2.2: Gradle Build no Daemon
+
+
+    Daemon activated.'
+  merge: -1
+  img_proc: true
+- pgno: 19
+  md: '![](img/84aa7bc24ae5892800693acb8ed5f008_19_0.png)
+
+
+    Figure 2.3: Gradle Build Daemon ON
+
+
+    Setting system properties, we can manage common properties to all projects, and
+    how to improve the performance with JVM memory management and gradle''s daemon.
+
+
+    In addition, we can set these properties in console with the -D Java command option.
+    See how to do that.
+
+
+    ```
+
+    E:\JavaCodeGeeks JCG\Gradle Properties Tutorial>gradle helloWorld -Dorg.gradle.daemon=false
+
+    :helloWorld
+
+    Welcome to JCG Gradle Tutorial
+
+    BUILD SUCCESSFUL
+
+    Total time: 1.873 secs
+
+    ```
+
+
+    There are some other System Properties:
+
+
+    +   - org.gradle.java.home, Specifies the Java Home for the Gradle build process.
+
+    +   - org.gradle.jvmargs, Manage the memory settings for the JVM
+
+    +   - org.gradle.configureondemand, Enables a new incubating and building mode,
+    that''s an advanced feature when we work with multi-projects, which results in
+    a faster builds.
+
+    +   - org.gradle.parallel, Enables the parallel mode for incubating mode.'
+  merge: -1
+  img_proc: true
+- pgno: 20
+  md: '# 2.4 Project Properties
+
+
+    # 2.4.1 Gradle''s Properties, hello!
+
+
+    Gradle offers a wide list of default properties for the current build, we can
+    print all running this simple command in the console: gradle properties. This
+    is equivalent to the Properties in the Gradle “Hello World” Example.
+
+
+    ```
+
+    E:\JavaCodeGeeks JCG\Gradle Properties Tutorial>gradle properties
+
+    :properties
+
+    **************
+
+    Root project
+
+    **************
+
+    allprojects: [root project ''Gradle Properties Tutorial'']
+
+    ant: org.gradle.api.internal.project.DefaultAntBuilder@3366ffbb
+
+    AntBuilderFactory: org.gradle.api.internal.project.DefaultAntBuilderFactory@7e10
+
+    cc38
+
+    artifacts: org.gradle.api.internal.artifacts.dsl.DefaultArtifactHandler_Decorate
+
+    d4065a018
+
+    asDynamicObject: org.gradle.api.internal.ExtensibleDynamicObject@7ff37476
+
+    baseClassLoaderScope: org.gradle.api.internal.initialization.DefaultClassLoaderS
+
+    cope@28b66d
+
+    beforeHelloWorld: task '':beforeHelloWorld''
+
+    buildDir: E:\JavaCodeGeeks JCG\Gradle Properties Tutorial\build
+
+    buildFile: E:\JavaCodeGeeks JCG\Gradle Properties Tutorial\build.gradle
+
+    buildScriptSource: org.gradle.groovy.scripts.UriScriptSource@608ba14e
+
+    buildscript: org.gradle.api.internal.initialization.DefaultScriptHandler@65037d6
+
+    3
+
+    childProjects: ()
+
+    class: class org.gradle.api.internal.project.DefaultProject_Decorated
+
+    classLoaderScope: org.gradle.api.internal.initialization.DefaultClassLoaderScope
+
+    @5badff26
+
+    components: []
+
+    configurationActions: org.gradle.configuration.project.DefaultProjectConfigurati
+
+    onActionContainer@57628clc
+
+    configurations: []
+
+    convention: org.gradle.api.internal.plugins.DefaultConvention@18740adi
+
+    defaultTasks: [beforeHelloWorld]
+
+    dependencies: org.gradle.api.internal.artifacts.dsl.dependencies.DefaultDependen
+
+    cyHandler_Decorated@3f5aa4b
+
+    depth: 0
+
+    description: null
+
+    ext: org.gradle.api.internal.plugins.DefaultExtraPropertiesExtension@2b90cc9
+
+    extensions: org.gradle.api.internal.plugins.DefaultConvention@18740adi
+
+    fileOperations: org.gradle.api.internal.file.DefaultFileOperations$5a6bc081
+
+    fileResolver: org.gradle.api.internal.file.BaseDirFileResolver@3e3155a8
+
+    gradle: build ''Gradle Properties Tutorial''
+
+    group: null
+
+    helloWorld: task '':helloWorld''
+
+    inheritedBuildService: org.gradle.api.internal.ExtensibleDynamicObject$InheritedDynamic
+
+    Object@247eb222
+
+    logger: org.gradle.api.logging.Logging$LoggerImpl@767c9c02
+
+    logging: org.gradle.logging.internal.DefaultLoggingManager@gaed5294
+
+    modelRegistry: org.gradle.model.internal.registry.DefaultModelRegistry@49d7572c
+
+    module: org.gradle.api.internal.artifacts.ProjectBackedModule@556edb6b
+
+    name: Gradle Properties Tutorial
+
+    parent: null
+
+    parentIdentifier: null
+
+    path: :
+
+    pluginManager: org.gradle.api.internal.plugins.DefaultPluginManager_Decorated@26
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 21
+  md: "```\nlbf0a0\nplugins: [org.gradle.api.plugins.HelpTasksPlugin@751f265a]\nprocessOperations:\
+    \ org.gradle.api.internal.file.DefaultFileOperations@5a6bc081\nproject: root project\
+    \ 'Gradle Properties Tutorial'\nprojectDir: E:\\JavaCodeGeeks JCG\\Gradle Properties\
+    \ Tutorial\nprojectEvaluationBroadcaster: ProjectEvaluationListener broadcaster\n\
+    projectEvaluator: org.gradle.configuration.project.LifecycleProjectEvaluator@703\n\
+    91e42\nprojectRegistry: org.gradle.api.internal.project.DefaultProjectRegistry@600e7a58\n\
+    \nproperties: ({...})\nrepositories: []\nresources: org.gradle.api.internal.resources.DefaultResourceHandler@3e4eed1\n\
+    rootDir: E:\\JavaCodeGeeks JCG\\Gradle Properties Tutorial\nrootProject: root\
+    \ project 'Gradle Properties Tutorial'\nscriptHandlerFactory: org.gradle.api.internal.initialization.DefaultScriptHandle\n\
+    Factory@6867946a\nscriptPluginFactory: org.gradle.configuration.DefaultScriptPluginFactory@8579ab80\n\
+    1\nserviceRegistryServiceFactory: org.gradle.internal.service.scopes.ProjectScopeServices$\n\
+    9640f76015\nservices: ProjectScopeServices\nstandardOutputCapture: org.gradle.logging.internal.DefaultLoggingManager@6aed529\n\
+    \nstate: project state 'EXECUTED'\nstatus: release\nsubprojects: []\ntasks: [task\
+    \ ':beforeHelloWorld', task ':helloWorld', task ':properties']\nversion: unspecified\n\
+    \nBUILD SUCCESSFUL\n\nTotal time: 0.958 secs\n```\n\nThese are a lot of properties,\
+    \ we only want to know how to read the default project properties.\n\n# 2.4.2\
+    \ Custom Project Properties in Script\n\nIf we want to add our custom properties,\
+    \ we have to define them in a build script with the ext {} block.\n\n```\next\
+    \ {\n    myFirstProperty = 'myCustomPropertyValue'\n}\n\ntask showPropertiesTask\
+    \ << {\n    println myFirstProperty\n}\n```\n\nAfter running the build file, we\
+    \ get this output:\n\n```\nE:\\JavaCodeGeeks JCG\\Gradle Properties Tutorial>gradle\
+    \ sPT\n:showPropertiesTask\nmyCustomPropertyValue\n\nBUILD SUCCESSFUL\n\nTotal\
+    \ time: 1.344 secs\n```"
+  merge: -1
+  img_proc: true
+- pgno: 22
+  md: "# 2.4.3 Setting Properties in Command Line\n\nInstead of setting the properties\
+    \ in a build script (that's not a good practice, the best approach is a properties\
+    \ file), we can use the -P command-line option to add any custom property.\n\n\
+    Then, the build script has a task that prints the value of two properties.\n\n\
+    ```\ntask showPropertiesTask << {\n    println \"Version: $version\"\n    println\
+    \ \"Custom property: $customProperty\"\n}\n```\n\nRunning the script with this\
+    \ command gradle -Pversion=2.3.3 -PcustomProperty=myCustomValue showPropertiesTask,\
+    \ we get the following output.\n\n```\nE:\\JavaCodeGeeks\\JCG\\Gradle Properties\
+    \ Tutorial>gradle -Pversion=2.3.3 -PcustomProperty=myCustomValue showPropertiesTask\n\
+    :showPropertiesTask\nVersion: 2.3.3\nCustom property: myCustomValue\n\nBUILD SUCCESSFUL\n\
+    \nTotal time: 2.67 secs\n```\n\n# 2.4.4 Setting Properties using an external file\n\
+    \nSo, we look at the optimal way to set our project properties, through an external\
+    \ file. The file needs to be named gradle.properties and it should be a plain\
+    \ text file with the name of the property and its value in the same line.\n\n\
+    We now create a gradle-properties file in the same directory of our build.gradle\
+    \ file, with the following contents:\n\n```\ngradle.properties\n```\n\n```\nversion\
+    \ = 3.0\ncustomProperty = This value is obtained from gradle.properties\n```\n\
+    \nWe use our previous build script to show the properties, after running the gradle\
+    \ script we get the following output:\n\n```\nE:\\JavaCodeGeeks\\JCG\\Gradle Properties\
+    \ Tutorial>gradle showPropertiesTask\n:showPropertiesTask\nVersion: 3.0\nCustom\
+    \ property: This value is obtained from gradle.properties\n\nBUILD SUCCESSFUL\n\
+    \nTotal time: 0.943 secs\n```\n\nA useful concept, is the main Gradle directory.\
+    \ If we put the gradle.properties there, these properties take precedence over\
+    \ those that are in the project. In windows this directory is $USER_HOME/.gradle."
+  merge: -1
+  img_proc: true
+- pgno: 23
+  md: '![](img/84aa7bc24ae5892800693acb8ed5f008_23_0.png)
+
+
+    Figure 2.4: Gradle User Home Properties
+
+
+    ```
+
+    gradle.properties
+
+
+    version = 4.0
+
+    customProperty = This value is obtained from gradle.properties in user home
+
+    ```
+
+
+    Then, we add another gradle.properties file in this directory and run the gradle
+    build, we get the following output.
+
+
+    ```
+
+    E:\JavaCodeGeeks JCG\Gradle Properties Tutorial>gradle showPropertiesTask
+
+    :showPropertiesTask
+
+    Version: 4.0
+
+    Custom property: This value is obtained from gradle.properties in user home
+
+    BUILD SUCCESSFUL
+
+    Total time: 1.45 secs
+
+    ```
+
+
+    # ## 2.5 Key Points
+
+
+    So, here are some tips to take note of:
+
+
+    +   - We can set 2 types of properties, for tunning memory management and to customize
+    our projects.
+
+    +   - We can pass both properties in command-line with the -D and -P options.
+
+    +   - A property defined in the properties file in the Gradle user home directory
+    overrides the property values defined in a properties file in the project directory.
+
+    +   - We can set our gradle properties in the Gradle home user directory or in
+    a project directory.
+
+    +   - The first directory where gradle lookup for properties is $USER_HOME/.gradle
+
+    +   - Setting the Gradle daemon, we get a better performance in the build process.
+
+
+    # ## 2.6 Download the Gradle Scripts
+
+
+    Download
+
+
+    You can download the full source code of this example here: Gradle Configuration
+    Properties Tutorial'
+  merge: -1
+  img_proc: true
+- pgno: 24
+  md: "# Chapter 3\n\n# Gradle GWT Integration Example\n\nThis example offers a complete\
+    \ tutorial on how to integrate Gradle & GWT. Then, we see how build a GWT project\
+    \ with Gradle and how to run them on a Jetty Server.\n\n# 3.1 Introduction to\
+    \ Gradle GWT Integration\n\nGWT is the Google's Toolkit to develop ajax applications\
+    \ using the Java language, these applications like Java EE's Applications need\
+    \ a server, but, in this case, is a lightweight web server like Jetty to make\
+    \ them run. So, and why I need Gradle here? Gradle facilitates and improves the\
+    \ build process with the automatization of the tasks and allowing the application's\
+    \ uncoupling of an IDE, making your release cycle easier!\n\nBefore we start with\
+    \ this example, we will cover some essentials topics about Gradle.\n\n# 3.1.1\
+    \ Gradle Plugins\n\nGradle as a build tool offers a set of basic tasks to perform\
+    \ simple compilations, such as wars generation, copying files and creating directories,\
+    \ but in more complex projects like GWT we need to add some plugins to execute\
+    \ advanced tasks. With adding this line at the top of your gradle build script,\
+    \ you are able to use another task.\n\n```\napply plugin: 'PLUGIN_NAME'\n```\n\
+    \nFor this example, we need to apply various plugins like war, java and eclipse\
+    \ plugins; with them we can execute this tasks:\n\n+   * compileJava: Compile\
+    \ Java Source files using javac.\n+   * classes: Assembles the production classes\
+    \ directory.\n+   * jar: Assembles the JAR file.\n+   * war: Generates a war file\
+    \ with all the compiled classes.\n+   * eclipse: Generates all Eclipse files.\n\
+    \n# 3.1.2 Dependency Management\n\nThis is a Gradle's critical feature with a\
+    \ main purpose, to centralize and automate management of libraries dependency,\
+    \ people thinks that dependency management is only an automated fetching of dependencies\
+    \ from a remote source, but this feature wants more like to includes automatically\
+    \ fetching dependencies, detecting transitive dependency conflicts, and so on.\
+    \ For this example, we work declaring dependencies via DSL.\n\n```\ndependencies\
+    \ {\n    compile 'com.google.gwt:gwt-user:2.7.0'\n}\n```"
+  merge: -1
+  img_proc: true
+- pgno: 25
+  md: '# 3.1.3 Source Sets (Java Plugin)
+
+
+    This is a key point from the Java Plugin, a source set is a collection of source
+    files which are compiled together. But for this example we need to know that for
+    this Java Plugin, source sets has a default configuration to works:
+
+
+    +   - Java source code directory: src/main/java
+
+    +   - Production resources: src/main/resources
+
+    +   - Test sources: src/test/java
+
+    +   - Test resources: src/test/resources
+
+
+    # 3.2 What do we need?
+
+
+    +   - As IDE: Eclipse Luna 4.4
+
+    +   - Eclipse Gradle Plugin (Optional)
+
+    +   - GWT Eclipse Plugin
+
+    +   - JDK 1.7_75 or higher
+
+    +   - Gradle 2.3
+
+    +   - GWT 2.7.0
+
+    +   - GWT Steffen Schaefer plugin (Compile GWT Plugin)
+
+
+    We work in Eclipse as a prefer IDE, then we need to install Gradle and GWT Plugins
+    for Eclipse. To make easier the integration we use GWT plugin, to do compilation
+    from Java to Javascript files.
+
+
+    # 3.3 Environment Configuration
+
+
+    # 3.3.1 Gradle''s Installation
+
+
+    Start, with downloading the Gradle 2.3 version and setting environment variables
+    correctly thus:'
+  merge: -1
+  img_proc: true
+- pgno: 26
+  md: '![](img/84aa7bc24ae5892800693acb8ed5f008_26_0.png)
+
+
+    Figure 3.1: Gradle Environment Variable Setting
+
+
+    # ### 3.3.2 Eclipse Gradle & GWT Plugins
+
+
+    In the Eclipse Marketplace just type: Eclipse Integration and install the plugin
+    that matches with your Eclipse version (for this example 4.4).'
+  merge: -1
+  img_proc: true
+- pgno: 27
+  md: '# Eclipse Marketplace
+
+
+    Select solutions to install. Press Finish to proceed with installation. Press
+    the information button to see a detailed overview and a link to more information.
+
+
+    # Gradle Integration for Eclipse (4.4) 3.6.4.RELEASE
+
+
+    The Eclipse-Integration-Gradle project brings you developer tooling for Gradle
+    into Eclipse. It comes with the Spring Dashboard as an optional component, which...
+    more info
+
+
+    by Pivotal, EPL gradle [star] 5 Installs: 31,3K (5.524 last month)
+
+
+    # Gradle Integration for Eclipse (3.7 - 4.3) 3.6.3.RELEASE
+
+
+    The Eclipse-Integration-Gradle project brings you developer tooling for Gradle
+    into Eclipse. It comes with Spring UAA (User Agent Analysis), an optional component...
+    more info
+
+
+    by Pivotal, EPL gradle [star] 17 Installs: 63,3K (845 last month)
+
+
+    # Marketplaces
+
+
+    Figure 3.2: Gradle Eclipse Plugin'
+  merge: -1
+  img_proc: true
+- pgno: 28
+  md: 'To install the GWT Plugin you have to go Help > Install New Software, then
+    add this site https://dl.google.com/eclipse/plugin/4.4
+
+
+    ![](img/84aa7bc24ae5892800693acb8ed5f008_28_0.png)
+
+
+    # Figure 3.3: GWT Plugin Installation
+
+
+    Please unmark the selected checkbox to avoid problems.
+
+
+    # 3.3.3 Install and Configure GWT SDK
+
+
+    Finally, download GWT 2.7 distribution and unzip in some directory, then set as
+    the default GWT SDK in Eclipse. Go to the Menu, Window > Preferences > Google
+    > Web Toolkit, so add your GWT specifying the unzip location'
+  merge: -1
+  img_proc: true
+- pgno: 29
+  md: '![](img/84aa7bc24ae5892800693acb8ed5f008_29_0.png)
+
+
+    Figure 3.4: GWT SDK Eclipse Setting
+
+
+    With these steps, we are done to work in the integration between Gradle and GWT.
+
+
+    # ## 3.4 Creating GWT Project
+
+
+    To start, we need to have already installed the GWT plugin in Eclipse. Then, using
+    the Eclipse Wizard we will create a Google Web Application Project'
+  merge: -1
+  img_proc: true
+- pgno: 30
+  md: '![](img/84aa7bc24ae5892800693acb8ed5f008_30_0.png)
+
+
+    Figure 3.5: GWT Gradle Project Wizard
+
+
+    In this step is necessary to unmark the Google App Engine check because we don''t
+    need to publish this example in the Google repositories and to verify that the
+    sample code generation is checked. After that, we have a valid GWT project to
+    build and run with Gradle.
+
+
+    But first, we need to test that the project runs on Super Dev Mode.
+
+
+    # What is GWT Super Dev Mode?
+
+
+    To run a GWT Application on a Web Explorer, we need to install a gwt plugin for
+    older versions like Firefox 24 or Chrome 21, but if we use this upgraded mode,
+    we can run a GWT application without the annoying plugin. Be aware that the Super
+    Dev Mode is only available GWT 2.5+'
+  merge: -1
+  img_proc: true
+- pgno: 31
+  md: '![](img/84aa7bc24ae5892800693acb8ed5f008_31_0.png)
+
+
+    Figure 3.6: GWT Running Super Dev Mode
+
+
+    Then, make a right click on your GWT project > Run As > GWT Super Dev Mode.
+
+
+    Even if you want to run as a classic mode, you can do that only if you have the
+    GWT Plugin installed in your web explorer. The main goal here is to test that
+    the GWT Project runs correctly.
+
+
+    # 3.5 Setting Gradle in GWT Project
+
+
+    To continue, we have to create the main file, Gradle Build Script, so, make a
+    new File called build.gradle in the root of the project.
+
+
+    ![](img/84aa7bc24ae5892800693acb8ed5f008_31_1.png)
+
+
+    Figure 3.7: Gradle Build File
+
+
+    Until this step, we only have set the workspace, GWT Project and created a build.gradle
+    file. To next, we see how develop step by step our Gradle Build Script to make
+    it works.'
+  merge: -1
+  img_proc: true
+- pgno: 32
+  md: "# 3.6 GWT Gradle Build Script (Step by step)\n\nbuild.gradle\n\n```\napply\
+    \ plugin: 'war'\napply plugin: 'java'\napply plugin: 'gwt'\napply plugin: 'eclipse'\n\
+    apply plugin: 'jetty'\n\n//Java version compatibility to use when compiling Java\
+    \ source.\nsourceCompatibility = 1.7\n//Java version to generate classes for.\n\
+    targetCompatibility = 1.7\n\n//Script Version\nversion = '1.0'\n\nbuildscript\
+    \ {\n    repositories {\n        jcenter() //repository where to fetch gwt gradle\
+    \ plugin\n    }\n    dependencies {\n        classpath 'de.richsource.gradle.plugins:gwt-gradle-plugin:0.6'\n\
+    \    }\n}\n\n// central repository to load the GWT library\nrepositories {\n \
+    \   mavenCentral()\n}\n\ncompileJava {\n    //enable incremental compilation\n\
+    \    options.incremental = true\n}\n\ngwt {\n    gwtVersion='2.7.0'\n    modules\
+    \ 'com.javacodegeeks.gradle.gwt.integration.build. <-\n    GradleGWTIntegrationExampleJGWT'\n\
+    \n    sourceSets {\n        main {\n            java {\n                srcDir\
+    \ 'src'\n            }\n        }\n    }\n\n    logLevel = 'ERROR'\n\n    minHeapSize\
+    \ = \"512M\";\n    maxHeapSize = \"1024M\";\n\n    superDev {\n        noPrecompile=true\n\
+    \    }\n\n    // The following is only needed if you don't use the Google Plugin\
+    \ for Eclipse.\n    eclipse{\n        addGwtContainer=false // Default set to\
+    \ true\n    }\n}\n```"
+  merge: -1
+  img_proc: true
+- pgno: 33
+  md: "```\n//Specify the deployment Port\njettyRunWar.httpPort = 8089\n}\ntask jettyDraftWar(type:\
+    \ JettyRunWar) {\n    dependsOn draftWar\n    dependsOn.remove('war')\n    webApp=draftWar.archivePath\n\
+    }\n```\n\n# 3.6.1 Plugins and Dependencies\n\nThe first step is apply the plugins\
+    \ and set GWT Project dependencies to provide all the necessary libs and tasks\
+    \ to make the Build and Deployment.\n\n+   * apply plugin:'war', basic plugin\
+    \ that adds assembling war tasks; it provides the main task War, that assembles\
+    \ the file itself.\n+   * apply plugin:'java', is the basis from other plugins\
+    \ and provides the capabilities to build and test the projects.\n+   * apply plugin:'gwt',\
+    \ this plugin is provided by the declared dependency in line 19. This plugin facilitates\
+    \ the assembly process of gwt-war, if we don't use them, we would have to do the\
+    \ process of making directories, copy files, compile java files, etc.\n+   * apply\
+    \ plugin:'eclipse', this plugin provides configuration tasks to the eclipse project,\
+    \ is useful if you want to do a full synchronization between the Gradle generated\
+    \ files and the Eclipse Project.\n+   * apply plugin:'jetty', with this plugin\
+    \ we can deploy the war directly with no need run configuration in Eclipse.\n\n\
+    The BuildScript block, this concept is used to define the external dependencies\
+    \ that are available to the classloader during the execution of Gradle build script.\
+    \ In the declaration of dependencies only be used the method classpath, and you\
+    \ can't use the configurations compile, runtime,testCompile, etc. because this\
+    \ block is just to declare external libraries references available to the classpath,\
+    \ if you need to provide any configuration like compile or runtime you need to\
+    \ do outside of BuildScript block.\n\nThe repositories block (line 23), indicates\
+    \ where Gradle looks for any required dependency, in this case in the Maven central\
+    \ repository. For this example get gwt libraries and automatically fetch gwt dependencies;\
+    \ while the script is executing some lines like these appears in the console.\n\
+    \n```\nDownload https://jcenter.bintray.com/de/richsource/gradle/plugins/gwt-gradle-plugin/0.6/gwt-gradle-plugin-0.6.pom\n\
+    Download https://jcenter.bintray.com/de/richsource/gradle/plugins/gwt-gradle-plugin/0.6/gwt-gradle-plugin-0.6.jar\n\
+    Download https://repo.maven.org/maven2/com/google/gwt/gwt-codeserver/2.7.0/gwt-codeserver-2.7.0.pom\n\
+    Download https://repo.maven.org/maven2/com/google/gwt/gwt-codeserver/2.7.0/gwt-codeserver-2.7.0.jar\n\
+    ```\n\n# 3.6.2 Gradle GWT Integration (Building and assembling)\n\nThe Main goal\
+    \ of this post is to understand how to integrate Gradle with GWT, and in this\
+    \ part is the key.\n\nIn the line 27 set the incremental compilation of java files,\
+    \ why do use this? If your GWT project it's so large, indicates to Gradle exactly\
+    \ which input files were out of date compared to a previous execution and only\
+    \ compile those files, improving the compile performance.\n\nThe GWT task defined\
+    \ in line 32, is the main method of the build script, in here we need to define\
+    \ the GWT version that we are using, for this example is 2.7.0 distribution. In\
+    \ line 35, we need to set the name of the GWT Module, how we find them? It's simple"
+  merge: -1
+  img_proc: true
+- pgno: 34
+  md: 'are composed by the package + name of the module in the gwt.xml file, then
+    is com.javacodegeeks.gradle.gwt.integration.build. + GradleGWTIntegrationExampleJCG,
+    look the name in the line 8.
+
+
+    ```
+
+    <?xml version="1.0" encoding="UTF-8"?>
+
+    <!--
+
+    When updating your version of GWT, you should also update this DTD reference,
+
+    so that your app can take advantage of the latest GWT module capabilities.
+
+    -->
+
+    <!DOCTYPE module PUBLIC "-//Google Inc.//DTD Google Web Toolkit 2.7.0//EN"
+
+    "http://gwtproject.org/dtd/2.7.0/gwt-module.dtd">
+
+    module rename-to=''gradlegwtintegrationexamplejcg''
+
+    <!-- Inherit the core Web Toolkit stuff. -->
+
+    <inherits name=''com.google.gwt.user.User''/>
+
+
+    <!-- Inherit the default GWT style sheet. You can change -->
+
+    <!-- the theme of your GWT application by uncommenting -->
+
+    <!-- any one of the following lines. -->
+
+    <inherits name=''com.google.gwt.user.theme.clean.Clean''/>
+
+    <inherits name=''com.google.gwt.user.theme.Standard''/>
+
+    <inherits name=''com.google.gwt.user.theme.chrome.Chrome''/>
+
+    <inherits name=''com.google.gwt.user.theme.dark.Dark''/>
+
+
+    <!-- Other module inherits -->
+
+
+    <!-- Specify the app entry point class. -->
+
+    <entry-point class=''com.javacodegeeks.gradle.gwt.integration.build.client.GradleGWTIntegrationExampleJCG''/>
+
+
+    <!-- Specify the paths for translatable code -->
+
+    <source path=''client''/>
+
+    <source path=''shared''/>
+
+
+    <allow Super Dev Mode -->
+
+    <add-linker name=''xsiframe''/>
+
+    </module>
+
+    ```
+
+
+    The SourceSets in line 37, are an important part, because here we define the custom
+    directories where are the classes, but we do this, Gradle look for classes in
+    the default directory which is '' src/main/java''.
+
+
+    The logLevel property set the error level to print on the console; minHeapSize
+    and maxHeapSize set the space of Java Heap, like an jvm args, would do.
+
+
+    The addGwtContainer sets if GWT_CONTAINER should be added to the eclipse classpath
+    instead of using the Gradle dependencies, making dependency with GPE (GWT Plugin
+    Eclipse) if is set to true, for this we prefer to set false.
+
+
+    For last property httpPort in line 60, allows us to customize deployment port.
+
+
+    The jettyDraftWar tasks will be used if you want to run in a draft mode, with
+    a no production quality version. This task is a type of JettyRunWar, i.e. extending
+    and inherits its properties.
+
+
+    # ## 3.7 Running the Example
+
+
+    Open a command shell on the root of the GWT Project, where is the Gradle build
+    script.'
+  merge: -1
+  img_proc: true
+- pgno: 35
+  md: '![](img/84aa7bc24ae5892800693acb8ed5f008_35_0.png)
+
+
+    # Figure 3.8: Gradle GWT Console
+
+
+    And is as easy as running this command to make all the job. `gradle JettyRunWar`
+
+
+    ![](img/84aa7bc24ae5892800693acb8ed5f008_35_1.png)
+
+
+    # Figure 3.9: Gradle GWT Building and Running
+
+
+    If we open the deployed URL, https://localhost:8089/GradleGWTIntegrationExampleJCG/.
+    Look carefully name and port of your application.'
+  merge: -1
+  img_proc: true
+- pgno: 36
+  md: '![](img/84aa7bc24ae5892800693acb8ed5f008_36_0.png)
+
+
+    Figure 3.10: Gradle GWT Running
+
+
+    # 3.8 Key Points
+
+
+    # Tips
+
+
+    +   - You have to distinguish the difference between buildScript block and repositories
+    and dependencies blocks, these are configuration item, that we use to set the
+    classpath external libraries, URL Repositories and set the dependencies with other
+    libraries.
+
+    +   - The use of SourceSets to set the custom directory of Java sources. The default
+    directory in where Gradle search sources is src/main/java.
+
+    +   - The dependency of Gradle-Gwt-Plugin developed by Steffen Schäfer, that provides
+    all GWT compilation Gradle tasks and make so easier the Gradle GWT Integration.
+
+    +   - If you want to make Eclipse Project and GPE compatible, you have to set
+    addGwtContainer to true and update the classpath settings in eclipse, it''s likely
+    to get some errors in Eclipse GWT Project.
+
+    +   - When we run the task compileGwt, the generated resources (cache, draftOut,
+    extra, gen, out, work) are allocated in root_project/build/gwt/ directory.'
+  merge: -1
+  img_proc: true
+- pgno: 37
+  md: '+   - All the libraries are downloaded to the directory: ''C:\Users\Andres\.gradle\caches\modules-2\files-2.1'',
+    i.e. your Gradle home, {gradle_home}/caches/modules-x/files-x.x/
+
+    +   - If you get some errors, check the log in the directory {gradle_home}/daemon/2.3
+    and try to fix them. (Prior activation of Gradle Daemon)
+
+    +   - To get more information look in documentation of Gradle GWT Plugin here
+
+    +   - If you want more information about Gradle tasks and basic plugins look in
+    documentation here
+
+
+    # 3.9 Download the Eclipse Project
+
+
+    **Download**
+
+
+    You can download the full source code of this example here: Gradle GWT Integration
+    Example'
+  merge: -1
+  img_proc: true
+- pgno: 38
+  md: '# Chapter 4
+
+
+    # Gradle SourceSets Example
+
+
+    Gradle SourceSets are a key concept for the Gradle Java Plugin which define the
+    structure of Java Source Files. In this example will see how to use this concept,
+    customize them through gradle properties, create a new sourcecet, get documentation
+    and assembling them in a JAR
+
+
+    # 4.1 Introduction to Gradle SourceSets
+
+
+    # 4.1.1 What is a Gradle SourceSet ?
+
+
+    A SourceSet is a collection of java source files and additional resource files
+    that are compiled and assembled together to be executed. The main idea of sourcesets
+    is to group files with a common meaning for the project, with no need of separate
+    them in another project.
+
+
+    # 4.2 What do We Need?
+
+
+    +   - As IDE: Eclipse Luna 4.4
+
+    +   - Eclipse Gradle Plugin
+
+    +   - JDK 1.7_75 or higher
+
+    +   - Gradle 2.3
+
+
+    But the main idea is to edit a `build.gradle` script and you can do this with
+    only a plain text editor, also should have a java project ready to work on it.
+
+
+    # 4.3 Environment Configuration
+
+
+    Please set your Gradle environment variables and install the Gradle plugin on
+    your IDE. To avoid to be boilerplate visit this previous posts that show how to
+    configure your Gradle Environment. Gradle Hello World Tutorial & Gradle GWT Integration
+    Example'
+  merge: -1
+  img_proc: true
+- pgno: 39
+  md: '# ## 4.4 Creating a Gradle Project
+
+
+    Go to the Eclipse Wizard and then use Gradle Project Wizard.
+
+
+    ![](img/84aa7bc24ae5892800693acb8ed5f008_39_0.png)
+
+
+    Figure 4.1: Gradle SourceSet Project Wizard
+
+
+    Then, please choose in sample project Java API and Implementation because is most
+    useful for this example, but you can use any other.'
+  merge: -1
+  img_proc: true
+- pgno: 40
+  md: "![](img/84aa7bc24ae5892800693acb8ed5f008_40_0.png)\n\nFigure 4.2: Gradle SourceSet\
+    \ Sample Project\n\n# ## 4.5 Generated Build.Gradle (New SourceSet Definition)\n\
+    \nIf we go to the build.gradle file in project's root, we find a script like this:\n\
+    \n```\napply plugin: \"java\"\napply plugin: \"maven\"\n\ngroup = \"myorg\"\n\
+    version = 1.0\n\nrepositories {\n    mavenCentral()\n}\n\ndependencies {\n   \
+    \ apiCompliance 'commons-codec:commons-codec:1.5'\n\n    implCompile sourceSets.api.output\n\
+    \    implCompile 'commons-lang:commons-lang:2.6'\n\n    testCompile 'junit:junit:4.9'\n\
+    ```"
+  merge: -1
+  img_proc: true
+- pgno: 41
+  md: "```\ntestCompile sourceSets.api.output\ntestCompile sourceSets.impl.output\n\
+    runtime configurations.apiRuntime\nruntime configurations.implRuntime\n}\n\nsourceSets.all\
+    \ { set ->\n    def jarTask = task(\"${set.name}Jar\", type: Jar) {\n        baseName\
+    \ = baseName + \"-${set.name}\"\n        from set.output\n    }\n\n    artifacts\
+    \ {\n        archives jarTask\n    }\n}\n\nsourceSets {\n    api\n    impl\n}\n\
+    \njar {\n    from sourceSets.api.output\n    from sourceSets.impl.output\n}\n\n\
+    uploaArchives {\n    repositories {\n        mavenDeployer {\n            repository(url:\
+    \ uri(\"${buildDir}/repo\"))\n\n            addFilter(\"main\") { artifact, file\
+    \ -> artifact.name == project.name }\n            [\"api\", \"impl\"].each { type\
+    \ ->\n                addFilter(type) { artifact, file -> artifact.name.endsWith(\"\
+    -${type}\") }\n            }\n\n            // We now have to map our configurations\
+    \ to the correct maven scope for <- each pom\n            [\"compile\", \"runtime\"\
+    ].each { scope ->\n                configuration = configurations[type + scope.capitalize()]\n\
+    \                [\"main\", type].each { pomName ->\n                    pom(pomName).scopeMappings.addMapping\
+    \ 1, configuration, scope\n                }\n            }\n        }\n    }\n\
+    }\n```\n\nSo, this script has some tasks configurations, take a look to each:\n\
+    \n+   • First we apply java and maven plugins to use the tasks defined in them.\
+    \ See apply plugin reference.\n+   • The maven repository is referenced to download\
+    \ the libraries with which there are dependencies to compile and run. See repositories\
+    \ and dependencies reference.\n+   • Then, dynamically it's defined for each SourceSet\
+    \ a jar assembly task. In the 25 line, we define 2 tasks, called apiJar and implJar\
+    \ that both are Jar type and what they do is to assemble the jar with the classes\
+    \ contained for the SourceSets.\n+   • In the line 35 we define the new SourceSets,\
+    \ api and impl, that are contained in the src folder, in next steps we see how\
+    \ to set a custom location."
+  merge: -1
+  img_proc: true
+- pgno: 42
+  md: "+   • The Jar method in line 40 set the sources that are assembled in the Jar,\
+    \ in this case get all sources from api and impl SourceSets. If we take a look\
+    \ at line 27, for apiJar and implJar tasks, those only has api sources or impl\
+    \ sources but no both, so if them have dependency will occurs compilation or runtime\
+    \ errors using the Jar.\n\n+   • Last method uploadArchives will deploy this jar\
+    \ file to a remote Maven repository. For this example we can delete this.\n\n\
+    # ## 4.6 SourceSet's Properties\n\nForemost we will add a task to see all the\
+    \ properties of SourceSets, please add it to the end of the script.\n\n```\ntask\
+    \ sourceSetProperties << {\n    sourceSets {\n        main {\n            println\
+    \ \"java.srcDirs = ${java.srcDirs}\"\n            println \"resources.srcDirs\
+    \ = ${resources.srcDirs}\"\n            println \"java.files = ${java.files.name}\"\
+    \n            println \"allJava.files = ${allJava.files.name}\"\n            println\
+    \ \"resources.files = ${resources.files.name}\"\n            println \"allSource.files\
+    \ = ${allSource.files.name}\"\n            println \"output.classesDir = ${output.classesDir}\"\
+    \n            println \"output.resourcesDir = ${output.resourcesDir}\"\n     \
+    \       println \"output.files = ${output.files}\"\n        }\n    }\n}\n```\n\
+    \nIn this tasks we point to the main SourceSet that's set by default. So, then\
+    \ run the task with the command gradle sSP (brief invocation) and will see this\
+    \ output:\n\n```\nC:\\Users\\Andres\\workspaceLuna\\GradleSourceSetProject>gradle\
+    \ sSP\n:sourceSetProperties\njava.srcDirs = [C:\\Users\\Andres\\workspaceLuna\\\
+    GradleSourceSetProject\\src\\main\\java]\nresources.srcDirs = [C:\\Users\\Andres\\\
+    workspaceLuna\\GradleSourceSetProject\\src\\main\\resources]\njava.files = []\n\
+    allJava.files = []\nresources.files = []\nallSource.files = []\noutput.classesDir\
+    \ = C:\\Users\\Andres\\workspaceLuna\\GradleSourceSetProject\\build\\classes\\\
+    main\noutput.resourcesDir = C:\\Users\\Andres\\workspaceLuna\\GradleSourceSetProject\\\
+    build\\resources\\main\noutput.files = [C:\\Users\\Andres\\workspaceLuna\\GradleSourceSetProject\\\
+    build\\classes\\main, C:\\Users\\Andres\\workspaceLuna\\GradleSourceSetProject\\\
+    build\\resources\\main]\nBUILD SUCCESSFUL\nTotal time: 1.169 secs\n```\n\nThe\
+    \ result is, all files properties are empty because the directories point to the\
+    \ default values src/main/java. So to make this properties works we can set this\
+    \ task to impl or api SourceSets, or also we can set any as the main SourceSet.\
+    \ If we change main for impl in 3rd line and run again the task we will see this\
+    \ output.\n\n```\nC:\\Users\\Andres\\workspaceLuna\\GradleSourceSetProject>gradle\
+    \ sSP\n:sourceSetProperties\njava.srcDirs = [C:\\Users\\Andres\\workspaceLuna\\\
+    GradleSourceSetProject\\src\\impl\\java]\nresources.srcDirs = [C:\\Users\\Andres\\\
+    workspaceLuna\\GradleSourceSetProject\\src\\impl\n```"
+  merge: -1
+  img_proc: true
+- pgno: 43
+  md: "```\npl\\resources]\njava.files = [DoublerImpl.java]\nallJava.files = [DoublerImpl.java]\n\
+    resources.files = []\nallSource.files = [DoublerImpl.java]\noutput.classesDir\
+    \ = C:\\Users\\Andres\\workspaceLuna\\GradleSourceSetProject\\build\\c\\lasses\\\
+    impl\noutput.resourcesDir = C:\\Users\\Andres\\workspaceLuna\\GradleSourceSetProject\\\
+    build\\resources\\impl\noutput.files = [C:\\Users\\Andres\\workspaceLuna\\GradleSourceSetProject\\\
+    build\\class\\es\\impl, C:\\Users\\Andres\\workspaceLuna\\GradleSourceSetProject\\\
+    build\\resources\\im\npl]\nBUILD SUCCESSFUL\nTotal time: 1.265 secs\n```\n\nGradle\
+    \ this time whether found java files.\n\nAnother strategy is to set the main SourceSet\
+    \ point to src's root. adding this configuration to SourceSets task. So if we\
+    \ run again the gradle sSP command the main SourceSet will see all Java sources\
+    \ without test classes. This is how we customize the SourceSet directory.\n\n\
+    ```\nsourceSets {\n    api\n    impl\n    main {\n        java {\n           \
+    \ srcDir 'src/api/java'\n            srcDir 'src/impl/java'\n        }\n    }\n\
+    \    test {\n        java {\n            srcDir 'src/test/java'\n        }\n \
+    \   }\n}\n```\n\n```\njava.srcDirs = [C:\\Users\\Andres\\workspaceLuna\\GradleSourceSetProject\\\
+    src\\main\\ja\nva, C:\\Users\\Andres\\workspaceLuna\\GradleSourceSetProject\\\
+    src\\api\\java, C:\\Users \\Andres\\workspaceLuna\\GradleSourceSetProject\\src\\\
+    impl\\java]\nallJava.files = [Doubler.java, DoublerImpl.java]\nallSource.files\
+    \ = [Doubler.java, DoublerImpl.java]\nresources.files = []\nallSource.files =\
+    \ [Doubler.java, DoublerImpl.java]\n```\n\nWe have 3 directories for the main\
+    \ SourceSet, and both classes are contained.\n\n# 4.7 Assembling SourceSets in\
+    \ JAR Files\n\nSo if we want to package the output classes in a new JAR file,\
+    \ it's simple we must define a task of Jar type and set a key sentence from sourceSet.output.\
+    \ In previous steps we already define them, look at 25 line or Jar configuration\
+    \ in line 40. So if we run the initial dynamic tasks gradle apijar and gradle\
+    \ impljar. Gradle will generate a JAR with the output sources in the directories\
+    \ defined for the task.\n\n```\nC:\\Users\\Andres\\workspaceLuna\\GradleSourceSetProject>gradle\
+    \ apijar\n:compileApiJava UP-TO-DATE\n:processApiResources UP-TO-DATE\n:apiClasses\
+    \ UP-TO-DATE\n```"
+  merge: -1
+  img_proc: true
+- pgno: 44
+  md: '```
+
+    :apiJar UP-TO-DATE
+
+    BUILD SUCCESSFUL
+
+    Total time: 0.997 secs
+
+    ```
+
+
+    Gradle automatically will create 3 new tasks based on any new SourceSet added
+    to the project, apiClasses, compileApiJava, and processApiResources for this case,
+    but in other case change api for sourceSet''s name. These tasks have a dependency
+    between them, so what they do in 3 steps is to compile the java files, process
+    resources and assemble the jar copying all the files to it, keeping the project
+    structure.
+
+
+    Then, we assemble the three possible Jar files, so:
+
+
+    +   - gradle apiJar , only contains api output sources
+
+    +   - gradle impJar, only contains api output sources.
+
+    +   - gradle Jar, contains all output project sources.
+
+
+    So refresh the project and take a look in the build/libs directory.'
+  merge: -1
+  img_proc: true
+- pgno: 45
+  md: "GradleSourceSetProject\n  src/api/java\n    doubler\n      Doubler.java\n \
+    \ src/impl/java\n    doubler.impl\n      DoublerImpl.java\n  src/test/java\n \
+    \   doubler.impl\n      DoublerImplTest.java\n  JRE System Library [jdk1.7.0_67]\n\
+    \  Gradle Dependencies\n  build\n    classes\n    dependency-cache\n    libs\n\
+    \      GradleSourceSetProject-1.0.jar\n      GradleSourceSetProject-api-1.0.jar\n\
+    \      GradleSourceSetProject-impl-1.0.jar\n    reports\n    test-results\n  \
+    \  tmp\n  src\n    api\n      java\n        doubler\n          Doubler.java\n\
+    \    impl\n      java\n        doubler\n          impl\n            DoublerImpl.java\n\
+    \  test\n  build.gradle"
+  merge: -1
+  img_proc: true
+- pgno: 46
+  md: "# ## 4.8 Creating SourceSet Documentation\n\nSo if we want to generate the\
+    \ Javadoc documentation, we must use the javadoc task. This tasks seeks by default\
+    \ the main SourceSet, but with the property sourceSets.<sourceSet>.allJava we\
+    \ can add another custom SourceSet. Next, add this task to the build script and\
+    \ we can run the command gradle javadoc: the generated documentation is allocated\
+    \ into build/docs/javadoc.\n\n```\njavadoc {\n    // but the main source set contains\
+    \ both api & impl sourceset, javadoc will generate <- all documentation\n    source\
+    \ sourceSets.api.allJava\n}\n```\n\n```\nC:\\Users\\Andres\\workspaceLuna\\GradleSourceSetProject>gradle\
+    \ javadoc\n:compileJava UP-TO-DATE\n:processResources UP-TO-DATE\n:classes UP-TO-DATE\n\
+    :javadoc UP-TO-DATE\n\nBUILD SUCCESSFUL\n\nTotal time: 1.321 secs\n```\n\n# ##\
+    \ 4.9 Testing\n\nSo for run the Unit test classes contained in the test SourceSet,\
+    \ we need to add this configuration to the test Task to view the result of execution.\n\
+    \n```\ntest {\n    // Print in console the result of test\n    afterTest { test,\
+    \ result ->\n        println \"Executing test ${test.name} [${test.className}]\
+    \ with result: ${result.resultType}\"\n    }\n}\n```\n\nWe run the task. gradle\
+    \ test and get this output:\n\n```\nC:\\Users\\Andres\\workspaceLuna\\GradleSourceSetProject>gradle\
+    \ test\n:compileApiJava UP-TO-DATE\n:processApiResources UP-TO-DATE\n:apiClasses\
+    \ UP-TO-DATE\n:compileJava UP-TO-DATE\n:processResources UP-TO-DATE\n:classes\
+    \ UP-TO-DATE\n:compileTestJava UP-TO-DATE\n:processTestResources UP-TO-DATE\n\
+    :testClasses UP-TO-DATE\n:test\nExecuting test test (doubler.impl.DoublerImplTest]\
+    \ with result: SUCCESS\n\nBUILD SUCCESSFUL\n\nTotal time: 1.596 secs\n```"
+  merge: -1
+  img_proc: true
+- pgno: 47
+  md: "# 4.10 Final Build.Gradle SourceSet Script\n\nThis is the final version of\
+    \ the script.\n\n```\n/*\n * Author: Andres Cespedes\n * Date: 01 May 2015\n *\
+    \ Example: Gradle SourceSets Example\n * Site: www.javacodegeeks.com\n * */\n\
+    apply plugin: \"java\"\n\n//Script Version\nversion = 1.0\n//Java version compatibility\
+    \ to use when compiling Java source.\nsourceCompatibility = 1.7\n//Java version\
+    \ to generate classes for.\ntargetCompatibility = 1.7\n\n//repository where to\
+    \ fetch third party libraries and dependencies\nrepositories { mavenCentral()\
+    \ }\n\n//Set a Jar task to all of SourceSets.\nsourceSets.all { set ->\n    def\
+    \ jarTask = task(\"${set.name}Jar\", type: Jar) {\n        baseName = baseName\
+    \ + \"-${set.name}\"\n        from set.output\n    }\n\n    artifacts { archives\
+    \ jarTask }\n}\n\n//Print Main Sourceset Properties\ntask sourceSetsProperties\
+    \ << {\n    sourceSets {\n        main {\n            println '${quot;}java.srcDirs\
+    \ = ${java.srcDirs}${quot;}';\n            println '${quot;}resources.srcDirs\
+    \ = ${resources.srcDirs}${quot;}';\n            println '${quot;}java.files =\
+    \ ${java.files.name}${quot;}';\n            println '${quot;}allJava.files = ${allJava.files.name}${quot;}';\n\
+    \            println '${quot;}resources.files = ${resources.files.name}${quot;}';\n\
+    \            println '${quot;}allSource.files = ${allSource.files.name}${quot;}';\n\
+    \            println '${quot;}output.classesDir = ${output.classesDir}${quot;}';\n\
+    \            println '${quot;}output.resourcesDir = ${output.resourcesDir}${quot;}';\n\
+    \            println '${quot;}output.files = ${output.files}${quot;}';\n     \
+    \   }\n    }\n}\n\n// SourceSets#039;s Configuration\nsourceSets {\n    api\n\
+    \    impl\n    main {\n        java {\n            srcDir '#039;src/api/java#039;'\n\
+    \            srcDir '#039;src/impl/java#039;'\n        }\n    }\n\n    test {\n\
+    \        java { srcDir '#039;src/test/java#039;' }\n    }\n}\n```"
+  merge: -1
+  img_proc: true
+- pgno: 48
+  md: "```\n}\n// Compile, Test and Run dependencies\ndependencies {\n    apiCompile\
+    \ #0039;commons-codec:commons-codec:1.5#0039;\n    implCompile sourceSets.api.output\n\
+    \    implCompile #0039;commons-lang:commons-lang:2.6#0039;\n    testCompile #0039;junit:junit:4.9#0039;\n\
+    \    testCompile sourceSets.api.output\n    testCompile sourceSets.impl.output\n\
+    \    runtime configurations.apiRuntime\n    runtime configurations.implRuntime\n\
+    }\n// JAR Task Configuration, define output the directories that make up the file.\n\
+    jar {\n    from sourceSets.api.output\n    from sourceSets.impl.output\n}\njavadoc\
+    \ {\n    // but the main sourceset contains both api & impl sourceset, javadoc\
+    \ will generate ←\n    all documentation\n    source sourceSets.api.allJava\n\
+    }\ntest {\n    // Print in console the result of test\n    afterTest { test, result\
+    \ ->\n    println #0039;Executing test ${test.name} [${test.className}] with result:\
+    \ ←\n    ${result.resultType}#0039;\n    }\n}\n```\n\n# 4.11 Key Points\n\n# Tips\n\
+    \n+   - The Gradle SourceSet's Properties are made to access to the directories\
+    \ and files that make up the SourceSet.\n+   - Java plugin give us a lot of basic\
+    \ functionalities to improves the development process.\n+   - Gradle have a lot\
+    \ of default values, you need to set the custom values that adjust to your project\n\
+    +   - Every task have so many properties, that can be useful to your needs but\
+    \ to mantain the article more readable we don't mention it here\n+   - Gradle\
+    \ SourceSet concept, is an excellent tool to build a clean structure into your\
+    \ project and make software's components, atomic pieces that you can manage and\
+    \ assemble.\n\n# 4.12 Download the Eclipse Project\n\n# Download\n\nYou can download\
+    \ the full source code of this example here Gradle SourceSet Project"
+  merge: -1
+  img_proc: true
+- pgno: 49
+  md: '# Chapter 5
+
+
+    # Gradle OSGi Plugin Example: BNDTools Bundle Integration
+
+
+    In this example we will talk about how to integrate OSGi frameworks with Gradle
+    build tool. This work consists in build JAR files and customizing Manifest file
+    through Gradle build Script and Deploying them in a OSGi Container like Apache
+    Felix.
+
+
+    # 5.1 Introduction to Gradle and OSGi Integration
+
+
+    Gradle is an automatic build tool of more use today, so it''s almost necessary
+    to integrate the different types of projects with Gradle, to automate the process
+    of build and liberation. In this example we will see how using Gradle can compile,
+    build, install and run a bundle in an OSGi environment. The main goal is to understand
+    Gradle integration with OSGi BND tools.
+
+
+    # 5.1.1 Basic Concepts
+
+
+    There are some basic concepts that we must check before starting the example.
+
+
+    +   - Gradle: Our tool to build and automate the process.
+
+    +   - OSGi: It''s the framework to make Java Modular applications and the environment
+    where to deploy.
+
+    +   - BND Tools: It''s a framework or library pack, that makes OSGi development
+    process more friendly and give to us a lot of capabilities to customize out OSGi
+    bundles. OSGi and BND Tools are required each other.
+
+    +   - Gradle-Osgi Plugin: It''s a Gradle Plugin developed by Renato Athaydes to
+    make the OSGi integration easier.
+
+    +   - Apache Felix, Eclipse Equinox: Are the main OSGi implementations, are containers
+    to deploy OSGi bundles. Think in OSGi bundles like a war file and Apache Felix
+    like Tomcat container.
+
+
+    I want to make this example so simple, so we start.
+
+
+    # 5.2 What do We Need?
+
+
+    +   - IDE: Eclipse Luna 4.4, you can download here
+
+    +   - Gradle 2.x or superior, you can download Gradle 2.5 here
+
+    +   - Java JDK 1.7_75 or superior, download here
+
+    +   - BND Tools 2.4, this is a Eclipse Plugin that we can download in Eclipse
+    Marketplace
+
+    +   - Gradle-Osgi Plugin, you can get more detail here'
+  merge: -1
+  img_proc: true
+- pgno: 50
+  md: '# 5.3 Environment Configuration
+
+
+    To make simpler the example, we assume that you have already installed your Eclipse,
+    JDK, Gradle and environment variables for both tools (JAVA_HOME and GRADLE_HOME).
+
+
+    # How to Install OSGi?
+
+
+    It''s the most simple installation ever, you only need to download Eclipse! Eclipse
+    is one the projects that use OSGi for your development and release process, so
+    OSGi, Equinox and Felix frameworks are already installed as Eclipse''s plugins.
+
+
+    Next Step, Install BND Tools Eclipse Plugin.
+
+
+    Please download and install from Eclipse Marketplace using the menu: Help > Eclipse
+    Marketplace > type “bndtools”.
+
+
+    ![](img/84aa7bc24ae5892800693acb8ed5f008_50_0.png)
+
+
+    Figure 5.1: BND Tools Eclipse Plugin installation
+
+
+    # 5.4 Creating OSGi Project
+
+
+    Create a new OSGi bundle project using File > New > Other > Bndtools > Bndtools
+    OSGi project'
+  merge: -1
+  img_proc: true
+- pgno: 51
+  md: '![](img/84aa7bc24ae5892800693acb8ed5f008_51_0.png)
+
+
+    # Figure 5.2: BND Tools OSGi Project
+
+
+    Then, type a project''s name and keep all the other settings as they are, then
+    click next to choose project template, in this case, we use OSGi component development
+    by default.'
+  merge: -1
+  img_proc: true
+- pgno: 52
+  md: '![](img/84aa7bc24ae5892800693acb8ed5f008_52_0.png)
+
+
+    # Figure 5.3: OSGi Project Template
+
+
+    So, when we create the first OSGi project, bnd tools ask to create a cnf project,
+    that will store all OSGi configuration and libraries downloaded from external
+    repositories. Only click next and leave all configurations by default, at the
+    end we have 2 projects cnf (bnd tools configuration) and our Gradle OSGi project.'
+  merge: -1
+  img_proc: true
+- pgno: 53
+  md: '![](img/84aa7bc24ae5892800693acb8ed5f008_53_0.png)
+
+
+    Figure 5.4: BND Tools CNF Project
+
+
+    Then, define a package for the Bundle Activator and create a new class, we call
+    HelloActivator.java'
+  merge: -1
+  img_proc: true
+- pgno: 54
+  md: "![](img/84aa7bc24ae5892800693acb8ed5f008_54_0.png)\n\nFigure 5.5: Gradle OSGi\
+    \ BundleProject\n\n# HelloActivator.java\n\n```\npackage com.javacodegeeks.gradle.osgi;\n\
+    \nimport org.osgi.framework.BundleActivator;\nimport org.osgi.framework.BundleContext;\n\
+    \npublic class HelloActivator implements BundleActivator {\n    private BundleContext\
+    \ context;\n\n    public void start(BundleContext context) throws Exception {\n\
+    \        System.out.println(\"Hello JCG, Welcome to OSGi World!!!\");\n      \
+    \  this.context = context;\n    }\n\n    /*\n     * (non-Javadoc)\n     * @see\n\
+    \     * org.osgi.framework.BundleActivator#stop(org.osgi.framework.BundleContext)\n\
+    \     */\n    public void stop(BundleContext context) throws Exception {\n   \
+    \     System.out.println(\"Goodbye JCG\");\n        this.context = null;\n   \
+    \ }\n}\n```"
+  merge: -1
+  img_proc: true
+- pgno: 55
+  md: '# 5.5 Deploying OSGi Project
+
+
+    The last step before injects Gradle is to deploy the Bundle in an OSGi container,
+    in this example we use Apache Felix. To make possible this, we need to configure
+    bnd.bnd file.
+
+
+    Define a version number, choose the Activator that we created before. In the Export
+    Packages please choose the green plus sign, and add the main package that contains
+    the Activator.
+
+
+    ![](img/84aa7bc24ae5892800693acb8ed5f008_55_0.png)
+
+
+    Figure 5.6: OSGi Bundle Content
+
+
+    In the Run Tab, we must configure 3 options.
+
+
+    +   - Core Runtime, establish the OSGi Framework and JDK to execution, for this
+    case choose Apache Felix 4.0.3 and Java 1.7.
+
+    +   - Run Requirements, add all 4 bundles that appears in the caption, project
+    itself (GradleOSGiProject in this case), osgi.cmpn, felix.command and felix.shell.
+
+    +   - In the bottom of the Run tab, add the same bundles at Run Bundles configuration'
+  merge: -1
+  img_proc: true
+- pgno: 56
+  md: '![](img/84aa7bc24ae5892800693acb8ed5f008_56_0.png)
+
+
+    Figure 5.7: OSGi Run BND Tools
+
+
+    Finally, we can run the project using Run OSGi button in Run tab of bnd.bnd file,
+    so this is the output. We can see the installed bundles typing lb on Apache Felix
+    Gogo Shell, so when we start or stop OSGiGradle Bundle, start and stop Activator''s
+    methods are executed.
+
+
+    ```
+
+    Hello JCG, Welcome to OSGi World!!!
+
+    *************************************************
+
+    Welcome to Apache Felix Gogo
+
+
+    g! lb
+
+    START LEVEL 1
+
+    ID|State      |Level|Name
+
+    0|Active     |    0|System Bundle (4.4.1)
+
+    1|Active     |    1|GradleOSGiProjectIntegration (1.0.0.2015071030549)
+
+    2|Active     |    1|Apache Felix Gogo Command (0.14.0)
+
+    3|Active     |    1|Apache Felix Gogo Runtime (0.12.1)
+
+    4|Active     |    1|Apache Felix Gogo Shell (0.10.0)
+
+    g!
+
+    ```
+
+
+    # 5.6 Gradle Integration
+
+
+    To “Gradlify” the OSGi Project we need to create a Gradle Build script and configure
+    it correctly. So, create a new File in root project, New > File > type name “build.gradle”.
+
+
+    This is the file, so we’ll look in detail each instruction.
+
+
+    ```
+
+    build.gradle
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 57
+  md: "```\n```groovy\n/*\n * Author; Andres Cespedes\n * Date: 01 July 2015\n *\n\
+    \ * Example: Gradle OSGi Integration Example\n * Site: www.javacodegeeks.com\n\
+    \ *\n * */\nbuildscript {\n    repositories {\n        jcenter()\n        mavenCentral()\n\
+    \    }\n    dependencies {\n        classpath \"com.athaydes.gradle.osgi:osgi-run-core:1.2\"\
+    \n    }\n}\n\n// repositories to download external files, like apache felix\n\
+    repositories {\n    jcenter()\n    mavenCentral()\n}\n\n// java version source\
+    \ compatibility\nsourceCompatibility = 1.7\n\napply plugin: 'osgi-run'\n\n// osgi-run\
+    \ plugin task that add OSGi subprojects as a bundle files to deploy.\nrunOsgi\
+    \ {\n    bundles += subprojects\n}\n\njar {\n    manifest { // Manifest.MF file\
+    \ customization\n        instruction 'Private-Package','com.javacodegeeks.gradle.osgi'\n\
+    \        instruction 'Bundle-Vendor', 'JavaCodeGeeks'\n        instruction 'Bundle-Description',\
+    \ 'First OSGi Bundle Created By Gradle JCG Tutorial <-'\n        instruction 'Bundle-Activator',\
+    \ 'com.javacodegeeks.gradle.osgi.HelloActivator'\n        instruction 'Bundle-ManifestVersion',\
+    \ '2'\n        instruction 'Bundle-Version', '1.0.0.$tstamp'\n        instruction\
+    \ 'Bundle-Name', 'GradleOSGiProjectIntegration'\n        instruction 'Bundle-SymbolicName',\
+    \ 'GradleOSGiProjectIntegration'\n        instruction 'Export-Package', 'com.javacodegeeks.gradle.osgi;version=\"\
+    1.0.0\";uses <-'\n        :=\"org.osgi.framework\"\n    }\n}\n```\n```\n\nThe\
+    \ first part `buildscript`, define the repositories and dependencies to import\
+    \ Gradle Bnd OSGi Plugin. In line 18, we set repositories to download and import\
+    \ external libraries to Gradle, this part it's important as some think they just\
+    \ simply repositories defined in the `buildscript` block, are necessary to get\
+    \ libraries like apache felix, these libraries are downloaded to `%USER_HOME%.gradlecachesmodules2-files-2.1`\
+    \ directory.\n\nIn line 20, apply the external OSGi plugin developed by Renato\
+    \ Athaydes, because Gradle's official plugin doesn't add value at all, don't adds\
+    \ tasks more than customize the Manifest.\n\nLine 23 and 27 are the main part\
+    \ of the script, then we add the project to the bundles to deploy and then can\
+    \ configure OSGi Manifest, each Manifest property is added as instruction, you\
+    \ can check OSGi documentation for available properties."
+  merge: -1
+  img_proc: true
+- pgno: 58
+  md: "# ## 5.7 Running Gradle OSGi Integration\n\nThis is how integration works.\n\
+    \nSelect build.gradle file and press Ctrl+Alt+D to open windows command shell,\
+    \ then execute this Gradle command to run the OSGi environment.gradle runOsgi\
+    \ or gradle rO as shortened way.\n\n```\nMicrosoft Windows [Versión³Sn 5.3.9600]\n\
+    (c) 2013 Microsoft Corporation. Todos los derechos reservados.\n\nC:\\Users\\\
+    Andres\\workspaceLuna\\GradleOSGiProject>gradle rO\n:GradleOSGiProject:compileJava\
+    \ UP-TO-DATE\n:GradleOSGiProject:processResources UP-TO-DATE\n:GradleOSGiProject:classes\
+    \ UP-TO-DATE\n:GradleOSGiProject:jar\n:GradleOSGiProject:createOsgiRuntime\n:GradleOSGiProject:runOsgi\n\
+    ****************************\nWelcome to Apache Felix Gogo\n>\nBuilding 83% :>GradleOSGiProject:runOsgi|lb\n\
+    g! START LEVEL 1\n   ID|State      |Level|Name\n   0|Active     |    0|System\
+    \ Bundle (4.4.0)\n   1|Active     |    1|Apache Felix Gogo Command (0.14.0)\n\
+    \   2|Active     |    1|Apache Felix Gogo Runtime (0.12.1)\n   3|Active     |\
+    \    1|Apache Felix Gogo Shell (0.10.0)\n> Building 83% :>GradleOSGiProject:runOsgi|install\
+    \ file:../GradleOSGiProject.jar\ng! Bundle ID: 4\n> Building 83% :>GradleOSGiProject:runOsgi\n\
+    ```\n\nWhen apache felix gogo shell is active, type lb to see all available Bundles,\
+    \ if your bundle don't appears yet, so let install it, how? Execute this simple\
+    \ command install file:../GradleOSGiProject.jar, obviously considering the name\
+    \ of your jar; apache gogo shell will tell you the Bundle ID, in this case is\
+    \ 4.\n\n# ## 5.8 Testing Gradle OSGi\n\nGradle already setup OSGi environment,\
+    \ so, executing apache gogo shell commands we can interact in Gradle thread with\
+    \ the OSGi Bundle, updating Manifest or Activator itself."
+  merge: -1
+  img_proc: true
+- pgno: 59
+  md: '![](img/84aa7bc24ae5892800693acb8ed5f008_59_0.png)
+
+
+    # Figure 5.8: Testing Gradle OSGi Plugin
+
+
+    Then, if we modify any artifact or java file only executing update BundleID in
+    Gradle OSGI environment shell, in this case update 5 we get updated Bundle, if
+    we start or stop the Bundle can get updated messages.
+
+
+    For the last part of this example, the Manifest is printed in console executing
+    headers BundleID command, headers 5, useful to compare the deployed Bundle with
+    Gradle Manifest configuration.
+
+
+    ```
+
+    > Building 83% > :GradleOSGiProject:runOsgiheaders 5
+
+
+    g!
+
+    GradleOSGiProject (5)
+
+    ****************
+
+    Bnd-LastModified = 1436938982133
+
+    Bundle-Activator = com.javacodegeeks.gradle.osgi.Activator
+
+    Bundle-ManifestVersion = 2
+
+    Bundle-Name = GradleOSGiProject
+
+    Bundle-SymbolicName = GradleOSGiProject
+
+    Bundle-Version = 1.0.0.201507150543
+
+    Created-By = 1.7.0_67 (Oracle Corporation)
+
+    Export-Package = com.javacodegeeks.gradle.osgi;version="1.0.0";uses:="org.osgi.framework"
+
+    Import-Package = org.osgi.framework;version="[1.3,2)"
+
+    Manifest-Version = 1.0
+
+    Private-Package = com.javacodegeeks.gradle.osgi
+
+    Require-Capability = osgi.ee;filter:="(&(osgi.ee=JavaSE)(version=1.7))"
+
+    Tool = Bnd-2.4.1.201501161923
+
+    > Building 83% > :GradleOSGiProject:runOsgi
+
+    ```
+
+
+    # 5.9 Key Points
+
+
+    # Tips
+
+
+    +   - Gradle Official plugin is poor to support OSGi integration
+
+    +   - Key point to Gradle-OSGi integration is to know how to install external
+    bundles'
+  merge: -1
+  img_proc: true
+- pgno: 60
+  md: '+   • Unofficial Gradle Run Osgi Bundle plugin facilitates the integration
+    process, thanks to Renato Athaydes for his job.
+
+
+    +   • Manage OSGi deployment through Gradle enhances the development process by
+    automatization and isolation the execution from Eclipse
+
+
+    # 5.10 Download the Eclipse Project
+
+
+    This was an example of Gradle OSGi Plugin.
+
+
+    **Download**
+
+
+    You can download the full source code of this example here Gradle OSGi Project'
+  merge: -1
+  img_proc: true
+- pgno: 61
+  md: '# Chapter 6
+
+
+    # Gradle Wrapper Example
+
+
+    In this example, we will understand how Gradle can be used to build projects even
+    if the developer machine doesn’t have Gradle installed. by using Gradle Wrapper.
+    This is a best practice to unify the Gradle version used by the entire development
+    team.
+
+
+    # 6.1 What’s Gradle Wrapper?
+
+
+    Gradle Wrapper is a type batch or shell script that downloads and automatically
+    configures Gradle to execute tasks. Imagine that you want to run a Gradle build,
+    well you need to download and install Gradle in your computer, so this concept
+    allows is to distribute our project and build configurations with no need to have
+    Gradle installed.
+
+
+    # 6.2 What we need to start?
+
+
+    This is a simple example, really you only need Gradle to start and to create the
+    base wrapper to distribute to all others, but to make more readable will use Eclipse.
+    So
+
+
+    +   - As IDE: Eclipse Luna 4.4
+
+    +   - Eclipse Gradle Plugin
+
+    +   - Java JDK 1.7
+
+    +   - Gradle 2.3 or higher
+
+
+    # 6.3 Environment Configuration
+
+
+    Please set your Gradle environment variables and install the Gradle plugin on
+    your IDE. To avoid to be boilerplate visit this previous posts that show how to
+    configure your Gradle Environment. Gradle Hello World Tutorial
+
+
+    # 6.4 Creating Wrapper Script
+
+
+    In Eclipse, Create a new Gradle Project and then edit gradle build script.'
+  merge: -1
+  img_proc: true
+- pgno: 62
+  md: "![](img/84aa7bc24ae5892800693acb8ed5f008_62_0.png)\n\nFigure 6.1: Gradle Wrapper\
+    \ Project\n\nThen, in the build.gradle script we must add a task of type org.gradle.api.tasks.wrapper.Wrapper\
+    \ to customize the configuration of the default wrapper task.\n\n```\ntask createGradleWrapper\
+    \ (type: Wrapper) {\n    gradleVersion = '2.3'\n    scriptFile = 'Gradle' // define\
+    \ a new name for gradle\n    jarFile = 'gradle-bin.jar' // jar with files to download\
+    \ and invoke Gradle\n    distributionUrl = 'https://services.gradle.org/distributions/gradle-2.3-bin.zip'\n\
+    }\n```\n\nThen, we can execute this task to generate the wrapper files. Execute\
+    \ gradle createGradleWrapper or gradle cGW in abbreviated form on Windows command\
+    \ shell. This is the output:\n\n```\nC:\\Users\\Andres\\workspaceLuna\\GradlWrapperExample>gradle\
+    \ cGW\n:GradlWrapperExample:createGradleWrapper UP-TO-DATE\n\nBUILD SUCCESSFUL\n\
+    \nTotal time: 1.044 secs\nC:\\Users\\Andres\\workspaceLuna\\GradlWrapperExample>\n\
+    ```"
+  merge: -1
+  img_proc: true
+- pgno: 63
+  md: "# ## 6.5 Using Gradle Wrapper\n\nThen, after the execution of the task, two\
+    \ files are generated: `gradle` and `gradle.bat` in the root of the project (so\
+    \ refresh it to see them), that contain all the logic and configurations to run\
+    \ Gradle.\n\nThis new files are part of the project, so is a good practice add\
+    \ these files to the version control, to able team people that checkout project\
+    \ and build the scripts with gradle and gradlew by default if you don't customize\
+    \ the name) instead of theirs Gradle version.\n\nSo, to test Gradle Wrapper we\
+    \ add this simple task and we run with gradle instead of gradle command.\n\n```\n\
+    task helloWrapper << {\n    println 'Welcome to JCG Gradle Wrapper Tutorial'\n\
+    }\n```\n\nExecute this command `gradle helloWrapper` or `gradle hW` in abbreviated\
+    \ form on Windows command shell. This is the output:\n\n```\nC:\\Users\\Andres\\\
+    workspaceLuna\\GradlWrapperExample>gradle hW\n:GradlWrapperExample:helloWrapper\n\
+    Welcome to JCG Gradle Wrapper Tutorial\n\nBUILD SUCCESSFUL\n\nTotal time: 1.445\
+    \ secs\nC:\\Users\\Andres\\workspaceLuna\\GradlWrapperExample>\n```\n\nThis is\
+    \ how we can use Gradle wrapper to build projects even if other developers don't\
+    \ have Gradle installed.\n\n# ## 6.6 Key Points\n\n# ### Tips\n\n+   * Gradle\
+    \ Wrapper is a good practice to standardize the builds\n+   * Is a good practice\
+    \ too, add Gradle Wrapper in a control version system to distribute to the team\n\
+    +   * distributionUrl property can used to reference a download URL in your company\
+    \ intranet or a custom fixed Gradle version.\n+   * If you build via Gradle Wrapper,\
+    \ any Gradle version installed in the PC is ignored.\n+   * You will save time\
+    \ on installing and setting Gradle in every developer's machine.\n\n# ## 6.7 Download\
+    \ the Eclipse Project\n\nThis was an example of Gradle Wrapper.\n\n# ### Download\n\
+    \nYou can download the full source code of this example here: Gradle Wrapper Project"
+  merge: -1
+  img_proc: true
+- pgno: 64
+  md: '# Chapter 7
+
+
+    # Gradle NetBeans Example
+
+
+    In this example, we will explain how to integrate Gradle with NetBeans IDE and
+    how to perform basic Gradle tasks.
+
+
+    # 7.1 Why use Gradle in NetBeans IDE?
+
+
+    Gradle is a powerful tool for building and automation. It has many advantages,
+    enabling the development of build scripts that are cross-platform and cross-IDE.
+    You should have no problems migrating your Gradle-based applications to a different
+    IDE or Continuous Integration server.
+
+
+    # 7.2 Requirements
+
+
+    +   - NetBeans IDE 8.0.2
+
+    +   - JDK 1.7.0_67 (or higher)
+
+    +   - Gradle 2.3 (or higher)
+
+
+    # 7.3 Installing the Gradle Plugin in NetBeans IDE
+
+
+    The tasks that we will perform in this post are simple. To install Gradle in NetBeans
+    IDE, go to Tools > Plugins > Available Plugins.
+
+
+    Then, type “Gradle” and choose “Gradle Support” plugin, of which the author is
+    Attila Kelemen, and click Install.'
+  merge: -1
+  img_proc: true
+- pgno: 65
+  md: '![](img/84aa7bc24ae5892800693acb8ed5f008_65_0.png)
+
+
+    Figure 7.1: Gradle NetBeans Plugin
+
+
+    # ## 7.4 How to Start using Gradle in NetBeans?
+
+
+    We will assume that you have installed Gradle in your computer if you didn''t
+    have yet, take a look here.
+
+
+    In this step we have to set the default configuration for Gradle''s environment.
+
+
+    Then, go to Menu Tools > Options > Miscellaneous > Gradle.
+
+
+    Here we need to set 2 important and critical configurations in the Gradle Installation
+    category.'
+  merge: -1
+  img_proc: true
+- pgno: 66
+  md: '![](img/84aa7bc24ae5892800693acb8ed5f008_66_0.png)
+
+
+    # Figure 7.2: Gradle NetBeans Plugin Location
+
+
+    First, make click in change button to set Gradle installation directory by giving
+    a local folder, then do the another configuration, set Gradle user home, if you
+    are a Windows user is on C:\Users\%USER_NAME%.gradle folder.
+
+
+    # 7.5 Create your first Gradle Project
+
+
+    In NetBeans IDE we need to set a Root Project to start working, so open new project
+    wizard, and in Gradle category choose Gradle Root Project and click next, give
+    a project''s name and Maven Group Id, then click Finish.'
+  merge: -1
+  img_proc: true
+- pgno: 67
+  md: '![](img/84aa7bc24ae5892800693acb8ed5f008_67_0.png)
+
+
+    # Figure 7.3: Gradle Root Project
+
+
+    Now, we have to add subprojects to the root project and make them run, so repeat
+    the previous step but instead of choose root project, please select Gradle subproject.
+    Then set the location of your root project so:'
+  merge: -1
+  img_proc: true
+- pgno: 68
+  md: '![](img/84aa7bc24ae5892800693acb8ed5f008_68_0.png)
+
+
+    # Figure 7.4: Gradle Subproject
+
+
+    After this step, we have to set in common.gradle script the property sourceCompatibility
+    to the JDK level 1.6, 1.7 or 1.8, for this example we change it to 1.7. Once you
+    have adjusted the property, ensure that both projects (root and subproject) have
+    the same configuration, make right click in the name of both projects and set
+    all properties to Java compilation level 1.7.'
+  merge: -1
+  img_proc: true
+- pgno: 69
+  md: "![](img/84aa7bc24ae5892800693acb8ed5f008_69_0.png)\n\nFigure 7.5: Gradle Project\
+    \ Properties\n\n# ## 7.6 Testing Gradle Project\n\nThen, we have to add a simple\
+    \ class that executes a print console, so create a package and class on Gradle\
+    \ subproject called Greeting with only a main method.\n\n```\n```java\npackage\
+    \ com.javacodegeeks.gradle.netbeans;\n\n/**\n * @author Andres Cespedes\n * @since\
+    \ 1.7\n */\npublic class Greeting {\n\n    public static void main(String[] args)\
+    \ {\n        System.out.println(\"Hello World JCG in Gradle NetBeans\");\n   \
+    \ }\n}\n```\n```\n\nThe last step is to set this class as Main Class, so in build.gradle\
+    \ script of subproject HelloProject type full name without extension. The build.gradle\
+    \ script may looks like this:\n\n```\n```\n// Note: \"common.gradle\" in the root\
+    \ project contains additional initialization\n// for this project. This initialization\
+    \ is applied in the \"build.gradle\"\n// of the root project.\n```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 70
+  md: "```\n// NetBeans will automatically add \"run\" and \"debug\" tasks relying\
+    \ on the\n// \"mainClass\" property. You may however define the property prior\
+    \ executing\n// tasks by passing a \"-PmainClass=\" argument.\n//\n// Note however,\
+    \ that you may define your own \"run\" and \"debug\" task if you\n// prefer. In\
+    \ this case NetBeans will not add these tasks but you may rely on\n// your own\
+    \ implementation.\nif ('hasProperty('mainClass')) {\n    ext.mainClass = 'com.javacodegeeks.gradle.netbeans.Greeting'\n\
+    }\n\ndependencies {\n    // TODO: Add dependencies here\n    // but note that\
+    \ JUnit should have already been added in parent.gradle.\n    // By default, only\
+    \ the Maven Central Repository is specified in\n    // parent.gradle.\n    //\n\
+    \    // You can read more about how to add dependency here:\n    // https://www.gradle.org/docs/current/userguide/dependency_management.html#sec:\
+    \ <-\n    how_to_declare_your_dependencies\n}\n```\n\nSo, make right click on\
+    \ subproject HelloProject then Run, the output will be this: .NetBeans Gradle\
+    \ Output NetBeans Gradle Output\n\n# 7.7 Key Points\n\n# Tips\n\n+   - Gradle\
+    \ NetBeans Plugin is unofficial yet, but Kelemen has done a great job.\n+   -\
+    \ In NetBeans Gradle needs a multiproject structure, is mandatory a root project\
+    \ to work.\n+   - All Gradle configuration needs to be done right in both places\
+    \ to ensure correctly operation, gradle build scripts and project properties.\n\
+    \n# 7.8 Download the NetBeans Project\n\nThis was an example of Gradle NetBeansPlugin.\n\
+    \n# Download\n\nYou can download the full source code of this example here: Gradle\
+    \ NetBeans Project"
+  merge: -1
+  img_proc: true
+- pgno: 71
+  md: '# Chapter 8
+
+
+    # Gradle War Plugin (& Tomcat) Example
+
+
+    In this example, we will learn how to package a WAR File and how to deploy it
+    on Tomcat server, using Gradle War Plugin and Gradle Tomcat Plugin.
+
+
+    # 8.1 Introduction to Gradle War Plugin
+
+
+    This is a basic Gradle plugin that allows packaging web applications in WAR files.
+    This plugin adds a war task for us that we can invoke instead of creating a war
+    task ourselves. Basically, it''s a copy file task, that maintains the project''s
+    structure on WAR file, but it follows some configurations.
+
+
+    +   - src/main/java default directory where java source files are. We can customize
+    this with sourcesets.
+
+    +   - src/main/webapp default web sources directory for the content of the WAR
+    file. We can change the value with the webAppDirName property.
+
+    +   - Adds 2 dependency configurations, providedCompile and providedRuntime, any
+    dependencies added to these configurations are not packaged in WAR file, so are
+    not copied to the WEB-INF/lib directory. Typically libraries declared in these
+    dependency configurations reside on the container.
+
+
+    # 8.2 What we need to start?
+
+
+    +   - As IDE: Eclipse Luna 4.4
+
+    +   - Java JDK 1.7
+
+    +   - Gradle 2.3 or higher, already installed and configured.
+
+
+    But the main idea is to edit a build.gradle script and you can do this with only
+    a plain text editor, also you should have a java web project ready to work on
+    it.
+
+
+    # 8.3 Environment Configuration
+
+
+    Please set your Gradle environment variables and install the Gradle plugin on
+    your IDE. To avoid to be repetitive, visit this previous posts that show how to
+    configure your Gradle Environment. Gradle Hello World Tutorial'
+  merge: -1
+  img_proc: true
+- pgno: 72
+  md: "# 8.4 Create Java Web Application\n\nOn eclipse create a new Dynamic Web Project,\
+    \ go to File > New > Dynamic Web Project, choose your tomcat container and servlet\
+    \ version (in this example is servlet 3.0).\n\n![](img/84aa7bc24ae5892800693acb8ed5f008_72_0.png)\n\
+    \nFigure 8.1: Gradle Web Project\n\nThen, create a JSP index file to test the\
+    \ web application. On WebContent folder root create a new index.jsp and edit it\
+    \ with a hello world message.\n\n```\nindex.jsp\n<%@ page language=\"java\" contentType=\"\
+    text/html; charset=ISO-8859-1\"\n    pageEncoding=\"ISO-8859-1\"%>\n<!DOCTYPE\
+    \ html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"https://www.w3.org/TR/html4\n\
+    /loose.dtd\">\n<html>\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html;\
+    \ charset=ISO-8859-1\">\n<title>JCG Gradle War Project</title>\n</head>\n<body><h1>I'm\
+    \ deployed with Gradle on JCG War tutorial!</h1>\n</body>\n```"
+  merge: -1
+  img_proc: true
+- pgno: 73
+  md: "```\n</html>\n```\n\nSo the web.xml file of the project may looks like:\n\n\
+    # web.xml\n\n```\n<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<web-app xmlns:xsi=\"\
+    http://www.w3.org/2001/XMLSchema-instance\" xmlns=\"http://java.sun.com/xml/ns/javaee\"\
+    \ xsi:schemaLocation=\"http://java.sun.com/xml/ns/javaee https://java.sun.com/xml/ns/javaee/web-app_3_0.xsd\"\
+    \ id=\"WebApp_ID\" version=\"3.0\">\n  <display-name>GradleWarAppIng</display-name>\n\
+    \  <welcome-file-list>\n    <welcome-file>index.jsp</welcome-file>\n  </welcome-file-list>\n\
+    </web-app>\n```\n\nThe last step is to test the dynamic web application running\
+    \ on Tomcat server, so make right click to the project and Run As \"Run On Server\"\
+    \ to check the application is on a valid state, hereafter we will use Gradle to\
+    \ do all tasks.\n\n# 8.5 Using Gradle WAR Plugin\n\nCreate a build.gradle file\
+    \ on project's root and so let's configure it.\n\n# build.gradle\n\n```\nbuildscript\
+    \ {\n    repositories {\n        jcenter()\n    }\n    dependencies {\n      \
+    \  classpath 'com.bmuschko:gradle-tomcat-plugin:2.0'\n    }\n}\n\napply plugin:\
+    \ 'java'\napply plugin: 'war'\napply plugin: 'com.bmuschko.tomcat'\n\n// JDK version\
+    \ source compatibility\nsourceCompatibility = 1.7\n// project version\nversion\
+    \ = '1.0'\n// War file name\nwar.baseName = 'jcg-gradle-war-example'\n// Web directory,\
+    \ this overrides the default value \"webapp\"\nproject.webAppDirName = 'WebContent'\n\
+    \nrepositories {\n    mavenLocal()\n    mavenCentral()\n}\n\n// Set source directory\n\
+    sourceSets {\n    main {\n        java {\n            srcDir 'src'\n        }\n\
+    \    }\n}\n```"
+  merge: -1
+  img_proc: true
+- pgno: 74
+  md: "```\n})\n// dependencies to run on tomcat, are mandatory for tomcat plugin\n\
+    dependencies {\n    def tomcatVersion = '7.0.57'\n    tomcat \"org.apache.tomcat.embed:tomcat-embed-core:${tomcatVersion}\"\
+    ,\n    \"org.apache.tomcat.embed:tomcat-embed-logging-juli:${tomcatVersion}\"\n\
+    \    tomcat(\"org.apache.tomcat.embed:tomcat-embed-jasper:${tomcatVersion}\")\
+    \ {\n        exclude group: 'org.eclipse.jdt.core.compiler', module: 'ecj'\n \
+    \   }\n}\n// context where tomcat is deployed, by default localhost:8080/\ntomcatRun.contextPath\
+    \ = '/'\ntomcatRunWar.contextPath = '/'\n```\n\nLook at the previous file line\
+    \ by line, in the first part we define the repositories to download all libraries\
+    \ and dependencies. Then we must apply plugins to perform all necessary tasks,\
+    \ java plugin is to compile and copy java files, war plugin is to package all\
+    \ files and resources into WAR file and tomcat Benjamin Muschko plugin is to deploy\
+    \ the generated war on Tomcat server.\n\nIn line 22, we customize the webapp directory\
+    \ value that by default point to webapp folder. Repositories task is to define\
+    \ where it's all dependencies and libraries will be downloaded.\n\nThe last 2\
+    \ parts are, sourcesets to set the custom directory of which classes are provided,\
+    \ by default is src/main/java. And for last, dependencies is to define the tomcat\
+    \ dependencies that are needed by the tomcat plugin.\n\n# 8.6 Running Example\n\
+    \nTo test all our job, we will perform these 2 tasks.\n\nFirst, execute this task\
+    \ `gradle war` command on shell console. This task will perform all compiling\
+    \ and packaging required jobs, after that a WAR file will be created ready to\
+    \ deploy on tomcat.\n\n```\nC:\\Users\\Andres\\workspace\\luna\\GradleWarPlugin>gradle\
+    \ war\n:GradleWarPlugin:compileJava UP-TO-DATE\n:GradleWarPlugin:processResources\
+    \ UP-TO-DATE\n:GradleWarPlugin:classes UP-TO-DATE\n:GradleWarPlugin:war UP-TO-DATE\n\
+    BUILD SUCCESSFUL\nTotal time: 5.838 secs\nC:\\Users\\Andres\\workspace\\luna\\\
+    GradleWarPlugin>\n```"
+  merge: -1
+  img_proc: true
+- pgno: 75
+  md: "GradleWarPlugin\n  src\n    com.javacodegeeks.war\n  JRE System Library [jdk1.7.0_67]\n\
+    \  Apache Tomcat v7.0 [Apache Tomcat v7.0]\n  build\n    dependency-cache\n  \
+    \  libs\n      jcg-gradle-war-example-1.0.war\n  tmp\n  WebContent\n    META-INF\n\
+    \    WEB-INF\n      lib\n      web.xml\n    index.jsp\n  build.gradle\n\nFigure\
+    \ 8.2: Gradle War Project Final Structure\n\n# ## 8.7 Deploying WAR File\n\nThe\
+    \ last task is to deploy the WAR file on tomcat server so with all previous job\
+    \ only we need to execute this Gradle command, gradle tomcatRun or gradle tR as\
+    \ abbreviated form on command shell. This will be the output:\n\n```\nC:\\Users\\\
+    Andres\\workspaceLuna\\GradleWarPlugin>gradle tomcatRun\n:GradleWarPlugin:compileJava\
+    \ UP-TO-DATE\n:GradleWarPlugin:processResources UP-TO-DATE\n:GradleWarPlugin:classes\
+    \ UP-TO-DATE\n:GradleWarPlugin:tomcatRun\nStarted Tomcat Server\nThe Server is\
+    \ running at https://localhost:8080\n> Building 75% > :GradleWarPlugin:tomcatRun\n\
+    ```\n\nOnly need to access to the deployed URL https://localhost:8080"
+  merge: -1
+  img_proc: true
+- pgno: 76
+  md: '![](img/84aa7bc24ae5892800693acb8ed5f008_76_0.png)
+
+
+    # Figure 8.3: Gradle War Deployed on Tomcat
+
+
+    Check that WAR and Tomcat Plugins are powerful, if we update any resource (java
+    files, resources, views) in this case the JSP, only with execute `gradle tomcatRun`
+    task all resources will be updated and packaged, making this task a “one button
+    to production” deploy process.'
+  merge: -1
+  img_proc: true
+- pgno: 77
+  md: '![](img/84aa7bc24ae5892800693acb8ed5f008_77_0.png)
+
+
+    Figure 8.4: Gradle War Deployment Updated
+
+
+    # ## 8.8 Key Points
+
+
+    # ### Tips
+
+
+    +   - Gradle WAR plugin provides a clean tool to package web applications, that
+    isn’t IDE dependent.
+
+    +   - It’s necessary to set our custom webapp directory and sourceset values to
+    ensure that WAR packaging works.
+
+    +   - Tomcat Plugin has an embedded Tomcat server that allows to test WAR files.
+    If you want to deploy WAR on remote or external server you need to use another
+    plugin. See cargo plugin.
+
+    +   - With both plugins WAR and Tomcat, the deployment process it becomes a one-button
+    production mode process.
+
+
+    # ## 8.9 Download the Eclipse Project
+
+
+    This was an example of Gradle WAR Plugin and how to deploy it using Gradle Tomcat
+    Plugin.
+
+
+    # ### Download
+
+
+    You can download the full source code of this example here: Gradle WAR and Tomcat
+    Plugin Project'
+  merge: -1
+  img_proc: true
