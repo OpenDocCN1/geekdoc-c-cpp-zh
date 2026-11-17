@@ -1186,6 +1186,7 @@
 +   [化学信息学算法手册 (Chapman & Hall／CRC 计算生物学系列)](docs/handbook-of-chemoinformatics-algorithms-chapman-hallcrc-comp/README.md)
 +   [Python 计算机编程手册](docs/handbook-of-computer-programming-with-python/README.md)
 +   [C++ 游戏物理编程实用指南：数值方法、碰撞检测与沉浸式模拟实践指南 (TechMastery 系列第 5 本)](docs/hands-on-c-programming-for-game-physics-practical-guide-to-n/README.md)
++   [Wolfram Mathematica 实用指南：Wolfram 语言编程](docs/hands-on-start-to-wolfram-mathematica-and-programming-with-t/README.md)
 +   [Haynes 自组游戏电脑构建指南：终极电脑组装逐步手册](docs/haynes-build-your-own-gaming-pc-the-step-by-step-manual-to-b/README.md)
 +   [对冲基金建模与分析：基于 C++ 的面向对象方法 (Wiley Finance融系列)](docs/hedge-fund-modelling-and-analysis-an-object-oriented-approac/README.md)
 +   [HeinOnline 的巧克力城：国家首都的种族与民主历史](docs/heinonlines-chocolate-city-a-history-of-race-and-democracy-i/README.md)

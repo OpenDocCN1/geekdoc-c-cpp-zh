@@ -1,0 +1,7 @@
+![](bbox=[0.186, 0.102, 0.768, 0.513])
+
+Mathematica users can author materials, save them as CDF files and distribute those files. The recipients of those files can view and interact with mouse-driven controls, like sliders, after installing the free CDF Player. CDF technology allows Mathematica-based content to be shared with a larger audience, an audience that can actually interact with and drive results from a document—as opposed to sending static documents that can only be read.
+
+Although the typical convention is to share CDF files (.cdf for use with the Wolfram CDF Player application, and to share notebook files (.nb) for use with Mathematica, both CDF and notebook files can be opened and edited in Mathematica.
+
+In addition to saving the entire notebook in CDF format, a wizard is available to deploy CDF files. This deployment process gives greater control to the author in terms of locking down content and preventing editing, as well as options to change some appearance elements. CDFs can be deployed by clicking the File menu, opening the CDF Export submenu and choosing Standalone. The CDF deployment wizard has three steps for standalone documents that are designed to be viewed in Mathematica or CDF Player.
