@@ -1166,6 +1166,7 @@
 +   [天赋异异的游戏设计师（这是一个数字世界！）](docs/gifted-game-designers-its-a-digital-world/README.md)
 +   [GMDH 方法论与 C 语言实现](docs/gmdh---methodology-and-implementation-in-c/README.md)
 +   [GMDH 方法论及其在 MATLAB 中的实现](docs/gmdh-methodology-and-implementation-in-matlab/README.md)
++   [GNU C 语言入门与参考手册](docs/gnu-c-language-introduction-and-reference-manual/README.md)
 +   [Go 101：专注于 Go 语法、语义及各种细节的指南](docs/go-101-a-book-focusing-on-go-syntaxsemantics-and-all-kinds-o/README.md)
 +   [GO 编程入门指南：学习 Google Go 语言编程](docs/go-programming-in-easy-steps-learn-coding-with-googles-go-la/README.md)
 +   [Go 语言入门指南](docs/go-programming-language-for-dummies/README.md)
