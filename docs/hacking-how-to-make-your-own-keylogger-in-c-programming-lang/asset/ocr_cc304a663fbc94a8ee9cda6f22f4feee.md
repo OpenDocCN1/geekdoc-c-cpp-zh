@@ -1,0 +1,3 @@
+however, the big question is HOW? Well think of it these ways, what will you press on your keyboard to get the exclamation mark? Depending on the keyboard you use, however for the exclamation mark it is quite universal; Shift 1 will give you that. We need to make a statement, which will recognize the state of the shift key and if the shift key is pressed and the value, which follows after, is the ASCII value of the number 1 on the keyboard, please don't record 1, record “exclamation mark” instead.
+
+Let's go about solving this problem. Utilizing the if statement solely is not the best way to tackle this, however using it

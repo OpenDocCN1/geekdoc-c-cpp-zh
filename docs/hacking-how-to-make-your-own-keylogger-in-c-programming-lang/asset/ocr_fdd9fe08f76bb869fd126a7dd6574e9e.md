@@ -1,0 +1,3 @@
+variables. Let us analyze the little program above to help us understand how pointers are used.
+
+Codes from Line 1 to 6 serve the same purpose they have always served in previous codes we have written. A variable num of type int is declared on Line 9. Since a pointer discloses the memory location of a variable, there has to be a variable whose location declared. On Line 10, the pointer is declared. This is done by using a variable type, same as that of the variable, whose location is to be established, followed by an asterisk and finally the name of the pointer. The pointer can have any name, ptr was used

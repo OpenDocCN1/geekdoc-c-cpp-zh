@@ -1,0 +1,2 @@
+build your code.
+2. There is a big green “Play” button at the top middle portion of your screen, click on it to run your written program. The button signifies “Run,” click on it and your program will run. That’s it, simple as ABC.

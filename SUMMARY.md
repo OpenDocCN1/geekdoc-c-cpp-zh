@@ -1179,6 +1179,7 @@
 +   [Gray hat C#：黑客创建与自动化安全工具指南](docs/gray-hat-c-a-hackers-guide-to-creating-and-automating-securi/README.md)
 +   [计算伟大原理 (麻省理工学院出版社)](docs/great-principles-of-computing-the-mit-press/README.md)
 +   [黑客：计算机黑客、安全测试、渗透测试与基础安全！](docs/hacking-computer-hacking-security-testing-penetration-testin/README.md)
++   [黑客：如何在 C++ 编程语言中制作你自己的键盘记录器](docs/hacking-how-to-make-your-own-keylogger-in-c-programming-lang/README.md)
 +   [Python 黑客：终极初学者指南](docs/hacking-with-python-the-ultimate-beginners-guide/README.md)
 +   [Hahn and Attaway 捆装：Matlab：编程与问题解决入门指南 平装本](docs/hahn-and-attaway-bundle-matlab-a-practical-introduction-to-p/README.md)
 +   [化学信息学算法手册 (Chapman & Hall／CRC 计算生物学系列)](docs/handbook-of-chemoinformatics-algorithms-chapman-hallcrc-comp/README.md)

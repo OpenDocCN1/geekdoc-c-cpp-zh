@@ -1,0 +1,1 @@
++   • **Bool:** Boolean value. It can take one of two values: true or false

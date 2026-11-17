@@ -1,0 +1,3 @@
+Furthermore, it is important you know that knowing how to arrange your lines of code so they produce a particular output is not woven around C++. It requires just basic logic. All you need know is the different statements, what they are used for and how they can be used. The way they are to be arranged to carry out a specific function can be wholly your idea.
+
+Next we will be doing the For loop. However, before we go into that, let us see how increments work.
