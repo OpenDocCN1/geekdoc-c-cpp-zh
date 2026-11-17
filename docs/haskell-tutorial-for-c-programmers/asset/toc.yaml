@@ -1,0 +1,35 @@
+level_changes:
+- line: 660
+  before: 2
+  after: 3
+- line: 688
+  before: 2
+  after: 3
+- line: 706
+  before: 2
+  after: 3
+- line: 710
+  before: 2
+  after: 3
+- line: 821
+  before: 2
+  after: 3
+- line: 844
+  before: 3
+  after: 4
+- line: 848
+  before: 3
+  after: 4
+- line: 852
+  before: 3
+  after: 4
+- line: 856
+  before: 3
+  after: 4
+- line: 860
+  before: 3
+  after: 4
+text_changes:
+- line: 326
+  before: Prelude，章节：压缩和解压列表
+  after: Prelude，部分：压缩和解压列表
