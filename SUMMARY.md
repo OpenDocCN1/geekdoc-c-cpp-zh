@@ -1196,6 +1196,7 @@
 +   [帮助孩子学习计算机编程：从二进制代码到游戏构建，独特的分步视觉化指南](docs/help-your-kids-with-computer-coding-a-unique-step-by-step-vi/README.md)
 +   [热心黑客（这是一个数字世界！）](docs/helpful-hackers-its-a-digital-world/README.md)
 +   [Herbert Schildt C 3.0 初学者指南 奥斯伯麦格罗 2008](docs/herbert-schildt-c-3-0-a-beginners-guide-beginners-guide-osbo/README.md)
++   [C# 10 和 .NET 6 高性能企业级应用：实战生产就绪干净代码、模式匹配、基准测试、响应式 UI 和性能调优工具](docs/high-performance-enterprise-apps-using-c-10-and-net-6-hands-/README.md)
 +   [高性能并行 I/O (Chapman & Hall／CRC 计算科学系列第 22 )](docs/high-performance-parallel-io-chapman-hallcrc-computational-s/README.md)
 +   [高性能并行编程珍珠：多核和众核编程方法 2](docs/high-performance-parallelism-pearls-multicore-and-many-core-/README.md)
 +   [高性能并行计算精粹卷一 2：多核与众核编程方法](docs/high-performance-parallelism-pearls-volume-one-vol-2-multico/README.md)

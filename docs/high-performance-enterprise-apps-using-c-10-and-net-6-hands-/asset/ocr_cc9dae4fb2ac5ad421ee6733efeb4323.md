@@ -1,0 +1,11 @@
++   • Yellow: Yellow represents pornography in Chinese cultures; in Germany, it is a symbol of jealousy. For France, yellow represents jealousy, weakness, contradiction, and betrayal. Egypt associates yellow with gold and mourning. Some Latin American cultures associate yellow with sorrow, mourning, and death. Yellow represents refinement, wealth, and bravery. Thailand considers yellow to be lucky.
+
++   • Red: Russia connotes red with revolution and communism. The West considers red to be dangerous, love, action, passion, and energy. In Asian colors, red is conducive to success, long life, joy, celebrations, and prosperity. Red represents wealth, fire, fear, love, beauty, and spirituality. Some African cultures consider red to be a symbol of death. In Nigeria, red stands for aggression and vitality. Iran considers red to be a symbol of courage; for Egypt, it is believed that red is a lucky charm.
+
++   • Blue: Blue represents authority, trust, and security in North America and Europe. For Greece, Albania, Iran, Afghanistan, and Turkey, blue is regarded as protection. Many Eastern cultures consider blue a symbol of immortality and spirituality. For Ukraine, blue represents health. Hindus associate blue with divine joy and love. In Judaism, blue represents holiness. In China, blue is associated with women, and in Latin America, blue represents wealth, health, and hope.
+
++   • Green: Green represents corruption in North Africa. It is the national color of Mexico. Green is banned in Indonesia. In the Middle East, green symbolizes luck, wealth, and fertility and is also the traditional color of Islam. In the West, green means a lot of things, including greed, jealousy, freshness, luck, nature, wealth, spring, and inexperience. For Spain, green means independence. For most Asian cultures, green represents youth, fertility, and new life. For China, green means infidelity, and for Japan, green is a symbol of eternal life.
+
+# Color blindness
+
+In total, 95.5% of the world’s population can see colors normally. Normal vision is trichromatic. This means that most of the population can match any color or tone with a mixture of the three primary colors (red, green, and blue).
