@@ -1182,6 +1182,7 @@
 +   [黑客：如何在 C++ 编程语言中制作你自己的键盘记录器](docs/hacking-how-to-make-your-own-keylogger-in-c-programming-lang/README.md)
 +   [Python 黑客：终极初学者指南](docs/hacking-with-python-the-ultimate-beginners-guide/README.md)
 +   [Hahn and Attaway 捆装：Matlab：编程与问题解决入门指南 平装本](docs/hahn-and-attaway-bundle-matlab-a-practical-introduction-to-p/README.md)
++   [机场实用温室气体排放减少策略考虑手册](docs/handbook-for-considering-practical-greenhouse-gas-emission-r/README.md)
 +   [化学信息学算法手册 (Chapman & Hall／CRC 计算生物学系列)](docs/handbook-of-chemoinformatics-algorithms-chapman-hallcrc-comp/README.md)
 +   [Python 计算机编程手册](docs/handbook-of-computer-programming-with-python/README.md)
 +   [C++ 游戏物理编程实用指南：数值方法、碰撞检测与沉浸式模拟实践指南 (TechMastery 系列第 5 本)](docs/hands-on-c-programming-for-game-physics-practical-guide-to-n/README.md)
