@@ -1,0 +1,312 @@
+
+- style guide. See coding guidelines
+- syntax, 12
+- C strings
+- \0, null terminator, 321
+- atoi function, 322
+- converting characters to integers, 322
+- converting to from C++, 322
+- definition, 320–321
+- functions for, 323–324
+- length, determining, 321
+- manipulating directly, 323–324
+- strlen function, 321
+- terminating, 321
+- caesar_cpp (ch08), 366–367
+- calling
+- constructors, 405
+- functions, 194, 226–230
+- member functions from member functions, 399–402
+- member functions from pointers, 422–423
+- can volume program, 30–51
+- carriage return escape sequence (\r), 493t
+- case
+- converting, 322–323, 496
+- determining, 496
+- case, reserved word, 93, 489t
+- case sensitivity
+- C++ programs, 8
+- coding guidelines, 486
+- definition, 16
+- file systems, 9
+- if statement comparisons, 86
+- integrated development environment, 8
+- misspelling words, 16
+- variables, 33
+- cash register simulation, 400–402, 418–421
+- cashregister.cpp (ch09), 419
+- cashregister.h (ch09), 418
+- casts, 46
+- “The Cathedral and the Bazaar,” 426
+- <cctype> code library, summary, 495–496
+- chars, 412
+- char, reserved word, 489t
+- char* pointer, 322
+- char type, 320
+- character arrays, strings, 321–322
+- character codes
+- ASCII codes, 494t
+- escape sequences, 493t
+- characters. See also strings
+- converting to integers, 322
+- definition, 56
+- extracting from strings, 58–60, 496
+- reading from text files, 358–359
+- check-printing program, 211–215
+- chips, definition, 3
+- cin (>>)
+- assigning values to variables, 48
+- reading input from a screen, 48
+- class, reserved word, 392–394, 489t
+- classes. See also public interface
+- aggregation relationships, 414–415
+- coding guidelines, 485
+- discovery, 390
+- discovering, 414–417
+- “has-a” relationships, 414–415, 442
+- “is-a” relationships, 492
+- naming conventions, 392
+- classes, defining
+- constructors, implementing, 411–412
+- data members, determining, 411
+- member functions, implementing, 411–412
+- object responsibilities, listing, 409
+- order of definitions, 482
+- process overview, 409–412
+- public interface, documenting, 410–411
+- public interface, specifying, 409–410
+- syntax, 393
+- testing your results, 412
+- clear function, 153
+- cloning PCs, 230
+- close function, 498
+- <cmath> code library, summary, 495
+- <cmath> header, 45
+- code libraries, <cctype>
+- isalnum function, 496
+- isalpha function, 495
+- isdigit function, 496
+- islower function, 496
+- isspace function, 496
+- isupper function, 496
+- tolower function, 496
+- toupper function, 496
+- code libraries, <cmath>
+- cos function, 495
+- fabs function, 495
+- log10 function, 495
+- pow function, 495
+- sin function, 495
+- sqrt function, 495
+- tan function, 495
+- code libraries, <cstdlib>
+- abs function, 495
+- exit function, 495
+- rand function, 495
+- srand function, 495
+- code libraries, <ctime>
+- time function, 496
+- code libraries, <fstream>
+- close function, 498
+- fstream class, 498
+- fstreambase class, 498
+- ifstream class, 497
+- ofstream class, 497
+- open function, 497-498
+- code libraries, <iomanip>
+- boolalpha manipulator, 496
+- fixed manipulator, 496
+- left manipulator, 497
+- right manipulator, 497
+- scientific manipulator, 497
+- setfill manipulator, 497
+- setprecision manipulator, 497
+- setw manipulator, 497
+- code libraries, <iostream>
+- fail function, 497
+- get function, 497
+- istream class, 497
+- ostream class, 497
+- seekg function, 497
+- seekp function, 497
+- setw manipulator, 497
+- tellg function, 497
+- tellp function, 497
+- unget function, 497
+- code libraries, <string>
+- c_str function, 496
+- getline function, 496
+- length function, 496
+- string class, 496
+- substr function, 496
+- code libraries, <sstream>
+- istringstream class, 498
+- istringstream function, 498
+- ostringstream class, 498
+- str function, 498
+- code libraries, <vector>
+- at function, 498
+- operator function, 498
+- pop_back function, 498
+- push_back function, 498
+- size function, 498
+- vector function, 498
+- vector<t> class, 498
+- coding guidelines
+- classes, 485
+- constants, 484-485
+- copyright notices, 482
+- local variables, 484
+- magic numbers, 484
+- pointer variables, 484
+- prefer clarity to cleverness, 318
+- coding guidelines, control flow
+- break statements, 486
+- continue statements, 486
+- goto statements, 486
+- if/else statements, 486
+- nonlinear, 486
+- for statements, 485
+- switch statements, 486
+- while loops, 485
+- coding guidelines, functions
+- comment blocks, 483
+- introductory explanation, 483
+- maximum size, 483
+- parameter comments, 483
+- parameter variable names, 483
+- return values, 483
+- coding guidelines, lexical issues
+- { } (Braces), 487
+- blank lines, 486
+- blank spaces, 486
+- breaking statements, 486
+- case sensitivity, 486
+- indentation, 486
+- line width, 486
+- multiline comments, 487
+- naming conventions, 486
+- tab stops, 486
+- unusable layout, 487
+- white space, 486
+- coding guidelines, source files
+- comment blocks, 482
+- copyright notices, 482
+- embedding absolute path names, 482
+- order of class definitions, 482
+- organizing source file content, 482
+- coffee-making simulation, 210-211
+- colon (:) inheritance indicator, 447
+- column width (data field), formatting, 49-51f
+- columns, two-dimensional arrays
+- count, specifying, 284
+- summing, 280
+- command line arguments, 365-367
+- comments
+- /* ... */ (multiline), 36
+- /** ... */ (multiline), 199
+- // (single-line), 36
+- definition, 35
+- functions, 199
+- comments, coding guidelines
+- in functions, 483
+- multiline, 487
+- in source files, 482
+- companion variables, arrays, 253–254
+- comparisons
+- adjacent values, with loops, 160–161
+- arithmetic. See arithmetic operators
+- logical. See Boolean operations
+- true/false. See Boolean operations
+- comparisons, if statements
+- case sensitivity, 86
+- floating-point numbers, 86
+- lexicographic order of strings, 86–87
+- numbers, 82–85
+- numbers vs. letters, 87
+- punctuation marks, 87
+- relational operators, 82–83†
+- roundoff errors, 86
+- spaces, 82–85, 86–87
+- strings, 82–85
+- syntax, 83
+- complex integrated development environment, 8
+- compiling source code
+- connecting source files, 417–421
+- header files, 417–421
+- separate compilation, 417–421
+- with zero warning messages, 85
+- computer controlled devices. See embedded systems
+- computer programs. See also C++
+- definition, 2
+- hardware independence, 6
+- high level languages, 6
+- machine instructions, 6
+- computers (electronic). See also personal computers
+- Analytical Engine, 290
+- artificial intelligence, 112–113
+- CYC project, 112–113
+- Difference Engine, 290
+- ENIAC, 5
+- expert-systems, 112
+- Fifth-Generation Project, 112
+- first programmer, 290
+- history of, 5, 290, 469–470
+- language translation, 112
+- limits of computation, 469–470
+- Turing machines, 469–470
+- unsolvable problems, 469–470
+- computers (human), 5
+- concatenating strings, 57
+- connecting personal computers. See networks
+- console windows, integrated development environment, 7
+- const, reserved word
+- constant array parameters, 269
+- constant references, 225
+- declaring accessor functions, 402–403
+- defining constants, 35
+- description, 489†
+- member functions, 402–403
+- constant array parameters, 269
+- constant references, 225
+- constants. See also variables
+- coding guidelines, 484–485
+- definition, 35
+- sharing, 421
+- constructors
+- base classes, 451
+- calling, 425
+- copy, 425
+- data pointers, initializing, 404–405
+- default arguments, 404
+- definition, 403
+- for existing objects, 405
+- explicit declaration, 405–406
+- implementing, 411–412
+- initializer lists, 405–406
+- member functions, 403–406
+- multiple per class, 404
+- naming, 403
+- numbering pointers, initializing, 404–405
+- overloads, 404, 406
+- return values, 403
+- safe copies, 425
+- void reserved word, 403
+- continue statements, coding guidelines, 486
+- control flow, coding guidelines
+- break statements, 486
+- continue statements, 486
+- goto statements, 486
+- if/else statements, 486
+- nonlinear, 486
+- for statements, 485
+- switch statements, 486
+- while loops, 485
+- control flow, implementing. See also Boolean operations; loops
+- break statement, 93, 153
+- for, reserved word, 489†
+- for statement, syntax, 144. See also for loops
+- switch, reserved word, 490†
+- switch statements, 93. See also if statements
+- while, reserved word, 490†
+- while statements, syntax, 133. See also while loops

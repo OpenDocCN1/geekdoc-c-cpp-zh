@@ -1,0 +1,279 @@
+
+- 故障排除。参见调试；错误消息；错误；异常
+- true，保留字，103–106，490t
+- 截断，int数字类型，39
+- 真值表，布尔运算，104
+- 图灵，Alan，469–470
+- 图灵机，469–470
+- 类型标签与虚函数，462
+
+### U
+- 不平衡的括号，42
+- "未定义符号"消息，16
+- 未定义变量，37
+- 下划线（_），在变量名中，33
+- unget函数，358–359，497
+- 未初始化指针，311–312
+- 未初始化变量，37
+- unsigned，保留字，490t
+- 无符号数字类型，38–39t
+- 无符号短整型数字类型，38t
+- 不可解的计算机问题，469–470
+- 不稳定布局，编码准则，487
+- 用户界面，历史，231
+- using，保留字，12，490t
+- using namespace指令，421
+
+### V
+- \v（垂直制表符转义序列），493t
+- 值参数，222，225
+- 变量作用域，函数
+  - 定义，218
+  - 全局，219–220
+  - 局部，219–220
+  - 重用名称，218–219
+  - 遮蔽，219
+- 变量
+  - _（下划线），在名称中，33
+  - 布尔运算，103–104
+  - 大小写敏感，33
+  - 递减，40
+  - 定义，30–32
+  - 定义多个，313
+  - 定义，30
+  - 递增，40
+  - 初始化，31
+  - 与指向变量的指针相比，313。另见指针
+  - 保留字，33
+  - 不变。另见常量
+  - 未定义，37
+  - 未初始化，37
+- 变量，为变量赋值
+  - =（等号），赋值运算符，34–35
+  - 赋值语句，34–35
+  - 初始，31，34
+  - 输入语句，48
+  - 替换现有值，34–35
+- 变量，命名约定
+  - 描述性名称，38
+  - 重用名称，218–219
+  - 语法，33
+- 变量，作用域
+  - 定义，218
+  - 全局，219–220
+  - 在函数内部。另见局部变量
+  - 局部，219–220
+  - 在函数外部。另见全局变量
+  - 重用名称，218–219
+  - 遮蔽，219
+- 变量，语法
+  - 赋值，34，48
+  - 定义变量，31
+  - 输入值，48
+- <vector>代码库，摘要，498
+- vector函数，498
+- 向量。另见数组
+  - 与数组相比，289
+  - 常见算法，288–289
+  - 复制，288
+  - 定义，285–286
+  - 定义，284
+  - 填充，286
+  - 查找元素，288
+  - 作为函数参数，287–288
+  - 插入元素，288
+  - 对象向量，416–417
+  - 平行，416–417
+  - 指针作为，329–332
+  - pop_back函数，286，288
+  - push_back函数，286，288–289
+  - 删除元素，286–287，288
+  - 调整大小，286
+  - 由函数返回，287–288
+  - 语法，285
+- vector<T>类，498
+- 垂直制表符转义序列（\v），493t
+- virtual，保留字，458，490t
+- 虚函数
+  - 基类，指向，457
+  - 定义，455
+  - 派生类，指向，457
+  - 概述，458–459
+  - 滑动问题，456–457，462–463
+  - 与类型标签相比，462
+  - virtual保留字，458
+  - 虚自调用，463
+- 病毒，255
+- VisiCalc电子表格，230–231
+- void，保留字，403，490
+- void类型，函数返回值，206–207
+- 体积计算
+  - 瓶子，30–51
+  - 罐子，30–51
+  - 立方体，196–198，204
+  - 金字塔，204–205
+  - 软饮料容器，30–51
+- volume1.cpp (ch02)，36
+- volume2.cpp (ch02)，50
+- volumes.h (ch09)，421
+- 电子投票机，412–413
+
+### W
+- while，保留字，490
+- while循环
+  - 编码准则，485
+  - 调试，139–142
+  - 描述，132–136
+  - 流程图，133，149
+  - 手动跟踪，139–142
+  - while语句，语法，133
+- 空白字符
+  - 编码准则，486
+  - 删除，358
+- 整数
+  - 带小数。另见浮点数
+  - 不带小数。另见整数
+- 宽度
+  - 代码行，准则，486
+  - 列（数据字段），格式化，49–51
+  - 文件流输出，设置，361
+- 威尔克斯，Maurice，138
+- 世界人口密度程序，369–371
+- 蠕虫，255
+- 写入文件
+  - 二进制，372–373
+  - BMP图像，373–376
+  - 随机访问，372
+  - 文本，352–357。另见文件流，输出
+  - 写入字符串。另见字符串流
+
+### X
+- \xhh（以十六进制指定的代码），493
+
+### Z
+- 齐默尔曼，Phil，368
+
+## CREDITS
+
+### Text Credits
+- **练习** P2.25, P5.32, P5.34：改编自*MATLAB：具有应用的介绍*，第三版，Amos Gilat（John Wiley & Sons, Inc., 2008）经John Wiley & Sons, Inc.许可转载。
+- P4.28, P4.30：改编自*工程编程导论：使用算法解决问题*，James P. Holloway（John Wiley & Sons, Inc., 2004）经John Wiley & Sons, Inc.许可转载。
+- P6.33：感谢Jonathan Tolstedt，北达科他州立大学。
+
+### Illustration Credits
+- **前言** 第v页：iStockphoto。
+- **第1章** 第1，2页：Sebastian Duda/iStockphoto。
+- 第3，21页：Natalia Siverina/iStockphoto。
+- 第4页：PhotoDisc, Inc./Getty Images。
+- 第5页：UPPA/Photoshot Holdings Ltd。
+- 第6页：感谢Bjarne Stroustrup。
+- 第7页：Stockphoto。
+- 第11页（顶部），22页：Tatiana Popova/iStockphoto。
+- 第11页（底部）：Josh Hodge/iStockphoto。
+- 第15，22页：Martin Carlsson/iStockphoto。
+- 第17页：iStockphoto。
+- 第19，22页：Claudia DeWald/iStockphoto。
+- 第20页：David H. Lewis/iStockphoto。
+- 第21页：Robert Ban/iStockphoto。
+- 第24页：Mark Massel/PhotoDisc, Inc。
+- 第27页：感谢NASA/JPL-Caltech。
+- **第2章** 第29，30页（顶部）：Chad Anderson/iStockphoto。
+- 第30页（中部）：iStockphoto；travis manley/iStockphoto。
+- 第30页（底部）：62；Javier Larrea/Age Fotostock。
+- 第31，62页：Ingeniu/iStockphoto。
+- 第35页：james stedl/iStockphoto。
+- 第39页：Finn Brand/iStockphoto。
+- 第40页：Yunus Arakan/iStockphoto。
+- 第41，62页：Michael Flippo/iStockphoto。
+- 第43页：Joe McDaniel/iStockphoto。
+- 第47页：感谢Larry Hoyle，堪萨斯大学政策与社会研究所。
+- 第49，62页：Rich Koele/iStockphoto。
+- 第53页：感谢NASA/JPL–Caltech。
+- 第54页：Photos.com/Jupiter Images。
+- 第56，62页：jason walton/iStockphoto。
+- 第59，63页：Rich Legg/iStockphoto。
+- 第61页（左侧）：Paul Vachier/iStockphoto。
+- 第61页（右上角）：Joel Carillet/iStockphoto。
+- 第61页（右下角）：iStockphoto。
+- 第65页：Thomas Stange/iStockphoto。
+- 第67页：iStockphoto。
+- 第68页：Steve Snyder/iStockphoto。
+- 第70页：José Luis Gutiérrez/iStockphoto。
+- 第71页：TebNad/iStockphoto。
+
+## Chapter 3
+- 第75，76页：iStockphoto。
+- 第76页：Oleksandr Gumerov/iStockphoto。
+- 第77，113页：Creatas/Media Bakery。
+- 第79页：Timothy Large/iStockphoto。
+- 第81页：Vincent LaRussa摄影/John Wiley & Sons, Inc。
+- 第82，113页：iStockphoto。
+- 第86页（顶部）：iStockphoto。
+- 第86页（底部），113页：Corbis Digital Stock。
+- 第87页：iStockphoto。
+- 第89页：Bob Daemmrich/Getty Images。
+- 第90，113页：Kevin Russ/iStockphoto。
+- 第93页：iStockphoto。
+- 第94，114页：iStockphoto。
+- 第97页：Derek Thomas/iStockphoto。
+- 第100页：Ekspansio/iStockphoto。
+- 第103页：Bananastock/Media Bakery。
+- 第104页（顶部），114页：Jon Patton/iStockphoto。
+- 第104页（底部）：Catharina van den Dikkenberg/iStockphoto。
+- 第108页：YouraPechkin/iStockphoto。
+- 第109，114页：Tetra Images/Media Bakery。
+- 第111页：Jean-Marie PLUCHON/iStockphoto。
+- 第113页：Vaughn Youtz/Zuma Press。
+- 第120页：iStockphoto。
+- 第121页：iStockphoto。
+- 第122页：Charles Schultz/iStockphoto。
+- 第123页（顶部）：Darko Novakovic/iStockphoto。
+- 第123页（底部）：Nancy Louie/iStockphoto。
+- 第124页：Susan Stevenson/iStockphoto。
+- 第125页：rotofrank/iStockphoto。
+- 第126页：感谢NASA/JPL–Caltech。
+
+## Chapter 4
+- 第131，132页（顶部）：iStockphoto。
+- 第132页（中部）：Jarek Szymański/iStockphoto。
+- 第132页（底部）：173：Maco Maccarini/iStockphoto。
+- 第137页（顶部）：ohiophoto/iStockphoto。
+- 第137页（底部）：Karen Town/iStockphoto。
+- 第138页：海军地面武器中心，Dahlgren, VA。
+- 第139-141页（回形针）：Yvan Dube/iStockphoto。
+- 第143，173页：Enrico Fianchini/iStockphoto。
+- 第148页：iStockphoto。
+- 第150，173页：Rhobrazzi/iStockphoto。
+- 第155页：感谢Martin Hardee。
+- 第158页：Dietmar Klemen/iStockphoto。
+- 第159页：iStockphoto。
+- 第160页：matt matthews/iStockphoto。
+- 第161页：Tommy Ingeberg/iStockphoto。
+- 第162页：Steve Geer/iStockphoto。
+- 第164页：iStockphoto。
+- 第166，174页：david kahn/iStockphoto。
+- 第169，174页：Kiyoshi Takahase/iStockphoto。
+- 第170页：Tim Starkey/iStockphoto。
+- 第172页：Don Bayley/iStockphoto。
+- 第173页（从上数第二个）：Derek Thomas/iStockphoto。
+- 第179页：david franklin/iStockphoto。
+- 第180页：Anthony Rosenberg/iStockphoto。
+- 第181页：Eric Isselée/iStockphoto。
+- 第184页：Charles Gibson/iStockphoto。
+- 第185页（顶部）：Michael O Flahra/iStockphoto。
+- 第185页（底部），186页（顶部）：工程编程导论：使用算法解决问题，James P. Holloway（John Wiley & Sons, Inc., 2004）经John Wiley & Sons, Inc.许可转载。
+- 第186页（中部）：Mark Kostich/iStockphoto。
+- 第186页（底部）：Ziga Cetric/iStockphoto。
+
+## Chapter 5
+- 第193，194页：Joselito Briones/iStockphoto。
+- 第195，232页：Yewen Lu/iStockphoto。
+- 第196页：dieter Spears/iStockphoto。
+- 第197，232页：Nina Shannon/iStockphoto。
+- 第199页（拼贴画），232页：christine balderas/iStockphoto（樱桃派）；dieter Spears/iStockphoto（苹果派）；Klaudia Steiner/iStockphoto（樱桃）；iStockphoto（苹果）。
+- 第202，232页：Natalia Bratslavsky/iStockphoto。
+- 第204页：Holger Mette/iStockphoto。
+- 第206，232页：Pelfreth/Dreamstime.com。
+- 第209页：Lawrence Sawyer/iStockphoto。
+- 第210，232页：Rob Belknap/iStockphoto。
+- 第211页：iStockphoto。

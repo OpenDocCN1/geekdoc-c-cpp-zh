@@ -1205,6 +1205,7 @@
 +   [C# 和 .NET 高性能编程速成指南 2024](docs/high-performance-programming-c-and-net-crash-course2024/README.md)
 +   [高阶微分方程与弹性（科学与技术的数学和物理）](docs/higher-order-differential-equations-and-elasticity-mathemati/README.md)
 +   [随机波线性系统的命中概率](docs/hitting-probabilities-for-nonlinear-systems-of-stochastic-wa/README.md)
++   [每个人的 C++](docs/horstmann-c-c-for-everyone/README.md)
 +   [如何几乎不花钱构建自己的网站：商业与个人用途完全指南（如何开设并运营一家财务成功的……）](docs/how-to-build-your-own-web-site-with-little-or-no-money-the-c/README.md)
 +   [C++ 语言编程与面向对象编程指南](docs/how-to-code-in-the-c-language-and-learn-object-oriented-prog/README.md)
 +   [C++ 语言 Windows 编程与应用程序接口学习指南](docs/how-to-code-in-windows-and-learn-application-program-interfa/README.md)
