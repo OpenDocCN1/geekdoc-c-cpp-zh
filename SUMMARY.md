@@ -1189,6 +1189,7 @@
 +   [Wolfram Mathematica 实用指南：Wolfram 语言编程](docs/hands-on-start-to-wolfram-mathematica-and-programming-with-t/README.md)
 +   [C 程序员的 Haskell 教程](docs/haskell-tutorial-for-c-programmers/README.md)
 +   [Haynes 自组游戏电脑构建指南：终极电脑组装逐步手册](docs/haynes-build-your-own-gaming-pc-the-step-by-step-manual-to-b/README.md)
++   [Haynes 编程拥有者工作坊手册：Python 编程入门所需的一切](docs/haynes-coding-owners-workhop-manual-everything-you-need-to-g/README.md)
 +   [对冲基金建模与分析：基于 C++ 的面向对象方法 (Wiley Finance融系列)](docs/hedge-fund-modelling-and-analysis-an-object-oriented-approac/README.md)
 +   [HeinOnline 的巧克力城：国家首都的种族与民主历史](docs/heinonlines-chocolate-city-a-history-of-race-and-democracy-i/README.md)
 +   [帮助孩子学习计算机编程：从二进制代码到游戏构建，独特的分步视觉化指南](docs/help-your-kids-with-computer-coding-a-unique-step-by-step-vi/README.md)
