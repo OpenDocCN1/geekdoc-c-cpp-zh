@@ -1,0 +1,9 @@
+# 9.1 ARCHITECTURAL REQUIREMENTS
+
+In several respects, the design of an autonomous system capable of lethal force can be considered as not simply an ethical issue but also a safety issue, where safety extends to friendly-force combatants, noncombatants, and nonmilitary objects. The Department of Defense is already developing an unmanned systems safety guide for acquisition purposes [DOD 07a]. Identified safety concerns not only include the inadvertent or erroneous firing of weapons, but the ethical question of erroneous target identification that can result in a mishap of engagement of, or firing upon, unintended targets. Design perempt DSP-1 states that the Unmanned System shall be designed to minimize the mishap risk during all life cycle phases [DOD 07a]. This implies that consideration of the LOW and ROE must be undertaken from the onset of the design of an autonomous weapon system, as that is what determines, to a high degree, what constitutes an unintended target.
+
+Erroneous target identification occurs from poor discrimination, which is a consequence of inadequate situational awareness. Figure 9.2 illustrates the trend for autonomous situational awareness as the levels of autonomy increase. Situational awareness is defined as “the perception of elements in the environment within a volume of time and space, the comprehension of their meaning, and the projection of their status in the future” [DOD 07a]. Note that the onset of autonomy is not discontinuous but rather follows
+
+![](bbox=[0.18, 0.615, 0.85, 0.795])
+
+FIGURE 9.2 Illustration of the increasing requirement for machine situational awareness as autonomy increases (source [DOD 07a]).
