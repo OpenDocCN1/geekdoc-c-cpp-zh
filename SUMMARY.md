@@ -1164,6 +1164,7 @@
 +   [LLVM 核心库入门指南](docs/getting-started-with-llvm-core-libraries/README.md)
 +   [SAP HANA Cloud Platform 入门指南](docs/getting-started-with-sap-hana-cloud-platform/README.md)
 +   [天赋异异的游戏设计师（这是一个数字世界！）](docs/gifted-game-designers-its-a-digital-world/README.md)
++   [GMDH 方法论与 C 语言实现](docs/gmdh---methodology-and-implementation-in-c/README.md)
 +   [Go 101：专注于 Go 语法、语义及各种细节的指南](docs/go-101-a-book-focusing-on-go-syntaxsemantics-and-all-kinds-o/README.md)
 +   [GO 编程入门指南：学习 Google Go 语言编程](docs/go-programming-in-easy-steps-learn-coding-with-googles-go-la/README.md)
 +   [Go 语言入门指南](docs/go-programming-language-for-dummies/README.md)

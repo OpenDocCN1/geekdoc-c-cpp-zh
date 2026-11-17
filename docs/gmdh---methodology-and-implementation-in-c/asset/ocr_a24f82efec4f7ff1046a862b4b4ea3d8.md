@@ -1,0 +1,13 @@
++   • **Universality** assumes it is possible to use the software framework as both a stand-alone inductive modeling system (dialog, interactive etc.) and as an element of some other system (software or engineering system); this should be achieved by introducing unified interfaces to access internal capabilities of the software framework. In particular, this allows it to support mathematical development and visualization of initial data and experimental results using external mathematical software.
+
++   • **Performance** is defined by the time required to obtain the results of inductive modeling. This requirement is especially critical for software implementing GMDH algorithms that carry out an exhaustive search of all possible models (within a given model basis and with given limitations on a model complexity). Achieving high performance is possible using source code optimization (improving algorithms, specific optimization for processor architectures/families etc.) and paralleling (for multi-core/multiprocessor systems, clusters, distributed computation systems etc.). Both ways are especially efficient if they are supported at the architecture level.
+
+The object-oriented approach to analysis (OOA), design (OOD) and programming (OOP) described in the classical work of G. Booch [15] has been chosen to implement the software framework. First, application of object-oriented analysis is especially efficient thanks to GMDH operating with a set of notions with clear relations. Second, object-oriented software systems are more convenient to use because of their flexibility, extensibility and portability. Third, the object-oriented development process is recommended for building big, complex systems [15].
+
+# ## 6.2.2 Object-oriented architecture of the software framework
+
+Application domain of the software framework is a group method of data handling. A dictionary of this application domain is established and it includes notions such as model, basis, criterion, algorithm, training and testing datasets. Semantic relations between these entities are shown in Figure 6.2.
+
+The key notion in the system is “model”, which is an entity reproducing some interrelation or dependence in data. A model belongs to some basis, and a basis defines the structure of the model. Structure and parameters of the model specify model’s identity among other models.
+
+GMDH algorithm is an entity that designates some sequence of actions to reveal a model of optimal complexity. To achieve this it organizes
