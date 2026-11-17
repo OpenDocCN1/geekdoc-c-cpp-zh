@@ -1,0 +1,13 @@
+![](bbox=[0.126, 0.062, 0.873, 0.318])
+
+**FIGURE 20.12:** Computer auto-alignment of brain in CT. (a) original volume before alignment; (b) after alignment.
+
+ysis, and potentially lead to productivity improvements in reading. Additionally, presenting images in a canonical orientation may also aid in achieving improved consistency of reads, and improved comparison across time-points of acquisition.
+
+The concept can be extended to other anatomies and for other measurements, and Figure 20.12 shows an example of automatically aligned CT head scan using the prototype algorithm. Even with a large, asymmetric pathology on top of the patient’s head, the algorithm aligned the scan properly based on the anatomic mid-sagittal plane of the patient’s brain.
+
+# ## 20.3.4 Brain PET Attenuation Correction without CT
+
+Dementia/epilepsy-related neuro-degenerative disorders are on the rise mainly due to increasing life expectancy. Currently, there are 35 million people worldwide that are affected by dementia, with 5 million new cases added every year. In the absence of new treatment breakthroughs, 80 million cases are predicted to 2040 [14]. Alzheimer’s disease (AD), the most common form of dementia, is estimated to cause approximately 70% of all dementias [33]. Various causes of dementia pose a great diagnostic challenge for clinicians, especially for younger patients, and those with subtle signs of the disease. In recent years, 18F-FDG PET imaging has become an effective tool in the clinician’s arsenal for dementia patients and increasing their diagnostic confidence. Using the 18F-FDG biomarker, PET images can pinpoint key areas of metabolic decline in the brain indicating dementia. Therefore, as treatments for dementia become available for clinical use, PET will play an important role in assessment and monitoring of future therapies [33]. The PET imaging workflow involves attenuation correction (AC) with CT to correct nonuniform absorption patterns within the body, which adds to the radiation dose exposure, especially for follow-up and monitoring applications. If one could do this step of attenuation correction without having to do a CT, this would be a huge benefit in preventing additional radiation exposure. This is the primary goal with focus towards Brain PET Imaging as outlined in Figure 20.13(a). Additionally, this could be useful for new bio-marker development and testing.
+
+The essential goal of virtual attenuation correction is to recover the structural information. This task is very difficult in this study since PET only provides functional information and the correlation between the “structural” and “functional” information is usually weak. Therefore, we can “borrow”

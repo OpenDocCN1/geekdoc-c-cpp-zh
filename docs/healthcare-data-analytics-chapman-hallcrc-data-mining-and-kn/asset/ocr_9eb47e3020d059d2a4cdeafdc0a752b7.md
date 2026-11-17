@@ -1,0 +1,9 @@
+![](bbox=[0.11, 0.06, 0.88, 0.44])
+
+# ## 3.2 Biomedical Imaging Modalities
+
+In this section, we provide a brief introduction to several biomedical imaging modalities with emphasis on unique considerations regarding image formation and interpretation. Understanding the appearance of images resulting from the different modalities aids in designing effective image analysis algorithms targeted to their various features. Representative images from the modalities discussed in this section are shown in Figure 3.1.
+
+# ### 3.2.1 Computed Tomography
+
+Computed Tomography (CT) creates 2D axial cross-section images of the body by collecting several 1D projections of conventional X-ray data using an X-ray source on one side and a detector on the other side. The 1D projection data are then reconstructed into a 2D image. Modern CT systems are capable of acquiring a large volume of data extremely fast by increasing the axial coverage. A CT image displays a quantitative CT number usually reported in Hounsfield units, which is a measure of the attenuation property of the underlying material at that image location. This makes CT inherently amenable to quantification. CT has become the mainstay of diagnostic imaging due to the very large number of conditions that are visible on CT images. A recent development has been the advent of so-called Dual Energy CT systems, where CT images are acquired at two different energy levels. This makes it possible to do a very rich characterization of material composition using differential attenuation of materials at two different energy levels. The simplest form of CT image reconstruction algorithms uses variations of the filtered back-projection method, but modern iterative model-based methods are able to achieve excellent reconstruction while limiting doses to a patient. Common artifacts associated with CT images including aliasing, streaking, and beam hardening.

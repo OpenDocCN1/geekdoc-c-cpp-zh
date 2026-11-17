@@ -1,0 +1,15 @@
+![](bbox=[0.103, 0.062, 0.906, 0.308])
+
+FIGURE 12.6: Two of the most widely used techniques to explore hierarchical data are hierarchical tree and treemaps.
+
+# 12.2.4 Visualization of Imaging Data
+
+Most hospital organizations have different systems that they use to display and analyze medical images, and these are seamlessly integrated with EHRs. The picture archiving and communication system (PACS) is the primary system used to store, manipulate, and visualize clinical scans. A comprehensive review of visualization techniques used to illustrate medical images is out of the scope of this chapter. Readers are referenced to existing publications that focus on this specific topic [72, 12, 43]. As a brief overview, some of the most widely used visual analytical techniques to illustrate medical images are Maximum Intensity Projection, X-Ray Rendering, Direct Volume Rendering, and Iso-surfaces.
+
+Most of the imaging data collected in hospital organizations is comprised of either 2D images or 3D volumes such as MR, CT, or PET scans. The easiest way to display 3D images is by visualizing three images corresponding to each of the planes: axial, sagittal, and coronal. Figure 12.7(a) shows a CT image being displayed using these three image planes.
+
+Direct volume rendering, a technique used to construct a 2D projection of a 3D image, has proven to be effective at rendering different materials. In volume rendering, a combination of color and opacity are assigned to each 3D point (voxel), to allow simultaneous visualization of external and internal structure. To accomplish this, a transfer function is used to map intensity values of the image to colors and opacities, thus making it possible for the user to define the appearances of the volume and create visualizations such as translucent skin, opaque skulls, and red vessels. Figure 12.7(b) shows a volume rendering of a CT scan. In this case, we can simultaneously visualize skins, internal organs, and bone structures.
+
+Iso-surface visualization is a technique that uses contours/boundaries of the volume to generate an approximate polygonal structure and surface. Figure 12.7(c) shows an iso-surface that was generated for the bone structures of a CT dataset.
+
+Other widely used techniques used to visualize 3D medical images are maximum intensity projection (MIP) and X-ray rendering. MIP is a way to interpolate 3D images in which only the largest value is written to the pixel. It is often used to illustrate vascular structures. Another approach is X-ray rendering, which renders an overview image where interpolated samples are simply summed. Some of the limitations of mapping 3D volumetric data into 2D images is that a significant amount of the measurements, 3D structures, and relationships between different structures can be missed.

@@ -1,0 +1,13 @@
+![](bbox=[0.16, 0.06, 0.38, 0.19])
+
+![](bbox=[0.16, 0.25, 0.38, 0.38])
+
+![](bbox=[0.39, 0.08, 0.84, 0.35])
+
+FIGURE 3.3 (See color insert.): Lung-nodule detection. (a) A 2D slice of a high-resolution CT scan with nodule labels overlaid in green on the intensity image. (b) A 3D rendering of the voxel labeling for a small region from the same case showing nodules (green), vessels (red), and junctions (blue). (c) iROC curves comparing performance of the Bayesian voxel labeling framework to a curvature-based non-probabilistic approach given in [31].
+
+in the appearance of the image, and this poses a challenge to methods solely based on geometry, such as the one in [33]. Therefore, a joint modeling of shape and appearance was applied in [32]. In particular, the likelihood term \(p(\kappa|\mathcal{M}_g, \mathbf{x})\) for the probability distribution of curvatures of the colon wall contained terms that were dependent on the amplitude of image noise, the image point-spread function, and the magnitude of the air-tissue or fluid-tissue gradient along the colon wall. The other elements of (3.3) were obtained using the same methods as in [33], i.e., through the judicious use of expert knowledge available in the medical literature. Results for the algorithm are shown in Figure 3.4.
+
+# 3.3.3 Data-Driven Detection Methods
+
+Model-based methods, although powerful, are difficult to apply when expert knowledge is not available or is not in a format that can be easily encoded in algorithmic form. To address this problem, data-driven methods apply machine learning techniques to automatically extract from labeled data the features and models relevant to the detection problem at hand. An additional difficulty of model-based methods is the need for explicit models for the structure or anatomical region of interest. Data-driven methods, on the other hand, can be used to construct models of normal regions, which are hopefully more common, and the detection problem is then translated into anomaly detection, where the objective is simply to locate structures or regions that do not conform to the norm, without explicit modeling of non-conforming structures. Unsupervised learning methods, such as PCA, can be used to discover and retain the more relevant modes of variation of the input, capturing the regularity of the input training data. When non-conforming data is presented to the algorithm, deviations from such regularity will become apparent, and abnormalities can therefore be detected.

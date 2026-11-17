@@ -1,0 +1,19 @@
+While spontaneous reporting systems are the main source of post-market drug-adverse effect identification, they have several limitations [59]. Only a fraction of adverse drug events are identified and reported in these systems because reporting to them is on a voluntary basis, except for pharmaceutical companies, which are required to report suspected adverse drug reactions. They may also contain biased reporting rates and missing patient data [60, 61].
+
+There are many reasons causing such limitations in spontaneous reporting systems. Physicians may worry about possible legal issues after disclosure of medical errors, or may not clearly understand the definition of an adverse event. They may consider that the circumstances of a case or its outcome do not warrant reporting, or do not believe that reporting will lead to improvement. They may also not see what added value the growing body of quality and safety guidelines provide in terms of patient outcomes [21]. Amalberti et al. [21] and Strom [20] suggest several improvements to the spontaneous reporting systems to address some of these challenges and also introduce further categories to better organize the reports for analysis.
+
+The main methods that focus on spontaneous reporting systems data are designed to generate measures of statistical association for large sets of drug-outcome pairs. These signals can be used to prioritize and identify risks for further evaluations. Newer approaches have been designed to facilitate identification of higher-order or multivariate associations that represent more complex safety phenomena such as drug-drug interactions [11]. The main methods for signal identification using the spontaneous reporting systems data are summarized in the following sections.
+
+# 18.3.1 Disproportionality Analysis
+
+Disproportionality analysis plays an important role in most methods applied to spontaneous reporting systems data. Frequency analysis of 2 × 2 contingency tables (shown in Figure 18.4) is used to estimate measures of statistical association between specific drug-event combinations mentioned in spontaneous reports. Disproportionality analysis methods differ in statistical adjustments for low numbers, and their assumptions. Two main categories of them are frequentist and Bayesian methods [4, 11].
+
+TABLE 18.4: Contingency Table Used in Disproportionality Analysis of Spontaneous Reporting Systems Data
+
+| | With target adverse event | Without target adverse event | Total |
+|---|---|---|---|
+| With target drug | a | b | n = a + b |
+| Without target drug | c | d | c + d |
+| Total | m = a + c | b + d | t = a + b + c + d |
+
+The relative reporting ratio is the most widely discussed measure for disproportionality analysis and is defined as the ratio of the observed incidence rate of a drug-event combination to its baseline expected rate under the assumption that the drug and event occur independently. Both the U.S. Food and Drug Administration and the World Health Organization use a Bayesian version of the relative reporting ratio as a basis for monitoring safety signals in their spontaneous reporting systems [11]. Frequentist approaches use one of the measures listed in Table 18.5 to estimate associations and are typically accompanied by hypothesis tests of independence. The hypothesis tests are used as an extra precautionary measure to take into account the sample size while computing an association. The uncertainty associated with small counts in Bayesian approaches is addressed by shrinking the measure towards no association by a proportional amount [11]. Among the Bayesian approaches the multi-item gamma Poisson shrinker is a predominant algorithm used in the United States by the FDA, the United Kingdom, and several pharmaceutical companies. An empirical Bayes geometric
