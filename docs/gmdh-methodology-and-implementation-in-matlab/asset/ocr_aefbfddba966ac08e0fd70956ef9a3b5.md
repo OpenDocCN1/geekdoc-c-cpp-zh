@@ -1,0 +1,11 @@
+# 1.1. Introduction
+
+Multiphase flow panacea is quite complex since the problem has no analytical solution. Numerous factors are contributing to the nature of this problem such as slippage of the gas past the oil, change of the flow patterns with decreasing pressure to the surface, and mass transfer change between coexisting phases. Two schemes had been proposed in literature to solve this problem, namely empirical correlations and mechanic models.
+
+The first approach had been conceived in 1940s [9]. It was based on experimental observations and limited laboratory data. The main target of this approach had to meet certain individual design considerations. The second (semi-empirical) approach called mechanic modeling had appeared in the early 1980s [6] which had been based on combining the resulting steady state equations and experimental data of multiphase fluids. This approach received wide acceptance from the oil industry since it was adopting the physical phenomenon and conservation of mass and energy principles.
+
+There are many correlations and mechanic models used for estimating pressure drop in pipelines. However, only a few of them are designed to estimate the pressure drop at all angles of inclination. Researchers noticed that most of these correlations were developed under laboratory conditions and are, consequently, inaccurate when scaled-up to oil field conditions [15].
+
+Empirical correlations fail to address the true and complex behavior of multiphase flow since adding more data to the latest empirical models resulted in no improvement in accuracy of pressure drop estimation and design of multiphase systems. Application of empirical correlations to a broad range of data usually results in errors in the range of ± 20% in pressure drop prediction [4].
+
+The mechanic method is a semi-empirical approach that deals with addressing physical phenomena of multiphase flow. The mechanisms of multiphase flow are established using mathematical modeling approach. Each flow pattern and its transition phase are comprehensively studied using fluid dynamics. Such flow patterns are presented in horizontal, deviated, and vertical flow [4]. The technique of mechanic modeling has coupled the laboratory,
