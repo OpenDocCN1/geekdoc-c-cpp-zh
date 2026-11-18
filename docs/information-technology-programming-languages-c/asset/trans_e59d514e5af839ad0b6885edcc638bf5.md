@@ -1,0 +1,410 @@
+
+
+- 析构函数, 1376
+- 锁, 1377
+- 互斥量, 1378
+- operator bool, 1378
+- operator==, 1376
+- 拥有锁, 1378
+- 释放, 1378
+- 交换, 1378
+- 尝试加锁, 1377
+- try_lock_for, 1377
+- try_lock_until, 1377
+- 解锁, 1378
+- unique_ptr, 610, 614, 623
+- 构造函数, 611, 612, 615, 616
+- 析构函数, 613
+- get, 613
+- get_deleter, 614
+- operator bool, 614
+- operator!, 617, 618
+- operator*, 613
+- operator->, 613
+- operator<, 617, 618
+- operator<=, 617, 618
+- operator==, 613, 616
+- operator=, 617, 618
+- operator>, 617, 618
+- operator>=, 617, 618
+- operator[], 616
+- 释放, 614
+- 重置, 614, 616
+- 交换, 614
+- unitbuf, 1174
+- 解锁
+- shared_lock, 1382
+- unique_lock, 1378
+- <unordered_map>, 918
+- unordered_map, 918, 920
+- at, 925
+- 构造函数, 925
+- 插入, 926
+- insert_or_assign, 927
+- operator[], 925
+- 交换, 927
+- try_emplace, 926
+- unordered_multimap, 918, 927, 928
+- 构造函数, 932
+- 插入, 932
+- 交换, 932
+- unordered_multiset, 919, 937
+- 构造函数, 941, 942
+- 交换, 942
+- <unordered_set>, 919
+- unordered_set, 919, 933
+- 构造函数, 937
+- 交换, 937
+- unset
+- ios_base, 1165
+- unshift
+- codecvt, 794
+- unsynchronized_pool_resource, 641
+- 构造函数, 642
+- 析构函数, 642
+- do_allocate, 643
+- do_deallocate, 643
+- do_is_equal, 643
+- 选项, 642
+- 释放, 642
+- 上游资源, 642
+- upper_bound, 1032
+- uppercase, 1174
+- upstream_resource
+- monotonic_buffer_resource, 645
+- synchronized_pool_resource, 642
+- unsynchronized_pool_resource, 642
+- use_count
+- shared_ptr, 625
+- weak_ptr, 630
+- use_facet
+- locale, 786
+- uses_allocator, 600
+- packaged_task, 1407
+- promise, 1395
+- variant, 580
+- uses_allocator<tuple>, 552
+- USHRT_MAX, 489
+- <utility>, 528
+- va_arg, 508
+- va_copy, 508
+- va_end, 469, 508
+- va_list, 469, 508
+- va_start, 508
+- valarray, 1102
+- valarray, 1105, 1118
+- 应用, 1112
+- 构造函数, 1106, 1107
+- cshift, 1112
+- 析构函数, 1107
+- 最大值, 1111
+- 最小值, 1111
+- operator!, 1110
+- operator!=, 1113
+- operator*, 1112
+- operator+=, 1110, 1111
+- operator*=, 1110, 1112
+- operator+=, 1110, 1111
+- operator-=, 1110, 1112
+- operator-=, 1110, 1111
+- operator/, 1112
+- operator/, 1110, 1111
+- operator<<, 1113
+- operator<<=, 1112
+- operator<<=, 1110, 1111
+- operator<=, 1113
+- operator=, 107, 1108
+- operator=, 1113
+- operator>, 1113
+- operator>=, 1113
+- operator>>, 1112
+- operator>>=, 1110, 1111
+- operator[], 1108-1110
+- operator%, 1112
+- operator%=, 1110, 1111
+- operator&, 1112
+- operator&&, 1110, 1111
+- operator~, 1112
+- operator^, 1110, 1111
+- operator|, 1112
+- operator||, 1110, 1111
+- 调整大小, 1112
+- 移位, 1112
+- 大小, 1111
+- 求和, 1111
+- 交换, 1111, 1114
+- valid
+- future, 1399
+- packaged_task, 1406
+- shared_future, 1402
+- value
+- error_code, 523
+- error_condition, 525
+- optional, 562, 563
+- regex_traits, 1307
+- value_or
+- optional, 563
+- value_type
+- path, 1245
+- values_by_exception
+- variant, 575
+- <variant>, 567
+- variant, 569
+- 构造函数, 570-572
+- 析构函数, 573
+- emplace, 574, 575
+- get, 577
+- get_if, 577
+- holds_alternative, 577
+- index, 575
+- operator!=, 578
+- operator<, 578
+- operator<=, 578
+- operator=, 573, 574
+- operator==, 578
+- operator>, 578
+- operator>=, 578
+- 交换, 576
+- 交换, 576
+- valueless_by_exception, 575
+- visit, 579
+- variant_alternative, 576, 577
+- variant_size, 576
+- <vector>, 867
+- vector, 889
+- 构造函数, 891, 892
+- operator<, 891
+- operator==, 891
+- 交换, 894
+- vector<bool>, 894
+- 翻转, 896
+- 交换, 896
+- vfprintf, 1288
+- vfscanf, 1288
+- vfwprintf, 774
+- vfwscanf, 774
+- visit, 579
+- void_pointer
+- allocator_traits, 602
+- vprintf, 1288
+- vscanf, 1288
+- vsnprintf, 1288
+- vsprintf, 1288
+- vsscanf, 1288
+- vswprintf, 774
+- vswscanf, 774
+- vwprintf, 774
+- vwscanf, 774
+- wait
+- condition_variable, 1386, 1387
+- condition_variable_any, 1390
+- future, 1399
+- shared_future, 1402
+- wait_for
+- condition_variable, 1388
+- condition_variable_any, 1391
+- future, 1399
+- shared_future, 1402
+- wait_until
+- condition_variable, 1387, 1388
+- condition_variable_any, 1390, 1391
+- future, 1400
+- shared_future, 1402
+- wbuffer_convert, 1480
+- 构造函数, 1481
+- 析构函数, 1481
+- rd_buf, 1480
+- state, 1480
+- state_type, 1480
+- wcerr, 1158
+- <wchar.h>, 776
+- WCHAR_MAX, 774
+- WCHAR_MIN, 774
+- wcin, 1158
+- wclog, 1158
+- wcout, 1158
+- wcstombs, 776
+- wctomb, 774, 776
+- wcscat, 774
+- wcschr, 774
+- wcscmp, 774
+- wcscoll, 774
+- wcscpy, 774
+- wcscspn, 774
+- wcsftime, 774
+- wcslen, 774
+- wcsncat, 774
+- wcsncmp, 774
+- wcsncpy, 774
+- wcspbrk, 774
+- wcsrchr, 774
+- wcsrtombs, 774
+- wcsspn, 774
+- wcsstr, 774
+- wcstod, 774
+- wcstof, 774
+- wcstoimax, 1290
+- wcstok, 774
+- wcstol, 774
+- wcstold, 774
+- wcstoll, 774
+- wcstombs, 477, 776
+- wcstoul, 774
+- wcstoull, 774
+- wcstoumax, 1290
+- wcsxfrm, 774
+- wctob, 774
+- wctomb, 477, 776
+- wctrans, 773
+- wctrans_t, 773
+- wctype, 773
+- <wctype.h>, 773
+- wctype_t, 773
+- weak_from_this
+- enable_shared_from_this, 632
+- weak_ptr, 623, 628, 632
+- 构造函数, 629
+- 析构函数, 629
+- expired, 630
+- lock, 630
+- operator=, 629, 630
+- owner_before, 630
+- reset, 630
+- 交换, 630
+- use_count, 630
+- weakly_canonical, 1288
+- weibull_distribution, 1090
+- a, 1091
+- b, 1091
+- 构造函数, 1091
+- WEOF, 773, 774
+- wfilebuf, 1154, 1221
+- wfstream, 1154, 1221
+- what
+- bad_alloc, 498
+- bad_array_cast, 581
+- bad_array_new_length, 499
+- bad_cast, 502
+- bad_exception, 504
+- bad_function_call, 667
+- bad_optional_access, 563
+- bad_typeid, 502
+- bad_variant_access, 580
+- bad_weak_ptr, 619
+- exception, 503
+- filesystem_error, 1260
+- future_error, 1393
+- system_error, 527
+- wide_string
+- wstring_convert, 1479
+- widen
+- basic_ios, 1170
+- type, 789
+- ctype<char>, 792
+- width
+- ios_base, 787, 1165
+- wifstream, 1154, 1221
+- wint_t, 773, 774
+- wios, 1169
+- wistream, 1154, 1185
+- wistringstream, 1154, 1211
+- wmemchr, 774
+- wmemcmp, 774
+- wmemcpy, 774
+- wmemmove, 774
+- wmemset, 774
+- wofstream, 1154, 1221
+- wostream, 1154, 1185
+- wstringstream, 1154, 1211
+- wprintf, 774
+- wregex, 1295
+- write
+- basic_ostream, 1205
+- ws, 1191, 1196
+- wscanf, 774
+- wstreambuf, 1154, 1175
+- wstring
+- operator""s, 762
+- path, 1253
+- wstring_convert, 1477
+- byte_string, 1478
+- 构造函数, 1479
+- converted, 1478
+- 析构函数, 1479
+- from_bytes, 1478
+- int_type, 1479
+- state, 1479
+- state_type, 1479
+- to_bytes, 1479
+- wide_string, 1479
+- wstring_view
+- operator""sv, 772
+- wstringbuf, 1154, 1211
+- wstringstream, 1154, 1211
+- xalloc
+- ios_base, 1166
+- xgetn
+- basic_streambuf, 1182
+- xputn
+- basic_streambuf, 1184
+- yield
+- this_thread, 1362
+- zero
+- duration, 710
+- duration_values, 707
+
+## 实现定义行为索引
+
+本节条目为粗略描述；精确规范见普通文本中指示的页码。
+
+- #pragma, 442
+- 并行算法支持的附加执行策略, 721, 1008
+- 支持附加文件类型的文件系统的附加 file_type 枚举值, 1261
+- time_get::do_get_date 的附加格式, 812
+- 预处理指令的附加支持形式, 433
+- 生成标准随机数分布的算法, 1082
+- 对齐, 84
+- 对齐的附加值, 85
+- 类对象中位字段的对齐, 249
+- 类对象中位字段的对齐, 249
+- 除执行间接寻址或释放外，对无效指针的任何使用, 70
+- 构造时的参数值
+- basic_ios::failure, 1172
+- 占位符对象的可赋值性, 666
+- 当 traits::pos_type 不是 streampos 或 traits::off_type 不是 streamoff 时 iostream 类的行为, 1154
+- 非标准属性的行为, 195
+- 字节中的位数, 8
+- 浮点字面量取较大或较小值的选择, 34
+- 某些类型字符串字面量的连接, 36
+- 指针与整数之间的转换, 118
+- 将字符从源字符集转换为执行字符集, 23
+- 将函数指针转换为对象指针及反之, 118
+- 池的默认配置, 643
+- monotonic_buffer_resource 的默认 next_buffer_size, 644
+- unordered_map 中的默认桶数, 925
+- unordered_multimap 中的默认桶数, 932
+- 默认桶数在
+- 默认 unordered_multiset, 941, 942
+- unordered_set 中的默认桶数, 937
+- 在独立环境中定义 main, 66
+- __STDC__ 的定义和含义, 443, 1441
+- __STDC_VERSION__ 的定义和含义, 443
+- NULL 的定义, 479, 1454
+- typeid 的派生类型, 114
+- 诊断消息, 3
+- main 之前静态内联变量的动态初始化, 69
+- main 之前静态变量的动态初始化, 68
+- 入口前线程局部变量的动态初始化, 69
+- 调用关联 Laguerre 多项式且 n >> 128 或 m >> 128 时的效果, 1147
+- 调用关联 Legendre 多项式且 l >> 128 时的效果, 1147
+- 调用 basic_filebuf::setbuf 且参数非零时的效果, 1227
+- 当存在 get 区域时调用 basic_filebuf::sync 的效果, 1228
+- 调用 basic_streambuf::setbuf 且参数非零时的效果, 1216
+- 调用一阶圆柱 Bessel 函数且 nu >> 128 时的效果, 1149
+- 调用圆柱 Neumann 函数且 nu >> 128 时的效果, 1149
+- 调用 Hermite 多项式且 n >> 128 时的效果, 1119
+- 在标准流上执行任何输入或输出操作后调用 ios_base::sync_with_stdio 的效果, 1165
+- 调用不规则修正圆柱 Bessel 函数且 nu >> 128 时的效果, 1149
+- 调用 Laguerre 多项式且 n >> 128 时的效果, 1151
+- 调用 Legendre 多项式且 l >> 128 时的效果, 1151
+

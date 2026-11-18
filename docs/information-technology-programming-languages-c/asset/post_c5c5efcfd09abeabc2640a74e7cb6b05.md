@@ -1,0 +1,285 @@
+
+## Cross references from ISO C++ 2014
+
+All section labels from ISO C++ 2014 (ISO/IEC 14882:2014, Programming Languages — C++) are present in this document, with the exceptions described below.
+
+- atomics.types.operations.arith see atomics.types.int
+- atomics.types.operations.general see atomics.types.operations
+- atomics.types.operations.pointer see atomics.types.pointer
+- atomics.types.operations.req see atomics.types.operations
+- atomics.types.operations.templ see atomics.types.operations
+- auto.ptr.removed
+- auto.ptr.cons removed
+- auto.ptr.cnv removed
+- auto.ptr.members removed
+- basic.start.init see basic.start.static, basic.start.dynamic
+- bind see func.bind
+- c.limits see climits.syn
+- cmplx see depc.complex.syn
+- charname see lex.name
+- charname.allowed see Table 2
+- charname.disallowed see Table 3
+- class.nhctor see class.nhctor.init, namespace.udecl
+- conversions.buffer see depc.conversions.buffer
+- conversions.string see depc.conversions.string
+- date.time see ctime.syn
+- defns.additional see definitions
+- dep.adaptors removed
+- dep.alg.random.shuffle removed
+- dep.auto.ptr removed
+- dep.base removed
+- dep.function.objects removed
+- dep.function.pointer.adaptors removed
+- dep.incr.bool removed
+- dep.ios.members removed
+- dep.lib.bind.1st removed
+- dep.lib.bind.2nd removed
+- dep.lib.bind.1st removed
+- dep.lib.bind.2nd removed
+- dep.lib.binders removed
+- dep.member.pointer.adaptors removed
+- dep.register removed
+- except.unexpected removed
+- exception.unexpected removed
+- expr.prim.general see expr.prim
+- fstreams see fstream.syn
+- get.unexpected removed
+- global.names see lex.name
+- iostream.format.overview see iostream.syn, ostream.syn, iomanip.syn
+- iostreams.base.overview see ios.syn
+- iostream.extractors see iostream.extractors
+- iostream.iterator::equal see iostream.iterator.ops
+- iostream.iterator::op= see iostream.iterator.ops
+- iostream.iterator::op* see iostream.iterator.ops
+- iostream.iterator::ops
+- iostream.iterator::op++ see iostream.iterator.ops
+- iostream.iterator::op== see iostream.iterator.ops
+- iostream.iterator::proxy see iostream.iterator.proxy
+- iterator.basic see dep.iterator.basic
+- lex.trigraph removed
+- limits see support.limits
+- limits.numeric see support.limits.general, limits.syn
+- locale.stdctv see dep.locale.stdctv
+- negators see dep.negators
+- set.unexpected removed
+- storage.iterator see dep.storage.iterator
+- stream.buffers.overview see streambuf.syn
+- string.streams.overview see sstream.syn
+- string.append see string.append
+- string.assign see string.assign
+- string.compare see string.compare
+- string.copy see string.copy
+- string.erase see string.erase
+- string.find see string.find
+- string.find.first.not.of see string.find.first.not.of
+- string.find.first.of see string.find.first.of
+- string.find.last.not.of see string.find.last.not.of
+- string.find.last.of see string.find.last.of
+- string.insert see string.insert
+- string.op= see string.op=
+- string.op+= see string.op+=
+- string.op+ see string.op+
+- string.op< see string.op<
+- string.op<= see string.op<=
+- string.op== see string.op==
+- string.op> see string.op>
+- string.op>= see string.op>=
+- string.operator== see string.operator==
+- string.replace see string.replace
+- string.rfind see string.rfind
+- string.substr see string.substr
+- string.swap see string.swap
+
+- temporary.buffer see dep.temporary.buffer
+
+- uncaught see dep.uncaught
+- unexpected removed
+- unexpected.handler removed
+- uninitialized.fill.n see uninitialized.fill
+- util.smartptr.weakptr see util.smartptr.weak.bad
+
+## Index
+
+- !, see operator, logical negation
+- !=, see operator, inequality
+- (), see operator, function call, see declarator, function
+- *, see operator, indirection, see operator, multiplication, see declarator, pointer
+- +, see operator, unary plus, see operator, addition
+- ++, see operator, increment
+- ,, see operator, comma
+- -, see operator, unary minus, see operator, subtraction
+- ->, see operator, class member access
+- ->*, see operator, pointer to member
+- --, see operator, decrement
+- ., see operator, class member access
+- .*, see operator, pointer to member
+- ..., see ellipsis
+- /, see operator, division
+- :, bit-field declaration, 249
+- label specifier, 145
+- ::, see operator, scope resolution
+- ::*, see declarator, pointer to member
+- <, see operator, less than
+- <<, see operator, less than
+- <=, see operator, less than or equal to
+- =, see assignment operator
+- ==, see operator, equality
+- >, see operator, greater than
+- >=, see operator, greater than or equal to
+- >>, see operator, right shift
+- ?, see operator, conditional expression
+- [], see operator, subscripting, see declarator, array
+- # operator, 437, 438
+- ## operator, 438
+- #define, 437
+- #else, 434
+- #endif, 435
+- #error, see preprocessing directives, error
+- #if, 434, 472
+- #ifdef, 435
+- #ifndef, 435
+
+- #include, 435, 457
+- #if, see preprocessing directives, line control
+- #pragma, see preprocessing directives, pragma
+- #undef, 439, 469
+- %, see operator, remainder
+- &, see operator, address-of, see operator, bitwise AND, see declarator, reference
+- &&, see operator, logical AND
+- ~, see operator, bitwise exclusive OR
+- \, see backslash character
+- {, block statement, 145
+- class declaration, 237
+- class definition, 237
+- enum declaration, 174
+- initializer list, 224
+- _, see initializer, underscore
+- __cplusplus, 442
+- __DATE__, 442
+- __FILE__, 442
+- __has_include, 434
+- __LINE__, 443
+- __STDCPP_DEFAULT_NEW_ALIGNMENT__, 443
+- __STDCPP_STRICT_POINTER_SAFETY__, 443
+- __STDCPP_THREADS__, 443
+- __STDC_HOSTED__, 443
+- __STDC_ISO_10646__, 443
+- __STDC_MB_MIGHT_NEQ_WC__, 443
+- __STDC_VERSION__, 443
+- __STDC__, 443
+- __TIME__, 443
+- __VA_ARGS__, 437
+- |, see operator, bitwise inclusive OR
+- ||, see operator, logical OR
+- ~, see operator, ones' complement, see destructor
+- 0, see also zero, null
+- null character, see character, null
+- string terminator, 36
+- abort, 70, 151
+- absolute path, 1236
+- abstract-declarator, 202, 1423
+- abstract-pack-declarator, 202, 1423
+- access, 3
+- access control, 267-277
+- anonymous union, 253
+- base class, 269
+- base class member, 255
+- class member, 112
+- default, 267
+- default argument, 268
+- friend function, 272
+- member function and, 278
+- member name, 267
+- multiple access, 276
+- nested class, 276
+- overload resolution and, 259
+- overloading and, 312
+- private, 267
+- protected, 267, 275
+- public, 267
+- union default member, 238
+- using-declaration and, 187
+- virtual function, 276
+- access specifier, 268, 269
+- access-specifier, 255, 1426
+- active
+- union member, 251
+- addition operator, see operator, addition
+- additive-expression, 131, 1416
+- address, 81, 134
+- aggregate, 224
+- elements, 224
+- aggregate initialization, 224
+- algorithm
+- stable, 448, 473
+- <algorithm>, 986
+- alias
+- namespace, 182
+- alias template, 372
+- alias-declaration, 155, 1419
+- alignas, 196
+- alignment, 84
+- extended, 85
+- fundamental, 85
+- new-extended, 85
+- stricter, 85
+- stronger, 85
+- weaker, 85
+- alignment requirement
+- implementation-defined, 84
+- alignment-specifier, 194, 1422
+- alignof, 129
+- allocation
+- alignment storage, 125
+- implementation-defined bit-field, 249
+
+- unspecified, 243
+- allocation functions, 71
+- alternative token, see token, alternative
+- ambiguity
+- base class member, 258
+- class conversion, 260
+- declaration type, 157
+- declaration versus cast, 203
+- declaration versus expression, 153
+- function declaration, 222
+- member access, 258
+- overloaded function, 312
+- parentheses and, 123
+- Amendment 1, 469
+- and-expression, 135, 1416
+- anonymous union, 253
+- anonymous union object, 253
+- <any>, 580
+- appertain, 195
+- argc, 66
+- argument, 3, 471, 472, 513
+- access checking and default, 268
+- binding of default, 214
+- evaluation of default, 214, 215
+- example of default, 213, 214
+- function call expression, 3
+- function-like macro, 3
+- overloaded operator and default, 335
+- reference, 111
+- scope of, 215
+- template, 348
+- template instantiation, 3
+- throw expression, 3
+- type checking of default, 214
+- argument and name hiding
+- default, 215
+- argument and virtual function
+- default, 216
+- argument list
+- empty, 210
+- variable, 210
+- argument passing, 111
+- reference and, 229
+- argument substitution, see macro, argument substitution
+- argument type
+- unknown, 210
+- argv, 66
+- arithmetic
+- pointer, 132
+- unsigned, 80

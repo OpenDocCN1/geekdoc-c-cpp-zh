@@ -1,0 +1,497 @@
+
+- bit_not, 1467
+- bit_or, 1467
+- bit_xor, 1467
+- divides, 1467
+- equal_to, 1467
+- function, 1467
+- greater, 1467
+- greater_equal, 1467
+- hash, 1470
+- less, 1467
+- less_equal, 1467
+- logical_and, 1467
+- logical_not, 1467
+- logical_or, 1467
+- map::value_compare, 1470
+- mem_fn, 1470
+- minus, 1467
+- modulus, 1467
+- multiplies::value_compare, 1470
+- multiplies, 1467
+- negate, 1467
+- not_equal_to, 1467
+- owner_less, 1467
+- plus, 1467
+- unary_negate, 1471
+- rethrown_exception, 506
+- rethrown_if_nested
+  - nested_exception, 507
+- rethrown_nested
+  - nested_exception, 506
+- rethrown_temporary_buffer, 1474
+- reverse, 1025
+- forward_list, 882
+- list, 888
+- reverse_copy, 1025
+- reverse_iterator, 964
+  - base, 966
+  - constructor, 966
+  - make_reverse_iterator non-member function, 969
+  - operator=, 968
+  - operator*, 966
+  - operator+, 967, 969
+  - operator++, 967
+  - operator+=, 967
+  - operator-, 967, 969
+  - operator--, 967
+  - operator-=, 967
+  - operator<, 968
+  - operator<=, 968
+  - operator=, 966
+  - operator==, 968
+  - operator>, 968
+  - operator>=, 968
+  - operator[], 968
+- rewind, 1288
+- rfind
+  - basic_string, 752
+  - basic_string_view, 709
+- riemann_zeta, 1151
+- riemann_zetaf, 1151
+- riemann_zetal, 1151
+- right, 1174
+- rint, 1136
+- rintf, 1136
+- rintl, 1136
+- root_directory
+  - path, 1254
+- root_name
+  - path, 1254
+- root_path
+  - path, 1254
+- rotate, 1025
+- rotate_copy, 1026
+- round, 1136
+- duration, 713
+- time_point, 717
+- round_error
+  - numeric_limits, 484
+- round_indeterminate, 481
+- round_style
+  - numeric_limits, 487
+- round_to_nearest, 481
+- round_toward_infinity, 482
+- round_toward_neg_infinity, 482
+- round_toward_zero, 481
+- roundf, 1136
+- roundl, 1136
+- runtime_error, 511, 513
+  - constructor, 514
+- s
+  - lognormal_distribution, 1093
+- sample, 1026
+- sbumpc
+  - basic_streambuf, 1179
+- scalbn, 1136
+- scalbnf, 1136
+- scalbnl, 1136
+
+- scalbn, 1136
+- scan_is
+  - ctype, 788
+  - ctype<char>, 792
+- scan_not
+  - ctype, 789
+  - ctype<char>, 792
+- scanf, 1288
+- SCHAR_MAX, 489
+- SCHAR_MIN, 489
+- scientific, 1175
+- scientific
+  - chars_format, 531
+- SCNdFASTN, 1290
+- SCNdLEASTN, 1290
+- SCNdMAX, 1290
+- SCNdN, 1290
+- SCNdPTR, 1290
+- SCNiFASTN, 1290
+- SCNiLEASTN, 1290
+- SCNiMAX, 1290
+- SCNiN, 1290
+- SCNiPTR, 1290
+- SCNoFASTN, 1290
+- SCNoLEASTN, 1290
+- SCNoMAX, 1290
+- SCNoN, 1290
+- SCNoPTR, 1290
+- SCNuFASTN, 1290
+- SCNuLEASTN, 1290
+- SCNuMAX, 1290
+- SCNuN, 1290
+- SCNuPTR, 1290
+- SCNxFASTN, 1290
+- SCNxLEASTN, 1290
+- SCNxMAX, 1290
+- SCNxN, 1290
+- SCNxPTR, 1290
+- <scoped_allocator>, 645
+- scoped_allocator_adaptor, 645
+  - allocate, 649
+  - construct, 649, 650
+  - construct, 648
+  - deallocate, 649
+  - destroy, 650
+  - inner_allocator, 648
+  - inner_allocator_type, 647
+  - is_always_equal, 647
+  - max_size, 649
+  - operator==, 651
+  - operator=, 651
+  - outer_allocator, 648
+  - propagate_on_container_copy_assignment, 647
+  - propagate_on_container_move_assignment, 647
+  - propagate_on_container_swap, 647
+  - select_on_container_copy_construction, 651
+- scoped_lock, 1373
+  - constructor, 1374
+  - destructor, 1374
+- search, 1016, 1017
+- search_n, 1016
+- second_argument_type
+  - binary_negate, 1471
+  - bit_and, 1467
+  - bit_or, 1467
+  - bit_xor, 1467
+  - divides, 1467
+  - equal_to, 1467
+  - function, 1467
+  - greater, 1467
+  - greater_equal, 1467
+  - less, 1467
+  - less_equal, 1467
+  - logical_and, 1467
+  - logical_or, 1467
+  - map::value_compare, 1470
+  - mem_fn, 1470
+  - minus, 1467
+  - modulus, 1467
+  - multimap::value_compare, 1470
+  - multiplies, 1467
+  - not_equal_to, 1467
+  - owner_less, 1467
+  - plus, 1467
+  - reference_wrapper, 1469
+- seed_seq, 1080
+  - constructor, 1080, 1081
+  - generate, 1081
+  - param, 1082
+  - size, 1081
+- SEEK_CUR, 1288
+- SEEK_END, 1288
+- SEEK_SET, 1288
+- seekdir
+  - ios_base, 1162
+- seekg
+  - basic_istream, 1196
+
+- seekoff
+  - basic_filebuf, 1227
+  - basic_streambuf, 1181
+  - basic_stringbuf, 1215
+  - strstreambuf, 1462
+- seekp
+  - basic_ostream, 1201
+- seekpos
+  - basic_filebuf, 1227
+  - basic_streambuf, 1182
+  - basic_stringbuf, 1215
+  - strstreambuf, 1462
+- select_on_container_copy_construction
+  - allocator_traits, 603
+  - polymorphic_allocator, 639
+  - scoped_allocator_adaptor, 651
+- sentry
+  - basic_istream, 1188
+  - basic_ostream, 1200
+  - constructor, 1188
+  - destructor, 1189
+- seq, 722
+- <set>, 898
+- set, 910
+  - constructor, 913
+  - operator<, 913
+  - operator==, 913
+  - swap, 914
+- set (member)
+  - bitset, 589
+- set_default_resource, 640
+- set_difference, 1038
+- set_exception
+  - promise, 1396
+- set_exception_at_thread_exit
+  - promise, 1397
+- set_intersection, 1038
+- set_new_handler, 470, 499
+- set_rdbuf
+  - basic_ios, 1172
+- set_symmetric_difference, 1039
+- set_terminate, 470, 504
+- set_unexpected
+  - zombie, 469
+- set_union, 1037
+- set_value
+  - promise, 1396
+- set_value_at_thread_exit
+  - promise, 1397
+- setbase, 1206
+- setbuf, 1288
+  - basic_filebuf, 1227
+  - basic_streambuf, 1181, 1216
+  - strstreambuf, 1463
+- setenv, 508
+- setf
+  - ios_base, 1164
+- setfill, 1207
+- setg
+  - basic_streambuf, 1181
+- setiosflags, 1206
+- setjmp, 469, 509
+- <setjmp.h>, 509
+- setlocale, 453, 825
+- setp
+  - basic_streambuf, 1181
+- setprecision, 1207
+- setstate
+  - basic_ios, 1172
+- setvbuf, 1288
+- setw, 1207
+- sgetc
+  - basic_streambuf, 1179
+- sgetn
+  - basic_streambuf, 1180
+- share
+  - future, 1399
+- shared_from_this
+  - enable_shared_from_this, 632
+- shared_future, 1400
+  - constructor, 1401
+  - destructor, 1401
+  - get, 1401
+  - operator=, 1401
+  - valid, 1402
+  - wait, 1402
+  - wait_for, 1402
+  - wait_until, 1402
+- shared_lock, 1378
+  - constructor, 1379, 1380
+  - destructor, 1380
+  - lock, 1381
+  - mutex, 1382
+  - operator bool, 1382
+  - operator=, 1380
+  - owns_lock, 1382
+  - release, 1382
+  - swap, 1382
+  - try_lock, 1381
+  - try_lock_for, 1381
+  - try_lock_until, 1381
+  - unlock, 1382
+
+- <shared_mutex>, 1364
+- shared_mutex, 1370
+- shared_ptr, 619, 632, 1475
+  - atomic_compare_exchange_strong, 633
+  - atomic_compare_exchange_strong_explicit, 633
+  - atomic_compare_exchange_weak, 633
+  - atomic_compare_exchange_weak_explicit, 633
+  - atomic_exchange, 633
+  - atomic_exchange_explicit, 633
+  - atomic_is_lock_free, 632
+  - atomic_load, 632
+  - atomic_load_explicit, 632
+  - atomic_store, 633
+  - atomic_store_explicit, 633
+  - const_pointer_cast, 627
+  - constructor, 622, 623
+  - destructor, 623
+  - dynamic_pointer_cast, 627
+  - get, 624
+  - get_deleter, 628
+  - operator bool, 625
+  - operator!=, 626
+  - operator*, 624
+  - operator->, 624
+  - operator<, 626
+  - operator<=, 628
+  - operator==, 623, 624
+  - operator=, 626
+  - operator>, 627
+  - operator>=, 627
+  - owner_before, 625
+  - reinterpret_pointer_cast, 628
+  - reset, 624
+  - static_pointer_cast, 627
+  - swap, 624, 627
+  - unique, 1475
+  - use_count, 625
+- shared_timed_mutex, 1371
+- shift
+  - valarray, 1112
+- showbase, 1173
+- showmanyc
+  - basic_filebuf, 1225
+  - basic_streambuf, 1182, 1225
+- showpoint, 1173
+- showpos, 1173
+- shrink_to_fit
+  - basic_string, 743
+  - deque, 873
+  - vector, 892
+- SHRT_MAX, 489
+- SHRT_MIN, 489
+- shuffle, 1027
+- shuffle_order_engine, 1077
+  - constructor, 1078
+- sig_atomic_t, 509
+- SIG_DFL, 509
+- SIG_ERR, 509
+- SIG_IGN, 509
+- SIGABRT, 509
+- SIGFPE, 509
+- SIGILL, 509
+- SIGINT, 509
+- signal, 509
+- <signal.h>, 509
+- signaling_NaN
+  - numeric_limits, 486
+- signbit, 1136
+- SIGSEGV, 509
+- SIGTERM, 509
+- sin, 1136
+  - complex, 1058
+  - valarray, 1114
+- sinh, 1136
+  - complex, 1058
+  - valarray, 1114
+- sinhf, 1136
+- sinhl, 1136
+- sinl, 1136
+- size
+  - array, 868, 869
+  - basic_string, 742
+  - basic_string_view, 767
+  - bitset, 590
+  - gslice, 1118
+  - initializer_list, 508
+  - match_results, 1321
+  - seed_seq, 1081
+  - slice, 1115
+  - valarray, 1111
+- size(charT), 985
+- size_t (array)(N), 985
+- size_t, 122, 476, 477, 718, 773, 774, 776, 1288
+- size_type
+  - allocator_traits, 602
+- skipws, 1173
+
+- sleep_for
+  - this_thread, 1363
+- sleep_until
+  - this_thread, 1363
+- slice, 1114
+  - constructor, 1115
+  - size, 1115
+  - start, 1115
+  - stride, 1115
+- slice_array, 1115
+  - operator*=, 1116
+  - operator+=, 1116
+  - operator-=, 1116
+  - operator/=, 1116
+  - operator<=, 1116
+  - operator<=>, 1116
+  - operator>>=, 1116
+  - operator&=, 1116
+  - operator|=, 1116
+- snextc
+  - basic_streambuf, 1179
+- snprintf, 1288
+- sort, 1028
+  - forward_list, 881
+  - list, 888
+- sort_heap, 1041
+- space, 1286
+- sph_bessel, 1152
+- sph_besself, 1152
+- sph_bessell, 1152
+- sph_legendre, 1152
+- sph_legendref, 1152
+- sph_legendrel, 1152
+- sph_neumann, 1152
+- sph_neumannf, 1152
+- sph_neumannl, 1152
+- splice
+  - list, 887
+- splice_after
+  - forward_list, 880
+- sprintf, 1288
+- sputbackc
+  - basic_streambuf, 1180
+- sputc
+  - basic_streambuf, 1180
+- sputn
+  - basic_streambuf, 1180
+- sqrt, 1136
+  - complex, 1058
+  - valarray, 1114
+- sprintf, 1136
+- sqrtl, 1136
+- srand, 477, 1102
+- sscanf, 1288
+- <stdexcept>, 1211
+- stable_partition, 1034
+- stable_sort, 1028
+- <stack>, 943
+- stack, 949
+  - constructor, 950
+  - swap, 951
+- start
+  - gslice, 1118
+  - slice, 1115
+- state
+  - fpos, 1167
+  - wbuffer_convert, 1480
+  - wstring_convert, 1479
+- state_type
+  - char_traits, 725
+  - wbuffer_convert, 1480
+  - wstring_convert, 1479
+- static_pointer_cast
+  - shared_ptr, 827
+- status, 1286
+  - directory_entry, 1268
+- status_known, 1287
+- <stdalign.h>, 1454, 1456
+- <stdarg.h>, 508
+- <stdbool.h>, 1454, 1457
+- stddev
+  - normal_distribution, 1092
+- stderr, 1288
+- <stdexcept>, 511
+- stdin, 1288
+- <stdio.h>, 1289
+- <stdlib.h>, 1457
+- stdout, 1288
+- steady_clock, 718
+- stem
+  - path, 1254
+- stod, 760, 761
+- stof, 760, 761
+- stoi, 760, 761
+- stol, 760, 761
+- stold, 760, 761
+- stoll, 760, 761
+- store
+  - atomic, 1346
+  - atomic<integral>, 1346

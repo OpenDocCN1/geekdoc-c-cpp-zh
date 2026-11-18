@@ -1,0 +1,19 @@
+[Note: A reinterpret_cast cannot be used to convert a value of any type to the type std::nullptr_t. — end note]
+
+5 A value of integral type or enumeration type can be explicitly converted to a pointer. A pointer converted to an integer of sufficient size (if any such exists on the implementation) and back to the same pointer type will have its original value; mappings between pointers and integers are otherwise implementation-defined. [Note: Except as described in 6.7.4.3, the result of such a conversion will not be a safely-derived pointer value. — end note]
+
+6 A function pointer can be explicitly converted to a function pointer of a different type. [Note: The effect of calling a function through a pointer to a function type (11.3.5) that is not the same as the type used in the definition of the function is undefined. — end note] Except that converting a prvalue of type "pointer to T1" to the type "pointer to T2" (where T1 and T2 are function types) and back to its original type yields the original pointer value, the result of such a pointer conversion is unspecified. [Note: See also 7.11 for more details of pointer conversions. — end note]
+
+7 An object pointer can be explicitly converted to an object pointer of a different type.73 When a prvalue v of object pointer type is converted to the object pointer type "pointer to cv T", the result is static_cast<cv T*>(static_cast<cv void*>(v)). [Note: Converting a prvalue of type "pointer to T1" to the type "pointer to T2" (where T1 and T2 are object types) and where the alignment requirements of T2 are no stricter than those of T1) and back to its original type yields the original pointer value. — end note]
+
+8 Converting a function pointer to an object pointer type or vice versa is conditionally-supported. The meaning of such a conversion is implementation-defined, except that if an implementation supports conversions in both directions, converting a prvalue of one type to the other type and back, possibly with different cv-qualification, shall yield the original pointer value.
+
+9 The null pointer value (7.11) is converted to the null pointer value of the destination type. [Note: A null pointer constant of type std::nullptr_t cannot be converted to a pointer type, and a null pointer constant of integral type is not necessarily converted to a null pointer value. — end note]
+
+10 A prvalue of type "pointer to member of X of type T1" can be explicitly converted to a prvalue of a different type "pointer to member of Y of type T2" if T1 and T2 are both function types or both object types.74 The null pointer member value (7.12) is converted to the null member pointer value of the destination type. The result of this conversion is unspecified, except in the following cases:
+
++   (10.1) — converting a prvalue of type "pointer to member function" to a different pointer to member function type and back to its original type yields the original pointer to member value.
+
++   (10.2) — converting a prvalue of type "pointer to data member of X of type T1" to the type "pointer to data member of Y of type T2" (where the alignment requirements of T2 are no stricter than those of T1) and back to its original type yields the original pointer to member value.
+
+11 A glvalue expression of type T1 can be cast to the type "reference to T2" if an expression of type "pointer to T1" can be explicitly converted to the type "pointer to T2" using a reinterpret_cast. The result refers to the same object as the source glvalue, but with the specified type. [Note: That is, for lvalues, a reference cast reinterpret_cast<T&>(x) has the same effect as the conversion reinterpret_cast<T*>(&x) with the built-in & and * operators (and similarly for reinterpret_cast<T&&>(x)). — end note] No temporary is created, no copy is made, and constructors (15.1) or conversion functions (15.3) are not called.75
