@@ -1224,6 +1224,7 @@
 +   [Html5 开发：入门初学者指南（第 2 卷）](docs/html5-development-the-beginning-beginners-guide-volume-2/README.md)
 +   [使用 Construct 2 从零开始 HTML5 游戏开发](docs/html5-game-development-from-the-ground-up-with-construct-2/README.md)
 +   [HTML5 规范指南](docs/html5-specification/README.md)
++   [IC芯片热控制的混合遗传优化：matlab 应用](docs/hybrid-genetic-optimization-for-ic-chips-thermal-control-wit/README.md)
 +   [iGeneration ICT - 算法与编程（选修 C）](docs/ict-for-igeneration---algorithm-and-programming-elective-c/README.md)
 +   [iGeneration ICT - 选修 C 算法与编程（教师版）](docs/ict-for-igeneration---elective-c-algorithm-and-programming-t/README.md)
 +   [非法在线文件共享、决策分析与数字商品定价](docs/illegal-online-file-sharing-decision-analysis-and-the-pricin/README.md)
