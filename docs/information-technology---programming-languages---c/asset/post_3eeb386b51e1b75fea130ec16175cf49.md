@@ -1,0 +1,507 @@
+
+- collate, 708
+- do_in
+  - codecvt, 693
+- do_is
+  - ctype, 686
+- do_length
+  - codecvt, 694
+- do_max_length
+  - codecvt, 695
+- do_narrow, 690
+  - ctype, 687
+  - ctype<char>, 691
+- do_neg_format
+  - money_punct, 720
+- do_negative_sign
+  - money_punct, 719
+- do_open
+  - messages, 721
+- do_output
+  - codecvt, 693
+- do_pos_format
+  - money_punct, 720
+- do_positive_sign
+  - money_punct, 719
+- do_put
+  - money_put, 717
+  - num_put, 701, 704
+  - time_put, 713
+- do_scan_is
+  - ctype_base, 687
+- do_scan_not
+  - ctype, 687
+- do_thousands_sep
+  - money_punct, 719
+  - numpunct, 706
+- do_tolower
+  - ctype, 687
+  - ctype<char>, 691
+- do_toupper
+  - ctype, 687
+  - ctype<char>, 691
+- do_transform
+  - collate, 707
+- do_truename
+  - numpunct, 706
+- do_unshift
+  - codecvt, 694
+- do_widen
+  - codecvt, 695
+  - ctype, 687
+  - ctype<char>, 691
+- domain_error, 484, 485
+- domain_error, 485
+- duration
+  - constructor, 611
+  - count, 612
+  - max, 613
+  - min, 613
+  - operator*=, 614
+  - operator*, 613
+  - operator==, 612
+  - operator+, 612, 617
+  - operator++, 612
+  - operator+=, 612
+  - operator-, 612, 617
+  - operator--, 612
+  - operator-, 612
+  - operator/, 614
+  - operator==, 614
+  - operator<, 614
+  - operator<=, 614
+  - operator==, 614
+  - operator>, 615
+  - operator>=, 614
+  - operator%=, 612, 613
+  - zero, 613
+- duration_cast, 615
+- duration_values, 609
+  - max, 609
+  - min, 609
+  - zero, 609
+- dynamic_pointer_cast
+  - shared_ptr, 559
+- eback
+  - basic_streambuf, 1018
+- egptr
+  - basic_streambuf, 1018
+- element_type
+  - pointer_traits, 529
+- emplace
+  - priority_queue, 825
+- emplace_after
+  - forward_list, 769
+- emplace_front
+  - forward_list, 768
+- empty, 839
+  - basic_string, 647
+  - match_results, 1106
+- enable_shared_from_this, 562
+  - constructor, 563
+  - destructor, 563
+  - operator==, 563
+  - shared_from_this, 563
+- encoding
+  - codecvt, 692
+- end, 480
+  - array, 757
+  - basic_string, 646
+  - initializer_list, 480
+  - match_results, 1106
+  - valarray, 981
+- end(), 862
+- end(initializer_list<E>), 481
+- end(T (&)[N]), 862
+- endl, 1042, 1045
+- ends, 1045
+- entropy
+  - random_device, 935
+- eof
+  - basic_ios, 1009
+- eptr
+  - basic_streambuf, 1019
+- epsilon
+  - numeric_limits, 458
+- eq
+  - char_traits, 656-658
+- equal, 876
+  - iostreambuf_iterator, 860
+- equal_range, 891
+- equal_to, 574
+- equivalent
+  - error_category, 492, 493
+- erase
+  - deque, 763
+  - list, 776
+  - basic_string, 652
+  - vector, 783
+- erase_after
+  - forward_list, 769
+- erased
+  - forward_list, 769
+- erf, 985
+- erfc, 985
+- errno, 489
+- error_category, 489, 492
+  - default_error_condition, 492, 493
+  - equivalent, 492, 493
+  - message, 492
+  - name, 492, 493
+  - operator==, 492
+  - operator<, 492
+  - operator!=, 492
+- error_code, 489, 494, 496
+  - assign, 495
+  - category, 495
+  - clear, 495
+  - default_error_condition, 495
+  - error_code, 494
+  - message, 495
+  - operator bool, 495
+  - operator!, 498
+  - operator<, 495
+  - operator<=, 495
+  - operator==, 495
+  - operator=, 498
+  - value, 495
+- error_condition, 489
+  - assign, 497
+  - category, 497
+  - clear, 497
+  - constructor, 496
+  - message, 497
+  - operator bool, 497
+  - operator!, 498
+  - operator<, 497
+  - operator<=, 497
+  - operator==, 498
+  - value, 497
+- error_type, 1088, 1089
+- exception
+  - bad_function_call, 580
+  - bad_weak_ptr, 550
+  - <exception>, 475
+  - exception, 475
+    - constructor, 476
+    - destructor, 476
+  - exception_ptr, 478
+- exceptions
+  - basic_ios, 1009, 1010
+- exchange
+  - atomic type, 1134
+- exit, 62, 64, 136, 436, 465, 466, 472
+- EXIT_FAILURE, 465
+- EXIT_SUCCESS, 465
+- exp, 972, 985
+  - complex, 912
+- exp2, 985
+- expired
+  - weak_ptr, 561
+- expm1, 985
+- exponential_distribution, 945
+  - constructor, 945
+  - lambda, 945
+- extreme_value_distribution, 947
+  - a, 948
+  - b, 948
+  - constructor, 948
+- facet
+  - locale, 675
+- fail
+  - basic_ios, 1009
+- failed
+  - ostreambuf_iterator, 862
+- failure
+  - ios_base::failure, 998
+- false_name
+  - numpunct, 705
+- fclose, 1065
+- fdim, 985
+- FE_ALL_EXCEPT, 903
+- FE_DFL_ENV, 903
+- FE_DIVBYZERO, 903
+- FE_DOWNWARD, 903
+- FE_INEXACT, 903
+- FE_INVALID, 903
+- FE_OVERFLOW, 903
+- FE_TONEAREST, 903
+- FE_TOWARDZERO, 903
+- FE_UNDERFLOW, 903
+- FE_UPWARD, 903
+- feclearexcept, 903
+- fegetenv, 903
+- fegetexceptflag, 903
+- fegetround, 903
+- feholdexcept, 903
+- fenv_t, 903
+- feraiseexcept, 903
+- fesetenv, 903
+- fesetexceptflag, 903
+- fesetround, 903
+- fetch
+  - atomic type, 1136
+- fesetexcept, 903
+- feupdateenv, 903
+- fexcept_t, 903
+- filebuf, 990, 1061
+- fill, 881
+  - array, 758
+  - basic_ios, 1007
+  - gslice_array, 977
+  - indirect_array, 980
+  - mask_array, 979
+  - slice_array, 974
+- fill_n, 881
+- find, 874
+  - basic_string, 655, 656
+  - map, 792
+  - multimap, 796
+- find_end, 875
+- find_first_not_of
+  - basic_string, 657, 658
+- find_first_of, 875
+  - basic_string, 656, 657
+- find_if, 874
+- find_if_not, 874
+- find_last_not_of
+  - basic_string, 658
+- find_last_of
+  - basic_string, 657
+- fisher_f_distribution, 952
+  - constructor, 952
+  - m, 953
+  - n, 953
+- fixed, 1012
+- flag_type
+  - basic_regex, 1096
+- flags
+  - ios_base, 684, 1001
+- flip
+  - bitset, 522
+  - bitset, 522
+  - vector<bool>, 786
+- float_denorm_style, 456, 462
+  - numeric_limits, 459
+- float_round_style, 456, 461
+- floor, 985
+- FLT_DIG, 464
+- FLT_EPSILON, 464
+- FLT_EVAL_METHOD, 464
+- FLT_MANT_DIG, 464
+- FLT_MAX, 464
+- FLT_MAX_10_EXP, 464
+- FLT_MAX_EXP, 464
+- FLT_MIN, 464
+- FLT_MIN_10_EXP, 464
+- FLT_MIN_EXP, 464
+- FLT_RADIX, 464
+- FLT_ROUNDS, 464
+- flush, 1001, 1027, 1040, 1045
+  - basic_ostream, 1045
+- fma, 985
+- fmax, 985
+- fmin, 985
+- fmtflags
+  - ios, 1046
+- ios_base, 998, 1001
+- fopen, 1064
+- for_each, 874
+- format
+  - match_results, 1106, 1107
+- format_default, 1086
+- format_default, 1088
+- format_first_only, 1086, 1112
+- format_first_only, 1088
+- format_no_copy, 1086, 1112
+- format_no_copy, 1088
+- format_sed, 1086
+- format_sed, 1088
+- forward, 503
+- forward_as_tuple, 514
+- forward_iterator_tag, 839
+- <forward_list>, 755
+- forward_list
+  - assign, 767
+  - before_begin, 767
+  - cbefore_begin, 767
+  - clear, 769
+  - emplace_after, 769
+  - emplace_front, 768
+  - erase_after, 769
+  - erased, 769
+  - forward_list, 767
+  - front, 768
+  - insert_after, 768, 769
+  - merge, 771
+  - pop, 768
+  - push_front, 768
+  - remove, 770
+  - remove_if, 770
+  - resize, 769
+  - reverse, 771
+  - sort, 771
+  - splice_after, 769, 770
+  - swap, 771
+  - unique, 770
+- fpclassify, 987
+- fpos, 995, 1004
+  - state, 1004
+- frac_digits
+  - moneypunct, 719
+- free, 539
+- freeze
+  - ostrstream, 1239
+  - strstream, 1240
+  - strstreambuf, 1234
+- frexp, 985
+- from_bytes
+  - wstring_convert, 681
+- from_time_t, 618
+- front
+  - basic_string, 648
+  - forward_list, 768
+- front_insert_iterator, 848
+- front_insert_iterator, 848
+- front_insert_iterator, 849
+- fseek, 1064
+- <fstream>, 1061
+- fstream, 990
+- function, 580
+  - assign, 583
+  - bool conversion, 583
+  - destructor, 583
+  - function, 582
+  - invocation, 583
+  - operator!=, 584
+  - operator(), 583
+  - operator=, 582, 583
+  - operator==, 584
+  - swap, 583, 584
+  - target, 584
+  - target_type, 584
+- <functional>, 566
+- future
+  - constructor, 1177
+  - get, 1178
+  - operator=, 1177
+  - share, 1177
+  - valid, 1178
+  - wait, 1178
+  - wait_for, 1178
+  - wait_until, 1178
+- future_category, 1172
+- future_errc
+  - make_error_code, 1172
+  - make_error_condition, 1172
+- future_error
+  - code, 1172
+  - what, 1172
+- gamma_distribution, 945
+  - alpha, 946
+  - beta, 946
+  - constructor, 946
+- gbump
+  - basic_streambuf, 1018
+- gcount
+  - basic_istream, 1031
+- generate, 882
+  - seed_seq, 937
+- generate_canonical, 938
+- generate_n, 882
+- generic_category, 492, 493
+- geometric_distribution, 942
+  - constructor, 943
+  - p, 943
+- get
+  - array, 759
+  - auto_ptr, 1247
+  - basic_istream, 1031, 1032, 1035
+  - future, 1178
+  - messages, 721
+  - money_get, 715
+  - num_get, 997
+  - pair, 508
+  - reference_wrapper, 572
+  - shared_future, 1180
+  - shared_ptr, 556
+  - time_get, 710
+  - tuple, 516
+  - unique_ptr, 546
+- get_allocator
+  - basic_string, 655
+  - match_results, 1107
+- get_date
+  - time_get, 709
+- get_deleter
+  - shared_ptr, 559
+  - unique_ptr, 547
+- get_future
+  - packaged_task, 1185
+  - promise, 1175
+- get_id
+  - this_thread, 1148
+  - thread, 1147
+- get_money, 1047
+- get_monthname
+  - time_get, 710
+- get_new_handler, 448
+- get_pointer_safety, 531
+- get_temporary_buffer, 537
+- get_terminate, 448
+- get_time, 1048
+  - time_get, 709
+- get_unexpected, 448
+- get_weekday
+  - time_get, 710
+- get_year
+  - time_get, 710
+- getenv, 481, 482
+- getline
+  - basic_istream, 1032, 1033
+  - basic_string, 664
+- getloc, 1091
+  - basic_regex, 1097
+  - basic_streambuf, 1016
+  - ios_base, 1001
+- global
+  - locale, 679
+- good
+  - basic_ios, 1009
+- gptr
+  - basic_streambuf, 1018
+- greater, 574
+- greater_equal, 574
+- grouping
+  - moneypunct, 719
+  - numpunct, 705
+- gslice, 974
+  - constructor, 976
+- gslice_array, 976, 977
+- hardware_concurrency
+  - thread, 1147
+- has_denorm_loss
+  - numeric_limits, 460
+- has_facet
+  - locale, 679
+- has_infinity
+  - numeric_limits, 459
+- has_quiet_NaN
+  - numeric_limits, 459
+- has_signaling_NaN
+  - numeric_limits, 459
+- hash, 498, 566, 584, 585, 626, 666
+  - collate, 707
+- hash_code, 924
+  - type_info, 473
+  - type_index, 626
+- hex, 1012
+- hexfloat, 1012
+- hypot, 985
+- id
+  - locale, 676
+- idxl
+  - operator>, 614
+- ifstream, 990, 1061
+- ignore
+  - basic_istream, 1033

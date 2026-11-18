@@ -1238,6 +1238,7 @@
 +   [形式方法的工业化应用：形式化验证](docs/industrial-use-of-formal-methods-formal-verification/README.md)
 +   [Java 信息流控制：基于依赖图路径条件的全面方法](docs/information-flow-control-for-java-a-comprehensive-approach-b/README.md)
 +   [信息安全与优化](docs/information-security-and-optimization/README.md)
++   [信息技术 编程语言 C++](docs/information-technology---programming-languages---c/README.md)
 +   [深入理解计算机：五个程序与微型模型](docs/inside-computer-understanding-five-programs-plus-miniatures/README.md)
 +   [代码内部：揭秘 C、C++、Java、JavaScript 和 Python 等语言的工作原理](docs/inside-the-code-unraveling-how-languages-like-c-c-java-javas/README.md)
 +   [图测地分类问题的整数规划模型与多面体研究](docs/integer-programming-models-and-polyhedral-study-for-the-geod/README.md)

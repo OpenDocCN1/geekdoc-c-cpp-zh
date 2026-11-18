@@ -1,0 +1,409 @@
+
+
+- pword
+- ios_base, 1003
+- <queue>, 820
+- queue, 820
+- swap, 823
+- quick_exit, 465, 467
+- quiet_NaN
+- numeric_limits, 460
+- radix
+- numeric_limits, 458
+- raise, 482
+- <random>, 923-925
+- random_access_iterator_tag, 839
+- random_device, 935
+  - 构造函数, 935
+  - 熵, 935
+  - 运算符(), 935
+- random_shuffle, 885
+- range_error, 484, 487
+- range_error, 487
+- ranlux24, 934
+- ranlux24_base, 934
+- ranlux48, 934
+- ranlux48_base, 934
+- ratio, 602
+- ratio_equal, 604
+- ratio_greater, 605
+- ratio_greater_equal, 605
+- ratio_less, 604
+- ratio_less_equal, 605
+- ratio_not_equal, 604
+- raw_storage_iterator
+  - 构造函数, 537
+  - 运算符*, 537
+  - 运算符++, 537
+  - 运算符=, 537
+- rbegin
+  - basic_string, 646
+- rdbuf
+  - basic_filebuf, 1074
+  - basic_ifstream, 1069
+  - basic_ios, 1007
+  - basic_istringstream, 1056
+  - basic_ofstream, 1071
+  - basic_ostringstream, 1058
+  - basic_stringstream, 1060
+  - istrstream, 1238
+  - ostrstream, 1239
+  - strstream, 1240
+- wbuffer_convert, 684
+- rdstate
+  - basic_ios, 1009
+- read
+  - basic_istream, 1034
+- readsome
+  - basic_istream, 1034
+- real, 913
+  - complex, 908, 911
+- realloc, 539, 1228
+- rebind
+  - pointer_traits, 530
+- rebind_alloc
+  - allocator_traits, 534
+- ref
+  - reference_wrapper, 573
+- reference_wrapper, 571
+  - cref, 573
+  - 获取, 572
+  - 运算符 T&, 572
+  - 运算符(), 572
+  - 运算符=, 572
+- ref, 573
+- reference_wrapper, 572
+- <regex>, 1079
+- regex, 1079
+- regex_constants, 1086
+  - error_type, 1088, 1089
+  - match_flag_type, 1086
+  - syntax_option_type, 1086
+- regex_error, 1089, 1092, 1120
+  - 构造函数, 1089
+- regex_iterator, 1113
+  - 递增, 1115
+  - 运算符==, 1115
+  - 运算符*, 1115
+  - 运算符++, 1115, 1116
+  - 运算符->, 1115
+  - 运算符=, 1114
+- regex_iterator, 1114
+- regex_match, 1108-1110
+- regex_replace, 1112, 1113
+- regex_search, 1110, 1111
+- regex_token_iterator, 1116
+  - 序列结束, 1116
+  - 运算符!=, 1118
+  - 运算符*, 1118
+  - 运算符++, 1119
+  - 运算符->, 1119
+  - 运算符==, 1116, 1118
+- regex_token_iterator, 1117
+
+- regex_traits, 1089
+  - char_class_type, 1090
+  - istype, 1091
+  - 长度, 1090
+  - lookup_classname, 1091
+  - lookup_collatename, 1090
+  - transform, 1090
+  - transform_primary, 1090
+  - translate, 1090
+  - translate_nocase, 1090
+  - 值, 1091
+- register_callback
+  - ios_base, 1003
+- regular expression traits
+  - istype, 1120
+  - lookup_classname, 1120
+  - lookup_collatename, 1120
+  - transform_primary, 1120
+- rel_ops, 500
+- release
+  - auto_ptr, 1247
+  - unique_lock, 1160
+  - unique_ptr, 547
+- remainder, 985
+- remove, 882
+  - list, 777
+  - forward_list, 770
+- remove_copy, 882
+- remove_copy_if, 882
+- remove_if, 882
+  - forward_list, 770
+- remquo, 985
+- rend
+  - basic_string, 646
+- rep
+  - system_clock, 618
+- replace, 881
+  - basic_string, 653, 654
+- replace_copy, 881
+- replace_copy_if, 881
+- replace_if, 881
+- reserve
+  - basic_string, 647
+  - vector, 782
+- reset
+  - auto_ptr, 1247
+  - bitset, 522
+  - packaged_task, 1185
+  - shared_ptr, 556
+  - unique_ptr, 547, 549
+  - weak_ptr, 561
+- resetiosflags, 1046
+- resize
+  - deque, 763
+  - list, 775
+  - basic_string, 647
+  - forward_list, 769
+  - valarray, 969
+  - vector, 782
+- rethrown_exception, 478
+- rethrown_if_nested
+  - nested_exception, 480
+- return_temporary_buffer, 538
+- returned
+  - nested_exception, 479
+- reverse, 884
+  - list, 778
+  - forward_list, 771
+- reverse_copy, 884
+- reverse_iterator, 841
+  - reverse_iterator, 843
+  - 基, 843
+  - 构造函数, 843
+  - 运算符*, 844
+  - 运算符--, 844
+- rfind
+  - basic_string, 656
+- right, 1011
+- rint, 985
+- rotate, 884
+  - rotate_copy, 884
+- round, 985
+- round_error
+  - numeric_limits, 458
+- round_indeterminate, 461
+- round_style
+  - numeric_limits, 461
+- round_to_nearest, 461
+- round_toward_infinity, 461
+- round_toward_neg_infinity, 461
+- round_toward_zero, 461
+- runtime_error, 484, 487
+  - runtime_error, 487
+- s
+  - lognormal_distribution, 950
+- sbumpc
+  - basic_streambuf, 1017
+- scalbn, 985
+- scalbn, 985
+- scan_is
+  - ctype, 686
+
+- ctype<char>, 690
+- scan_n
+  - ctype, 686
+  - ctype<char>, 690
+- SCHAR_MAX, 464
+- SCHAR_MIN, 464
+- scientific, 1012
+- scoped_allocator_adaptor
+  - 分配, 623
+  - 构造, 623-625
+  - 构造函数, 622
+  - 释放, 623
+  - 析构函数, 625
+  - 内部分配器, 623
+  - 内部分配器类型, 622
+  - 最大大小, 623
+  - 运算符!=, 625
+  - 运算符==, 625
+  - 外部分配器, 623
+  - propagate_on_container_copy_assignment, 622
+  - propagate_on_container_move_assignment, 622
+  - propagate_on_container_swap, 622
+  - select_on_container_copy_construction, 625
+- search, 877
+- search_n, 878
+- seed_seq
+  - 构造函数, 936
+  - 生成, 937
+  - 参数, 937
+  - 大小, 937
+- seekdir
+  - ios_base, 1000
+- seekg
+  - basic_istream, 1035
+- seekoff
+  - basic_filebuf, 1067
+  - basic_streambuf, 1019
+  - basic_stringbuf, 1054
+  - strstreambuf, 1236
+- seekp
+  - basic_ostream, 1040, 1041
+- seekpos
+  - basic_filebuf, 1067
+  - basic_streambuf, 1019
+  - basic_stringbuf, 1055
+  - strstreambuf, 1236
+- select_on_container_copy_construction
+  - allocator_traits, 535
+  - scoped_allocator_adaptor, 625
+- sentry
+  - basic_istream, 1027
+- basic_ostream, 1040
+  - 构造函数, 1027, 1040
+- <set>, 787
+- set, 797
+  - bitset, 521, 522
+  - 运算符<, 99
+  - 运算符<=, 799
+  - set, 799, 800
+  - swap, 800
+- set_difference, 894
+- set_exception
+  - promise, 1175
+- set_expected_at_thread_exit
+  - promise, 1176
+- set_intersection, 893
+- set_new_handler, 448, 472
+- set_rdbuf
+  - basic_ios, 1009
+- set_symmetric_difference, 895
+- set_terminate, 448, 477
+- set_unexpected, 448, 1248
+- set_union, 893
+- set_value
+  - promise, 1175
+- set_value_at_thread_exit
+  - promise, 1175
+- setbase, 1046
+- setbuf
+  - basic_filebuf, 1066
+  - basic_streambuf, 1019, 1055
+  - streambuf, 1237
+  - strstreambuf, 1237
+- setenv, 481
+- setf
+  - ios_base, 1001
+- setfill, 1047
+- setg
+  - basic_streambuf, 1018
+  - strstreambuf, 1234
+- setiosflags, 1046
+- setjmp, 446, 482
+- <setjmp.h>, 481
+- setlocale, 433
+- setp
+  - basic_streambuf, 1019
+- setprecision, 1047
+- setstate
+  - basic_ios, 1009
+- setw, 1047
+- sgetc
+  - basic_streambuf, 1017
+
+- sgetn
+  - basic_streambuf, 1017
+- share
+  - future, 1177
+- shared_from_this
+  - enable_shared_from_this, 563
+- shared_future
+  - 构造函数, 1179, 1180
+  - 析构函数, 1180
+  - 获取, 1180
+  - 运算符, 1180
+  - 有效, 1181
+  - 等待, 1181
+  - 等待_for, 1181
+  - 等待_until, 1181
+- shared_ptr, 551, 563
+  - atomic_compare_exchange_strong, 565
+  - atomic_compare_exchange_strong_explicit, 565
+  - atomic_compare_exchange_weak, 565
+  - atomic_compare_exchange_weak_explicit, 565
+  - atomic_exchange, 564
+  - atomic_exchange_explicit, 565
+  - atomic_is_lock_free, 564
+  - atomic_load, 564
+  - atomic_load_explicit, 564
+  - atomic_store, 564
+  - atomic_store_explicit, 564
+  - const_pointer_cast, 559
+  - 构造函数, 553-555
+  - 析构函数, 555
+  - dynamic_pointer_cast, 559
+  - 获取, 556
+  - get_deleter, 559
+  - 运算符 bool, 557
+  - 运算符!, 558
+  - 运算符->, 556
+  - 运算符*, 556
+  - 运算符<, 557, 558
+  - 运算符<=, 559
+  - 运算符==, 549, 558
+  - 运算符=, 555, 556
+  - 运算符>, 557, 558
+  - 运算符>=, 558
+  - 运算符!=, 558
+  - owner_before, 557, 561
+  - 重置, 556
+  - shared_ptr, 553
+  - static_pointer_cast, 558
+  - swap, 556, 558
+  - unique, 556
+  - use_count, 556
+- shift
+  - valarray, 969
+- showbase, 1010
+- showmanyc
+  - basic_filebuf, 1065
+  - basic_streambuf, 1020, 1065
+- showpoint, 1010
+- showpos, 1010
+- shrink_to_fit
+  - basic_string, 647
+  - deque, 763
+  - vector, 782
+- SHRT_MAX, 464
+- SHRT_MIN, 464
+- shuffle, 885
+- shuffle_order_engine
+  - 构造函数, 933
+- sig_atomic_t, 482
+- SIG_DFL, 482
+- SIG_ERR, 482
+- SIG_IGN, 482
+- SIGABRT, 482
+- SIGFPE, 482
+- SIGILL, 482
+- SIGINT, 482
+- signal, 482
+- <signal.h>, 481
+- signaling_NaN
+  - numeric_limits, 460
+- signbit, 987
+- SIGSEGV, 482
+- SIGTERM, 482
+- sin, 972, 985
+  - complex, 913
+- sinh, 972, 985
+  - complex, 913
+- size
+  - array, 757, 758
+  - basic_string, 646
+  - bitset, 523
+  - gslice, 976
+  - initializer_list, 481
+  - match_results, 1105
+  - seed_seq, 937
+  - slice, 973
+- size_t, 111, 454
+- size_type
+  - allocator_traits, 534
+- skipws, 1010
+

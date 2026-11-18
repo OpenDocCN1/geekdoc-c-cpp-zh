@@ -1,0 +1,97 @@
+
+| Expression | Return type | Pre/post-condition | Complexity |
+| :--- | :--- | :--- | :--- |
+| `is >> v` | reference to the type of `is` | With `is.fmtflags` set to `ios_base::dec`, sets `v`'s state as determined by reading its textual representation from `is`. If bad input is encountered, ensures that `v`'s state is unchanged by the operation and calls `is.setstate(ios::failbit)` (which may throw `ios::failure` [27.5.5.4]). If a textual representation written via `os << x` was subsequently read via `is >> v`, then `x == v` provided that there have been no intervening invocations of `x` or of `v`. pre: `is` provides a textual representation that was previously written using an output stream whose imbued locale was the same as that of `is`, and whose type's template specialization arguments `charT` and `traits` were respectively the same as those of `is`. post: The `is.fmtflags` are unchanged. | O(size of state) |
+
+5 E shall meet the requirements of CopyConstructible (Table 21) and CopyAssignable (Table 23) types. These operations shall each be of complexity no worse than O(size of state).
+
+## 26.5.1.5 Random number engine adaptor requirements
+
+1 A random number engine adaptor (commonly shortened to adaptor) a of type A is a random number engine that takes values produced by some other random number engine, and applies an algorithm to those values in order to deliver a sequence of values with different randomness properties. An engine b of type B adapted in this way is termed a base engine in this context. The expression a.base() shall be valid and shall return a const reference to a's base engine.
+
+2 The requirements of a random number engine type shall be interpreted as follows with respect to a random number engine adaptor type.
+
+```
+A::A();
+```
+
+3 Effects: The base engine is initialized as if by its default constructor.
+
+```
+bool operator==(const A& a1, const A& a2);
+```
+
+4 Returns: true if a1's base engine is equal to a2's base engine. Otherwise returns false.
+
+§ 26.5.1.5
+
+```
+A::A(result_type s);
+Effects: The base engine is initialized with s.
+template<class Sseq> void A::A(Sseq q);
+Effects: The base engine is initialized with q.
+void seed();
+Effects: With b as the base engine, invokes b.seed().
+void seed(result_type s);
+Effects: With b as the base engine, invokes b.seed(s).
+template<class Sseq> void seed(Sseq q);
+Effects: With b as the base engine, invokes b.seed(q).
+```
+
+A shall also satisfy the following additional requirements:
+
+- The complexity of each function shall not exceed the complexity of the corresponding function applied to the base engine.
+- The state of A shall include the state of its base engine. The size of A's state shall be no less than the size of the base engine.
+- Copying A's state (e.g., during copy construction or copy assignment) shall include copying the state of the base engine of A.
+- The textual representation of A shall include the textual representation of its base engine.
+
+## 26.5.1.6 Random number distribution requirements
+
+1 A random number distribution (commonly shortened to distribution) d of type D is a function object returning values that are distributed according to an associated mathematical probability density function p(z) or according to an associated discrete probability function P(z_i). A distribution's specification identifies its associated probability function p(z) or P(z_i).
+
+2 An associated probability function is typically expressed using certain externally-supplied quantities known as the parameters of the distribution. Such distribution parameters are identified in this context by writing, for example, p(z | a, b) or P(z_i | a, b), to name specific parameters, or by writing, for example, p(z | {p}) or P(z_i | {p}), to denote a distribution's parameters p taken as a whole.
+
+3 A class D satisfies the requirements of a random number distribution if the expressions shown in Table 118 are valid and have the indicated semantics, and if D and its associated types also satisfy all other requirements of this section 26.5.1.6. In that Table and throughout this section,
+
+- T is the type named by D's associated result_type;
+- P is the type named by D's associated param_type;
+- d is a value of D, and x and y are (possibly const) values of D;
+- glb and ub are values of T respectively corresponding to the greatest lower bound and the least upper bound on the values potentially returned by d's operator(), as determined by the current values of d's parameters;
+- p is a (possibly const) value of P;
+- g, g1, and g2 are values of a type satisfying the requirements of a uniform random number generator [26.5.1.3];
+- os is an lvalue of the type of some class template specialization basic_ostream<charT, traits>; and
+- `is` is an lvalue of the type of some class template specialization basic_istream<charT, traits>;
+
+where charT and traits are constrained according to Clauses 21 and 27.
+
+### Table 118 — Random number distribution requirements
+
+| Expression | Return type | Pre/post-condition | Complexity |
+| :--- | :--- | :--- | :--- |
+| D::result_type | T | T is an arithmetic type (3.9.1). | compile-time |
+| D::param_type | P | | compile-time |
+| D() | | Creates a distribution whose behavior is indistinguishable from that of any other newly default-constructed distribution of type D. | constant |
+| D(p) | | Creates a distribution whose behavior is indistinguishable from that of a distribution newly constructed directly from the values used to construct p. | same as p's construction |
+| d.reset() | void | Subsequent uses of d do not depend on values produced by any engine prior to invoking reset. | constant |
+| x.param() | P | Returns a value p such that D(p).param() == p. | no worse than the complexity of D(p) |
+| d.param(p) | void | post: d.param() == p. | no worse than the complexity of D(p) |
+| d(g) | T | With p = d.param(), the sequence of numbers returned by successive invocations with the same object g is randomly distributed according to the associated p(z|{p}) or P(z_i|{p}) function. | amortized constant number of invocations of g |
+| d(g,p) | T | The sequence of numbers returned by successive invocations with the same objects g and p is randomly distributed according to the associated p(z|{p}) or P(z_i|{p}) function. | amortized constant number of invocations of g |
+| x.min() | T | Returns glb. | constant |
+| x.max() | T | Returns lub. | constant |
+| `x == y` | `bool` | This operator is an equivalence relation. Returns true if x.param() == y.param() and S1 == S2, where S1 and S2 are the infinite sequences of values that would be generated, respectively, by repeated future calls to x(g1) and y(g2) whenever g1 == g2. Otherwise returns false. | constant |
+| `x != y` | `bool` | !(x == y). | same as x == y. |
+| `os << x` | reference to the type of os | Writes to os a textual representation for the parameters and the additional internal data of x. Post: The os.fmtflags and fill character are unchanged. | |
+| `is >> d` | reference to the type of is | Restores from is the parameters and additional internal data of the value d. If bad input is encountered, ensures that d is unchanged by the operation and calls is.setstate(ios::failbit) (which may throw ios::failure [27.5.5.4]). pre: is provides a textual representation that was previously written using an os whose imbued locale and whose type's template specialization arguments charT and traits were the same as those of is. post: The is.fmtflags are unchanged. | |
+
+4 D shall satisfy the requirements of CopyConstructible (Table 21) and CopyAssignable (Table 23) types.
+
+5 The sequence of numbers produced by repeated invocations of d(g) shall be independent of any invocation of os << d or of any const member function of D between any of the invocations d(g).
+
+6 If a textual representation is written using os << x and that representation is restored into the same or a different object y of the same type using is >> y, repeated invocations of y(g) shall produce the same sequence of numbers as would repeated invocations of x(g).
+
+7 It is unspecified whether D::param_type is declared as a (nested) class or via a typedef. In this subclause 26.5, declarations of D::param_type are in the form of typedefs for convenience of exposition only.
+
+8 P shall satisfy the requirements of CopyConstructible (Table 21), CopyAssignable (Table 23), and EqualityComparable (Table 17) types.
+
+§ 26.5.1.6
