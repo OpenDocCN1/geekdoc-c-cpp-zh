@@ -1210,6 +1210,7 @@
 +   [如何几乎不花钱构建自己的网站：商业与个人用途完全指南（如何开设并运营一家财务成功的……）](docs/how-to-build-your-own-web-site-with-little-or-no-money-the-c/README.md)
 +   [C++ 语言编程与面向对象编程指南](docs/how-to-code-in-the-c-language-and-learn-object-oriented-prog/README.md)
 +   [C++ 语言 Windows 编程与应用程序接口学习指南](docs/how-to-code-in-windows-and-learn-application-program-interfa/README.md)
++   [Java 使用指南](docs/how-to-program-using-java/README.md)
 +   [如何开始编程：初学者指南，基础术语与概念：C++ 编程入门指南](docs/how-to-start-programming-easy-guides-for-beginners-fundament/README.md)
 +   [如何像计算机科学家一样思考：C++ 版本](docs/how-to-think-like-a-computer-scientist-c-version/README.md)
 +   [像计算机科学家一样思考：Python 3 学习指南](docs/how-to-think-like-a-computer-scientist-learning-with-python-/README.md)
