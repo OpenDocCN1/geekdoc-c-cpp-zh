@@ -1,0 +1,1 @@
+The student thought for a minute and then asked, "If I type WALK, will it go slower?"
