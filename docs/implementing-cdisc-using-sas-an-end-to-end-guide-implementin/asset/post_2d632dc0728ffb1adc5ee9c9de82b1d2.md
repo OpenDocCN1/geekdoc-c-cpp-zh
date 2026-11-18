@@ -1,0 +1,296 @@
+
+## Base SAS (continued)
+- creating SDTM codelist SAS format catalog 31-32
+- creating SDTM study day variable 36-37
+- creating SDTM-DTC variable 35-36
+- define.xml 66-71
+- demographics dataset 211-212
+- dosing dataset 212-214
+- implementing CDISC SDTM with 29-55
+- laboratory dataset 215-221
+- macros and tools for SDTM conversions 30-38
+- pain scores dataset 221-222
+- sorting final SDTM domain dataset 37-38
+- source data programs 210-222
+- BASE variable 130
+- BDS (Basic Data Structure) 10, 128-130
+- bilirubin (BILI) 176
+- BLAs (Biologic License Applications) 2
+- BRIDG (Biomedical Research Integrated Domain Group) 205
+- building
+  - See also creating
+  - SDTM datasets 32-35, 38-54, 61-66
+  - special purpose DM 38-42, 63-66, 89-97
+  - SUPPPDM domains 38-42, 63-66, 89-97
+- BY DISPLAYID NOTSORTED statement 250
+- BY variable 176
+
+## C
+- case report form (CRF) 1
+- Case Report Tabulation Data Definition Specification (CRT-DDS or define.xml) final version 1.0 (website) 15
+- CDASH (Clinical Data Acquisition Standards Harmonization Standard) 5
+- CDER Common Issues document 3, 196
+- CDISC
+  - benefits of using data 171
+  - data review and analysis 171, 172-183, 183-185
+  - future directions 207
+  - implementing SDTM with Base SAS 29-55, 146-150
+  - model versioning 206-207
+  - reasons for using 1-3
+  - scenarios for implementing standards 10-11
+  - website 8, 19, 107
+- CDISC Published metadata 74
+- &CFB macro 130
+- challenges, with data integration 188-189
+- character variable 21
+- CHG variable 130
+- CLASS statement 16
+- Clinical Data Acquisition Standards Harmonization (CDASH) Standard 5
+- clinical standards setup, for Study XYZ123 58-61
+- clinical studies, defining 79-82
+- Clinical Trials Repository (CTR) 206
+- CNSR variable 133
+- CODEDVALUE metadata 20
+- Codelist metadata
+  - ADaM (Analysis Data Model) metadata 232
+  - SDTM (Study Data Tabulation Model) 19-21, 226-228
+- CODELISTDICTIONARY metadata 20
+- CODELISTNAME metadata 18, 20, 23
+- CODELISTVERSION metadata 21
+- coding dictionaries 194-195
+- command-line mode, running OpenCDISC Validator in 158-162
+- COMMENT metadata 17, 22, 108
+- comment-specific metadata 75
+- COMPLETED STUDY variable 133
+- Computational Method metadata
+  - ADaM (Analysis Data Model) metadata 232
+  - SDTM (Study Data Tabulation Model) 24-25, 228
+- COMPUTATIONALMETHODOID metadata 108
+- COMPUTATIONMETHOD metadata 24
+- COMPUTATIONMETHODOID metadata 18, 22, 24
+- -config option 160
+- CONFIG parameter 167
+- -config=define= option 160
+- configuration files, modifying 156-158
+- CONTENTS procedure 95
+- converting between native SAS and version 5.0 transport files 199-200
+- copying SDTM 3.1.2 standard to XYZ123 58
+- CQ01NAM variable 131, 132
+- creating
+  - See also building
+  - Adverse Events events domain (AE) 47-49, 97-98
+  - define file generation programs 67-71
+  - define file metadata 66-67
+  - define.xml 25-26, 66-71, 103-105, 113
+  - efficacy dataset (ADEF) 128-130
+  - empty SDTM domain dataset 32-35
+  - EX (Exposure Interventions) domain 49-51, 100
+  - LB (Laboratory Findings) domain 42-45, 100-101
+  - SAS format catalog 31-32
+  - SDTM domains 89-103
+  - SDTM study day variable 36-37
+  - SDTM-DTC date variable 35-36
+  - Trial Design Model domains 51-54, 101
+  - XP (Pain Scale Customized Findings) domain 45-47, 99-100
+- CRF (case report form) 1
+- CRIT1 text string 109, 115
+- CRIT1FL variable 115, 130, 184
+- CROs 2, 4
+- CTR (Clinical Trials Repository) 206
+- customized code, using in SDTM production 101-102
+- customizing, in JMP Clinical 181-183
+
+## D
+- data integration challenges 188-189
+  - strategies 189-195
+  - submission tools and 195-200
+- DATA step 250, 251
+- DATA step code 102, 119, 130
+- &DATALIST macro 198
+- DATA_NULL_ step 250
+- dataset creator, emptying via SAS clinical standards toolkit 61-62
+- datasets
+  - ADaM (Analysis Data Model) 183-185
+  - EMPTY ** dataset 34
+  - Empty SDTM domain 32-35
+  - EMPTY_ADEF 130
+  - FORMATDATA 84, 92, 93
+  - Subject-Level (ADSL) 125-128, 190-192
+  - SUPP 124
+  - SUPPQUAL 124
+  - Time-to-Event Analysis (ADTTE) 133-136
+  - Validation Control 140-141
+  - WORK 124
+- DATASETS parameter 168
+- date conversions 118-120
+- date variable 17
+- datetime conversions 118-120
+- datetime variable 17
+- Define Header metadata
+  - ADaM (Analysis Data Model) metadata 229
+  - SDTM (Study Data Tabulation Model) 228
+- DEFINE parameter 167
+- define.xml
+  - ADaM (Analysis Data Model) 107-108
+  - Base SAS 66-71
+  - building 25-26, 66-71, 103-105, 113
+  - creating generation programs 67-71
+  - defining file creation SAS program 26 defining file header metadata 26
+  - metadata 66-67
+  - navigation 113-116
+  - rendering 113-116
+  - SAS Clinical Standards Toolkit 66-71
+  - using SAS Clinical Data Integration to create 103-105
+- defining
+  - clinical studies and subfolders 79-82
+  - file creation SAS program 26
+  - file header metadata 26
+  - target SDTM datasets 85-87
+- DEMOGRAPHIC TRT variable 32
+- demographics dataset source data programs 211-212
+- DILI (drug-induced liver injury) 176
+- %DIRDELIM macro 199
+- DISPLAYFORMAT metadata 18, 22
+- DISPLAYID metadata 111, 112
+- DISPLAYNAME metadata 111
+- DOCLEAFID metadata 250
+- DOCTITLE metadata 250
+- DOCUMENTATION metadata 108, 111, 112, 250
+- DOMAIN metadata 17
+- domain sorting, via SAS clinical standards toolkit 62
+- DOMAINKEYS metadata 15
+- DOMAINS parameter 121-124
+- dosing dataset source data programs 212-214
+- DO-WHILE loop 198, 251
+- drug-induced liver injury (DILI) 176
+- Drug-Induced Liver Injury: Premarketing Clinical Evaluation (FDA) 176
+- %DTC2D2T macro 126, 130, 132
+
+## E
+- eCTD (FDA) 3
+- EDC (electronic data capture) systems 4
+- editing
+  - XYZ123 metadata 58-59
+  - XYZ123 SAS clinical standards toolkit control files 59-60
+- efficacy dataset (ADEF), creating 128-130
+- electronic data capture (EDC) systems 4
+- EMPTY ** dataset 34
+- Empty SDTM domain dataset, creating 32-35
+- EMPTY_ADEF dataset 130
+- evaluating Report file and Report results 152-156
+- EVNTDESC variable 133
+- EVS (NCI Enterprise Vocabulary Services) 19
+- EX (Exposure Interventions) domain, creating 49-51, 100
+- exchanging non-clinical data 203-204
+- EXIT command 161
+- External Links metadata 234
+- externalxml 69
+- External transformation 90-91
+
+## F
+- FDA
+  - documents and events in support of data standards 3
+  - Janus 206
+  - Safety and Innovation ACT (FDASIA) 206
+  - use of OpenCDISC Validator by 150-151
+- FDASIA (FDA Safety and Innovation Act) 206
+- file creation SAS program, defining 26
+- file header metadata, defining 26
+- FILEOID metadata 26
+- FILES parameter 167
+- final SDTM domain dataset, sorting 37-38
+- float variable 17, 20
+- FORMATDATA dataset 84, 92, 93
+- %FROMEXP macro 200
+
+## G
+- governance, need for 5-6
+- Guidance for Industry: Integrated Summary of Effectiveness (FDA) 188
+- Guidance for Industry: Premarketing Risk Assessment (FDA) 188
+
+## H
+- Healthcare Link (website) 207
+- HL7 (Health Level Seven International) 204-205
+- HTMLLENCODE statement 250
+- Hy's Law Screening routine 176-180
+
+## I
+- ICH M4E(R1)-Clinical Overview and Clinical Summary of Module 2 188
+- IDVAR Variable 124
+- IHE (Integrating the Healthcare Enterprise) 207
+- implementation guide (ADaM IG version 1.0) 8-11
+- implementation strategies
+  - ADaM considerations 8-11
+  - CDASH 5
+  - CDISC 1-3
+  - models 4
+  - need for governance 5-6
+  - SDTM considerations 6-8
+- implementing
+  - ADaM 117-137
+  - CDISC SDTM with Base SAS 29-55
+- IMPORT procedure 101, 250
+- INDEX Variable 100
+- installing OpenCDISC Validator 151
+- integer variable 17, 20
+- integrated summary of efficacy 187
+- integrated summary of safety 187
+- Integrating the Healthcare Enterprise (IHE) 207
+- integration 187
+- ISO 8601 date conversions 118-120
+- IRESERVEDCDATA metadata 15
+- ITEMOID metadata 250
+
+## J
+- Janus 206
+- JMP Clinical
+  - customizing 181-183
+  - getting started 172-176
+  - patient profiles 180-181
+  - safety analyses 176-180
+  - safety evaluations with 172-183
+
+## K
+- Kaplan Meier estimates 184
+- KEEPSTRING macro 34
+
+## L
+- LABEL metadata 15, 17, 22
+- laboratory source data programs 215-221
+- LB (Laboratory Findings) domain, creating 42-45, 100-101
+- LBCAT variable 101
+- LBTEST variable 101
+- LBTESTCD variable 101
+- LEAFID variable 112, 250
+- LEAFRELPATH variable 250
+- LENGTH statement 17, 22
+- library 32, 38, 42, 45, 47, 49, 63
+- LIFETEST procedure 184
+- LLT (lower-level term) 194
+- Lookup transformation 92-94
+
+## M
+- macros
+  - &ADFKEEPSTRING 130
+  - &ADSLKEEPSTRING 127
+  - &CFB 130
+  - &DATALIST 198
+  - %DIRDELIM 199
+  - %DTC2D2T 126, 130, 132
+  - %FROMEXP 200
+  - KEEPSTRING macro 34
+  - make_codelist_format.sas 30
+  - make_cd_date.sas 30
+  - make_empty_dataset.sas 30
+  - %make_define_SAS 235-251
+  - %MAKE_EMPTY_DATASET 126-127
+  - %MAKE_SORT_ORDER 127
+  - make_sdm_dmy.sas 30
+  - make_sort_order.sas 30
+  - MAXLENGTH 196-198
+  - %MAXLENGTH129 199, 201
+  - %MERGSUPP 121-124, 126, 200
+  - running OpenCDISC Validator as a 165-167
+  - %run_opendisc 201
+  - for SDTM conversions 30-38
+  - &SeverityVarMH 182

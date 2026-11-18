@@ -1,0 +1,15 @@
+# About This Book
+
+# Background
+
+The Clinical Data Interchange Standards Consortium (CDISC) started in 1997 as a global, open, multidisciplinary, non-profit organization focused on establishing standards to support the acquisition, exchange, submission and archival of clinical research data and metadata. The mission of CDISC is “to develop and support global, platform-independent data standards that enable information system interoperability to improve medical research and related areas of healthcare.”
+
+CDISC standards are promoted as being “vendor-neutral, platform-independent and freely available via the CDISC website.” When one speaks of clinical research data, however, one particular vendor often comes to mind. SAS software has been used for analyzing, summarizing, and reporting clinical trial data since the early 1980s. The US Food and Drug Administration (FDA) has required that electronic data provided to them in marketing approval submissions be formatted in the SAS version 5.0 transport file format. Although this format is now an open standard accepted by many types of software, it has played a role in establishing and maintaining SAS as the industry standard in the pharmaceutical industry for numerous tasks relating to clinical trial data.
+
+The flagship standard developed by a CDISC working group is the Study Data Tabulation Model (SDTM). The term “tabulation” has its origins in the code of federal regulations (CFR) regarding what is required in New Drug Applications (NDAs). Specifically, 21 CFR 314.50 describes case report tabulations (CRTs) as “data on each patient in each study” that are “pertinent to a review of the drug’s safety or effectiveness.” Originally, these tabulations were generated as listings on paper. However, by the late 1990s, electronic data sets were playing an increasing role in new drug reviews. As a result, the SDTM was developed as a standard data format for the electronic submission of these required tabulations.
+
+Since the inception of CDISC, its bond with SAS and SAS users in the pharmaceutical industry has been a natural marriage. Over the past decade, as CDISC standards have built up momentum in terms of stabilizing and gaining regulatory approval and preference, SAS programmers have played an increasing role in the complete life-cycle of clinical trial data—from collection, to analyzing, reporting, documenting, validating, submitting, and archiving data, and all the steps in between. As such, the time seems right to provide an end-to-end handbook for SAS users in the pharmaceutical industry who are working with CDISC standards.
+
+# Is This Book for You?
+
+Any manager or user of clinical trial data in this day and age is likely to benefit from knowing how to either put data into a CDISC standard or analyzing and finding data once it is in a CDISC

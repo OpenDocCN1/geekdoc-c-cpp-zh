@@ -1,0 +1,60 @@
+| ID | Visit | Domain | Test | Unit | Val1 | Val2 | Val3 | Date |
+|---|---|---|---|---|---|---|---|---|
+| 202 | 1 | CHEMISTRY | ALBUMIN | g/dL | 4.3 | 3.4 | 5.4 | 04/20/2010 |
+| 202 | 2 | CHEMISTRY | ALBUMIN | g/dL | 5.3 | 3.4 | 5.4 | 07/20/2010 |
+| 202 | 0 | CHEMISTRY | TOTAL PROT | g/dL | 6.2 | 6.0 | 8.3 | 01/23/2010 |
+| 202 | 1 | CHEMISTRY | TOTAL PROT | g/dL | 7.2 | 6.0 | 8.3 | 04/20/2010 |
+| 202 | 2 | CHEMISTRY | TOTAL PROT | g/dL | 8.3 | 6.0 | 8.3 | 07/20/2010 |
+| 203 | 0 | HEMATOLOGY | HEMATOCRIT | % | 39 | 35 | 49 | 06/10/2010 |
+| 203 | 1 | HEMATOLOGY | HEMATOCRIT | % | 53 | 35 | 49 | 09/01/2010 |
+| 203 | 2 | HEMATOLOGY | HEMATOCRIT | % | 57 | 35 | 49 | 11/28/2010 |
+| 203 | 0 | HEMATOLOGY | HEMOGLOBIN | g/dL | 13.0 | 11.7 | 15.9 | 06/10/2010 |
+| 203 | 1 | HEMATOLOGY | HEMOGLOBIN | g/dL | 17.3 | 11.7 | 15.9 | 09/01/2010 |
+| 203 | 2 | HEMATOLOGY | HEMOGLOBIN | g/dL | 17.3 | 11.7 | 15.9 | 11/28/2010 |
+| 203 | 0 | CHEMISTRY | AST (SGOT) | IU/L | 17 | 10 | 34 | 06/10/2010 |
+| 203 | 1 | CHEMISTRY | AST (SGOT) | IU/L | 10 | 10 | 34 | 09/01/2010 |
+| 203 | 2 | CHEMISTRY | AST (SGOT) | IU/L | 33 | 10 | 34 | 11/28/2010 |
+| 203 | 0 | CHEMISTRY | ALT (SGPT) | IU/L | 8 | 5 | 35 | 06/10/2010 |
+| 203 | 1 | CHEMISTRY | ALT (SGPT) | IU/L | 12 | 5 | 35 | 09/01/2010 |
+| 203 | 2 | CHEMISTRY | ALT (SGPT) | IU/L | 22 | 5 | 35 | 11/28/2010 |
+| 203 | 0 | CHEMISTRY | ALK. PHOS. | IU/L | 22 | 20 | 140 | 06/10/2010 |
+| 203 | 1 | CHEMISTRY | ALK. PHOS. | IU/L | 33 | 20 | 140 | 09/01/2010 |
+| 203 | 2 | CHEMISTRY | ALK. PHOS. | IU/L | 56 | 20 | 140 | 11/28/2010 |
+| 203 | 0 | CHEMISTRY | GGT | IU/L | 12 | 0 | 51 | 06/10/2010 |
+| 203 | 1 | CHEMISTRY | GGT | IU/L | 33 | 0 | 51 | 09/01/2010 |
+| 203 | 2 | CHEMISTRY | GGT | IU/L | 29 | 0 | 51 | 11/28/2010 |
+| 203 | 0 | CHEMISTRY | DIRECT BILI | mg/dL | 0.1 | 0 | 0.3 | 06/10/2010 |
+| 203 | 1 | CHEMISTRY | DIRECT BILI | mg/dL | 0.2 | 0 | 0.3 | 09/01/2010 |
+| 203 | 2 | CHEMISTRY | DIRECT BILI | mg/dL | 0.3 | 0 | 0.3 | 11/28/2010 |
+| 203 | 0 | CHEMISTRY | TOTAL BILI | mg/dL | 1.0 | 0.3 | 1.9 | 06/10/2010 |
+| 203 | 1 | CHEMISTRY | TOTAL BILI | mg/dL | 0.4 | 0.3 | 1.9 | 09/01/2010 |
+| 203 | 2 | CHEMISTRY | TOTAL BILI | mg/dL | 1.2 | 0.3 | 1.9 | 11/28/2010 |
+| 203 | 0 | CHEMISTRY | ALBUMIN | g/dL | 3.6 | 3.4 | 5.4 | 06/10/2010 |
+| 203 | 1 | CHEMISTRY | ALBUMIN | g/dL | 4.8 | 3.4 | 5.4 | 09/01/2010 |
+| 203 | 2 | CHEMISTRY | ALBUMIN | g/dL | 5.4 | 3.4 | 5.4 | 11/28/2010 |
+| 203 | 0 | CHEMISTRY | TOTAL PROT | g/dL | 6.3 | 6.0 | 8.3 | 06/10/2010 |
+| 203 | 1 | CHEMISTRY | TOTAL PROT | g/dL | 7.4 | 6.0 | 8.3 | 09/01/2010 |
+| 203 | 2 | CHEMISTRY | TOTAL PROT | g/dL | 8.4 | 6.0 | 8.3 | 11/28/2010 |
+| 204 | 0 | HEMATOLOGY | HEMATOCRIT | % | 38 | 35 | 49 | 02/03/2010 |
+| 204 | 1 | HEMATOLOGY | HEMATOCRIT | % | 40 | 35 | 49 | 05/04/2010 |
+| 204 | 2 | HEMATOLOGY | HEMATOCRIT | % | 44 | 35 | 49 | 08/05/2010 |
+| 204 | 0 | HEMATOLOGY | HEMOGLOBIN | g/dL | 11.2 | 11.7 | 15.9 | 02/03/2010 |
+| 204 | 1 | HEMATOLOGY | HEMOGLOBIN | g/dL | 12.2 | 11.7 | 15.9 | 05/04/2010 |
+| 204 | 2 | HEMATOLOGY | HEMOGLOBIN | g/dL | 17.3 | 11.7 | 15.9 | 08/05/2010 |
+| 204 | 0 | CHEMISTRY | AST (SGOT) | IU/L | 20 | 10 | 34 | 02/03/2010 |
+| 204 | 1 | CHEMISTRY | AST (SGOT) | IU/L | 33 | 10 | 34 | 05/04/2010 |
+| 204 | 2 | CHEMISTRY | AST (SGOT) | IU/L | 45 | 10 | 34 | 08/05/2010 |
+| 204 | 0 | CHEMISTRY | ALT (SGPT) | IU/L | 10 | 5 | 35 | 02/03/2010 |
+| 204 | 1 | CHEMISTRY | ALT (SGPT) | IU/L | 10 | 5 | 35 | 05/04/2010 |
+| 204 | 2 | CHEMISTRY | ALT (SGPT) | IU/L | 20 | 5 | 35 | 08/05/2010 |
+| 204 | 0 | CHEMISTRY | ALT (SGPT) | IU/L | 40 | 5 | 35 | 08/05/2010 |
+| 204 | 2 | CHEMISTRY | ALT (SGPT) | IU/L | 30 | 20 | 140 | 02/03/2010 |
+| 204 | 0 | CHEMISTRY | ALT (SGPT) | IU/L | 32 | 5 | 35 | 02/03/2010 |
+| 204 | 2 | CHEMISTRY | ALT (SGPT) | IU/L | 32 | 20 | 140 | 02/03/2010 |
+| 204 | 0 | CHEMISTRY | ALK. PHOS. | IU/L | 40 | 20 | 140 | 02/03/2010 |
+| 204 | 1 | CHEMISTRY | ALK. PHOS. | IU/L | 32 | 20 | 140 | 05/04/2010 |
+| 204 | 2 | CHEMISTRY | ALK. PHOS. | IU/L | 32 | 20 | 140 | 08/05/2010 |
+| 204 | 0 | CHEMISTRY | ALK. PHOS. | IU/L | 32 | 20 | 140 | 02/03/2010 |
+| 204 | 1 | CHEMISTRY | ALK. PHOS. | IU/L | 32 | 20 | 140 | 05/04/2010 |
+| 204 | 2 | CHEMISTRY | ALK. PHOS. | IU/L | 32 | 20 | 140 | 08/05/2010 |
+| 204 | 0 | CHEMISTRY | GGT | IU/L | 32 | 0 | 51 | 02/03/2010 |

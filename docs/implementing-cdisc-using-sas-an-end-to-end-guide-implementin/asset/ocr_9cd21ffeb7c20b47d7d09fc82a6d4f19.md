@@ -1,0 +1,9 @@
+When trying to render or view the define.xml, remember that the style sheet file must exist in the same directory as the define file and the datasets in order for everything to function properly.
+
+Unfortunately, there are many factors that can create rendering problems when you try to view your define file in a browser. Certain combinations of the browser software, browser version, operating system, and security settings can all result in a blank or unreadable display. If you experience such problems in your computing environment, consider using a style sheet that does not use JavaScript, although even this is not guaranteed to resolve all issues.
+
+# Chapter Summary
+
+Thanks to the many similarities between SDTM and ADaM metadata, many of the spreadsheets used to capture SDTM metadata can also be used to capture ADaM metadata. Likewise, much of the same code used to create the SDTM define file can also be used for the ADaM define file. However, there is one notable piece of metadata that is unique to ADaM: analysis results metadata. In this chapter, we looked closely at the analysis results metadata and also discussed aspects of value-level metadata that are more specific to ADaM.
+
+As mentioned in Chapter 2, having your metadata in place before implementing a CDISC standard will help drive your process and ensure consistency. The same holds true for ADaM metadata, including analysis results metadata. Although certain features, such as links to CSR tables, will not be ready when you are first starting your implementation, certain things will (or can) be ready. Table numbers and titles, documentation, and programming code can be useful metadata components that serve as specifications that your ADaM data might eventually be QC’ed against.
