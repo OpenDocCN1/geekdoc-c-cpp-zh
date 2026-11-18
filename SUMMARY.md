@@ -1217,6 +1217,7 @@
 +   [如何使用 SPSS®：分析与解释的逐步指南](docs/how-to-use-spss-a-step-by-step-guide-to-analysis-and-interpr/README.md)
 +   [C 语言编程基础指南](docs/howstuffworks-the-basics-of-c-programming/README.md)
 +   [HTML 风格手册：超文本标记语言（包括 HTML5）的清晰简洁参考指南 第四版](docs/html-manual-of-style-a-clear-concise-reference-for-hypertext/README.md)
++   [HTML 到 MadCap Flare：内容迁移和维护自动化指南](docs/html-to-madcap-flare-a-guide-to-automating-content-migration/README.md)
 +   [HTML5 和 CSS3 图解完全指南](docs/html5-and-css3-illustrated-complete/README.md)
 +   [Html5 开发：入门初学者指南（第 2 卷）](docs/html5-development-the-beginning-beginners-guide-volume-2/README.md)
 +   [使用 Construct 2 从零开始 HTML5 游戏开发](docs/html5-game-development-from-the-ground-up-with-construct-2/README.md)
