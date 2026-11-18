@@ -1,0 +1,276 @@
+
+## required attribute
+
+- creating sign-up form, 122–125
+- email input type, 98–99
+- form validation, 95, 116
+
+## :required class, CSS3, 121
+
+- resetGroceryList method, database storage, 288, 292–293
+- Resets, CSS, 57
+- restore method, canvas, 151
+- results attribute, search input type, 101
+- Reverse geocoding, 232
+- reversed attribute, ol element, 40–41, 53
+- reverseGeoCode function, PositionOptions, 244–245
+- Rewind button, custom video controls, 186
+- rotate function, CSS transform property, 84–86
+- rotate method, canvas, 150–151, 154
+- Rules, writing validation, 117
+
+## S
+
+- s element, 39
+- Safari. See Browser support
+- save method, canvas, 151
+- scale function, CSS transform property, 86
+- scale method, canvas, 151
+- Script tags, tweet notifications, 348
+- Search form
+  - create with input type="search", 101–102
+  - header element for, 5
+- search input type
+  - creating search form, 101–102
+  - using autofocus, 114–115
+- Search results page, 25–29
+- section element
+  - creating news home page, 23–25
+  - creating search results page, 27
+  - grouping content, 12–14
+  - making document outline, 21
+  - using article element vs., 14–15
+
+## Security
+
+- browser cache, 334
+- data storage issues on client side, 260–261
+- File API, 360
+- Notification API permissions, 343
+- testing history, 225–228
+
+## SECURITY_ERR, FileReader, 373, 378
+
+- select element, streaming radio player, 200–201, 205
+- Selectvizr, 72
+- Selectors, new CSS3, 72
+- Semantic information, adding with Microdata, 47–49
+- sendAllConnections function, shared web worker, 315–316
+- sendMessage method, Messaging API, 396–397
+- sendNumber function, shared web worker, 313, 317
+- Session history, 207
+
+## Session storage
+
+- getting and setting, 263–264
+- key/value pairs, 261–262
+- local storage vs., 259
+- origin-based security for, 260
+- running recipes for, 270
+- styling from, 266–271
+- viewing with Chrome's Developer Tools, 265–266
+- web database storage vs., 284
+
+## Sessions
+
+- database storage across, 260
+- local storage across, 259–260
+- setData attribute, DataTransfer, 320
+- setItem method, client-side storage, 261–264
+- setLocation function, PositionOptions, 244
+- setPermission function
+  - Notification API, 344–347
+  - tweet notifications, 349
+- setStation function, streaming radio, 197, 201, 205
+- shadow effect, 135
+- shadowBlur method, shapes, 135–137
+- shadowColor method, shapes, 135–137
+- shadowOffsetX method, shapes, 135–137
+- shadowOffsetY method, shapes, 135–137
+- Shapes, 135, 137–138
+- Shared web workers, 302, 311–318
+- shoppingdb var declaration, database storage, 287, 289
+- showDepartments function, database storage, 288
+- showFile function, previewing images, 368, 370, 372
+- showGrid function, laying grid on canvas, 131, 133
+- showGroceryItems function, database storage, 288, 291, 293–295
+- Sidebar
+  - creating with aside element, 15–17
+  - grouping navigation with nav, 9–10
+  - local storage events, 275–283
+- Sign-up forms, 121–125
+- Site header, creating, 5–7
+- Site owner, within footer, 17
+- Site terms and conditions, within footer, 17
+- size property, File API, 359, 362
+- skew function, CSS transform property, 86
+- Slider control, 106–107
+- small element, 44
+- Smartphones, 75–76
+- Socket connections. See WebSocket API
+- source element
+  - displaying video formats, 166–167
+  - enabling audio for all browsers, 188–190
+- Specifications, File API extended, 381–382
+- Sprite map, animating, 147–150
+- SQLite database
+  - storage, 260
+  - using web database for grocery list, 287
+  - Web SQL Database API based on, 283–284
+- Squares, drawing, 135–136
+- src attribute
+  - audio element, 190
+  - video element, 170
+- Stack, history
+  - adding to history with pushState, 207
+  - changing page history, 220
+  - defined, 207
+  - replacing current history state, 218
+- start attribute, of element, 40–41
+- startAnimation function, sprite map, 147–149
+- startWatch function, watchPosition, 251, 256
+- startWorkerThread function, web worker, 304–307
+- stateInfo div
+  - creating image viewer, 212–213
+  - popping state in image viewer, 215–216
+  - pushing and popping of history state, 216
+  - replacing current history state, 217–218
+- step attribute
+  - limiting form entries, 118
+  - number input type, 105–106
+  - range input type, 105–106
+- stepDegrees method, animating Image, 154
+- stopAnimation function, sprite map, 147–149
+- Storage. See Client-side storage
+- storageEvent attributes, local storage, 275
+- Streaming audio, 197–206
+  - streamPlaying function, streaming radio, 200–201, 206
+- stringify method, JSON
+  - changing page history, 219
+  - popping state in image viewer, 215
+  - pushing pages with data, 222, 224
+- stroke effect, canvas tools, 135
+- stroke method, canvas lines, 138
+- strokeRect method, rectangles, 136
+- strokeStyle method, shapes, 135–137
+- strokeText method, canvas, 144
+- strong element, 44–45
+- Structural elements, new
+  - article, 11–12
+  - article vs. section, 14–15
+  - build news page, 21–25
+  - build search results page, 25–29
+  - build starter document, 2–4
+  - correct structure with HTML5 Outliner, 19–21
+  - create navigation with nav, 8–10
+  - create sidebar with aside, 15–17
+  - create site header with header, 5–7 footer, 17–19
+  - group content with section, 12–14
+  - group headings with hgroup, 7–8
+  - overview of, 1
+  - where new elements come from, 4–5
+- Stylize
+  - rectangles and squares, 135–137
+  - from session storage, 266–271
+  - video subtitles, 173–176
+  - web forms, 119–121
+- Subtitles, video, 173–176
+- successCallback parameter
+  - getCurrentPosition, 233
+  - watchPosition, 250, 251
+- summary element, within details element, 35–36
+- .svg (SVG) font file format, 78
+- swapCache function, application cache API, 341
+- Syntax
+  - HTML5 writing style, 3
+  - XHTML rules, xxiii
+- SYNTAX_ERR, Web SQL Database API, 286
+
+## T
+
+- Table of contents, show/hide, 36–37
+- Tags, HTML4, 62–66
+- Task completion, tracking, 111–112
+- tel input type
+  - contact form, 99
+  - sign-up form, 122–125
+- terminateWorker function, 304–306
+- Testing
+  - browsers for HTML5 features, 57–59
+  - history security, 225–228
+  - notifications, 346
+- Text
+  - adding to canvas, 144
+  - form placeholder, 109–110
+  - text input type, 96, 122–125
+  - text-level elements. See grouping or text-level elements
+- textReader, FileReader, 374–376
+- Themes
+  - setting in session storage, 266–270
+  - showing, 268–270
+- Third party libraries, HTML5, xxviii
+- Threading. See Web Workers API
+- Time controls, calendar, 101–105
+- time element
+  - date and time with, 34–35
+  - marking article page with comments, 53
+- time input type, calendar, 104
+- Time zones, calendar, 103
+- Timeout
+  - notifications, 352, 356
+  - PositionOptions, 243
+- TIMEOUT error code
+  - getCurrentPosition, 241
+  - Messaging API, 397
+  - PositionOptions, 247
+  - watchPosition, 254
+- Timeout error, Geolocation API, 237
+- timestamp, GetCurrentPosition, 239
+- title parameter
+  - pushState method, 208–209
+  - replaceState method, 216–218
+- Toggle, with details element, 35–37
+- Tools, canvas, 134
+- toString built-in method, viewing session storage, 265
+- total attribute, onprogress event, 374
+- Towers of Hanoi game, 325
+- track element, 173–174
+- transaction method, Web SQL Database API, 284–285
+- Transformations
+  - canvas tools for, 150–151
+  - CSS3, 84–89
+- Transitions, CSS3, 84–89, 94
+- translate function
+  - canvas, 151, 154
+  - CSS transform property, 86
+- Transparency effect, canvas tools, 135
+- .ttf (TrueType/OpenType) font file format, 78
+- TWEET message, tweet notifications, 355–356
+- Tweet notification page, 348–356
+- Twitter REST API, 348
+- Twitter, tweet notification page, 348–356
+- Twitter, notifications, 349–350, 353, 355
+- type attribute, Network Information API, 397
+- type attribute, ol element, 40–42
+- type property, File API, 359, 362
+- type services, CSS3, 79–80
+- TypeKit service, 80
+
+## U
+
+- UNKNOWN_ERROR code
+  - getCurrentPosition, 242
+  - Messaging API, 397
+  - PositionOptions, 247
+  - watchPosition, 254
+- Unordered lists, marking up navigation, 8
+- updateAverage function, shared web worker, 315–316
+- updateNote function, local storage, 276–281
+- updateNoteBoard function, local storage, 276–281
+- updateready event, application cache API, 341
+- Updates
+  - cache, via manifest file, 337
+  - contacts in Contact API, 391
+  - updateStatus function, WebSocket API, 299–301
+- Uploads, multiple file, 115
+- Uppercase, syntax writing style, 3

@@ -1220,6 +1220,7 @@
 +   [HTML 到 MadCap Flare：内容迁移和维护自动化指南](docs/html-to-madcap-flare-a-guide-to-automating-content-migration/README.md)
 +   [现实世界的 HTML5 和 CSS3：强大的 HTML5 和 CSS3 技术，今日即可使用](docs/html5-and-css3-for-the-real-world-powerful-html5-and-css3-te/README.md)
 +   [HTML5 和 CSS3 图解完全指南](docs/html5-and-css3-illustrated-complete/README.md)
++   [HTML5 开发者秘籍（开发者丛书）](docs/html5-developers-cookbook-developers-library/README.md)
 +   [Html5 开发：入门初学者指南（第 2 卷）](docs/html5-development-the-beginning-beginners-guide-volume-2/README.md)
 +   [使用 Construct 2 从零开始 HTML5 游戏开发](docs/html5-game-development-from-the-ground-up-with-construct-2/README.md)
 +   [HTML5 规范指南](docs/html5-specification/README.md)

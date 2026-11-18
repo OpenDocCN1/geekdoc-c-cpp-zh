@@ -1,0 +1,3 @@
+# Summary
+
+Summary chapter In this chapter, you learned about some of the smaller API extensions. The drag and drop, offline storage, and notifications APIs provide the means to greatly improve the user experience with both websites and applications. The APIs provide a higher level of integration that is quickly removing the differences between the browser experience and native applications. It will be interesting to see how these API extensions are used in the future.
