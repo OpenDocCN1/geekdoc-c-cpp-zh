@@ -1,0 +1,3339 @@
+- pgno: 0
+  md: '# # Important concept of Arduino Programming for Beginners
+
+
+    +   - Identifier
+
+    +   - Variable
+
+    +   - Keyword
+
+    +   - Data Type
+
+    +   - Loops
+
+
+    ![](img/4e2bd9c264a56d2f48e837cfc3e4ff7d_0_0.png)
+
+
+    ![](img/4e2bd9c264a56d2f48e837cfc3e4ff7d_0_1.png)
+
+
+    Vijay Verma'
+  merge: -1
+  img_proc: true
+- pgno: 1
+  md: '# # Important Concept of Arduino Programming for Beginners
+
+
+    ![](img/4e2bd9c264a56d2f48e837cfc3e4ff7d_1_0.png)
+
+
+    ![](img/4e2bd9c264a56d2f48e837cfc3e4ff7d_1_1.png)
+
+
+    ![](img/4e2bd9c264a56d2f48e837cfc3e4ff7d_1_2.png)
+
+
+    Vijay Verma'
+  merge: -1
+  img_proc: true
+- pgno: 2
+  md: '# Important Concept
+
+    of Arduino Programming for
+
+    Beginners
+
+
+    In this book all the important concepts of c language are explained, which
+
+    are more required in Arduino programming.
+
+
+    # Author
+
+
+    Vijay Verma
+
+
+    # Dedicate-
+
+
+    This book is for all those students who want to learn how to create
+
+    Arduino Program. And if you want to make projects based on your ideas,
+
+    then all of them can take help of this book. With the help of this book,
+
+    from 8 class students to 12 class students, it can get the basic knowledge
+
+    of Arduino projects. This book is also for all those students. Those who
+
+    either doing engineering or want to do engineering (Electronics
+
+    Engineering, Electronics Communication Engineering, Computer Science
+
+    Engineering, Information Technology Engineering). This book will help
+
+    them to complete their basic for all of them. After reading this book and
+
+    using all its formulas, you will found the increment in your knowledge,
+
+    And I can say this with conviction.'
+  merge: -1
+  img_proc: true
+- pgno: 3
+  md: '# Introduction
+
+
+    It is very important for all of you to know basic concepts of c language to understand
+    the programming of Arduino. Therefore, in this book important concepts of C language
+    are explained in details, the concepts which are more required in Arduino programming.
+
+
+    # C Basic Concept
+
+
+    C & C ++ is a computer based language. And computer language is the medium of
+    communication between humans and machines. So through these computer languages,
+    we can tell machines. What machine to do.
+
+
+    firstly we have to learn basic letters of language. Then with the help of those
+    basic letter we learn to make words. Then we will learn to form sentence with
+    help of words. When we learn to make sentences in a language, further we learn
+    to make programs in that language.
+
+
+    **BASIC LETTER-** The basic letter is as follows.
+
+
+    +   1- All letters from A to Z'
+  merge: -1
+  img_proc: true
+- pgno: 4
+  md: '+   2- All letters up to a to z
+
+
+    +   3- All symbols are also basic letter
+
+
+    # IDENTIFIERS-
+
+
+    In the C language, the words that are formed from the basic letter, are known
+    as Identifiers. These identifiers are categorized on the basis of their working.
+    But now we will talk about most probable three Identifiers which is still necessary.
+    i.e.
+
+
+    Constant, Variable, Keywords
+
+
+    # 1.Constant- Here it was asked for Constant Software. Each software manages some
+    information. So the information that the software manages, is called content for
+    it.
+
+
+    There are two types of constants. Primary Constant and Secondary Constant
+
+
+    # 1-Primary Constant-
+
+
+    Consists Integer constant, Real Constant and Character Constant
+
+
+    +   (a) Integer Constant- Integer constant is a number. But these are the numbers
+    which do not contain decimals. Like- 25,0,43, -55, etc.
+
+
+    +   (b) Real Constant- Real Constants are those numbers. In which there is decay.
+    Like- 21.4,3.56, -0.065,2.0, etc.
+
+
+    +   (c) Character Constant - Character constants are those in which single quotes
+    are placed above any symbol. Such as ''a'', ''B'', ''+'', ''_'', ''2'', etc.
+
+
+    (Note- ''-3'' is not a character constant because the condition of the character
+    constant is that it should have only one symbol.
+
+
+    # 2-Secondary Constant - Secondary constants are those. Which are made with the
+    help of primary constants.'
+  merge: -1
+  img_proc: true
+- pgno: 5
+  md: '**2-Variable -** " Variable in memory" is named that place. Where we have data.
+
+
+    **3-Keywords -** Each program has a lot of lines. Every single line have some
+    words. Every single word is identifiers. The compiler reads each word and creates
+    an object file. Thus every single word must be understand by compiler, the compiler
+    must understand every word. Only then it will be able to translate it. But if
+    we write the name of the variable in the program a compiler will not be able to
+    understand it. That''s why we need to comply the meaning of every single word
+    in the program. But we do not need to tell some words to the compiler. The compiler
+    already knows their meaning. Such words are known as keywords. There are 32 keywords
+    in C Language.
+
+
+    | Auto | double | Goto | signed | unsigned |
+
+    |---|---|---|---|---|
+
+    | Break | default | If | size of | Void |
+
+    | Case | enum | Int | Static | volatile |
+
+    | Char | else | Long | struct | while |
+
+    | Continue | extern | Register | switch | |
+
+    | Const | for | Return | typedef | |
+
+    | Do | float | Short | union | |
+
+
+    **Data Type -** There are five keywords in C language. Which are also known as
+    data type. Int, char, float, double, void. Data types can be other than these.
+    But we have to make them ourselves.
+
+
+    **Primitive Data Type -** Such words which are keyword as well as data type, Such
+    words are called primitive data type.
+
+
+    **Data Type Declaration -** We cannot use more than one data type in a line in
+    the program and the first word must be a data type. If we have written int first
+    then the compiler will understand that now we are going to create variables. Through
+    Data Type Declaration we decide how many variables we have to create.
+
+
+    # **Input/ Output Instruction-**
+
+
+    **Output Instruction-** In our program, a statement that runs, the message is
+    printed on the screen of the monitor, printing something on the screen will be
+    called output. The output that will be printed is called as Output Instruction
+    and for this we will use a Predefine Function called printf ().'
+  merge: -1
+  img_proc: true
+- pgno: 6
+  md: '# Printf()
+
+
+    +   * printf() is not a keyword.
+
+    +   * printf() is a predefine function.
+
+
+    # Function - function is a piece of code. We have to do many things in the program
+    again and again. For this, the functions in the library of C language are already
+    defined, we can use those functions. There are many more functions like printf
+    (). In a library called predefine functions. We can also use printf () to print
+    a message on screen and print the value of a variable. Ex-
+
+
+    ```
+
+    main()
+
+    {
+
+    Printf("Vijay Verma");
+
+    }
+
+    ```
+
+
+    # Escape Sequence - Symbols which start with backlash ''\'' are known as escape
+    sequence. These are of six types.
+
+
+    | \n | \t | \b | \\ | \" | \r |
+
+    |---|---|---|---|---|---|
+
+
+    +   * With the help of printf () we can print the value of any variable or expression.
+    Ex-
+
+
+    ```
+
+    main() {
+
+    int a=4,b=5;
+
+    printf("%d",a);
+
+    }
+
+    ```
+
+
+    > [Note- Action Statement will be written only after Declaration Statement]'
+  merge: -1
+  img_proc: true
+- pgno: 7
+  md: '"If we print the value of a in the program and if we write in ("a") then it
+    is wrong. This will print (a) but the value of (a) will not print. In the program
+    given a = 4, we have to print the value 4 of (a). So for this we will write ("%
+    d", a). This will print the value 4 of (a) on the screen. This is a special symbol
+    which does not print itself, but instead it prints the value of the variable or
+    the value of the expression. (%) Symbols starting with Percent are called format
+    specifiers. like-
+
+
+    | %d | Int |
+
+    | %f | Float |
+
+    | %c | Char |
+
+    | %lf | Double |
+
+
+    The type variable uses. The same type of specifier has to be used.
+
+
+    +   • If we want to print on the screen. a = 4 so
+
+
+    ```
+
+    main(){
+
+    Int a=4,b=5;
+
+    Clrscr();
+
+    Printf("a=%d",a);
+
+    }
+
+    ```
+
+
+    "So this will give the output a = 4"
+
+
+    +   • If we want to print on the screen. value of a is 4 then we will write in
+    the program.
+
+
+    ```
+
+    main(){
+
+    int a=4,b=5;
+
+    printf("value of a is %d",a);
+
+    }
+
+    ```
+
+
+    "So this will give the output value of a is 4 "
+
+
+    +   • If we want to print on the screen. We will write the value of a is 4 and
+    b is 5 in the program.
+
+
+    ```
+
+    main(){
+
+    int a=4,b=5;
+
+    printf("value of a is %d and b is %d",a,b);
+
+    }
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 8
+  md: '"So this will give the output value of a is 4 and b is 5"
+
+
+    +   • If we want to print on the screen. sum of 4 and 5 is 9 then we will write
+    in the program.
+
+
+    ```
+
+    main(){
+
+    int a=4,b=5;
+
+    printf("sum of %d and %d is %d",a,b,a+b);
+
+    }
+
+    ```
+
+
+    "So this will give the output sum of 4 and 5 is 9 "
+
+
+    # scanf()
+
+
+    +   • scanf() is not a keyword.
+
+    +   • scanf() is a predefined function
+
+
+    "Scanf ()''s job is to take data from the keyboard and store it in a variable"
+
+
+    scanf () will do three tasks first he will take the data from the keyboard, whatever
+    key we press, he will print the same on the screen and store the data in the variable
+    mentioned.
+
+
+    scanf () will take data until we press the Enter key
+
+
+    Ex- main(){
+
+
+    ```
+
+    int x;
+
+    printf("Enter a number");
+
+    scanf("%d",&x);
+
+    printf("square of %d is %d",x,x*x);
+
+    }
+
+    ```
+
+
+    Ans- When we run this program message will appear on the screen.'
+  merge: -1
+  img_proc: true
+- pgno: 9
+  md: '''Enter a number'', then we will enter a number. So the number we entered will
+    be stored in a variable named x And then the instruction that we have written
+    in print is x * x, so this will give the output Square of x is x * x If we enter
+    the number. 3 then the output will come Square of 3 i.e. 9
+
+
+    # Operator - Operator''s job is to perform the operation. Each operator needs
+    an operand to do his work. As shown in this picture
+
+
+    ![](img/4e2bd9c264a56d2f48e837cfc3e4ff7d_9_0.png)
+
+
+    # Arithmetic Instruction- Arithmetic instruction is an instruction with which
+    we manipulate data and we have to use operators to manipulate data manipulation
+    means manipulation.
+
+
+    +   • 3+4*5
+
+
+    If more than one operator is used in a statement. So we will understand which
+    operator to solve first in the precedence rule.
+
+
+    # Operator Groups-
+
+
+    According to the precedence rule, all operators will be solved in this order,
+    in which order we are declaring them.
+
+
+    +   • Unary Operator- They are unary operators. Those who need only one operand
+    to do their work. Like-, +, --, ++, -, sizeof
+
+
+    Here, they are not going to add and subtract (+) and (-). Here it is the symbol
+    that will tell whether the value is (+) or (-). Here it is all single operator
+    (++). It is also a single operator. We call it increment operator (-) It''s also
+    a sealing operator. We call it the dextrim operator.'
+  merge: -1
+  img_proc: true
+- pgno: 10
+  md: '# 2. Arithmetic Operator- These operators are of five types. Like *, /,%, +,
+    -
+
+
+    If arithmetic operators are engaged in more than one statement, then we need to
+    solve them from left to right order.
+
+
+    +   • If the statement is 3 + 4 -7, we will solve (+) first but the priority is
+    equal to both. But (+) has come before
+
+
+    +   • If the statement is 3-4 + 7, then (-) will be solved first but the priority
+    is equal to both. But (-) has come before
+
+
+    # 3.Bitwise Operator- These operators work on binary numbers. Bitwise Operators
+    have operands 0 and 1. There are six types of Bitwise Operator.
+
+
+    +   Bitwise AND &
+
+    +   Bitwise OR |
+
+    +   Bitwise XOR ^
+
+    +   Bitwise NOT ~
+
+    +   Right Shift>>
+
+    +   Left Shift<<
+
+
+    # 4.Relational Operator- These operators are of six types.
+
+
+    +   <,>,<=,>=
+
+    +   ==,!=
+
+
+    All these operators are written according to the priority.
+
+
+    +   • If a statement contains both <and ==. So first we will solve the <
+
+
+    +   • If a statement contains both <and>. So the one who comes to the left will
+    solve it first.
+
+
+    > (Note- The result of these operators is either 0 or 1.)
+
+
+    If condition is true then answer 1 will come and if condition is false then answer
+    will be 0.
+
+
+    +   1- If x = 3 <= 4; So its output will be 1, here the condition is true.
+
+
+    +   2- If x = 4! = 3; So its output will be 1, here the condition is true.
+
+
+    +   3- If I write x = 5> 4> 3; So its output will be 0, here the condition is
+    False. Because here 5> 4> 3 will have the first 5> 4 solvent because what is written
+    first is the first solvent. If it is true, then it will be Answer 1, then it'
+  merge: -1
+  img_proc: true
+- pgno: 11
+  md: 'will be left 1> 3, then it is False and Answer will be 0. Here the operators
+    are solved one by one. When an operator is solvent. Then he gets his result instead
+
+
+    5. Logical Operator- These operators are of three types.
+
+
+    +   - NOT !
+
+    +   - AND &&
+
+    +   - OR ||
+
+
+    These three operators are written in their ranking order, we have to use them
+    in that order only statement (NOT!) is also a unary operator.
+
+
+    # Control Instruction
+
+
+    ```
+
+    main(){
+
+    line 1;
+
+    line 2;
+
+    line 3;
+
+    line 4;
+
+    line 5;
+
+    line 6;
+
+    }
+
+    ```
+
+
+    When we create a program, we write several lines in the program. Now we have written
+    six lines here but we can write many more lines. When the program executes. So
+    the whole line is executed one by one. We can also call these lines instruction.
+    Now it is important to know who executes these instructions. When the processor
+    executes the first line. So we will say that the processor control is on the first
+    line. This means that the processor control goes from one line to another. The
+    processor''s'
+  merge: -1
+  img_proc: true
+- pgno: 12
+  md: 'control is on the line. So he is executing that line. When that line is executed
+    only then the processor will execute the next line. If we want to control the
+    processor control on the first line and the fifth line after the second line,
+    for this we will understand the Control Instructions. There are four types.
+
+
+    +   1. Decision Control Instruction
+
+    +   2. Iterative Control Instruction
+
+    +   3. Switch Control Instruction
+
+    +   4. goto Control Instruction
+
+
+    # Decision Control Instruction- We can implement this instruction in three ways.
+
+
+    +   • If
+
+    +   • If-else
+
+    +   • Conditional Operator(?:)
+
+
+    +   • if —
+
+
+    ```
+
+    main(){
+
+    printf("Hello");
+
+    printf("Bye");
+
+    }
+
+    ```
+
+
+    Its output will be HelloBye
+
+
+    > ''But we want it to be printf () bye, it should not execute and all lines should
+    be executed''
+
+
+    So for this we use Decision Control Instruction
+
+
+    In Decision Control Instruction, we first write a sentence with if
+
+
+    The line we want to take the decision about. Whether to execute this line or not.
+    If we do not have to execute this line. Then why do we write it? Because it is
+    likely to execute. We want this line to be executed on a particular condition
+    and then not execute.
+
+
+    > "If we want to program the mark sheet, then we will use this condition for the
+    Fail and Pass option"
+
+
+    The line for which or for which the statement is to be taken. We write it inside
+    the curlybracket {}. Before this coupling, we write a block of if ( ) and in that
+    we write a condition. If the condition with if ( ) is true. Then only the statement
+    inside curlybracket will be executed. If the condition of'
+  merge: -1
+  img_proc: true
+- pgno: 13
+  md: 'a block with if () is False. Then the statement inside the curlybracket will
+    not be executed.
+
+
+    # EX- 1
+
+
+    ```
+
+    main(){
+
+    printf("Hello");
+
+    }
+
+    ```
+
+
+    ```
+
+    if(5>6)
+
+    {
+
+    printf("Bye");
+
+    }
+
+    }
+
+    ```
+
+
+    Note- Here the output will be just Hello print. Here the condition written in
+    the if () block. (5> 6) This condition is False. Hence the subsequent statement
+    written in curly bracket. { printf("Bye");} This statement will not execute.
+
+
+    Ex.2- The second program that we are making. In this, we will enter a number and
+    find out whether the number is positive or negative.
+
+
+    ```
+
+    main(){
+
+    int x;
+
+    printf("Enter a number");
+
+    scanf("%d",&x);
+
+    if(x>0)
+
+    {
+
+    printf("positive number");
+
+    }
+
+    if(x<=0)
+
+    {
+
+    printf("negative number");
+
+    }
+
+    }
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 14
+  md: 'When we run this program, then we will have an output "Enter a number", then
+    we will enter a number.
+
+
+    +   - If we enter the number 25 then the output will come - positive number
+
+    +   - If we enter the number 0 then the output will come - negative number
+
+    +   - If we enter the number - 13 then the output will come - negative number
+
+
+    # If-else
+
+
+    We understand the syntax of if else.
+
+
+    ```
+
+    if(condition)
+
+    {
+
+    line 1;
+
+    line 2;
+
+    ...............
+
+    }
+
+    esle
+
+    {
+
+    line 1;
+
+    line 2;
+
+    ...............
+
+    }
+
+    ```
+
+
+    The condition written in the block of if. Everything is dependent on the same
+    condition. If condition of it is True. Then the statement written in curly bracket
+    of if will be executed. If the condition written in the block of
+
+
+    it is False, then the else block will not be executed.
+
+
+    # Ex. 1-
+
+
+    ```
+
+    main( ) {
+
+    int x;
+
+    printf("Enter a number");
+
+    scanf("%d",&x);
+
+    if (x>0)
+
+    {
+
+    printf("positive number");
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 15
+  md: '```
+
+    }
+
+    Else
+
+    {
+
+    printf("Non positive");
+
+    }
+
+    }
+
+    ```
+
+
+    When we run this program, then we will have an output Enter a number,
+
+    then we will enter a number.
+
+
+    +   • If we enter 26 then it will print- positive number
+
+    +   • If we enter 0 then it will print - Non positive
+
+    +   • If we enter -10 then it will print - Non positive
+
+
+    Note- if can come alone in the program can also write ifelse but else
+
+    cannot write alone else else will be written with if else depends on
+
+    the condition of if only. The statement of else will always be written
+
+    immediately after the if statement, there should not be a gap between
+
+    them.
+
+
+    # • Conditional operator(?:)
+
+
+    This is an operator who needs three operands to do his work. We will
+
+    understand this operator by ifelse
+
+
+    ```
+
+    If(condition)
+
+    {
+
+    line 1;
+
+    line 2;
+
+    ..........
+
+    }
+
+    else
+
+    {
+
+    line 1;
+
+    line 2;
+
+    ..........
+
+    }
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 16
+  md: '# Let us see the syntax of conditional operator
+
+
+    ```
+
+    Condition? Statement 1 : Statement 2
+
+    ```
+
+
+    Ex.1-
+
+
+    ```
+
+    main( )
+
+    {
+
+    int x;
+
+    printf("Enter a number");
+
+    scanf("%d",&x);
+
+    x>0? printf("positive") : printf("non positive");
+
+    }
+
+    ```
+
+
+    When we run this program, then we will have an output Enter a number,
+
+
+    then we will enter a number. And that number will be stored in x variable.
+
+    Then we will check the condition.
+
+
+    ```
+
+    X>0? printf("positive") : printf("non positive");
+
+    ```
+
+
+    +   • If we enter 22 then it will be print-positive
+
+    +   • If we enter 0 then it will print - non positive
+
+    +   • If we enter -11, then it will print- non positive'
+  merge: -1
+  img_proc: true
+- pgno: 17
+  md: '# # Loop
+
+
+    Another name of loop is Iterative Control Instruction.
+
+
+    Iterative Control instruction- Sometimes we need to repeat some lines or statements
+    in our program, so for this we use loop. There are three ways to implement a loop.
+
+
+    +   - while
+
+    +   - do while
+
+    +   - for
+
+
+    Understand the program.
+
+
+    ```
+
+    main() {
+
+    printf("vijay");
+
+    }
+
+    ```
+
+
+    The output of this program will be vijay
+
+
+    If we want to print vijay five times. normally we have to write vijay five times
+    inside printf (). We want the printf () statement to be executed as many times
+    as we want. If we want to repeat, then we''ll use while. The syntax of while is
+    very simple.
+
+
+    The statement written inside curly bracket of while (). The condition written
+    in the statement while () block. When it is true, the statement inside the curly
+    bracket of while () will be executed. And this statement will continue to execute
+    repeatedly until the condition is written in the while () block. It does not become
+    then the statement is false.
+
+
+    Ex-1
+
+
+    If we write while (1 <= 5) then this condition will always be the same. And will
+    always be true and will never change. So this will make it infinite Loop but we
+    have to write such condition. That it should remain true for some time and become
+    false after some while. So for this we create a variable i. And we have to change
+    the value of this i variable as well, so we
+
+
+    also write an i ++ statement. Now we understand it from the program.
+
+
+    ```
+
+    main( ) {
+
+    int i;
+
+    while(i<=5)
+
+    {
+
+    Printf("vijay");
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 18
+  md: '```
+
+    i++; // The increment operator will increase the value of i every time.
+
+    }
+
+    }
+
+    ```
+
+
+    When this program is run for the first time, vijay will be printed and then when
+    the processor''s control goes to i++, the value of i will be 2 and the condition
+    while ( i <= 5) will still be true and vijay will be printed once more. After
+    that the value of i will be 3 and then the program will continue executing in
+    this way. And when the condition while ( i <= 5) becomes False then the program
+    will not execute. We have written the condition while (<= 5) so the vijay will
+    print five times so the output will be vijayvijayvijayvijayvijay when the program
+    is run.
+
+
+    Now we understand the syntax of these three while (), do while (), for ().
+
+
+    | Syntax of while() | Syntax of do while() | Syntax of for() |
+
+    |---|---|---|
+
+    | main() |
+
+    { |
+
+    int i=1; |
+
+    while(i<=5) |
+
+    { |
+
+    printf("vijay"); |
+
+    i++; |
+
+    } |
+
+    } | main() |
+
+    { |
+
+    int i=1; |
+
+    do |
+
+    { |
+
+    printf("vijay"); |
+
+    i++; |
+
+    } while(i<=5) |
+
+    } | main() |
+
+    { |
+
+    int i=1; |
+
+    for(i=1;i<=5;i++) |
+
+    { |
+
+    printf("vijay"); |
+
+    i++; |
+
+    } |
+
+    } |
+
+
+    In these three syntax, i will repeat 6 times. There is a slight difference in
+    the execution working of these three.
+
+
+    # break- break is a keyword, so we will always write it in small letter.
+
+
+    The break keyword can be used in either loop body. Or it can not be used in body
+    of the switch. Apart from this, the brake cannot be used anywhere else.
+
+
+    The function of a break inside a loop is to terminate the normal execution of
+    the loop in between. The loop has a life. How long it has to execute But if we
+    want to end the loop in between. So let''s use the break keyword for this. Now
+    we understand this from the program.
+
+
+    ```
+
+    main() {
+
+    int i=1,x;
+
+    while(i<=5)
+
+    {
+
+    printf("Enter a number");
+
+    scanf("%d",&x);
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 19
+  md: '```
+
+    if(x>0)
+
+    break;
+
+    i++; // The increment operator will increase the value of i every time.
+
+    }
+
+    i==6? printf("end normally"):printf("applied break");
+
+    }
+
+    ```
+
+
+    The brake will always be used only with if
+
+
+    # Switch Control Instruction
+
+
+    With the help of if else, we are able to select one of the two options. And then
+    we can take the decision. That we have to execute the first office. Or another
+    one to execute. But sometimes we get more than two options. If their are more
+    than two option. And one of them has to be executed with the help of ifelse. So
+    we have to nest ifelse. But if options is even more. Then we have a method in
+    C language. Which is called switch control instruction. Now let''s look at its
+    syntax.
+
+
+    ```
+
+    switch(expression)
+
+    {
+
+    case constant:code;
+
+    case constant:code;
+
+    case constant:code;
+
+    case constant:code;
+
+    default:code;
+
+    }
+
+    ```
+
+
+    In this syntax we will find three keywords. switch, case, default
+
+
+    An expression will be written in perantheses after the switch keyword. And then
+    the result of this expression will be extracted. Then we will get a constant value
+    by calculating. And inside the body of the switch we have written many case statements.
+    After each case keyword, we must have written a constant giving a space. And the
+    constant written after'
+  merge: -1
+  img_proc: true
+- pgno: 20
+  md: 'each case keyword will be different. After every constant we put colon (:)
+    and then wrote some code. Switch means jump. When the program runs. The control
+    of the processor will go on the switch. And then control of the processor will
+    move from the switch and go inside the body of the switch. And then the control
+    of the processor will go to the case in which the written constant is the same.
+    Which is the result of the expression of the switch. The Constant written in front
+    of him. Which is the result of the expression of the switch. If the result of
+    the expression was 5, then the case
+
+
+    in which the constant would have written 5. then the processor will execute that
+    code. This code can also be of single line or multiple lines. If the result of
+    the expression comes in such a way that does not match the constants of any case,
+    then in this case the control of the processor will go to default. In this situation,
+    the code of default is executed, after which the control switch will come out
+    of the body.
+
+
+    +   Note-
+
+    +   1- In every case which is written Constant. It should be unique, it should
+    not have the same constant
+
+    +   2- These constant value can be either integer constant or can be a constant.
+    But it cannot be a real constant. So it is confirmed. Then the result will be
+    integer of the expression or the character
+
+    +   3- Assume the result of the expression matches the constants of the second
+    case. So the control of the processor will come to it. And will execute its code.
+    After that the control will go to the third case and execute its code. And that
+    is how it will executed. But to avoid this problem, we have made many cases as
+    possible. Some code is written in them. But where each code ends, we will write
+    the break keyword. And we will do the same in every case. Like we used the brake
+    in the loop, we will also do it in the switch. Now when we have to come out of
+    the body of the switch, we see its syntax.
+
+
+    ```
+
+    switch(expression)
+
+    {
+
+    case constant:code;break;
+
+    case constant:code;break;
+
+    case constant:code;break;
+
+    case constant:code;break;
+
+    default:case;
+
+    }
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 21
+  md: '4- Case constants can also be in a sequence. No more but the default can come
+    anywhere.
+
+
+    5- Cannot write variable in case constant. Only the Constant will be written in
+    it. But in the expression of the switch, we can write variables as well as constants.Then
+    we use the switch case. If we have a lot of code and we have to execute one of
+    them. For that we understand from the example.
+
+
+    Example-
+
+
+    Write a menu driven program with the following option:
+
+
+    +   * Addition
+
+    +   * Odd-Even
+
+    +   * Printing first N natural numbers.
+
+
+    ```
+
+    Program-
+
+    main() {
+
+    int choice,a,b,s;
+
+    printf("\n1. Addition");
+
+    printf("\n2. Odd-Even");
+
+    printf("\n3. Printing N numbers");
+
+    printf("\n\nEnter you choice");
+
+    scanf("%d",&choice);
+
+    switch(choice)
+
+    {
+
+    case1:
+
+    printf("Enter two number");
+
+    scanf("%d%d,&a,&b) ;
+
+    s=a+b;
+
+    printf("\nsum is %d");
+
+    break;
+
+    case2:
+
+    printf("Enter a number");
+
+    scanf("%d",&a);
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 22
+  md: '```
+
+    if(a%2==0)
+
+    print("Even number");
+
+    else
+
+    print("Odd number");
+
+    break;
+
+    case3:
+
+    printf("Enter a number");
+
+    scanf("%d",&a);
+
+    for(b=1;b<=a;b++)
+
+    printf("%d",b);
+
+    break;
+
+    default:
+
+    printf("invalid choice");
+
+    }
+
+    }
+
+    ```
+
+
+    We have made four variables in it. choice, a, b, s
+
+    We''ll then write three printf lines. And by numbering, the user has given
+
+
+    the option to enter the choice. Then we used the switch keyword. In its bracket,
+    we write the Choice variable. There are some case in Choice. We have like case1,
+    case2, case3. When will case1 be when Choice is 1 and when will Choice 1 be when
+    the user selects condition1. Similarly case2 and case3 will be used.
+
+
+    When we run this program, its output will be
+
+
+    +   - Addition
+
+    +   - Odd-Even
+
+    +   - Printing N number
+
+
+    Enter your choice
+
+
+    +   - In this way the user is seeing three choices. If he makes 1 choice, he wants
+    to do the addition.
+
+    +   - If the user selects 2, then he wants to check Odd-Even.
+
+    +   - If it chooses 3, then he wants to print N number.
+
+
+    But after selecting one of the choices, it is executed. But the program also ends.
+    To make it repeatable we will use a while loop and we will'
+  merge: -1
+  img_proc: true
+- pgno: 23
+  md: "write condition 1 in while () and it is a non-zero number. This will never\
+    \ end the program. And will go on till infinity. If we want to end the program.\
+    \ So we have to make another choice under the name Exit, this will remain an option\
+    \ in the menu itself. It will go to Case4 In Case 4 we will write the code to\
+    \ be program end and Exit is a Predefin Function. In which we are passing. 0 (zero)\
+    \ and this 0 indicates that it is terminating normally and not endowing it with\
+    \ any abnormality in the program. This is the way to end the program.\n\n```\n\
+    Difference in program-\nmain( )\n{\nint choice,a,b,s;\nwhile(1)\n{\n```\n\n```\n\
+    printf(\"\\n1. Addition\");\nprintf(\"\\n2. Odd-Even\");\nprintf(\"\\n3. Printing\
+    \ N numbers\");\nprintf(\"\\n4.Exit\");\nprintf(\"\\n\\nEnter you choose\");\n\
+    scanf(\"%d\",&choice);\nswitch(choice)\n{\ncase1:\n    printf(\"Enter two number\"\
+    );\n    scanf(\"%d%d\",&a,&b);\n    s=a+b;\n    printf(\"\\nsum is %d\");\n  \
+    \  break;\ncase2:\n    printf(\"Enter a number\");\n    scanf(\"%d\",&a);\n  \
+    \  if(a%2==0)\n    printf(\"Even number\");\n    else\n```"
+  merge: -1
+  img_proc: true
+- pgno: 24
+  md: '```
+
+    print("Odd number");
+
+    break;
+
+    case3:
+
+    printf("Enter a number") ;
+
+    scanf("%d",&a);
+
+    for(b=1;b<=a;b++)
+
+    printf("%d",b);
+
+    break;
+
+    case4:exit(0);
+
+    default:
+
+    printf("invalid choice");
+
+    }
+
+    }
+
+    ```
+
+
+    In it, the menu will repeat and the program will not end. And until we enter Choice
+    4 in Case 4 and when we enter Choice 4, the program will end
+
+
+    # Functions
+
+
+    We find these functions in all programming languages. If we want to add two numbers,
+    we write the variable. printf (), scanf (), etc. These are the codes that are
+    written. This leads to the addition of two numbers. Once this code is run, addition
+    of two numbers will occur. But sometimes we need to addition of two numbers multiple
+    times in the same program. So'
+  merge: -1
+  img_proc: true
+- pgno: 25
+  md: 'we have to write this code again and again. To solve this problem, first we
+    make this code once and in curly bracket we write this code. And in curly bracket,
+    we write this code. And when we execute the code of this block. Then addition
+    of two numbers will take place. Similarly, there can be more tasks. Like we need
+    to know if a number is even. Or is odd. So we also write its code in curly bracket.
+    If we ever need to add two numbers in this big program and sometimes we need to
+    check even Odd, then we will write these codes again and again. And then write
+    it in Curly bracket and give it a name, the first code is named Odd () and the
+    second code is named is Even () and the code that we have written in it will contain
+    some set of lines of the program that we have named. Odd () and is Even () will
+    be called both these functions and the code written in these two will be different.
+
+
+    Function is a piece of code.
+
+
+    When we create a program, we can represent this code in the name of the back code.
+    Just like we created a program and wrote Odd () in it, it will represent that
+    whole code, we will not have to write the whole code.
+
+
+    We have created this function. So it will be called user defined function. As
+    written It is also a function. But someone has already defined it. But we do not
+    know anything when its running. It is also the name of a piece of code. The function
+    of this code is called Predefine Function.
+
+
+    There are two types of functions.
+
+
+    +   - User Defined Function
+
+    +   - Predefined Function
+
+
+    When we define the function itself. So we can define it in four ways.
+
+
+    +   - Takes Nothing, Returns Nothing
+
+    +   - Takes Something, Return Nothing
+
+    +   - Takes Nothing, Return Something
+
+    +   - Takes Something, Returns Something
+
+
+    Here, two things, Tax and Return if a function is performing a task and it is
+    getting the data it needs to perform that task. So that''s Takes Something. If
+    data is not found. So that''s Takes Nothing. Similarly, after a function is done,
+    the result will either return to the caller or it will not.
+
+
+    We understand this from the program
+
+
+    ```
+
+    main() {
+
+    add();
+
+    }
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 26
+  md: '```
+
+    }
+
+    add()
+
+    {
+
+    int a,b,c;
+
+    printf("Enter two number");
+
+    scanf("%d%d",&a,&b);
+
+    c=a+b;
+
+    printf("sum is %d",c;
+
+    }
+
+    ```
+
+
+    Note- add () is of Function Takes Nothing. If any function will be of Takes Nothing
+    Nature. So when defining it, its Parentheses () will be empty, nothing will be
+    written in it. If Takes something happens then we declare a variable in it. Any
+    function that will perform the task. The data it needs to perform that task. We
+    can provide that function. And if you can provide and if you provide, then something
+    has to be written in Parentheses () bracket.
+
+
+    # Arrays
+
+
+    Collection of similar things in a straight line is called Array. Array is a group
+    of variable.
+
+
+    Suppose we have to make a program. In which we have to find the average of some
+    numbers. So if we create some variables in the program then what will be their
+    names. If we thought to name a, b, c because we thought that they are easy to
+    remember and Rythmic. And they have a logical connection. If we have to calculate
+    the average of 100 numbers. Now what will we name the variables. Even if you think
+    100 names, they will have a lot of difficulty in declaring. If we have to enter
+    100 numbers from the user. So scanf () will have a problem. When there are too
+    many numbers. And this problem occurs. Then its solution is Array.
+
+
+    Now we will make a program and find the average of number 10.
+
+
+    ```
+
+    main()
+
+    {
+
+    int a[10], i, sum=0;
+
+    float avg;
+
+    printf("Enter 10 number");
+
+    for(i=0;i<=9;i++)
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 27
+  md: '```
+
+    scanf("%d",&a[i]);
+
+    for(i=0; i<=9; ++)
+
+    sum=sum+a[i];
+
+    avg=sum+a[i];
+
+    avg=sum/10.0;
+
+    printf("Average is %f",avg);
+
+    }
+
+    ```
+
+
+    Now, we will not make 10 variables separately, such as int a [10], this is a
+
+
+    special syntax. In this way they have become 10 variables. Similarly, we can make
+    100 or 1000 variables. So in this way they have become the group of variables.
+    We have 10 variables created. But in memory, all these are made in a series. And
+    all these will be accessed by the same name. Let''s understand with this picture.
+
+
+    ![](img/4e2bd9c264a56d2f48e837cfc3e4ff7d_27_0.png)
+
+
+    This entire group has only one name - a, is not the individual name of the blocks
+    made in this array. But these 10 blocks definitely have position numbers. We call
+    them indexes. All these variables have been kept in series from 0 to 9. All these
+    variables are of the same type.
+
+
+    But how do we access these variables? So if we have to access the index first.
+    So we will write a [0]
+
+
+    Now we will understand the syntax of writing these variables.
+
+
+    First of all, a will write the name of the array i.e. the name of the group of
+    variables – a
+
+
+    Then we have to access the block of the array. We write its position number in
+    square bracket [], which will be used in the case of square bracket cable array.
+
+
+    Where we have to declared the array. Like-int a [10]; Here 10 means numbers of
+    variable a group. But if we write somewhere a [0], then 0 means the first index
+    like - we wrote a [0] = 12; So where will this 12 store? So it will be stored
+    in the index of a [0]. In this way one can'
+  merge: -1
+  img_proc: true
+- pgno: 28
+  md: 'access a variable. If we wrote a [4] = 56, then this 56 then a [4] will go
+    into the index.
+
+
+    If we want 10 numbers from the user, for this we will put a loop. for (i = 0;
+    i <= 9; i ++) this loop scanf ("%d", & a [i]); Is repeating Now we have to addition
+    of these 10 numbers. So we will write this loop again. for (i = 0; i <= 9; i ++)
+    and then write a statement to add these numbers. - sum = sum + a [i]
+
+
+    First the value inside the sum was 0, added to it [a], then the first variable
+    that came will go into the sum and then this program will run and the value of
+    i will also increase. And the process of sum is sum = sum + a [i], then in it
+    instead of sum + a [i], the new sum was created, then its value will come and
+    the value of new i will come and which will be formed when added. It will again
+    go into the new sum and this process continues until the statement of i is equal
+    and in this way the sum of the numbers will come as far as we want to add the
+    numbers. To be removed.
+
+
+    So we create an avg variable of type float. Said will come in the average float
+    and the value of the average will be
+
+
+    avg = sum/10.0
+
+
+    And then we will print the value of avg and when we type 10 numbers from the user
+    on the output screen and as soon as they type 10 numbers and press the enter key,
+    their average will come on the output screen.
+
+
+    # Declaration of Arrays-
+
+
+    When we declare the array. Then we have to apply square brackets. This is the
+    identity of the array.-int a [];
+
+
+    If we leave the bracket empty while declaring the array, the error will come.
+    And the compiler will not know how many variables are there. Therefore, while
+    declaring the array, we write the size in bracket. Like-int a [5]; This is not
+    an index number. This is the number of variables. And we want. When declaring
+    the Array, we write the value in the index itself, then we int a [5] = {9,6,8,0,2};
+    Let''s write the value in this type. If we write a value while declaring, we can
+    leave the size bracket [] empty. Like-int a [] = {9,6,8,0,2};
+
+
+    If we wrote 5 in size bracket while declaring and we are writing the value in
+    curly bracket 7, then an error will come up like - int a [5] = {9,6,8,0,2,4,1};
+
+
+    If we wrote 5 in size bracket while declaring, and we are writing the value in
+    curly bracket 2, then error will not come like - int a [5] = {9,6}; The index
+    will get 5 in this array, but after two value stores, the rest will be 0.'
+  merge: -1
+  img_proc: true
+- pgno: 29
+  md: '# Two Dimensional Array-
+
+
+    If is a square bracket. So they are dimensional arrays. If two square brackets
+    are fitted. So two is the dimensional array. If three square brackets are fitted.
+    So there is a three dimensional array.
+
+
+    # Strings
+
+
+    The string contains a arangment of some characters but the last character is special.
+    For example, the name of a person or the name of a city will be these two strings.
+    Because they have many characters. The string name can also contain a space. But
+    the last character must be a null character, this null character is a special
+    character. Which ASCII code is 0 like we created an array in our program Array
+    of type char (char s [ 10];) There is a place to keep 10 characters in this array.
+    We know that if we have four data type mentions here. So here 10 variables will
+    be made of char type only. And each character will be kept in each variable, while
+    declaring this array, we can write the value in the array, we write the character
+    value inside the bracket, we write each character by separating it with a comma.
+    But we have to put a single court on every character. Like- {‘V’, ‘I’, ‘J’, ‘A’,
+    ‘Y’, ‘\ 0’}; if we want to print it, let’s create a variable int i. and make a
+    loop. - for (i = 0; i <= 5; i ++) here i <= 5; Hence it is written. Because 5
+    is the character in the name and the sixth character is null. Here we will write%
+    c in printf ( ) Because char is the data type. And s [i] is written when the value
+    of i is 0 then it will be printed V and when i is value is 1 then it will be printed
+    and it goes in the same order. And then in this way the full name will be printed.
+
+
+    There is another way to print something in a string. If we want to write anything,
+    we write it in double court (""). Like-char s [ 10] = "vijay";'
+  merge: -1
+  img_proc: true
+- pgno: 30
+  md: 'In this way there is no need to add null character to the last.
+
+
+    ```
+
+    Program-
+
+    main() {
+
+    char s[10];
+
+    int i;
+
+    printf("Enter your name");
+
+    gets(s);
+
+    puts(&s[0]);
+
+    }
+
+    ```
+
+
+    # String Related Functions-
+
+
+    +   - strlen( )
+
+    +   - strrev( )
+
+    +   - strlwr( )
+
+    +   - strupr( )
+
+    +   - strcpy( )
+
+    +   - strcmp( )
+
+    +   - strcat( )
+
+
+    # Handling Multiple Strings-
+
+
+    ```
+
+    char s[3][10]={"BHOPAL","DELHI","KANPUR"};
+
+    ```
+
+
+    ![](img/4e2bd9c264a56d2f48e837cfc3e4ff7d_30_0.png)
+
+
+    Two dimensional arrays will use to store multiple strings. Two dimensional arrays
+    of char type have been created here. Let''s write it in rows and columns. Physically,
+    it is stored in the linear itself. We have to store as many strings. Will create
+    the same array. If we have to input the array from the user then how will we understand
+    it from the program. If we have to input the array from the user then how will
+    we understand it'
+  merge: -1
+  img_proc: true
+- pgno: 31
+  md: 'from the program. For three strings. Let us run a loop to print all three strings
+    here. So that all three strings can be printed easily. With the help of gets,
+    we can pass the string to the array.
+
+
+    ```
+
+    Program-
+
+    main( ) {
+
+    char s[3][10];
+
+    int i;
+
+    printf("Enter three strings");
+
+    for(i=0;i<=2;++i)
+
+    gets(&s[i][0]);
+
+    for(i=0;i<=2;++i)
+
+    printf("%s\n",s[i]);
+
+    }
+
+    ```
+
+
+    # Pointers'
+  merge: -1
+  img_proc: true
+- pgno: 32
+  md: '+   - Basic Pointer
+
+    +   - Arithmetic Pointer
+
+    +   - Application of Pointer
+
+
+    # Basic Pointer-
+
+
+    We understand this from a declaration statement. -. int x=5; We know that the
+    compiler gets to know by such a statement. There is a variable named x. And it
+    will take some memory and it will have 5 assign. Three things are clear here.A
+    memory location that can be called a memory block. And this memory location is
+    named after something - x is called it. variable or name of memory block variable
+    and placed in it.-5 which will be called content in memory block.
+
+
+    But apart from these three things, there is also a fourth thing. And that''s it.
+    - address This is a number. Like - 2048 this number is given to the memory block
+    of the variable. This number is given to the memory block of the variable. In
+    Dos Architecture, the C program gets 64kb of memory to run. Means 65535 bytes.
+    If we treat these bits as one block. So is 65536 bytes. We have given the first
+    number out of these entire bytes near the entire program - 0, and we will give
+    the next byte as -1, If all these bytes are numbered in the same order, then the
+    last byte will get the number – 65535.
+
+
+    This is a number that has been given to every bytes. We call it address, or reference
+    or sequence number. When any of our variables get memory, it will be found in
+    an address of 64kb.
+
+
+    int x = 5; This variable has two bytes, so it will have an address number of the
+    first byte. So we assumed - 2048, so the address of the second byte is 2049.
+
+
+    This address we have assumed can be anything like that, and the variable will
+    get an address between 0-65535 only.
+
+
+    We can also print the address number of the variable from a small program.
+
+
+    ```
+
+    Ex-
+
+    main() {
+
+    int x=5;
+
+    printf("%d \n",x);
+
+    printf("%d",&x);
+
+    }
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 33
+  md: '"We have used this sign in scanf, not in printf, but it is an operator, so
+    if we wrote & x in printf then it will print address of x. So in this way the
+    address of any variable can be known."
+
+
+    # Address of Operator-
+
+
+    +   1. & is known as address of operator
+
+    +   2. It is an unary operator
+
+    +   3. Operator must be the name of Variable
+
+    +   4. & operator gives address number of variable
+
+    +   5. & is also known as referencing operator
+
+    +   6. address off(&) is an operator
+
+    +   7. it is a unary operator. It needs only one operand to do its work.
+
+    +   8. &x it is written x. it must be the name of a variable. We can not write
+    constant there.
+
+    +   9. We named the variable of address operator. And he gives us his address.
+
+    +   10.
+
+
+    We also call address operator as referencing operator.
+
+
+    So what are these operators giving, they are giving us address numbers.
+
+
+    # Indirection Operator
+
+
+    +   1- * is indirection operator
+
+    +   2- It is also known as dereferencing operator
+
+    +   3- It is an unary operator
+
+    +   4- It takes address as an argument
+
+    +   5- * returns the content / container whose address is its argument.
+
+    +   6- It looks like a multiplier operator
+
+    +   7- This is also a unary operator, this is called the dereferencing operator
+    also.
+
+    +   8- It is the oposit operator of the referencing operator
+
+    +   9- In the referencing operator, we give him a variable, and he gives us his
+    address. But the dereferencing is opposite , we give the address of the variable
+    in it, then it gives us the variable.
+
+    +   10- It also needs only one operand, and that too the address And it will return
+    a variable.
+
+
+    ```
+
+    Ex-
+
+    main() {
+
+    int x=5;
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 34
+  md: '```
+
+    printf("%d \n", x);
+
+    printf("%d", &x);
+
+    printf("%d", &x);
+
+    }
+
+    ```
+
+
+    Output- 5
+
+    2048
+
+    5
+
+
+    It has three printf, and the third print has two unary operator attached to it.
+    So first &x will be solve. Because this unary operator works right then left.
+    When & x Solve takes place, 2048 will come in its place. And then save *2048.
+    Then it will gives us the name or value of the variable - 5.
+
+
+    Note- With the help of %d, we can print the number That number is between (- 32768
+    to 32767)
+
+    But address number can print the between 0 and 65535 only. Therefore it would
+    be better to use %u instead of %d. ( %u - 0 to 65535)
+
+    Whenever you print the address, write %u it instead of %d
+
+
+    # Question-
+
+
+    A code is written here.
+
+
+    ```
+
+    int x=5;
+
+    &x = 7;
+
+    ```
+
+
+    ![](img/4e2bd9c264a56d2f48e837cfc3e4ff7d_34_0.png)
+
+
+    In this we have created a variable x. Whose value is set to 5 and its address
+    is 2048.
+
+
+    If we wrote &x = 7, then it would not store 7 in x. This is an error. Because
+    &x is equal to 2048. Then it is wrong to write the consults before assigning.
+
+
+    We can not store anything in &x as &x is not a variable, it is the way to represent
+    address of block x.
+
+
+    Constants cannot write on the left hand side of the assignment but we can write
+    on the right hand side.
+
+
+    # But -
+
+
+    ```
+
+    int x=5;
+
+    j=&x;
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 35
+  md: '![](img/4e2bd9c264a56d2f48e837cfc3e4ff7d_35_0.png)
+
+
+    It is written, j=&x; So we want to put 2048 in j.
+
+    j will also be a variable containing 2048. And he will also have an address. And
+    now we have assumed its address is 3000. But we know that if we are using a variable,
+    then we have to declare it first.
+
+
+    +   - We can store address in another variable. but j has to be declare before
+    use.
+
+    +   - But we should do the declaration of j variable in the same way as x variable-
+    int j; But it would be wrong. Because 2048 is also a number, and in x is also
+    placed 5 and it is also a number. So how to find out if the value in x is an ordinal
+    integer value? That is not an address. While 2048 is an address. So if 2048 is
+    considered an address and 5 is not considered an address, then we have to tell
+    the compiler that x and j are different types of variables. So when we declare
+    j, we will write it as int * j. So this will let the compiler know that it is
+    a special variable, which is designed to contour the address. So we can no longer
+    have an ordinal value in j
+
+
+    > This * symbol placed before j is only used to declare j. There is nothing else
+    that is made to differentiate between x and j.
+
+
+    # Pointer -
+
+
+    ```
+
+    int*j, x=5;
+
+    j = &x;
+
+    ```
+
+
+    ![](img/4e2bd9c264a56d2f48e837cfc3e4ff7d_35_1.png)
+
+
+    +   - j is not an ordinary variable like any other integer variable.
+
+    +   - It is a variable which contains the address of another variable.
+
+
+    So in this way we can understand the pointer as it j is the pointer.
+
+
+    +   - Pointer is a variable that contains address of another variable.
+
+    +   - We are making this variable by applying the * symbol, this is called the
+    pointer. A pointer is a variable that contain the address of another variable.
+
+    +   - Pointer always consume 2 bytes in memory.
+
+
+    (for Dos Based )'
+  merge: -1
+  img_proc: true
+- pgno: 36
+  md: '+   To have the largest address we need 16 bits ie 2 beats.
+
+
+    ```
+
+    Question-
+
+    main() {
+
+    int x=5, *j;
+
+    j=&x;
+
+    printf("%d %u \n", x, j);
+
+    printf("%d %u", *j, &x);
+
+    printf("%u", *&j);
+
+    }
+
+    ```
+
+
+    Output- 5 2048
+
+    5 2048
+
+    2048
+
+
+    +   - In this, two values are being printed in the first printf (). That x and
+    j
+
+    +   - The second one is written in printf () with * j. j=2048, *j = *2048, So
+    it is representing the variable with the address, that is, written to x & x so
+    it will print its address.
+
+    +   - In the third address, * & j is written * & written together, it becomes
+    cancel. Then only j will be left and it will print 2048.
+
+
+    # Base Address-
+
+
+    ![](img/4e2bd9c264a56d2f48e837cfc3e4ff7d_36_0.png)
+
+
+    There are three declarations. There are 6 variables being made in total. So how
+    much memory will a, b, c get in them?. So a will get 2 bytes and b will get 4
+    bytes and c will get 1 byte of memory. And here j, k, r is the pointer variable.
+    And the pointer always consume 2 bytes of memory.'
+  merge: -1
+  img_proc: true
+- pgno: 37
+  md: 'If we talk about the address of a, then a has 2 bytes. Therefore, it will have
+    two addresses. Similarly, b will also have 4 addresses. And c will have one address.
+
+
+    Variables contain more than one byte, each byte gets an address. And the address
+    of the first byte of the variable is called the base address.
+
+
+    Thus the base address of a is 1000.
+
+
+    And the base address of b is 2000.
+
+
+    And the base address of c is 3000.
+
+
+    When we talk about the address of a variable, we say it is the base address.
+
+
+    When we place the address in a pointer, the base address itself goes into the
+    pointer.
+
+
+    With the help of the pointer, we were accessing the variable to which the pointer
+    is pointing.
+
+
+    Whose address is the pointer? Like - j = & a ; , k = & b ; , r= & c ;
+
+
+    The address of a is kept in j and the address of b in k and the address of c in
+    r.
+
+
+    So this way i will say j is pointing to a and k is pointing to b and r is pointing
+    to c.
+
+
+    So whenever you write * j, it will mean a. and write * k, it will mean b and write
+    * r, it will mean c.
+
+
+    The datatype of the pointer does not affect the size of the pointer. But the address
+    of which variable can be assigned in that pointer can definitely affect it.
+
+
+    If a variable is created with the help of float. So it can contain float type
+    address. The type of pointer points to a block of the same type. This is because
+    if k is of float type then it will be known that 2000 is the base address, then
+    how many more addresses are there next to it. If a is of int type then 1000 is
+    the base address, then the compiler will understand how many more addresses are
+    there.
+
+
+    # Part-2
+
+
+    # Objective-
+
+
+    +   * Extended concept of pointers
+
+    +   * Pointer''s Arithmetic'
+  merge: -1
+  img_proc: true
+- pgno: 38
+  md: '# Extended concept of pointers-
+
+
+    ```
+
+    void main() {
+
+    int x=5, *p, **q, ***r;
+
+    p=&x
+
+    q=&p
+
+    r=&q
+
+    }
+
+    ```
+
+
+    ![](img/4e2bd9c264a56d2f48e837cfc3e4ff7d_38_0.png)
+
+
+    We first created a x variable, put 5 in it. And we took its address as 1000 and
+    now we want that we could put the address of this variable in another variable.
+    So we know that pointer variables are there to keep the address. So now we create
+    a pointer variable named * p. In which x will be the address of the variable.
+    And then in this way there will also be an address of p pointer variable, which
+    now we have assume 2000. It does not even matter but we want another pointer variable
+    to be named q and we keep it in it. *p pointer address 2000. And q will also be
+    the address of the pointer that we have assume 3000. This is a bit strange but
+    the thing to think about is how will we declare the q variable. We know that whenever
+    we create a pointer variable, we put * symbol before it. Whereas we do not put
+    anything in the ordinary * variable. So when declaring the q variable, we need
+    to apply not one, but two ** symbols(like- **q).
+
+
+    "When creating any pointer variable, put as many * symbols on it. So it is said
+    that the pointer belongs to that level of indirection. So in this way the q pointer
+    has a level of -2. and in this way p pointer has a level of -1. and in this way
+    x pointer has a level of -0."
+
+
+    Rules- (As much as the level of the pointer is, it is known that keeping the address
+    of a lower level than that.)
+
+
+    This means that if the p variable is of 1 level then it will be able to keep the
+    address of 0 level only (like – x).
+
+
+    Similarly, q''s level is 2, so it can only hold the address of 1 level. (like
+    – p)
+
+
+    Similarly, we can put the address of q pointer in any variable, we have to create
+    another variable for this. So for this we created r variable and its own address
+    is 4000 and in it the address of q variable will be kept 3000.'
+  merge: -1
+  img_proc: true
+- pgno: 39
+  md: 'And when declaring r, that is, we need to write *** r when making it a pointer,
+    because r is a pointer variable of three levels.
+
+
+    And assign them as such.
+
+
+    ```
+
+    p=&x;
+
+    q=&p;
+
+    r=&q;
+
+    ```
+
+
+    Now, let us see how to read the pointer.
+
+
+    x is a int variable, p is a pointer to an int(p is a pointer variable that points
+    to the int block.)
+
+
+    q is a pointer variable to a pointer to an int(q is a pointer that is pointing
+    to a pointer and that pointer is pointing to a int blocks.)
+
+
+    r is a pointer variable to a pointer to a pointer to an int(r is a pointer that
+    is pointing to a pointer and also pointing to another pointer and that is also
+    pointing to a pointer int block.)
+
+
+    So this is what we call the extended concept of pointer.
+
+
+    Now we have to put some value inside the x variable but with the help of q then
+    what shall we write. If we write * q then it will point to p but we have to access
+    x. If we ** q = 7; If written, it will access the x variable and x will be assigned
+    7.
+
+
+    If we had to access the x variable with the help of the r pointer, we would write
+    ***r = 7;
+
+
+    this is extended concept of pointer.
+
+
+    # Pointer Arithmetic-
+
+
+    +   • We can not add, multiply or divide two addresses( subtraction is possible)
+
+    +   • We can not multiply an integer to an address and similarly we can not divide
+    an address with an integer value.
+
+
+    Understand the program and block diagram.'
+  merge: -1
+  img_proc: true
+- pgno: 40
+  md: '```
+
+    void main( )
+
+    {
+
+    int a,b;
+
+    int *p,*q;
+
+    p=&a;
+
+    q=&b;
+
+    }
+
+    ```
+
+
+    ![](img/4e2bd9c264a56d2f48e837cfc3e4ff7d_40_0.png)
+
+
+    In this, we have created two variables a and b. now also creates two pointer.
+    p and q. Now we assign &a inside the p pointer.(p=&a) And Now we assign &b inside
+    the q pointer.(q=&b) If we do &a + &b or p + q then it is wrong. And & a * & b
+    or p * q do so this is also wrong. And &a/&b or p/q it is also wrong. If we want
+    to do & a * 5, we can''t and p * 5 will not be do it either. Multiply, divide,
+    add not possible for address. Now we see what is possible.
+
+
+    +   • We can add or subtract integer to/from an address.
+
+
+    ![](img/4e2bd9c264a56d2f48e837cfc3e4ff7d_40_1.png)
+
+
+    +   • Here p is representing 1000. If we want to add 1 to it, we can do p+1. This
+    will result in 1002 because the pointer also has its own type. Here p is of int
+    type. And the 1000 that is kept in it is the base address, the address of the
+    first byte is called the base address, a variable has 2 bytes, it will have the
+    address of 1000 first byte and 1001 will be the address of the second byte. That
+    is, the base address of a variable is placed in the p pointer. If we add 1 to
+    the pointer, the address of the next variable is created. That is, the'
+  merge: -1
+  img_proc: true
+- pgno: 41
+  md: 'address of the next block is created but the address of the next byte is not
+    created. That is, the memory after a variable, which will be the space for the
+    other variable but not necessarily the b variable, can be any variable. If p +
+    1 is added, then 1002 will come, this will be the base address of the next block.
+
+
+    # Formula-
+
+
+    Pointer + n = Pointer + size(of type of pointer)*n
+
+
+    “here pointer address is 1000 and size(of type of pointer) pointer of int type
+    and size-2, n=1 .
+
+
+    Now :- 1000 +2*1 = 1002
+
+
+    +   2. If we were do p+ 4 then
+
+
+    1000 + 2*4 = 1000 + 8 = 1008
+
+
+    If it was of float type then p + 4.
+
+
+    1000 + 4*4 = 1000 + 16 = 1016
+
+
+    Result will come as pointer''s type.
+
+
+    +   • Similarly, we can also subtract in the pointer. If you do p - 1, then the
+    result will be 998.
+
+
+    +   • We can also subtract two addresses but both should be of the same type.
+
+
+    +   • Like type of a and b is same if we write q-p then it is possible.
+
+
+    q – p = 1020 – 1000 = 10
+
+
+    It will not be a literal subject now it will answer 10 ( number of bytes/ number
+    of block)
+
+
+    Now 10 answers have come because of the type p and q, then how many more blocks
+    of that answer will be made.
+
+
+    If we had p-q then answer (-10) would have come.
+
+
+    Subtract is not possible if the types of p and q are different.
+
+
+    # Formula-
+
+
+    Pointe1 – Pointer2 = Literal Subtraction/ size(of type of pointer)
+
+
+    q – p = (1020 – 1000)/2 = 20/2 = 10
+
+
+    +   • If both were of float type
+
+
+    q – p = (1020 -1000)/4 = 20/4 = 5
+
+
+    +   • If both were of char type
+
+
+    q – p = (1020 -1000)/1 = 20/1 = 20'
+  merge: -1
+  img_proc: true
+- pgno: 42
+  md: '# Structure-
+
+
+    What is structure?
+
+
+    +   - Structure is a way to group of variables.
+
+    +   - Structure is a collection of dissimilar elements.
+
+    +   - Defining structure means creating new data type.
+
+
+    Whenever we do any programming, we create a variable to store the data. The data
+    is categorized into c language or any fundamental language. So that we can handle
+    it esily, like if we want to handle the integer value, then we have created int
+    data type. Now with the help of int we create a variable, then we can keep the
+    integer value in it. (like- int, char, float, double) These are all different
+    data type and they all help in creating different types of variables. In c language,
+    the data is of these four types, but in the real world, the data can be of any
+    other type.
+
+
+    According to the system for which we are making software, we will decide the category
+    of data.
+
+
+    As if we have to make software for an education institute, then there we have
+    to keep the information of the students. There will be a lot of information from
+    a single student here( set of information). This is not atomic data, this is a
+    record( group of information). But this is a data for our system, which we are
+    treating as a single unit. So in many categories of data, the name of the student''s
+    category is not yet the exits, which is required for us.
+
+
+    Like we have information of date and keep the information of the month and the
+    information of the year. So this is three information. That is, it is a collection
+    of information.
+
+
+    So far, we were storing atomic values in the programs we were making, so we used
+    to be variable primitive data type. As we know, there are two types of data type.
+    (1. Primitive data type, 2. Non-Primitive data type).
+
+
+    +   1. Primitive data types include int, char, float, double. If we create a variable
+    with the help of a primitive data type, then we will be able to store a single
+    value in it. That is, only you will be able to store fundamental data.
+
+    +   2. If we have to store the information of the student, then we do not have
+    any data type with the help of which we create variables and keep all the information
+    of the student.
+
+    +   3. If we think that we make many variables. That is, we create as many variables
+    as we need to keep the information. This is fine, but in a large program where
+    lots of variables will be created. So how do we find out which of the 10 variables
+    is there in so many variables? Those who are contain the information of the student.
+    All these variables will be dispersed.'
+  merge: -1
+  img_proc: true
+- pgno: 43
+  md: '4. In this way, some variables will store the information of the student together.
+    And some variables will store the information of the faculty. And some variables
+    will store the date information. This means that some variables must be grouped.
+
+
+    Structure is the way in which we can grouping variables. To keep the information
+    of the student, we have to make many other variables. And a variable can an integer
+    value and a variable can a float value and can contain an array. So we have created
+    a variable in which all these variables are stored and then they will have information
+    store.
+
+
+    Right now we are creating such variables which are group of variables. So with
+    the help of structure we can do this work. All these variables are keeping the
+    information of the student, all these variables will work like a unit.
+
+
+    "All the variables in this group are of different data type. And when we create
+    a structure, we create a new data type.
+
+
+    Just like in the first variable we created, we knew what kind of data type it
+    was, But in the variable we have just created, we do not know which data type
+    it will be created. Because it has a group of variables, the data type of this
+    variable will be called user defined data type or customize data type. And it
+    is a non-primitive data type.
+
+
+    We have come to know that data types are created with the help of a structure,
+    which has a variable ( collection of variables).
+
+
+    We know that there are a names for accessing variable, So the collection of variables
+    will also have a name and all the variables inside it will also have a different
+    name.
+
+
+    # Define a Structure-
+
+
+    ```
+
+    struct tag
+
+    {
+
+    // variable declarations here
+
+    };
+
+    ```
+
+
+    "If you write any name after the structure, it will become a new data type from
+    now on. Declaration of all the member variables inside the curly bracket and the
+    semicolon will be applied in the last.
+
+
+    "Like if we want to keep information of date
+
+
+    ```
+
+    struct date
+
+    {
+
+    int d, m, y;
+
+    };
+
+    ```
+
+
+    date is a data type here."'
+  merge: -1
+  img_proc: true
+- pgno: 44
+  md: '"Like if we want to keep information of student
+
+    struct student
+
+    {
+
+    int rollno;
+
+    char name[20];
+
+    int age;
+
+    };
+
+    student is a data type here."
+
+
+    "If we have created a data type of date, then how much memory will be in
+
+    it, then there will be no memory consumption in it. Because defining the
+
+    structure will not consume memory."
+
+
+    # Memory Consumption:-
+
+
+    +   • No memory is consumed for definition of structure.
+
+
+    Like When we use a data type, memory is consume. Memory never get
+
+    of data type, variable gets memory. Memory will not be consumed until
+
+    we create the variable. Like we have now created and defined a date
+
+    data type. But you didn''t use it, you won''t get any memory yet. Right now
+
+    only the compiler has come to know that the date is a data type.
+
+
+    This structure can be defined both place inside and outside the body of
+
+    the function. When we define outside the main ( ) function, we will say
+
+    Global Definition- (This will mean that date word will be identified in
+
+    the entire program and you can use it anywhere in the whole program).
+
+
+    ```
+
+    void main()
+
+    {
+
+    struct date
+
+    {
+
+    int d, m, y;
+
+    };
+
+    ..............
+
+    }
+
+    ```
+
+
+    If we make this structure inside the body of any function, then it will be
+
+    called Local Definition- And now the structure will work inside this
+
+    function. And this date data type will only be used in this function.
+
+
+    # Structure declaration:-'
+  merge: -1
+  img_proc: true
+- pgno: 45
+  md: 'We first created the main() function, then in it we have created a float type
+    variable. So we will write float x; Here float is a data type and x is a variable.
+    Similarly, think that date is a data type and its variable is today. But there
+    is a rule in c language whenever we use the data type which is created with the
+    help of struct keyword. But there is a rule in c language whenever we use the
+    data type which is created with the help of struct keyword.-( struct date today;)
+
+
+    In this program, today variable will get 6 bytes memory. If this date data type
+    is created in the main () function, then it will be accessed in the same function.
+    But if the date data type is written outside of the function then it will be a
+    global variable.-(struct date d;). We can make this d1 in another way. Where the
+    structure is defined. Write after its bracket and then apply semicolon. Then it
+    will also be considered as global variable.
+
+
+    Now, let''s understand how to initialize a variable. We can also initialize a
+    value to a variable while declaring it.
+
+
+    Today is date- 26,08,2019
+
+
+    Just like it was written initializing the array, separating the value with a comma
+    in the curly bracket. These values are assigned in a sequence only. So the structure
+    that we have defined, the first variable in it, the first value will be in it.
+    And the second value will be added to the second variable, similarly, the value
+    will be stored in all. If the variables were different then the data types in
+    the array also would have been different. So we have to declare in the same type
+    as the variable in the structure of that type.
+
+
+    > “Declare the variable first and then we can initialize the value in the next
+    line.
+
+
+    ```
+
+    struct date today;
+
+    today.d = 26
+
+    ```
+
+
+    # today is variable
+
+
+    | d | m | y |
+
+    |---|---|---|
+
+    | 26 | 8 | 2019 |
+
+
+    We can not assign d=26 Because the d variable has no quantity of its own. d is
+    just a member variable. So we have to tell d that this is a member variable of
+    today. today is also a variable, it has d, m, y member variables. If we want to
+    access member variables, then we have to use the (.) Operator.
+
+
+    First the name of the big variable will be written then (.) Then the name of the
+    member variable-
+
+
+    ```
+
+    today.d = 26;
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 46
+  md: '```
+
+    today.m = 8;
+
+    today.y = 2019;
+
+    ```
+
+
+    > "If we want to take value from the user then how to initialize the value."
+
+
+    We create another variable d1, if we want to assign today value to d1. Like we
+    have placed value in today-<26,8,2019). Now how to copy it to d1.
+
+
+    # 1. First Type
+
+
+    ```
+
+    d1.d = today.d;
+
+    d1.m = today.m;
+
+    d1.y = today.y;
+
+    ```
+
+
+    There is a simpler way
+
+    d1 = today;
+
+
+    Here d1 is also of the same type and today is also of the same type. Therefore
+    it is possible to assign, this will bring all the information that is placed in
+    today to d1.
+
+
+    +   • Now, understand how to take input from the user. We have to take the value
+    from the user and place it in d1. First of all, we will give a message to the
+    user("Enter today''s date").
+
+
+    Then scanf("%d / %d / %d", &d1.d, &d1.m, &d1.y);
+
+    The user also has to seperate the data by applying slash (/) while inputting the
+    data.
+
+
+    ```
+
+    struct date
+
+    {
+
+    Int d, m, y;
+
+    };
+
+    ```
+
+
+    ```
+
+    void main()
+
+    {
+
+    struct date today, d1;
+
+    today.d = 26;
+
+    today.m = 8;
+
+    today.y = 2019;
+
+
+    d1 = today;
+
+    clrscr();
+
+    printf("Enter today''s date");
+
+    scanf("%d / %d / %d", &d1.d, &d1.m, &d1.y);
+
+    printf("Date: %d / %d / %d", d1.d, d1.m, d1.y);s
+
+    getch();
+
+    }
+
+    ```
+
+
+    # Part-2
+
+
+    +   • All the variables in the array are of the same type. But all the variables
+    in the structure can also be of different types and can be'
+  merge: -1
+  img_proc: true
+- pgno: 47
+  md: 'the same type.
+
+
+    • By creating a structure, we create a new data type.
+
+
+    “Now we will make a program in which we have to keep the information of a book.
+    But the book is an information that has a collection of data. Like- ID number
+    and title and price of the book. So to manage all these information, we will create
+    a structure.”
+
+
+    “When we create a program, we first create a data type of book. Then inside it
+    we will create many variables like book id, title, price.”
+
+
+    ```
+
+    For book id – int bookid;
+
+    For book title – char title[20];
+
+    For book price – float price;
+
+    ```
+
+
+    Now the variable created by the book data type will contain three values.
+
+
+    We created a main () function in which we create a variable of book type - b1.
+    (struct book b1;)
+
+
+    Here b1 is a variable inside which there will be three things.( bookid, title,
+    price).
+
+
+    ![](img/4e2bd9c264a56d2f48e837cfc3e4ff7d_47_0.png)
+
+
+    First, b1 will get a place in the memory. And in his memory, bookid will get the
+    first place. bookid is a member variable. Then the other member variable ie title
+    will also get a place in the memory of b1. And then price member variable will
+    also find a place in the memory of b1.
+
+
+    “Now we want to input the data from the user. So for this work we will use a function
+    named input (), that is, we will call the input () function. This function will
+    return us by inputting the value of the book, then this value we will assign in
+    b1 (b1 = input(); )find which nature this function is because nothing has been
+    written in its parentheses . This function is from Take Nothing Nature but it
+    is assigning something in B1, then it is of take Something Nature. It is returning
+    value in b1 variable, and type of b1 is book.
+
+
+    +   Type of bookid – int
+
+    +   Type of title – char
+
+    +   Type of price – float
+
+
+    Similarly, the type of b1 is book. So we will have to return type of book also.
+    ( struct book input() )'
+  merge: -1
+  img_proc: true
+- pgno: 48
+  md: 'We will now write something inside this function, first we will create another
+    function inside it. ( struct book b:)
+
+
+    Then we will message the user in printf ().
+
+
+    Then we will print the value from the user in scanf(). [scanf("%d",&b.bookid)]
+
+
+    use the (.) Operator to access member variables. And use the gates () function
+    for strings. [gets(b.title);]
+
+
+    Then we used scanf () for float value. [scanf("%d", &b.price); ]
+
+
+    We have taken all these information from the user, all this information in b.
+    Now we want to store all these information in b1. So we will return() the value
+    of b, then value will be copied into B1.
+
+
+    we saw how to how to structure return a function.
+
+
+    ```
+
+    struct book
+
+    {
+
+    int bookid;
+
+    char title[20];
+
+    float price;
+
+    };
+
+    ```
+
+
+    ```
+
+    Struct book input()
+
+    {
+
+    struct book b;
+
+    printf("Enter bookid, title and price");
+
+    scanf ("%d", &b.bookid);
+
+    gets(b.title);
+
+    scanf("%d", &b.price);
+
+    return(b);
+
+    }
+
+    ```
+
+
+    ```
+
+    Void main()
+
+    {
+
+    struct book b1
+
+    b1 = input();
+
+    }
+
+    ```
+
+
+    Now we create another function.[ display(b1);] In this function we have passed
+    b1, so the nature of this function is takes something returns nothing. It is not
+    doing anything return, so the returns are from Nothing Nature.'
+  merge: -1
+  img_proc: true
+- pgno: 49
+  md: 'the argument is also passed in this function.
+
+
+    ```
+
+    [ void display(struct book b)]
+
+    ```
+
+
+    We know that the value in b has arrived, now we will write printf() to print it.
+    [ printf("\n %d %s %f", b.bookid, b.title, b.price);
+
+
+    This display function is also ready.
+
+
+    “scanf () does not take data from direct keyboard. The keyboard''s data first
+    goes to the input buffer. scanf () takes data from the input buffer. First, the
+    scanf() goes into the buffer. If scanf() finds the empty buffer then it calls
+    a function and then provide inputs the data from keyboard. If scanf() finds buffer
+    full, he will not give permission to take new data from the keyboard. gets() work
+    of is also to take data from the input buffer.
+
+
+    # Processing:-
+
+
+    “First of all scanf () is running, it get full buffer and when gets() is running
+    then it get also buffer full. So in this way it is not able to take the fresh
+    input data from the keyboard. So the data which is already placed in the buffer,
+    went into the title of gets(). Then the price data went away in scanf().The solution
+    to this problem is that when the get () runs, it should get the buffer empty.
+    So for this, we have to write something before the gets() function.
+
+
+    +   - fflush(stdin);
+
+
+    It is an identifier, so it has to be included in the header file first. So for
+    this we will write in the starting of the program. (#include<stdio.h>)
+
+
+    # Full Program-
+
+
+    ```
+
+    #include<stdio.h>
+
+    struct book
+
+    {
+
+    int bookid;
+
+    char title[20];
+
+    float price;
+
+    };
+
+    struct book input()
+
+    {
+
+    struct book b
+
+    printf("Enter bookid, title and price");
+
+    sanf("%d", &b.bookid);
+
+    fflush(stdin);
+
+    gets(b.title);
+
+    scanf("%f", &b.price);
+
+    return(b);
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 50
+  md: '```
+
+    }
+
+    void display(struct book b)
+
+    {
+
+    printf("\n %d %s %f", b.bookid, b.title, b.price);
+
+    }
+
+    void main()
+
+    {
+
+    struct book b1
+
+    clrscr();
+
+    b1 = input();
+
+    display(b1);
+
+    getch();
+
+    }
+
+    ```
+
+
+    # Arduino Programming
+
+
+    We hope that you have understood all the rules of C & C ++ with complete honesty
+    and dedication, when you have understood all these rules, then now you can understand
+    Arduino programming easily. You must download the Arduino IDE software and prepare
+    it to upload the program to the Arduino before working on the Arduino device.
+    So first you have to download Arduino IDE. For this, you have to go to Google
+    and type arduino.cc and as soon as you enter, the screen of the Google platform
+    will open. You will see many offenses in this screen. But where you have to click
+    where the software is written, then after two options will appear. One option
+    will have AARDUINO CREATE and the other option will have DOWNLOADS (Download),
+    so if you have to click on the download then after that many options will open
+    but you have to download according to your window. So the option you have to download.
+    As soon as you click on it, then the Arduino IDE will start downloading. And as
+    soon as the file is downloaded, then you have to run that file by double clicking
+    on it. Then in this way your Arduino IDE'
+  merge: -1
+  img_proc: true
+- pgno: 51
+  md: 'gets ready to do programming, now after that we will learn to do programming
+    on it. Let us tell you the programming of Arduino is divided into three parts
+    declaration statement, void setup (), void loop (). In these three parts, we do
+    programming Arduino.
+
+
+    ```
+
+    ----
+
+    ----
+
+    void setup() {
+
+    }
+
+    ...
+
+    void loop() {
+
+    }
+
+    ...
+
+
+    Declaration Statement
+
+    void setuo()
+
+    void loop()
+
+    ```
+
+
+    # Declaration-
+
+
+    In the declaration, we define those pins which we are going to use in our program.
+    like-
+
+
+    ```
+
+    int LED = 13;
+
+    int pir_pin = 7;
+
+    int value = 0;
+
+    const int ledPin = 13;
+
+    const int ldrPin = A0;
+
+    ```
+
+
+    In this program we have written int LED = 13; So it is understood from int that
+    we have created a variable of type int and named this variable LED and for this
+    LED variable we have defined 13 number pins in Arduino.
+
+
+    # void setup():-
+
+
+    In void setup () we tell whether the pins we are using in our program are input
+    pin or output pins. And you have to use the pinMode () function to tell the input
+    and output pins in your program, let us see how to write it.
+
+
+    ```
+
+    pinMode(LED, OUTPUT); / pinMode(13, OUTPUT);
+
+    pinMode(pir_pin, INPUT);
+
+    pinMode(ldrPin,INPUT);
+
+    ```
+
+
+    It is understood that the 13 number pin is the declare for LED. It is the output
+    pin. pir_pin This is the input pin. And pin 7 on the Arduino board is declassified
+    for pir_pin. In this, we will write pinMode INPUT for the pin'
+  merge: -1
+  img_proc: true
+- pgno: 52
+  md: 'which we will use in the input. And for the pin that will be used in the output,
+    PinMode will write OUTPUT.
+
+
+    # void loop():
+
+
+    In void loop () we would write in the program what to do through this program
+    and how to do it. We do all actions in the program within void loop (). Like we
+    have made a program to turn on the LED. And we have declared 13 pins for LED.
+    So we will use digitalWrite () function to keep the 13 number pin ON. And in its
+    bracket we will write (LED, HIGH). So when we connect positive pin of LED in pin
+    number 13 of Arduino and negative pin of LED in GND pin of Arduino. Then the LED
+    will be on.
+
+
+    Loop means that the statements written in the loop will be repeated over and over.
+    Now we make this program complete.
+
+
+    # Program-
+
+
+    ```
+
+    int LED=13;
+
+    void setup() {
+
+    pinMode(LED,OUTPUT);
+
+
+    OR
+
+
+    pinMode(13,OUTPUT);
+
+    }
+
+    void loop() {
+
+    digitalWrite(LED,HIGH);
+
+
+    OR
+
+
+    digitalWrite(13,HIGH);
+
+    }
+
+    ```
+
+
+    Now we will make the programs of Arduino and we will start these programs from
+    simple and will gradually implement more rules in them. And for all these Arduino
+    programs, we will also make circuit diagrams and we will do them in practice.
+    Now we start making programs.'
+  merge: -1
+  img_proc: true
