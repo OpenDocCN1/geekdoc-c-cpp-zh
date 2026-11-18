@@ -1,0 +1,17 @@
+down and or transition up. Therefore, the client should negotiate the new contract with an incumbent provider with these costs in mind.
+
+Costs related to termination for convenience need to be considered by the client as the contract is negotiated. If the client chooses to exit early in a contract then the termination fees need to be added to the cost to exit. Again, a new provider or providers taking on the engagement could include these costs in their proposal to the client.
+
+# 9.5 Governance/project management during exit
+
+The governance during a planned exit is in many ways similar to the initial transition planning included at the initial stages of the sourcing engagement. The client needs to anticipate the need for project management and transition oversight and collaborate with the current provider during the transition. In the case where the sourcing engagement is being migrated to a new provider or providers then the client should expect to incur the transition costs as indicated in Figure 9.3 for wind-down and migration. These costs must be detailed in the initial contract to prevent unexpected cost escalation by the provider. A good rule of thumb is, “If you cannot measure it then you cannot manage it”. A poorly structured exit strategy in the contract will result in renegotiated between the client and the provider at a critical time for both. It should also be expected that the client should work with the provider and the assigned co-project managers to ensure that the process is executed smoothly and effectively. It is especially important if the transition is intended to migrate to multiple providers. Refer to Chapter 8 for organization and governance principles that can be adapted to exit strategies.
+
+# 9.6 Managing exposures and risks
+
+# Exposures and risks
+
+The risks associated with a failed exit strategy center around costs, the ability to transition a sourced function or process and disruption of operations or services. The client should address these risks with the appropriate mitigation approach and consider anticipating these risks as a crucial part for completing a sourcing contract. Figure 9.4 shows the range of risks and possible exposures and mitigation strategies. This is a practical checklist for the client to consider before, during and after the exit decision has been initiated.
+
+# Symptoms of a failed sourcing engagement
+
+A sourcing engagement is planned to execute and transition smoothly for both the client and provider to achieve their expected benefits within the costs they projected. Unfortunately, this is not always the case and termination can be the result of a failed sourcing engagement. The client needs to expect the best and plan for the worst both in structuring the contract as described in Chapter 5 and by governing the engagement with agreed to metrics and service levels. Some indicators of a sourcing engagement that should be of concern to both the client and the provider are described in Figure 9.5. These indicators should be highlighted in the governance model between the client and the provider, with resulting corrective action. Failure to address these will inevitably result in a costly outcome in either deteriorated service and/or increased costs for both the client and provider at termination.

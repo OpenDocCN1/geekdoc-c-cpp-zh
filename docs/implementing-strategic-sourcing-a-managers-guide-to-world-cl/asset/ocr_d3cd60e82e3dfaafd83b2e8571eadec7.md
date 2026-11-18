@@ -1,0 +1,1 @@
+workshop over the years as well my students who have attended my graduate classes. All of them have contributed to my knowledge and challenged me to learn more and stay current in a rapidly changing field. My co-authors, Christine and Dick were both inspirational and fun to work with and the results are truly an example of a synergistic and outstanding team effort.

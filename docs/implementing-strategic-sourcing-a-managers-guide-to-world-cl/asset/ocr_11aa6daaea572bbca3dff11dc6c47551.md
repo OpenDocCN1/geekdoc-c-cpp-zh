@@ -1,0 +1,17 @@
+The following list is an overview of the seven primary drivers of global sourcing:
+
++   * **Economics** – This driver focuses on the fundamental question of how to bring together the best mix of resources to produce the quality product or service for the marketplace. The pressure from top management to reduce costs is a fundamental factor in this driver.
++   * **Resource management** – This driver addresses the strategy adopted to access the best resources to achieve the product and service goals of the organization. “Best” is defined in a variety of ways, for example, least costly, specialized, those enhancing or supplementing existing capabilities, the provision of unique or scarce capabilities, the use of specialized resources for a finite period of time, and access to innovative approaches.
++   * **Decreasing time to market** – While related to resource management, this driver is important and should be viewed independently. In the current global, fast-paced marketplace, an organization’s ability to get its product or service to the customer, in a timely manner, is critical to its competitive success. The resources – human, technological, capacity – required to decrease the time to market can be obtained through sourcing.
++   * **Flexible and scalable operations and technology** – Flexibility and scalability allow organizations to move and change with the demands of the marketplace. For example, if an organization needs specialized resources such as people or manufacturing capacity on a short-term basis, it can acquire the resources on a temporary, as-needed basis, without committing the organization to long-term expenditures on these resources.
++   * **Transformation and innovation** – Seeking innovation outside the organization through outsourcing has been used as a transformation technique. This driver can be operationalized in a variety of ways: bring in innovative ideas by using external resources working with internal staff, use specialized external resources with new and different skills, processes or technology to carry out innovation for the organization.
++   * **Regulatory and legal issues** – The regulatory and legal landscape of a location can become important factors in the sourcing decision. This is not restricted to off-shore considerations. Within a specific country, there can be differing regulations that may affect sourcing engagements in both positive and negative ways.
++   * **Enabling mechanisms** – The availability of reliable, world-wide communications and software tools has provided an enabling mechanism that supports global sourcing. In addition the development of advisory firms, consultants and specialized legal services to assist any organization getting started with global sourcing as well as the organizations and websites evaluating sourcing providers.
+
+This list is an overview and a simplification of the drivers. Each of these has many facets that must be examined in developing an organization’s overall strategy for global sourcing and in many cases, the drivers interact to create even more pressure to pursue a specific direction.
+
+# Chapter 2 – Creating a sourcing strategy
+
+# General
+
+The decision to engage in global sourcing is a strategic one. However, within the options of sourcing, there are two fundamental types: 1) strategic sourcing that involves a transfer of assets or transformation of the function or process and 2) tactical sourcing that involves the movement of work or processes to a provider outside the firm. Key points to consider are the following:
