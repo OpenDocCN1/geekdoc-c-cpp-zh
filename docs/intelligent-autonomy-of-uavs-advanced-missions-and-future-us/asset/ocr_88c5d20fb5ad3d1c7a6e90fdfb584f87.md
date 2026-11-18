@@ -1,0 +1,13 @@
+re-used to support new scenarios and the level of platform independence from the facets of implementing and running platforms.
+
++   7. Robot Operating System (ROS)-GAZEBO [48] is an open-source collection of software packages specialized in robotic applications. One of its main purposes is to provide communication between the user, the computer's operating system and equipment external to the computer. This equipment can include sensors and cameras as well as robots. The benefit of ROS is the hardware abstraction and its ability to control a robot in general, a UAV in particular, without the user having to know all of the details of the robot. UAVs can be simulated using the 3-D Gazebo simulator which includes the physics of the UAV as it moves around in a simulated environment. Gazebo's collision detection engine uses the collision property to identify the boundaries of the object.
+
+# 1.3.3.1 Architecture
+
+Architecture is the conceptual model that defines the structure and behavior of the system.
+
+Definition 10 The systems architecture process consists of aggregating, partitioning, integrating and finally validating systems architecture. Architecture process is the process by which standards, protocols, rules, system structures, and interfaces are created in order to achieve the requirements of a system, to respond to a given need.
+
+The UAV architecture assessment model should also consider the complex and dynamic system hardware and software that would enable the UAV to fulfill complex mission requirements. In the systems architecture generation and assessment models made specifically for UAVs, it is essential to have an effective assessment model to determine whether the modeled system architecture is feasible and acceptable [102].
+
+Centralized multiple UAV architectures have been proposed where a single operator interacts with and oversees every UAV in the network. However, a centralized network requires significant operator cognitive resources. Decentralized multiple UAV networks are another, more complex possible architecture where an operator interacts with an automated mission and payload manager, which coordinates a set of tasks for a group of UAVs. While a single operator could maintain effective control of a relatively small network of centralized UAVs, decentralized architectures are more scalable, particularly in terms of operator workload, and more robust to single points of failure. Task-based control of UAV architectures with higher degrees of autonomy as decentralized networks can reduce workload of the operator [32].

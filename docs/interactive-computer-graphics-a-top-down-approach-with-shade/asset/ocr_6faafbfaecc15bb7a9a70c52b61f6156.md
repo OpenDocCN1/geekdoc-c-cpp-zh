@@ -1,0 +1,13 @@
+![](bbox=[0.32, 0.12, 0.63, 0.24])
+
+should also distinguish between points illuminated directly by the light source and points for which the incident light passes through one or both translucent polygons. For rays that pass through only one translucent surface, we have to adjust the color based on the color and opacity of the polygon. We should also add a term that accounts for the light striking the front polygon that is reflected toward the viewer. For rays passing through both translucent polygons, we have to consider their combined effect.
+
+For a pipeline renderer, the task is even more difficult—if not impossible—because we have to determine the contribution that each polygon makes as it is passed through the pipeline, rather than considering the contributions of all polygons to a given pixel at the same time. In applications where handling of translucency must be done in a consistent and realistic manner, we often must sort the polygons from front to back within the application. Then depending on the application, we can do a front-to-back or back-to-front rendering using OpenGL's blending functionality (see Exercise 7.27).
+
+# ## 7.11.6 Scene Antialiasing and Multisampling
+
+Rather than antialiasing individual lines and polygons, as we discussed in Section 7.11.4, we can antialias the entire scene using a technique called **multisampling**. In this mode, every pixel in the frame buffer contains a number of **samples**. Each sample is capable of storing a color, depth, and other values. When a scene is rendered, it is as if the scene is rendered at an enhanced resolution. However, when the image must be displayed in the frame buffer, all of the samples for each pixel are combined to produce the final pixel color.
+
+In OpenGL, the number of samples per pixel is a function of how the frame buffer is created when the application initializes. In our programs, since we use GLUT, we would add the additional option `GLUT_MULTISAMPLE` to the `glutInitDisplayMode`. This will request that the pixels in the frame buffer have multiple samples.
+
+Just as line and polygon antialiasing can be enabled and disabled during the rendering of a frame, so too with multisampling. To turn on multisampling and begin antialiasing all of the primitives rendered in the frame, simply call `glEnable(GL_MULTISAMPLE)`. Likewise, calling `glDisable(GL_MULTISAMPLE)` will stop the multisampled rendering. Generally speaking, an application will almost always either multisample all the time, or never.

@@ -1,0 +1,15 @@
+does not contain an empty graph (a graph with no edge). A complete graph is a graph in which each pair of distinct vertices is joined by an edge, and the complete graph on $n$ vertices is denoted by $K_n$. For any graphs $G$, a complete subgraph of $G$ is called a clique of $G$. The number of vertices in a largest clique of $G$ is denoted by $\omega(G)$.
+
+A graph $G$ is called $n$-partite if the vertex set $V$ can be partitioned into $k$ nonempty sets $V_1, V_2, \dots, V_n$ such that every edge of $G$ joins vertices from different subsets. The $n$-partite graph $G$ is called complete $n$-partite if, for each $i \neq j$, every vertex of $V_1$ is adjacent to every vertex of $V_j$, and the complete $n$-partite graph is denoted by $K_{a_1, a_2, \dots, a_n}$, where $|V_i| = a_i$ for each $i$. Especially, $G$ is called complete bipartite graph if $k=2$. The $n$-partite graph for $G = (V(G), E(G))$ (denoted by $K_{a_1, a_2, \dots, a_n}(G)$) is a subgraph of $K_{a_1, a_2, \dots, a_n}$ if every vertex of $V_i$ is adjacent to every vertex of $V_j$ such that $(v_i, v_j) \in E(G)$ where a vertex set $V(G) = \{v_1, v_2, \dots, v_n\}$ is correspond with a partitioned subsets $\{V_1, V_2, \dots, V_n\}$. 
+
+# 2.2 The model
+
+We assume that a secret image is a black-white image which is encoded to $n$ images $w_i$ ($1 \le i \le n$). Each pixel (in an original image) expand to $m$ subpixels (in distributed images) and parameter $m$ is called pixel expansion. In expression of images, we denote white pixel and black pixel by 0 and 1 respectively, this notation is used for both of a secret image and shares. By stacking two shares, we can decode a secret image visually because of the difference of the number of black pixel in the OR-operated subpixels.
+
+We denote white pixel and black pixel by 0 and 1 respectively, this notation is used for both of the secret image and the shadow images. By stacking two distributed images, we can decode visually secret image because of the difference of the number of black pixel over the OR-ed subpixels which called contrast.
+
+We introduce basis matrices containing two matrices denoted by $S_0$ and $S_1$, written as how to share shadow images.
+
+**Basis matrices** When we generate shares, we use basis matrices which row vectors are indexed by a set of shares $W = \{w_i | 1 \le i \le n\}$. These matrices are expressed in $n \times m$ binary matrices where $m$ is pixel expansion. For any vector $v$, $w(v)$ is the Hamming weight of $v$, that is, the number of "1" in $v$. For any binary matrix $B$ which the $t$-th row vector of $B$ denotes $b_t$, we define symmetric matrix $R(B)$ which the $(i, j)$-element equals $w(b_i) + w(b_j)$. For any matrix $A$, we define normalized matrix $norm(A)$ such that $(norm(A))_{xy} := 0$ if $A_{xy} = 0$, $(norm(A))_{xy} := 1$ if $A_{xy} \neq 0$
+
+**Definition 1** (Basis matrices of $GVSS-(G, m)$). $|V(G)|$ by $m$ basis matrices $S_0, S_1$ with respect to $GVSS-(G, m)$ satisfies that $norm(R(S_1) - R(S_0)) = Adj(G)$.

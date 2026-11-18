@@ -1,0 +1,15 @@
+due to the physical constraint, the trajectory has to meet the speed and turn limits of the UAV.
+
+Different metrics can be used, such as the Euclidean distance between the vertices, the number of connected coverage components in the graph, the number of optimal travel paths in the partition set, the number of branches in the search tree, the percentage of re-planning calls that are Chinese postperson problem rather than rural postperson problem calls, and the computation time in seconds [7]. Computational requirements are often a limiting factor in the capability of real time trajectory optimization algorithm. As UAVs perform more complex missions with higher levels of autonomy, trajectory optimization algorithms need to be efficient and have the flexibility to adapt to different missions.
+
+The Chinese postperson problem has a lot of variations such as the capacitated Chinese postperson problem (CCPP) which capacitates the total edge cost or the rural Chinese postperson problem which visits certain roads but not necessarily all of them, the windy Chinese postperson problem which has different values for the same edge according to the direction. The k-CPP deals with the deployment of several postmen.
+
+Problem 79 The k-CPP can be formulated as follows: given a connected edge-weighted graph G and integers p and k, decide whether there are at least k closed walks such that every edge of G is contained in at least one of them and the total weight of the edges in the walks is at most p?
+
+Min-Max k-CPP (MM-k-CPP) algorithms are described for multi-agent road network search. MM k-CPP is a variation of k-CPP which considers the route of the similar length. This objective can be required if the UAV should finish road search mission with the minimum mission completion time.
+
+# 3.2.3.2 Rural postperson problem
+
+In many practical applications, it is not necessary to traverse every part of the space. The rural postperson problem (RPP) seeks a tour that traverses a required subset of the graph edges using the extra graph edges as travel links between the required edges. Optimal solutions exist that formulate the rural postperson problem as an integer linear program and solve it using branch and bound. Another approach introduces new dominance relations, such as computing the minimum spanning tree on the connected components in a graph to solve large problem instances. Additionally, many TSP heuristics have been extended to the rural postperson problem [98]. There are two sets of graph edges: required and optional. The required edges are defined as coverage edges and the optional as travel edges. Any solution would include all coverage edges and some combinations of travel edges.
+
+Definition 80 A coverage or travel vertex is a vertex in the graph incident to only coverage or travel edges, respectively. A border vertex is a vertex

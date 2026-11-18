@@ -1,0 +1,15 @@
+However, online games are delay-sensitive applications. For those requests from the client side, servers have to respond them in a short while; otherwise, the response time may be unacceptable to players. Note that response time is the most affecting factor to gaming experience of players [2]. For this reason, if gaming service providers want to leverage the dynamic resource provisioning model for saving operating cost, they must monitor the resource allocating status in real-time and predict the resource requirement in the near future. Therefore, gaming service providers can allocate enough computing resources to every zone to avoid the delay caused by under-allocation, and make sure that response time of the whole system is acceptable.
+
+In MMOGs, for arousing interest and increasing interaction opportunities between players, operators may create some stochastic events, such as a wild boss [3] appearing suddenly. These events will attract many players to come, and further form groups. In such a situation, avatars in the same group are in one another AoI (Area of Interest), indicating that one’s action will affect other avatars. Thus, updating status of avatars may frequently happen in this area, which becomes a “hotspot” in the virtual world. If there are hotspots existing in a zone, it may reduce QoS tremendously. In general, game operators manage resources in the way of over-estimating resource requirements of players to maintain their good gaming experience, which causes the waste of server resources.
+
+In this paper, we discuss the impacts of interactions between avatars on the workload of cloud servers. We then propose a dynamic resource provisioning with hotspot anticipation to avoid the delay caused by resource under-allocation, and reduce the resource over-allocation as well.
+
+# ## 2 Related Work
+
+# ### 2.1 Avatar Mobility
+
+In MMOGs, or NVEs (Network Virtual Environments), movement of avatars is a kind of factors that contributes to server load, which produces message exchanging events, status updating events and so on. Therefore, many researches are trying to predict or model the movement of avatars. Legtchenko et al. [4] proposed a mechanism to predict and model avatar movement, which called “Blue Banana”. This approach improves latency of message transferring in a peer-to-peer overlay by foreseeing movement of avatars in the near future. They introduced three modes of avatar mobility: travelling, exploring and in hotspot. In travelling mode, avatars move fast and straight. In exploring mode, avatars move slowly and trajectories are winding. Avatars in hotspot are acting like in exploring mode but the difference is that they have other avatars in their AoI [4].
+
+# ### 2.2 Resource Provisioning
+
+In general, game operators use a simple policy to manage their computing resources. They observe the utilization of gaming servers; if overloading occurs in some servers,

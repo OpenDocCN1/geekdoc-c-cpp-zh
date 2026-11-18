@@ -1,0 +1,11 @@
+tics: the first-fit (the default scheduling policy in OpenStack), the best-fit, and the max-free-memory-fit.
+
+Fig.6 shows the experimental results of the load difference among the physical machines. The performance values are shown in the standard deviation of the CPU workload. Generally, if each VM consumes a similar level of CPU usage, then the load difference should go down as the number of VMs increases. This is because a VM scheduler has more choices to balance the workload. As a result, all the four VM placement policies achieve their best load-balancing performance when the number of VMs is the largest (60 VMs) in the experiment. From Fig. 6, we can also observe that the first-fit policy is a bad choice since the load difference goes up from 10 VMs to 20 VMs, and then goes down sharply. The increase of load difference implies that the VM placement strategy is not wise enough to distribute workload. Therefore, the first-fit has the worst performance. Both the best-fit and the max-free-memory-fit policies are better than the first-fit, but they are outperformed by the proposed VM placement policy, which always achieves the best load balance in our experiment.
+
+![](bbox=[0.255, 0.405, 0.745, 0.555])
+
+Fig.6. The workload difference of scheduling 10 to 60 VMs using our four VM placement policies.
+
+# 5 Conclusions and Future Work
+
+In this paper, we proposed a cloud IaaS platform, namely SAMEVED-stack, which monitors the resource usage of physical machines and uses the information to place VMs on physical machines. The SAMEVED-Stack consists of five components: the SAMEVED Frontend, the SAMEVED Compute Controller, the SAMEVED Compute Pool, the SAMEVED Network Controller, the SAMEVED Storage Controller, and the SAMEVED Watch. For VM placement, it extends the resource scheduling mechanism supported by the OpenStack project, in order to achieve better load balance among the compute pool. SAMEVED-Stack uses a statistics method, exponential smoothing, to predict future resource usage based on the past observed data, and places new VMs on physical machines accordingly. Our experimental results show that, the proposed VM placement outperforms other three conventional VM placement policies, the first-fit, the best-fit, and the max-free-memory-fit.

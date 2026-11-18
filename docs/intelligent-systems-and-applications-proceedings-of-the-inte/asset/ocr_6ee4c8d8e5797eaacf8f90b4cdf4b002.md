@@ -1,0 +1,15 @@
+recognition that the structure of a potential drug target is very precious knowledge [2]. Computer-aided drug design techniques, especially the molecular docking simulation, can now be effective in reducing costs and speeding up drug discovery [3, 11].
+
+Progress in functional genomics and structural studies on biological macromolecules are producing more and more potential therapeutic targets, but also increases the importance of small molecule docking and virtual screening of candidate compounds algorithms [4, 37]. Usually, the first step in the molecular docking is to find the position of the space and the conformation matched. In molecular docking, the receptor is possibly a biological protein or biomolecule, and the ligand is possibly a different protein, medicine or compound. Molecular docking simulation is often used as a method for virtual screen by setting a protein to match a group of compounds, and report the final best compound [3].
+
+Protein structures play critical roles in vital biological functions [25]. To date, there are more than 102,720 protein structures [2] determined by the advances in X-ray crystallography and NMR spectroscopy to date, molecular biologists these days proceed in the direction of analyzing and classifying these protein structures in order to discover the interaction with ligand and receptors.
+
+Molecular docking simulation is a method for computer-aided drug design (CADD). It simulate the interaction between a protein receptor and a drug ligand by calculating the energy of interaction between them, and then search the optimal binding sites in most stable state.
+
+The enormous computing time needed for massive molecular dynamics simulations of protein-ligand conformations obtained by molecular docking is a serious problem. To coordinate and utilize the underlying computational mechanism, we adopt the standard cloud computing platform infrastructure to alleviate the underlying computation tasks. Hadoop [56] is a software framework intended to support data-intensive distributed applications. It is able to produce petabytes of data with thousands of nodes. Hadoop supports MapReduce programming model [53] for writing applications that process large data set in parallel on Cloud Computing environment. Recently, Hadoop has been applied in various domains in bioinformatics [50].
+
+# 2 Method and Materials
+
+In our previous works [32], we proposed methods to distinguish the surface/inside atoms of the receptor by selecting a suitable distance maximizing the standard deviation of corresponding neighboring degrees of the molecules. With various considerations and different set ups of the underlying parametric spaces, the searching space for the docking simulation problem can be significantly reduced.
+
+The main idea of the molecular docking algorithm to estimate the binding free energy, the LE (lowest energy) value, between two molecules is the following. The first step concerns with adjusting positions between two molecules by probing the suitable parameter combining with ways of searching the underlying parametric

@@ -1,0 +1,11 @@
+# ## 3.2 Simulation Results
+
+Fig. 6 illustrates the message complexity of those mechanisms. Bidding protocol needs to calculate the bid of all mobile nodes. For this reason, the whole network has to transmit much more messages than others to allocate the mobile nodes for recovering the coverage hole. In DSEPA and on demand, the allocation of mobile node will be determined by sink. Sink just send the requests to the determined mobile nodes for recovering the hole. As shown in Fig. 6, bidding protocol needs to transmit more messages when the number of mobile nodes increases. Otherwise, the message complexity would not increase for the increasing of the mobile node ratio in other mechanisms because the assignment is decided by sink. Here, DSEPA and On-demand mechanisms need more messages than GVF because of the overlapping of the sensing area of the mobile nodes.
+
+The Fig. 7 shows the coverage ratio simulation results. There are 30 mobile nodes is deployed. The coverage ratio of bidding protocol decreases faster than others. Nodes waste a lot of energy to transmit information of all mobile nodes for making decision of assignment. DSEPA and On-demand mechanisms need to assign more mobile nodes than GVF to recover the hole. Hence, both mechanisms transmit more messages to trigger mobile nodes for recovering both GVF. For this reason, they will exhaust the energy of the nodes for transmitting the requests and lead to decrease the coverage ratio of network. For GVF, it decreases the number of mobile nodes to recover the hole. Hence, the remaining mobile nodes could take over the maintaining task of the network connectivity.
+
+Fig. 8 demonstrates the energy consumption of these mechanisms. As mentioned before, bidding protocol calculates the bid of all mobile nodes for assigning the mobile node. It will cause a lot of energy depletion to transmit these information and calculate the assignments. The assignments of the mobile node will be decided by sink in else mechanisms. In other words, the mainly energy consumption in these mechanism for hole recovering will be the request messages to the mobile nodes. Therefore, the GVF will cost less energy than others because of the allocating less mobile nodes.
+
+![](bbox=[0.235, 0.625, 0.745, 0.85])
+
+Fig. 6. Message Complexity

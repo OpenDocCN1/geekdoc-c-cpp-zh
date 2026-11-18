@@ -1,0 +1,16 @@
+# 5 Conclusion
+
+Recognizing and tracking the fleeing vehicles are important issues since most traffic/criminal accidents are caused by vehicles. In this paper, we propose a preliminary vision-based system capable of detecting front vehicles using HOG descriptors and taillight symmetry verification from driving record videos. High mobility of wide-spread car-mounted cameras facilitates the task of large-scale sensing and has the advantage of avoiding the dependency on infrastructures, e.g. static traffic surveillance systems. Experiments on real video data captured by a car-mounted camera show that our proposed system can effectively detect front vehicles on the roads. As we believe, through the concept of community sensing that all the drivers on the roads report the front vehicles he/she meets, traffic security will be significantly improved.
+
+# References
+
++   1. B. Tian, Q. Yao, Y. Gu, K. Wang, and Y. Li, “Video processing techniques for traffic flow monitoring: A Survey,” in Proceedings of 14th International IEEE Conference on Intelligent Transportation Systems, pp. 1103–1108, 2011.
++   2. H. T. Chen, L. W. Tsai, Y. Z. Gu, S. Y. Lee, and B. S. P. Lin, “Traffic congestion classification for nighttime surveillance videos,” Proceedings of IEEE International Conference on Multimedia and Expo Workshops, pp. 169-174, 2012.
++   3. M. S. Shehata, J. Cai, W. M. Badawy, T. W. Burr, M. S. Pervez, R. J. Johannesson, and A. Radmanesh, “Video-based automatic incident detection for smart roads: the outdoor environmental challenges regarding false alarms,” IEEE Transactions on Intelligent Transportation Systems, vol. 9, no. 2, pp. 349-360, 2008.
++   4. J. C. McCall and M. M. Trivedi, “Video-based lane estimation and tracking for driver assistance: survey, system, and evaluation,” IEEE Transactions on Intelligent Transportation Systems, vol. 7, no. 1, pp. 20-37, 2006.
++   5. A. Borkar, M. Hayes, and M. T. Smith, “A novel lane detection system with efficient ground truth generation,” IEEE Transactions on Intelligent Transportation Systems, vol. 13, no. 1, pp. 365-374, 2012.
++   6. M. M. Trivedi, T. Gandhi, and J. McCall, “Looking-in and looking-out of a vehicle: computer-vision-based enhanced vehicle safety,” IEEE Transactions on Intelligent Transportation Systems, vol. 8, no. 1, pp. 108-120, 2007.
++   7. W. Liu, X. Wen, B. Duan, H. Yuan and N. Wang, “Rear Vehicle Detection and Tracking for Lane Change Assist,” in Proceedings of IEEE Intelligent Vehicles Symposium, pp. 252-257, 2007.
++   8. S. Li, K. Li, R. Rajamani, and J. Wang, “Model predictive multi-objective vehicular adaptive cruise control,” IEEE Transactions on Control Systems Technology, vol. 19, no. 3, pp. 556-566, 2011.
++   9. H. G. Jung, Y. H. Lee, and J. Kim, “Uniform user interface for semiautomatic parking slot marking recognition,” IEEE Transactions on Vehicular Technology, vol. 59, no. 2, pp. 616-626, 2010.
++   10. X. Baró, S. Escalera, J. Vitrià, O. Pujol, and P. Radeva, “Traffic sign recognition using evolutionary adaboost detection and forest-ECOC classification,” IEEE Transactions on Intelligent Transportation Systems, vol. 10, no. 1, pp. 113-126, 2009.

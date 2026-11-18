@@ -1,0 +1,11 @@
+# SAMPLE PROGRAMS
+
+This appendix contains the source code for many of the example programs that we developed in the text. These programs and others that are referred to in the text are also available at www.cs.cmu.edu/~angel. Present there are the include files Angel.h, matrix.h, and vector.h, as well as a Makefile that should take care of the differences between architectures. Also there are additional sample programs and some implementation notes. Other examples, including those in the OpenGL Programmer’s Guide and GLUT, can be found starting from the OpenGL Web site (www.opengl.org).
+
+The drivers for particular graphics cards implement OpenGL using a combination of hardware and software. Thus, as long as the drivers are properly installed, using OpenGL is identical on all systems. Graphics cards differ in their performance and what extras they provide in the form of extensions. They also differ in how recent a version of OpenGL they support. You can find this information either at the manufacturer’s Web site or under display properties on your computer.
+
+OpenGL is standard on almost all workstations. For systems that use Microsoft Windows, the dynamic library for GL is in the system folder. The corresponding files and include files are provided with language compilers such as Visual C++. The corresponding GLUT files (glut32.dll, glut32.lib, and glut.h) are available over the Web (see www.opengl.org). A more up-to-date choice is freeglut, which is also available on the Web. One of the advantages of freeglut is that you can check whether your code is compatible with a particular version of OpenGL. We have included these functions in our examples but have commented them in the first couple of examples.
+
+Most users will want to use the GLEW library so they won’t have to deal with versions and extensions. At the time of this writing, OpenGL 3.0 and above are not part of Mac OS X. We expect to see this support soon as OpenGL is core to all graphics on Macs. You can run these examples on the Mac with only minor changes. Examples are on our Web site. Mac users should not need to use GLEW.
+
+Most Linux distributions provide the Mesa distribution of OpenGL (www.mesa3D.org) and include GLUT. Although Mesa is a pure software implementation of OpenGL (and includes the source for those interested in implementation

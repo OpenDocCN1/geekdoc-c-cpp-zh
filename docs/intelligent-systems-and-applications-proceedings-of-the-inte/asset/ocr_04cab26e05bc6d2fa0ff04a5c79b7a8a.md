@@ -1,0 +1,15 @@
+extreme price levels of a particular time series from a given set of historical data. As with many technical indicators, the efficiency and effectiveness of an envelope band lies on the selection of parameter values. Scaling issue is one of the major challenges in implementing Moving Average Envelope since various securities are very different in term of the actual price values.
+
+Almost all the popular financial charting software uses a relative small length parameter of between fourteen to twenty for both Bollinger Band and Moving Average Envelope [11]. This has caused the movement of upper and lower bands of Bollinger Band to react choppy and hence ambiguous for forecasting purpose, while Moving Average Envelope bands demonstrates a much smoother movement since it uses a constant percentage from the mean value instead of standard deviation.
+
+Thus, this study will integrate the stochastic concept of Moving Average Envelope and the dispersion nature of standard deviation used in Bollinger Band to quantify the equilibrium zone of historical price data, and subsequently minus the possible futures volatility range of crude palm oil for the following intermediate term.
+
+# 3 Hybrid Range Model
+
+Since upper band and lower band of Bollinger Band are derived by adding standard deviation to the both sides of moving average, the change in the value of standard deviation for every single period will cause the bands to suffer from whipsaw behavior. This has challenged the practicality of Bollinger Band in longer term range prediction. Typical length parameter of a Bollinger Band is 20 periods with the bands that are 2 standard deviation away from moving average [10]. Indeed, the parameter of 2 standard deviations away from moving average has worsened the whipsaw behavior of the bands, because it has doubled the differences of standard deviation values between intervals.
+
+Meanwhile, Moving Average Envelope derives both upper and lower bands by adding a constant percentage to both sides of moving average. Hence, the bands are smooth and free from whipsaw behavior because they inherit the smoothing effect from the moving average. However, the percentage used is not calculated from the historical price data, therefore it does not reflect any information of the historical price data. However, the information with statistical description is available in the value of standard deviation used to construct Bollinger Band.
+
+Therefore, this paper intends to introduce a hybrid band model that uses standard deviation to derive the upper and lower bands that indicate the possible price volatility range, and at the same time possess smoother band as demonstrated by Moving Average Envelope.
+
+Generally, prices of financial instruments are distributed close to normal distribution from the current price value, though it might demonstrate a fat tails behavior [12]. Nevertheless, standard deviation can be used to capture a significant level of distribution to determine the possible future distribution of prices [3].

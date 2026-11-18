@@ -1,0 +1,8 @@
++   5. J. Fridrich, M. Goljan, and R. Du. Lossless data embedding for all image formats. In Proceedings of SPIE, Electronic Imaging, Security and Watermarking of Multimedia Contents, Vol.5675, pages 572–583, 2002.
++   6. M. Iwata, K. Miyake, and A. Shiozaki. Digital steganography utilizing features of JPEG images. IEICE Transactions on Fundamentals of Electronics Communications and Computer Sciences, E87-A (4), pages 929–936, 2004.
++   7. Z. Ni, Y. Shi, N. Ansari, and S. Wei. Reversible data hiding. IEEE Transaction on Circuits and Systems for Video Technology, Vol. 16, NO.3, pages 354–362, March 2006.
++   8. H. Sakai, M. Kuribayashi, and M. Morii. Adaptive reversible data hiding for JPEG images. In Proceedings of the International Symposium on Information Theory and its Applications, pages 1–6, 2008.
++   9. D. Upham. JPEG-JSteg. http://www.funet.fi/pub/crypt/steganography/jpeg-jsteg-v4_diff.gz, 1997.
++   10. K. Wang, Z.-M. Lu, and Y.-J. Hu. A high capacity lossless data hiding schee for JPEG images. Journal of Systems and Software, Vol.86, pages 1965–1975, 2013.
++   11. A. Westfeld. F5-A steganographic algorithm: high capacity despite better hiding. In Proceedings of the 4th International Workshop on Information Hiding, pages 289–302, 2001.
++   12. G. R. Xuan, Y. Q. Shi, Z. C. Ni, P. Q. Chai, X. Cui, and X. F. Tong. Reversible data hiding for JPEG images based on histogram pairs. In Proceedings of the International Conference on Image Analysis and Recognition, pages 715–727, 2007.

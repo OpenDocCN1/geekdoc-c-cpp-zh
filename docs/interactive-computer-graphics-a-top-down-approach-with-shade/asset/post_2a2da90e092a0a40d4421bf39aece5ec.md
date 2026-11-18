@@ -1,0 +1,368 @@
+
+- random particle movement in fluids, 491
+- random-scan CRTs, 8
+- rank, matrices, 678–679
+- raster operations (raster-ops), 362
+- raster primitives, 56
+- raster replication, 64–65
+- raster text, 64–65
+- rasterization, 7, 37
+  - polygons, 327–331
+  - primitives, 323–325
+  - process, 308–309
+- rasters, 5
+- ray casting, 258–259, 546, 590, 599
+- ray tracing, 20, 298, 560–564
+  - intersections, 565–568
+  - recursive, 564–566
+  - variations, 568–569
+  - volumes, 598–599
+- ray trees, 563
+- rays
+  - light, 18–19
+  - lines, 121–122
+- raytrace function, 564–566
+- real numbers
+  - scalars, 665–666
+  - for vectors, 116
+- reciprocity equation, 573
+- reconstruction step, 414, 418–420
+- rectangles, viewing, 77
+- rectangular approximation, 419–420
+- recursion
+  - B-splines, 530–531
+  - fractals. See fractals and fractal geometry
+  - polygons, 88–90
+  - ray tracing, 564–566
+  - Sierpinski gaskets, 613–615
+- recursive subdivision
+  - Bezier polynomials, 537–539
+  - sphere approximation, 280–283
+  - Utah teapot, 543–544
+- refinement, curve, 547
+
+- reflect function, 275
+- reflection maps, 367, 388–396
+- reflections
+  - collisions, 477–478
+  - Phong lighting model, 267–270
+  - ray tracing, 562–564
+  - in scaling, 159
+  - surface, 258–261
+  - in vector computations, 274–275
+- refraction, 261
+- refresh rates
+  - buffers, 105
+  - CRTs, 8
+- refresh CRT displays, 8
+- register functions, 82
+- rejected primitives in clipping, 310
+- relative-positioning devices, 11–12
+- render function, 446–447
+- render_cube function, 445
+- rendering, 559–560
+  - back-to-front and front-to-back, 409–410
+  - curves and surfaces, 510, 535–542
+  - direct volume, 595–600
+  - equations, 258, 560, 569–571
+  - image-based, 600–602
+  - isosurfaces and marching cubes, 591–594
+  - mesh simplification, 594–595
+  - modeling-rendering paradigm, 32–33
+  - multirendering, 393
+  - parallel, 579–588
+  - points, 84–85
+  - polygons, 58
+  - radiosity, 298, 571–578
+  - ray casting, 546
+  - ray tracing. See ray tracing
+  - RenderMan, 578–579
+  - sort-first, 586–588
+  - sort-last, 583–586
+  - sort-middle, 581–582
+  - teapot, 659–664
+  - volumes, 588–591
+- rendering farms, 579
+- RenderMan renderer, 578–579
+  - interface, 33
+  - noise function, 498
+  - ray tracing, 569
+- replicating pixels, 64–65
+- representation
+  - curves and surfaces, 503–509
+  - spheres, 273–274
+  - vectors and matrices, 126–128, 132–133, 137–139, 667, 679–681
+- repulsive forces, 472–473
+- request modes, 13–14
+- reshape events, 101–102
+- reshape function, 102
+- resolution
+  - display, 9, 79
+  - frame buffers for, 6
+  - human visual systems, 22
+- retained mode graphics, 45
+- retinas, 22
+- reversible transformations, 678–679
+- Reyes renderer, 579
+- RGB color systems, 6, 68–71, 346–347
+- RGBA color system, 70, 404
+- right-hand rule, 147
+- right-handed coordinate system, 123
+- rigid-body transformations, 157
+- robot figure, 429–433
+- rods, eye, 22–23
+- roll, 214
+- root nodes, 429
+- rotating cube programs
+  - interactive viewer, 224–226
+  - lighting, 289
+  - reflection map, 393–396
+  - rotation in shader, 615–620
+  - shaded, 626–632
+  - texture, 638–645
+- rotation
+  - about arbitrary axes, 169–172
+  - about fixed points, 165–166, 175
+  - general, 167–168
+  - in homogeneous coordinates, 162–163
+  - incremental, 185–186
+  - objects, 155–158
+  - and quaternions, 187–189
+  - smooth, 184–185
+  - transformation matrices, 174–175
+  - virtual trackballs, 181–184
+- row matrices, 676–678
+- rulers in fractal geometry, 488
+- Runge-Kutta method of order 2, 476
+
+## S
+
+- sample-mode inputs, 14
+- sample programs, 607–608
+  - figure with tree traversal, 646–659
+  - per-fragment lighting of sphere, 632–638
+  - perspective projections, 621–626
+  - rotating cube with rotation in shader, 615–620
+  - rotating cube with texture, 638–645
+  - rotating shaded cube, 626–632
+  - shader initialization function, 608–610
+  - Sierpinski gaskets, 610–615
+  - teapot renderer, 659–664
+- samplers, texture, 376–382
+- sampling
+  - aliasing in, 413, 415–418
+  - multisampling, 410–411
+  - reconstruction step, 414, 418–420
+  - rendering, 413–421
+- saturated color values, 70
+- texture, 382–384
+- sampling apertures, 418
+- sampling theory, 413–418
+- saturation in HLS systems, 348
+- scalar fields, 118, 588, 665
+
+- scalars, 665–666
+  - addition and multiplication, 118, 666–668, 676–677
+  - in geometric objects, 116
+- scaling
+  - homogeneous coordinates, 161–162
+  - objects, 158–159
+  - transformation matrices, 174–175
+- scan conversion, 7
+  - polygon, 327
+  - process, 308–309
+  - with z-buffers, 338–339
+- scanlines, 305, 333–334
+- scattered light, 261
+- scene graphs, 33, 449–451
+  - and Internet, 453–455
+  - OSG, 450–453
+- scientific visualization applications, 3
+- scissoring technique, 319
+- screen
+  - areas, 180–181
+  - coordinates, 55, 78–79, 141, 309
+  - resolution, 79
+- searching for resources, 453
+- seed points, 330
+- segments
+  - aliased, 342
+  - curve, 508
+  - line. See line segments
+- self-emission, 258
+- self-similarity, 488
+- separable surfaces, 517
+- sets
+  - CSG modeling, 456
+  - Mandelbrot, 493–496
+  - mathematical, 118
+- shaders
+  - fragment, 86
+  - initialization function program, 608–610
+  - vertex, 85–86
+- shades of color, 257
+- shading
+  - flat, 276–277
+  - GLSL, 85, 498, 694–696
+  - nonphotorealistic, 297
+  - Phong, 279–280
+  - polygonal, 275–280
+  - smooth and Gouraud, 277–279
+  - sphere models, 294–295
+- shadow masks, 8
+- shadow polygons, 250–251
+- shadow rays, 561
+- shadows
+  - point light sources, 263–264
+  - and projections, 249–253
+- shape grammars, 487
+- shear transformations, 163–164
+- shininess coefficient, 269
+- shrink-wrapping points, 122
+- Sierpinski gaskets, 83–84
+  - fractals, 490
+  - fragment shader, 86
+  - polygons, 88–90
+  - procedural methods, 487
+  - program, 47–50, 610–612
+  - recursive generation programs, 613–615
+  - rendering points, 84–85
+  - vertex shader, 85–86
+- silhouette edges, 294
+- simple polygons, 58–59
+- simplification of meshes, 594–595
+- simulation applications, 3–4
+- sinc function, 418–419
+- singular matrices, 679
+- singularities, 330–331
+- slope of lines, 504
+- smooth rotations, 184–185
+- smooth shading, 277–279
+- smoothness of curves, 509
+- snowflakes, Koch, 485
+- soft constraints in particle systems, 476, 479
+- sort-first rendering, 586–588
+- sort-last rendering, 583–586
+- sort-middle rendering, 581–582
+- sorts
+  - hidden-surface removal, 332
+  - polygon rasterization, 329–330
+- source bits, 363
+- source blending, 405
+- source buffers, 362
+- space-filling curves, 111, 486
+- spaceballs, 12
+- spaces
+  - affine, 668–669
+  - Euclidean, 118, 669–670
+  - Gram-Schmidt orthogonalization, 671–672
+  - projections, 670–671
+  - scalars, 665–666
+  - vector, 123, 666–668
+- spans in hidden-surface removal, 333
+- sparse matrices, 574
+- spatial-domain aliasing, 343
+- spectrum, frequency, 414–416
+- specular reflection, 269–270
+- specular surfaces, 261
+- spheres
+  - fan and strip approximation, 60–62
+  - mapping, 390–392
+  - per-fragment lighting, 632–638
+  - recursive subdivision
+    - approximation, 280–283
+    - representation, 273–274
+    - shading, 294–295
+- spinning cubes, 176–180
+- splatting, 596–597
+- spline surfaces, 528–529
+- spotlights, 264
+- spring forces, 471–472
+- square matrices
+  - defined, 675
+  - inverse of, 679
+- stability
+  - curves, 510
+  - particle systems, 475
+- stack-based traversals, 434–437
+- state machines, 53
+- states
+  - OpenGL functions, 693–694
+  - in transformations, 173
+- stencil buffers, 359
+- stipple patterns, 339
+- stochastic sampling method, 569
+- string devices, 13
+- strips, 60–62
+- stroke text, 64, 67
+- structured data sets, 589
+- subdivision
+  - Bezier surfaces, 541–542
+  - curves and surfaces, 546–550
+  - loop, 549
+  - meshes, 547–550
+  - polynomials, 537–541
+  - sphere approximation, 280–283
+  - tetrahedrons, 93–94
+  - Utah teapot, 543–544
+- subtraction, point-point, 117–119, 669
+- subtractive color models, 68
+- subwindows, 106
+- sums. See addition
+- surfaces
+  - algebraic, 506, 545–546
+  - Bezier. See Bezier curves and surfaces
+  - bump maps, 396–404
+  - clipping, 319
+  - design criteria, 509–510
+  - Hermite, 517–520
+  - hidden. See hidden-surface removal
+  - interpolation, 510–517
+  - mapping methods, 366–368
+  - mesh display as, 244–246
+  - mesh generation, 550–556
+  - patches, 509, 523–524
+  - reflections, 258–261
+  - rendering, 366–368, 535–542
+  - representation, 503–509
+  - spline, 528–529
+  - subdivision, 546–550
+  - tensor-product, 517
+- Sutherland, Ivan, 3
+- Sutherland-Hodgman clipping, 315, 320
+- symbols
+  - grammars, 484–485
+  - objects, 426–427
+- synthetic-camera model, 23–25, 30, 196
+- synthetic images, 15
+
+## T
+
+- tables
+  - forward differences, 536–537
+  - lookup, 71
+- tablets, 12
+- tangent planes, 273
+- tangent space, 398–400
+- tangent vectors, 398
+- taxonomies, 448
+- Taylor's theorem, 474–476
+- teapot
+  - drawing, 542–544
+  - renderer program, 659–664
+  - texture making, 384–386
+- tensor-product surfaces, 517
+- terminal nodes, 429
+- tessellation
+  - curved objects, 65
+  - isosurfaces, 592–593
+  - meshes, 548
+  - polygons, 63, 315, 329
+  - triangles, 126
+- tetrahedron function
+  - per-fragment lighting of sphere, 634
+  - sphere approximation, 281–282
+- tetrahedrons
+  - fractals, 492
+  - sphere approximation, 280–282
+  - subdividing, 93–94

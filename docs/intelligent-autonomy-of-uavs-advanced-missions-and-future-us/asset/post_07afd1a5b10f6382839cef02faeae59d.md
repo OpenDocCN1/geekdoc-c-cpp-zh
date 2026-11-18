@@ -1,0 +1,300 @@
+
+- Mission performance, 76
+- Mission planning, 72, 113, 116
+- Mission re-planning, 113
+- Mission risk, 367
+- Mission scheduling, 89
+- Mission specificity, 121
+- Mission-oriented application, 108
+- Mixed initiative search and rescue, 348
+- Mixed integer linear problem, 235
+- Mixed integer linear program, 102, 111, 174, 288, 315, 321, 328, 333
+- Mixing rate, 350, 352
+- Mobile ad-hoc network, 234, 347
+- Mobile sensor node, 244
+- Mobility of targets, 308, 329
+- Mobility of the trackers, 308
+- Mode goodness ratio, 330, 334
+- Model aircraft, 4
+- Model checking of missions, 127
+- Model predictive control, 322, 363
+- Moment generating function, 341
+- Monitoring health and status, 19
+- Monte Carlo, 322
+- Morse-based cellular decomposition approach, 178
+- Most proximal task first, 280
+- Most starred most complete task first, 280
+- Most starred task first, 280
+- Motion compensation, 325
+- Motion control with visibility constraint, 110
+- Mountains risk, 39
+- Move-to-centroid law, 232
+- Moving intruder, 246
+- Moving object detection, 325
+- Moving search objects, 312
+- Moving source seeking, 338
+- Moving target, 334, 355
+- Moving target search, 333
+- Moving target selection, 268
+- Moving targets, 361
+- Moving uncooperative target tracking in wind, 336
+- Multi-armed bandit problem, 282
+- Multi-choice multi-dimensional knapsack problem, 165
+- Multi-criteria decision analysis, 29
+- Multi-modal interaction, 322
+- Multi-queue multi-server, 260
+- Multi-robot systems, 307
+- Multi-task robots, 78
+- Multi-UAV investigations, 353
+- Multi-UAV Markov decision process, 261, 262
+- Multi-UAV task allocation, 78
+- Multiple decomposability, 233
+- Multiple depot multiple traveling salesmen, 264
+- Multiple input multiple output, 87
+- Multiple targets, 307
+- Multiple traveling salesmen problem, 324
+- Multivariate resource allocation task, 134
+- Mutual information, 361
+- National Agricultural Aviation Association, 42
+- National airspace system, 17, 24
+- National consortium for remote sensing in transportation flows, 34
+- National highway traffic safety administration, 35
+- Navigation graph, 258
+- Near infra-red region, 43
+- Nearest neighbor, 150, 181, 185, 352
+- Network, 150, 166
+- Network flow problem, 127
+- Network level, 87
+- Nitrogen nutrient index, 43
+- Noise-equivalent temperature difference, 32
+- Nominal orienteering, 168
+- Non-convex environment, 202, 203
+- Non-linear feedback, 344
+- Non-linear model predictive control, 344
+- Normalized difference vegetation index, 45
+- Normalized per-node coverage, 247
+- Normalized performance, 278
+- Notifying relevant stakeholders, 19
+- Nuclear, biological, chemical, 36
+- Number of targets, 307
+- Object-oriented Bayesian network, 10
+- Oil and gas application, 28
+- One-sided search problems, 312
+- Online coverage algorithm, 159
+- Online decentralized information gathering, 279
+- Online receding horizon controller, 345
+- Ontology, 121
+- Open geospatial consortium, 329
+- Open operation, 6
+- Operating environment complexity, 8
+- Operating rules, 5
+- Operational autonomy, 75, 76
+- Operator's cognition, 132
+- Optimal control problem, 261
+- Optimal control with MDP, 259
+- Optimal distributed search, 339
+- Optimal line sweep direction, 197
+- Optimal patrolling, 258
+- Optimal position supervision, 19
+- Optimal search problem, 310
+- Optimal travel path, 162
+- Optimal UAV deployment for stationary nodes, 247
+- Orientation, 196
+- Orientation system, 115
+- Orienteering, 147, 167
+- Orienteering problem, 167, 171, 174
+- Orienteering problem with time windows, 343
+- Ortho-mosaics for wheat, 44
+- Orthophotos, 116
+- Outdegree, 80
+- Outdoor residual spraying, 41
+
+- Overlapping, 196
+- Parallel block, 123
+- Parallel Markov chains, 350
+- Partial track search, 192
+- Partial detection, 314
+- Partially observable Markov decision process, 324, 345, 362
+- Particle filter, 110, 334, 362
+- Particle swarm optimization, 276
+- Partition, 23, 214
+- Partition of environment coverage, 213
+- Partition-based gossip, 215
+- Partitioning, 208
+- Path, 129
+- Path generation, 103
+- Path planning supervision, 19
+- Patrolling, 52, 179, 181, 189, 192, 229, 257-259, 261, 263, 268
+- Pattern search algorithm, 324
+- Perceive, process, perform, 12
+- Percentage of nodes, 247
+- Percept, 285
+- Perception, 295
+- Perceptual system, 285
+- Performance, 71, 76
+- Performance metric, 19
+- Perimeter coverage, 183
+- Perimeter patrol, 259
+- Perimeter patrol operations, 263
+- Persistence, 101
+- Persistent surveillance, 355
+- Persistent excitation condition, 274
+- Persistent monitoring, 189, 258
+- Persistent surveillance, 358
+- Persistent tracking, 337
+- Photogrammetric data, 38
+- Photogrammetry, 114
+- Photography, 113
+- Photovoltaic, 29
+- Photovoltaic modules monitoring, 29
+- Pick and place, 291
+- Pick-up and delivery problem, 148
+- Pilot requirements, 5
+- Point last seen, 50
+- Point location problem, 201
+- Point performance capability, 76
+- Point process, 187
+- Points of interest, 167
+- Poisson, 278
+- Poisson point process, 187
+- Polygonal environments with hole, 253
+- Post-earthquake response, 39
+- Postperson problem, 156, 160, 161, 164, 165, 317
+- Potential field, 255
+- Power-line monitoring, 27
+- Power-plant monitoring, 27
+- Precision agriculture, 41, 118
+- Prior distribution update, 349
+- Privacy, 14
+- Privacy by design, 14
+- Proactivity, 125
+- Probabilistic approach, 216
+- Probabilistic computation tree logic, 127
+- Probabilistic risk, 272
+- Probabilistic traveling salesperson problem, 155, 216
+- Probability distribution function, 186
+- Probability measure, 341
+- Probability of containment, 52, 310, 333
+- Probability of detecting, 311
+- Probability of detection, 186, 317, 329
+- Probability of object detection, recognition, or identification, 318
+- Probability of object identification, 318
+- Probability of success, 311, 317
+- Probe request frame, 347
+- Processing actions, 123
+- Projection, 295
+- Property drone consortium, 32
+- Proximity relationship, 328
+- Pursuit-evasion problem, 77, 246, 329, 332, 333, 345
+- Radio control, 17
+- Random deployment, 234
+- Random goal point, 270
+- Random sample consensus, 326
+- Random sequential adsorption, 186
+- Random walk on a hypergraph, 350
+- Rate of convergence, 351
+- Ratio operator per UAV, 133
+- Reactivity, 125
+- Ready task, 91
+- Real-time collaborative mission planning and execution, 73
+- Real-time cooperative navigation and path planning, 72
+- Real-time obstacle/event detection and path planning, 72
+- Receding horizon, 332
+- Receding horizon control, 363
+- Receding horizon task assignment, 111
+- Received signal strength indicator, 256, 347
+- Reconnaissance problem, 317
+- Recursive Bayesian estimation, 343
+- Red, green, blue, 43
+- Redundancy, 206
+- Reeb graph, 160
+- Region of interest, 246
+- Relative accuracy, 187
+- Relative localization, 109
+- Relative localization approach, 109
+- Relative risk, 11
+- Relays, 267
+- Reliability, 206
+- Remote control, 71
+- Remote control and communications, 17
+- Remotely piloted aircraft, 2
+- Request for inspection, 28
+- Resolution quality, 187
+- Resource allocation and scheduling, 19
+- Right of way, 28
+- Rigid formation, 100
+- Rigid graph, 100
+- Rigidity, 101
+- Risk analysis, 9
+- Road network, 334, 343
+- Roaming target search and rescue, 321
+- Robust orienteering problem, 169, 170
+- Robustness, 93, 206, 354
+- Role-based exploration, 267, 270
+- Roof insulation inspection, 31
+- Rooted directed spanning tree, 81
+- Rough order of magnitude, 51
+- Route optimization, 69, 191
+- Routing elements, 123
+- Routing problem, 92, 174
+- Rural Chinese postperson algorithm, 166
+- Rural Chinese postperson problem, 161, 165
+- Rural postperson problem, 161, 163
+- Safety and security, 33
+- SAR in large wilderness areas, 315
+- Scalability, 93, 354
+- Scale-invariant feature transform, 325
+- Scenario analysis, 11
+- Scenario description language, 122
+- Scheduling/routing, 127
+- Search and rescue, 46
+- Search and rescue optimal planning system, 52
+- Search and track, 308
+- Search efficiency, 316
+- Search performance, 313
+- Search problems, 311
+- Search theory, 310
+- Sector search, 192
+- Searchability metric, 318
+- Sensing density function, 249
+- Sensing performance function, 249, 254
+- Sensor coverage, 83
+- Sensor coverage range and resolution, 318
+- Sensor data extraction, 349
+- Sensor deployment and coverage, 182
+- Sensor footprints, 317
+- Sensor health, 77
+- Sensor performance, 320
+- Sensor selection and routing, 174
+- Sensor-oriented approach, 250
+- Service optimization in a convex field, 256
+- Service optimization problem, 256
+- Short rotation forests, 45
+- Shortest path problem, 153
+- Signal-searching approach, 197
+- Simple task, 233
+- Simultaneous localization and mapping, 110, 119, 254
+- Single incremental deployment, 236
+- Single target, 307
+- Single-agent investigations, 353
+- Single-agent source seeking, 338
+- Single-input single output, 86
+- Single-task robots, 78
+- Site preparation, 116
+- Site-specific weed management, 44
+- Situation awareness, 69, 129
+- Situational awareness and cognition, 73
+- Small area enclosed rectangle, 197
+- Snow avalanches, 39
+- Social ability, 125
+- Software as a service, 328
+- Soil monitoring, 45
+- Spanning tree, 173, 190, 217, 258
+- Spanning tree covering, 231
+- Specific operation, 7
+- Spectral imaging, 45
+- Spiral, 192, 194, 329, 340, 343
+- Standoff tracking, 344
+- Static component, 122
+- Static cooperative cleaners algorithm, 206
+- Static target search and rescue, 321

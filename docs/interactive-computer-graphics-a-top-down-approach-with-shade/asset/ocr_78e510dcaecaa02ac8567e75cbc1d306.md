@@ -1,0 +1,11 @@
+![](bbox=[0.0, 0.01, 0.42, 0.25])
+
+# DISCRETE TECHNIQUES
+
+Thus far, we have worked directly with geometric objects, such as lines, polygons, and polyhedra. Although we understand that, if visible, these entities would eventually be rasterized into pixels in the frame buffer, we did not have to concern ourselves with working with pixels directly. Over the last 25 years, the major advances in hardware and software have evolved to allow the application program to access the frame buffer both directly and indirectly. Many of the most exciting methods that have evolved over the past two decades rely on interactions between the application program and various buffers. Texture mapping, antialiasing, compositing, and alpha blending are only a few of the techniques that become possible when the API allows us to work with discrete buffers. At the same time, GPUs have evolved to include a large amount of memory to support discrete techniques. This chapter introduces these techniques, focusing on those that are supported by OpenGL and by similar APIs.
+
+We start by looking at the frame buffer in more detail and the basis for working with arrays of pixels. We then consider mapping methods. These techniques are applied during the rendering process, and they enable us to give the illusion of a surface of great complexity, although the surface might be a single polygon. All these techniques use arrays of pixels to define how the shading process that we studied in Chapter 5 is augmented to create these illusions. We shall then look at some of the other buffers that are supported by the OpenGL API and how these buffers can be used for new applications. In particular, we examine techniques for combining or compositing images. Here we use the fourth “color” in RGBA mode, and we shall see that we can use this channel to blend images and to create effects such as transparency. We conclude with a discussion of the aliasing problems that arise whenever we work with discrete elements.
+
+# 7.1 BUFFERS
+
+We have already used two types of standard buffers: color buffers and depth buffers. There may be others supported by the hardware and software for special purposes. What all buffers have in common is that they are inherently discrete: They have

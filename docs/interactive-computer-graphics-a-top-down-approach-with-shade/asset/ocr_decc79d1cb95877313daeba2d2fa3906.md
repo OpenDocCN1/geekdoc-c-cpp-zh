@@ -1,0 +1,11 @@
+![](bbox=[0.31, 0.12, 0.66, 0.31])
+
+# 11.11.1 Assignment of Color and Opacity
+
+We start by assigning a color and transparency to each voxel. For example, if the data are from a CT scan of a person's head, we might assign colors based on the X-ray density. Soft tissues (low densities) might be red, fatty tissues (medium densities) might be blue, hard tissues (high densities) might be white, and empty space might be black. Often, these color assignments can be based on looking at the distribution of voxel values—the histogram of the data. Figure 11.36 shows a histogram with four peaks. We can assign a color to each peak, and, if we use indexed color, we can assign red, green, and blue to the color indices through tables determined from curves such as those shown in Figure 11.137. If these data came from a CT scan, the skull might account for the low peak on the left and be assigned white, whereas empty space might correspond to the rightmost peak in the histogram and be colored black. Opacities are assigned on the basis of which voxels we wish to emphasize in the image. If we want to show the brain but not the skull, we can assign zero opacity to the values corresponding to the skull. The assignment of colors and opacities is a pattern-recognition problem that we will not pursue. Often, a user interface allows the user to control these values interactively. Here, we are interested in how to construct a two-dimensional image after these assignments have been made.
+
+# 11.11.2 Splatting
+
+Once colors and opacities are assigned, we can assign a geometric shape to each voxel and apply the compositing techniques from Chapter 7. One method is to apply back-to-front painting. Consider the group of voxels in Figure 11.38. Here, the term front is defined relative to the viewer. For three-dimensional data sets, once we have positioned the viewer relative to the data set, front defines the order in which we process the array of voxels. As we saw in Chapter 8, octrees can provide an efficient mechanism for storing voxel data sets. Positioning the viewer determines an order for traversing the octree.
+
+One particularly simple way to generate an image is known as splatting. Each voxel is assigned a simple shape, and this shape is projected onto the image plane. Figure 11.39 shows a spherical voxel and the associated splat, or footprint. Note that

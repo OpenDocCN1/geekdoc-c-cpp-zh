@@ -1,0 +1,10 @@
++   [4] J. Fernandez, A. Fernandez, and J. Pazos, Optimizing Web Services Performance Using Caching, in Proceedings of the International Conference on Next Generation Web Services Practices, 2005, IEEE Computer Society, p. 157.
++   [5] R.T. Fielding, D. Software, and R.N. Taylor, Principled Design of the Modern Web Architecture, ACM Transactions on Internet Technology, 2002, 2: p. 115-150.
++   [6] X. Xu and R. Buyya, An efficient dac charging strategy for web service-enabled PDAs, in Proceedings of the 7th ACM symposium on Applied computing, 2007, ACM, Santa Fe, New Mexico, p. 788-794.
++   [7] A. Liyanarachchi and S. Weerawarana, An end-to-end caching protocol for web services, in 2012 International Conference on Advances in ICT for Emerging Regions (ICTer), 2012.
++   [8] S.-P. Ma, J.-S. Jiang, and W.-T. Lee, Service Brick Composition Framework for Smartphones, in 20th Asia-Pacific Software Engineering Conference (APSEC 2013), 2013: IEEE.
++   [9] S. Ortiz, Is near-field communication close to success? Computer, 2006. 39(3): p. 18-20.
++   [10] A. Papageorgiou, M. Schalk, S. Schultze, and R. Steinmetz, Enhancing the Caching of Web Service Responses on Wireless Clients, in Proceedings of the 2011 IEEE International Conference on Web Services, 2011, IEEE Computer Society, p. 9-16.
++   [11] L. Richardson and S. Ruby, RESTful web services, 2007: O'Reilly Media, Inc.
++   [12] I. Richardson, A. Utik, T. Springer, and A. Schill, RAFT-REST - A Client-Side Solution for Reliable, Efficient, and Fault-Tolerant RESTful Service Consumption, in Service-Oriented and Cloud Computing, K.-K. Lau, W. Lamersdorf, and E. Pimentel, Editors, 2013, Springer Berlin Heidelberg, p. 104-118.
++   [13] D.D. Terry and V. Ramasubramanian, Caching XML Web Services for Mobility, Queue, 2003. 1(3): p. 70-78.

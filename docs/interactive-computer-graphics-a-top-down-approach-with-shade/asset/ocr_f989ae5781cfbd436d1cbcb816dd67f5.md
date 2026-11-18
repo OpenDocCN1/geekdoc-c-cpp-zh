@@ -1,0 +1,11 @@
+![](bbox=[0.08, 0.12, 0.4, 0.38])
+
+FIGURE 11.19 Projecting patch on a hemicube and onto another patch.
+
+to \( P_r \). Consequently, it is straightforward to project \( P_j \) onto the hemicube and to compute the contribution of each pixel on the hemicube to the light that reaches point \( \mathbf{p}_j \). Thus, if the surface of the hemicube is divided into \( m \) pixels, numbered 1 to \( m \), then we can compute the contribution of those pixels that are projections of \( P_j \) and are visible from \( \mathbf{p}_j \) and add them to form the **delta form factor** \( \Delta F_{ji} \), which is the contribution of \( P_j \) to the small area \( dA_i \) at the center of the hemicube. We then get the desired form factor by adding the contributions of all the delta form factors. The contributions from each pixel can be contributed analytically once we know whether \( P_j \) projects on it, a calculation that is similar to the ray-tracing calculation required to determine whether an object is visible from a light source. The details are included in the Suggested Readings at the end of the chapter.
+
+Another approach to computing form factors exploits our ability to use a graphics system to compute simple renderings very rapidly. Suppose that we want to compute \( F_{ij} \). If we illuminate \( P_i \) with a known amount of light only from \( P_j \), we will have an experimental measurement of the desired form factor. We can approximate this measurement by placing point light sources on \( P_j \) and then rendering the scene with whatever renderer we have available. Because of the possibility that another patch obscures \( P_i \) from \( P_j \), we must use a renderer that can handle shadows.
+
+# 11.5.4 Carrying Out Radiosity
+
+In practice, radiosity rendering has three major steps. First, we divide the scene into a mesh of patches, as shown in Figure 11.20. This step requires some skill, because more patches require the calculation of more form factors. However, it is the division of surfaces into patches that allows radiosity to yield images with subtle diffuse-diffuse interactions. The creation of the initial mesh often can be done interactively, allowing the placement of more patches in regions such as corners between surfaces

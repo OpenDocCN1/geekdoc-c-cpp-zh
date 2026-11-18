@@ -1,0 +1,15 @@
+passive system can then be controlled as a standard robotic manipulator, implementing impedance control strategies, suitable to handle both contact and no-contact cases.
+
+**Valve turning** Valve, knob, and handle turning has been widely studied for use with industrial robots, mobile manipulators, and personal assistance robots. A typical requirement involves a grasp and turn of an object that remains fixed to the environment but allowed to rotate. Various techniques such as compliant motion, learning, passive compliance, hybrid position and force control, and impedance control have been implemented. All of these solutions deal with the challenges in the dynamic interaction of the manipulator with its environment. However, the strong coupling required during valve or knob turning greatly influences the dynamics of an aerial manipulator. Rigidity in the manipulator and the propagation of contact forces when interacting with the environment can cause crashes. The direct coupling between the manipulators and valve can cause sudden unexpected changes in the flight dynamics. The aerial manipulator must constantly adjust to compensate for the vehicle movement and further have adequate compliance to prevent a crash, particularly during the manipulator-environment coupling to avoid grasping and while turning. Handles come in different shapes and sizes. The hand-wheel shape is ideally designed for the envisioned scenario: the aerial manipulator grasps onto the valve handle and twists it using its own degrees of freedom. The main approach used for detecting circular shapes of known radius R in 3-D environments by observing their elliptic perspective projection based on projective linear transformation, namely collineation of a circle, by observing the camera with a pinhole model approach [56].
+
+In order for a 2-arm manipulator A, B to grab the valve and remain symmetric with respect to the UAS ZY plane, certain kinematic constraints on joint movements need to be applied. In order to maintain symmetry, both manipulators need to move in exactly the same way (i.e., \(q_1^r = -q_1^l\) and \(q_2^r = -q_2^l\)). Lengths \(L_1\) and \(L_2\) denote link sizes from Denavit-Hartenberg parameters. Given a desired vertical distance \(H(q_1, q_2)\) along the z-axis, and horizontal distance \(X(q_1, q_2)\) along the x axis of the body frame, the following constraints on joint movements can be written [75]:
+
+```
+\(q_1 = \pm \arccos \left[ \frac{L_2^2 - H(q_1, q_2)^2 - X(q_1, q_2)^2 - L_1^2}{2 L_1 \sqrt{H(q_1, q_2)^2 + X(q_1, q_2)^2}} \right]\) (4.92)
+```
+
+```
+\(q_2 = \pm \arccos \left[ \frac{H(q_1, q_2)^2 + X(q_1, q_2)^2 - L_1^2 - L_2^2}{2 L_1 H(q_1, q_2)^2 X(q_1, q_2)} \right]\) (4.93)
+```
+
+By keeping the manipulator motion slow with respect to the quad-rotor attitude motion, the dynamic coupling between UAS body and arm torques is minimized. Next, model simplification comes from the fact that the payload limits joint actuator choice, so the manipulators need to be constructed using

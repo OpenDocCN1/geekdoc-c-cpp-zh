@@ -1,0 +1,5 @@
+![](bbox=[0.26, 0.08, 0.77, 0.33])
+
+![](bbox=[0.27, 0.36, 0.75, 0.6])
+
+The results of network lifetime are illustrated in Fig. 9. As shown in figure, the proposed mechanism has better performance than others. DSEPA needs to calculate the empty point of each pair of pilot points which leads to the energy consumption of the static nodes for discovering hole information and empty point locations. On-demand will assign more mobile nodes to recover the hole than GVF. It will cause much more overlapping of the sensing area of the mobile nodes. Mobile nodes will waste energy due to sensing the same information of the overlapping. Eventually, this situation will cause the mobile node dead and arise another hole problem. For bidding protocol, energy will be exhausted for the computing the bid of all mobile nodes and the transmitting the information.

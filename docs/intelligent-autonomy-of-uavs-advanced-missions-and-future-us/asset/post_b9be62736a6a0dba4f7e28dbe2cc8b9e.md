@@ -1,0 +1,303 @@
+
+- Deployment problem, 230
+- Detect and avoid, 7
+- Detection, 325
+- Detection of coverage holes, 215, 216
+- Detection-related measures, 342
+- Dialogue manager, 75
+- Diffusion based model, 327
+- Digital elevation maps, 16
+- Digital elevation model, 116
+- Digital elevation modeling, 116
+- Digital surface model, 24, 31, 116
+- Digital terrain model, 31, 114
+- Dijkstra, 85
+- Directed acyclic graph, 91, 125
+- Directed graph, 80
+- Directed path, 81
+- Disaster operation, 111
+- Disaster relief, 46
+- Discrete Moser-Veselov, 94
+- Discrete-time Markov chain, 127
+- Distributed bidding algorithm, 269
+- Distributed coverage, 198
+- Distributed visibility-based deployment problem with connectivity, 254
+- Disturbance description language, 122
+- Divide-and-conquer approach, 340
+- Domain description language, 52
+- Domain specific language, 122, 127
+- Domain-specific model, 127
+- Driving while intoxicated, 35
+- Driving-behavior monitoring, 35
+- Dual Zermelo-Voronoi diagram, 201
+- Dubins, 165
+- Dubins orienteering problem, 173
+- Dubins traveling salesman problem, 149, 175
+- Dwell time, 260
+- Dynamic boundary coverage, 185
+- Dynamic component, 122
+- Dynamic cooperative cleaners algorithm, 207
+- Dynamic data driven application system, 37, 77
+- Dynamic data driven applications system, 118
+- Dynamic data driven, adaptive multi-scale simulation, 354
+- Dynamic data-driven adaptive multi-scale simulation, 108
+- Dynamic map visitation, 209
+- Dynamic map visitation problem, 209
+- Dynamic programming problem, 127
+- Dynamic rural postperson problem, 164
+- Dynamic traveling repairman problem, 149, 151, 260
+- Dynamic Voronoi diagram, 201
+- Early site-specific weed management, 44
+- Early warning systems, 46
+- Earth observation, 38
+- EASA, 3
+- Effectiveness, efficiency and robustness, 105
+- Efficiency, 278
+- Elemental task, 233
+- Elevation model, 327
+- Emergency response, 120
+- Energy consumption based bidding scheme, 269
+- Energy-aware airborne dynamic, data-driven application system, 41
+- Entropy, 213, 320, 342, 361
+- Entropy-related measures, 341
+- Environment with polygonal obstacles, 201
+- Environmental application, 37
+- Environmental characterization, 320
+- Environmental information, 320
+- Environmental modeling, 118
+- Equitable facility configuration, 239
+- Equitable location problem, 239
+- Ergodic dynamics, 189, 331, 332
+- Ergodic exploration of distributed information, 271
+- Ergodic trajectory, 270
+- Ergodicity, 270, 330
+- Euclidean traveling salesperson problem, 149
+- Euclidean traveling salesperson problem with neighborhoods, 149
+- Euler, 156, 157
+- European commission, 6
+- Evasion path, 246
+- Exact cellular decomposition methods, 178
+- Expanding square search, 192
+- Expected information density, 271
+- Expected time to detection, 186
+- Explicit communication, 97
+- Explorers, 267
+- Extended Kalman filter, 110
+- Extended visual line-of-sight, 8, 18
+- External pilot, 17
+- External system independence navigation, 72
+- FAA, 3
+- Fair discrete system, 346
+- Fallback strategy, 263
+- False-negative detection, 317
+- False-positive detection, 317
+- Fault tolerance, 207, 234
+- Fault/event adaptive UAS, 72
+- Feasibility, 148
+- Feature extraction, 124
+- Feature matching, 114
+- Federal aviation administration, 6
+- Fiedler eigenvalue, 268
+- Fiedler value, 80
+- Field of view, 96, 131, 182, 249, 318, 348
+- Filters, 123
+- Finite Markov decision process, 128
+- Finite one-in-set traveling salesperson problem, 324
+- Finite state machine, 277
+- Fires monitoring, 52
+- First come first serve, 92
+- First person view, 15
+- First-person view, 18
+- Fish prey algorithm, 282
+- Fish school, 282
+- Fisher information matrix, 323
+- Fleet factor, 314
+- Flexibility, 93
+- Flight control system, 15
+- Flight operation, 116
+- Flight plan, 69
+- Foraging, 229, 276
+- Foraging algorithm, 280
+- Forest fires, 53
+- Forestry, 45
+- Forestry decision support system, 45
+- Formation control, 94
+- Fourier basis functions, 332
+- Fourier series, 318
+- Frontier-based exploration, 267, 270
+- Fuel, 78
+- Fuel limited systems, 321
+- Full visibility coverage, 254
+- Functional coverage, 250
+- Functional level of autonomy, 73
+- G-trace, 84
+- Game theoretic approach, 345
+- Gaussian mixture model, 330
+- Gaussian process, 348
+- General sensibility, 188
+- General vehicle routing, 148
+- Generalized contour search, 326
+- Generalized discrete Lloyd descent, 238
+- Generalized minimum distance problems, 200
+- Generalized non-uniform coverage, 181
+- Genetic algorithm, 324
+- Geo-location, 319
+- Geo-location error, 344
+- Geo-referencing, 37
+- Geodesic Voronoi partitioning, 205
+- Geographic information system, 28, 118, 285, 316, 329
+- Global accuracy, 187
+- Global motion estimation, 325
+- Global navigation satellite system, 25, 38, 56
+- Global positioning system, 17
+- Good-Helmsohn steering, 344
+- Governmental operations, 4
+- GPS-denied environment, 342
+- Graph, 79, 355
+- Graph partitioning, 258
+- Graph-based coverage, 178
+- Graphical user interface, 75
+- Grasping task, 291
+- Greedy exploration strategy, 270
+- Greedy rate, 283
+- Grid coverage, 206
+- Grid-based methods, 178
+- Gripper compliance, 291
+- Ground control point, 44, 114
+- Ground control station, 2, 17
+- Ground effect, 288
+- Guard/rescue aircraft, 200
+- Guard/safety zones, 200
+- Guidance, navigation and control, 71
+- Hamiltonian circuit, 260
+- Hamiltonian cycle, 150
+- Hazard classification and analysis system, 11, 42
+- Health aware planning, 77
+- Heavy load, 153
+- Heterogeneous UAV team, 104
+- Heuristic search, 339
+- Heuristics, 150, 324, 334
+- High-level language, 122
+- Homogeneous UAV team, 85
+- Human impact, 74
+- Human operator, 321
+- Human supervisory control, 74
+- Human-automation collaboration, 75
+- Human-automation planning, 134
+- Human-human interaction awareness, 130
+- Human-level decision making, 73
+- Human-machine interaction, 19
+- Human-robot interaction, 130
+- Human-robot interface, 70, 129
+- Human-UAV collaboration, 271
+- Human-UAV coordination, 321
+- Human-UAV interaction, 130
+- Human-UAV interaction awareness, 130
+- Human-UAV interface, 23
+- Hybrid deliberative/reactive architecture, 112
+- ICAO, 3
+- Identification of bubbles, 184
+- Idleness, 259
+- Image-based visual servoing system, 335
+- Imagery collection, 118
+- Implicit communication, 97
+- In-schedule dependencies, 233
+- Incident commander, 50
+- Indegree, 80
+- Indoor residual spraying, 41
+- Industrial applications, 26
+- Inertial measurement unit, 28
+- Influence diagram, 123, 124
+- Information architecture, 99
+- Information filter, 345
+- Information foraging theory, 276
+- Information fusion, 118
+- Information gathering, 169, 323
+- Information-rich rapidly exploring random tree, 323
+- Infrastructure monitoring, 27, 117
+- Insertion based policy, 92
+- Insertion task, 291
+- Instrument flight rules, 9
+- Integrated data management, 328
+- Integration, 23
+- Intelligence, surveillance, reconnaissance, 317
+- Intelligent adaptive interfaces, 135
+- Intelligent path planning, 326
+- Intelligent system, 71
+- Intelligent transportation system, 33
+- Interaction awareness, 130
+- Interaction-topology graph, 88
+- Interactive multiple model, 334
+- Interoperable framework, 112
+- Jacobi transformation, 338
+- Johnson criteria, 318
+- Journey, 209
+- k-connectivity, 234, 268
+- k-coverage, 158, 362
+- K-means, 356
+- k-traveling repairman problem, 149
+- k-way graph, 258
+- Kalman filter, 326, 334, 338
+- Key performance attributes, 51
+- Knapsack problem, 167
+- Knowledge level, 340
+- Knowledge, skills and attitudes, 19
+- Lagrange-d'Alembert, 94, 342
+- Landmark, 238
+- Landmark-based topological coverage approach, 178
+- Laplacian, 80, 268
+- Larval source management via larviciding, 41
+- Laser odometry, 119
+- Last known position, 309, 343
+- Lawnmower search, 192
+- Lawnmowers, 343
+- Leader-follower, 101
+- Least recently visited, 230
+- Legal or regulatory basis, 5
+- Level of operational autonomy, 76
+- Levels of autonomy, 71
+- Levy flight, 280
+- Levy probability distribution, 281
+- Lie group, 249, 254
+- Lie-group variational integrator, 94
+- Light load, 153
+- Line-of-sight, 55
+- Line-of-sight sensing and communication, 254
+- Linear temporal incremental deployment, 236
+- Linear temporal logic, 81, 82, 84, 189, 350
+- Lloyd's method, 200
+- Local connectivity, 80
+- Local consistency, 187
+- Local map update, 212
+- Localization of WiFi devices, 347
+- Location problem on the plane, 239
+- Location requirements, 5
+- Lyapunov guidance vector fields, 344
+- Manhattan distance, 207
+- Maritime search, 51
+- Market economy based approach, 268
+- Market-based algorithm, 248
+- Markov-driven exploration, 267
+- Markov, 261, 352
+- Markov chain, 127, 352
+- Markov chains, 150, 261, 350
+- Markov decision process, 127-129, 131, 259, 261, 273, 324
+- Max-probability, 328
+- Maximum area triangulation problem, 268
+- Maximum coverage stochastic orienteering problem with time windows, 174
+- Maximum take-off mass, 8
+- Maximum weighted coverage problem, 179
+- Measure of coverage, 177
+- Merging of coverage holes, 216
+- Metric temporal logic, 350
+- Min-Budget, 228
+- Minimal sensor network, 246
+- Minimally persistent graph, 101
+- Minimally rigid graph, 100
+- Minimum relay triangulation problem, 268
+- Minimum spanning tree, 247
+- Missing person, 326
+- Missing person profile, 326
+- Mission analysis, 112
+- Mission description language, 121
+- Mission management, 113

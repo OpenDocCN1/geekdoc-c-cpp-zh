@@ -1,0 +1,15 @@
++   - HEHC (Heterogeneous-Aware Enhanced Hierarchical Clustered Scheme) [3] is a multi-level clustering scheme for heterogeneous wireless sensor networks. HEHC use three types of sensor nodes in three levels of hierarchy. Again, HEHC suffers the disadvantage of uneven cluster sizes, and thus the normal node may consume too much energy to send data to the cluster head in larger cluster.
++   - CC (Chessboard Clustering) [4] is a routing protocol for heterogeneous sensor networks consisting of a few powerful high-end sensors (H-sensors) in addition to a large number of low-end sensors (L-sensors). The sensor network is divided into several small equal-sized cells, and adjacent cells are colored with different colors – white or green.
++   - FFC-ABCRM [5] is single-level heterogeneous routing protocol that consists of two parts: Fuzzy Chessboard Clustering (FCC) and Artificial Bee Colony Routing Method (ABCRM). FCC uses fuzzy logic to enhance the performance of the chessboard clustering (CC) routing protocol.
+
+# 3 Regular Hexagon Tessellation and the Addressing Scheme for Gosper Islands
+
+In the proposed routing protocol HHCM, the monitored region is tessellated by equal sized regular hexagons. This section explores the properties of the hexagon tessellation of a plane.
+
+# 3.1 Properties of Hexagon Tessellation
+
+A *tessellation* is the process of creating a two-dimensional plane using the repetition of a geometric shape with no overlaps and no gaps. A *regular tessellation* is a tessellation that covers a two-dimensional plane with regular polygons of the same shape and same size. It is known that there are only three regular tessellations (hexagon, square, and triangle) in the Euclidean plane, and the hexagon tessellation use less number of polygons than the other two tessellations under the same length of circumscribed circle [6].
+
+In this study, we tessellate the monitor region with hexagons, and then use each hexagon as the first level cluster area. In the hexagon tessellation, each hexagon is surrounded by six neighbor hexagons, except for the boundary hexagons. Each hexagon and its six neighboring hexagons form a larger hexagon-like polygon, which is called a Hexagonal Structure (HS) in this study. We observe that the monitor region can be tessellated with HSs of the same size (Figure 1(a)). This tessellation is used as the foundation of second level clustering in our proposed protocol.
+
+Using HSs to construct clusters for sensor networks is scalable. In fact, the HS is in the hierarchy of the hexagon-like fractal structure, called *Gosper island* [7], which is composed of seven identical but smaller regions. The HS is the same with the level-1 Gosper island and seven neighboring HSs can form a larger hexagon-like region (i.e. level-2 Gosper island). Repeating the process indefinitely can produce a tessellation of the plane as demonstrated in Figures 1(a) and 1(b).

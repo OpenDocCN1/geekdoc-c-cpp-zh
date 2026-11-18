@@ -1,0 +1,7 @@
+# 2.1 Initial Depth Estimation
+
+![](bbox=[0.25, 0.12, 0.8, 0.41])
+
+Fig. 2. Flow chart of initial depth estimation
+
+As aforementioned, the popular cue for the depth inference is the use of motion vectors. The length the motion vector in the video scene is proportioned to the depth to the camera. At this stage, we estimate and utilize both the motion vectors of block-wise and pixel-wise. Figure 2 details the initial depth estimation with the block-based motion estimation. We estimate motion vectors (i.e., disparity) of each frame with the adaptive support weight block matching (ASWBM) [2] algorithm, which makes use of color similarity and geometric proximity to compute each pixel’s weight, and then use these weight as support aggregation to compute the cost of each block’s matching. The support weight is composed by two elements: color and distance, i.e. in a block, the support-weight of a pixel decreases as the spatial distance to the center pixel increases, and vice versa for the color difference between two pixels. Note that we adopt the Haar wavelet transform as a pre-processing unit to get a low scale image for initial depth estimation to reduce the ASWBM complexity. In addition, to consider the velocity of shooting camera may not be steady, which could cause the discontinuity of the depth map, we adopt the global motion estimation to calibrate each depth map.

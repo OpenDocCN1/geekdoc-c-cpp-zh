@@ -1,0 +1,14 @@
+# 3 Situation Evaluation, Experience Learned, and Future Improvement
+
+After the deployment of the CSM at Army's Rock Island Arsenal bridge at Rock Island, IL, in May 2013, the team encountered problems:
+
++   - Unreliable DSL service: the installed corrosion monitoring system was offline from May 26 for 1 day, and then was offline since May 29, 2013.
++   - Need to install an Internet-based remote computer starter to ensure that the corrosion system can be restarted remotely
+
+The team investigated the reasons of “Off-Line” of the Corrosion Monitoring System: power supply interruption, power surge, auto software update, unable to wake-up the system’s Windows XP embedded computer since requested static IP address was not given.
+
+In addition to the unreliable Internet communication and accessibility to/from the CMS system at Army bridge, the team also identified the following limitations: (a) System scalability: Current system uses a wired RS-485 serial, point-to-point communication, and “Centralized Poll” algorithm for local area distributed processing and communication which is very difficult to add additional nodes that may be extended over a longer distance; (b) System expandability: Current corrosion sensor electronics box has only one analog-to-digital conversion channel for measuring the voltage generated from the corrosion sensor and not able to add additional ADC channels for measuring local temperature and humidity which are also very critical for the future need; and (c) System reliability: It was found that one of the wired sensor node was failed and there is an urgent need to increase system reliability
+
+# 3.1 Unreliable DSL Service and Improvement Solution with Two Redundant WiFi Hotspots
+
+The solution designed and implemented to correct this issue was to abandon the exiting DSL service, and added two 3G Mobile hotspots, two USB-WiFi adaptors, then the CMS system will be completely independent and we will have 100% control of the Internet connection. Fig. 6 shows the network connection setup with 3G WiFi hotspots through cellular network. Through this improvement, with dual WiFi hotspots and dual wireless WiFi adaptors on the embedded PC side, the network reliability is surely improved, even if any one of the hotspot or WiFi adapter break down, another one will take place the Internet communication tasks immediately and it allows us to have some extra time to replace it if needed. But the current CMS still no fixed IP address provided by WiFi HotSpot service provider. The next improvement will be acquiring a WiFi hotspot service with static IP address.
