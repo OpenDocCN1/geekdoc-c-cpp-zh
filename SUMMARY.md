@@ -1233,6 +1233,7 @@
 +   [在 .NET 7 中实现事件驱动微服务架构：使用 C# 11 和 .NET 7 开发可随不断变化的业务需求扩展的事件型分布式应用](docs/implementing-event-driven-microservices-architecture-in-net-/README.md)
 +   [战略采购实施：世界级最佳实践经理指南](docs/implementing-strategic-sourcing-a-managers-guide-to-world-cl/README.md)
 +   [初学者 Arduino 编程的重要概念：Arduino 编程的基础 C 语言概念](docs/important-concept-of-arduino-programming-for-beginners-basic/README.md)
++   [无线局域网性能提升实用指南](docs/improving-the-performance-of-wireless-lans-a-practical-guide/README.md)
 +   [INCITS／ISO／IEC 9899-2011[2012] - 编程语言 - C](docs/incitsisoiec-9899-20112012---programming-languages---c/README.md)
 +   [形式方法的工业化应用：形式化验证](docs/industrial-use-of-formal-methods-formal-verification/README.md)
 +   [Java 信息流控制：基于依赖图路径条件的全面方法](docs/information-flow-control-for-java-a-comprehensive-approach-b/README.md)

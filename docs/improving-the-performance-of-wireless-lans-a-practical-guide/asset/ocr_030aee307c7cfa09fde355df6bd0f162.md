@@ -1,0 +1,11 @@
+a voice over Internet Protocol (VoIP) run at the application layer can inform the data link layer about the delay requirements so that the link layer can schedule packets with higher priority to meet the delay requirements. In the case of back-and-forth information flow, two layers perform different tasks concurrently and can collaborate with each other at runtime. Joint scheduling and power control would be an example of the back-and-forth information flow CLD approach.
+
++   Merging of adjacent layers: In this design approach, two or more adjacent layers are combined together to form one super-layer in the protocol stack. In this approach there is no need to create a new interface in the protocol stack. A joint PHY-MAC layer optimization is a good example of merging adjacent layers in the CLD approach [210].
+
++   Design coupling without new interfaces: This approach involves coupling two or more protocol layers (nondesign layers) at design time without creating any new interfaces for information sharing at runtime. A joint optimization of rate adaptation in the PHY and data link layers and quality adaptation in the application layer proposed by Lee and Chung [211] is an example of design coupling in the CLD approach.
+
++   Methods based on optimization theory: This CLD method refers to adjusting parameters that span multiple layers in the protocol stack. It is useful to be able to jointly optimize parameters from all layers. Different vertical compositions of an optimization problem can be mapped to different layering schemes in a communication network. This approach provides a unifying, top-down approach to design protocol stacks [212].
+
+# STRENGTHS AND WEAKNESSES OF CLD APPROACHES
+
+It has been well argued in the literature that the network performance can be improved significantly using CLD approaches for WLANs [50, 213] and other networks such as vehicular ad hoc networks (VANETs) [214], mesh networks [215, 216], and wireless sensor networks [217]. For instance, the packet losses in the MAC layer or channel condition in the PHY layer can be passed on to the transport layer so that the TCP would be able to differentiate congestion from packet losses. This CLD approach of TCP redesign would greatly improve the system performance.
