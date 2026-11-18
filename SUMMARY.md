@@ -1228,6 +1228,7 @@
 +   [iGeneration ICT - 算法与编程（选修 C）](docs/ict-for-igeneration---algorithm-and-programming-elective-c/README.md)
 +   [iGeneration ICT - 选修 C 算法与编程（教师版）](docs/ict-for-igeneration---elective-c-algorithm-and-programming-t/README.md)
 +   [非法在线文件共享、决策分析与数字商品定价](docs/illegal-online-file-sharing-decision-analysis-and-the-pricin/README.md)
++   [.NET Core 跨平台应用构建指南：C# 11 和 .NET 7.0 实现](docs/implementing-c-11-and-net-70-learn-how-to-build-cross-platfo/README.md)
 +   [在 .NET 7 中实现事件驱动微服务架构：使用 C# 11 和 .NET 7 开发可随不断变化的业务需求扩展的事件型分布式应用](docs/implementing-event-driven-microservices-architecture-in-net-/README.md)
 +   [INCITS／ISO／IEC 9899-2011[2012] - 编程语言 - C](docs/incitsisoiec-9899-20112012---programming-languages---c/README.md)
 +   [形式方法的工业化应用：形式化验证](docs/industrial-use-of-formal-methods-formal-verification/README.md)
