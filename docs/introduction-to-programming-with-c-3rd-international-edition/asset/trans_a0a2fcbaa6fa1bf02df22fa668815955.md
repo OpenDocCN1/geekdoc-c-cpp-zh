@@ -1,0 +1,256 @@
+
+
+void printPrimeNumbers(int numberOfPrimes)
+{
+    const int NUMBER_OF_PRIMES = 50; // Number of primes to display
+    const int NUMBER_OF_PRIMES_PER_LINE = 10; // Display 10 per line
+    int count = 0; // Count the number of prime numbers
+    int number = 2; // A number to be tested for primeness
+
+    // Repeatedly find prime numbers
+    while (count < numberOfPrimes)
+    {
+        // Print the prime number and increase the count
+        if (isPrime(number))
+        {
+            count++; // Increase the count
+
+            if (count % NUMBER_OF_PRIMES_PER_LINE == 0)
+            {
+                // Print the number and advance to the new line
+                cout << setw(4) << number << endl;
+            }
+            else
+                cout << setw(4) << number;
+        }
+
+        // Check if the next number is prime
+        number++;
+    }
+}
+
+int main()
+{
+    cout << "The first 50 prime numbers are \\n";
+    printPrimeNumbers(50);
+
+    return 0;
+}
+```
+
+![](img/ee1edca5e149dc7b6a059a942086b278_242_0.png)
+
+我们将一个大问题分解为两个子问题。结果，新程序更易于阅读，也更易于调试。此外，函数 printPrimeNumbers 和 isPrime 可被其他程序重用。
+
+## 6.7 重载函数
+
+函数重载允许你定义同名函数，只要它们的签名不同即可。
+
+之前使用的 max 函数仅适用于 int 数据类型。但如果你需要确定两个浮点数中哪个值更大，该怎么办？解决方案是创建另一个同名但参数不同的函数，如下面的代码所示：
+
+```cpp
+double max(double num1, double num2)
+{
+    if (num1 > num2)
+        return num1;
+    else
+        return num2;
+}
+```
+
+如果使用 int 参数调用 max，将调用期望 int 参数的 max 函数；如果使用 double 参数调用 max，将调用期望 double 参数的 max 函数。这称为函数重载；也就是说，在一个文件中，两个函数具有相同的名称但不同的参数列表。C++ 编译器根据函数签名确定使用哪个函数。
+
+清单 6.6 中的程序创建了三个函数。第一个查找最大整数，第二个查找最大双精度浮点数，第三个查找三个双精度浮点数中的最大值。这三个函数都命名为 max。
+
+### 清单 6.6 TestFunctionOverloading.cpp
+
+```cpp
+#include <iostream>
+using namespace std;
+
+// Return the max between two int values
+int max(int num1, int num2)
+{
+    if (num1 > num2)
+        return num1;
+    else
+        return num2;
+}
+
+// Find the max between two double values
+double max(double num1, double num2)
+{
+    if (num1 > num2)
+        return num1;
+    else
+        return num2;
+}
+
+// Return the max among three double values
+double max(double num1, double num2, double num3)
+{
+    return max(max(num1, num2), num3);
+}
+
+int main()
+{
+    // Invoke the max function with int parameters
+    cout << "The maximum between 3 and 4 is " << max(3, 4) << endl;
+
+    // Invoke the max function with the double parameters
+    cout << "The maximum between 3.0 and 5.4 is "
+         << max(3.0, 5.4) << endl;
+
+    // Invoke the max function with three double parameters
+    cout << "The maximum between 3.0, 5.4, and 10.14 is "
+         << max(3.0, 5.4, 10.14) << endl;
+
+    return 0;
+}
+```
+
+调用 max(3, 4)（第 31 行）时，将调用用于查找两个整数最大值的 max 函数。调用 max(3.0, 5.4)（第 35 行）时，将调用用于查找两个双精度浮点数最大值的 max 函数。调用 max(3.0, 5.4, 10.14)（第 39 行）时，将调用用于查找三个双精度浮点数最大值的 max 函数。
+
+你能否使用一个 int 值和一个 double 值调用 max 函数，例如 max(2, 2.5)？如果可以，将调用哪个 max 函数？第一个问题的答案是肯定的。第二个问题的答案是，将调用用于查找两个双精度浮点数最大值的 max 函数。参数值 2 会自动转换为 double 值并传递给该函数。
+
+你可能会好奇，对于调用 max(3, 4)，是否不会调用函数 max(double, double)。max(double, double) 和 max(int, int) 都是 max(3, 4) 的可能匹配项。C++ 编译器为函数调用找到最具体的函数。由于函数 max(int, int) 比 max(double, double) 更具体，因此使用 max(int, int) 来调用 max(3, 4)。
+
+> **提示**
+> 函数重载可以使程序更清晰、更易读。执行相同任务但参数类型不同的函数应赋予相同的名称。
+
+> **注释**
+> 重载函数必须具有不同的参数列表。你不能基于不同的返回类型来重载函数。
+
+有时，对函数的调用可能有两个或多个可能的匹配项，编译器无法确定最具体的匹配项。这称为歧义调用。歧义调用会导致编译错误。请考虑以下代码：
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int maxNumber(int num1, double num2)
+{
+    if (num1 > num2)
+        return num1;
+    else
+        return num2;
+}
+
+double maxNumber(double num1, int num2)
+{
+    if (num1 > num2)
+        return num1;
+    else
+        return num2;
+}
+
+int main()
+{
+    cout << maxNumber(1, 2) << endl;
+    return 0;
+}
+```
+
+maxNumber(int, double) 和 maxNumber(double, int) 都是匹配 maxNumber(1, 2) 的可能候选项。由于两者都不更具体，因此调用是歧义的，导致编译错误。
+
+如果将 maxNumber(1, 2) 更改为 maxNumber(1, 2.0)，它将匹配第一个 maxNumber 函数。因此，不会出现编译错误。
+
+### 注意
+
+数学函数在 <cmath> 头文件中被重载。例如，sin 有三个重载函数：
+
+```cpp
+float sin(float)
+double sin(double)
+long double sin(long double)
+```
+
+## 6.12 什么是函数重载？我们可以定义两个同名但参数类型不同的函数吗？我们可以在一个程序中定义两个具有相同函数名和参数列表但返回值类型不同的函数吗？
+
+## 6.13 下面的程序有什么问题？
+
+```cpp
+void p(int i)
+{
+    cout << i << endl;
+}
+int p(int j)
+{
+    cout << j << endl;
+}
+```
+
+## 6.14 给定两个函数定义，
+
+```cpp
+double m(double x, double y)
+double m(int x, double y)
+```
+
+- a. 对于 double z = m(4, 5)；调用哪个函数？
+- b. 对于 double z = m(4, 5.4)；调用哪个函数？
+- c. 对于 double z = m(4.5, 5.4)；调用哪个函数？
+
+## 6.8 函数原型
+
+函数原型允许在不实现函数的情况下使用它。
+
+在调用函数之前，必须声明其头部。确保这一点的一种方法是将定义放在所有函数调用之前。另一种方法是在调用函数之前定义函数原型。函数原型（也称为函数声明）是没有实现的函数头。实现将在程序中后面给出。
+
+清单 6.7 使用函数原型重写了清单 6.6 TestFunctionOverloading.cpp。三个 max 函数原型在第 5–7 行定义。这些函数稍后在 main 函数中被调用。这些函数在第 27、36 和 45 行实现。
+
+### 清单 6.7 TestFunctionPrototype.cpp
+
+```cpp
+#include <iostream>
+using namespace std;
+
+// Function prototype
+int max(int num1, int num2);
+double max(double num1, double num2);
+double max(double num1, double num2, double num3);
+
+int main()
+{
+    // Invoke the max function with int parameters
+    cout << "The maximum between 3 and 4 is " <<
+    max(3, 4) << endl;
+
+    // Invoke the max function with the double parameters
+    cout << "The maximum between 3.0 and 5.4 is "
+    << max(3.0, 5.4) << endl;
+
+    // Invoke the max function with three double parameters
+    cout << "The maximum between 3.0, 5.4, and 10.14 is "
+    << max(3.0, 5.4, 10.14) << endl;
+
+    return 0;
+}
+
+// Return the max between two int values
+int max(int num1, int num2)
+{
+    if (num1 > num2)
+        return num1;
+    else
+        return num2;
+}
+
+// Find the max between two double values
+double max(double num1, double num2)
+{
+    if (num1 > num2)
+        return num1;
+    else
+        return num2;
+}
+
+// Return the max among three double values
+double max(double num1, double num2, double num3)
+{
+    return max(max(num1, num2), num3);
+}
+```
+
+> **提示**
+> 在原型中，无需列出参数名，只需列出参数类型。C++ 编译器会忽略参数名。原型告诉编译器函数名、返回类型、参数个数以及每个参数的类型。因此，第 5–7 行可以替换为
+

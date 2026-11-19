@@ -1,0 +1,301 @@
+
+### F
+
+- get and put functions, 520
+- getline function, 519-520
+- letting user enter file names, 517-518
+- overview of, 164, 511-512
+- random access files, 533-536
+- reading from a binary file, 527-528
+- reading from a file, 166-167, 514-515
+- summary, 537-538
+- testing end of file, 515-517
+- testing file existence, 515
+- testing stream states, 524-525
+- text I/O, 512
+- updating files, 536-537
+- writing to a file, 165-166, 512-514
+- writing to binary file, 526-527
+- File open mode, 522-523
+- File pointers, 533-534
+- Files
+  - counting letters in, 222
+  - file modes, 522
+  - letting users enter file names, 517-518
+  - random access files, 533-534
+  - reading from, 166-167, 186-188, 514-515
+  - reading from a binary file, 527-528
+  - testing end of, 515-517
+  - testing existence of, 515
+  - updating binary files, 536-537
+  - writing to, 165-166, 512-514
+  - writing to binary files, 526-527
+- Financial applications
+  - array exercises, 321
+  - function exercises, 273-275, 280
+  - loop exercises, 201-202, 215-217, 219-221
+  - multidimensional array exercises, 348, 353-354
+  - OOP exercises, 427
+  - programming exercises, 85, 87, 89
+  - selection exercises, 128, 133-135
+- find function
+  - arrays functions, 447-448
+  - searching in strings, 396
+- fixed manipulator, 162
+- float type, 63
+- Floating-point literals, 63
+- Floating-point numbers
+  - converting to integers, 72-73
+  - converting to/from C-strings, 316, 327
+  - data types for, 51, 61
+  - minimizing errors due to loop continuation, 198-199
+  - non-reliability of equality testing, 101-102
+  - numeric errors and, 185
+  - setprecision(n) manipulator, 161
+  - underflow error, 82
+- Flowcharts, 94
+- if statements, 94
+- switch statements, 118
+- for loops
+  - deciding when to use, 194-196
+  - nested example, 196-198
+  - overview of, 191-194
+  - processing arrays, 290-293
+  - processing two-dimensional arrays, 331
+  - scope of variables in, 247-248
+- Formal parameters, defining functions and, 229
+- Formats, output, 160-161, 518-519
+- FORTRAN programming language, 31
+- Fractions, converting decimal numbers to, 578
+- Freestore memory, 451
+- friend classes, 557-558
+- friend functions, 557-558
+- friend keyword, 557
+- fstream class
+  - binary array I/O, 529
+  - binary object I/O, 529-533
+  - creating file objects using, 522-523
+  - reading from a binary file, 527-528
+  - reading from a file, 165-166, 186-188, 512-514
+  - testing stream states, 524-525
+  - for working with files, 512
+  - writing to a file, 165-166, 512-514
+  - writing to binary file, 526-527
+- Function abstraction, 262
+- Function calls, 124
+- Function declaration, 241-243
+- Function header, 229
+- Function keys, on keyboards, 27
+- Function prototypes
+  - declaring static variables, 248-250
+  - overview of, 241-243
+  - passing arrays to functions and, 299
+  - in PrintCalendar.cpp example, 266
+  - variable scope and, 246
+- Functions signature, 229
+- Functions
+  - abstraction and stepwise refinement, 262
+  - for appending to strings, 393
+  - for array manipulation, 447-449
+  - benefits of stepwise refinement, 269
+  - calling, 230-232
+  - for characters, 151-153
+  - class design guidelines and, 423
+  - for class templates, 485
+  - for converting numbers, 259-261
+  - for C-strings, 313-314
+  - default arguments in, 243-244
+  - defining, 229
+  - defining nonmember functions, 562-563
+  - defining object behaviors, 362
+  - defining operators as, see Operator overloading
+  - examples of use of, 250-253
+  - exercises, 272-283
+  - exponent functions, 139
+  - formatting, 160-161
+  - generic, see Generic functions
+  - implementing abstract functions in concrete derived classes, 601-602
+  - inline, 244-245
+  - local and global variables and, 245-247
+  - modularizing code and, 236-238
+  - overloading, 238-241
+  - overview of, 227-228
+  - passing arguments by reference, 250-251
+  - passing arguments by value, 235-236
+  - passing arrays to, 298-300
+  - passing two-dimensional arrays to, 334-335
+  - preventing changes to array arguments in functions, 300-301
+  - prototypes, see Function prototypes
+  - recursive, 646
+  - redefining base class functions in derived classes, 594-595
+  - reference variables and, 254-259
+  - returning arrays from, 301-303
+  - returning pointers from, 446-447
+  - rounding functions, 139-140
+  - service functions, 140
+  - for string assignment, 393-394
+  - for strings, 154-155
+  - summary, 270-271
+  - top-down design, 262-264
+  - top-down or bottom-up implementation, 264-269
+  - trigonometric functions, 138-139
+  - variable scope and, 247-250
+  - virtual, 596-600
+  - void, 232-235
+- Fundamental data types, see Primitive (fundamental) data types
+
+### G
+
+- Galton box, array exercises, 321-322
+- GB (gigabyte), units of storage, 24
+- GCD (greatest common divisor)
+  - loop exercises, 199-201, 215
+  - modularizing code and, 236-237
+  - reducing rational numbers to lowest terms, 545-546
+  - gcd() function, 549
+- Generic functions
+  - benefits of generic types, 476-477
+  - defining generic sort, 480-482
+  - developing generic class with class templates, 482-484
+  - for generic version of Stack class, 484-488
+  - GenericMaxValue.cpp, 477-478
+  - GenericMaxValuePassByReference.cpp, 478-480
+- Generic programming, 588-589
+- Geometry
+  - function exercises, 276, 279
+  - mathematical function exercises, 168-170
+  - multidimensional array exercises, 351, 359-360
+  - object and class exercises, 390
+  - OOP exercises, 428
+  - pointers exercises, 471-473
+  - programming exercises, 87-88
+  - selection exercises, 129-134
+  - vector exercises, 503
+- get function, 376-378, 520
+- getline function, 519-520
+- GHz (gigahertz), measuring computer clock speed in, 23
+- Gigabyte (GB), units of storage, 24
+- Gigahertz (GHz), measuring computer clock speed in, 23
+- Global variables, 245-247
+- GMT (Greenwich Mean Time), exercise displaying current time, 67-69
+- Google, evaluating expressions from, 497-498
+- Great circle distance, exercise determining, 169
+- Greater than or equal to (>=) operator, 397
+- Greater than (>) operator, 397
+- Greatest common divisor, see GCD (greatest common divisor)
+- Greenwich Mean Time (GMT), exercise displaying current time, 67-69
+- Grids, two-dimensional arrays represented as, 339-340, 342
+- Guessing
+  - loop exercises, 179-181
+  - mathematical function exercise, 148-151
+  - multidimensional array exercise, 345-346
+  - OOP exercise, 427
+
+### H
+
+- Hangman game, OOP exercise, 429
+- Hard disks, 26
+- Hardware
+  - communication devices, 28-29
+  - computer components, 22
+  - CPU (central processing unit), 23-24
+  - input and output devices, 27-28
+  - memory, 25
+  - storage devices, 25-27
+- Has-a-relationship, aggregation models and, 418
+- Header file
+  - compile time error, 82
+  - preventing multiple inclusions of, 374-375
+  - in simple C++ program, 34
+- Heads or tails game
+  - loop exercises, 220
+  - selection exercises, 128
+- Health applications
+  - programming exercises, 87
+  - selection exercises, 127-128
+- Heap memory, 451
+- Helper functions, recursive, 655-656
+- Hertz (Hz), measuring computer clock speed in, 23
+- hex2Dec function, 261, 643
+- Hexadecimal literals, 62
+- Hexadecimal numbers
+  - ASCII character set, 675
+  - converting to/from binary, 171-172, 281, 327, 680-681
+  - converting to/from decimal, 153-154, 203-205, 259-261, 281, 327, 680
+- Hexagon
+  - mathematical function exercises, 169
+  - programming exercises, 88
+- hexCharToDecimal function, 261
+- High-level languages, 30-31
+- Homer's algorithm, 260
+- Humidity, multidimensional array exercise, 343-344
+- Hz (hertz), measuring computer clock speed in, 23
+
+### I
+
+- IDE (integrated development environment)
+  - compiling main program from, 373
+  - debugging and, 124
+  - overview of, 39
+- Identifiers, for program elements, 55
+- if statements
+  - common errors, 99-101
+  - computing BMI (Body Mass Index), 104-105
+  - computing taxes, 106-108
+  - determining leap year, 115
+  - exception handling and, 641
+  - nested, 97-99
+  - overview of, 93-95
+  - SimpleIfDemo.cpp, 95-96
+- if-else statements
+  - dangling else ambiguity, 101
+  - multi-way, 97-99
+  - problem solving using recursion, 653
+  - two-way, 96-97
+- ifstream class
+  - file modes and, 522
+  - reading from a file, 166-167, 514-515
+  - for working with files, 512
+- Implementation (coding), in software development life cycle, 75, 77-78
+- Inclusion guard, preventing multiple inclusions of header file, 374-375
+- increment function
+  - passing arguments by reference, 250-251
+  - used with reference variable, 254
+- Increment operator (++)
+  - overloading, 555
+  - overview of, 70-72
+  - using with char variables, 142
+- Incremental development and testing, 269
+- Indentation, programming style in C++, 40
+- Indices
+  - arrays, 288
+  - strings, 155-156
+  - vectors, 492
+- Indirect recursion, 649
+- Indirection, referencing values with pointers, 434
+- Indirection operator (*), 434
+- Infinite loops, 178
+- Infinite recursion, 649
+- Information hiding, function abstraction and, 262
+- Inheritance
+  - AbstractGeometricObject.cpp, 603-604
+  - accessing protected members from derived class, 600-601
+  - base classes and derived classes, 580-581
+  - calling base class constructors, 589-590
+  - casting object at runtime, 609-611
+  - constructor/destructor chaining, 590-594
+  - DerivedCircle.cpp, 583-584
+  - DerivedCircleFromAbstractGeometricObject.cpp, 604-605
+  - DerivedRectangle.cpp, 585-586
+  - DerivedRectangleFromAbstractGeometricObject.cpp, 606-607
+  - DynamicCastingDemo.cpp, 611-614
+  - exercises, 615-616
+  - generic programming and, 588-589
+  - GeometricObject.cpp, 582
+  - implementing abstract functions in concrete derived classes, 601-602
+  - overview of, 580, 587
+  - polymorphism and, 595-596
+  - redefining base class functions in derived classes, 594-595
+  - summary, 614-615
+  - TestGeometricObject.cpp, 586-587, 607-609
+  - virtual functions and dynamic binding, 596-600

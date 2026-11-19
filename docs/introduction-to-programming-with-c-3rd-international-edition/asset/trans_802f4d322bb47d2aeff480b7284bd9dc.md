@@ -1,0 +1,272 @@
+
+
+## LISTING 16.13 NewTriangle.h
+
+```cpp
+#ifndef TRIANGLE_H
+#define TRIANGLE_H
+#include "AbstractGeometricObject.h"
+#include "TriangleException.h"
+#include "NonPositiveSideException.h"
+#include <cmath>
+
+class Triangle: public GeometricObject
+{
+public:
+    Triangle()
+    {
+        side1 = side2 = side3 = 1;
+    }
+
+    Triangle(double side1, double side2, double side3)
+    {
+        check(side1);
+        check(side2);
+        check(side3);
+        if (!isValid(side1, side2, side3))
+            throw TriangleException(side1, side2, side3);
+
+        this->side1 = side1;
+        this->side2 = side2;
+        this->side3 = side3;
+    }
+
+    double getSide1() const
+    {
+        return side1;
+    }
+
+    double getSide2() const
+    {
+        return side2;
+    }
+
+    double getSide3() const
+    {
+        return side3;
+    }
+
+    void setSide1(double side1)
+    {
+        check(side1);
+        if (!isValid(side1, side2, side3))
+            throw TriangleException(side1, side2, side3);
+
+        this->side1 = side1;
+    }
+
+    void setSide2(double side2)
+    {
+        check(side2);
+        if (!isValid(side1, side2, side3))
+            throw TriangleException(side1, side2, side3);
+
+        this->side2 = side2;
+    }
+
+    void setSide3(double side3)
+    {
+        check(side3);
+
+        if (!isValid(side1, side2, side3))
+            throw TriangleException(side1, side2, side3);
+
+        this->side3 = side3;
+    }
+
+    double getPerimeter() const
+    {
+        return side1 + side2 + side3;
+    }
+
+    double getArea() const
+    {
+        double s = getPerimeter() / 2;
+        return sqrt(s * (s - side1) * (s - side2) * (s - side3));
+    }
+
+private:
+    double side1, side2, side3;
+
+    bool isValid(double side1, double side2, double side3) const
+    {
+        return (side1 < side2 + side3) && (side2 < side1 + side3) &&
+            (side3 < side1 + side2);
+    }
+
+    void check(double side) const
+    {
+        if (side <= 0)
+            throw NonPositiveSideException(side);
+    }
+}
+#endif
+```
+
+新的 Triangle 类与 Listing 16.10 中的类相同，只不过它还会检查非正边。创建 Triangle 对象时，会通过调用 check 函数（第 18–20 行）检查其所有边。check 函数检查某条边是否为非负数（第 94 行）；如果不是，则抛出 NonPositiveSideException（第 95 行）。
+
+Listing 16.14 提供了一个测试程序，提示用户输入三条边（第 9–11 行），并创建一个 Triangle 对象（第 12 行）。
+
+## Listing 16.14 MultipleCatchDemo.cpp
+
+```cpp
+#include <iostream>
+#include "NewTriangle.h"
+using namespace std;
+
+int main()
+{
+    try
+    {
+        cout << "Enter three sides: ";
+        double side1, side2, side3;
+        cin >> side1 >> side2 >> side3;
+        Triangle triangle(side1, side2, side3);
+        cout << "Perimeter is " << triangle.getPerimeter() << endl;
+        cout << "Area is " << triangle.getArea() << endl;
+    }
+    catch (NonPositiveSideException& ex)
+    {
+        cout << ex.what();
+        cout << " the side is " << ex.getSide() << endl;
+    }
+    catch (TriangleException& ex)
+    {
+        cout << ex.what();
+        cout << " three sides are " << ex.getSide1() << " "
+        << ex.getSide2() << " " << ex.getSide3() << endl;
+    }
+    return 0;
+}
+```
+
+![](img/ee1edca5e149dc7b6a059a942086b278_639_0.png)
+
+如示例输出所示，如果输入的三条边为 2、2.5 和 2.5，则是一个合法的三角形。程序会显示三角形的周长和面积（第 13–14 行）。如果输入 -1、1 和 1，构造函数（第 12 行）会抛出 NonPositiveSideException。该异常会被第 16 行的 catch 块捕获，并在第 18–19 行进行处理。如果输入 1、2 和 1，构造函数（第 12 行）会抛出 TriangleException。该异常会被第 21 行的 catch 块捕获，并在第 23–25 行进行处理。
+
+> **注意**
+> 各种异常类都可以派生自一个共同的基类。如果一个 catch 块捕获基类的异常对象，那么它可以捕获该基类所有派生类的异常对象。
+
+> **注意**
+> catch 块中指定异常的顺序很重要。针对基类的 catch 块应出现在针对派生类的 catch 块之后。否则，派生类的异常始终会被针对基类的 catch 块捕获。例如，下面 (a) 中的顺序是错误的，因为 TriangleException 是 logic_error 的派生类。正确的顺序应如 (b) 所示。在 (a) 中，try 块中发生的 TriangleException 会被针对 logic_error 的 catch 块捕获。
+
+### (a) 错误的顺序
+
+```cpp
+try
+{
+    ...
+}
+catch (logic_error& ex)
+{
+    ...
+}
+catch (TriangleException& ex)
+{
+    ...
+}
+```
+
+### (b) 正确的顺序
+
+```cpp
+try
+{
+    ...
+}
+catch (TriangleException& ex)
+{
+    ...
+}
+catch (logic_error& ex)
+{
+    ...
+}
+```
+
+捕获所有异常
+
+你可以使用省略号 (...) 作为 catch 的参数，它会捕获任何类型的抛出异常。如果将其放在最后，这可以用作默认处理程序，捕获其他处理程序未捕获的所有异常，如下例所示：
+
+```cpp
+try
+{
+    Execute some code here
+}
+catch (Exception1& ex1)
+{
+    cout << "Handle Exception1" << endl;
+}
+catch (Exception2& ex2)
+{
+    cout << "Handle Exception2" << endl;
+}
+catch (...)
+{
+    cout << "Handle all other exceptions" << endl;
+}
+```
+
+![](img/ee1edca5e149dc7b6a059a942086b278_640_0.png)
+
+16.8 能否在一个 throw 语句中抛出多个异常？能否在 try-catch 块中拥有多个 catch 块？
+
+16.9 假设语句2 在以下 try-catch 块中导致异常：
+
+```cpp
+try
+{
+    statement1;
+    statement2;
+    statement3;
+}
+catch (Exception1& ex1)
+{
+}
+catch (Exception2& ex2)
+{
+}
+statement4;
+```
+
+- 回答以下问题：
+  - 语句3 会被执行吗？
+  - 如果异常未被捕获，语句4 会被执行吗？
+  - 如果异常在 catch 块中被捕获，语句4 会被执行吗？
+
+## 16.7 异常传播
+
+异常会通过一系列调用函数的链条抛出，直到被捕获或到达 main 函数。
+
+你现在知道如何声明异常以及如何抛出异常。当抛出异常时，它可以在 try-catch 块中被捕获和处理，如下所示：
+
+```cpp
+try
+{
+    statements; // Statements that may throw exceptions
+}
+catch (Exception1& ex1)
+{
+    handler for exception1;
+}
+catch (Exception2& ex2)
+{
+    handler for exception2;
+}
+...
+catch (ExceptionN& exN)
+{
+    handler for exceptionN;
+}
+```
+
+如果在 try 块执行期间没有发生异常，则跳过 catch 块。
+
+如果 try 块内的某条语句抛出异常，C++ 会跳过 try 块中剩余的语句，并开始查找处理异常的代码。这种代码称为异常处理程序，它通过从当前函数开始沿函数调用链向后传播异常来查找。会依次检查每个 catch 块（从第一个到最后一个），以查看异常对象的类型是否是 catch 块中异常类的实例。如果是，则将异常对象赋给声明的变量，并执行 catch 块中的代码。如果未找到处理程序，C++ 会退出当前函数，将异常传递给调用该函数的函数，并继续相同的查找过程。如果在被调用的函数链中未找到处理程序，程序会在控制台打印错误消息并终止。查找处理程序的过程称为捕获异常。
+
+假设 main 函数调用 function1，function1 调用 function2，function2 调用 function3，而 function3 抛出一个异常，如图 16.3 所示。考虑以下场景：
+
+- 如果异常类型是 Exception3，它会被 function2 中用于处理异常 ex3 的 catch 块捕获。语句5 被跳过，语句6 被执行。
+
+- 如果异常类型是 Exception2，function2 中止，控制权返回到 function1，异常会被 function1 中用于处理异常 ex2 的 catch 块捕获。语句3 被跳过，语句4 被执行。
+
