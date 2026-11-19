@@ -1312,6 +1312,7 @@
 +   [iOS 8 App 开发要要](docs/ios-8-app-development-essentials/README.md)
 +   [iOS 和 macOS 性能调优：Cocoa, Cocoa Touch, Objective-C 和 Swift (开发者库)](docs/ios-and-macos-performance-tuning-cocoa-cocoa-touch-objective/README.md)
 +   [iOS 和 macOS 性能调优：Cocoa®、Cocoa Touch®、Objective-C® 和 Swift™](docs/ios-and-macostm-performance-tuning-cocoa-cocoa-touch-objecti/README.md)
++   [iOS 黑客手册](docs/ios-hackers-handbook/README.md)
 +   [iPad 全能指南（第 7 版）](docs/ipad-all-in-one-for-dummies-7th-edition/README.md)
 +   [企业级 iPad：业务应用开发与部署](docs/ipad-in-the-enterprise-developing-and-deploying-business-app/README.md)
 +   [iPad 编程：iPhone 开发者快速启动指南](docs/ipad-programming-a-quick-start-guide-for-iphone-developers/README.md)

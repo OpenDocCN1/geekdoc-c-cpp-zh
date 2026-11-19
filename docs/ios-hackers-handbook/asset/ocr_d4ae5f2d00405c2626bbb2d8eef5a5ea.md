@@ -1,0 +1,3 @@
+# About the Technical Editor
+
+Eric McDonald (“MuscleNerd”) is a Staff Engineer at a southern California high-tech firm where he specializes in reverse engineering BIOSes. He is a member of the iPhone Dev Team, which has been developing free iPhone jailbreaks and carrier unlocks since the first iPhone in 2007. He was previously involved in hacking the first two generations of TiVo hardware and was technical editor of Hacking the TiVo, 2nd Edition Course Technology PTR, 2004. Originally from the Boston area, he holds S.B and S.M. degrees from M.I.T.
