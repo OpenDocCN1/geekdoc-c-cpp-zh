@@ -1,0 +1,7 @@
+keyboard, and after the user has entered EOF (Control-Z) to terminate the series, display their sum at the user’s monitor.” Countless beginning students have defined an array to hold all of the input values, but in fact, only one variable is required for all of the user data to be entered into the program. The program should accept a value into the variable, then add that value to another variable to accumulate the running sum. This procedure should be embedded in an iterative loop that processes each incoming value through the one variable in turn until the user enters EOF (Control-Z) to terminate input.
+
+On the other hand, if we write a bubble-sorting procedure, all of the elements to be sorted do need to be maintained concurrently within the program. Accordingly, an array is beneficial in this application.
+
+In general, arrays in C++ are limiting because they must be declared to have a fixed number of elements. If we know the maximum number of elements that are likely to be present concurrently in a program, then arrays are useful. In most cases where the array elements are densely populated and processed sequentially, the array is useful. But, if arrays are allowed to be very large and the individual elements are randomly accessed, the use of arrays can cause a great deal of system paging overhead in today’s virtual environments.
+
+If the population of a data set can vary widely, it is recommended to maintain it in a dynamically supported list, such as a linked list or another appropriate structure that is supported in the STL.

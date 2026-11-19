@@ -1,0 +1,1 @@
+5. Enhance your program for Problem 2 to compare the objects A and B to see if they are equal at several points in the execution of the program after the two objects have been instantiated, and to display the result of each comparison.

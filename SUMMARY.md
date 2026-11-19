@@ -1278,6 +1278,7 @@
 +   [C++ 编程与数据结构入门指南，第版](docs/introduction-to-programming-and-data-structures-with-c-4e/README.md)
 +   [Scala 编程与问题解决入门指南，第二版](docs/introduction-to-programming-and-problem-solving-using-scala-/README.md)
 +   [C 编程入门指南](docs/introduction-to-programming-c/README.md)
++   [C++ 编程入门指南](docs/introduction-to-programming-in-c/README.md)
 +   [C 编程入门指南：实用方法](docs/introduction-to-programming-in-c-a-practical-approach/README.md)
 +   [C++ 语言编程入门指南 - C++ 编程](docs/introduction-to-programming-in-c-language---c-programming/README.md)
 +   [C++ 语言编程入门指南 - C++ 编程：初学者最佳 C++ 编程书籍](docs/introduction-to-programming-in-c-language---c-programming-be/README.md)

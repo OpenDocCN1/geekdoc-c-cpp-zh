@@ -1,0 +1,7 @@
+that a new **cout** statement is introduced into the source program. Accordingly, this method can be quite arduous.
+
+In the case of an incorrect result, if the outputs from both **cout** statements are seen, we should find the incorrect output occurring between them. If it is, we can proceed to narrow down the area of the offending code by inserting successive **cout** statements until the specific offending statement has been isolated. If it is not, we see that we have not isolated the area of the problem code in the program, and we need to fence-post other nearby areas of the source code.
+
+In the case of a program failure, if the output from the first **cout** is seen but the output from the second **cout** is not, a program failure has occurred in the interval. In order to narrow the area of involved source code, we can insert additional **cout** statements and recompile and rerun the program. Iteratively, we can home in on the failure point by subsequent insertions of **cout** statements, recompiles, and reruns. On the other hand, if the program failure occurs prior to the first **cout** statement or subsequent to the second **cout**, we have to try again by fence-posting another nearby area of the program’s source code.
+
+As stated above, the fence-posting procedure can be arduous. When we have a program to debug, we need to insert **cout** statements into strategic places in the source program and to recompile and rerun the program multiple times until we finally isolate the

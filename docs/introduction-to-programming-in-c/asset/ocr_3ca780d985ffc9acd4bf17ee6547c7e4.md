@@ -1,0 +1,5 @@
+displays to the user by category (Dice or Cards) a list of each type of game, and the name of the game. For card games, this program should also display the method of winning.
+
+3. Write a C++ program that allows the user to select a geometric figure for which the area and perimeter are to be displayed. Initially, the program should ask the user to select a type of figure. Then, it should ask the user to enter the numeric values for calculating the area and perimeter of the figure. For example, for a circle, the radius is required; for a square, the length of a side is required; for a rectangle, the lengths of two adjacent sides; and so on. After this input is complete, the program will calculate and display the area and perimeter of the selected figure. This program should be written using Polymorphism/Delegation.
+
+4. Write a C++ program that provides a small hand calculator for the user. The user is expected to enter an operand, an operator, i.e., +, -, *, or /, the second operand, and finally the equals sign, which will display the answer to the user.

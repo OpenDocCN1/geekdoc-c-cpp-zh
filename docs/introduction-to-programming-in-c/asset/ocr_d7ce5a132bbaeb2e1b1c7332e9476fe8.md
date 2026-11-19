@@ -1,0 +1,9 @@
+# The new and delete Operators—Access to Dynamic or Heap Memory
+
+In C++, if we could only make references to compiler-created addresses in the program’s run-unit, as demonstrated in Chapters 5 and 6, our programming repertoire would be severely restricted. The C++ capability to access addresses in the running program’s address space, which are not known to the compiler, greatly enhances our programming.
+
+In C++ the new operator allows us to access addressable space in an undifferentiated area of the program’s address space, which is known either as “dynamic memory” or as “the Heap.” (See Figure 7.1.) Access to that space can be returned or yielded to our system by using the delete operator.
+
+# 7.1 Allocating Dynamic Memory
+
+The new operator may be used multiple times in a running program. Therefore, multiple chunks of Heap memory may be accessed concurrently. The new operator takes a parameter, which is an expression telling how much dynamic memory is to be reserved in the current operation. This expression includes a variable type, such as char, int, or double, and a subexpression that tells how many units of that type are to be allocated. The new operator provides a return value that is of the type pointer to void (void*), and its value is either the address of the first unit of Heap space allocated or NULL. The return value of the new operator may be cast to a pointer of another type as required by the program context or the platform. However, the applications program must always be aware that the return value of the new operator is a pointer to the Heap memory space which has been acquired. If sufficient Heap space could not be allocated, the NULL

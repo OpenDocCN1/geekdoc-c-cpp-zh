@@ -1,0 +1,3 @@
+3. Write a small C++ program that instantiates two **OrderedPair** objects and updates their coordinates to the following values: **OrderedPair A** (3.1, 4.2) and **OrderedPair B** (2.7, 5.3). Also, the program will find and display the distance between the two **OrderedPair** objects.
+
+4. Enhance the program in Problem 2 to accept the coordinates of the two **OrderedPair** objects as inputs from the user. The program will allow the user to enter as many pairs of **OrderedPair** coordinates as the user wishes and will calculate and display the distance between each pair of points.

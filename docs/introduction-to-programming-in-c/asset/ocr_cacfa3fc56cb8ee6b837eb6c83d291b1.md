@@ -1,0 +1,9 @@
+space of the running program, this string is allocated a total of fourteen bytes as follows: thirteen bytes to hold the numeric equivalents of these characters, and a fourteenth byte to contain a null character to mark the end of the running program's representation of the string. The null character consists of a byte that contains a binary zero, i.e., all bits in the byte are turned off. The null character is represented in a C++ program by the string ‘\0’ enclosed in single quotes, which is known as a metacharacter. The term metacharacter means the string that is used to represent a character in C++ which cannot be written as a single character in a string or in a sequence of characters in a program. Other metacharacters include tab, ‘\t’, and ‘\n’.
+
+We could have enclosed just the word “World!” within double quotes as shown. Internal to the running program, this string would contain only seven characters—the six that are visible in the string “World!” and the seventh, which is the null character that terminates the string. So you can surmise that C++ character strings may be of any length. However, the compiler always terminates each string with a null character.
+
+It is unusual in a C++ program to see a double-quoted string in the code all by itself, without an initialization associated with it. (The most common occurrence of such a string is when a quoted string is used as a parameter in the actual parameter list of a call to a function.) Otherwise, an initialization involving a quoted string generally involves the declaration of a variable that is a pointer to the string. For example, in the following declaration
+
+```
+char* a = "Hello, World! ";
+```

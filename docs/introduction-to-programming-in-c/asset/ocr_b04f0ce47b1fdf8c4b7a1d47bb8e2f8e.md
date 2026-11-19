@@ -1,0 +1,7 @@
+from them, so that they will be guided to develop a sound sense of the programming discipline of what is accomplished well in programming, and what is not accomplished well.
+
+The Object-Oriented syntax set of C++ is an add-on to the C language. The use of class and all of the other syntax that is related to class constitute this add-on. Some people would assert that the student should be taught class from the start. However, class is a complex concept, which I feel should be delayed until the programming student has become comfortable with the preceding material.
+
+# P.3 Organization of the Text
+
+The heart of this book will be a graduated sequence of brief chapters containing worked example programs that will be explained appropriately in the accompanying text. Developing programming concepts is important to doing good programming, and these will be brought out during the course of the text. However, the concepts must go hand in hand with good programming practices. The students are strongly encouraged to copy the programming examples out of the book onto their own computers, get them to run, and then make small alterations to them to investigate how they alter the running of the program. The repetition of going through the copying exercise will be very beneficial in assisting the learning process. However, some students are more proficient at learning by reading. So, in recent times, I have been also producing the book in
