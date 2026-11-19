@@ -1,0 +1,13 @@
+tested drug [79]. If a published record does not correspond to an existing patient in real life, it is difficult to deploy data mining results in the real world. Randomized and synthetic data do not meet this requirement. Also, randomized and synthetic data become meaningless to data recipients who may want to manually interpret individual data records.
+
+Encryption is another commonly employed technique for privacy protection. Although an encrypted record corresponds to a real life patient, the encryption hides the semantics required for acting on the represented patient. Encryption aims to prevent an unauthorized party from accessing the data, but enable an authorized party to have full access to the data. In PPDP, it is the authorized party who may also play the role of the adversary with the goal of inferring sensitive information from the data received. Thus, encryption may not be directly applicable to some PPDP problems.
+
+# 1.2 What Is Privacy-Preserving Data Publishing?
+
+In the most basic form of privacy-preserving data publishing (PPDP), the data holder has a table of the form
+
+D(Explicit_Identifier, Quasi_Identifier, Sensitive_Attributes, Non-Sensitive_Attributes),
+
+where Explicit_Identifier is a set of attributes, such as name and social security number (SSN), containing information that explicitly identifies record owners; Quasi_Identifier is a set of attributes that could potentially identify record owners; Sensitive_Attributes consist of sensitive person-specific information such as disease, salary, and disability status; and Non-Sensitive_Attributes contains all attributes that do not fall into the previous three categories [40]. Most works assume that the four sets of attributes are disjoint. Most works assume that each record in the table represents a distinct record owner.
+
+Anonymization [52, 56] refers to the PPDP approach that seeks to hide the identity and/or the sensitive data of record owners, assuming that sensitive data must be retained for data analysis. Clearly, explicit identifiers of record owners must be removed. Even with all explicit identifiers removed, Sweeney [216] shows a real-life privacy threat on William Weld, former governor of the state of Massachusetts. In Sweeney's example, an individual's name in a public voter list was linked with his record in a published medical database through the combination of zip code, date of birth, and sex, as shown in Figure 1.2. Each of these attributes does not uniquely identify a record owner, but their combination, called the quasi-identifier [56], often singles out a unique or a small number of record owners. Research showed

@@ -1,0 +1,13 @@
+# 13.5 Transactional k-Anonymity
+
+A key assumption made in (h, k, p)-coherence and k^m-anonymity is the maximum number of items that an adversary can acquire as background knowledge, which is p for (h, k, p)-coherence and m for k^m-anonymity. There are scenarios where it may not be possible to determine this bound in advance. If all background knowledge is limited to the presence of items, this case may be addressed by setting p or m to the maximum transaction length in the database since any subset of items is more than this length does not match any transaction. However, if background knowledge may be on the absence of items, the adversary may exclude transactions using this knowledge and focus on fewer than k transactions. For example, an adversary may know that Alice has purchased “milk,” “beer,” and “diapers,” but has not purchased “snow tires.” Suppose that three transactions contain “milk,” “beer,” and “diapers,” but only two of them contain “snow tires.” Then the adversary could exclude the two transactions containing “snow tires” and link the remaining transaction to Alice. In this example, k^m privacy with k = 2 and m = 4 is violated, even m is the maximum transaction length.
+
+# 13.5.1 k-Anonymity for Set Valued Data
+
+One way to address these scenarios is to make each transaction indistinguishable from k – 1 other transactions. The following transactional k-anonymity, proposed in [112], is an adoption of the k-anonymity originally proposed for relational data to set-valued data.
+
+# DEFINITION 13.4 Transactional k-anonymity
+
+A transaction database D is k-anonymous if every transaction in D occurs at least k times. A transaction database D_0 with some instances of items generalized from D using a taxonomy is a k-anonymization of D if D_0 is k-anonymous.
+
+Intuitively, a transaction database is k-anonymous if each transaction is identical to at least k – 1 others in the database. This partitions transactions into equivalence classes, where all transactions in the same equivalence class are exactly identical. This model is different from the (h, k, p)-coherence and k^m-anonymity models, which states that, for any set of up to m (or p) items that occur in some transaction, there are at least k transactions that contain these items, but these transactions are not required to be identical to each other. Also, the k-anonymity model does not have the parameter m because it requires all transactions in the same equivalence class to be identical. It follows that every database D that satisfies k-anonymity also satisfies k^m-anonymity for all m. Indeed, if any n-itemset, where n <= m, is contained

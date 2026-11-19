@@ -1,0 +1,9 @@
+# 7.1 Introduction
+
+Substantial research has been conducted on k-anonymization and its extensions as discussed in Chapter 2, but only few prior works have considered releasing data for some specific purpose of data mining, which is also known as the workload-aware anonymization [150]. Chapter 6 presents a practical data publishing framework for generating an anonymized version of data that preserves both individual privacy and information utility for classification analysis. This chapter aims at preserving the information utility for cluster analysis. Experiments on real-life data suggest that by focusing on preserving cluster structure in the anonymization process, the cluster quality is significantly better than the cluster quality of the anonymized data without such focus [94]. The major challenge of anonymizing data for cluster analysis is the lack of class labels that could be used to guide the anonymization process. The approach presented in this chapter converts the problem into the counterpart problem for classification analysis, wherein class labels encode the cluster structure in the data, and presents a framework to evaluate the cluster quality on the anonymized data.
+
+This chapter is organized as follows. Chapter 7.2 presents the anonymization framework that addresses the anonymization problem for cluster analysis. Chapter 7.3 discusses an alternative solution in a different data model. Chapter 7.4 discusses some privacy topics that are orthogonal to the anonymization problem of cluster analysis studied in this chapter. Chapter 7.5 summarizes the chapter.
+
+# 7.2 Anonymization Framework for Cluster Analysis
+
+Fung et al. [94] define the data publishing scenario as follows. Consider a person-specific data table T with patients' information on Zip code, Birthplace, Gender, and Disease. The data holder wants to publish T to some recipient for cluster analysis. However, if a set of attributes, called a Quasi-Identifier

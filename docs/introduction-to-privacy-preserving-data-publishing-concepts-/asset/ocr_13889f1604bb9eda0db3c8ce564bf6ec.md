@@ -1,0 +1,15 @@
+# ## 2.2.6 LKC-Privacy
+
+In most previously studied record and attribute linkage model, the usual approach is to generalize the records into equivalence groups so that each group contains at least k records with respect to some QID attributes, and the sensitive values in each qid group are diversified enough to disorient confident inferences. However, Aggarwal [6] has shown that when the number of QID attributes is large, that is, when the dimensionality of data is high, most of the data have to be suppressed in order to achieve k-anonymity. Applying k-anonymity on the high-dimensional patient data would significantly degrade the data quality. This problem is known as *the curse of high-dimensionality on k-anonymity* [6].
+
+To overcome this problem, Mohammed et al. [171] exploit the limited prior knowledge of adversary: in real-life privacy attacks, it is very difficult for an adversary to acquire *all* the information in QID of a target victim because it requires non-trivial effort to gather each piece of prior knowledge from so many possible values. Thus, it is reasonable to assume that the adversary's prior knowledge is bounded by at most L values of the QID attributes of the target victim. Based on this assumption, Mohammed et al. [171] propose a privacy model called *LKC-privacy*, which will be further discussed in a real-life application in Chapter 6, for anonymizing high-dimensional data. The assumption of limited adversary's knowledge has also been previously applied for anonymizing high-dimensional transaction data [255, 256], which will be discussed in Chapter 13.
+
+The general intuition of LKC-privacy is to ensure that every combination of values in QID, \(\subseteq QID\) with maximum length L in the data table T is shared by at least K records, and the confidence of inferring any sensitive values in S is not greater than C, where L, K, C are thresholds and S is a set of sensitive values specified by the data holder (the hospital). LKC-privacy bounds the probability of a successful record linkage to be \(\le 1/K\) and the probability of a successful attribute linkage to be \(\le C\), provided that the adversary's prior knowledge does not exceed L values.
+
+**DEFINITION 2.4 LKC-privacy** Let L be the maximum number of values of the prior knowledge. Let S be a set of sensitive values. A data table T satisfies LKC-privacy if and only for any qid with |qid| <= L,
+
++   1. $|T[qid]| \ge K$, where K > 0 is an integer anonymity threshold, where T[qid] denotes the set of records containing qid in T, and
+
++   2. $conf(qid \rightarrow s) \le C$ for any $s \in S$, where $0 < C \le 1$ is a real number confidence threshold.
+
+The data holder specifies the thresholds L, K, and C. The maximum length L reflects the assumption of the adversary's power. LKC-privacy guarantees

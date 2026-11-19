@@ -1274,6 +1274,7 @@
 +   [MetaTrader 5 入门指南与 MQL5 编程：从零开始逐步使用 MQL5 创建你的第一个投资机器人](docs/introduction-to-metatrader-5-and-programming-with-mql5-creat/README.md)
 +   [数值编程入门指南：科学家和工程师的 Python 和 C/C++ 实用指南 (计算物理系列)](docs/introduction-to-numerical-programming-a-practical-guide-for-/README.md)
 +   [优化与半微分微积分入门指南 (MPS-SIAM 优化系列)](docs/introduction-to-optimization-and-semidifferential-calculus-m/README.md)
++   [隐私保护数据发布入门指南：概念与技术](docs/introduction-to-privacy-preserving-data-publishing-concepts-/README.md)
 +   [C++ 编程与数据结构入门指南，第版](docs/introduction-to-programming-and-data-structures-with-c-4e/README.md)
 +   [Scala 编程与问题解决入门指南，第二版](docs/introduction-to-programming-and-problem-solving-using-scala-/README.md)
 +   [C 编程入门指南](docs/introduction-to-programming-c/README.md)
