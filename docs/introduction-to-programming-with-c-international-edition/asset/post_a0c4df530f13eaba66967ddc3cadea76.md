@@ -1,0 +1,296 @@
+
+- Kilobyte (KB), units of storage, 24
+- Kilograms, converting to/from pounds, 85, 214
+- Kilometers, converting to/from miles, 214
+
+## L
+
+- LAN (local area network)
+  - illustration of, 29
+  - NIC (network interface card) and, 28
+- Latin square, vector exercises, 508
+- Leap year, selection exercise, 114–115
+- left manipulators, stream manipulators, 163–164
+- length() function, strings, 394–395
+- Less than operator (<), 397, 544
+- Less than or equal to (<=) operator, 397
+- Letter counting
+  - array exercises, 304–306
+  - string exercises, 326–327, 427
+- Library, predefined code in C++ library, 34
+- Line comment, in C++ programs, 35
+- Line slope, programming exercises, 89
+- Linear searches
+  - estimating execution time, 320
+  - searching arrays, 306–307
+  - template exercises, 503
+- Linker, connecting machine-code file with library, 38
+- Lists, partitioning with pivot, 325
+- Literals, 62–63
+- Loans
+  - class abstraction and encapsulation example, 382–385
+  - loop exercises, 216–217
+  - pow(a, b) function in ComputeLoan.cpp, 77
+- Local area network (LAN)
+  - illustration of, 29
+  - NIC (network interface card) and, 28
+- Local variables, 245–247
+- Logic errors
+  - bugs, 124
+  - logic_error class, 623
+  - NonPositiveSideException.cpp, 632
+  - types of programming errors, 42–43
+- Logical operators, 111–114
+- long type
+  - converting C-strings to, 316
+  - declaring variables, 56
+  - long double type, 60
+- Loop body, 176
+- Loop-continuation condition
+  - do-while loops and, 188–189
+  - loop design and, 182
+  - for loops and, 191–193
+  - overview of, 176–178
+- Loops
+  - applying to guessing numbers, 179–181
+  - applying to predicting future tuition, 201–202
+  - applying to subtraction quiz, 178–179, 182–184
+  - break and continue keywords in, 205–208
+  - checking for palindromes, 208–210
+  - controlling with sentinel values, 184–185
+  - controlling with user confirmation, 184
+  - converting decimal numbers to hexadecimal, 203–205
+  - deciding which type to use, 194–196
+  - design strategies, 182
+  - displaying prime numbers, 210–212
+  - do-while loop, 188–190
+  - finding greatest common divisor, 199–201
+  - input/output redirection and, 186
+  - for loop, 191–194
+  - minimizing errors in floating-point numbers in loop continuation, 198–199
+  - Monte Carlo simulation, 202–203
+  - nested, 196–198
+  - overview of, 176
+  - reading all data from a file, 186–188
+  - summary and exercises, 212–225
+  - while loop, 176–178
+- Lottery
+  - applying arrays to, 293–296
+  - applying random numbers to, 115–117
+  - applying strings to, 158–160
+  - loop exercises, 220
+  - selection exercises, 128
+- Lower case characters, converting to upper, 144–145
+- Lowest terms, rational numbers in, 545–546
+- Low-level language, 30
+- Luhn check, applying to credit card validation, 280
+- Lvalue (left value)
+  - assignment operators and, 553–554
+  - list of Lvalue operators, 563
+  - preincrement and predecrement operators and, 555
+
+## M
+
+- Machine language, 29
+- main function
+  - executing C++ programs, 34–35
+  - invoking, 231
+- Maintenance, in software development life cycle, 76
+- Mandelbrot set, operator overloading exercises, 577
+- Markov matrix, multidimensional array exercises, 356–357
+- Mathematical applications
+  - array exercises, 323
+  - function exercises, 272–279
+  - loop exercises, 221, 223–224
+- Mathematical functions
+  - computing angles of triangle, 140–142
+  - exponent functions, 139
+  - geometry exercises, 168–170
+  - guessing exercises, 148–151
+  - min, max, and abs functions, 140
+  - overview, 241
+  - overview, 138
+  - rounding functions, 139–140
+  - summary and exercises, 167–174
+  - trigonometric functions, 138–139
+- Matrices
+  - multidimensional arrays, 346–348
+  - two-dimensional arrays, 330
+  - vectors, 509
+- max function
+  - testing, 230–232
+  - trigonometric functions, 140
+- max_element function, 447–448
+- max_value function, 477–480
+- MB (megabyte), units of storage, 24
+- Megabyte (MB), units of storage, 24
+- Megahertz (MHz), measuring computer clock speed in, 23
+- Member access operator, invoking object functions, 369
+- Member functions
+  - objects and, 369
+  - operator overloading and, 563
+- Memberwise copy, copying contents between objects, 369
+- Memory
+  - RAM (random-access memory), 25
+  - storage devices, 25–27
+  - units of storage, 24–25
+- Memory address, pointers holding, 432
+- Memory leaks, 452
+- Merge sorts, 324–325
+- Mersenne prime, 277
+- Meters, converting to/from, 85, 273
+- MHz (megahertz), measuring computer clock speed in, 23
+- Mice, as input device, 28
+- Miles, converting to/from kilometers, 214
+- min function, 140
+- min_element function, 447–448
+- Mnemonic, in machine-language instructions, 30
+- Modem, types of communication devices, 28
+- Modifier keys, on keyboards, 27
+- Modularizing code, see Code reuse
+- Modulus (%) operator, 63
+- Modulus assignment operator (%=)
+  - augmented assignment operators, 69
+  - overloading, 553
+- Multiplication (*) operator, 37, 63, 434
+- Multiplication assignment operator (*=)
+  - augmented assignment operators, 69
+  - overloading, 553
+- Multiplication table, nested for loop example, 196–198
+- Multiplicity, object composition and, 418
+- Multiprocessing, 32–33
+- Multiprogramming, 32–33
+- Multithreading, 32–33
+- Multi-way if-else statements, 98–99
+- Mutators
+  - making private data fields accessible outside class, 587
+  - set function, 376–378
+  - subscript operator as, 533
+
+## N
+
+- Named constants, for permanent values, 59–60
+- Namespace, use in C++ program to avoid naming conflicts, 34
+- Naming conventions
+  - for classes and objects, 369
+  - consistency and, 423
+  - for constants, 59
+  - identifiers for program elements, 55
+  - for pointers, 435
+  - for variables, 56
+- Narrowing (of types), numeric type conversions, 73
+- Nested if statements
+  - computing BMI (Body Mass Index), 104–105
+  - computing taxes, 106–108
+  - overview of, 97–98
+- Nested loops, 196–198
+- Network interface card (NIC), 28
+- new operator, creating persistent memory with, 449–450
+- NIC (network interface card), 28
+- No-arg constructors
+  - anonymous objects and, 370
+  - class design guidelines, 423
+  - overview of, 368
+- Nonmember functions, 562–563
+- Non-type parameters, in template class, 487
+- Not (!) operator, 111
+- Not equal to (!=) operator, 397
+- NULL, 435
+- Null terminator (\0), C-string, 312, 392
+- Numbers
+  - binary. see Binary numbers
+  - complex, 576–577
+  - converting C-strings to/from, 316–317
+  - converting strings to/from, 398
+  - counting occurrences using array, 318–319
+  - decimal. see Decimal numbers
+  - floating-point. see Floating-point numbers
+  - hexadecimal. see Hexadecimal numbers
+  - integer. see Integers
+  - loop exercises, 215–216
+  - overview of, 678
+  - perfect numbers, 220
+  - prime. see Prime numbers
+  - random. see Random numbers
+  - rational. see Rational numbers
+- Numerators
+  - accessing with subscript operator ([]), 552
+  - in rational numbers, 544–545
+  - return-by-reference, 553
+- Numeric data types, 60, 144
+- Numeric errors, 198–199
+- Numeric keypad, on keyboards, 27
+- Numeric literals, 62–63
+- Numeric operators
+  - applying to characters, 144
+  - overview of, 63–64
+- Numeric type conversions, 72–74
+
+## O
+
+- Object composition, 418–419
+- Object file, machine code file as, 38
+- Object oriented programming. see OOP (object oriented programming)
+- Objects/object types
+  - arrays of, 404–406
+  - binary object I/O, 529–533
+  - class abstraction and encapsulation, 381–385
+  - composition, 418–419
+  - constructing and using, 368–371
+  - constructors, 367–368
+  - converting functions to, 561–562
+  - creating and accessing dynamic objects, 453–455
+  - creating circle object, 364–365
+  - creating file objects, 522–523
+  - creating TV object, 365–367
+  - declaring from template class, 486
+  - defining classes for, 362–363
+  - destructors, 456–459
+  - encapsulating data fields, 376–379
+  - exercises, 387–390
+  - inline functions in classes, 375–376
+  - naming conventions, 369
+  - overview of, 361–362
+  - passing to functions, 401–404
+  - preventing multiple inclusions of header file, 374–375
+  - referencing with pointers, 432
+  - returning arrays from functions, 301
+  - scope of variables and, 379–381
+  - separating class definition from class implementation, 371–374
+  - storing in vectors, 491
+  - string type as, 154
+  - summary, 385
+  - this pointer and, 455–456
+- Octal literals, 62
+- Off-by-one errors, loops and, 178
+- ofstream class
+  - file modes and, 522
+  - for working with files, 512
+  - writing to a file, 165–166, 512–514
+- OOP (object oriented programming)
+  - appending to strings, 393
+  - applying length, size, and capacity functions to strings, 394–395
+  - array of objects, 404–406
+  - assigning strings, 393–394
+  - class design guidelines, 422–424
+  - comparing strings, 395
+  - constant member functions, 410–412
+  - constructing strings, 392
+  - converting numbers to strings, 398
+  - creating class for modeling stacks, 420–422
+  - exercises, 425–430
+  - history of C++ and, 33–34
+  - inserting/replacing strings, 396–397
+  - instance and static class members, 406–409
+  - list of string operators, 397
+  - object composition, 418–419
+  - obtaining substrings, 395–396
+  - overview of, 362
+  - passing objects to functions, 401–404
+  - replacing strings, 399–401
+  - searching in strings, 396
+  - splitting strings, 398
+  - string class, 392
+  - summary, 424–425
+  - thought process for, 412–418
+  - transitioning from procedural programming to, 392

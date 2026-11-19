@@ -1288,6 +1288,7 @@
 +   [工程师 C++ 编程入门指南教材](docs/introduction-to-programming-with-c-for-engineers-textbook/README.md)
 +   [工程师的 C++ 编程入门指南](docs/introduction-to-programming-with-c-for-engineers-true-pdf/README.md)
 +   [C++ 编程入门指南：包含 Microsoft Visual C++ 2008 Express版 DVD](docs/introduction-to-programming-with-c-includes-microsoft-visual/README.md)
++   [C++ 编程入门指南 国际版](docs/introduction-to-programming-with-c-international-edition/README.md)
 +   [C++ 编程入门指南 (Myprogramminglab)](docs/introduction-to-programming-with-c-myprogramminglab/README.md)
 +   [Greenfoot 编程入门指南：基于游戏与模拟的 Java 对象对象编程](docs/introduction-to-programming-with-greenfoot-object-oriented-p/README.md)
 +   [Python 编程入门指南](docs/introduction-to-python-programming/README.md)

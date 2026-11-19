@@ -1,0 +1,197 @@
+level_changes:
+- line: 535
+  before: 2
+  after: 4
+- line: 559
+  before: 2
+  after: 4
+- line: 576
+  before: 2
+  after: 4
+- line: 598
+  before: 2
+  after: 4
+- line: 630
+  before: 2
+  after: 4
+- line: 669
+  before: 2
+  after: 4
+- line: 695
+  before: 2
+  after: 3
+- line: 701
+  before: 3
+  after: 4
+- line: 709
+  before: 3
+  after: 4
+- line: 725
+  before: 3
+  after: 4
+- line: 773
+  before: 2
+  after: 3
+- line: 789
+  before: 3
+  after: 4
+- line: 793
+  before: 3
+  after: 4
+- line: 797
+  before: 3
+  after: 4
+- line: 811
+  before: 2
+  after: 3
+- line: 834
+  before: 2
+  after: 3
+- line: 1025
+  before: 2
+  after: 3
+- line: 1071
+  before: 2
+  after: 3
+- line: 1077
+  before: 3
+  after: 4
+- line: 1081
+  before: 3
+  after: 4
+- line: 1120
+  before: 2
+  after: 3
+- line: 1126
+  before: 3
+  after: 4
+- line: 1153
+  before: 3
+  after: 4
+- line: 1175
+  before: 3
+  after: 4
+- line: 1201
+  before: 3
+  after: 4
+- line: 1469
+  before: 2
+  after: 3
+- line: 1477
+  before: 2
+  after: 3
+- line: 1585
+  before: 2
+  after: 3
+- line: 1688
+  before: 2
+  after: 3
+- line: 1710
+  before: 2
+  after: 3
+- line: 1817
+  before: 2
+  after: 3
+- line: 1898
+  before: 2
+  after: 3
+- line: 1949
+  before: 2
+  after: 3
+- line: 1953
+  before: 3
+  after: 4
+- line: 2057
+  before: 3
+  after: 4
+- line: 2079
+  before: 2
+  after: 4
+- line: 2132
+  before: 2
+  after: 4
+- line: 2187
+  before: 2
+  after: 3
+- line: 2275
+  before: 2
+  after: 3
+- line: 2349
+  before: 2
+  after: 3
+- line: 2407
+  before: 2
+  after: 3
+- line: 2528
+  before: 2
+  after: 3
+- line: 2658
+  before: 2
+  after: 3
+- line: 2808
+  before: 2
+  after: 3
+- line: 2897
+  before: 2
+  after: 3
+text_changes:
+- line: 997
+  before: 1.31 显示以下代码的输出：
+  after: 1.30 显示以下代码的输出：
+- line: 1010
+  before: 1.32 显示以下代码的输出：
+  after: 1.31 显示以下代码的输出：
+- line: 1577
+  before: 2.1 显示以下代码的输出：
+  after: 2.2 显示以下代码的输出：
+- line: 2270
+  before: 2.19 你会如何在 C++ 中编写以下算术表达式？
+  after: 2.9 你会如何在 C++ 中编写以下算术表达式？
+- line: 2347
+  before: 2.20 如何获取当前秒、分和时？
+  after: 2.10 如何获取当前秒、分和时？
+- line: 2396
+  before: 2.21 显示以下代码的输出：
+  after: 2.11 显示以下代码的输出：
+- line: 2495
+  before: 2.22 下列哪些陈述是正确的？
+  after: 2.12 下列哪些陈述是正确的？
+- line: 2502
+  before: 2.23 显示以下代码的输出：
+  after: 2.13 显示以下代码的输出：
+- line: 2515
+  before: 2.24 显示以下代码的输出：
+  after: 2.14 显示以下代码的输出：
+- line: 2804
+  before: 2.30 您会如何编写以下算术表达式？
+  after: 2.15 您会如何编写以下算术表达式？
+- line: 3406
+  before: 3.1 列出六个关系运算符。
+  after: Check Point 3.1 列出六个关系运算符。
+- line: 3408
+  before: 3.2 假设 `x` 为 1，显示以下布尔表达式的结果：
+  after: Check Point 3.2 假设 `x` 为 1，显示以下布尔表达式的结果：
+- line: 3416
+  before: 3.3 显示以下代码的输出：
+  after: Check Point 3.3 显示以下代码的输出：
+- line: 3504
+  before: 3.6 以下代码有什么问题？
+  after: Check Point 3.6 以下代码有什么问题？
+- line: 3645
+  before: '3.9'
+  after: 3.9 显示以下代码的输出：
+- line: 3664
+  before: '3.10'
+  after: 3.10 显示以下代码的输出：
+- line: 3679
+  before: '3.11'
+  after: 3.11 显示以下代码的输出：
+- line: 3890
+  before: 3.12 显示以下代码的输出：
+  after: Check Point 3.12 显示以下代码的输出：
+- line: 3923
+  before: 3.13 以下哪些语句是等价的？哪些缩进正确？
+  after: Check Point 3.13 以下哪些语句是等价的？哪些缩进正确？
+- line: 3962
+  before: 3.14 使用布尔表达式重写以下语句：
+  after: Check Point 3.14 使用布尔表达式重写以下语句：
