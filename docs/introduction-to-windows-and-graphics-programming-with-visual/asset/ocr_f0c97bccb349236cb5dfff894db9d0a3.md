@@ -1,0 +1,7 @@
+description of the content of your edit box. We’ve used “Enter line width in pixels” (see Figure 6.27).
+
+Close the text Properties window and then right click on the Edit Control box to pop-up a menu and select Properties. The edit control Properties window will appear and if you scroll down to find the ID line you will find a default entry such as IDC_EDIT1. We’ve found it useful to customize the default control IDs and, to illustrate the process, we have changed this ID to read IDC_LineWidth. You can see this in Figure 6.27 along with our final form for the Line Width Dialog window. In editing the Line Width Dialog window, you can reposition, resize and realign the boxes and buttons as you prefer. Experiment with the alignment tools for dialog editing. A grid can be toggled on and off to guide you, the shift key can be used to highlight and align multiple items, etc.
+
+The next step in completing the development of the Line Width Dialog window that we have created is to associate it with a class. To get the window shown in Figure 6.28, right click on the Line Width Dialog window and select Add Class. The MFC Class Wizard window will open. In Figure 6.28 we have entered the class name CLineWidthDialog
+
+![](bbox=[0.1, 0.56, 0.9, 0.85])

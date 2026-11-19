@@ -1,0 +1,7 @@
+![](bbox=[0.11, 0.13, 0.9, 0.43])
+
+Figure 6.28 Entering the Class CLineWidthDialog
+
+and the base class should be set to CDialog. The default dialog ID of IDD_Dialog1 is appropriate. The header and source files to contain the class are also given default names which we will accept. Clicking the Finish button closes the Wizard window and creates the class. If you now check the Class View window, you will see CLineWidthDialog as a new class in the MenuDraw project.
+
+To continue, we will create a dialog class member variable which will connect directly to the edit control in the dialog window. We do this by right clicking on the new class CLineWidthDialog and selecting Add > Add Variable to pop-up the Add Member Variable Wizard as you see in finished form in Figure 6.29. The association with the edit control in the window is made by checking the Control variable box and then scrolling in the Control ID box to find IDC_LineWidth which is the edit control ID. Next, scroll the Category box to select Value and move over to the Variable type to select "int". Finally enter the member variable name. We have chosen m_DialogWidth. Then, click on the Finish button to close the window. At this point, you should find m_DialogWidth as a new member variable in the class CLineWidthDialog. A right click on

@@ -1,0 +1,7 @@
+![](bbox=[0.11, 0.12, 0.91, 0.41])
+
+Figure 1.4 In the “New Project” Window, Select the Empty C++ Project
+
+this point, clicking on the OK button in the New Project window will return you to the development environment with the HelloProject in place. Incidentally, the New Project window shows a few additional options including a checkbox for creating a separate “directory for solution”. For our beginning programs with Visual C++, you will want to leave this box unchecked since our single project programs will not require this extra level of directories.
+
+Since an empty project was selected, a file must now be created to contain the program code. Click on Project > Add New Item to display the Add New Item window shown in Figure 1.5. In this window, select the C++ File icon in the Templates window and enter the file name in the Name box below (we have entered “Hello”). The file will automatically be placed in the folder indicated in the Location box and you will normally want this to be the folder for your project. In this case, the folder HelloProject may be seen in Figure 1.5. Now, a click on the Add button at the bottom of the Add New Item window creates the file and returns to the HelloProject development environment as shown in Figure 1.6.

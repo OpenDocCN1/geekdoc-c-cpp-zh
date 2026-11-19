@@ -1,0 +1,7 @@
+![](bbox=[0.11, 0.13, 0.91, 0.43])
+
+Figure 7.4 Editing a 24x24 Program Icon
+
+The icon shown for editing in Figure 7.4 is the 24x24 pixel icon with 16 colors. Icons of varying size are required for the various displays within the program window, on the desktop or “File Explorer”. For example, the “Small Icons” referred to when you click View in File Explorer are 16x16 pixel icons. In Figure 7.4, this smaller icon could be edited by selecting the 16x16 pixel, 4 bit color entry for display in the Edit window. The icon IDR_MAINFRAME appears in the title bar of the executing SnapDraw program and also represents the program’s executable file SnapDraw.exe whenever it is displayed (e.g. in File Explorer). We have edited the 48x48, 32x32, 24x24 and the 16x16 pixel versions of this icon in 16 colors to create the blue checkerboard program icon. We have deleted the various other icon options offered as possibilities.
+
+The Serialize function of SnapDraw Version 0.0 contains the program code for saving and reading files (just as in the original SimpleDrawSnap program of Section 5.6). However, with the .snp extension specified during the project creation, files developed and associated with the SnapDraw program now include the .snp extension. In using SnapDraw,

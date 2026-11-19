@@ -1,0 +1,11 @@
+Buffer and write the next line of text into the window. Finally, line 26 uses the decimal integer format (%) to place the box center coordinate values into Buffer and line 27 displays them. In each use of TextOut, the first two arguments are the x-y coordinates in pixels where writing of the text begins and the last item is the CString object to be displayed. By looking at lines 23, 25 and 27, you can see that the three lines of text each begin at the same x coordinate value while the y coordinates of each line are separated by 50 pixels to comfortably separate the lines.
+
+Before leaving this section, you should be able to look at the code of Table 4.1 and understand the way each item is displayed in the program window of Figure 4.7.
+
+# 4.3 Receiving Keyboard Inputs
+
+Windows programs including computation or animation typically receive inputs with user clicks on menu items and toolbar buttons and by numbers entered into open dialog boxes. We will certainly discuss these topics in later chapters, however, basic inputs from the keyboard can also be a convenient way to interact with an operating program. Keyboard input is also relatively simple and suitable as a first step to understanding interactions with a Windows program.
+
+We will use basic keyboard inputs as provided within the Windows messaging system. Our example project for this purpose is called KeyStrike and it's located in the folder Chap42_KeyStrike. You should load it into Visual C++ and build and execute it. You will be prompted to “Strike a key” and after a keystroke, the display should appear similar to Figure 4.8. The program writes the character symbol for the key input along with its corresponding ASCII code (more explanation shortly). As you keep striking keys, the display is updated. If you strike an “A” or a “C”, a special message is displayed.
+
+We’ll now look at the coding for this program. The initial prompt from KeyStrike is displayed by the OnDraw function of the view class CKeyStrikeView which you should be able to find in Visual Studio by

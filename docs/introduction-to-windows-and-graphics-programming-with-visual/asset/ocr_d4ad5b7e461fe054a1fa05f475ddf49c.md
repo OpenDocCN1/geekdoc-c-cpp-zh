@@ -1,0 +1,9 @@
+# Chapter 10
+
+# Introducing Touch Screen Programming
+
+The first nine chapters of this book have provided an introduction to Visual C++ Windows programming and Microsoft Foundation Class applications. This second edition has updated the material of the first edition in those chapters using the most recent version of Visual C++ at this writing (Version 2013). The material in Chapters 1–9 shows a progression from very basic programming skills in the console environment to an introduction of Windows programming and finally to the development of more complex graphics programming using classes, objects and animations.
+
+Since the writing of the first edition, touch screen capabilities have become an ever more important part of the modern computing environment. Microsoft’s Visual C++ and MFC programming tools have adapted to this environment by providing appropriate resources to allow user interaction with the touch screen. The purpose of this chapter is to offer an introduction to the programming capabilities provided within MFC for the touch screen environment.
+
+We will begin this discussion of touch screen programming with a few general comments on the evolution of computing environments since the first edition. An example of gesture programming is then provided to introduce the basic strategy of using a gesture function. This is followed by a more detailed look at the operation of the various gesture functions provided within MFC applications. Finally, we will consider the use of registered touch input functions as a very direct way to manage the touch screen interface without the “gesture” context. This provides a flavor of the flexibility (and the detail) that might be the result of managing touch

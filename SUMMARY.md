@@ -1302,6 +1302,7 @@
 +   [Scala 编程艺术入门指南](docs/introduction-to-the-art-of-programming-using-scala-chapman-h/README.md)
 +   [Scala 编程艺术入门指南](docs/introduction-to-the-art-of-programming-using-scalalewis-mark/README.md)
 +   [视觉计算入门指南：计算机视觉、图形学和图像处理的核心概念](docs/introduction-to-visual-computing-core-concepts-in-computer-v/README.md)
++   [Visual C++ Windows 和图形编程 入门指南 配套媒体包](docs/introduction-to-windows-and-graphics-programming-with-visual/README.md)
 +   [无线定位入门指南：iPhone SDK 示例](docs/introduction-to-wireless-localization-with-iphone-sdk-exampl/README.md)
 +   [简单游戏编程入门：使用 Java 和免费网络游戏引擎](docs/introductory-programming-with-simple-games-using-java-and-th/README.md)
 +   [使用 Python 编写自己的电脑游戏](docs/invent-your-own-computer-games-with-python/README.md)

@@ -1,0 +1,9 @@
+# Chapter 1
+
+# Basic Concepts
+
+Microsoft's Visual Studio provides a full package of tools for Windows and web programming within a comprehensive development environment. Visual C++ is one of the component languages of Visual Studio along with Visual Basic, Visual C# and Visual F#. It is the most standard of the Visual Studio languages and is reasonably, but not fully, compatible with ISO/ANSI C++ standards. The C++ language contained in Visual C++ produces the fast and efficient programs that are often required for use in scientific, engineering and computer graphics applications. These applications typically involve repetitive computations, iterative calculations, extensive data sorting and graphics operations that are all handled well by C++. At this time, and for the foreseeable future, C++ is the most generally useful programming language for scientific and engineering applications ranging from interactive graphics and automated design to numerical simulation.
+
+This book is focused on the use of Visual C++ and the Microsoft Foundation Classes for the development of Windows programs — that is, for programs intended to operate on a personal computer using the Windows operating system. The book introduces Windows programming at a level that is accessible to people of many technical backgrounds. Through its eleven chapters and an extended series of examples, you can expect to learn how to write your own programs combining the convenience and graphics capabilities of Windows with the utility of C++ programming. You should become well prepared to develop programs for engineering or scientific applications or to move on to more advanced topics in computer graphics programming.
+
+The Companion Media Pack that accompanies this book is available from the publisher’s web page following the directions shown in the

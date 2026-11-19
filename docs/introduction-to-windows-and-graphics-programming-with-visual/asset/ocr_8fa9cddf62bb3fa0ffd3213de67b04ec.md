@@ -1,0 +1,7 @@
+origin (the base point) where the input argument Theta is the desired angle of rotation in degrees. The function GRotate also rotates the 2D object but it performs a global rotation about a specified point in the global coordinate system. Figure 8.4 shows the distinction between the local and global rotations for a specific point of interest on an object. The angle shown as ThetaL refers to local rotation of the point of interest within its local coordinate system. The angle shown as ThetaG refers to a global rotation of the point of interest and the coordinate position xRotate, yRotate defines the point of rotation for the global rotation.
+
+Let's now look at the basis for the trigonometry in the function LRotate as shown in Table 8.4. Figure 8.5 describes the situation in a set of traditional (X,Y) coordinates (with Y positive upward). Figure 8.5a shows a point positioned at (x,y) being rotated through an angle θ to its new coordinate position at (x',y'). We can find an expression for the x' and y' coordinate values by separately considering the x and the y components of the original point. Figure 8.5b shows the x component being rotated through θ and resulting in a point positioned at (x cos θ, x sin θ). Similarly, Figure 8.5c shows the y component at the original point being rotated through the angle θ to result in a point at (-y sin θ, y cos θ). Since the rotation of the original point involves both components
+
+![](bbox=[0.123, 0.593, 0.853, 0.883])
+
+Figure 8.4 Local and Global Rotations

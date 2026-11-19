@@ -1,0 +1,5 @@
+![](bbox=[0.102, 0.132, 0.891, 0.502])
+
+Figure 6.21 Designing the Red Toolbar Button
+
+When you finish with your button design, you will want to associate the button with its corresponding command ID. To do this, you will need the Properties window for the toolbar button. Right click in the Edit window and then click on **Properties** in the pop-up options menu (or just double click in the Edit window) to display the Properties window. We show it in Figure 6.22 where you can also see our completed Red button. Initially the ID line will contain a default numbered ID. Click on the default ID to open a box containing a full set of command IDs. Scroll down until you find ID_LINECOLOR_RED and click it. The resulting ID should appear as in Figure 6.22. The Prompt line should now be filled with the prompt “Change line color to red” which we previously set for this command in Version 3.0. Figure 6.22 shows a small addition to the original command prompt. We have added a “\n” and a bit of text. The text appearing after the “\n” is used as the ToolTip prompt that appears
