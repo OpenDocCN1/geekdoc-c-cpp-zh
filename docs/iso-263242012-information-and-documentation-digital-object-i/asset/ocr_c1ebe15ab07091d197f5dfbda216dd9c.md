@@ -1,0 +1,14 @@
+# Table B.1 — Descriptive elements of the DOI Kernel Metadata Declaration
+
+| Kernel element(s) | Description |
+|---|---|
+| DOI name | Specific DOI name allocated to the identified referent. |
+| referentIdentifier(s)^a | Other identifier(s) referencing the same referent (e.g. ISAN[5][6], ISBN[11], ISRC[3], ISSN[2], ISTC[10], ISNI[11]). |
+| referentName(s) | Name(s) by which the referent is usually known (e.g. title). |
+| primaryReferentType | The primary type of the referent (e.g. creation, party, event). This is an open list; new primaryReferentTypes may be registered. |
+| structuralType | The primary structuralType of a referent. For creations, there are four mutually exclusive structuralTypes (physical, digital, performance, abstraction) that allow classification according to overall form. Where structuralTypes may be contained within one another, the referent's structuralType is defined by the overall form (e.g. a CD (physical) may contain files (digital) which contain recordings of performances of songs (abstractions)); and elements of content can be further classified if necessary under referentType. For parties there are three mutually exclusive structuralTypes (person, animal, organization). |
+| mode(s) | For creations only, the principal sensory mode(s) by which a referent is intended to be perceived (audio, visual, tangible, olfactory, tasteable, none). Mode identifies only the principal intended modes of perception; most physical resources are perceivable with all five senses, but some of these perceptions may be trivial. For example, a printed book may be touched or smelled, but these are supplementary or incidental to visual mode, the intended function as a content carrier. For a Braille book, however, tangible would be a principal mode. |
+| character(s) | For creations only, a fundamental form of communication in which the content of a referent is expressed. There are four values: music, language, image, other. |
+| referentType | Specification of type(s) of referent (e.g. for creations: audio file, scientific journal, musical composition, dataset, serial article, eBook, PDF; for parties: author, composer, book publisher, library, university, financial institution; film studio). For creations, the abstract nature of the content of a referent, irrespective of its structuralType, is typically described by referentType; for parties, referentType is a role with which the party is associated. referentType may be extended as needed (e.g. for creations, to include format and genre elements, such as 'medical journal article pdf'). This is an open list; new referentTypes may be registered. |
+| principalAgent(s), agentRole(s) | For creations only, the entity or entities principally responsible for the creation or publication of the referent, with specification of the agent's role(s). |
+| ^a | This shall be included separately even if incorporated into a DOI name as the suffix (see A.2). |

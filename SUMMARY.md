@@ -1322,6 +1322,7 @@
 +   [SQL 编程实战](docs/isbn-9780558898212/README.md)
 +   [Python 机器学习实战](docs/isbn-9781700776730/README.md)
 +   [C 语言编程指南](docs/isbn-9788131512685/README.md)
++   [ISO 26324：2012 信息和文档——数字对象标识符系统](docs/iso-263242012-information-and-documentation-digital-object-i/README.md)
 +   [ISO-IEC 14882-2011 信息技术 — 编程语言 — C++](docs/iso-iec-14882-2011-information-technology-programming-langua/README.md)
 +   [ISO IEC 14882 2011 编程语言 C++ N3376 - 多 ISO 工作草案，C++ 编程语言标准](docs/iso-iec-14882-2011-programming-languages-c-n3376---multi---i/README.md)
 +   [ISO-IEC 14882-2017 信息技术 — 编程语言 — C++](docs/iso-iec-14882-2017-information-technology-programming-langua/README.md)
