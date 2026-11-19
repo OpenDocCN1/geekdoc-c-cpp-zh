@@ -1266,6 +1266,7 @@
 +   [化学工程分析 Mathematica 入门指南：化学家、生物技术工程师和材料科学家](docs/introduction-to-chemical-engineering-analysis-using-mathemat/README.md)
 +   [Python 计算与编程入门指南，第二版：数据理解应用（麻省理工出版社）](docs/introduction-to-computation-and-programming-using-python-sec/README.md)
 +   [计算数学入门指南：大纲](docs/introduction-to-computational-mathematics-an-outline/README.md)
++   [Qt C++ 设计模式入门指南（第2版）（Pearson 开源软件开发系列）](docs/introduction-to-design-patterns-in-c-with-qt-2nd-edition-pea/README.md)
 +   [C++ 设计模式入门指南 (第2版) (Prentice Hall 开源软件开发系列)](docs/introduction-to-design-patterns-in-c-with-qt-2nd-edition-pre/README.md)
 +   [Python 工程与科学计算入门指南](docs/introduction-to-engineering-and-scientific-computing-with-py/README.md)
 +   [游戏编程入门指南：C# 和 Unity 3D 使用指南](docs/introduction-to-game-programming-using-c-and-unity-3d/README.md)

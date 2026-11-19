@@ -1,0 +1,13 @@
+end of the code block that contained that declaration. The identifier was not visible above the declaration or below the end of that block.
+
+Class member names have **class scope**. To begin with, class scope includes the entire class definition, regardless of where in that class definition the member name was declared. It also extends into the implementation (.cpp) file. The definition of any class member outside the class definition requires a **scope resolution operator** of the form `ClassName::` before its name. The scope resolution operator tells the compiler that the scope of the class extends beyond the class definition and includes the code between the symbol `::` and the closing brace of the function definition.
+
+For example, the members `Fraction::m_Numerator` and `Fraction::m_Denominator` are visible inside the definitions of `Fraction::toString()` and `Fraction::toDouble()` even though they are declared in a separate file.
+
+It is often necessary to display an object, save it to a file, or send it over a network to another program. There are many ways to perform all these operations. The `toString()` member function typically returns a string containing a “snapshot” of the current state of an object. You can use that string for debugging, display, storage, transmission, or conversion purposes. To increase flexibility, you can give the `toString()` function one or more parameters that permit the string to have a variety of formats. Many Qt classes have done this; for example, `QDate::toString()` returns a variety of date formats depending on which `QDate::DateFormat` is passed in as an argument.
+
+You should make a practice of supplying most of your classes that have data members with a `toString()` member function. Generally, your class definitions should _not_ have member functions that display or transmit the values of data members (e.g., `display()`, `print()`, `saveToFile()`, `readFromFile()`, etc.).¹
+
+# ## 2.3 Member Access Specifiers
+
+Thus far you have worked with **class definition code** kept in header files that contain class definitions and other declarations, and with **class implementation code** kept in the header’s corresponding .cpp files that contain definitions missing from the header file. There is a third category of code as it relates to a given class. **Client code** is code that is outside the scope of the class but which uses objects or members of that class. Generally, client code includes the header file that contains the class definition. In
