@@ -1293,6 +1293,7 @@
 +   [C++ 编程入门指南 (Myprogramminglab)](docs/introduction-to-programming-with-c-myprogramminglab/README.md)
 +   [Greenfoot 编程入门指南：基于游戏与模拟的 Java 对象对象编程](docs/introduction-to-programming-with-greenfoot-object-oriented-p/README.md)
 +   [Python 编程入门指南](docs/introduction-to-python-programming/README.md)
++   [递归编程入门指南](docs/introduction-to-recursive-programming/README.md)
 +   [SAS 正则表达式入门指南](docs/introduction-to-regular-expressions-in-sas/README.md)
 +   [科学与技术计算入门指南](docs/introduction-to-scientific-and-technical-computing/README.md)
 +   [SolidWorks® 2017 实体建模入门指南](docs/introduction-to-solid-modeling-using-solidworks-2017/README.md)

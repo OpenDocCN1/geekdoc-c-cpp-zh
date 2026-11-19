@@ -1,0 +1,9 @@
+![](bbox=[0.14, 0.1, 0.86, 0.32])
+
+Figure 12.12 Decomposition of the problem of finding a path through a maze.
+
+can lead to different solutions, as illustrated in Figure 12.11. Observe that the explored cells are different in each case.
+
+The solution to this problem is clearly not a permutation of cells. This can be seen, for instance, since the length of a path (i.e., a solution) is not fixed. Furthermore, although a path consists of a subset of cells, these appear ordered in a solution. Therefore, it is not appropriate to model a solution as a subset. Instead, we will use a matrix of characters to code a solution, where the cells in a particular path will be marked with a 'P' character. Thus, a partial solution will be the input maze that also contains a path from the initial cell to some other free cell. Having arrived at this last cell, the method has to consider including four candidate cells in the maze. Therefore, the problem can be decomposed recursively as shown in Figure 12.12, where r and c can denote a particular row and column, respectively. Every node of the recursion tree will have four possible children, which correspond to the four directions in which it is possible to advance. However, the algorithm will have to check that the new cell is free before expanding the path through a recursive call.
+
+Listing 12.8 shows a possible implementation of a backtracking algorithm that solves the problem. Firstly, the parameters of the wrapper method are the initial maze, and four integers that indicate the coordinates of the entering (enter_row and enter_col) and exiting (exit_row and exit_col) cells. It also declares the list incr, which specifies the search directions. Each tuple (x, y) in the list indicates how to increment the column c and row r of a cell in order to advance to a neighboring one. In other words, the new cell would be (c + x, r + y). The order of

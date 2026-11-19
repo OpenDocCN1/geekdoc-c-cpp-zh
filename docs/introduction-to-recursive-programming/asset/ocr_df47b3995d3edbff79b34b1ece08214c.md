@@ -1,0 +1,7 @@
+![](bbox=[0.2, 0.1, 0.82, 0.36])
+
+Figure 10.15 Program stack and data at step 5 in Figure 10.14.
+
+Thus, steps 8–11, are analogous to stages 4–7. Finally, function cosine finishes by returning its result, which empties the program stack.
+
+The program stack is an appropriate data structure for implementing sequences of nested subroutine calls, and recursion in particular. Consider the recursive calls to the function sum_first_naturals in Figure 10.2. Although the graphic may seem to give the impression that there exist multiple copies of the code, there is only one in memory. The mechanism for differentiating each call, and keeping track of the sequence of calls, is precisely the program stack. In particular, each new stack frame, associated with an additional call, holds the value of the input parameter n for the specific call. Thus, when running the code, the concrete value of n will be the one stored on the frame located at the top of the program stack. Figure 10.16 shows the state of the program stack when running sum_first_naturals(4), where each of the stack frames is obviously associated with the method. The evolution of the stack frames provides the sequence of calls and returns, similarly to a recursion tree (see Figure 10.5). Finally, the darker rectangle represents a set of stack frames related to methods that may have been called prior to the call to sum_first_naturals(4).

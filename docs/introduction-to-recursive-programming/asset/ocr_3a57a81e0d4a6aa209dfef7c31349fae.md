@@ -1,0 +1,13 @@
+(6.1):
+
+\( f(\mathbf{a}) = (a_0 \le a_1) \wedge \dots \wedge (a_{\lfloor n/2 \rfloor - 2} \le a_{\lfloor n/2 \rfloor - 1}) \)
+
+\( \wedge (a_{\lfloor n/2 \rfloor - 1} \le a_{\lfloor n/2 \rfloor}) \wedge (a_{\lfloor n/2 \rfloor} \le a_{\lfloor n/2 \rfloor + 1}) \wedge \dots \wedge (a_{n-2} \le a_{n-1}). \)
+
+Clearly, if a list is sorted in ascending order then both halves must also be sorted in ascending order. Thus, the method can involve itself twice with the two corresponding sublists, and perform a logical AND operation with their result. Finally, the combination of the results of the subproblems needs an additional step. In particular, the last element of the first sublist \( (a_{\lfloor n/2 \rfloor - 1}) \) must be less than or equal to the first element of the second sublist \( (a_{\lfloor n/2 \rfloor}) \). This condition also requires another AND operation in the recursive case. Listing 6.1 shows a possible implementation of the method, which runs in \( O(n) \) time, since its cost is characterized by:
+
+\( T(n) = \begin{cases} 1 & \text{if } n \le 1, \\ 2T(n/2) + 1 & \text{if } n > 1. \end{cases} \)
+
+# 6.2 SORTING
+
+Sorting a general list (or array, sequence, etc.) is one of the most studied problems in computer science. It can be solved by numerous algorithms that can be used to introduce essential concepts related to computational complexity and runtime analysis, algorithm design paradigms, or data structures. The sorting algorithms covered in this chapter will assume that the input to the problem is a list \(\mathbf{a}\) of \(n\) real numbers. The output is a rearrangement (or permutation) of the elements that provides another list \(\mathbf{a}'\) where \(a'_i \le a'_{i+1}\), for \(i = 0, \dots, n - 2\) (\(\le\) can be thought of as Boolean function that allows us to determine if an element precedes another, implementing a total order binary relation). The choice of real numbers for the type of the elements of the list implies that the algorithms need to carry out comparisons through \(\le\). It can be shown that any algorithm that solves this problem requires \(\Omega(n \log n)\) comparisons (i.e., at least on the order of \(n \log n\) decisions using \(\le\)). Lastly, there exist algorithms for sorting lists that do not need to compare elements, which require \(\Omega(n)\) operations. However, the elements of the list must satisfy certain conditions in order to apply them. For example, the “counting
