@@ -1,0 +1,19 @@
+into a wall kills the player. The last player alive wins. For your implementation, the walls will be lines of pixels in a `BufferedImage` and the cycle will just be the end where the line is growing. You do not have to graphically represent the cycle. Two humans can play. One uses arrow keys and another uses letters. Only two keys are needed for each, one to turn left and one to turn right. Using an image to store the walls prevents you from having to keep that data in a separate array.
+
+For an extra challenge, try putting in a computer-controlled player. This is not really all that hard. The easiest one to write is virtually impossible for a human to beat because it has perfect reflexes. Throw in occasional random turns to make things more even.
+
+If you are having a hard time picturing what this is supposed to look like, the website includes an executable JAR that you can run to play a version written by the author.
+
++   4. A step up from the Tron Light Cycles game is the far more common Snake game. In this game a single player controls a snake that goes around eating apples or something else. Each time one is eaten, the snake grows longer. This continues until the snake runs into itself or an edge of the screen.
++   
++   The reason this is more challenging than Light Cycles is that the cycles leave walls that can stay until the program is done. The walls can also be a single pixel wide. With Snake, the body parts that follow the head have to “move” because the snake does not simply get longer all the time.
+
++   5. One of the early educational programming languages, called Logo, made graphics easy to use by implementing a turtle graphics system (http://en.wikipedia.org/wiki/Turtle_graphics). The idea of turtle graphics is that you have a cursor, typically called the turtle, that has a position, an orientation, and pen settings. The turtle can turn and move. When it moves, it can either draw or not. Simple systems only allow the turtle to move along straight lines and that is what you will do for this project.
++   
++   A simple way to encode instructions for a turtle is with a `String`. Different characters tell the turtle to do different things. A ‘F’ tells the turtle to move forward while drawing. A ‘f’ tells it to move forward without drawing. The ‘+’ and ‘-’ characters tell it to turn to the left and right, respectively. Other characters can be added to give the system more power and later projects will give you the opportunity to do so. The amount that the turtle moves or turns for each character is considered to be a fixed parameter. Using this system, one could draw a square by setting the angle to 90 degrees and using the string “F+F+F+F”. Two squares that are separated could be made with “F+F+F+FF+F+F+F”.
++   
++   Make a GUI that has a `TextField` where the user can enter a `String`. You might also have fields for segment length and turn angle. There should be a `Panel` that, when painted, will draw the appropriate set of lines. Simply ignore any characters that are not ‘F’, ‘f’, ‘+’, or ‘-’.
+
++   6. For this project you will model the process of crystal growth. This might sound like something of a challenge, but it is not really all that hard. Crystals grow when material dissolved in a solution meets a surface of the crystal and sticks. The dissolved material moves around due to Brownian motion and is basically a random walk. You start the process by putting a seed crystal in the solution for stuff to stick to.
++   
++   For our purposes, the crystal is simply represented as one color on top of a background that is another color. Use a `BufferedImage` to store this so that you can get and set pixels. This image should be drawn on a `Panel` that is in the GUI. If the user clicks
