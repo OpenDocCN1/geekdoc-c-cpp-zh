@@ -1270,6 +1270,7 @@
 +   [C++ 设计模式入门指南 (第2版) (Prentice Hall 开源软件开发系列)](docs/introduction-to-design-patterns-in-c-with-qt-2nd-edition-pre/README.md)
 +   [Python 工程与科学计算入门指南](docs/introduction-to-engineering-and-scientific-computing-with-py/README.md)
 +   [游戏编程入门指南：C# 和 Unity 3D 使用指南](docs/introduction-to-game-programming-using-c-and-unity-3d/README.md)
++   [线性代数入门指南：计算、应用与理论](docs/introduction-to-linear-algebra-computation-application-and-t/README.md)
 +   [MetaTrader 5 入门指南与 MQL5 编程：从零开始逐步使用 MQL5 创建你的第一个投资机器人](docs/introduction-to-metatrader-5-and-programming-with-mql5-creat/README.md)
 +   [数值编程入门指南：科学家和工程师的 Python 和 C/C++ 实用指南 (计算物理系列)](docs/introduction-to-numerical-programming-a-practical-guide-for-/README.md)
 +   [C++ 编程与数据结构入门指南，第版](docs/introduction-to-programming-and-data-structures-with-c-4e/README.md)

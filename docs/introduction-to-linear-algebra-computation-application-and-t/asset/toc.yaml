@@ -1,0 +1,243 @@
+level_changes:
+- line: 55
+  before: 2
+  after: 1
+- line: 825
+  before: 2
+  after: 1
+- line: 829
+  before: 3
+  after: 2
+- line: 3760
+  before: 2
+  after: 1
+- line: 3764
+  before: 3
+  after: 2
+- line: 5999
+  before: 2
+  after: 1
+- line: 8168
+  before: 2
+  after: 3
+- line: 8400
+  before: 2
+  after: 3
+- line: 8770
+  before: 2
+  after: 1
+- line: 8774
+  before: 3
+  after: 2
+- line: 10455
+  before: 2
+  after: 3
+- line: 10501
+  before: 2
+  after: 3
+- line: 10541
+  before: 2
+  after: 3
+- line: 10645
+  before: 2
+  after: 1
+- line: 10649
+  before: 3
+  after: 2
+- line: 10673
+  before: 3
+  after: 2
+- line: 11477
+  before: 2
+  after: 1
+- line: 11481
+  before: 3
+  after: 2
+- line: 12384
+  before: 2
+  after: 3
+- line: 12406
+  before: 2
+  after: 3
+- line: 12468
+  before: 2
+  after: 3
+- line: 12532
+  before: 2
+  after: 3
+- line: 12586
+  before: 2
+  after: 3
+- line: 12633
+  before: 2
+  after: 3
+- line: 12655
+  before: 2
+  after: 3
+text_changes:
+- line: 55
+  before: 向量空间示例
+  after: 向量空间
+- line: 1617
+  before: Example 2.14
+  after: 示例 2.14
+- line: 2026
+  before: Definition 2.10
+  after: 定义 2.10
+- line: 2033
+  before: Example 2.21
+  after: 示例 2.21
+- line: 2044
+  before: Theorem 2.9
+  after: 定理 2.9
+- line: 2052
+  before: Example 2.22
+  after: 示例 2.22
+- line: 2073
+  before: Definition 2.11
+  after: 定义 2.11
+- line: 2080
+  before: Lemma 2.1
+  after: 引理 2.1
+- line: 2087
+  before: Theorem 2.10
+  after: 定理 2.10
+- line: 2108
+  before: Theorem 2.11
+  after: 定理 2.11
+- line: 2111
+  before: Example 2.23
+  after: 示例 2.23
+- line: 3581
+  before: Example 2.48
+  after: 示例 2.48
+- line: 3591
+  before: Lemma 2.8
+  after: 引理 2.8
+- line: 3600
+  before: Theorem  2.26
+  after: 定理 2.26
+- line: 3604
+  before: Proof 2.30
+  after: 证明 2.30
+- line: 3612
+  before: Example 2.49
+  after: 示例 2.49
+- line: 3632
+  before: Example 2.50
+  after: 示例 2.50
+- line: 3674
+  before: Example 2.51
+  after: 示例 2.51
+- line: 3688
+  before: Example 2.52
+  after: 示例 2.52
+- line: 3706
+  before: EXERCISES
+  after: 练习
+- line: 4160
+  before: 'Example 3.11 Consider the following subset of $\mathbb{R}^2$:'
+  after: 示例 3.11 考虑 $\mathbb{R}^2$ 的以下子集：
+- line: 4182
+  before: Example 3.12 We show that \(n \times n\) skew-symmetric matrices (i.e. $A^T
+    = -A$) are a subspace of $M_{nn}$.
+  after: 示例 3.12 证明 \(n \times n\) 斜对称矩阵（即 \(A^T = -A\)）是 \(M_{nn}\) 的一个子空间。
+- line: 4196
+  before: 'Example 3.13 Consider the following subset of \(\mathcal{F}\):'
+  after: 示例 3.13 考虑 \(\mathcal{F}\) 的以下子集：
+- line: 5037
+  before: Theorem 3.9
+  after: 定理 3.9
+- line: 5042
+  before: Proof 3.13
+  after: 证明 3.13
+- line: 5073
+  before: Lemma 3.6
+  after: 引理 3.6
+- line: 5076
+  before: Proof 3.14
+  after: 证明 3.14
+- line: 5101
+  before: Corollary 3.2
+  after: 推论 3.2
+- line: 5104
+  before: Proof 3.15
+  after: 证明 3.15
+- line: 5109
+  before: Definition 3.14
+  after: 定义 3.14
+- line: 5119
+  before: Example 3.43
+  after: 示例 3.43
+- line: 5122
+  before: Example 3.44
+  after: 示例 3.44
+- line: 5129
+  before: Example 3.45
+  after: 示例 3.45
+- line: 5134
+  before: Lemma 3.7
+  after: 引理 3.7
+- line: 5137
+  before: Proof 3.16
+  after: 证明 3.16
+- line: 5146
+  before: Theorem 3.10
+  after: 定理 3.10
+- line: 5152
+  before: Proof 3.17
+  after: 证明 3.17
+- line: 6284
+  before: Definition 4.3
+  after: 定义 4.3
+- line: 6305
+  before: Example 4.10
+  after: 示例 4.10
+- line: 6333
+  before: Lemma 4.1
+  after: 引理 4.1
+- line: 6345
+  before: Example 4.11
+  after: 示例 4.11
+- line: 6352
+  before: Lemma 4.2
+  after: 引理 4.2
+- line: 6361
+  before: Definition 4.4
+  after: 定义 4.4
+- line: 6369
+  before: Theorem 4.2 (Linear Transformation Dimension Theorem)
+  after: 定理 4.2 (线性变换维数定理)
+- line: 6411
+  before: Example 4.12
+  after: 示例 4.12
+- line: 6428
+  before: Example 4.13
+  after: 示例 4.13
+- line: 8778
+  before: Definition 5.1
+  after: 定义 5.1
+- line: 8790
+  before: Example 5.1
+  after: 示例 5.1
+- line: 8801
+  before: Example 5.2
+  after: 示例 5.2
+- line: 8807
+  before: Example 5.3
+  after: 示例 5.3
+- line: 8810
+  before: Example 5.4
+  after: 示例 5.4
+- line: 10232
+  before: '5.9 APPLICATION: LEAST SQUARES OPTIMIZATION'
+  after: 5.9 应用：最小二乘优化
+- line: 10236
+  before: 5.9.1 Overdetermined Systems
+  after: 5.9.1 超定方程组
+- line: 10252
+  before: 'Example 5.32 Consider the following 3 x 2 linear system:'
+  after: 示例 5.32 考虑以下 3 x 2 线性系统：
+- line: 10310
+  before: 5.9.2 Best Fitting Polynomial
+  after: 5.9.2 最佳拟合多项式
