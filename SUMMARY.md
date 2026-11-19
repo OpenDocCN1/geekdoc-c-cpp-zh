@@ -1248,6 +1248,7 @@
 +   [智能系统与应用：国际计算机研讨会（ICS）论文集（台湾台中，2014年12月12-14日）](docs/intelligent-systems-and-applications-proceedings-of-the-inte/README.md)
 +   [交互式计算机图形学：基于着色器的 OpenGL 自顶向下方法](docs/interactive-computer-graphics-a-top-down-approach-with-shade/README.md)
 +   [中级 C 编程](docs/intermediate-c-programming/README.md)
++   [C 语言中级编程 第二版](docs/intermediate-c-programming-second-edition/README.md)
 +   [国际商务：全球化的挑战](docs/international-business-the-challenges-of-globalization-2-dow/README.md)
 +   [国际商务：全球化的挑战，全球版，第10版](docs/international-business-the-challenges-of-globalization-globa/README.md)
 +   [国际标准 ISO/IEC 14882：2020(E) 编程语言 — C++ 第六版 2020-12](docs/international-standard-isoiec-148822020e-programming-languag/README.md)

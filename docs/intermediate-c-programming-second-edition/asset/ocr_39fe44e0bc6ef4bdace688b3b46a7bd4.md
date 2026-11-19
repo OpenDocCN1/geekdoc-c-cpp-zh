@@ -1,0 +1,17 @@
+```
+model name : Intel(R) Xeon(R) CPU X5675 @ 3.07GHz
+stepping : 2
+microcode : 0x1f
+$ gcc --version
+gcc (GCC) 4.8.5 20150623 (Red Hat 4.8.5-44)
+```
+
+The first command (`more /proc/cpuinfo`) shows the processor: it is Intel(R) Xeon(R). The second command shows the `gcc` version. If your computer has a different processor or a different version of `gcc`, you may need to modify line 10 to see the same problem. The explanation why line 10 causes `f2` to be called is beyond the scope of this book. The purpose of this example is to show that when a wrong index is used, a program may behave in an unexpected way. This example shows that it is possible to modify a program's behavior by using a wrong index. Line 10 modifies the stack memory (more specifically, the return location) and makes the program execute line 15. This simple example does not make all the necessary changes to the stack memory. As a result the operating system detects a problem and stops the program with `Segmentation fault`. However, it is too late because `f2` has already done something terrible (by printing the message). Imagine that line 15 could do something much worse and cause significant damage to a computer.
+
+# 11.3 Trends in Programming Languages
+
+Speed is often considered a major advantage of the C language. C gives programmers greater degrees of control and does not do anything more than what the programs explicitly request. C does not check whether array indexes are valid; this is the responsibility of programmers. Since the first programming language was invented in the late 1940s, the principles of designing programming languages have changed dramatically over the decades. Many programming languages were invented and never became popular. Some languages became popular and then gradually disappeared. C is one of few languages that stay widely used for decades. C is still one of the most popular programming languages.
+
+Over the decades, compiler technologies have improved dramatically and it is possible to make other programming languages “fast enough”. As hardware becomes faster and cheaper, many people write computer programs for a wide range of applications. Many applications do not need to be extremely fast. Many studies have shown that only small fractions of code affect programs’ execution time. The general rule of thumb is “10% of code accounts for 90% of execution time.” In other words, 90% of code has negligible effects on execution time. To make a program faster, programmers should identify and improve that 10% of the code. Choosing better algorithms can have a much larger impact on performance than programming languages. Over the years, many efficient algorithms have been invented and implemented in libraries. Programmers can use these libraries to improve speed. Nevertheless, knowing the most important algorithms and data structures is helpful to take advantage of built-in libraries.
+
+The most important features of programming languages are changing due to the needs of specific applications, such as networking, human interfaces, artificial intelligence, and robots. Many people move to newer languages such as C++, Java, or Python because they have features convenient for some applications. Java and Python check array indexes and raise exceptions when invalid indexes are used. Checking indexes does slow down programs but the designers of Java and Python believe these features are needed. Additionally, Java
