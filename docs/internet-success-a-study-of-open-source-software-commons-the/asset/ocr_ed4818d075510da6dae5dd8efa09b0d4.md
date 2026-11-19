@@ -1,0 +1,15 @@
+# Project Complexity (Code Complexity; H-T2d)
+
+Related to this hypothesis, we found the opposite relationship than anticipated. Less complex code is associated with AG projects, and more complex code is associated with SG projects. We think this finding suggests a natural evolutionary factor in SG projects—the more and longer the software is worked on, the more rich and complex the code base will become.
+
+# Sociocultural Heterogeneity (RQ-C1a)
+
+Our survey question about the geographic location of team members for the growth stage revealed some extremely intriguing results. We assumed projects made up of developers from one town, one state, or one province would be more alike culturally than those that are more geographically distributed. As we reported in chapter 10, we found that of the 275 growth stage projects with more than one developer, 52 percent of the SG projects (99 out of 190 in that class) were multinational projects (meaning, actually, North America and Europe for the most part). This indicates that sociocultural heterogeneity is not a barrier to success.
+
+In addition, we discovered in chapter 8's analysis that adding even one more developer to a growth stage project raises the likelihood that the project will be successful, and this is a causal factor. Our interesting multinational geographic finding suggests that OSS teams are often connecting to an additional developer via the Internet. As we reported in chapter 11, we also specifically asked respondents about whether they found other team members through the Internet. Ninety-seven SG projects and only thirteen AG projects responded affirmatively, and this difference between AG and SG projects is highly statistically significant.
+
+Here is a key point. These two questions—the geographic location and whether teams found additional members on the Internet—strongly suggest that either SF, Google, or other search engines frequently allow people with similar passions, interests, needs, and capabilities to find each other, even though they are located far apart. Our evidence strongly indicates that these search systems are acting as an Internet-based intellectual matchmaker of sorts. We think this is a very important and interesting finding, demonstrating how the Internet is linking people with similar interests across time and place.
+
+# Institutional Attributes
+
+In chapter 6, we undertook a qualitative study of OSGeo to better understand OSS communities and institutions, and help inform the development of our survey. OSGeo is a confederation of OSS projects with a nonprofit foundation that supports and shelters the member projects. We found that most of the seven OSGeo projects we studied had managed to build strong communities. In terms of institutions, we saw that despite the institutional complexity of the overarching OSGeo foundation itself,

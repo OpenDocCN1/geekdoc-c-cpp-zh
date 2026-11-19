@@ -1252,6 +1252,7 @@
 +   [国际商务：全球化的挑战](docs/international-business-the-challenges-of-globalization-2-dow/README.md)
 +   [国际商务：全球化的挑战，全球版，第10版](docs/international-business-the-challenges-of-globalization-globa/README.md)
 +   [国际标准 ISO/IEC 14882：2020(E) 编程语言 — C++ 第六版 2020-12](docs/international-standard-isoiec-148822020e-programming-languag/README.md)
++   [互联网成功：开源软件共有资源研究](docs/internet-success-a-study-of-open-source-software-commons-the/README.md)
 +   [ArcGIS 地信息系统入门：GIS 学习工作手册](docs/introducing-geographic-information-systems-with-arcgis-a-wor/README.md)
 +   [心理治疗入门指南：图解指南](docs/introducing-psychotherapy-a-graphic-guide/README.md)
 +   [80x86 汇编语言与计算机架构入门指南](docs/introduction-to-80x86-assembly-language-and-computer-archite/README.md)

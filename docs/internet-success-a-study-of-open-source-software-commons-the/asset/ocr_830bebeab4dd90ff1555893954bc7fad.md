@@ -1,0 +1,12 @@
+# Table 5.4 Rules identified in phases 1 and 2 of the Debian Linux case
+
+| Phase 1 (de facto governance) | Phase 2 (defining governance) |
+|---|---|
+| **Boundary rules (norms)**<br>None mentioned in case write-up | **Boundary rules (formal)**<br>Constitutional level<br>• project leaders are limited to one year<br>• annual elections, with self-nominations allowed; three-week polling period<br>Collective choice level<br>• clear distinction between project leader's role and the technical committee's role |
+| **Position rules (norms)**<br>Constitutional and collective choice levels<br>• project leader and trusted lieutenants | **Position rules (formal)**<br>Constitutional and collective choice levels<br>• Member/developer, project leader, and technical committee members |
+| **Choice rules (norms)**<br>Operational level<br>• trusted lieutenants' actions (e.g., code commits)<br>• actions permitted/ prohibited to users or developers by the OSS license | **Choice rules (formal)**<br>Constitutional level<br>• technical committee cannot introduce new proposals, but has the authority to resolve disputes<br>• any member has the right to propose a general resolution that can counter a leader's actions<br>Collective choice level<br>• technical committee can decide any technical matter where developer [jurisdictions] overlap<br>Operational level<br>• the technical committee and project leader must make decisions that are consistent with the consensus of the opinions of the developers |
+| **Information rules**<br>None mentioned in case write-up | **Information rules**<br>None mentioned in case write-up |
+| **Aggregation rules (norms)**<br>Operational-level<br>• project leader responsible for dispute resolution | **Aggregation rules**<br>Constitutional level<br>• in order to overrule a developer, a supermajority (three-fourths) of the [technical] committee must agree<br>• the case study suggests that there is a process for dealing with a general resolution in response to a leader's actions, but it is not described in any more detail |
+| **Payoff and scope rules**<br>None mentioned in case write-up | **Payoff and scope rules**<br>None mentioned in case write-up |
+
+Source: Adapted from descriptions in O'Mahony and Ferraro, 2007, 1088–1092.

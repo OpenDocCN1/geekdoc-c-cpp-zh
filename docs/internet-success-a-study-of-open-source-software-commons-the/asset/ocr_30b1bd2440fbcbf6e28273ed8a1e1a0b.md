@@ -1,0 +1,6 @@
+| Hypothesis or research question | Table | Description | Associated variables | Support initiation stage | Support growth stage | Notes |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| H-T1 | 4.1 | Projects with a clearly defined vision will be more successful | PII | Yes | Yes | Supported more in the initiation than the growth stage |
+| H-T3a | 4.2 | Utility is an important factor in project success | PII Page visits, page downloads, tracker reports, and forum posts | Yes | Yes | Initiation stage—PII only, but most important distinguishing variable Growth stage—page visits, downloads, tracker reports, forum posts and PII; PII much less important in growth stage |
+| H-C6a | 4.2 | Leadership: Projects will be more successful when "they" have one or more leaders who generate excitement and delegate tasks through "doing" | PII | Yes | Yes, but less important than in initiation stage | PII distinguishing influence between success and abandonment much more in initiation than the growth stage |
+| H-C6b | 4.2 | Leadership: Projects will be more successful when "they" have well-articulated and clear goals established and articulated by the leader(s) | PII | Yes | Yes, but less important than initiation | PII distinguishing influence between success and abandonment much more in initiation than the growth stage |

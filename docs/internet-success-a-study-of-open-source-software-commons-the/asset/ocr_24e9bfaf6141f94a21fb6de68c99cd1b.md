@@ -1,0 +1,15 @@
+percent of businesses will be utilizing some sort of OSS technology by 2012 (Judge 2008).
+
+# Business Motivation 2: To Differentiate and Grow the Business
+
+Businesses also use OSS to differentiate their products and services as well as grow. Recent studies by Sandeep Krishnamurthy (2005), Dirk Riehle (2007), and Fadi Deek and James McHugh (2007, 272–279) explore various business models involving OSS technologies. Each study has its own unique insights and perspectives. In this section, we briefly summarize six open-source-based business strategies described in these readings.
+
+# System Integrators
+
+A system integrator contracts with a client to provide an end-to-end integrated product to solve some customer need. This type of business sells a complete product stack containing hardware, software, and support services. On the software end, the product could be entirely OSS, or a combination of proprietary and open-source packages. Riehle (2007, 26) notes that system integrators have the potential to gain the most (compared to other business models) from the use of OSS for two reasons: they increase their profits through direct cost savings by using software that they do not have to pay for, and they can potentially reach a larger number of customers through “improved pricing flexibility.” The internal cost savings allows the firm to potentially reduce the price of integrated services to the client, thereby increasing the number of customers who might be willing to contract for these services.
+
+# Open-Source Software Service Providers
+
+Two types of providers fall within this business category: first-level support and implementation service providers, and second-level support, training, and development services (Riehle 2007, 29). In some respects, the first-level service providers are similar to the system integrator model above in that they help a client get an OSS product installed and operational. But first-level service providers usually focus on OSS products installed only and typically do not offer hardware products. Second-level OSS service providers either train clients on OSS technologies so they can implement the technologies themselves or act as a problem solver on technical issues that are beyond the abilities of the technical staff in the client’s organization.
+
+Deek and McHugh (2007, 274) offer an example of a firm—GBDirect (2008) in the United Kingdom—that provides both first- and second-tier services. Another example is LimeSurvey, which supplies a hosting site for online surveys based on the OSS LimeSurvey. We use LimeSurvey for our survey research in part III of this book. According to LimeSurvey’s Web site, the lead developer of the survey software owns the service firm, and some of the profits from the online survey service help to support
