@@ -1,0 +1,133 @@
+
+Proof. Assume that \(\text{argmin} f(U) \neq \emptyset\) is not a singleton. Let \(a_1\) and \(a_2\) in \(U\) be two minimizers of \(f\) in \(U\). By convexity of \(U\) and strict convexity of \(f\) on \(U\),
+
+\[ a = \frac{1}{2}(a_1 + a_2) \in U \Rightarrow f(a) < \frac{1}{2}f(a_1) + \frac{1}{2}f(a_2) = \inf_{x \in U} f(x). \]
+
+This contradicts the definition of the infimum.
+
+### Example 7.3.
+
+Go back to Examples 5.2 and 5.9. Let \(U, \emptyset \neq U \subset \mathbb{R}^n\), be convex and closed. Given \(x \in \mathbb{R}^n\), it has been shown that there exists \(\hat{x} \in U\) such that
+
+\[ d_U(x) \stackrel{\text{def}}{=} \inf_{y \in U} \|x - y\| = \|x - \hat{x}\|. \] (7.7)
+
+To establish that, we have considered the minimization problem
+
+\[ \inf_{y \in U} f(y), \quad f(y) \stackrel{\text{def}}{=} \|y - x\|^2. \]
+
+The function \(f\) is strictly convex and even strongly convex in \(\mathbb{R}^n\) and \(U\) is convex. By Theorem 7.7, \(\Pi_U(x) = \text{argmin} f(U)\) is a singleton. The projection of \(x\) onto a closed convex set \(U\) being unique, it will be denoted \(p_U(x)\).
+
+From this example, we will get the following strict separation theorem.14
+
+### Theorem 7.8.
+
+Let \(U, \emptyset \neq U \subset \mathbb{R}^n\), be closed and convex.
+
+- (i) The projection \(p_U(x)\) of \(x\) onto \(U\) is unique and the map
+
+\[ x \mapsto p_U(x): \mathbb{R}^n \to U \subset \mathbb{R}^n \] (7.8)
+
+is well defined.
+
+- (ii) If \(x \notin U\), then
+
+\[ \forall y \in U, \quad -\frac{p_U(x) - x}{\|p_U(x) - x\|} \cdot x \ge -\frac{p_U(x) - x}{\|p_U(x) - x\|} \cdot y + \|p_U(x) - x\| \]
+
+and the hyperplane with unitary normal \(n = -(p_U(x) - x)/\|p_U(x) - x\|\) strictly separates \(x\) and \(U\).
+
+Proof. (i) Let \(x_1, x_2 \in U\) and \(\lambda \in [0, 1]\). Computing
+
+\[ \begin{aligned} \|\lambda x_1 + (1-\lambda)x_2 - x\|^2 &= \|\lambda(x_1 - x) + (1-\lambda)(x_2 - x)\|^2 \\ &= \lambda \|x_1 - x\|^2 + \|(1-\lambda)(x_2 - x)\|^2 + 2\lambda(1-\lambda)(x_1 - x) \cdot (x_2 - x) \\ &= \lambda \|x_1 - x\|^2 + (1-\lambda)\|x_2 - x\|^2 \\ &= (\lambda^2 - \lambda)\|x_1 - x\|^2 + ((1-\lambda)^2 - (1-\lambda))\|x_2 - x\|^2 + 2\lambda(1-\lambda)(x_1 - x) \cdot (x_2 - x) \\ &= -\lambda(1 - \lambda)\|x_1 - x\|^2. \end{aligned} \]
+
+14The problem of separating sets by a hyperplane goes back at least to Paul Kirchberger (1878–1945) in 1902. The problem of replacing the “separating hyperplane” by “separating spherical surfaces” was first posed by Frederick Albert Valentine in 1964. This issue and related topics, including the separation of stationary sheep by a straight fence, are very nicely covered in the chapter on Kirchberger-type theorems of S. R. Lay [1].
+
+For \(\lambda \in ]0, 1[\) and \(x_1 \neq x_2\), the last line is strictly positive and the function \(\|x\|^2\) is indeed strictly convex. It is also strongly convex by setting \(\lambda = 1/2\):
+
+\(\left\| \frac{x_1 + x_2}{2} - x \right\|^2 = \frac{1}{2} \|x_1 - x\|^2 + \frac{1}{2} \|x_2 - x\|^2 - \frac{1}{4} \|x_1 - x_2\|^2,\)
+
+which corresponds to choosing \(\delta = 1\) in the definition.
+
+(ii) From part (i), there exists a unique \(\hat{x} \in U\) such that \(\|y - x\|^2 \ge \|\hat{x} - x\|^2\) for all \(y \in U\). As \(U\) is convex, for all \(y\) and \(\varepsilon \in ]0, 1]\), \(\varepsilon y + (1 - \varepsilon)\hat{x} \in U\), and
+
+\(\begin{aligned} \|\varepsilon y + (1 - \varepsilon)\hat{x} - x\|^2 - \|\hat{x} - x\|^2 \\ = \|\hat{x} - x + \varepsilon(y - \hat{x})\|^2 - \|\hat{x} - x\|^2 = 2\varepsilon (y - \hat{x}) \cdot (\hat{x} - x) + \varepsilon^2 \|y - \hat{x}\|^2 \\ \Rightarrow \frac{2\varepsilon (y - \hat{x}) \cdot (\hat{x} - x) + \varepsilon^2 \|y - \hat{x}\|^2}{2\varepsilon} \ge 0. \end{aligned}\)
+
+By going to the limit as \(\varepsilon\) goes to 0,
+
+\(\forall y \in U, \quad (y - \hat{x}) \cdot (\hat{x} - x) \ge 0\)
+
+or
+
+\(\forall y \in U, \quad (y - x) \cdot (\hat{x} - x) - \|\hat{x} - x\|^2 \ge 0.\)
+
+If \(x \notin U\), then \(\|\hat{x} - x\| > 0\). So we can choose \(n = -(\hat{x} - x) / \|\hat{x} - x\|\),
+
+\(\forall y \in U, \quad -(y - x) \cdot n - \|\hat{x} - x\| \ge 0 \Rightarrow \forall y \in U, \quad -n \cdot x \ge n \cdot y + \|\hat{x} - x\|\)
+
+and the hyperplane with unitary normal \(n\) strictly separates \(x\) and \(U\).
+
+## 8 Linear and Affine Subspace and Relative Interior
+
+### 8.1 Definitions
+
+First recall the following definitions.
+
+**Definition 8.1.** (i) A subset \(S\) of \(\mathbb{R}^n\) is a *linear subspace* of \(\mathbb{R}^n\) if
+
+\(\forall \alpha, \beta \in \mathbb{R}, \forall x, y \in S, \quad \alpha x + \beta y \in S.\)
+
+(ii) A subset \(A\) of \(\mathbb{R}^n\) is an *affine subspace* of \(\mathbb{R}^n\) if
+
+\(\forall \alpha \in \mathbb{R}, \forall x, y \in A, \quad \alpha x + (1 - \alpha)y \in A.\)
+
+A linear subspace \(S\) of \(\mathbb{R}^n\) is closed and contains the origin since \(0 = x + (-1)x \in S\). \(S\) is said to be of *dimension* \(k\) if it is generated by \(k\) vectors \(v_1, v_2, \dots, v_k\) of \(S\) that are linearly independent in \(\mathbb{R}^n\); that is,
+
+\(\forall x \in S, \exists \text{ a unique sequence } \alpha_1, \dots, \alpha_k \in \mathbb{R}, \quad x = \alpha_1 v_1 + \cdots + \alpha_k v_k.\)
+
+The translation of a subset \( U \) of \( \mathbb{R}^n \) by a vector \( a \) of \( \mathbb{R}^n \) is defined as
+
+\( U + a \stackrel{\text{def}}{=} \{x + a : x \in U\}.\) (8.3)
+
+By commutativity of the addition, we also get the commutativity of the notation
+
+\( a + U \stackrel{\text{def}}{=} \{a + x : x \in U\} = U + a \)
+\( U - a \stackrel{\text{def}}{=} \{x - a : x \in U\} = \{-a + x : x \in U\} = -a + U. \)
+
+The orthogonal set to a subset \( U \) of \( \mathbb{R}^n \) is
+
+\( U^\perp \stackrel{\text{def}}{=} \{y \in \mathbb{R}^n : y \cdot x = 0, \forall x \in U\}.\) (8.4)
+
+It is a linear (closed) subspace of \( \mathbb{R}^n \). When \( U = S \), where \( S \) is a linear subspace of \( \mathbb{R}^n \), we say that \( S^\perp \) is the orthogonal complement of \( S \).
+
+An affine subspace is the translation of a unique linear subspace.
+
+### Theorem 8.1. (i) Given an affine subspace \( A \) of \( \mathbb{R}^n \), there exists a unique linear subspace \( S \) of \( \mathbb{R}^n \) such that
+
+\( \forall a \in A, \quad A = a + S. \)
+
+In particular, \( A \) is closed and convex.
+
+(ii) Let \(\{A_\beta\}_{\beta \in B}\) be a family of affine subspaces of \( \mathbb{R}^n \), where the set \( B \) of indices is arbitrary and not necessarily finite. Then \(\cap_{\beta \in B} A_\beta\) is an affine subspace.
+
+**Proof.**
+
+(i) Associate with \( a \in A \) the set \( S = A - a \). For any \( \alpha \in \mathbb{R} \) and \( x \in S \), there exists \( x_a \) such that \( x = x_A - a \) and \( \alpha x = \alpha(x_A - a) + (1 - \alpha)(a - a) = \alpha x_A + (1 - \alpha)a - a \in S \). For any \( x, y \in S \), there exist \( x_A \) and \( y_A \) in \( A \) such that \( x = x_A - a \) and \( y = y_A - a \). Then
+
+\( \frac{1}{2}(x + y) = \left( \frac{1}{2}x_A + \left( 1 - \frac{1}{2} \right) y_A \right) - a \in S \Rightarrow x + y = 2\left[ \frac{1}{2}(x + y) \right] \in S. \)
+
+So for \( \alpha \) and \( \beta \) in \( \mathbb{R} \) and \( x \) and \( y \) in \( S \), \( \alpha x \in S \) and \( \beta y \in S \), and their sum \( \alpha x + \beta y \in S \). Therefore, \( S \) is a linear subspace.
+
+It remains to show that the subspace \( S = A - a \) is independent of the choice of \( a \in A \).
+
+Consider another point \( a' \in A \) and its linear subspace \( S' \stackrel{\text{def}}{=} A - \{a'\} \). Then
+
+\( \forall x' \in S' = A - \{a'\}, \exists x'_A \in A \text{ such that } x' = x'_A - a' \)
+\( \Rightarrow x' = \underbrace{x'_A - a}_{\in S} + \underbrace{(-1)(a' - a)}_{\in S} \in S \Rightarrow S' \subset S \)
+
+and conversely
+
+\( \forall x \in S = A - \{a\}, \exists x_A \in A \text{ such that } x = x_A - a \)
+\( \Rightarrow x = \underbrace{x_A - a'}_{\in S} + \underbrace{(-1)(a - a')}_{\in S} \in S \Rightarrow S \subset S'. \)
+
+So the linear subspace is unique and for all \( a \in A, S = A - a \).
+
+(ii) Same proof as the one of Theorem 7.1(iv) for convex sets.
