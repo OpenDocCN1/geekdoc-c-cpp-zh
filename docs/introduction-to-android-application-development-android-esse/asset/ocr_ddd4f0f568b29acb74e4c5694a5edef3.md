@@ -1,0 +1,5 @@
+![](bbox=[0.22, 0.09, 0.77, 0.35])
+
+The cover image by Kennedy Lugo offers a panorama of the legendary Stonehenge in Wiltshire, England. Europe's—and possibly the world's—most well-known prehistoric site, Stonehenge dates to the Neolithic period. Its early "henge" elements, combining a ditch with two banks, were built approximately five thousand years ago. Its famous circle of stones was built five hundred years afterwards and partially rearranged a few centuries later. Work continued for hundreds of years, and many Neolithic people are buried nearby.
+
+Researchers admire the sophistication of Stonehenge's construction and architecture, and note that some of its stones were hauled there from approximately one hundred fifty miles away. Innovative exploration continues: The IBM Visual and Spatial Technology Centre at the University of Birmingham recently remapped the area, discovering an entirely new henge nearby. But while the site's remarkable alignment to the sun at the winter and summer solstices is widely noted, researchers still can't answer the most basic questions about Stonehenge: Who built it—and why?
