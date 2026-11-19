@@ -1263,6 +1263,7 @@
 +   [C 语言编程入门指南](docs/introduction-to-c-programming/README.md)
 +   [C++ 编程入门指南，第2版](docs/introduction-to-c-programming-2nd-edition/README.md)
 +   [C++ 入门指南：编程概念与应用 2074](docs/introduction-to-c-programming-concepts-and-applications-2074/README.md)
++   [化学工程分析 Mathematica 入门指南：化学家、生物技术工程师和材料科学家](docs/introduction-to-chemical-engineering-analysis-using-mathemat/README.md)
 +   [Python 计算与编程入门指南，第二版：数据理解应用（麻省理工出版社）](docs/introduction-to-computation-and-programming-using-python-sec/README.md)
 +   [计算数学入门指南：大纲](docs/introduction-to-computational-mathematics-an-outline/README.md)
 +   [C++ 设计模式入门指南 (第2版) (Prentice Hall 开源软件开发系列)](docs/introduction-to-design-patterns-in-c-with-qt-2nd-edition-pre/README.md)

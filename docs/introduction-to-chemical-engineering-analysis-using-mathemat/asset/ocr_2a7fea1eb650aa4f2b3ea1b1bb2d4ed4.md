@@ -1,0 +1,7 @@
+![](bbox=[0.23, 0.08, 0.8, 0.5])
+
+# Microbial population dynamics
+
+At the present there is a research explosion in the biological sciences that is unprecedented. The breakthroughs in the basic sciences of genomics and related disciplines have brought us to the threshold of a new era in biological technology. Paramount to this new technology is the use of microbes, that is cellular organisms such as reactors. Organisms have evolved mechanisms for dealing with environmental stress, such as the presence of a new substrate chemical in their surroundings, by rerouting their metabolic pathways. Metabolic engineers can take advantage of this through a procedure of accelerated adaptation in order to generate new microbes that consume a given substrate and produce a specific target chemical.
+
+Microbes use enzymes as catalysts to make desired or beneficial reactions takes place, and typically under mild conditions. Brewing of beer and fermentation of fruit and vegetable mass high in starches to produce consumable ethanol, is the oldest and most familiar instance of using microbial action to fulfill a desired end. But now much more has been demonstrated from the production of essential human hormones to the synthesis of specialty chemicals.
