@@ -1282,6 +1282,7 @@
 +   [C 编程入门指南：实用方法](docs/introduction-to-programming-in-c-a-practical-approach/README.md)
 +   [C++ 语言编程入门指南 - C++ 编程](docs/introduction-to-programming-in-c-language---c-programming/README.md)
 +   [C++ 语言编程入门指南 - C++ 编程：初学者最佳 C++ 编程书籍](docs/introduction-to-programming-in-c-language---c-programming-be/README.md)
++   [编程语言入门指南：C、C++、Scheme、Prolog、C# 和 SOA 编程](docs/introduction-to-programming-languages-programming-in-c-c-sch/README.md)
 +   [C 编程入门指南 1 1](docs/introduction-to-programming-with-c-1-1/README.md)
 +   [工程师 C++ 编程入门指南 (IEEE Press)](docs/introduction-to-programming-with-c-for-engineers-ieee-press/README.md)
 +   [工程师 C++ 编程入门指南教材](docs/introduction-to-programming-with-c-for-engineers-textbook/README.md)
