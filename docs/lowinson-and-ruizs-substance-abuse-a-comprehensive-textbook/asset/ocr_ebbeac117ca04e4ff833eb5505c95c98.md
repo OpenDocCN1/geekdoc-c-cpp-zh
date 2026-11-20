@@ -1,0 +1,29 @@
+However, the exact parameters of who can most benefit from these types of interventions and in which settings they are most effective have not yet been definitively determined.
+
+# Opiates
+
+RCTs involving AMI with opiate abusers, either as brief interventions or strategies included throughout treatment, demonstrate inconsistent evidence of treatment efficacy. Out-of-treatment heroin users who received a single, brief motivational intervention during a routine medical visit showed higher rates of abstinence from heroin 6 months later (24). However, in another RCT examining methadone maintenance treatment retention street-recruited injection drug users who received four sessions of MI aimed at entering drug treatment and reducing drug use did not stay in treatment longer than those receiving a four-session risk reduction intervention aimed at safer injection and sex behaviors (31). Earlier studies of MET have also found little support for efficacy in the treatment of opiate users in terms of outcomes and mixed effects on treatment engagement (18).
+
+# Amphetamines or Stimulants
+
+There are few studies of MI with amphetamine or stimulant users that were RCTs. However in one RCT, Baker and colleagues compared the effectiveness of two treatment conditions containing one initial MI session followed by either two or four cognitive-behavior therapy sessions with a control group receiving only a self-help booklet to reduce amphetamine use (32). Participants in both treatment groups were significantly more likely than those in the control group to report abstinence from amphetamines, although not confirmed with urinalyses. Abstaining participants also reported less benzodiazepine use, tobacco smoking, polydrug use, injecting risk-taking behavior, criminal activity level, psychiatric distress, and depression.
+
+# Cocaine and Crack
+
+Few RCTs have evaluated MI with cocaine users. However, in the same RCT examining heroin use, Bernstein and colleagues found that out-of-treatment cocaine users who received a single, brief MI session during a routine medical visit showed higher rates of abstinence from cocaine at 6-month follow-up, findings consistent with prior reviewed studies of motivational interventions for cocaine use with low-motivated participants (24).
+
+# Tobacco
+
+In their meta-analysis of controlled trials examining efficacy of AMIs, Burke, Arkowitz, and Menchola concluded that there was not yet enough evidence to support MI for smoking cessation (18). Few studies met their criteria for an AMI controlled trial. Since that review, however, McCambridge and Strang
+
+found a moderate effect size for the reduction of self-reported tobacco use at 3-month follow-up compared to an education-only group for a single MI session with over 200 young persons (ages 16 to 20) using alcohol, cannabis, and/or tobacco (28).
+
+Conversely, another study compared abstinence rates across four treatment groups of African American light smokers (<10 cigarettes per day) and found that receiving more directive, advice-oriented health education counseling combined with either nicotine gum or placebo gum was associated with higher cotinine-verified abstinence rates at 6 months compared to a treatment that included an MI component (33).
+
+For older adult patients in the CARES program, there was some support for MET tailored for smoking cessation and delivered by nurses during homecare visits to patients who smoke. A sample of these patients showed more than twice the abstinence rates and significantly more quit attempts and fewer cigarettes smoked per day than those who received only the AHCPR guideline smoking cessation treatment (34). Although there are not many RCTs in this area, MI strategies are often incorporated into smoking cessation interventions in primary care, quitlines, and group formats.
+
+# Cannabis
+
+The evidence is mixed for efficacy of MI or MET use in treatment of cannabis abuse or dependence. Few RCTs focus on cannabis use alone and studies vary widely with regard to number of sessions (1 to 12), length of posttreatment follow-up periods (3 to 15 months), and populations (adolescents and young adults, with or without nonacute psychotic disorders or other substance dependencies). Two multisite RCTs involved in the Cannabis Youth Treatment (CYT) used MET in combination with Cognitive Behavioral Therapy (CBT) as part of three of the five treatment options studied. MET was delivered in 2 individual sessions, followed by either 3 CBT group sessions in the first condition (MET/CBT5) or 10 CBT group sessions in the second (MET/CBT12). A third treatment option, called the Family Support Network, added parent education meetings, home visits, and case management. The fourth and fifth treatment options involved case management, 10 to 14 sessions with a therapist, and additional skills training. All five CYT interventions showed significant, positive posttreatment clinical outcomes, measured as rates of abstinence and community functioning up to 12 months later. Minimal differences were found between the conditions, and the MET/CBT5 and MET/CBT12 were found to be among the most cost-effective interventions (35).
+
+McCambridge and Strang found reductions in substance use after 3 months following the single MI session that was greater for heavy alcohol and cannabis users than for heavy cigarette smokers (28). In addition, cannabis use was reduced more in youth considered “high-risk.” Another study found greater reductions in cannabis use after a nine-session treatment combining MET with CBT compared with a two-session treatment of MET alone (36). Baker and colleagues reported less promising results in patients with nonacute psychotic

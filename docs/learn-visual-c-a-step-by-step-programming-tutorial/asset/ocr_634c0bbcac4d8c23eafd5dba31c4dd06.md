@@ -1,0 +1,5 @@
+![](bbox=[0.0, 0.0, 0.66, 0.32])
+
+We want to build a Windows application. Expand the Visual C# heading under Installed Templates and click Windows. Then select the Windows Forms Applications template. Assign a Name to your project (mine is named TestProject). Location should show the directory your project folder will be in. You can Browse to an existing location or create a new directory by checking the indicated box. For this course, we suggest saving each of your project folders in the same directory. For the course notes, all project folders are saved in the \LearnVCS\VCS Code folder, with additional folders for each individual class' projects. We suggest you save your projects in a folder you create.
+
+Once done, click OK and the Visual Basic development environment will appear. Your project will consist of a single Windows form.

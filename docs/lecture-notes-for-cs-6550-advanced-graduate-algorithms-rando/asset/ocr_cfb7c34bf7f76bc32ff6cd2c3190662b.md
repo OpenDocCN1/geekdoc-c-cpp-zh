@@ -1,0 +1,19 @@
+# **Definition 15.11:** A metric $(V, d)$ embeds into $\ell_p$ with distortion $\alpha$ if there exists a function $f : V \to \Re^m$ for some $m$ and $r$ such that
+$$r \cdot d_{uv} \le \|f(u) - f(v)\|_p \le r\alpha \cdot d_{uv}$$
+for all $u, v \in V$.
+
+The exercises consider embedding into $\ell_p$ metrics with low distortion.
+
+Some recent work has shown that the sparsest cut problem may be quite difficult to approximate.
+
+# **Theorem 15.12:** Assuming the unique games conjecture, there is no $\alpha$-approximation algorithm for the sparsest cut problem for constant $\alpha$ unless P = NP.
+
+However, some recent work has used semidefinite programming to achieve improved results for the sparsest cut problem. We discuss a special case of the sparsest cut problem called the uniform sparsest cut problem in Section 15.4, and show that in this case one can achieve an \(O(\sqrt{\log n})\)-approximation algorithm for the problem.
+
+# 15.2 Oblivious routing and cut-tree packings
+
+In this section, we turn to routing problems. In routing problems, we are typically given an undirected graph $G = (V, E)$ with capacities $c_e \ge 0$ for all edges $e \in E$. We are also given a set of demands $d_{uv}$ for all $u, v \in V$; each demand $d_{uv}$ must be routed along some $u-v$ path in the graph $G$; we will consider the case in which each demand $d_{uv}$ can be split and sent along several different $u-v$ paths. The total amount of demand (or total flow) using a given edge $e \in E$ is the sum over all $u-v$ paths containing $e$ of the amount of demand sent along that path. We would like to know if demands can be routed in such a way that the total flow on each edge is at most its capacity; more generally, we would like to know by how much we would have to exceed the given capacities in order to route the flows. The congestion \(\rho\) of a routing of demands is the minimum value such that the total flow on each edge $e$ is at most \(\rho c_e\). We would like to find a routing that minimizes the overall congestion.
+
+The problem as stated thus far is solvable in polynomial time; one can write a linear program that will find a routing with the minimum possible congestion. However, let us now consider a more difficult variant of the problem in which we do not know the demands $d_{uv}$ in advance. We must still find a set of $u-v$ paths for each $u, v \in V$, and for each path we specify the fraction of the demand that will be sent on that path; for example, our output for $u, v$ may be three $u-v$ paths $P_1, P_2, P_3$, and we specify that half the demand will be sent on $P_1$, a third on $P_2$, and the remaining sixth on $P_3$. We would like to find paths such that the congestion of routing on these paths is close to the minimum possible congestion no matter what demands $d_{uv}$ we are given. This is the oblivious routing problem. We will give an \(O(\log n)\)-approximation algorithm for the problem, using some of the ideas from the probabilistic approximation of metrics by tree metrics as discussed in Section 8.7.
+
+To begin, we will give some simple ideas about how to specify the paths, and then we will gradually refine them into ideas that will allow for the approximation algorithm. To start, it will be easier to express the capacity of edges in the graph by letting \(c_{uv} = c_e\) for all \(e = (u, v) \in E\), and \(c_{uv} = 0\) for all \((u, v) \notin E\). An initial idea on how to give the $u-v$ paths is via some spanning tree $T$ in the graph $G$. Then for every $u, v \in V$, there is a unique $u-v$ path in $T$. Furthermore, we can give a simple way of deciding if routing demands on the tree will come within some factor \(\alpha\) of the optimal congestion for any set of demands $d_{uv}$. Consider any tree edge \((x, y) \in T\).

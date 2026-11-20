@@ -1,0 +1,3 @@
+# Review and Preview
+
+In this class, we conclude our discussion of general Visual C# Windows applications. We look at some other controls, how to add and use controls at run-time, how to print from an application, how to use the Windows API (Application Programming Interface) and how to add help systems to our applications. In the final chapter (Chapter 11), we look at how to use Visual C# for database management and an exciting new feature of Visual C# – the Web form. This form lets us build applications that work on the Internet.

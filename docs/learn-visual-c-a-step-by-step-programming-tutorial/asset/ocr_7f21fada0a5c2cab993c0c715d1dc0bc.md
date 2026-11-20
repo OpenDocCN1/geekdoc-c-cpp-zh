@@ -1,0 +1,5 @@
+The client dimensions, ClientSize.Width and ClientSize.Height represent the “graphics” region of the control hosting the graphics object. Due to border space, they are not the same as the Width and Height properties.
+
+ClientSize.Width is less than Width and ClientSize.Height is less than Height. For example, you won’t be able to draw in the title bar region of a form object.
+
+Points in client coordinates will be referred to by a Cartesian pair, (x, y). In the diagram, note the x (horizontal) coordinate runs from left to right, starting at 0 and extending to ClientSize.Width - 1. The y (vertical) coordinate goes from top to bottom, starting at 0 and ending at ClientSize.Height - 1. All measurements are integers and in units of pixels. Later, we will see how we can use any coordinate system we want.

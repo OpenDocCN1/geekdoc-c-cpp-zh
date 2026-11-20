@@ -1,0 +1,21 @@
+Figure 32.6. Influence of manual needling at ear acupoint Shenmen (N = 16) or Shenmen plus lung (N = 18) on pain threshold of the skin over the chest and abdomen in humans. The pain threshold increased during the period of needle manipulation and started to decrease when the needle stayed in situ.
+
+![](bbox=[0.38, 0.065, 0.905, 0.305])
+
+on the surface of the skin over the point, forcing the current to pass through the underlying tissue (TEAS). In an experiment performed in the rat, the analgesic effects induced by EA (via needles) and by transcutaneous stimulation (via skin electrodes) were compared. No significant difference was found between the two approaches in the efficacy of inducing an antinociceptive effect (9). It is interesting to note that a similar mechanism seems to underlie the two analgesic effects. Thus, no matter whether the electrical stimulation is delivered via needles or skin electrodes, the opioid antagonist naloxone at a 2 mg/kg dose produced a complete reversal of 2-Hz stimulation-produced analgesia, a partial reversal of 15-Hz stimulation-induced analgesia, and no reversal on 100-Hz stimulation-produced analgesia (9), unless the dose of naloxone is increased to 10 to 20 mg/kg (7).
+
+# Opioid- versus Nonopioid-Mechanisms
+
+The mechanism of acupuncture or EA relies, at least partly, on the frequency-dependent release of opioid peptides in the CNS (7). For example, high-frequency (100 Hz) stimulation is more efficacious in reducing opiate withdrawal syndrome, whereas low-frequency appears to be more effective in reducing opiate craving. In contrast to opiate addiction, effects on cocaine addiction may work through a slightly different mechanism, such that CPP for cocaine in the rat, a rodent model of cocaine craving, can be suppressed only by 100-Hz, but not 2-Hz, stimulation (46). These finding should be considered in the future study.
+
+# Design of Appropriate Control Group
+
+Acupuncture, as a procedure (or group of related procedures), is far more difficult to subject to a double-blind clinical trial than is a drug. In this respect, clinical trials of acupuncture should be compared with trials for different types of psychotherapy or surgical procedures, rather than drug trials. In recent years, considerable methodologic progress has been made that will better answer many ques-
+
+tions about acupuncture's efficacy. For example, the design of a mock needle that looks like it is penetrating the skin, but actually withdraws into a hollow space leaving a touch sensation on the skin mimics the de-qi experience (51). This is a single-blind design, because the acupuncturist knows the difference between the conventional needle and the mock needle.
+
+To use EA at threshold intensity with intermittent trains is another option. For example, using a constant current device, the threshold intensity for a 4 × 4-cm skin pad is 5 mA for most subjects. A desirable intensity is two times the threshold, that is, 10 mA. On the other hand, one can use a minimal stimulation by (a) reducing the stimulation intensity to the threshold level (5 mA), and (b) reducing the time of stimulation by using an intermittent (on/off) schedule, that is, 10 seconds on and 20 seconds off, so that the stimulation time is cut by 2/3, yet the subject still feels the stimulations come and go (45).
+
+# SUMMARY
+
+Acupuncture is an emerging treatment for drug abuse. This approach is different from that of pharmacologic treatments. For example, while methadone maintenance treatment is aiming at long-term replacement of methadone for heroin, acupuncture or TEASattempts to strengthen the endogenous opioid system and eventually get rid of the drug. From a technical point of view, there is still considerable room for improvement, and more evidence of efficacy remains to be shown. For example, apart from the reduction of protracted withdrawal symptoms and craving, two further changes in body function help the patient to build confidence in maintaining abstinence. One is the disappearance of injection marks, and the other is the recovery of the depressed sexual function (52). The complicated network underlying drug abuse can be unraveled only through combined physiologic, neurobiologic, and psychological endeavors, and acupuncture may play a role at least as one of the tools in a comprehensive treatment approach.

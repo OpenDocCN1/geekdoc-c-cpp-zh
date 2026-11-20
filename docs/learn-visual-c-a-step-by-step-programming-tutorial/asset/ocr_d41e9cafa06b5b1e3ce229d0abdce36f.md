@@ -1,0 +1,5 @@
+# Using Learn Visual C#
+
+The course notes and code for **Learn Visual C#** are included in one or more ZIP file(s). Use your favorite ‘unzipping’ application to write all files to your computer. The course is included in the folder entitled **LearnVCS**. This folder contains two other folders: **VCS Notes** and **VCS Code**. There’s a chance when you copy the files to your computer, they will be written as ‘Read-Only.’ To correct this (in **Windows Explorer** or **My Computer**), right-click the **LearnVCS** folder and remove the check next to **Read only**. Make sure to choose the option to apply this change to all sub-folders and files.
+
+The **VCS Code** folder includes all applications developed during the course. The applications are further divided into **Class** folders. Each class folder contains the Visual C# project folders. As an example, to open the Visual C# project named Example 1-1 discussed in Class 1, you would go to this directory: C:\LearnVCS\VCS Code\Class 1\Example 1-1\

@@ -1,0 +1,11 @@
+paramagnetic particles'. Sensitive to radio waves and magnetic fields? You mean like 5G, 6G and 7G? This is the human-AI Smart Grid hive mind we are talking about. The Guardian article said:
+
+> ... the researchers injected Magneto into the striatum of freely behaving mice, a deep brain structure containing dopamine-producing neurons that are involved in reward and motivation, and then placed the animals into an apparatus split into magnetised and non-magnetised sections.
+
+Mice expressing Magneto spent far more time in the magnetised areas than mice that did not, because activation of the protein caused the striatal neurons expressing it to release dopamine, so that the mice found being in those areas rewarding. This shows that Magneto can remotely control the firing of neurons deep within the brain, and also control complex behaviours.
+
+Make no mistake this basic methodology will be part of the ‘Covid vaccine’ cocktail and using magnetics to change brain function through electromagnetic field frequency activation. The Pentagon is developing a ‘Covid vaccine’ using ferritin. Magnetics would explain changes in behaviour and why videos are appearing across the Internet as I write showing how magnets stick to the skin at the point of the ‘vaccine’ shot. Once people take these ‘vaccines’ anything becomes possible in terms of brain function and illness which will be blamed on ‘Covid-19’ and ‘variants’. Magnetic field manipulation would further explain why the non-‘vaccinated’ are reporting the same symptoms as the ‘vaccinated’ they interact with and why those symptoms are reported to decrease when not in their company. Interestingly ‘Magneto’, a ‘mutant’, is a character in the Marvel Comic X-Men stories with the ability to manipulate magnetic fields and he believes that mutants should fight back against their human oppressors by any means necessary. The character was born Erik Lehnsherr to a Jewish family in Germany.
+
+# Cult-controlled courts
+
+The European Court of Human Rights opened the door for mandatory ‘Covid-19 vaccines’ across the continent when it ruled in a Czech Republic dispute over childhood immunisation that legally

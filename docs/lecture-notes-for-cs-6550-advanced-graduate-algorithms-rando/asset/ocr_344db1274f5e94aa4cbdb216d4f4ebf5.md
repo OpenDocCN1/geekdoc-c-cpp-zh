@@ -1,0 +1,19 @@
+and an exponential number of constraints, and is as follows:
+
+```
+maximize \sum_{i=1}^m b_i y_i
+subject to \sum_{i=1}^m t_{ij} y_i \le 1, \quad j = 1, ..., N,
+y_i \ge 0, \quad i = 1, ..., m.
+```
+
+We observe that the problem of deciding whether or not there is a violated dual constraint given dual variables y is simply a knapsack problem. If we view y_i as the value of piece i, then the dual constraints say that for all possible ways of packing pieces into a bin (or knapsack) of size 1, the total value is at most 1. Hence, to obtain a separation oracle, we can use an algorithm for the knapsack problem to decide, given values y, whether or not there is a way of packing pieces into a bin of size 1 that has value more than 1; such a packing will correspond to a violated dual constraint. Since the knapsack problem is NP-hard, it would seem that it is not possible to obtain a polynomial-time separation oracle. However, by delving deeper into the analysis of the ellipsoid method, one can show that a fully polynomial-time approximation scheme for the knapsack problem (as given in Section 3.1) is sufficient to ensure the polynomial-time convergence of the ellipsoid method; we defer the details of how this can be done until Section 15.3, after which we give the problem as an exercise (Exercise 15.8). Hence, one can approximately solve the configuration linear program, within an additive error of 1, in time bounded by a polynomial in m and log(n/s_m).
+
+In Section 3.3, one of the key ingredients for the asymptotic polynomial-time approximation scheme is a result that enables us to ignore pieces smaller than a given threshold \gamma. By applying this result, Lemma 3.10, we can assume, without loss of generality, that the smallest piece size s_m \ge 1/SIZE(I); since smaller pieces can again be packed later without changing the order of magnitude of the additive error.
+
+The harmonic grouping scheme works as follows: process the pieces in order of decreasing size, close the current group whenever its total size is at least 2, and then start a new group with the next piece. Let r denote the number of groups, let G_i denote the i'th group, and let n_i denote the number of pieces in G_i. Observe that since we sort the pieces from largest to smallest, it follows that for i = 2, ..., r - 1, we have that n_i \ge n_{i-1}. (For i = r, the group G_r need not have total size at least 2.) As in the proof of Lemma 3.11, from a given input I we form a new instance I', where a number of pieces are discarded and packed separately. For each i = 2, 3, ..., r - 1, we put n_{i-1} pieces in I' of size equal to the largest piece in G_i and discard the remaining pieces. In effect, we discard G_1, G_r, and the n_{i-1} n_{i-1} smallest pieces in G_i, i = 2, ..., r - 1, while increasing the size of the remaining pieces in a group to be equal to the largest one. Figure 4.5 shows the effect of the harmonic grouping on one input.
+
+First of all, it should be clear that any packing of the rounded instance I' can be used to pack those pieces of the original instance that were not discarded; there is a natural mapping from any nondiscarded piece in the original instance to a piece at least as large in I'. The following lemma gives two key properties of the harmonic grouping scheme.
+
+# Lemma 4.15: Let I' be the bin-packing input obtained from an input I by applying the harmonic grouping scheme. The number of distinct piece sizes in I' is at most SIZE(I)/2; the total size of all discarded pieces is O(log SIZE(I)).
+
+Proof. The first claim of the lemma is easy: each distinct piece size in I' corresponds to one

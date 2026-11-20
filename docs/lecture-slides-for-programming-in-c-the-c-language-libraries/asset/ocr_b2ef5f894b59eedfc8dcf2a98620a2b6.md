@@ -1,0 +1,36 @@
++   samplerCube
++   sampler1DShadow
++   sampler2DShadow
++   samplerCubeShadow
++   sampler1DArray
++   sampler2DArray
++   sampler1DArrayShadow
++   sampler2DArrayShadow
++   isampler1D
++   isampler2D
++   isampler3D
++   isamplerCube
++   isampler1DArray
++   isampler2DArray
++   usampler1D
++   usampler2D
++   usampler3D
++   usamplerCube
++   usampler1DArray
++   usampler2DArray
++   sampler2DRect
++   sampler2DRectShadow
++   isampler2DRect
++   usampler2DRect
++   samplerBuffer
++   isamplerBuffer
++   usamplerBuffer
++   sampler2DMS
++   isampler2DMS
++   usampler2DMS
++   sampler2DMSArray
++   isampler2DMSArray
++   usampler2DMSArray
++   struct
+
+plus other keywords added since OpenGL 3.3

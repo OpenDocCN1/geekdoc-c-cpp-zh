@@ -1,0 +1,5 @@
+# PERCEPTIONS OF A RENEGADE MIND
+
+# DAVID ICKE
+
+![](bbox=[0.12, 0.09, 0.88, 0.9])

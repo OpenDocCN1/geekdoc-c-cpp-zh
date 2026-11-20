@@ -1,0 +1,7 @@
+An integrated development environment (IDE) is an app or software that a programmer uses to accomplish programming. It provides programmers with all of the tools and resources they need to create a program or piece of software in general. It makes your coding job easier since it has built-in capabilities like code completion, debugging, compilation, and syntax highlighting, among other things. Would a programmer make use of an integrated development environment (IDE)? Its solution is straightforward. An integrated development environment (IDE) may raise the efficiency of a programmer since it has a variety of helpful tools and is simple to set up. A programmer's time may be suggestively increased if he or she does not use an IDE.
+
+An integrated development environment (IDE) consists of three components: a compiler, a source code editor, and a debugger. What is a programming editor, and how does it work? The situation is one in which a programmer may develop a program (or code). The compiler is used to assemble the code, while the debug is used for debugging the program in order to identify and correct any issues that may have occurred during the compilation process. An integrated development environment (IDE) includes many useful extra features like object modelling, data modelling, unit testing, a source code library, and so on.
+
+# VS Code
+
+In this book, you will be taught how to use VS Code for Implementing C programming.

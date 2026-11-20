@@ -1,0 +1,3 @@
+You can also remove controls from your application. To remove a control (named myControl) from the form, use: this.Controls.Remove(myControl);
+
+If you are removing a control from a group box or panel control, replace the keyword this with the container control's name. When the control is removed, all event handlers for this control are modified to no longer include the removed control. This also happens when a control is deleted at design time.

@@ -1,0 +1,3 @@
+Using the above result, flesh out the details of this clever implementation. (One important detail that you must describe: how do you implement the buffer-shrinking step?) Plug in \(c = 3\), for a target collision probability bound of \(1/(2c) = 1/6\), and figure out what \(M\) should be. Compute the resulting upper bound on the space usage of the algorithm. It should work out to
+
+\(O\left(\log n + \frac{1}{\varepsilon^2} \left(\log \frac{1}{\varepsilon} + \log \log n\right)\right).\)

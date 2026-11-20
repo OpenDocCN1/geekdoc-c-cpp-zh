@@ -1,0 +1,13 @@
+The patterns that define the abstract structure of a schema are called experiential gestalt. The gestalt is not the experience itself. Different, actual experiences can share a gestalt, and they are recognized and classified by virtue of that gestalt. An experiential gestalt consists of several dimensions that have a fairly obvious, physical basis:
+
++   - Participants: This dimension arises out of the concept of the self as an actor distinguishable from the actions he or she performs. We also distinguish the kinds of participants (e.g., people, animals, objects).
++   - Parts: We experience ourselves as having parts (arms, legs, etc.) that we can control independently. Likewise, we experience physical objects, either in terms of the parts that they naturally have or the parts that we impose upon them, by virtue of our perceptions, our interactions with them, or our uses for them. Similarly, we impose a part–whole structure on events and activities. And, as in the case of participants, we distinguish the kinds of parts (e.g., the kinds of objects, the kinds of activities).
++   - Stages: Our simplest motor functions involve knowing where we are and what position we are in (initial conditions), starting to move (beginning), carrying out the motor function (middle), and stopping (end), which leaves us in a final state.
++   - Linear sequence: Again, the control of our simplest motor functions requires us to put them in the right linear sequence.
++   - Purpose: From birth (and even before), we have needs and desires, and we realize very early that we can perform certain actions (crying, moving, manipulating objects) to satisfy them (Lakoff and Johnson 1980, p. 82).
+
+The experiential gestalts of physical concepts can be directly derived from physical reality—they can be seen, touched, smelled, etc. This makes these gestalts relatively easy to model in games: their source systems can be immediately observed, and the translation of their elements and relationships into game rules is (compared to abstract concepts) straightforward.
+
+# Example: The Experiential Gestalt of Cleaning
+
+Cleaning is such a physical concept with a clearly delineated experiential gestalt: it involves the person who does the cleaning (and whoever is willing to help) as its main participant. Its purpose is to convert something (the object(s) to be cleaned) from a state A (undesirable, dirty) into a state B (desirable, clean). The parts include at least the object(s) to be cleaned and cleaning utensils and

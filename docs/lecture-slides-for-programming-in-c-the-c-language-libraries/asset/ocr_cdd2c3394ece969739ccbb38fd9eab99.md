@@ -1,0 +1,3 @@
++   1. Jon Kalb. Exception-Safe Code, CppCon, Bellevue, WA, USA, Sep 7–12, 2014. Available online at https://youtu.be/W7fIy_54y-w, https://youtu.be/b9xMIKb1jMk, and https://youtu.be/MiKxfdkMJW8. (This talk is in three parts.)
+
++   2. Jon Kalb. Exception-Safe Coding, C++Now, Aspen, CO, USA, May 13–18, 2012. Available online at https://youtu.be/N9bR0ztmmEQ and https://youtu.be/UiZf0DgB-Oc. (This talk is in two parts.)

@@ -1,0 +1,3 @@
+![](bbox=[0.17, 0.13, 0.28, 0.27])
+
++   - destroyed control block

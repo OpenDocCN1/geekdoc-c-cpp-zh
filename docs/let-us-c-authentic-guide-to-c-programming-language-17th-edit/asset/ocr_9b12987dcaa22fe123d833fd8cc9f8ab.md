@@ -1,0 +1,1 @@
+(5) Write a program to find maximum out of three given numbers in a single statement. What are the pros and cons of using this statement?

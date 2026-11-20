@@ -1,0 +1,5 @@
++   13. H. Sutter. *More Exceptional C++: 40 New Engineering Puzzles, Programming Problems, and Solutions.* Addison Wesley, 2001. This book covers topics including (but not limited to): exception safety, effective object-oriented programming, and correct use of STL.
+
++   14. H. Sutter. *Exceptional C++ Style: 40 New Engineering Puzzles, Programming Problems, and Solutions.* Addison Wesley, 2004. This book covers topics including (but not limited to): generic programming, optimization, resource management, and how to write modular code.
+
++   15. H. Sutter and A. Alexandrescu. *C++ Coding Standards: 101 Rules, Guidelines, and Best Practices.* Addison Wesley, 2004. This book presents 101 best practices, idioms, and common pitfalls in C++ in order to allow the reader to become a more effective C++ programmer.

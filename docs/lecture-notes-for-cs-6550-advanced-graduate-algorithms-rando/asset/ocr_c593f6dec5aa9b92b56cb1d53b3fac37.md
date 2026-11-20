@@ -1,0 +1,18 @@
+![](bbox=[0.28, 0.1, 0.72, 0.24])
+
+Figure 15.1: An example of the choices of radii \(r_t\) around \(s_i\) and \(t_i\). The radius \(r_1\) is the smallest such that \(|B(s_i, r_1)| \ge 4\) and \(|B(t_i, r_1)| \ge 2\) and \(|B(r_i, r_2)| \ge 4\). The radius \(r_2\) is the smallest such that \(|B(s_i, r_2)| \ge 4\) and \(|B(t_i, r_2)| \ge 4\). The radius \(r\) is the smallest such that \(|B(s_i, r)| \ge 8\) and \(|B(t_i, r)| \ge 8\). Since \(r \ge \frac{1}{4} d_{s_i t_i}\), but \(r_2\) is less than this, \(\hat{t} = 3\), and \(r_\hat{t} = r_3 = \frac{3}{4} d_{s_i t_i}\).
+
+choice of \(i\) made above). We define \(r_0 = 0\), and let \(r_t\) be the minimum distance \(r\) such that \(|B(s_i, r)| \ge 2^t\) and \(|B(t_i, r)| \ge 2^t\) for \(t = 1, \dots, \tau\). Define \(\hat{t}\) to be the minimum index \(t\) so that \(r_t \ge \frac{1}{4} d_{s_i t_i}\), and we redefine \(r_t = \frac{1}{4} d_{s_i t_i}\). Then note that the balls of radius \(r_i\) around \(s_i\) and \(t_i\) don't intersect, so that \(B(s_i, r_t) \cap B(t_i, r_t) = \emptyset\). See Figure 15.1 for an illustration. Since \(|B(s_i, r_{t-1})| \ge 2^{t-1}\) and \(|B(s_i, r_{t-1})| \ge 2^{t-1}\) and these balls also don't intersect, if \(\hat{t} = \tau\), then \(|B(s_i, r_\hat{t})| = |B(t_i, r_\hat{t})| = 2^{\tau-1}\) as there are \(2^{\tau-1}\) vertices total in \(T\).
+
+The idea of the proof is to show that for any \(\ell = 1, \dots, L\) and \(t = 1, \dots, \hat{t}\), the randomly chosen set \(A_{\ell t}\) has a constant probability of having an intersection with the ball of radius \(r_{t-1}\) around one of terminals \(s_i, t_i\) and also having no intersection with the ball of radius \(r_t\) around the other terminal. Then with constant probability, the distance from one terminal to \(A_{\ell t}\) is at most \(r_{t-1}\) and the distance from the other terminal to \(A_{\ell t}\) is at least \(r_t\), or \(|d(s_i, A_{\ell t}) - d(t_i, A_{\ell t})| \ge r_t - r_{t-1}\). By applying a Chernoff bound (from Section 5.10), we will be able to show that with high probability that for \(t = 1, \dots, \hat{t}\), \(\sum_{\ell=1}^L |d(s_i, A_{\ell t}) - d(t_i, A_{\ell t})| \ge \Omega(L(r_t - r_{t-1}))\). This will allow us to conclude that with high probability,
+
+```
+\|f(s_i) - f(t_i)\|_1 \ge \sum_{t=1}^{\hat{t}} \sum_{\ell=1}^L |d(s_i, A_{\ell t}) - d(t_i, A_{\ell t})|
+\ge \sum_{t=1}^{\hat{t}} \Omega(L(r_t - r_{t-1}))
+= \Omega(L r_\hat{t})
+= \Omega(L d_{s_i t_i}).
+```
+
+Note that we only need to show the statement for \(t\) from 1 to \(\hat{t}\), not from 1 to \(\tau\); since the sum of \(r_t - r_{t-1}\) telescopes to \(r_\hat{t} = \Omega(d_{s_i t_i})\), this is sufficient.
+
+Assume that the ball around \(s_i\) defines the radius \(r_t\) so that \(|B(s_i, r_t)| = 2^t\) but \(|B^o(s_i, r_t)| < 2^t\); otherwise, we can switch the roles of \(s_i\) and \(t_i\) in the following discussion. Consider the event \(E_{t\ell}\), which occurs when the randomly chosen set \(A_{\ell t}\) has \(A_{\ell t} \cap B^o(s_i, r_t) = \emptyset\) and \(A_{\ell t} \cap B(t_i, r_{t-1}) \neq \emptyset\). If \(E_{t\ell}\) occurs, then it must be the case that \(d(s_i, A_{\ell t}) \ge r_t\) and \(d(t_i, A_{\ell t}) \le r_{t-1}\), which in turn implies that \(|d(s_i, A_{\ell t}) - d(t_i, A_{\ell t})| \ge r_t - r_{t-1}\). We want to show that \(\text{Pr}[E_{t\ell}]\) is at least some constant. For notational simplicity, define \(G = B(s_i, r_{t-1})\) (the "good set"), \(B = B^o(s_i, r_t)\) (the "bad set"), and \(A = A_{\ell t}\). Then we know that \(|G| \ge 2^{t-1}\) by the definition

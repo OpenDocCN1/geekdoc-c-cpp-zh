@@ -1,0 +1,1 @@
++   John Farrier, Demystifying Floating Point, CppCon, Bellevue, WA, USA, Sept. 24, 2015. Available online at https://youtu.be/k12BJGSc2Nc.

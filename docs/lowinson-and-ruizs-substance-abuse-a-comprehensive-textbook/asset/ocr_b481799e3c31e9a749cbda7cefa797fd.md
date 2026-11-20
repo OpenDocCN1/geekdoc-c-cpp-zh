@@ -1,0 +1,17 @@
+more research, teaching and training in schools, and more investment into treatment quality.
+
+Implications for the Treatment of Substance Use Disorders – As illustrated in this brief discussion there is a clear need for primary care involvement and, in turn, first-line treatments that can be attractive to patients, practically applied by physicians and reimbursed by insurers. Research over the past 10 years has provided effective screening and brief interventions for emerging substance use problems, and a number of FDA-approved medications for the first-line treatment of mild-to-moderate addictions within an office-based setting. Because of these scientific developments and because healthcare reform legislation now demands it, primary care providers will soon begin to learn to recognize and provide appropriate treatments for the full range of “substance use disorders.”
+
+Of course, there are important hurdles that remain. Most practicing primary care physicians, nurses, and pharmacists will have to become educated and trained, as most did not receive adequate education in their schools or residency programs. Existing providers will require support and technical assistance from the relatively small number of primary care providers who are experienced in substance abuse treatment.
+
+Traditional specialty treatment programs will also have to change their practices. Many will find new lines of business from medical referrals. Medically referred patients are likely to have a different constellation of health and social problems than those now referred from the legal system. Those patients and their referring physicians will likely demand new types of services and different types of information exchange; most
+
+primary care physicians will expect regular reports of progress and the assurance of referral back to them for continuing care and management. Thus, traditional specialty care treatment programs will likely have to learn a new language and a new working format and culture—but those who develop these new skills are likely to see a new line of clinical business.
+
+Pharmaceutical firms may have to assist primary and specialty care providers in using addiction treatment medications. Early successful experiences may prompt a market for more and even better medications to assist these providers in managing previously undiagnosed substance use disorders—often in their existing patients. Electronic health record providers will have to work out the complicated issues surrounding the collection and exchange of information on patient alcohol and other drug use in a way that maintains patient privacy but enhances patient safety.
+
+Conclusion – These broad and important implications from the suggested integration of care for “substance use disorders” into primary care set a historic context for the publication of the fifth edition of Lowinson and Ruiz’s Substance Abuse: A Comprehensive Textbook. The work presented in this edition is likely to be particularly relevant to the training and basic knowledge needs of both primary and specialty care providers as they face the challenges of integrating treatment for “substance use disorders” into mainstream healthcare in the coming years.
+
+A. Thomas McLellan, PhD
+The White House Office of National Drug Control Policy
+Washington, DC

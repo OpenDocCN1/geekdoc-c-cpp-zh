@@ -1,0 +1,58 @@
+
+in the past month compared to 21.5% of women, while 56% of men and 46% of women reported binge or heavy alcohol use.
+
+## Race and Ethnicity
+
+Rates of illicit drug use in the past month in 2007 for persons aged 12 and older were 4.2% for Asians, 6.6% for Hispanics, 8.2% for whites, 9.5% for blacks, and 12.6% for American and Alaskan Natives (2). Though current use of illicit drugs by black adults roughly equals that of whites, black adolescents have always had substantially lower rates of illicit drug use and cigarette smoking than whites (3). Hispanic adolescents also have lower rates than whites except for some drugs in both the 8th and 12th grades.
+
+The race/ethnicity age crossover effect refers to the consistent finding that despite varying rates of use across racial groups during adolescence and young adulthood, by the mid-thirties such rates are roughly equivalent. Analysis of NSDUH data from 1999 to 2002 suggests that this difference between black and white substance use can be explained by sociodemographic factors, such as patterns of availability and exposure in adulthood (8). When sociodemographic factors are controlled, the crossover effect between whites and blacks disappears and the rates of illegal drug use among black men and heavy drinking among black women are lower than among whites. ATOD use has different meanings and functions for specific subgroups, and risk and protective factors relevant to such use may operate differently across ethnic/racial subgroups (9).
+
+National civilian use rates are inconsistent with those of different racial/ethnic groups in treatment and prison settings. Treatment admissions for marijuana, the most commonly used illicit drug, were 13.5% white and 21.9% black in 2007 (10).
+
+## Drug Users and Drug-Related Offenders in the Criminal Justice System
+
+Substance abuse or dependence among individuals involved in the criminal justice system, incarcerated or otherwise, is more than four times that of the general population (11). A large proportion of the incarcerated are presumed to have a substance abuse disorder, with a range from half to more than two-thirds (12, 13). In 2004, 53% of state and 45% of federal inmates met DSM-IV criteria for abuse or dependence (14). Some 32% of state and 26% of federal prisoners in 2004 had used a psychoactive drug at the time they committed their crimes (15).
+
+Some 2.3 million Americans are behind bars; the United States has 5% of the world’s population but nearly 25% of its prisoners (16). From 2000 to 2006, persons incarcerated in federal prisons increased by 5% and by another 1.7% from 2006 to 2007 (17). The sharp increase in U.S. prison inmates since the 1980s has resulted from changes in law enforcement and sentencing procedures. Drug offenders accounted for 24.9% of federal prisoners in 1980, 52.2% in 1990, increased to 60.7% in 1994 and 1995, and declined to 54.1% in 2004 (18). The proportion of drug offenders in federal prisons increased by 4% from 2000 to 2006 and by another 1.7% from 2006 to 2007 (17). In state prisons in 2007, drug offenders represented 19.5% of the total population and 15.4% of white prisoners, compared to 22.5% of black and 21.3% of Hispanic prisoners.
+
+Most correctional facilities offering substance abuse programs are less likely to involve clinical treatment than education and awareness activities, offered in 74% of prisons and 61% of jails, or low-intensity group counseling (for less than 4 hours per week), offered in 55% of prisons and 60% of jails (19). However, less than a quarter of those incarcerated actually have access to these services and few correctional agencies have the means to identify the offender pool needing treatment.
+
+## The Life Cycle and Substance Use
+
+The concept of “maturing out” of narcotic addiction directed attention to the relationship between substance use and the life cycle (20). Different subgroups appear to have different rates of loosening and/or maintaining their ties to a substance. Such rates are associated with a range of social and individual variables (21). Current drug use has consistently reached a peak in late adolescence and young adulthood and then declined dramatically. In 2007, current use of any illicit drug was 3.3% for ages 12 or 13, 8.9% for those 14 or 15, 16% for those 16 or 17, and 21.6% for those 18 to 20 (2). For persons aged 21 to 25, rates decline to 18.5% and for those 26 to 34 to 10.9%. Current drug use continues to decline further with age to 4.1% for those 55 to 59, 1.9% for those 60 to 64, and 0.7% for those 65 and older.
+
+Across age groups, the highest rates of past month illicit drug use are associated with heavy alcohol use (defined as 5 or more drinks on the same occasion on each of 5 days in the past 30 days); rates decline for binge alcohol users (defined as 5 or more drinks on the same occasion) who are not heavy users and also for alcohol users who do not binge (2). Concurrent alcohol and illicit drug use declines consistently with age: in 2007, for persons aged 12 to 17, 60.1% of heavy drinkers used illicit drugs, 48.4% of those aged 18 to 25 did so, along with 22.8% of the 26+ age group.
+
+Epidemiological research has recently examined the association between population-based factors and the life cycle of drug use, showing how some common sociodemographic factors have a different impact on the transitions in drug use careers (22). Birth cohort was strongly associated with access and opportunity to try drugs for the first time, as well as to remission from drug use disorders. However, birth cohort was not associated with transition to abuse or dependence. The specific type of drug and individual history of drug use were strongly associated with transition from use to abuse and to dependence. Women abusers were more likely than men to transition to dependence but also more likely to transition to remission.
+
+Employment status is a significant predictor of past month illicit drug use and is related to age. In 2007, for unemployed persons aged 18 or older, the rate of past month use was 18.3% but 8.4% for those employed full time and 10.1% for those employed part time (2). However, studies since the early 1970s have shown that some occupational environments involve factors that increase the risk of substance misuse (23). Notably, physicians and other medical workers have had historically higher rates and/or different patterns of substance abuse because of the combination of access to and knowledge about drugs, including a sense of invulnerability to potential drug problems, and the unique pressures and role strain related to medical work conditions (24). Research has shown higher rates of nonprescription use of certain drugs among physicians (25), anesthesiology residents (26), nurses (27), pharmacists (28), and hospital employees with access to drugs (29).
+
+## Geographic Factors
+
+Local and regional variation can be best explained by factors such as different populations, social class and subcultural differences, proportion of age groups, and climate. In 2007, 8.3% of those aged 12 or older reported past month illicit drug use in large metropolitan areas but only 4.1% did so in rural areas (2). Rates of current cigarette use for those 12 and above in 2007 are lower in large urbanized metropolitan areas (22.7%) than in small metropolitan areas (24.8%), urbanized non-metropolitan areas (28%), and in less urbanized nonmetropolitan areas (29.5%).
+
+In 2007, illicit drug use was 9.3% in the West, 7.9% in the Midwest, 7.8% in the Northeast, and 7.4% in the South (2). Methamphetamine’s history of high prevalence in the West stretches back to the 1960s. Between 2002 and 2005, 1.2% in the West reported using it in the past year as opposed to 0.5% in the Midwest and South and 0.1% in the Northeast (30). Not only are there strong regional preferences for types of alcoholic beverages but rates of use also vary: in 2007, for those aged 12 and above, past month alcohol use was lower in the South (46.8%) and West (50.8%) than in the Northeast (56%) and Midwest (54.6%) (2).
+
+## COMORBIDITY
+
+### Mental Health
+
+Since the 1990s, there has been growing interest in the comorbidity of drug use disorders with each other and with psychiatric syndromes, such as depression, antisocial personality disorder, generalized anxiety disorder, and mood disorders (31). In 2007, among people with drug abuse or dependence aged 18 or older, past month use of alcohol or illicit drugs was 8.8% among those who had a major depressive episode in the past year compared to 2.1% who had not (2). For alcohol alone, past month use was reported by 17% of those who had a major depressive episode in the past year compared with 7% who had not.
+
+Comorbidity research was facilitated in part by the DSM-IV because it categorized co-occurring disorders as primary (31). Most people with substance abuse disorders do not receive treatment, and treatment disparities exist among those at high risk even though they have disability and co-occurring disorders (31,33). In the preparation of DSM-V, some researchers argue that further refinement of primary co-occurring disorders would improve clinical reliability and encourage longitudinal research (32,33).
+
+### HIV and HCV
+
+Since the advent of human immunodeficiency virus (HIV) in the early 1980s, men who have unprotected sex with men (MSM) have accounted for the vast majority of cases; the next largest group consists of injection drug users (IDUs) and their mostly female sexual partners. HIV incidence has declined dramatically from the late 1980s. Although HIV increased slightly among MSM since the 1990s, it continued to decline among IDUs. For the estimated annual incidence of HIV between 2003 and 2006, approximately 56% are MSM, 11% are IDUs, and 3% are both MSM and IDUs (34).
+
+In 2008, all 50 states began reporting new HIV diagnoses to the CDC and relatively new assay technology makes it possible to determine the recency of infection. Since the late 1990s, HIV incidence among IDUs has dropped 80% because of the growth of syringe exchange programs (SEPs), decriminalization and availability of syringes, and education/awareness programs of needle sharing and cleaning (34).
+
+Since the 1990s, there has been concern about the association between noninjection illicit drug and alcohol use and sexual transmission of HIV and other infections among MSM. In particular, the increasing popularity of methamphetamine among certain segments of gay men has been associated with increasing rates of sexually transmitted infection (35). The connection between substance abuse and behaviors that facilitate transmission among those who are already HIV infected remains a growing concern (36).
+
+The vast majority of hepatitis C virus (HCV) cases in the United States are from IDUs. HCV incidence peaked in the mid to late 1990s and then declined substantially from 5.2 cases per 100,000 population in 1995 to 0.5 in 2007 among the age group that historically had the highest rates of infection (25–39 years) (37). The drop in HCV incidence could be attributable to the growth of services, however limited, that provide or enable access to clean syringes and information about cleaning and sharing needles. Still, the prevalence of chronic HCV in 2007 was substantial, with approximately 3.2 million persons infected, largely among those aged 40 to 49, most of whom were likely infected through needle use in the 1970s and 1980s.
+
+## SUBSTANCES
+
+### Alcohol
+
+Alcohol is the most commonly used psychoactive substance in the United States. NSDUH reported that 60.8% of Americans 26 and older were current alcohol users in 2007 (2).

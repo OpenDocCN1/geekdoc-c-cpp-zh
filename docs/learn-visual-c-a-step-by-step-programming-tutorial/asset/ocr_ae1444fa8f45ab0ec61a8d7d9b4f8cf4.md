@@ -1,0 +1,1 @@
+change your mind immediately after deleting a control by choosing the **Undo** option under the **Edit** menu.

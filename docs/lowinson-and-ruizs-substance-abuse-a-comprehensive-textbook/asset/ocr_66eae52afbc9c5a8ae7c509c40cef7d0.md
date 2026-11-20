@@ -1,0 +1,23 @@
+| Approach | Focus | Methods |
+| :--- | :--- | :--- |
+| Information dissemination | Increase knowledge of drugs, their effects, and the consequences of use; promote antidrug use attitudes | Didactic instruction, discussion, audio/video presentations, displays of substances, posters, pamphlets, school assembly programs |
+| Affective education | Increase self-esteem, responsible decision making, interpersonal growth; generally include little or no information about drugs | Didactic instruction, discussion, experiential activities, group problem-solving exercises |
+| Alternatives | Increase self-esteem, self-reliance; provide variable alternatives to drug use; reduce boredom and sense of alienation | Organization of youth centers, recreational activities; participation in community service projects; vocational training |
+| Resistance skills | Increase awareness of social influence to smoke, drink, or use drugs; develop skills for resisting substance use influences; increase knowledge of immediate negative consequences; establish nonsubstance use norms | Class discussion; resistance skills training; behavioral rehearsal; extended practice via behavioral “homework”; use of same-age or older peer leaders |
+| Competence enhancement | Increase decision making, personal behavior change, anxiety reduction, and communication, social, and assertive skills; apply generic skills to resist substance use influences | Class discussion; cognitive–behavioral skills training (instruction, demonstration, practice, feedback, reinforcement) |
+
+use or on intentions to engage in tobacco, alcohol, or drug use in the near future (24). As such, the evaluation studies refute the basic assumption of the information dissemination model: that increased knowledge alone is sufficient for behavior change. Furthermore, research in health communications has found that fear appeals used as part of informational approaches are generally not effective in changing behavior, although these approaches as well may contribute to change in attitudes about drug use. It is also clear that appeals to the immorality of substance use are unlikely to be persuasive to students at highest risk for substance use.
+
+Considering the complex etiology of substance abuse, it is not surprising that approaches that rely on the provision of factual information are ineffective. Information dissemination approaches are inadequate because they are too narrow in their focus and are based on an incomplete understanding of the factors promoting substance use and abuse. Although knowledge about the negative consequences of substance use is important, it is only one of many factors considered to play a role in the initiation of substance use among adolescents.
+
+# Affective Education
+
+Substance abuse prevention efforts have also used affective education approaches, which are based on a different set of assumptions than information dissemination approaches. Less emphasis is placed on factual information about the adverse consequences of substance abuse, and more emphasis is
+
+placed on students’ personal and social development. Affective education approaches focus on increasing self-understanding and acceptance through activities such as values clarifications and responsible decision making; improving interpersonal relations by fostering effective communication, peer counseling, and assertiveness; and increasing students’ abilities to fulfill their basic needs through existing social institutions. A common component of many affective education programs is the inclusion of norm-setting messages concerning responsible substance use.
+
+The results of evaluation studies testing the effectiveness of affective education approaches have been as discouraging as evaluations of informational approaches. Although affective education approaches have, in some instances, been able to demonstrate an impact on one or more of the correlates of substance use, they have not produced an impact on substance use behavior (25). While some of the components of affective education that focus on personal skills (e.g., communication and assertiveness) may be helpful as part of a larger prevention strategy, they are not effective in changing drug use behavior when emphasized on their own.
+
+# Alternatives
+
+One method of preventing substance abuse that has been a part of both community-based and school-based interventions has been to restructure part of the adolescent’s environment to provide them with alternatives to substance use and activities associated with substance use. Several different alternatives approaches have been developed. The original

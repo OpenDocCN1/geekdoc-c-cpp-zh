@@ -1,0 +1,19 @@
+We can now prove the desired theorem on the hardness of the set cover problem.
+
+# Theorem 16.32: There is no $(\frac{1}{32} \log N)$-approximation algorithm for the unweighted set cover problem (where $N$ is size of the ground set of elements) unless each problem in NP has an algorithm running in time $O(n^{O(\log \log n)})$ time.
+
+Proof. Given the label cover instance $(V_1, V_2, E)$ with label sets $|L_1|$ and $|L_2|$, we set $h = \log|E||L_1|$ and $t = |L_1|$. Then the size of the partition system has $s = |U| = 2^{2h+2}t^2 = 4(|E||L_1|^2)|L_1|^2 = 4|E|^2|L_1|^4$. By construction of the set cover instance, the size of the ground set is $N = |E||U| = 4|E|^3|L_1|^4 \le (|E||L_1|)^4$ if $|E| \ge 4$; then $h \ge \frac{1}{4} \log N$. Given an instance of the label cover problem in which all edges are satisfiable, we know that there is a solution to the set cover instance in which we need $|V_1| + |V_2|$ sets. If for such instances we can obtain a set cover of size at most $\frac{h}{8}(|V_1| + |V_2|)$, then by Lemma 16.34 we can obtain a solution to the maximization version of the label cover problem satisfying at least $2/h^2 > 1/\log^2(|L_1||E|)$ fraction of the edges; this will allow us to distinguish between instances of the label cover problem in which all of the edges are satisfiable and at most a $1/\log^2(|L_1||E|)$ fraction of edges are satisfiable. If we have an approximation algorithm for the unweighted set cover problem with performance guarantee at most $h/8$ we can distinguish such instances in polynomial time. Note that $h/8 = \frac{1}{8} \log|E||L_1| \ge \frac{1}{32} \log N$. Thus by Lemma 16.33, there cannot be an approximation algorithm for the unweighted set cover problem with performance guarantee $\frac{1}{32} \log N$ unless each problem in NP has an algorithm running in time $O(n^{O(\log \log n)})$.
+
+To finish the hardness result for the set cover problem, we need to give the construction of the partition system. There is a deterministic algorithm for constructing systems of size $2^{2h+2}t^2$; however, we give a simpler randomized algorithm that needs a somewhat smaller size.
+
+# Lemma 16.35: Given $h$ and $t$, there is a randomized algorithm for constructing a partition system of size $s = 2^h h \ln(4t) \le 2^{2h+2}t^2$ with high probability.
+
+Proof. We pick each set $A_i$ uniformly at random from the set $2^U$ of all possible subsets of $U$. Suppose we select one particular set of $h$ indices $i_1 < i_2 < \cdots < i_h$ and sets $B_{i_j}$ such that for each $j$ either $B_{i_j} = A_{i_j}$ or $B_{i_j} = \bar{A}_{i_j}$. There are $\binom{h}{2}^h$ ways to select these indices and choose the sets $B_{i_j}$. For a given choice, consider the probability that $\bigcup_{j=1}^h B_{i_j} = U$. By the random construction of the sets $A_i$, the probability that any given $u \in U$ is in this union is independent of the probability that any other $u' \in U$ is in the union. The probability that $u \notin \bigcup_{j=1}^h B_{i_j}$ is the probability that for each index $j$, for the pair $(A_{i_j}, \bar{A}_{i_j})$ the element $u$ is not in the set we choose. For each pair, the probability that $u$ is not in the chosen set is $1/2$, and so the probability is $1/2^h$. Thus
+
+\(\text{Pr} \left[ \bigcup_{j=1}^h B_{i_j} = U \right] = \left( 1 - \frac{1}{2^h} \right)^s.\)
+
+Thus the probability that the sets $A_i$ do not form a partition system is at most
+
+\(\binom{t}{h} 2^h \left( 1 - \frac{1}{2^h} \right)^s \le (2t)^h e^{-s/2^h} = (2t)^h \cdot e^{-h \ln(4t)} \le \frac{1}{2^h}.\)
+
+Given a choice of $h = \log |L_1||E|$, the sets $A_i$ form the desired partition system with probability at least $1 - \frac{1}{|E||L_1|}$.

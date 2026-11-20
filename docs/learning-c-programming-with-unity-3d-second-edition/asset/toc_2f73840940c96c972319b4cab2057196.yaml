@@ -1,0 +1,107 @@
+level_changes:
+- line: 15376
+  before: 1
+  after: 2
+- line: 45
+  before: 3
+  after: 4
+- line: 51
+  before: 3
+  after: 4
+- line: 59
+  before: 3
+  after: 4
+- line: 65
+  before: 2
+  after: 3
+- line: 79
+  before: 2
+  after: 3
+- line: 338
+  before: 3
+  after: 2
+- line: 445
+  before: 3
+  after: 4
+- line: 749
+  before: 3
+  after: 4
+- line: 1237
+  before: 3
+  after: 2
+- line: 15386
+  before: 2
+  after: 3
+- line: 25090
+  before: 2
+  after: 3
+- line: 25147
+  before: 2
+  after: 3
+- line: 25173
+  before: 2
+  after: 3
+text_changes:
+- line: 5136
+  before: 4.1.1.4 大于和小于运算符
+  after: 4.11.4 大于和小于运算符
+- line: 5206
+  before: 4.1.1.5 逻辑与和或运算符
+  after: 4.11.5 逻辑与和或运算符
+- line: 5292
+  before: 4.1.1.6 If 和分支
+  after: 4.11.6 If 和分支
+- line: 8862
+  before: 5.1.2.3 逐字字符串：@
+  after: 5.12.3 逐字字符串：@
+- line: 13364
+  before: 6.1.7.3 探索
+  after: 6.17.3 探索
+- line: 13393
+  before: 6.1.7.4 综合运用
+  after: 6.17.4 综合运用
+- line: 13433
+  before: 6.1.7.4.1 断点，观察继承
+  after: 6.17.4.1 断点，观察继承
+- line: 14316
+  before: 6.2.1.1 GetType()
+  after: 6.21.1 GetType()
+- line: 14477
+  before: 6.2.1.3 类型别名
+  after: 6.21.3 类型别名
+- line: 14500
+  before: 6.2.1.4 装箱和拆箱
+  after: 6.21.4 装箱和拆箱
+- line: 14871
+  before: 6.2.3.2 扩展函数
+  after: 6.23.2 扩展函数
+- line: 14945
+  before: 6.2.3.3 抽象
+  after: 6.23.3 抽象
+- line: 14949
+  before: 6.2.3.3.1 基本示例
+  after: 6.23.3.1 基本示例
+- line: 15028
+  before: 6.2.3.4 抽象：抽象
+  after: 6.23.4 抽象：抽象
+- line: 15083
+  before: 6.2.3.5 将此付诸实践
+  after: 6.23.5 将此付诸实践
+- line: 15176
+  before: 6.2.3.6 我们学到了什么
+  after: 6.23.6 我们学到了什么
+- line: 15209
+  before: 6.2.4 构建游戏——第 5 部分
+  after: 6.24 构建游戏——第 5 部分
+- line: 15213
+  before: 6.2.4.1 生成房间
+  after: 6.24.1 生成房间
+- line: 20133
+  before: 7.17.2. Clearing Events or Delegates
+  after: 7.17.2 Clearing Events or Delegates
+- line: 20591
+  before: 7.18.2. 设置计时器
+  after: 7.18.2 设置计时器
+- line: 21242
+  before: 7.19.6. 我们学到了什么
+  after: 7.19.6 我们学到了什么

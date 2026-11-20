@@ -1,0 +1,83 @@
+level_changes:
+- line: 7418
+  before: 3
+  after: 1
+- line: 7428
+  before: 3
+  after: 1
+- line: 7438
+  before: 3
+  after: 1
+- line: 7444
+  before: 3
+  after: 1
+- line: 7453
+  before: 3
+  after: 1
+- line: 7468
+  before: 3
+  after: 1
+- line: 7476
+  before: 3
+  after: 1
+- line: 7486
+  before: 3
+  after: 1
+- line: 7496
+  before: 2
+  after: 1
+- line: 7498
+  before: 3
+  after: 1
+- line: 7505
+  before: 3
+  after: 1
+- line: 7510
+  before: 3
+  after: 1
+- line: 7516
+  before: 3
+  after: 1
+- line: 7523
+  before: 3
+  after: 1
+- line: 7529
+  before: 3
+  after: 1
+- line: 7534
+  before: 3
+  after: 1
+- line: 7541
+  before: 3
+  after: 1
+- line: 7549
+  before: 3
+  after: 1
+- line: 7551
+  before: 2
+  after: 1
+- line: 16310
+  before: 2
+  after: 1
+- line: 16312
+  before: 3
+  after: 2
+- line: 21904
+  before: 3
+  after: 2
+text_changes:
+- line: 7569
+  before: 1.1 近似算法的是什么和为什么
+  after: 1.1 近似算法是什么和为什么
+- line: 8297
+  before: Proof. Suppose that the theorem is false, and consider an input that provides
+    a counterexample to the theorem. For ease of notation, assume that $p_1 \ge \cdots
+    \ge p_n\`.
+  after: Proof. Suppose that the theorem is false, and consider an input that provides
+    a counterexample to the theorem. For ease of notation, assume that $p_1 \ge \cdots
+    \ge p_n$.
+- line: 8299
+  before: 证明. 假设定理不成立，并考虑一个为定理提供反例的输入。为了记号方便，假设 $p_1 \ge \cdots \ge p_n\`$。首先，我们可以假设最后完成的作业确实是列表中的最后一个（也是最小的）作业。这不失一般性：对于任何最后完成的作业
+    $\ell\`$ 不是最小的反例，只需省略所有作业 $\ell+1, \dots, n\`$，就可以得到一个更小的反例；产生的调度方案长度相同，而缩减输入的最优值不会更大。因此，缩减的输入也是一个反例。
+  after: 证明. 假设定理不成立，并考虑一个为定理提供反例的输入。为了记号方便，假设 $p_1 \ge \cdots \ge p_n$。首先，我们可以假设最后完成的作业确实是列表中的最后一个（也是最小的）作业。这不失一般性：对于任何最后完成的作业
+    $\ell$ 不是最小的反例，只需省略所有作业 $\ell+1, \dots, n$，就可以得到一个更小的反例；产生的调度方案长度相同，而缩减输入的最优值不会更大。因此，缩减的输入也是一个反例。

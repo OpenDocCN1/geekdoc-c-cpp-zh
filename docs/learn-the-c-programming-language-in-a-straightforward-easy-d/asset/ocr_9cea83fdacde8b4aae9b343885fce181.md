@@ -1,0 +1,10 @@
+For False-Positive Results'. The flaws in the Corman-Drosten test included the following:
+
++   - The test is non-specific because of erroneous design
++   - Results are enormously variable
++   - The test is unable to discriminate between the whole ‘virus’ and viral fragments
++   - It doesn't have positive or negative controls
++   - The test lacks a standard operating procedure
++   - It is unsupported by proper peer view
+
+The scientists said the PCR ‘Covid’ testing protocol was not founded on science and they demanded the Corman-Drosten paper be retracted by Eurosurveillance. They said all present and previous Covid deaths, cases, and ‘infection rates’ should be subject to a massive retroactive inquiry. Lockdowns and travel restrictions should be reviewed and relaxed and those diagnosed through PCR to have ‘Covid-19’ should not be forced to isolate. Dr Kevin Corbett, a health researcher and nurse educator with a long academic career producing a stream of peer-reviewed publications at many UK universities, made the same point about the PCR test debacle. He said of the scientists’ conclusions: ‘Every scientific rationale for the development of that test has been totally destroyed by this paper. It’s like Hiroshima/Nagasaki to the Covid test.’ He said that China hadn’t given them an isolated ‘virus’ when Drosten developed the test. Instead they had developed the test from a sequence in a gene bank.’ Put another way ... they made it up! The scientists were supported in this contention by a Portuguese appeals court which ruled in November, 2020, that PCR tests are unreliable and it is unlawful to quarantine people based solely on a PCR test. The point about China not providing an isolated virus must be true when the ‘virus’ has never been isolated to this day and the consequences of that will become clear. Drosten and company produced this useless ‘protocol’ right on cue in January, 2020, just as the ‘virus’ was said to

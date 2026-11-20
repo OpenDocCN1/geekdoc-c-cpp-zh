@@ -1,0 +1,4 @@
+```
+func didBeginContact(contact: SKPhysicsContact) {
+}
+```

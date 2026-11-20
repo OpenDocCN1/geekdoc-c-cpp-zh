@@ -1,0 +1,5 @@
+# Exercise 7-2
+
+# 'Recent Files' Menu Option
+
+Under the File menu on nearly every application (that opens files) is a list of the four most recently-used files (usually right above the Exit option). Modify your information tracker (Exercise 7-1) to implement such a feature. This is not trivial -- there are lots of things to consider. For example, you'll need a file to store the last four file names. You need to open that file and initialize the corresponding menu entries when you run the application -- you need to rewrite that file when you exit the application. You need logic to re-order file names when a new file is opened or saved. You need logic to establish new menu items as new files are used. You'll need additional error-trapping in the open procedure, in case a file selected from the menu no longer exists. Like I said, a lot to consider here.

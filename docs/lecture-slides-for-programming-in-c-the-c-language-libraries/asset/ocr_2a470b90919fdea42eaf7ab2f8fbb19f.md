@@ -1,0 +1,1 @@
++   $\log_2 n \in \Theta(\log_b n)$ for all $b > 1$ (i.e., base of logarithm does not impact asymptotic analysis)

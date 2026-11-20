@@ -1,0 +1,19 @@
+Proof. The proof is quite simple. For any input with $n \ge 2$, start with the optimal tour. Delete any one edge from the tour. The result is a spanning tree (albeit a very special one), and this costs no more than the optimal tour. But the minimum spanning tree must cost no more than this special tree. Hence, the cost of the minimum spanning tree is at most the cost of the optimal tour.
+
+By combining these observations, we can obtain the following result with just a bit more work.
+
+# **Theorem 2.11:** _The nearest addition algorithm for the metric traveling salesman problem is a 2-approximation algorithm._
+
+Proof. Let $S_2, S_3, \dots, S_n = \{1, \dots, n\}$ be the subsets identified at the end of each iteration of the nearest addition algorithm (where $|S_\ell| = \ell$), and let $F = \{(i_2, j_2), (i_3, j_3), \dots, (i_n, j_n)\}$, where $(i_\ell, j_\ell)$ is the edge identified in iteration $\ell - 1$ (with $i_\ell \in S_{\ell-1}, \ell = 3, \dots, n$). As indicated above, we also know that $(\{1, \dots, n\}, F)$ is a minimum spanning tree for the original input, when viewed as a complete undirected graph with edge costs. Thus, if OPT is the optimal value for the TSP input, then
+
+$$\text{OPT} \ge \sum_{\ell=2}^n c_{i_\ell j_\ell}.$$
+
+The cost of the tour on the first two nodes $i_2$ and $j_2$ is exactly $2c_{i_2 j_2}$. Consider an iteration in which a city $j$ is inserted between cities $i$ and $k$ in the current tour. How much does the length of the tour increase? An easy calculation gives $c_{ij} + c_{jk} - c_{ik}$. By the triangle inequality, we have that $c_{jk} \le c_{ji} + c_{ik}$ or, equivalently, $c_{jk} - c_{ik} \le c_{ji}$. Hence, the increase in cost in this iteration is at most $c_{ij} + c_{ji} = 2c_{ij}$. Thus, overall, we know that the final tour has cost at most
+
+$$2 \sum_{\ell=2}^n c_{i_\ell j_\ell} \le 2 \text{OPT},$$
+
+and the theorem is proved.
+
+In fact, this algorithm can be viewed from another perspective. Although this new perspective deviates from viewing the algorithm as a “greedy” procedure, this approach ultimately leads to a better algorithm. First we need some graph-theoretic preliminaries. A graph is said to be _Eulerian_ if there exists a permutation of its edges of the form $(i_0, i_1), (i_1, i_2), \dots, (i_{k-1}, i_k), (i_k, i_0)$; we will call this permutation a _traversal_ of the edges, since it allows us to visit every edge exactly once. A graph is Eulerian if and only if it is connected and each node has even degree (where the degree of a node $v$ is the number of edges with $v$ as one of its endpoints). Furthermore, if a graph is Eulerian, one can easily construct the required traversal of the edges, given the graph.
+
+To find a good tour for a TSP input, suppose that we first compute a minimum spanning tree (for example, by Prim’s algorithm). Suppose that we then replace each edge by two copies of itself. The resulting (multi)graph has cost at most $2\text{OPT}$ and is Eulerian. We can construct a tour of the cities from the Eulerian traversal of the edges, $(i_0, i_1), (i_1, i_2), \dots, (i_{k-1}, i_k), (i_k, i_0)$. Consider the sequence of nodes, $i_0, i_1, \dots, i_k$, and remove all but the first occurrence of each city in this sequence. This yields a tour containing each city exactly once (assuming we then return to $i_0$ at the end). To bound the length of this tour, consider two consecutive cities in this tour, $i_\ell$ and $i_m$. We have omitted $i_{\ell+1}, \dots, i_{m-1}$ because these cities have already been visited “earlier” in the tour. However, by the triangle inequality, the cost of the edge $c_{i_\ell i_m}$ can be upper bounded by the total cost of the edges traversed in the Eulerian traversal between

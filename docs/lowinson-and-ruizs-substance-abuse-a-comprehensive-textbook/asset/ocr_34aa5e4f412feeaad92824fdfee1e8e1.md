@@ -1,0 +1,29 @@
+users experience unpleasant physical side effects or a withdrawal syndrome marked by depression, irritability, anxiety, fatigue, and aggression (123). Unpleasant withdrawal symptoms during the initial days of abstinence from chronic amphetamine use can contribute to relapse or even suicidal ideation (124). Finally, the safety of prescribed stimulants was called into question recently, as Gould et al. (125) demonstrated an association between the use of stimulants and sudden unexplained death among children and adolescents. The potential for abuse and the side-effect profile of ATS underscores the prescribing clinician’s responsibility to educate patients about these medicines.
+
+# ## AMPHETAMINES AS MEDICATIONS
+
+# ### Clinical Indications
+
+Amphetamines and ATS have proven to be effective treatments in a variety of clinical situations. They are FDA-approved as pharmacotherapy ADHD and narcolepsy (126,127). ATS such as methylphenidate, mixed amphetamine salts, dextroamphetamine, and lisdexamfetamine are first-line treatments for ADHD. Amphetamines can also be used to augment antidepressant medications in treatment-resistant depression (128,129). Other uses of ATS include treatment of symptoms associated with traumatic brain injury and stroke (130). There is also evidence supporting the use of ATS as treatment for HIV-related neuropsychiatric symptoms (130). Use of ATS for weight loss is not encouraged by physicians largely due to the potential for dependence.
+
+# ## AMPHETAMINES AS DRUGS OF ABUSE
+
+# ### Evaluation and Treatment Approaches
+
+A variety of evidence-based psychotherapies and pharmacotherapies have been used for amphetamine dependence. We will briefly summarize the support for these treatments in the following section.
+
+# ### Behavioral Interventions for Amphetamine Dependence
+
+Trials of behavioral interventions for amphetamine dependence have produced promising results warranting further study. Both cognitive behavioral therapy (CBT) and contingency management (CM) have been shown to reduce methamphetamine use. CBT involves examining learning processes in order to reduce amphetamine use. The patient receiving CBT becomes skilled at recognizing situations associated with use, avoiding them when possible, or coping with them when necessary. CM provides tangible incentives like money-based vouchers or prizes, based on objective measures of drug abstinence. CBT is a prominent component of the Matrix Model, a 4-month, manualized, intensive outpatient therapy that combines CBT, psychoeducation, 12-step program participation, and positive reinforcement for behavioral change and treatment adherence (131). In a multisite clinical trial of 978 methamphetamine-dependent subjects, Rawson et al. (131) found that the Matrix Model was more
+
+effective as a 16-week treatment for methamphetamine dependence than standard treatments, as evidenced by increased treatment retention, methamphetamine-free urine drug screens, and periods of abstinence.
+
+Four recent clinical trials suggest that CM has promise as a behavioral intervention for amphetamine dependence. CM, using voucher-based reinforcers, was shown to improve treatment retention and increase periods of continuous abstinence when compared to standard CBT in a 16-week trial of 162 methamphetamine-dependent gay and bisexual men, demographic groups affected by methamphetamine’s recent surge in popularity (132). In another study of methamphetamine-dependent subjects that evaluated CM in conjunction with CBT and sertraline, subjects in the CM arm were significantly more likely than those not receiving CM to achieve a 3-week period of in-treatment abstinence (133). In a large 12-week study of 415 subjects dependent on methamphetamine or cocaine, CM outperformed treatment as usual with respect to treatment retention and abstinence in a community treatment setting (134). Similarly, in a 16-week study of a group of 171 subjects dependent on methamphetamine or cocaine, CM was shown to be more effective than CBT with respect to treatment retention and abstinence (135). Interestingly, the combination of CM and CBT did not produce an additive effect. This study demonstrated the potential of CM for engaging methamphetamine-dependent patients and helping them stay in treatment while achieving abstinence. The aforementioned clinical trials have produced intriguing results that necessitate further study.
+
+# ### Pharmacotherapy
+
+Despite promising results from preclinical studies, clinical studies have not produced reliably efficacious treatments for amphetamine dependence. Translation of preclinical models for amphetamine dependence into effective treatments has proven difficult, and the positive signals seen in animals have, for the most part, not been reproduced in humans. In addition, the inability to develop effective pharmacotherapies for amphetamine dependence makes it difficult to assess the validity of preclinical models. Many research groups have worked to develop medications for amphetamine dependence since methamphetamine use surged in the 1980s following the cocaine epidemic. Thus far, randomized controlled trials (RCTs) of multiple classes of medications have generated inconclusive results. The classes of medications evaluated in these trials were influenced, perhaps, by previous trials of medications studied for cocaine dependence. In addition to RCTs, open-label studies have been done with a variety of medications; these studies provide hope for the eventual identification of an effective medication for amphetamine dependence. We briefly summarize the results from clinical trials of medications for amphetamine dependence.
+
+# ### Antidepressants
+
+Antidepressants, including SSRIs and TCAs, have been studied as potential pharmacotherapies for amphetamine dependence for two important reasons. First, preclinical

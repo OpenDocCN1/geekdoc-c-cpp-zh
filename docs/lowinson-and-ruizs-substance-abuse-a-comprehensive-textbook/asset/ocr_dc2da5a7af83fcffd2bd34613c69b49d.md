@@ -1,0 +1,30 @@
+in 2007 were coded as drug related (7). Distributive crime also includes dealers fighting other dealers in fights over turf.
+
+There are intangible harms to our current drug policies as well. When a large number of people perform an act that is technically criminal, it reduces the legitimacy of the criminal code. Further, if arrest and incarceration are so common as to be routine features of life for certain families and communities, the stigma of violating social norms becomes reduced (14) and the bonds between a marginalized group and mainstream society are further weakened. A final intangible harm is the very large amount of suffering caused by long prison sentences, which disrupt families, relationships, and communities. Societal attitudes about drug use/abuse and the appropriate social response tend to go through cycles. Strong punitive responses calling for stiff penalties and prison instead of treatment are often followed by calls for relaxed enforcement, even legalization, and treatment instead of prison. We seem to be heading into that part of the pendulum swing. Occasionally the pendulum stops in the middle with a balanced approach of legal sanctions and treatment and prevention.
+
+# DEFINING TERMS
+
+Discussions about drug control policy can be filled with similar-sounding jargon. To help facilitate this chapter, we are using the following definitions:
+
++   - Legalization means removing laws prohibiting the sale of drugs.
++   - Decriminalization means removing drug-related offenses from the criminal code, while maintaining the illegality of drug use. Speeding and parking violations are examples of behaviors that are illegal without being criminal.
++   - Depenalization means reducing the severity of penalties for drug-related offenses.
++   - Harm reduction means accepting that irrespective of policy remedies, drugs will cause a certain amount of harm to the individual and to society, and that sound public policy should be based on reducing the amount of that harm rather than reducing use.
+
+However, some have argued that harm reduction should be parsed into two forms: micro-harm reduction and macro-harm reduction (15). Micro-harm reduction means reducing the harm per unit dose of drug, while macro-harm reduction means reducing aggregate harm caused by use of the drug. Thus, testing illicitly sold MDMA tablets (Ecstasy) at a dance club to ascertain the safety of their contents would be an example of micro-harm reduction. However, if this led to a greater sense of safety among potential tablet buyers, and more people were thus emboldened to participate in that drug market, this safety check could be inimical to macro-harm reduction. In other words, macro-harm reduction takes into the account the inherent danger in the drug and the prevalence of use. It has been noted that when people who favor legalization speak of harm reduction, they usually mean micro-harm reduction (16).
+
+This chapter is not meant to be a thorough exposition on drug control policy as a whole. We will not take on the broader topic of comprehensive drug policy reform.
+
+The relatively narrow focus of this chapter is on the clinical and societal implications of legalizing drugs.
+
+# PHILOSOPHICAL CONSIDERATIONS
+
+It would be impossible to write about the consequences of legalizing drugs without mentioning the philosophical bases from which parties approach this issue. These philosophies basically break down into two broad categories: deontologic and consequentialist.
+
+Deontologic arguments take their name from the Greek deont—“it is necessary.” These arguments are based in abstract notions of right and wrong. For the purposes of a discussion about drug legalization, there are two main types of deontologic arguments. The first of these are the moralistic arguments that drug use is fundamentally wrong and should be opposed on this ground. The sociologist Howard Becker writes of how when marijuana use was increasing in the middle part of the 20th century, “moral entrepreneurs” stigmatized the behavior and made a moral case for making marijuana illegal (17). There are also deontologic arguments for legalizing drugs as well. An example of such thought can be seen in the platform of the Libertarian Party, which writes: “Only actions that infringe on the rights of others can be properly termed crimes. We favor the repeal of all laws creating ‘crimes’ without victims, such as the use of drugs for medicinal or recreational purposes.” (18).
+
+Consequentialist philosophies are more concerned with the consequences of, rather than the motives behind, a given policy. A form of consequentialist thought that is widely known is utilitarianism, which postulates that sound policy maximizes the best result for the largest number of people. Consequentialist thought forms the basis of much of our public health law. As this is a textbook for clinicians and not moral philosophers, we will limit our discussion of American drug control policy to consequentialist orientations. Although many people do oppose or support drug legalization for purely ideological reasons, we are not prepared to debate the strengths and weaknesses of these perspectives. Our discussion will only focus on how drug legalization would affect utility for the population as a whole.
+
+# THEORETICAL BASIS FOR LEGALIZATION
+
+Consequentialist legalizers believe that, as harmful as addiction may be to individuals, the effect of policies attempting to control drug use lead to unintended consequences that are worse than what is likely to follow were drugs legalized. They note that because there will always be a demand for drugs, there will always be a supply of drugs. They speculate that efforts to reduce or control supply and demand are therefore illogic, create more harm than good, and are doomed to fail anyway. Moreover, a common feature of legalizer ideology is that once the drug trade is legalized it will be able to be taxed

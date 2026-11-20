@@ -1,0 +1,1 @@
+There is no distinct advantage in using a call by reference principle since distance(), area() and triarea() all are returning only one value when called.

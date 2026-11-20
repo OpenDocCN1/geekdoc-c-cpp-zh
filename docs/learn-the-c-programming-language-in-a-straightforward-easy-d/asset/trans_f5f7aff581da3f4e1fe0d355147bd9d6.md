@@ -1,0 +1,294 @@
+
+
+- 纳格哈马迪文献 ref1, ref2, ref3
+- 罗马天主教会 ref1, ref2
+- 萨巴蒂安派 ref1, ref2
+- 撒旦 ref1, ref2, ref3, ref4
+- 觉醒主义 ref1
+- **阶级** ref1, ref2
+- **气候变化骗局** ref1, ref2, ref3, ref4, ref5
+  - 21号议程/2030号议程 ref1, ref2, ref3
+  - 二氧化碳 ref1, ref2
+  - 罗马俱乐部 ref1, ref2, ref3, ref4, ref5
+  - 恐惧 ref1
+  - 资金 ref1
+  - 全球邪教 ref1
+  - 绿色新政 ref1
+  - 绿党 ref1
+  - 倒置 ref1
+  - 感知，控制 ref1
+  - PICC ref1
+  - 重新框架 ref1
+  - 温度，升高 ref1
+  - 联合国 ref1, ref2
+  - 维基百科 ref1
+  - 觉醒主义 ref1, ref2
+- **比尔·克林顿** ref1, ref2, ref3, ref4, ref5, ref6
+- **希拉里·克林顿** ref1, ref2, ref3
+- **云端** ref1, ref2, ref3, ref4, ref5, ref6, ref7
+- **罗马俱乐部和气候变化骗局** ref1, ref2, ref3, ref4, ref5
+- **认知疗法** ref1
+- **罗伊·科恩** ref1
+- **普通法** ref1
+  - 海事法 ref1
+  - 逮捕 ref1, ref2
+  - 合同法，成文法视为 ref1
+  - 公司实体，人视为 ref1
+  - 法律术语 ref1
+  - 海洋法 ref1
+  - 成文法 ref1
+- **共同目标领导力计划** ref1, ref2
+- 共产主义 ref1, ref2
+- 共病 ref1
+- **计算机生成病毒，**
+  - Covid-19 视为 ref1, ref2, ref3
+- **计算机模型** ref1, ref2, ref3, ref4, ref5
+- **连接** ref1, ref2, ref3, ref4
+- **意识** ref1, ref2, ref3, ref4
+  - 众主 ref1, ref2, ref3
+  - 扩展 ref1, ref2, ref3, ref4, ref5, ref6, ref7
+  - 经验 ref1
+  - 心脏 ref1
+  - 无限 ref1, ref2
+  - 宗教 ref1, ref2
+  - 自我认同 ref1
+  - 模拟论 ref1
+  - 疫苗 ref1
+  - 湿基科因子 ref1, ref2
+- **阴谋论者** ref1, ref2, ref3, ref4, ref5
+- **矛盾规则** ref1
+- 凝结迹 ref1
+- **Corman-Drosten 测试** ref1, ref2, ref3, ref4
+- **反模仿** ref1, ref2, ref3
+- **Covid-19 疫苗** *参见* 疫苗
+- **新冠白痴** ref1, ref2
+- **汤姆·科恩** ref1, ref2, ref3, ref4
+- **反人类罪** ref1, ref2, ref3, ref4, ref5, ref6, ref7, ref8
+- 网络行动 ref1
+- 网络战 ref1
+
+## D
+
+- DARPA（国防高级研究计划署）ref1
+- 死亡
+  - 疗养院 ref1
+  - 证明 ref1, ref2, ref3, ref4
+  - 死亡率 ref1
+  - 尸检/解剖 ref1
+  - 记录 ref1, ref2, ref3, ref4, ref5, ref6, ref7
+  - 疫苗 ref1, ref2, ref3, ref4, ref5
+- 欺骗
+  - 欺骗金字塔 ref1, ref2
+  - 欺骗序列 ref1
+- 解码 ref1, ref2, ref3
+- 去人性化 ref1, ref2, ref3
+- 德尔菲技术 ref1
+- 民主 ref1
+- 依赖 ref1, ref2, ref3, ref4, ref5
+- 笛卡尔，勒内 ref1
+- DNA
+  - 数字 ref1
+  - 疫苗 ref1, ref2, ref3, ref4, ref5, ref6, ref7, ref8, ref9, ref10
+- DNR（不复苏）
+  - 指令 ref1
+- 家庭暴力 ref1, ref2
+- Covid-19 降级 ref1
+- 克里斯蒂安·德罗斯特 ref1, ref2, ref3, ref4, ref5, ref6, ref7
+- 彼得·杜斯伯格 ref1, ref2
+
+## **E**
+
+- 经济虐待 ref1
+- 约翰·埃德蒙兹 ref1, ref2
+- 教育 ref1, ref2, ref3, ref4
+- 电磁频谱 ref1, ref2
+- 约翰·恩德斯 ref1
+- 能量
+  - 众主 ref1, ref2, ref3
+  - 儿童和年轻人 ref1
+  - 意识 ref1
+  - 解码 ref1
+  - 频率 ref1, ref2, ref3, ref4
+  - 心脏 ref1
+  - 人体能量场 ref1
+  - 来源，人类作为一种能量 ref1, ref2
+  - 疫苗 ref1
+  - 病毒 ref1
+- 恩诺伊亚 ref1
+- 杰弗里·爱泼斯坦 ref1, ref2
+- 永恒的 'T' ref1, ref2
+- 环氧乙烷 ref1
+- 欧盟 ref1, ref2, ref3, ref4
+- 事件 ref1 和 比尔·盖茨 ref2
+- 外泌体，Covid-19 作为被称为自然防御机制 ref1
+- 经验 ref1, ref2
+- 灭绝反抗 ref1, ref2
+
+## **F**
+
+- Facebook
+  - 上瘾 ref1, 448–50
+  - 众主 ref1
+  - 审查 ref1, ref2, ref3
+  - 仇恨言论 ref1
+  - 垄断，作为 ref1
+  - 私人消息，审查 ref1
+  - 萨巴蒂安派 ref1
+  - 美国选举舞弊 ref1
+  - 疫苗 ref1
+  - 湿基科因子 ref1
+- **事实核查者** ref1
+- **安东尼·福奇** ref1, ref2, ref3, ref4, ref5, ref6, ref7, ref8, ref9, ref10, ref11, ref12
+- **恐惧** ref1, ref2, ref3, ref4
+  - 气候变化 ref1
+  - 计算机模型 ref1
+  - 阴谋论 ref1
+  - 空医院 ref1
+  - 意大利 ref1, ref2, ref3
+  - 封锁 ref1, ref2, ref3, ref4
+  - 口罩 ref1, ref2
+  - 媒体 ref1, ref2
+  - 医护人员 ref1
+  - 心理战（心理行动），Covid 作为一种 ref1
+  - 湿基科因子 ref1, ref2
+- **女性不孕** ref1
+- **费米悖论** ref1
+- **尼尔·弗格森** ref1, ref2, ref3, ref4, ref5, ref6, ref7
+- **生育率，下降** ref1
+- **场** ref1, ref2, ref3, ref4, ref5, ref6, ref7, ref8
+- **金融 参见 银行业，金融和货币**
+- **五感** ref1, ref2
+  - 众主 ref1, ref2, ref3
+  - 审查 ref1
+  - 意识，扩展 ref1, ref2, ref3, ref4, ref5, ref6
+  - 解码 ref1
+  - 教育 ref1, ref2
+  - 场 ref1, ref2
+  - 上帝，拟人化 ref1
+  - 无限 ref1, ref2
+  - 媒体 ref1
+  - 超自然 ref1
+  - 感知编程 ref1, ref2
+  - 幻影自我 ref1
+  - 肺炎不是 诺斯，使用 ref1
+  - 轮回 ref1
+  - 自我认同 ref1
+  - 湿基科因子 ref1, ref2, ref3, ref4, ref5, ref6
+- 5G ref1, ref2, ref3, ref4, ref5, ref6, ref7, ref8
+- 乔治·弗洛伊德和抗议，杀害 ref1
+- 流感，重新标记 ref1, ref2, ref3
+- 食物和水，控制 ref1, ref2
+- 共济会 ref1, ref2, ref3, ref4, ref5, ref6
+- 罗斯玛丽·弗赖 ref1
+
+### 频率
+
+- 上瘾 ref1
+- 众主 ref1, ref2, ref3
+- 意识 ref1
+- 唱诵和咒语 ref1
+- 意识 ref1
+- 解码 ref1, ref2
+- 教育 ref1
+- 电磁（EMF）频率 ref1
+- 能量 ref1, ref2, ref3, ref4
+- 恐惧 ref1
+- 场 ref1, ref2 5G ref3, ref4, ref5, ref6, ref7, ref8, ref9, ref10
+- 五感 ref1, ref2
+- 鬼魂 ref1
+- 诺斯替派 ref1
+- 蜂群思维 ref1
+- 人类，含义 ref1
+- 光 ref1, ref2
+- 爱 ref1, ref2
+- 磁力 ref1
+- 感知 ref1
+- 现实 ref1, ref2, ref3
+- 模拟 ref1
+- 恐怖 ref1
+- 疫苗 ref1
+- 湿基科 ref1, ref2, ref3
+- 莱纳·福尔米希 ref1, ref2, ref3
+- 休假/救助付款 ref1
+
+## G
+
+- 罗伯特·加洛 ref1, ref2, ref3
+- 比尔·盖茨
+  - 众主 ref1, ref2, ref3
+  - 气候变化 ref1, ref2, ref3, ref4
+  - Daily Pass 追踪系统 ref1
+  - 爱泼斯坦 ref1
+  - 法西斯主义 ref1
+  - 五感 ref1
+  - GAVI ref1
+  - 大重置 ref1
+  - GSK ref1
+  - 伦敦帝国学院 ref1, ref2
+  - 约翰斯·霍普金斯大学 ref1, ref2, ref3
+  - 封锁 ref1, ref2
+  - 口罩 ref1
+  - 纽伦堡审判，提议 ref1, ref2
+  - 洛克菲勒家族 ref1, ref2
+  - 社交距离和隔离 ref1
+  - 太阳，调暗 ref1
+  - 合成肉 ref1, ref2
+  - 疫苗 ref1, ref2, ref3, ref4, ref5, ref6, ref7
+  - 威康信托 ref1
+  - 湿基科因子 ref1, ref2, ref3
+  - 世卫组织 ref1, ref2, ref3, ref4, ref5, ref6, ref7, ref8, ref9, ref10
+  - 觉醒主义 ref1
+  - 世界经济论坛 ref1, ref2, ref3, ref4
+- **梅琳达·盖茨** ref1, ref2, ref3
+- **GAVI 疫苗联盟** ref1
+- **遗传学，操纵** ref1, ref2, ref3
+- **德国** ref1, ref2, ref3, ref4, ref5, ref6 *另参见* **纳粹德国**
+- **全球邪教** ref1, ref2, ref3, ref4, ref5
+  - 反人类，全球邪教为何是 ref1
+  - 黑人命也是命 (BLM) ref1, ref2, ref3, ref4
+  - 中国 ref1, ref2, ref3, ref4, ref5, ref6, ref7, ref8, ref9
+  - 气候变化骗局 ref1
+  - 矛盾规则 ref1
+  - Covid-19 ref1, ref2, ref3
+  - 法西斯主义 ref1
+  - 地理起源 ref1
+  - 移民 ref1
+  - 互联网 ref1
+  - 主流媒体 ref1, ref2
+  - 口罩 ref1, ref2
+  - 君主制 ref1
+  - 非人维度 ref1
+  - 感知 ref1
+  - 政党 ref1, ref2
+  - 金字塔等级 ref1, ref2, ref3
+  - 重新框架 ref1
+  - 萨巴泰-弗兰克主义 ref1, ref2
+  - 科学，操纵 ref1
+  - 蜘蛛和网 ref1
+  - 跨性别者 ref1
+  - 疫苗 ref1
+  - 谁控制邪教 ref1
+  - 觉醒主义 ref1, ref2, ref3, ref4
+- **全球化** ref1, ref2
+- **诺斯替派** ref1, ref2, ref3, ref4, ref5
+- **Google** ref1, ref2, ref3, ref4
+- **政府**
+  - 行为科学家和心理学家，来自...的建议 ref1, ref2
+  - 定义 ref1
+  - 联合生物安全中心 (JBC) ref1
+  - 人们，与...的虐待关系 ref1
+- **大重置** ref1, ref2, ref3, ref4, ref5, ref6
+  - 法西斯主义 ref1, ref2, ref3
+  - 金融系统 ref1
+  - 人类 2.0 ref1
+  - 水和食物，控制 ref1
+- **绿党** ref1
+- **玛格丽特·格赖兹-布里松** ref1
+- **保证收入** ref1, ref2, ref3
+
+## **H**
+
+- **马特·汉考克** ref1, ref2, ref3, ref4, ref5
+- 洗手液 ref1
+- 心脏 ref1, ref2
+

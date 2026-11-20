@@ -1,0 +1,33 @@
+regarding Internet addiction as a possible diagnostic entity in the Diagnostic and Statistical Manual (DSM) and by suggesting areas for future research that can better clarify Internet addiction’s status as a potential disorder and lead to its more successful identification and treatment.
+
+# HISTORY AND DEFINITION
+
+As technological advances for delivering content to a mass media have evolved, so have concerns for unintended psychological consequences resulting from these advances. For example, a 1927 article warned that radio was detrimental to listeners, who would no longer congregate and be gregarious (4). In 1954, Meerloo raised concerns that the new medium of television could have addictive properties (5), and a 1981 article first described “computer addicts” as compulsive computer users on college campuses, postulating that such users spent so much time on computers that their grades plummeted, their relationships suffered, and some even had health problems (6). The term “Internet addiction” has been attributed to Dr. Ivan Goldberg, a psychiatrist who in 1995 first proposed it as a hoax in order to parody the Diagnostic and Statistical Manual, 4th Edition (DSM-IV) (7). The fact that the term has been so extensively adopted reflects that it has captured a commonly held perception about a cultural development.
+
+But when the “Information Superhighway” emerged and became increasingly accessed by the general population in the 1990s, Kimberly Young was the first serious investigator to actually coin the term “Internet addiction” in referring to what she believed to be the emergence of a new psychiatric disorder resulting from the problematic use of this new medium (8). She indicated that those with this syndrome had “a preoccupation with the Internet, an inability to control Internet use, and restlessness or irritability when attempting to cut down on Internet use” (9). Accordingly, most experts have credited Young as the first person to use the term “Internet addiction” as the name for these phenomena (8). Her 1996 presentation to an American Psychological Association meeting regarding Internet addiction, later published as an article (9), and her subsequent writings on the subject stimulated tremendous interest in this area (10,11). Other less commonly used terms for this syndrome and related problematic use of other electronic media have included “computer addiction” (12,13), “problematic Internet use” (14), and “compulsive Internet use” (15).
+
+Generally, the term “Internet addiction” is most commonly used to describe a variety of dysfunctional behaviors involving computer use, even if the Internet per se is not being accessed (16). However, some have cautioned against using a single label to describe a complicated array of behaviors that is just beginning to be understood (17).
+
+Nevertheless, because of its widespread use and recognition among both professionals and the lay public, we will use the term “Internet addiction” throughout this chapter to describe problematic use of all types of new electronic media developed for the general public in the last 20 to 30 years. It should be noted, however, that an increasing number of experts have argued for either broadening its definition to one
+
+that does not presume any specific etiology or changing its name to one that better describes the full range of activities implied by the use of the label “Internet addiction”. As cited by Pies, one definition of Internet addiction that does not imply any specific etiology and is consistent with the growing consensus of how to describe these phenomena is “the inability of individuals to control their Internet use, resulting in marked distress and/or functional impairment in daily life” (18,19). A more accurate term proposed by Pies, in an effort to reduce stigma and be more inclusive in describing the problems exhibited by individuals using the full range of electronic media, is “pathological use of electronic media” (PUEM) (18).
+
+# EPIDEMIOLOGY
+
+# General Population
+
+According to Internet World Stats, a website that measures Internet usage with data supplied from the Nielson Company and U.S. Census Bureau, 74% of the population of North America (in excess of 250 million people) were Internet users in the Spring of 2009 (20). These data suggest that even if prevalence rates for Internet addiction were small, the number of affected individuals would be quite large. The true prevalence of Internet addiction is difficult to ascertain since such great variability exists in diagnostic definitions, sampling methods, and other aspects of epidemiologic study designs (16).
+
+While more than a dozen studies have been published that address the prevalence of Internet addiction, most study samples have been restricted to a narrow demographic and/or geographical area and generally focus on students or other young people. Other studies with big sample sizes that have not over-sampled young people have been criticized for gathering data exclusively online (17).
+
+Examples of these types of studies include one of the personal computer users between the ages of 16 and 24 years (so called “Net-geners”) from Hong Kong, reporting that almost a third of the sample met criteria for Internet addiction (21).
+
+In China, estimates suggest that from 5 to more than 10 million of the country’s 300 million Internet users have “Internet addictions” and that adolescents are especially vulnerable (2,22).
+
+Two studies from Iran yielded markedly different findings, with one study of high school students indicating a 3.7% prevalence rate of Internet addiction (23) while another, based on a sample of Northern Iranian Internet users, reported a 22.7% rate (24).
+
+An online UK study involving more than 300 university students reported an 18% prevalence rate of Internet addiction (25).
+
+Data regarding gender differences in Internet addiction are also mixed with most studies finding a higher prevalence of affected males (26,27). In the Hong Kong-based “Net-geners” study noted earlier, however, more females than males were found to be addicted (21).
+
+Methodologically, two studies stand out as being community based and reasonably representative, offering epidemiologic data regarding Internet addiction in the general populations of the United States and Western Europe. The first is a 2006 telephone survey of 2513 randomly selected representative U.S. adults (28). The authors employed four different symptom

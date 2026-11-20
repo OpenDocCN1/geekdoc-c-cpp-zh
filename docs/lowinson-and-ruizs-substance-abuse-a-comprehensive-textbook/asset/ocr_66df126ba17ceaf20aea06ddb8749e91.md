@@ -1,0 +1,25 @@
+| Time | Details |
+|---|---|
+| 20 minutes after quitting | Your heart rate and blood pressure drops. (Mahmud, A, Feely, J. Effect of smoking on arterial stiffness and pulse pressure amplification Hypertension. 2003;41:183.) |
+| 12 hours after quitting | The carbon monoxide level in your blood drops to normal. (US Surgeon General's Report, 1988, p. 202) |
+| 2 weeks to 3 months after quitting | Your circulation improves and your lung function increases. (US Surgeon General's Report, 1990, pp. 193, 194,196, 285, 323) |
+| 1 to 9 months after quitting | Coughing and shortness of breath decrease; cilia (tiny hair-like structures that move mucus out of the lungs) regain normal function in the lungs, increasing the ability to handle mucus, clean the lungs, and reduce the risk of infection. (US Surgeon General's Report, 1990, pp. 285–287, 304) |
+| 1 year after quitting | The excess risk of coronary heart disease is half that of a smoker's. (US Surgeon General's Report, 1990, p. vi) |
+| 5 years after quitting | Your stroke risk is reduced to that of a nonsmoker 5 to 15 years after quitting. (US Surgeon General's Report, 1990, p. vi) |
+| 10 years after quitting | The lung cancer death rate is about half that of a continuing smoker's. The risk of cancer of the mouth, throat, esophagus, bladder, cervix, and pancreas decrease. (US Surgeon General's Report, 1990, pp. vi, 131, 148, 152, 155, 164, 166) |
+| 15 years after quitting | The risk of coronary heart disease is that of a non-smoker's. (US Surgeon General's Report, 1990, p. vi) |
+| Revised | 10/26/2007 http://www.cancer.org/docroot/subsite/greatamericans/content/When_Smokers_Quit.asp |
+
+are now seven FDA-approved medications, three of which are available over-the-counter (nicotine gum, patch, and lozenge). In addition to clinic-based interventions, internet quit programs and telephone quitlines have greatly enhanced access to psychosocial treatments in the past two decades.
+
+# NICOTINE DEPENDENCE PRACTICE GUIDELINES
+
+There are several outstanding practice guidelines available that provide more extensive detail for the clinician and can be used as teaching tools. Each describes how they determined the level of evidence to support the recommendations in the guidelines. Table 36.2 outlines several prominent practice guidelines and relevant websites for them.
+
+Nicotine dependence treatment begins by engaging the patient and assessing his or her readiness to change smoking behavior. Treatment should be tailored to the individual and his or her particular circumstances, motivational level, and other unique factors that influence him or her to use tobacco. This may include helping him or her increase motivation to quit and set a quit date, offering pharmacotherapy and psychosocial treatments, and helping him or her sustain abstinence and prevent relapse.
+
+During the engagement phase, a careful assessment includes identifying the pattern of use and severity of dependence. The Fagerström Test for Nicotine Dependence, which assesses time to first cigarette of the day, the number of cigarettes smoked per day, and other smoking character-
+
+istics, can help to determine severity (13). Biochemical markers of tobacco use include cotinine levels in the blood and CO levels in expired air. Higher cotinine and CO levels are associated with an increased number of cigarettes per day and indicate the likely severity of nicotine withdrawal. For someone who regularly smokes 20 cigarettes per day, expired-air CO levels are typically in the 10 to 30 parts per million (ppm) range and cotinine levels in the 250 to 300 ng/mL range. The CO meter is easy to use and can be a useful motivational tool. The digital read out clearly demonstrates to a smoker the negative effect of smoking on blood oxygen saturation, an effect which is directly related to shortness-of-breath (a common symptom among smokers) and long-term risk of heart disease.
+
+Assessment for history of prior quit attempts should include treatments used, if any, the length of abstinence, and the full context of relapse. If the patient used a medication, the clinician should review the dose and schedule of treatment, including effective use of medication, avoiding missed doses, and proper use, and also any side effects that developed (including determining whether any side effects may have been due to improper use). Prior psychosocial treatments might include group or individual treatment, American Lung Association and other community support groups, acupuncture, hypnosis, or Nic-A. An assessment should also be made of the person’s current reasons for quitting, including his other motivation, commitment, and self-efficacy (perceived ability to quit). Another characteristic component of nicotine dependence treatment is helping the patient pick a “quit date” for when s/he will stop using tobacco products.

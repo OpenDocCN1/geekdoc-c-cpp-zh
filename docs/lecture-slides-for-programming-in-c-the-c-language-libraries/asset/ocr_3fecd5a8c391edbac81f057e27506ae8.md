@@ -1,0 +1,2 @@
++   1. B. Sprunt. The basics of performance-monitoring hardware. IEEE Micro, 22(4):64–71, July 2002.
++   2. P. Mucci, Performance Monitoring with PAPI, Dr. Dobb's Journal, June 2005. Available online at http://www.drdobbs.com/tools/performance-monitoring-with-papi/184406109.

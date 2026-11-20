@@ -1,0 +1,29 @@
+level_changes:
+- line: 208
+  before: 2
+  after: 1
+- line: 210
+  before: 3
+  after: 2
+- line: 3174
+  before: 2
+  after: 1
+- line: 6531
+  before: 1
+  after: 2
+- line: 9081
+  before: 2
+  after: 1
+- line: 9083
+  before: 3
+  after: 2
+- line: 11286
+  before: 2
+  after: 1
+text_changes:
+- line: 13290
+  before: setGettingText 方法
+  after: setGreetingText 方法
+- line: 13453
+  before: 免过桥
+  after: 免费桥接
