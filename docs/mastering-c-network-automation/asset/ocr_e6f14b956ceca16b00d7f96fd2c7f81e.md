@@ -1,0 +1,1 @@
+manage applications across different environments, and it automates many tasks related to managing these applications. Its scalability, availability, flexibility, and automation features make it an essential tool for organizations looking to manage containerized applications.

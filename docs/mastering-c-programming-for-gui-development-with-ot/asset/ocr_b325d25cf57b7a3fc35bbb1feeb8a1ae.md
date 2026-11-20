@@ -1,0 +1,1 @@
+# Part II: Mastering Qt Core Concepts

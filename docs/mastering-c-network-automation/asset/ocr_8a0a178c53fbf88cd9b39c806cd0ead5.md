@@ -1,0 +1,3 @@
+to read each integer from the file using the ">>" operator and print it to the console. Finally, we close the file using the "close" function.
+
+All we can concluded is that, file handling is an important concept in C++ programming that allows us to read and write data to and from files on the computer's hard drive. The C++ Standard Library provides several classes and functions that allow us to perform file I/O operations. We can use the ifstream and ofstream classes to read and write data to files, respectively. We can open a file in different modes such as "in", "out", "app", or "trunc", depending on the operation we want to perform. It is also important to handle errors that

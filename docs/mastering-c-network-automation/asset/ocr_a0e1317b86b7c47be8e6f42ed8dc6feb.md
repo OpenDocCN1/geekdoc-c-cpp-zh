@@ -1,0 +1,1 @@
+on-premises and Azure, how to configure load balancers in Azure and ways of managing them, how to use Azure Firewall Manager for network automation, and how to use Network Watcher for network monitoring and diagnostics. These topics are essential for building and managing secure and efficient networks in Azure.
