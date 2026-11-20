@@ -1,0 +1,10 @@
+# TABLE 6-1 Some Methods Provided by the class JFrame
+
+| Method / Description / Example |
+| :--- |
+| `public JFrame()`<br>// This is used when an object of type JFrame is<br>// instantiated and the window is created without any title.<br>// Example: JFrame myWindow = new JFrame();<br>// myWindow is a window with no title |
+| `public JFrame(String s)`<br>// This is used when an object of type JFrame is<br>// instantiated and the title specified by the string s.<br>// Example: JFrame myWindow = new JFrame("Rectangle");<br>// myWindow is a window with the title Rectangle |
+| `public void setSize(int w, int h)`<br>// Method to set the size of the window.<br>// Example: The statement<br>myWindow.setSize(400, 300);<br>// sets the width of the window to 400 pixels and<br>// the height to 300 pixels. |
+| `public void setTitle(String s)`<br>// Method to set the title of the window.<br>// Example: myWindow.setTitle("Rectangle");<br>// sets the title of the window to Rectangle. |
+| `public void setVisible(boolean b)`<br>// Method to display the window in the program. If the value of b is<br>// true, the window will be displayed on the screen.<br>// Example: myWindow.setVisible(true);<br>// After this statement executes, the window will be shown<br>// during program execution. |
+| `public void setDefaultCloseOperation(int operation)`<br>// Method to determine the action to be taken when the user clicks<br>// on the window closing button, X, to close the window.<br>// Choices for the parameter operation are the named constants –<br>// EXIT_ON_CLOSE, HIDE_ON_CLOSE, DISPOSE_ON_CLOSE, and<br>// DO_NOTHING_ON_CLOSE. The named constant EXIT_ON_CLOSE is defined<br>// in the class JFrame. The last three named constants are defined in<br>// javax.swing.WindowConstants.<br>// Example: The statement<br>setDefaultCloseOperation(EXIT_ON_CLOSE);<br>// sets the default close operation of the window closing to close the<br>// window and terminate the program when the user clicks the<br>// window closing button, X. |

@@ -1,0 +1,101 @@
+level_changes:
+- line: 447
+  before: 2
+  after: 1
+- line: 995
+  before: 2
+  after: 1
+- line: 4405
+  before: 2
+  after: 1
+- line: 6684
+  before: 2
+  after: 1
+- line: 6686
+  before: 2
+  after: 1
+- line: 9280
+  before: 2
+  after: 1
+- line: 12265
+  before: 2
+  after: 1
+- line: 12266
+  before: 2
+  after: 1
+- line: 14135
+  before: 2
+  after: 1
+- line: 17152
+  before: 2
+  after: 1
+- line: 20479
+  before: 2
+  after: 1
+- line: 24046
+  before: 2
+  after: 1
+- line: 24048
+  before: 2
+  after: 1
+- line: 27451
+  before: 2
+  after: 1
+- line: 29525
+  before: 2
+  after: 1
+- line: 29527
+  before: 2
+  after: 1
+- line: 32726
+  before: 2
+  after: 1
+- line: 33808
+  before: 2
+  after: 1
+- line: 33810
+  before: 2
+  after: 1
+- line: 34791
+  before: 2
+  after: 1
+- line: 34813
+  before: 2
+  after: 1
+- line: 34873
+  before: 2
+  after: 1
+- line: 34874
+  before: 3
+  after: 2
+- line: 37628
+  before: 2
+  after: 1
+- line: 38467
+  before: 3
+  after: 2
+text_changes:
+- line: 23
+  before: 致
+  after: 献辞
+- line: 7222
+  before: EXAMPLE 4.12
+  after: EXAMPLE 4-12
+- line: 7416
+  before: 示例 4.17
+  after: 示例 4-17
+- line: 7432
+  before: 示例 4.18
+  after: 示例 4-18
+- line: 7497
+  before: 示例 4.19
+  after: 示例 4-19
+- line: 12265
+  before: 第6章
+  after: 第 6 章
+- line: 20479
+  before: ARRAYS
+  after: 数组
+- line: 24046
+  before: 第10章
+  after: 第 10 章

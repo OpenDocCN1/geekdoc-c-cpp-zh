@@ -1,0 +1,16 @@
+Chapter 14 discusses a binary search algorithm as well as bubble sort, selection sort, insertion sort, and quick sort algorithms. Additional content covering the sorting algorithms bubble sort and quick sort is provided online at www.engagebrain.com.
+
+Appendix A lists the reserved words in Java. Appendix B shows the precedence and associativity of the Java operators. Appendix C lists the ASCII (American Standard Code for Information Interchange) portion of the Unicode character set as well as the EBCDIC (Extended Binary Code Decimal Interchange) character set.
+
+Appendix D contains additional topics in Java. The topics covered are converting a base 10 number to binary (base 2) number and vice versa, converting a number from base 2 to 8 (base 16) and vice versa, how to compile and execute a Java program using command line statements, how to create Java style documentation of the user-defined classes, how to create packages, how to use user-defined classes in a Java program, and enum type. Appendix E gives answers to the odd-numbered exercises in the text. Those odd-numbered exercises with very long solutions will not be in the text, but will be provided to students online at www.engagebrain.com.
+
+# How To Use This Book
+
+Java is a complex and very powerful language. In addition to traditional (non-GUI) programming, Java provides extensive support for creating programs that use a graphical user interface (GUI). Chapter 3 introduces graphical input and output dialog boxes. Chapter 6 introduces the most commonly used GUI components such as labels, buttons, and text fields. More extensive coverage of GUI components is provided in Chapter 12.
+
+This book can be used in two ways. One way is an integrated approach in which readers learn how to write both non-GUI and GUI programs as they learn basic programming concepts and skills. The other approach focuses on illustrating fundamental programming concepts with non-GUI programming first, and later incorporating GUI components. The recommended chapter sequence for each of these approaches is as follows:
+
++   - Integrated approach: Study all chapters in sequence.
++   - Non-GUI first, then GUI: Study Chapters 1–5 in sequence. Then study Chapters 7–11 and Chapters 13 and 14. This approach initially skips Chapters 6 and 12, the primary GUI chapters. After studying Chapters 1–5, 7–11, 13, and 14, the reader can come back to study Chapters 6 and 12, the GUI chapters. Also note that Chapter 14 can be studied after Chapter 9.
+
+If you choose the second approach, it should also be noted that the Programming Examples in Chapters 8 and 10 are developed first without any GUI components, and then the programs are extended to incorporate GUI components. Also, if Chapter 6 is skipped, the reader can skip the event handling part of Chapter 11. Chapter 13 (recursion) contains two Programming Examples: one creates a non-GUI application program, while the other creates a program that uses GUI. If you skip Chapters 6 and 12, you can skip the GUI part of the Programming Examples in Chapters 8, 10, 11, and 13. Once you have studied Chapter 6 and 12, you can study the GUI part of the Programming Examples of Chapters 8, 10, 11, and 13.

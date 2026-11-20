@@ -1,0 +1,11 @@
+# LEWIS • LOFTUS
+
+# Java™
+
+SOFTWARE SOLUTIONS
+
+# FOUNDATIONS OF PROGRAM DESIGN
+
+![](bbox=[0.0, 0.25, 0.52, 0.8])
+
+Seventh Edition
