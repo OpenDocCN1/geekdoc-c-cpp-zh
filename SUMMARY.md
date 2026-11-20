@@ -1330,6 +1330,7 @@
 +   [C 语言 ISO 标准，第五版 2024-10](docs/iso-standard-to-the-c-programming-language-fifth-edition-202/README.md)
 +   [ISO／IEC 14882：2014 信息技术 — 编程语言 — C++](docs/isoiec-148822014-information-technology-programming-language/README.md)
 +   [迭代动态规划](docs/iterative-dynamic-programming-chapman-and-hall-crc-monograph/README.md)
++   [Visual C++ 2010 入门指南](docs/ivor-hortons-beginning-visual-c-2010-wrox-programmer-to-prog/README.md)
 +   [Ivor Horton 的 Visual C++® 2012 入门指南](docs/ivor-hortons-beginning-visual-c-2012/README.md)
 +   [Ivor Horton 的 Visual C++ 2012 入门指南](docs/ivor-hortons-beginning-visual-c-2012-wrox-beginning-guides/README.md)
 +   [初学者指南：Java 与 C 计算机编程二合一](docs/java-and-c-computer-programming-for-beginners-2-book-in-one/README.md)

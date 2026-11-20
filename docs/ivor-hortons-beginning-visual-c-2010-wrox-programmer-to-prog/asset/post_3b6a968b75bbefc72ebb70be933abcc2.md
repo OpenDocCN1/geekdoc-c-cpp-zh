@@ -1,0 +1,286 @@
+
+## S
+
+- safe_cast operator, 110
+- SavePenAndVectorData() function, 1164
+- SavePenAttributes() function, 1162
+- SaveSketch() function, 1167
+- SavesSketchCheck() function, 1170
+- scalable mapping modes, 1078–1080
+- scalar properties, 416
+  - defining, 416–419
+  - trivial, 419–423
+- Scale menu item, 1073
+- scaling, 1078
+- scrolling, implementing, 1082–1084
+- scope
+  - automatic variables, 89–92
+  - global, 92
+  - namespaces, 98
+  - resolution, 26
+  - variables, 255
+- scope resolution operator, 94–96
+- screen coordinates, pixels, 1079
+- ScreenToClient() function, 1033
+- scrollbars, 1060
+- setup, 1083–1084
+- scrolling
+  - implementing, scaling and, 1082–1084
+  - views in Sketcher, 1016–1021
+- SDI (Single Document Interface), 876
+  - applications, creating, 882–886
+  - view class, 893–894
+- searching
+  - array elements, 224
+  - null-terminated strings, 213–215
+  - one-dimensional arrays, 224–227
+- separator characters, 532
+- strings, 240–243, 523–533
+- security, array of set of characters, 242–243
+- security, private keyword, 382
+- SelectClipRgn() function, 1154
+- SelectedIndex property, 1110
+- SelectedObject() function, 958
+- SelectedStockObject() function, 958
+- semantic errors, 757
+- semicolon (;), 44
+  - struct, 354
+  - variable declarations, 50
+- Send To Back operation, 1052
+- SendToBack() function, 1038–1039
+- sentence string, 510
+- separator characters, searching for, 532
+- sequence containers (STL), 651–652
+- STL/CLR library, 737–745
+  - vector containers, creation, 652–655
+- serial and parallel execution, switching between, 861–862
+- Serializable attribute, 1155
+- serialization
+  - applying, 1131–1139
+  - binary, 1155–1159
+  - Brush object, 1161–1163
+  - classes
+    - Curve, 1163–1164
+    - documents, 1125–1128
+    - element classes, 1135–1139
+    - implementing, 1131
+    - macros, 1129
+    - shapes, 1136–1139
+  - Sketcher class, 1160–1161
+    - documents, 1133–1135
+    - CSketcherDoc, 1124–1125
+    - fields, 1155–1156
+    - introduction, 1123–1124
+    - objects, 1158–1159
+    - Pen object, 1161–1163
+    - process, 1129–1130
+  - Sketcher, 1139–1140
+  - sketches, 1160–1171
+- Serialize() function, 1125–1130, 1159
+- set() accessor function, 416
+- set header file, 647
+- SetCapture() function, 992
+- SetCheck() function, 922
+- SetCompatibleTextRenderingDefault() function, 932
+- SetDefaultRadioButton() function, 1088
+- SetElementTypeButtonState() function, 941, 1113
+- SetIndicators() function, 1090–1091
+- setiosflags() function, 523
+- setmaxPage() function, 1143
+- SetModifiedFlag() function, 1131–1132
+- SetPixel() function, 856
+- SetRadio() function, 922
+- SetRange() function, 1077
+- SetRegistryKey() function, 896
+- SetROP2() function, 984–985
+- SetScrollSizes() function, 1017, 1021, 1083–1084
+- set<T> container, 647
+- SetText() function, 922, 1093
+- SetTextAlign() function, 1153
+- SetTextColor() function, 1102
+- SetValues() function, 733
+- SetViewportOrg() function, 1080
+- setw() function, 64, 144
+- SetWindowExt() function, 1080
+- SetWindowOrg() function, 1152
+- shape classes, serialization, 1136–1139
+- shapes, drawing
+  - deleting, 1022
+  - moving, 1022
+  - sharing case, 137–139
+  - sharing memory, between variables, 444–446
+- shift operators, 86–88
+- shift() data type, 57
+- short keyword, 52
+- ShortDialog() function, 1084–1085, 1108, 1172
+- ShowIt() function, 439
+- showIt() function, 302
+- ShowPerson() function, 666
+- ShowPopupMenu() function, 1025
+- ShowVolume() function, 572–573
+- ShowWindow() function, 821–822
+- signed char data type, 57
+- signed keyword, 55
+- size() function, 656
+- size of vector container, 655–660
+- Size parameter, constant expressions, 485
+- sizeof operator, 190–192
+- Sketch class
+  - defining, 1042–1044
+  - serializable, 1160–1161
+- Sketcher project
+  - CDC class, 950–958
+  - classes for elements, 968
+  - coding menu message functions, 916–920
+  - context menu, 1022–1038
+  - creating, 1060–1061
+  - creating, 897–899
+  - dialogs, 1059–1060
+  - creating resources, 1061–1063
+  - displaying, 1065–1067
+  - exercising, 1072
+  - task dialogs, 1084–1088
+  - DLLs, 1184–1191
+  - drawing
+    - mouse and, 965–984
+    - mouse messages, 962–965
+  - edit box controls, 1096–1105
+  - event handlers, 936–937
+  - extending, 909–910
+  - graphics, drawing in practice, 959–960
+  - list boxes, 1093–1096
+  - masked elements, 1038–1039
+  - menu message functions, 915–916
+  - menu messages, 914–915
+  - menu resources, 910–913
+  - message categories, 907–908
+  - message handling, 908–909
+  - message maps, 903–907
+  - mouse messages, capturing, 992–993
+  - OnChar() function, 949–950, 956, 990
+  - pen widths, 1070
+  - printing documents, 1140–1143
+  - multipage printing, 1143–1155
+  - scalable mapping modes, 1078–1080
+  - serialization, 1123–1124
+    - applying, 1131–1138
+    - documents, 1124–1131
+  - shapes
+    - deleting, 1022
+    - moving, 1022
+  - sketch document, 1009–1014
+  - sketches, storing, 1009
+  - spin button control, 1072–1078
+  - status bars, 1089–1092
+  - toolbar buttons, 924–928
+  - user interface, message handlers to update, 920–924
+  - views
+    - scrolling, 1016–1020
+    - updating multiple, 1014–1016
+- sketches
+  - printing, 1142–1143
+- PrintDocument component, 1171
+- recording saved state, 1164–1167
+- retrieving from files, 1169–1170
+- saving, 1167–1169
+- serialization, 1160–1171
+- slashes (//), 41
+- societal classes, 364
+- Solution Explorer window, 11
+  - Class View tab, 17
+  - projects, 17
+  - Property Manager tab, 17
+  - Resource View tab, 17
+  - solutions, building, 18–19
+- Sort() function, 222
+- sort() function, 522, 650, 668–669
+- sorting
+  - arrays
+    - associated, 223–224
+    - one-dimensional, 222–224
+  - vector elements, 668–669
+  - words from text, 528–533
+- source code, Win32, 17–18
+- source files, adding to projects, 39
+- spaces, removing from strings, 344
+- spin button controls, 1072–1073
+- split() function, 1074
+  - controls, 1073–1074
+  - displaying, 1077–1078
+- splice() function, 680
+- sqrt() function, 980–981
+- stack containers, 694–697
+- stack header, 648
+- stack<T> container, 648
+- Standard C++ Library, 10
+- standard library, std, 43
+- StartWith() function, 240–243
+- StartTimer() function, 860
+- statement blocks, 47
+- statements
+  - assignment statements, 45
+  - break, 136, 148
+  - continue, 146–148
+  - critical sections, 864–865
+  - goto, 139
+  - if, 123–124, 304
+    - extended, 126–127
+    - nested, 124–128
+  - if-else, 128–130
+  - output, 45
+  - program statements, 44–46
+  - return, 128, 255–256
+  - switch, 133–138
+- static
+  - constructors, 431, 603
+  - controls, 1060
+  - data members, 397–400
+  - function members, 401
+  - global variables, DLLs, 1182
+  - properties, 429
+  - variables, 96, 283–285
+- static keyword, 429
+- static_cast keyword, 79
+- static_cast operator, 590
+- status bars
+  - frames, 1089–1093
+  - Mandelbrot set, 861
+  - panes, 1090–1091
+  - updating, 1091–1093
+- std, 43
+- stdin, 510
+- stdout, 510
+- stepping over in debugging, 777–780
+- STL/CLR library, 736
+  - containers, 737
+  - associative containers, 745–752
+  - sequence containers, 737–745
+- STL (standard template library)
+  - algorithms, 649–650
+  - containers, 646–647
+  - array containers, 697–701
+  - associative containers, 701–715
+  - double-ended queue containers, 671–675
+  - headers, 646–647
+  - list containers, 675–685
+  - queue containers, 685–688
+  - range of, 651
+  - sequence containers, 651–652
+  - stack containers, 694–697
+  - function adapters, 650–651
+  - function objects, 650
+  - introduction, 645–646
+  - iterators, 648–649
+- StopTimer() function, 860
+- storage
+  - duration, 89–96
+  - objects
+    - class objects in vectors, 663–668
+    - map containers, 703–704
+    - pointers in a vector, 669–671
+    - print data, 1146–1147
+  - scope, 89–96
+- strcat() function, 210, 775
+- strcmp() function, 212–213
+- strcpy() function, 212, 774
+- strcpy_s() function, 212, 439, 553, 774

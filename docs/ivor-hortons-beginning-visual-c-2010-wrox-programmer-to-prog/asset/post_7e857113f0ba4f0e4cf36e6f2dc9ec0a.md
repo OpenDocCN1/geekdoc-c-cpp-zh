@@ -1,0 +1,346 @@
+
+## C
+
+### C++
+- applications, 2–4
+- arrays, two-dimensional, 178
+- library classes, strings, 510–533
+- library functions for strings, 208–215
+- program, 37–41
+  - native, 2
+  - segmenting, 509
+- structure, 36–48
+- standards, 5–6
+- struct keyword, 354
+- versions, 5
+- C, string, C++ and, 363
+
+### C++/CLI programs
+- assemblies, 606–611
+- assignment operators, reference types, 543–544
+- boxing/unboxing, 594–595
+- catch exception, 336
+- class libraries
+  - creating, 607–610
+  - using, 610–611
+- class type, 406
+- classes, 594, 606–611
+  - collection, generic, 632–638
+  - element classes, 966–1004
+  - generic, 628–638
+  - overloading operators, 533
+  - reference classes, overloading operators, 540–543
+- CLR program with nested if statements, 157–160
+- debugging, 79
+  - Debug class, 793–803
+  - Trace class, 793–803
+- delegate, 612–625
+  - callbacks, 616–618
+  - creating, 613–618, 616–618
+  - declaring, 613
+  - unbound, 618–621
+- dynamic memory allocation, 215
+- for each loop, 161–163
+- enumerations, 111–116
+  - constants, 113–115
+  - native, 116
+- enumerators as flags, 115–116
+- event handling, 623–625
+  - implementing, 936–937
+  - menus, 935
+
+- cassert header, 768–769
+- casting between class types, 590
+- casts, 79
+- catch block, 305–307
+- catch exception, C++/CLI, 336
+- catching exceptions, 304–309
+- CbxExtra member, 819
+- CBox() function, 374
+- CBox class
+  - defining, 495–496
+  - implementation, 487–507
+  - multifile project, 493–507
+- CBrush object, 957–959
+- CWndExtra member, 819
+- CChildFrame class, 898
+- CCircle class, 979–987
+  - constructor, 980–981
+  - pen widths, 1071
+- CCliDoc class, 1019–1021
+- CCliDocView class, 905
+- CCmdUI object, 1092
+- CCurve class, 981–984
+  - pen widths, 1071
+- CDC class, 950
+  - drawing
+    - circles, 952–954
+    - color, 954–959
+    - lines, 951–952
+  - graphics, displaying, 950–954
+- CDC member functions, 1141
+- CDialog class, 1063, 1066–1067, 1074–1077, 1094–1096, 1097–1098
+- CDocument class, 876
+- CEditView class, 886
+- Ceil() function, 1177–1178
+- CElement class, 970–973, 1035–1038
+  - pen widths, 1070–1071
+- cctype header, 212
+- CFormView class, 886
+- CGlassBox function, 576–576
+- Char::IsLetter() function, 162
+- Char::ToLower() function, 158
+- Char::ToUpper() function, 158
+- char
+  - declaring, 174, 335
+  - pointers to, 186
+- CHAR data type, 812
+- char data type, 53–57
+- character arrays
+  - string handling, 174–177
+  - string input, 175–177
+  - string literals, 174
+- Character Set property, 39
+- characters
+  - counting, 198–199
+  - end-start, extracting, 532
+  - separator, searching for, 532
+  - strings, for each loop, 161–163
+- CheckDlgButton() function, 1068
+- checkmarks beside toolbars, 12
+- CHtmlEditView class, 886
+- CHtmlView class, 886
+- cin input stream, 61–62
+- circle drawing
+  - CLR, 1002
+  - windows, 952–954, 981
+- CItem class, 592
+- class interfaces, 486
+- class keywords, 314, 363, 366, 628
+- class type, C++/CLI, 406
+- class types
+  - casting between, 590
+  - reference class types, 412–415
+  - overloading operators, 540–543
+- Class View tab, 17, 504
+- Class Wizard, 970–971, 1063–1064
+- classes
+  - abstract, 581–584
+  - access control, 366–367
+  - inheritance and, 555–566
+- Array, 222
+- Array(), 224–227
+- bad_alloc, 308–309
+- base classes, 551–552
+  - deriving classes from, 552–555
+  - indirect, 584–586
+  - pointers to, 577–578
+  - virtual functions, 574–576
+- C++/CLI, 606–611
+  - defining elements, 996–1004
+  - generic, 628–638
+- CArchive, 1126–1128
+- CBox
+  - defining, 495–496
+  - implementation, 487–507
+- CCircle, 979–987
+- CClientDC, 1019–1021
+- CCurve, 981–984
+- CDC, 950
+
+- classes (continued)
+  - CDialog, 1063, 1066–1067, 1074–1077, 1094–1096, 1097–1098
+  - CElement, 970, 972–973, 1035–1038
+  - CItem, 592
+  - CLine, 970, 973–977
+  - CMessage, 440–441
+  - CMPStatusBar, 1089–1093
+  - CObject, 970, 1128–1129
+- collection, generic, 632–638
+- Console, 105, 343
+- ConsoleKeyInfo, 159
+- constructors, 374
+  - adding, 374–376
+- container classes
+  - headers, 646–647
+  - strings, 646
+- CPenInit, 1063
+- CPrintDialog, 1142–1144
+- CRect, 660
+- CRectangle, 977–979
+- critical_section, 865
+- CScrollDialog, 1074–1077
+- CScrollView, 1016
+- CSketcherApp, 904–905
+- CSketcherView, 1014
+- CStack, 592
+- CString, 1098
+- CTaskDialog, 1084–1089
+- CText, 473, 1100
+- CTextDialog, 1097–1098
+- data in, 366
+- data members
+  - accessing, 367–369
+  - initializing, 918–920
+- defining, 366
+- data types and, 366
+- derived, 551
+- copy constructor, 566–569
+- destructors, 564
+- pointers to, 577–578
+- using, 535–555
+- description, 566, 550
+- destruction (see destructors)
+- dialog classes, 1063–1064
+- drawing in windows, 969–972
+- enum, 936–937
+- extended, testing, 780–783
+- friend classes, 571–572
+- function members, static, 401
+- functions, friend functions, 386–388
+- functions in, 366
+- Graphics, 998, 1039–1040
+- HandlerClass, 613–618
+- HRTimer, 859–860
+- inheritance, 551–555
+- initonly fields, 429–431
+- instances, 365
+  - copying between, 389–390
+- interface classes, 602
+  - defining, 602–606
+  - generic, 631–632
+  - implementing, 604–606
+- Length, 464, 340
+- libraries, 2
+  - creating, 607–610
+  - using, 610–611
+- members
+  - definition outside class, 394–395
+  - access specifiers, 607
+  - access to inherited, 565–566
+  - accessing, 385–386
+  - friends, 569–571
+  - names, 371
+  - private, 382–385
+  - protected, declaring, 562–564
+  - static, 397–400
+- menus, associating, 1023–1026
+- message maps, 904–907
+- nested, 590–594
+- objects
+  - declaring, 365, 367
+  - pointers to, 576–578
+  - references to, 404–406
+  - storing in vectors, 663–668
+- operations on, 364–365
+- properties, 416–429
+  - indexed, 416, 423–428
+  - scalar, 416
+  - static, 429
+- reference
+  - derived, 599–602
+  - destructors, 625–628
+  - finalizers, 625–628
+  - serialization, 1123–1124
+  - documents, 1125–1128
+
+- element classes, 1135–1139
+- implementing, 1131
+- macros, 1129
+- shape classes, 1136–1139
+- Sketch, 1042–1044
+- societal, 364
+- string, 512
+- templates, 477–478
+- combinable, 867–869
+  - defining, 478–481
+  - instances, 483
+  - Max() function, 480
+  - member functions, 479–481
+  - objects, creating, 481–483
+  - parameters, multiple, 483–485
+- terminology, 365
+- TraceEx(), 802
+- unnamed, 446
+- value classes, overloading operators, 534–539
+- value parameters, 378–380
+- visibility specifiers, 606–607
+- ClassView (MFC), 880
+- ClassWizard, 904
+- Clear() function, 219
+- clear() function, 661, 671, 679, 1011
+- CLI (Common Language Infrastructure), 2
+- See also C++/CLI programs
+- client area of window, drawing and, 967–968
+- client coordinates, 1018–1019, 1079
+- ClientToScreen() function, 1024
+- CList class, 970, 973–977
+  - pen widths, 1071
+- CListBox object, 1095
+- CListView class, 886
+- closing forms, 1171
+- CLR (Common Language Runtime), 2
+  - arrays, 217–233
+  - calculator program, 343–349
+  - console program, 103–105
+  - console projects, 24–26
+  - drawing with
+    - circle definition, 1002
+    - curves, 1002–1004
+    - fonts, 993–994
+    - lines, 997, 998
+    - pen, 999–1001
+    - rectangle definition, 1001
+  - garbage collector, 215
+  - languages, 2
+  - mouse, event handlers, 994–996
+  - nested if statements, 157–160
+  - programs, 2
+- Sketcher
+  - controls, 1109–1112
+  - dialogs, 1105–1112
+  - text elements, 1112–1120
+- context menus, 1050–1056
+- controls, 1105–1119
+- coordinate system, 1039–1042
+- dialogs, 1105–1119
+- drawing with, 993–1006
+- element highlighting, 1044–1050
+- menus, adding, 932–935
+- Paint event handler, 1044
+- serialization, 1072–1155
+- sketch classes, 1042–1044
+- Windows forms Applications, 929–932
+- CMessageBar class, 440–441
+- CMFCCustomColorsPage class, 1089–1093
+- CMultiDocTemplate class, 879
+- CMyApp class, 879
+- CMyDoc class, 879
+- CMyView class, 879
+- CMyWnd class, 879
+- CObject class functionality, 970, 1128–1129
+- code
+  - debugging
+    - adding, 767–775
+    - assertions, 768–769
+    - dialog closing, 1066–1067
+    - dialog display, 1066
+    - locking/unlocking sections, 865–867
+  - code organization, 508–509
+- collection classes, generic, 632–638
+- collocation, 528
+- color
+  - drawing and
+    - CLR, 998
+    - windows, 954–959
+  - Mandelbrot set, 854
+- combinable class template, 867–869
+- combined string, 512
+- combine_each() function, 868
+- combinable
+  - logical operators, 132–133
+  - objects, 489–491
+- combo boxes, 1060, 1109–1112
+- compilers, JIT, 3
+- comma operator, 75–76
+- COMMAND event handler, 1077–1078

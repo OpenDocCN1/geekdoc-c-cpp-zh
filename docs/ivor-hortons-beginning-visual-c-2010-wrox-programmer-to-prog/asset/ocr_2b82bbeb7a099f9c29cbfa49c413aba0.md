@@ -1,0 +1,14 @@
+# WHAT YOU LEARNED IN THIS CHAPTER
+
+| TOPIC | CONCEPT |
+| --- | --- |
+| Inherited members of a class | A derived class inherits all the members of a base class except for constructors, the destructor, and the overloaded assignment operator. |
+| Accessibility of inherited members of a class | Members of a base class declared as private in the base class are not accessible in any derived class. To obtain the effect of the keyword private but allow access in a derived class, you should use the keyword protected in place of private. |
+| Access specifiers for a base class | A base class can be specified for a derived class with the keyword public, private, or protected. If none is specified, the default is private. Depending on the keyword specified for a base, the access level of the inherited members may be modified. |
+| Constructors in derived classes | If you write a derived class constructor, you must arrange for data members of the base class to be initialized properly, as well as those of the derived class. |
+| Virtual functions | A function in a base class may be declared as virtual. This allows other definitions of the function appearing in derived classes to be selected at execution time, depending on the type of object for which the function call is made. |
+| Virtual destructors | You should declare the destructor in a native C++ base class that contains a virtual function as virtual. This ensures correct selection of a destructor for dynamically-created derived class objects. |
+| friend classes | A native C++ class may be designated as a friend of another class. In this case, all the function members of the friend class may access all the members of the other class. If class A is a friend of B, class B is not a friend of A unless it has been declared as such. |
+| Pure virtual functions | A virtual function in a native C++ base class can be specified as pure by placing = 0 at the end of the function declaration. The class then is an abstract class for which no objects can be created. In any derived class, all the pure virtual functions must be defined; if not, it, too, becomes an abstract class. |
+| Derived classes in C++/CLI | A C++/CLI reference class can be derived from another reference class. Value classes cannot be derived classes. |
+| Interface classes | An interface class declares a set of public functions that represent a specific capability that can be implemented by a reference class or value class. An interface class can contain public functions, events, and properties. An interface can also define static data members, functions, events, and properties, and these are inherited in a class that implements the interface. |

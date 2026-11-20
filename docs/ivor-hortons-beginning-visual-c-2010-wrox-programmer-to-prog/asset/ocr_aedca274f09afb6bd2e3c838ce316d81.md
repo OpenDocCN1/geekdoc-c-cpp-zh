@@ -1,0 +1,15 @@
+# COMMON CONTROLS
+
+The set of standard controls supported by MFC and the Resource editor are called **common controls**. Common controls include all the controls you have just seen, as well as other more complex ones such as the **animate control**, for example, which has the capability to play an AVI (Audio Video Interleaved) file, and the **tree control**, which can display a hierarchy of items in a tree.
+
+Another useful control in the set of common controls is the **spin button**. You can use this to increment or decrement values in an associated edit control. To go into all of the possible controls that you might use is beyond the scope of this book, so I'll just take a few illustrative examples (including one that uses a spin button) and implement them in the Sketcher program.
+
+# CREATING A DIALOG RESOURCE
+
+Here's a concrete example. You could add a dialog to Sketcher to provide a choice of pen widths for drawing elements. This ultimately involves modifying the current pen width in the document, as well as in the `CELement` class, and adding or modifying functions to manage pen widths. You'll deal with all that, though, after you've gotten the dialog together.
+
+Display the Resource View, expand the resource tree for Sketcher by clicking $\triangleright$ next to, and right-click the Dialog folder in the tree; then click Insert Dialog from the pop-up to add a new dialog resource to Sketcher. This results in the Dialog Resource editor swinging into action and displaying the dialog in the Editor pane, and the Toolbox showing a list of controls that you can add; if the Toolbox is not displayed, click Toolbox in the right-hand sidebar or press Ctrl+Alt+X.
+
+The dialog has OK and Cancel button controls already in place. Adding more controls to the dialog is simplicity itself; you can just drag the control from the list in the Toolbox window to the position at which you want to place it in the dialog. Alternatively, you can click a control from the list to select it, and then click in the dialog where you want the control to be positioned. When it appears you'll still be able to move it around to set its exact position, and you'll also be able to resize it by dragging handles on the boundaries.
+
+The dialog has a default ID assigned, `IDD_DIALOG1`, but it would be better to have an ID that's a bit more meaningful. You can edit the ID by right-clicking the dialog name in the Resource View pane and selecting Properties from the pop-up; this displays the properties for the dialog node. Change the ID to something that relates to the purpose of the dialog, such as `IDD_PENWIDTH_DLG`. You can also display the properties for the dialog itself by right-clicking in the Dialog Editor pane and selecting from the pop-up. Here you can change the Caption property value that appears in the title bar of the dialog window to Set Pen Width.

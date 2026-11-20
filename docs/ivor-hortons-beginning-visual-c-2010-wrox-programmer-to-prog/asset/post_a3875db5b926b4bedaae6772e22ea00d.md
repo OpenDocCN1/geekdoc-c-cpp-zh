@@ -1,0 +1,391 @@
+
+- GetStockObject() function, 819
+- GetToPage() function, 1143
+- GetWidth() function, 498
+- global functions, adding, 503–504
+- global scope, 92
+- struct keyword, 358
+- global variables, 92–96
+- static, DLLs, 1182
+- static storage duration, 92
+- goto statement, 139
+- graphics
+  - displaying, CDC class, 950–954
+  - drawing, 959–961
+- Graphics class, 998, 1039–1040
+- GroupBox control, 1106
+- GUI (graphical user interface)
+  - MFC and, 808
+  - Windows Forms, 808
+- Windows programming, 5
+
+- hexadecimal constants, integer variable initialization, 54
+- highlighting, elements, 1044–1050
+- hInstance argument, 816
+- HINSTANCE data type, 813
+- Hit() function, 1046
+- hPrevInstance argument, 816
+- HRTimer class, 859–860
+- Hungarian notation, 814
+
+## H
+- .h file, function definitions, 498
+- HANDLE data type, 812
+- handle storage in a vector, 737–740
+- Handler type, 613
+- Handler class, 613–618
+- handleFor messages, 913–924
+- handling mouse messages, 908–909
+- handling strings, character arrays, 174–177
+- handling program debugging, 758
+- handle variables, bitwise operators, 82
+- HBRUSH data type, 812
+- HCURSOR data type, 812
+- HDC data type, 813
+- headers
+  - bitset, 647
+  - cassert, 768–769
+  - deque, 646
+  - functional, 650
+  - list, 646
+  - map, 647
+  - precompiled header files, 894
+  - queue, 647
+  - set, 647
+  - stack, 648
+  - vector, 646
+- heap, 201
+
+## I
+- IComparable interface, 338, 602
+- IContainer interface, 604
+- IController interface, 603
+- IDD (dialog ID), 1064
+- IDE (integrated development environment), 9–11
+  - compiler, 10
+  - documentation, 13
+  - editor, 9
+  - libraries, 10
+  - linker, 10
+  - projects, 13
+- toolbox
+  - dockable, 12–13
+  - options, 12
+- if-else statement, 128–130
+- if statement, 123–124, 304
+  - extended, 126–127
+  - nested, 124–128
+- CLR program, 157–160
+- #ifdef directive, 769
+- #ifndef directive, 495
+- ignore() function, 712
+- IMPLEMENT prefix macros, 1128
+- IMPLEMENT_DYNCREATE() macro, 1125–1128
+- IMPLEMENT_SERIAL() macro, 1136
+- implicit type conversion, 78
+- importing classes from DLLs, 1189
+- #include directive, 18, 42–43, 258
+  - typeinfo header, 318
+- inclusive OR, 84–85
+- incorrect results, debugging, 758
+- increment operator (++), overloading, 463–465
+- C++/CLI, 540
+- incrementing, 73
+- lambda expressions, 733
+- member values, 355–356
+- operators, 74–76
+- pointers, 195
+- struct keyword, 359
+- indefinite for loop, 144–146
+- Indef() function, 796
+- indentation, 129
+- index values, 168
+- index variable, 325
+- indexed properties, 416, 423–428
+- IndexOf() function, 240–243
+- IndexOfAny() function, 242
+- indirect base classes, 584–586
+- indirect data access, 180–201
+  - pointers
+    - to char, 186
+    - declaring, 181–182
+    - indirection operator, 182
+    - initializing, 183–190
+    - overview, 181
+  - reasons to use, 183
+- indirection selection operator, 362
+- indirection operator, 182
+- Inflate() function, 1048–1050
+- InflateRect() function, 360
+- InflateRect() method, 976
+- inheritance, 363
+  - access control and, 555–566
+  - C++/CLI, 595–602
+  - class members, access level, 565–566
+  - classes, 551–555
+    - base classes, 551–552
+    - inherited functions, 573–574
+- initialization
+  - arrays, 172–173
+  - class data members, 918–920
+  - function, parameters, 302–303
+  - lvalue references, 207–208
+  - multidimensional arrays, 178–180
+  - parameters, 269
+  - pointers, 183–190, 202
+  - rvalue references, 208
+  - string literals, 510
+  - struct, 351
+  - variables, 51–52
+    - global, 92
+  - hexadecimal constants, 54
+  - new operator, 202
+  - initialization list in constructors, 381
+- InitializeComponent() function, 930–931
+- InitInstance() function, 837, 890, 896
+- initonly fields, 429–431
+- initPerson() function, 665
+- inline checkbox, 498
+- inline functions, 372–373
+  - defining, 498
+- inline keyword, 373, 498
+- input
+  - C++/CLI, from keyboard, 109–110
+  - cin, 61–62
+  - keyboard, 61–62
+  - statements, execution, 61
+- input iterators, 648
+- input stream iterators, 715–719
+- input_names() function, 36
+- insert() function, 661
+- parameters, 518
+- inserter iterators, 719–720
+- instances of classes, 365
+- class templates, 483
+- copying between, 389–390
+- creating, 399–400
+- instantiation, 315, 365
+- int data type, 57
+- integer variables, sizeof operator, 190
+- integer variables, 52–53
+- floating-point numbers, 56–58
+- long, 52
+- type modifiers, 55–56
+- IntelliSense, struct keyword, 359–360
+- interface class keyword, 602–606
+- interface classes, 602
+- defining, 602–606
+- generic, 631–632
+- implementing, 604–606
+- interface struct keyword, 602–606
+- interfaces
+  - class interfaces, 486
+  - DLLs, 1182
+  - IComparable, 338, 602
+  - IContainer, 604
+  - IContainer, 603
+  - IController, 603
+  - IDisposable, 603
+  - IEnumerator, 603
+  - members, access specifiers, 607
+  - static constructors, 603
+  - visibility specifiers, 606–607
+- interior pointers, 244–247
+- interior_ptr keyword, 244–247
+- Invalid() function, 1006, 1047
+- InvalidateRect() function, 967–968, 1013
+- Invoke() function, 614–618
+- Iomanip file, 63–64
+- iostream file, 42
+- iostream library, 18
+- IRecorder interface, 603
+- IsDigit() function, 348
+- isdigit() function, 327
+- IsLower() function, 158
+- IsNullOrEmpty() function, 344
+- ISO/IEC (International Standards Organization/International Electrotechnical Commission), 2
+- IsPrinting() function, 1149–1150
+- IsStoring() function, 1126
+- IsSupported() function, 1084
+- IsUpper() function, 138
+- ITelevision interface, 603
+- ITeleviPoint() function, 851–853
+- Iterators, 648
+  - Bidirectional, 648
+  - Forward, 648
+  - input, 448
+  - input stream, 715–719
+  - inserter, 719–720
+  - insert, 648
+  - output, 648
+  - output stream, 720–723
+  - random access, 649
+
+## J
+- jagged arrays, 230
+- JIT (just-in-time) compiler, 3
+- Join() function, 235
+- joining
+  - null-terminated strings, 210–211
+  - strings, 234–237, 513–514
+
+## K
+- key presses, reading, 159–160
+- keyboard
+  - C++/CLI input, 109–110
+  - floating-point numbers, 61
+  - input from, 61–62
+- keywords, 50
+- abstract, 567
+- array, 217–218
+- auto, 81, 659, 870
+- case, 136
+- class, 314, 363, 366, 628
+- const, 69, 394
+- const_cast(), 80
+- decltype, 870
+- default, 424
+- default, 57
+- dynamic_cast, 79–80
+- event, 622
+- explicit, 382
+- friend, 386–388
+- gnew, 543
+- generic, 338
+- inline, 373, 498
+- interface class, 602–606
+- interface struct, 602–606
+- interior_ptr, 244–247
+- mutable, 729
+- namespace, 76–99
+- nullptr, 219
+- operator, 447
+- override, 567
+- private, 382
+- property, 416
+- protected, 562–564
+- public, 364, 374
+- ref class, 413
+- reinterpret_cast(), 80
+- short, 52
+- signed, 55
+- static, 429
+- static_cast, 79
+- struct, 354
+- switch, 136
+- template, 314, 479
+- typedef, 59
+- typename, 314–315, 338, 628
+- union, 444–445
+- virtual, 574–576
+- void, 254
+- where, 338
+
+## L
+- lambda expressions, 727–728
+  - arguments, 733
+  - C++/CLI, 752
+  - capture clause, 728–729
+  - recursion, 735–736
+  - templates, 730–734
+  - variables, capturing specific, 730
+  - wrapping, 734–736
+- LastIndexOf() function, 241
+- leak detection, 789–793
+- left-aligned output, 64
+- length() member function, 510
+- Length class, 464
+  - implemented as reference, 540
+  - calling ToString(), 535
+- libraries, 10
+- class libraries, 2
+- creating, 607–610
+- using, 610–611
+- iostream, 18
+- MSDN, accessing, 817
+- standard, std, 43
+- Standard C++ Library, 10
+- STL/CLR, 736
+- Unicode, 21
+- library functions, for strings, 208–215
+- binary constructor, 1108–1109
+- line drawing
+  - CLR, 997, 998
+  - windows, 951–952, 974–975
+- LineTo() function, 951–952, 1018–1019
+- linker, 10
+- linking documents and views, 878–879
+- list boxes, 1060
+- controls, creating, 1094–1096
+- scale dialog, removing, 1093
+- list containers, 675–685, 1010–1014
+  - accessing elements, 676–678
+  - adding list elements, 675–676
+  - filtering list, 682–685
+- list<>, 1010–1014
+- list header file, 646
+- list iterators()
+- listEntries() function, 714
+- listInfo() function, 658
+- listnames(), 514
+- listRecords() function, 700
+- Lists, 1009
+- list<> container, 646, 1010–1014
+- list<> iterator() function, 733
+- literal fields, 411–412
+- literals, 58–59
+- LoadLibrary() function, 1181
+- LoadStdProfileSettings() function, 896
+- lock() function, 865–867
+- locking/unlocking code sections, 865–867
+- logical coordinates, 1018–1019
+- mapping mode and, 1079
+- transforming to device coordinates, 1079–1080
+- logical operators, 130–133
+  - || (OR), 131–132
+  - && (AND), 131
+  - combining, 132–133
+- long data type, 58
+- long double data type, 58
+- long integer type, 52
+- long long data type, 58
+- LONG type, 360
+- loops
+  - for, 140–142, 324
+  - indefinite, 144–146
+  - multiple counters, 143–144
+  - nested, 507
+  - belt-and-braces control mechanism, 514
+  - continue statement, 146–148
+  - do-while, 152–153
+  - key presses, 160
+  - for each, 161–163
+  - empty, 143
+  - emptying-point counters, 150
+  - nested, 154–157
+  - parallel loop iterations, 845
+  - recursion and, 285
+  - repeating blocks, 139–142
+  - types, 148
+  - while, 150–152, 307, 322
+- LPARAM data type, 813
+- LPCSTR data type, 813
+- LPCTSTR data type, 813
+- LPCWSTR data type, 813
+- lpfnWndProc member, 818
+- LPHANDLE data type, 813
+- lpszMenuName member, 819
+- LPTSTR() function, 1021
+- LRESULT data type, 813
+- lvalues, 88–89, 470
+  - declaring, 207–208
+  - initializing, 207–208
+- named objects, 472–477
+
+## M
+- macros
+  - AFX_EXT_CLASS, 1188
+  - ASSERT_VALID(), 989
+  - BEGIN_MESSAGE_MAP(), 906
+  - DECLARE_DYNAMIC(), 1128
+  - DECLARE_DYNCREATE(), 893, 1125, 1128
