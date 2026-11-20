@@ -1,0 +1,11 @@
+# Interrupts Numbers
+
+There are 256 possible interrupts in a standard computer. These interrupts are listed in a table that is called Interrupt Vector Table (IVT) from 0 hexadecimal to FF hexadecimal. Each interrupt is assigned a unique number that is called interrupt number. The interrupts numbers are always represented in hexadecimal form. An interrupt number is used for the identification of an interrupt. Usually we write 0 before the number of the interrupt. The preceding zero is not necessary for hexadecimal numbers.
+
+# Interrupt Service Number
+
+A single interrupt provides several services that are called interrupt services. Each service is assigned a unique number that is called interrupt service number. When we call a specified service of an interrupt then it performs its own task. Each service performs a single task and works like a function. Each interrupt service takes one or more arguments as input and returns the output like a function. An interrupt service works between the CPU registers and the input/output devices. It receives input values from the input devices and sends to the CPU registers for processing. When processor processed the input then it returns the output values to the output devices. The interrupt numbers and the interrupt service numbers are usually used in hexadecimal form but they can also be used in decimal form.
+
+# Interrupt Service Routine
+
+The Interrupt Service Routine (ISR) is also called Interrupt Handler. The Interrupt Service Routine (ISR) is a procedure or a function that handles the interrupt. Each interrupt has its own Interrupt Service Routine (ISR) that handles and manages the interrupt. When an interrupt occurs then the processor calls an appropriate Interrupt Service Routine (ISR) to handles and manages the interrupt that occurred. Each Interrupt Service Routine (ISR) contains a block of codes or statements that is executed to perform a specific task. The Interrupt Service Routine (ISR) is similar to the event handlers of windows forms applications. When an event occurs then it calls an appropriate event handler and performs a specific task.

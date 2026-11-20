@@ -1,0 +1,11 @@
+first function of the message loop GetMessage() function retrieves a message from the message queue and copies it into the MSG structure. When the GetMessage() function copies a message into the MSG structure then the second function of the message loop TranslateMessage() function translates that message into a character message and then the DispatchMessage() function dispatches the translated message of the TranslateMessage() function to the window procedure for processing. Therefore, the DispatchMessage() function is used as a last function of the message loop after the GetMessage() function and the TranslateMessage() function to dispatch the translated messages of the TranslateMessage() function to the window procedure for processing. Following is the general declaration of the DispatchMessage() function:
+
+```
+LRESULT DispatchMessage(const MSG *lpMsg);
+```
+
+The DispatchMessage() function takes one parameter *lpMsg that is a long pointer to the MSG structure. This parameter contains the message information retrieved from the messages queue through the GetMessage() function. When the window procedure processed the message then it returns the result back to the DispatchMessage() function and it becomes the return value of the DispatchMessage() function.
+
+# The Message Loop Body or Structure
+
+Each Win32 application contains a Message Loop. A Message Loop is a loop that is used to process the window messages when the application is running. A Message Loop is a continue process and it continuously working in the application until the application is terminated because when we use an application then we perform different operations on the application such as data entry operation, searching operation, reports, and operate the different hardware devices of the computer system such as mouse, keyboard, sensors, scanners, barcode readers and so on. Each user operation creates a window message. When a window message is created then it directly send to the message queue and then process by the Message Loop one by one at a time. Therefore, a “while loop” is used in the application for the Message Loop to handle and operate

@@ -1,0 +1,11 @@
+# Events
+
+Put simply, events can be compared to something that happens at a particular time. When this event occurs, something (an action for example) needs to be performed. To simplify things, we could draw an analogy between events and daily activities: when your alarm goes off in the morning (which is an event) you can either get-up (this is an action) or decide to go back to sleep. Similarly, when you receive an email (this is another event), you can decide to read it (this is another action), and then reply to the sender (another action).
+
+In computer terms, the concept of events is relatively similar, although the events that we will be dealing with in C# will be slightly different to the ones we just mentioned. For example, we could be waiting for the user to press a key (an event) and then move the character accordingly (an action), or wait until the user clicks on a button on screen (an event) to load a new scene (which is an action).
+
+Usually in Unity, whenever an event occurs, a function is called. The function, in this case, is often referred as a handler, because it “handles” the event that just occurred. You have then the opportunity to modify this function and to add instructions (which include statements) that should be executed when this event occurs.
+
+To draw an analogy with daily activities: we could write instructions to a friend on a piece of paper, so that, in case someone calls in our absence, this friend knows exactly what to do. So an event handler is basically a set of instructions, usually stored within a function, that need to be followed in case a particular event occurs.
+
+Sometimes information is passed to this method about the particular event that just occurred, and sometimes not. For example, in Unity, when the screen is refreshed the method Update is called. When a particular script is enabled, the method Start is called. When there is a collision between the player and an object, the method OnControllerColliderHit is called. For this particular event (which is a collision), an object is usually

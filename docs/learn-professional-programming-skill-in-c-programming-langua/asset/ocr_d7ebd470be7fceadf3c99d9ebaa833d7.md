@@ -1,0 +1,11 @@
+space for the data and stack. This model uses only the far pointers for both the code and data.
+
+# Huge Memory Model
+
+This memory model is used when we execute a very large program. It provides 1Mb memory space for the code, 64K memory space for the data, and 64K memory space for the stack. This memory model uses only the far pointers for both the code and data.
+
+# Dynamic Memory Allocation
+
+When we run a program then it loads into the memory and starts execution. Each program requires a sufficient amount of free space in the memory to load in the memory and executes the codes. If sufficient amount of free space is available in the memory then the program successfully loads in the memory and starts executions otherwise, if a sufficient amount of free space does not available in the memory then the program does not load in the memory and does not execute the codes. When a free memory space is not available in the memory and we run a program then it generates an error and the program terminates abnormally. Therefore, a sufficient amount of free memory space is required for a program to hold it in the memory during run time. The amount of free memory space which is assigned or allocated to a program to hold it in the memory during run time is called dynamic memory allocation. The memory space is usually allocated to a program from a large pool of all available unused memory that is called heap. When a memory space is allocated during run time then it is remain allocated until we deallocated or released explicitly.
+
+When we allocate a memory space to a variable then it works like an array but the main difference between array and memory allocation is that we can only declare an array with a fixed size while the memory allocation has no fixed size. We can increment its size during the program execution. For example, if we declare an integer array having size 50 then this declaration reserved 200 bytes space in the memory because a single integer value occupies 4 bytes memory space so 50 * 4 = 200 bytes. This array would typically be

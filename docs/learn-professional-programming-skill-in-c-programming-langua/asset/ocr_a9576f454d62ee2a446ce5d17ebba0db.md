@@ -1,0 +1,10 @@
+# # The Conditional Operator
+
+The Conditional Operator is denoted by a question mark (?). This operator is a ternary operator that requires three operands. The first operand is a conditional expression to be placed before the conditional operator or at the left side of the conditional operator sign (?). The second and third operands may be any expressions or statements to be placed after the conditional operator or at the right side of the conditional operator sign. The second and third operands are distinguished from each other by using a full colon (:) between them. The conditional operator is used when we want to perform a decision or a relational comparison between the two or more values or variables. The conditional operator evaluates the first operand that is the conditional expression and returns a Boolean value either, true or false. If the conditional expression is true then conditional operator returns true and evaluates or returns the second operand and ignores the third operand while if the conditional expression is false then it returns false and evaluates or returns the third operand and ignores the second operand. Following is the general syntax of conditional operator:
+
+```
+Return_value = Conditional_Expression ? Expression1:
+Expression2;
+```
+
+The conditional operator contains three operands. The Conditional_Expression is the first operand while the Expression1 and Expression2 are the second and third operands respectively. The Return_value is a variable that hold the return value of the conditional operator. If the first operand Conditional_Expression returns true then conditional operator evaluates or returns the second operand Expression1 and ignores the third operand that is Expression2 while if the first operand Conditional_Expression returns false then conditional operator evaluates or returns the third operand Expression2 and ignores the second operand that is Expression1. Following are the programming examples of conditional operator:

@@ -1,0 +1,9 @@
+| Function | Description |
+|---|---|
+| getline() | This function is used to read a string or line of text from the input stream. This function reads characters until we enter a new line character or a delimiting character. The characters reading process also stops if end of the file is reached in the input sequence or if an error occur during the input operation. It reads characters and stores them into a character array. Following are the general declarations of this function:
+getline(char *Array_name, int Array_size);
+getline(char *Array_name, int Array_size, char delim_char);
+The first argument Array_name specifies the name of a character array. The second argument Array_size specifies the size of the character array. The third argument in the second declaration delim_char is a delimiting character. This argument is optional, if it is not specified then the function considers ‘\n’ (a newline character) to be the delimiting character. The getline( ) function reads characters from the input stream until the numbers of characters we entered are equal to the value of the second argument Arry_size or if we enter a new line character. To retrieve characters from the character array Array_name, the member function gcount is used to count the number of entered characters in the character array. |
+| ignore() | This function ignores a specified character in the input stream specified by its second argument. Following is its general declaration:
+ignore(int num_char, int specified_character);
+This function takes two arguments. The first argument num_char specifies the maximum number of characters to read and ignore. The second argument specified_character takes the ASCII code |

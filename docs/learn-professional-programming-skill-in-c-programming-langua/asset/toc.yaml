@@ -1,0 +1,65 @@
+level_changes:
+- line: 557
+  before: 2
+  after: 3
+- line: 5177
+  before: 2
+  after: 3
+- line: 11261
+  before: 2
+  after: 3
+- line: 13183
+  before: 1
+  after: 3
+- line: 13231
+  before: 1
+  after: 3
+- line: 13278
+  before: 1
+  after: 3
+- line: 13311
+  before: 1
+  after: 3
+- line: 15500
+  before: 2
+  after: 3
+text_changes:
+- line: 7589
+  before: C++编程语言中的面向对象编程
+  after: C++ 编程语言中的面向对象编程
+- line: 9634
+  before: FCNTIL.H
+  after: FCNTL.H
+- line: 18520
+  before: The WM_MBUTTONDOWN 消息
+  after: The WM_MBUTTONDOWN Message
+- line: 18528
+  before: The WM_MBUTTONUP 消息
+  after: The WM_MBUTTONUP Message
+- line: 18536
+  before: The WM_RBUTTONDBLCLK 消息
+  after: The WM_RBUTTONDBLCLK Message
+- line: 18544
+  before: The WM_RBUTTONDOWN 消息
+  after: The WM_RBUTTONDOWN Message
+- line: 18552
+  before: The WM_RBUTTONUP 消息
+  after: The WM_RBUTTONUP Message
+- line: 18560
+  before: The WM_MOUSELEAVE 消息
+  after: The WM_MOUSELEAVE Message
+- line: 18568
+  before: WM_MOUSEMOVE 消息
+  after: WM_MOUSEMOVE Message
+- line: 18591
+  before: The LOWORD() 宏
+  after: The LOWORD() Macro
+- line: 18607
+  before: The HIWORD() 宏
+  after: The HIWORD() Macro
+- line: 18623
+  before: The GET_X_LPARAM() 宏
+  after: The GET_X_LPARAM() Macro
+- line: 18639
+  before: The GET_Y_LPARAM() 宏
+  after: The GET_Y_LPARAM() Macro

@@ -1,0 +1,7 @@
+| | value otherwise this function returns false or zero. Following is its general declaration: bool empty(); |
+|---|---|
+| insert() | This function is used to insert an element in a list container. Following is its general declaration: iterator insert(iterator position, const value_type value); This function takes two arguments. The first argument position is an iterator type variable that indicates a position in a list container where we want to insert an element and the second argument value is a constant value we want to insert in a list container. The type of the second argument value is a value_type that indicates the type of the elements in a list container. When this function inserts an element in a list container then it returns an iterator that indicates the position of the inserted element. |
+| unique() | This function is used to remove the identical elements from a list container. Following is the general declaration of this function: void unique(); |
+| swap() | This function is used to swap elements of the two given lists containers. |
+| sort() | This function is used to sort the elements of a list container. Following is its general declaration: void sort(); The program # 9 demonstrates this function in details. |
+| erase() | This function is used to remove a single specified element or a range of elements from a list container. Following are the general declarations of this function: |
