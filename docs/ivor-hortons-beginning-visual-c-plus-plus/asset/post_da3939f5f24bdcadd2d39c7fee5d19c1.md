@@ -1,0 +1,285 @@
+
+## SUMMARY
+
+In this chapter, you've learned the basics of how to construct and use a DLL.
+
+## EXERCISE
+
+You can download the source code for the examples in the book and the solutions to the following exercise from www.wrox.com.
+
+- 1. This is the last time you'll be amending this version of the Sketcher program, so try the following. Using the DLL we've just created, implement a Sketcher document viewer – in other words, a program that simply opens a document created by Sketcher and displays the whole thing in a window at once. You need not worry about editing, scrolling, or printing, but you will have to work out the scaling required to make a big picture fit in a little window!
+
+## WHAT YOU LEARNED IN THIS CHAPTER
+
+| TOPIC | CONCEPT |
+| :--- | :--- |
+| Dynamic link libraries | Dynamic link libraries provide a means of linking to standard functions dynamically when a program executes, rather than incorporating them into the executable module for a program. |
+| MFC DLLs | An Application Wizard–generated program links to a version of MFC stored in DLLs by default. |
+| Using DLLs | A single copy of a DLL in memory can be used by several programs executing concurrently. |
+| Extension DLLs | An extension DLL is so called because it extends the set of classes in MFC. An extension DLL must be used if you want to export MFC-based classes or objects of MFC classes from a DLL. An extension DLL can also export ordinary functions and global variables. |
+| Regular DLLs | A regular DLL can be used if you want to export only ordinary functions or global variables that aren't instances of MFC classes. |
+| Exporting classes from a DLL | You can export classes from an extension DLL by using the keyword AFX_EXT_CLASS before the class name in the DLL. |
+| Importing classes from a DLL | Using the AFX_EXT_CLASS keyword, you can import the classes exported from an extension DLL by using the .h file from the DLL that contains the class definitions. |
+
+## INDEX
+
+- Symbols
+  - + (addition) operator, 459–463
+  - && (AND) operator, 131
+  - = (assignment) operator, 45
+    - overloading, 454–459
+  - \ (backslash), 64
+  - { } (curly braces), 44, 129
+  - -- (decrement) operator, 540
+  - >> (extraction) operator, 61
+  - () (function call) operator, 465–466
+  - ++ (increment) operator, 74
+    - overloading, 540
+  - \n (newline), 65
+  - ! (NOT) operator, 132
+  - | | (OR) operator, 131–132
+  - : (scope resolution operator), 26
+  - ; (semicolon), 44–50
+  - // (slashes), 41
+  - [ ] (subscript) operator, 516
+  - \ (tab), 64–65
+  - ~ (tilde), 436
+  - % operator, 491
+  - << operator, 23
+  - <> operator, 489
+  - >> operator, 489
+- A
+  - abort() function, 768–769
+  - abstract classes, 581–584
+  - abstract keyword, 567
+  - access
+    - inherited class members, 565–566
+    - strings, 516–520
+    - vector elements, 660–661
+    - access control in classes, 366–367
+    - inheritance and, 555–566
+  - accessor functions
+    - get(), 416
+    - set(), 416
+  - accumulate() function, 674–675, 716
+  - Add() function, 479
+  - Add Member Function Wizard, 497–498
+  - Add Member Variable Wizard, 1074–1075
+  - AddElement() function, 1010
+  - addition operator (+), overloading, 459–463
+  - AddMenu() function, 1024
+  - AddRadioButton() function, 1087–1088
+  - address-of operator, 182
+  - addresses
+    - returning, 279–280
+    - variables, 182
+  - AddString() function, 1095
+  - advanced breakpoints, 762
+  - AFX_EXT_CLASS macro, 1188
+  - AfxMessageBox() function, 974–975, 1084–1085
+  - algorithms, 649–650, 724
+    - fill() function, 725
+    - find() function, 725
+    - parallel processing, 844–846
+    - parallel_for(), 844–846
+    - parallel_for_each(), 844, 846–849
+    - parallel_invoke(), 844, 849
+    - replace() function, 725
+    - transform() function, 726
+  - aligning text, 1153
+  - allocating memory
+    - dynamically, 201–206, 309
+    - for arrays, 203–205
+    - C++/CLI, 215
+    - destructors, 438–441
+    - for multidimensional arrays, 206
+    - pointers, 202
+    - errors, 308–309
+    - try block, 309
+  - analyzing numbers, 326–330
+  - AND (&&) operator, 131
+  - anonymous unions, 446
+  - API (Application Programming Interface), 3
+  - append() function, 516, 769
+  - Application Wizards, 812
+    - class definitions, 889–894
+    - class viewing, 888–889
+    - executable model, 894
+    - MFC
+    - output, 886–897
+    - project files, 888
+  - application framework
+    - C++ 2–4
+    - console, 6–7
+    - MDI, creating, 897–899
+    - MFC, creating, 28–30, 880–899
+    - SDI, creating, 882–886
+    - Windows, creating, 28–30
+    - Windows Forms
+      - C++/CLI, 929–932
+      - creating, 31–32
+  - Arc() function, 953
+  - Area() function, 358
+  - arguments
+    - command line
+      - access, 291
+      - receiving, 274–275
+    - copying, 392
+    - functions
+      - accepting variable number, 275–277
+      - C++/CLI programming, 289–290
+      - omitting, 302–303
+      - lambda expressions, 733
+      - main() function, 273–275
+      - passing to function, 262–263
+      - by pointers, 262–263
+      - by value, 260–261
+      - pointers as, 299–301
+      - references as, 267–270
+      - type arguments, explicit, 339
+      - WinMain() function, 816
+  - arithmetic operations, 67–72
+    - basic arithmetic, 68–69
+    - binary operations, 67
+    - calculations, 71–72
+    - const modifier, 69–70
+    - constant expressions, 70
+    - program input, 70
+    - unary minus, 67
+  - Array() class, 222, 224–227
+  - array keyword, 217–218
+  - arrays, 54, 168–169
+    - of arrays, 230–233
+    - associated, sorting, 223–224
+    - char, 174, 335
+    - character arrays
+      - string handling, 174–177
+      - string input, 175–177
+      - string literals, 174
+    - containers, 697–701
+    - data entry, 171
+    - declaring, 169–172
+    - results, 171–172
+    - double, 265
+    - dynamic memory allocation, 203–205
+    - elements, searching, 224
+    - index values, 168
+    - initialization, 172–173
+    - jagged, 230
+    - multidimensional, 177–180, 227–230
+      - initializing, 178–180
+    - passing to functions, 266–267
+    - pointers and, 200
+    - names as pointers, 196–198
+    - newData, 342
+    - of objects, 395–397
+    - one-dimensional
+      - searching, 224–227
+      - sorting, 222–224
+    - passing to functions, 263–267
+    - multidimensional arrays, 266–267
+    - pointer notation, 264–265
+    - of pointers, 188–190
+    - to functions, 301
+    - pointers and, 194–201
+    - storing multiple strings, 179–180
+    - two-dimensional, C++, 178
+    - using, 169–172
+    - words, 531
+  - ArrayToList() function, 1161
+  - Array Keys property, 1074
+  - ASCII values, 328
+  - assemblies, C++/CLI, 606–611
+  - Assert() function, 799
+  - assert() function, 768–769
+  - expressions as arguments, 769
+  - assertions, 768–769
+  - Debug class, 799
+  - Trace class, 799
+  - AssertValid() function, 989
+  - ASSERT_VALID() macro, 949, 989
+  - assign() function, 663, 679
+  - assignment operator (=), 45
+    - overloading, 454–459
+    - reference types, 543–544
+    - returning reference from, 455
+  - assignment statements, 45, 66–67
+    - conditional operator, 134
+  - assignments
+    - default parameter values, 378–380
+    - type conversions, 79
+  - associated arrays, sorting, 223–224
+  - associating menus with classes, 1025–1026
+  - association containers, 701–715
+    - map containers, 702–714
+      - access objects, 704–705
+      - object storage, 703–704
+    - multimap containers, 714–715
+    - STL/CLR library, 745–752
+  - at() function, 516, 660
+  - attributes, 6
+  - auto keyword, 81, 659, 870
+  - automatic variables, 89–92
+  - automatically generated console programs, 47–48
+  - Autos window, 766
+  - average() function, 263–264
+  - AVI (Audio Video Interleaved) files, 1061
+- B
+  - backslash (\\), 64
+  - bad_alloc class, 308–309
+  - base classes, 551–552
+    - deriving classes from, 552–555
+    - indirect, 584–586
+    - pointers to, 577–578
+    - private members, accessing, 556–558
+    - virtual functions, 574–576
+  - basic arithmetic, 68–69
+  - begin() function, 634, 659, 1012
+  - BEGIN_MESSAGE_MAP() macro, 906
+  - BeginPaint() function, 830
+  - bidirectional iterators, 648
+  - binary
+    - operations, 67–82
+    - serialization, 1155–1159
+  - BinaryFormatter object, 1167
+  - BinarySearch() function, 224
+  - bitset header file, 647
+  - bitset<> container, 647
+  - bitwise operators, 82
+    - AND, 82–83
+    - exclusive OR, 85
+    - NOT, 86
+    - OR, 84–85
+    - shift operators, 86–88
+  - blocks in strings, eliminating, 322
+  - blanks, repeating, loops, 139–142
+  - body of functions, 255
+  - BOOL type, 812
+  - bool data type, 56, 57
+  - bool variable, 523
+  - Boolean variables, 56
+  - BooleanSwitch reference class objects, 797
+  - bounding rectangles, 975–977, 1048–1050
+  - boxing/unboxing, 594–595
+  - BoxSurface() function, 388
+  - branching, unconditional, 139
+  - break statement, 136, 148
+  - breakpoints
+    - setting, 761–762
+    - tracepoints, 763
+  - Brush object, serialization, 1161–1163
+  - brushes for drawing, 957
+    - creating, 1115
+  - buddy control, 1074
+  - bugs
+    - checklist, 757
+    - common, 758–759
+    - incorrect results, 758
+    - program bugs, 757
+    - semantic errors, 757
+    - syntactic errors, 757
+  - button controls, 1060
+  - button bars
+    - Toggle Guides, 1062
+    - toolbar, 924–928
+  - BYTE data type, 812

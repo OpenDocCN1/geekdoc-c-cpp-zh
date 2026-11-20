@@ -1,0 +1,392 @@
+
+- functions (continued)
+- CreateBrush(), 1163
+- CreateCompatibleBitmap(), 855
+- CreateCompatibleDC(), 988, 1071–1072
+- CreateElement(), 955, 1028, 1162
+- CreatePen(), 1028, 1162
+- CreateSolidBrush(), 995–998
+- CreateWindow(), 820, 827
+- CreateWindowEx(), 861
+- _CrtDumpMemoryLeaks(), 785
+- _CrtMemCheckpoint(), 784
+- _CrtMemDifference(), 784
+- _CrtMemDumpAllObjectsSince(), 785
+- _CrtMemDumpStatistics(), 784–785
+- _CrtSetDbgFlag(), 786
+- _CrtSetReportFile(), 786–787
+- _CrtSetReportMode(), 786–787
+- c_str(), 519
+- DdxText(), 1076
+- DDX_Text(), 1076
+- DeleteDC(), 1031, 1132
+- DeleteEntry(), 713
+- DeleteObject(), 956
+- Deserialize(), 1159
+- DestroyWindow(), 1067
+- DisplayMessage(), 443
+- DllMain(), 1182, 1185–1186
+- DLLs, 1179
+- DoDataExchange(), 1076
+- DoIt(), 797
+- DoModal(), 1064, 1068, 1078
+- DoPreparePrinting(), 1147
+- Draw(), 972–973, 1100
+- DrawSet(), 854
+- DrawSetParallel(), 866–867
+- DrawString(), 1113
+- DrawText(), 1102
+- eatspaces(), 322
+- Ellipse(), 952–954
+- empty(), 514, 656, 678
+- Enable(), 922, 1093
+- end(), 634
+- EndsWith(), 240–243
+- EqualRect(), 360
+- Equals(), 596
+- exit(), 662, 679
+- exp(), 320, 322–325
+- expression evaluation, 322–325
+- extract(), 333–336, 348–349
+- f(), 313
+- fill(), 725
+- find(), 523–524, 705, 725–726
+- FindElement(), 1026
+- find_first_not_of(), 532
+- findIndex(), 848–849
+- FixNonSerializedData(), 1156
+- freopen_s(), 790
+- friend, 386–388
+- friend(), 451, 569–571
+- front_inserter(), 719–720
+- FunA(), 802
+- FunB(), 802
+- Func(), 802
+- generate(), 733
+- generic, 337–343
+- GetBoundRect(), 976
+- GetCapture(), 992
+- GetClientRect(), 830
+- GetContextMenuManager(), 1024
+- GetCursorPos(), 1033
+- GetDesktopWindow(), 1081, 1149–1150
+- GetDocExtents(), 1145
+- GetDocument(), 894, 949, 989, 1132
+- GetFrequency(), 860
+- GetFromPage(), 1143
+- GetHeight(), 498
+- GetLength(), 498
+- GetLine(), 175, 331, 510, 515, 531
+- GetMaxPage(), 1143
+- GetMessage(), 823–824
+- GetMinPage(), 1143
+- GetName(), 772
+- getNameLength(), 773
+- getPerson(), 713
+- GetProcAddress(), 1181
+- GetSelectedRadioButtonID(), 1088–1089
+- GetStockObject(), 819
+- GetToPage(), 1143
+- GetWidth(), 498
+- global, adding, 503–504
+- headers, 253–254
+- Hit(), 104
+- ignore(), 712
+- Image(), 796
+- IndexOf(), 240–243
+- IndexOfAny(), 242
+- Inflate(), 1048–1050
+- InflateRect(), 360
+- inherited, 573–574
+- InitializeComponent(), 930–931
+
+- InitInstance(), 837, 890, 896
+- initPerson(), 665
+- inline, 372–373
+  - defining, 498
+  - inline keyword, 373
+- input_names(), 36
+- insert(), 518, 661
+- instantiation, 315
+- Invalidate(), 1006, 1047
+- InvalidateRect(), 967–968, 1013
+- Invoke(), 614, 616–618
+- IsDigit(), 348
+- Isdigit(), 327
+- IsLower(), 158
+- IsNullOrEmpty(), 344
+- IsPrinting(), 1149–1150
+- IsSorting(), 1126–8
+- IsSupported(), 1084
+- Iterate(), 851–852, 853
+- OnInit(), 235
+- LayoutInfo(), 241
+- LineTo(), 951–952, 1018–1019
+- ListEntries(), 714
+- listInfo(), 658
+- listnames, 514
+- listRecords(), 700
+- listVector(), 733
+- LoadLibrary(), 1181
+- LoadStdProfileSettings(), 896
+- lock(), 865–867
+- LPtoDP(), 1021
+- main(), 36, 44 (See also main() function)
+- make_pair(), 703
+- Max(), 478, 479
+- max(), 310
+- MaxElement(), 338
+- max_size(), 656
+- member functions, 370–372
+  - at(), 516
+  - class templates, 479–481
+  - const, 393–394
+  - data, 519
+  - definition outside class, 394–395
+  - find_first_of(), 525–528
+  - find_last_of(), 525–528
+  - getline(), 667
+  - length(), 510
+  - positioning definition, 372
+  - swap(), 518
+- menu messages, 915–916
+  - coding, 916–920
+- merge(), 681
+- Move(), 1100, 1103–1105
+- MoveElement(), 1034, 1103–1105, 1132
+- MoveRect(), 358
+- MoveTo(), 950
+- names, 252
+- need for, 253
+- new, 611–612
+- Next(), 221
+- NormalizeRect(), 977
+- number(), 326, 347–348
+- Offset(), 1054
+- OnAppAbout(), 890
+- OnBeginPrinting(), 1147
+- OnCancel(), 1090–1091
+- OnCreate(), 949–950, 967
+- OnDrawPrinting(), 1147, 1148
+- OnInitialDialog(), 1068, 1076
+- OnInitialUpdate(), 1021, 1083–1084
+- OnButtonDown(), 963
+- OnButtonUp(), 963
+- OnMouseMove(), 963
+- OnPrepareDC(), 1020, 1080–1081, 1142, 1149–1150
+- OnPrePrinting(), 1142, 1147
+- OnPrint(), 1142, 1150
+- OnViewScale(), 1083–1084
+- OpenWrite(), 1159
+- operator(), 447, 450–452
+- operator, defining, 447
+- operator(), 447–448
+- operator<(), 451
+- operator(), 456–466, 650
+- operator/(), 491
+- operator//(), 538
+- Output(), 510–580
+- overloading, 310–312
+  - reference for parameters, 313
+  - return value, 313
+- PadLeft(), 238
+- PadRight(), 238
+- parameters, 252
+  - const modifier, 270–271
+  - initializing, 302–303
+  - reference parameters, 448
+  - passing information to, 252
+
+- functions (continued)
+- PenDialog(), 1107
+- pfn(), 296
+- pointers to, 295-296
+  - as arguments, 299-301
+  - arrays of, 301
+  - declaring, 296-299
+- PolyLine(), 978-979
+- Pop(), 592, 594, 599
+- pop_back(), 661
+- pop_front(), 671
+- PostSerialization(), 1156
+- power(), 256
+- PreLoadState(), 1023
+- PreSerialization(), 1157
+- printArray(), 463, 486
+- printf(), 1021
+- Product(), 621
+- product(), 297
+- product_types, 256-259
+- PtInRect(), 1026
+- Push(), 592, 594
+- push_back(), 517, 653, 660
+- push_front(), 671
+- randomValues(), 733
+- rbegin(), 655
+- Read(), 109-110
+- ReadKey(), 109-110, 160
+- ReadLine(), 109-110
+- ReconstructObject(), 1157
+- Rectangle(), 978-979
+- RectVisible(), 1012
+- recursive calls, 285-289
+- RegisterClass(), 820
+- RegisterClassEx(), 820
+- ReleaseCapture(), 992
+- RemoveAllRadioButtons(), 1088
+- RemoveElement(), 341
+- remove_if(), 681
+- rend(), 655
+- Replace(), 344
+- replace(), 519, 725
+- reset(), 563, 659
+- Resize(), 457
+- ResetScrollSizes(), 1082
+- resize(), 656
+- RestorePenAndVectorData(), 1164
+- return statement, 255-256
+- returning references, 280-283
+- returning values, pointers, 277-280
+- Run(), 897
+- run(), 870
+- SavePenAndVectorData(), 1164
+- SavePenAttributes(), 1162
+- SaveSketch(), 1167
+- SaveSketchCheck(), 1170
+- ScreenToClient(), 1033
+- SelectClipRgn(), 1154
+- SelectObject(), 958
+- SelectStockObject(), 958
+- SendToBack(), 1038-1039
+- Serialize(), 1125-1130, 1159
+- SetCapture(), 992
+- SetCheck(), 922
+- SetCompatibleTextRenderingDefault(), 932
+- SetDefaultRadioButton(), 1088
+- SetFaultTypeButtonState(), 941, 1113
+- SetIndicators(), 1090-1091
+- setiosflags(), 523
+- SetMaxPage(), 1143
+- SetMinPage(), 1143
+- SetModifiedFlag(), 1131-1132
+- SetPixel(), 856
+- SetRadio(), 922
+- SetRange(), 1077
+- SetRegistryKey(), 896
+- SetROP2(), 984-985
+- SetScrollSizes(), 1017, 1021, 1083-1084
+- SetText(), 922, 1099
+- SetTextAlign(), 1153
+- SetTextColor(), 1102
+- setValues(), 733
+- setViewportOrg(), 1080
+- setw(), 144
+- SetWindowExt(), 1080
+- SetWindowOrg(), 1152
+- ShowDialog(), 1084-1085, 1108, 1172
+- ShowIt(), 439
+- show(), 302
+- showPerson(), 666
+- showPopupMenu(), 1025
+- ShowWindow(), 572-573
+- ShowWindow(), 821-822
+- size(), 656
+- sort(), 222
+- sort(), 522, 650, 668-669
+- splice(), 680
+
+- sqrt( ), 980-981
+- StartsWith( ), 240–243
+- StartTimer( ), 860
+- StopTimer( ), 860
+- strcat( ), 210, 775
+- strcmp( ), 212-213
+- strcpy( ), 212, 774
+- strcpy_s( ), 212, 439, 553, 774
+- strlen( ), 209, 439
+- strspn( ), 213-215
+- strstr( ), 214
+- structure, 253-256
+- substr( ), 516, 532
+- Substring( ), 349
+- Sum( ), 621
+- sum( ), 276
+- sumarray( ), 301
+- swap( ), 662
+- swap( ), 321, 324
+- term( ), 325-326
+- TextOut( ), 1103, 1153
+- _main( ), 18
+- ToString( ), 237, 410-411, 423, 534
+- transform( ), 726-727, 727-728
+- TranslateTransform( ), 1040-1041
+- treble( ), 278-279
+- TriggerEvents( ), 622
+- Trim( ), 237-238
+- TrimEnd( ), 238
+- TrimStart( ), 238
+- try_lock( ), 865-867
+- Unindent( ), 796
+- UnionRect( ), 1146
+- unique( ), 680
+- unlock( ), 865-867
+- UpdateAllWindows( ), 1014, 1015
+- using, 257-259
+- variables, static, 283-285
+- virtual, 572-576
+  - pure, 580-581
+  - references, 578-580
+- Volume( ), 571, 452, 574
+- wait( ), 870
+- wcslen( ), 209
+- what( ), 309
+- WindowProc( ), 811, 814, 828
+- Windows message processing, 827-832
+- WinMain( ), 814, 826-827
+- wmain( ), 48
+- WndProc( ), 811
+- Write( ), 105, 343, 794
+- WriteIf( ), 794
+- WriteLine( ), 105, 411, 535, 794
+- WriteLineIf( ), 794
+- fundamental data types, 52, 57-58
+- C++/CLI programs, 101-105
+- variables, 363
+
+## G
+- garbage collector, 533
+- CLR, 215
+- gcnew keyword, 543, 595
+- GDI (Graphical Device Interface), 946-948
+  - device context, 947
+  - device dependence, 1142
+  - mapping modes, 947-948
+- generate( ) function, 733
+- generic classes (C++/CLI), 628-638
+  - collection classes, 632-638
+  - interface classes, 631-632
+- generic functions, 337-343
+- generic keyword, 538
+- get( ) accessor function, 416
+- GetAsyncKeyState( ) function, 976
+- GetCaretPos( ) function, 992
+- GetClientRect( ) function, 830
+- GetContextMenuManager( ) function, 1024
+- GetCursorPos( ) function, 1033
+- GetDeviceCaps( ) function, 1081, 1149-1150
+- GetDocExtent( ) function, 1145
+- GetDocument( ) function, 894, 949, 989, 1132
+- GetElementColor( ) member, 1102
+- GetFrequency( ) function, 860
+- GetFromPage( ) function, 1143
+- GetHeight( ) function, 498
+- GetLength( ) function, 498
+- getline( ) function, 175, 331, 510, 515, 531, 667
+- GetMaxPage( ) function, 1143
+- GetMessage( ) function, 823-824
+- GetMinPage( ) function, 1143
+- getName( ) function, 772
+- getNameLength( ) function, 773
+- getPerson( ) function, 713
+- GetProcAddress( ) function, 1181
+- GetSelectedRadioButtonID( ) function, 1088-1089

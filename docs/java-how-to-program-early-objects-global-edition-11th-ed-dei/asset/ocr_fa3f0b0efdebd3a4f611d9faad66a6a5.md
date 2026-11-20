@@ -1,0 +1,18 @@
+Before addAll, list2 contains: black red green
+After addAll, list2 contains: black red green red white yellow blue
+Frequency of red in list2: 2
+list1 and list2 have elements in common
+
+Fig. 16.13 | Collections methods addAll, frequency and disjoint. (Part 2 of 2)
+
+Line 12 initializes list1 with elements in array colors, and lines 15–17 add Strings "black", "red" and "green" to list2. Line 26 invokes method addAll to add elements in array colors to list2. Line 36 gets the frequency of String "red" in list2 using method frequency. Line 40 invokes method disjoint to test whether Collections list1 and list2 have elements in common, which they do in this example.
+
+# 16.8 Class PriorityQueue and Interface Queue
+
+Recall that a queue is a collection that represents a waiting line—typically, insertions are made at the back of a queue and deletions are made from the front. In Section 21.6, we’ll discuss and implement a queue data structure. In Chapter 23, Concurrency, we’ll use concurrent queues. In this section, we investigate Java’s Queue interface and PriorityQueue class from package java.util. Interface Queue extends interface Collection and provides additional operations for inserting, removing and inspecting elements in a queue. PriorityQueue, which implements the Queue interface, orders elements by their natural ordering as specified by Comparable elements’ compareTo method or by a Comparator object that’s supplied to the constructor.
+
+Class PriorityQueue provides functionality that enables insertions in sorted order into the underlying data structure and deletions from the front of the underlying data structure. When adding elements to a PriorityQueue, the elements are inserted in priority order such that the highest-priority element (i.e., the largest value) will be the first element removed from the PriorityQueue.
+
+The common PriorityQueue operations are offer to insert an element at the appropriate location based on priority order, poll to remove the highest-priority element of the priority queue (i.e., the head of the queue), peek to get a reference to the highest-priority element of the priority queue (without removing that element), clear to remove all elements in the priority queue and size to get the number of elements in the priority queue.
+
+Figure 16.14 demonstrates class PriorityQueue. Line 8 creates a PriorityQueue that stores Doubles with an initial capacity of 11 elements and orders the elements according to the natural ordering (the defaults for a PriorityQueue). PriorityQueue is a generic class. Line 8 instantiates a PriorityQueue with a type argument Double. Class PriorityQueue provides several additional constructors. One of these takes an int and a Comparator object to create a PriorityQueue with the initial capacity specified by the int and the ordering by the Comparator. Lines 11–13 use method offer to add elements to the priority queue. Method offer throws a NullPointerException if the program attempts to add a null object to the queue. The loop in lines 18–21 uses method size to determine whether the priority queue is empty (line 18). While there are more elements, line 19 uses PriorityQueue method peek to retrieve the highest-priority element in the queue for output (without actually removing it from the queue). Line 20 removes the highest-priority element in the queue with method poll, which returns the removed element.

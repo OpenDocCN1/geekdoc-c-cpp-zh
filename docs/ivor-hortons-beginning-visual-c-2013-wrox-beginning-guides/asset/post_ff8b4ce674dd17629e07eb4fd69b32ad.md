@@ -1,0 +1,316 @@
+
+- display context, 602
+- DisplayMessage() function, 331
+- dockable toolbars (IDE), 10
+- document class (MFC), 628–629
+- document interfaces (MFC), 614
+- document templates (MFC), 615–617
+- documentation (C++), 10
+- documents. See also serialization
+  - adding pen widths to, 759–760
+  - basics of, 614
+  - linking to views, 615–617
+  - printing (See printing)
+  - size, setting, 771
+- DoDataExchange() virtual function, 766–767
+- DoModal() function, 752, 754, 757
+- double-ended queue containers
+  - sequence containers, 515–518
+  - vs. vectors, 515
+- do-while loops, 122–123
+- downloading code for chapters, 1
+- Draw() function
+  - CCircle class, 699
+  - CCurve class, 701–702
+  - CElement base class, 707
+  - CLine class, 694
+  - for CText object, 787
+  - highlighting elements and, 732, 733–734
+  - text elements, defining and, 784
+- drawing
+  - client area and, 593, 601–603
+  - in color (See MFC drawing in color)
+  - CText objects, 787–788
+  - DrawText() function, 602–603
+  - MFC drawing (See MFC drawing)
+  - in practice, 678–680
+  - redrawing windows, 589–590
+  - using mouse for drawing (See mouse, using for drawing: mouse programming for drawing; WM_MOUSEMOVE message handler)
+- drawing in windows
+  - circles, 678–679
+  - curves, 680
+  - drawing mode, setting, 703–705
+  - graphics, 678–680
+  - introduced, 663
+  - lines, 678
+  - mouse message handlers and, 703–705
+  - rectangles, 679–680
+- Dynamic Link Library (DLL), MFC library
+  - and, 621
+- dynamic linkage, 457
+- dynamic memory allocation
+  - allocating space in the heap, 163
+  - for arrays, 165–167
+  - class destructors and, 326–329
+  - copy constructors and, 331
+  - delete operator and, 164–166
+  - of multidimensional arrays, 168
+  - new operator and, 164–166
+- dynamic_cast, 64–67
+- dynamic_cast operator, 470
+- dynamic_pointer_cast, 488
+
+## E
+
+- early binding, 455
+- easing functions, 878
+- edit box controls
+  - basics of, 780–781
+  - CText class (See CText class)
+  - dialog classes, creating, 782–783
+  - resources, creating, 781–782
+  - text elements, defining, 784
+  - Text menu item, adding, 783–784
+- editing
+  - menu resources, 643–646
+  - toolbar button properties, 658–659
+- editor, 7
+- Editor window, 8
+- Element pop-up menu properties, 645–646
+- elements
+  - adding pen widths to, 759–761
+  - adding to forward_lists, 528–529
+  - array, 130
+  - child elements of cardGrid, 861–863
+  - classes to handle menu messages and, 648
+  - CreateElement() function, 707–708
+  - creating in views, 761–762
+  - data, 129
+  - element classes, defining, 687–690
+  - language elements, color and, 3, 17–18
+  - list, 518–520
+  - mouse message handlers and, 707–708
+  - serializing classes, 805–809
+  - text elements, creating, 785–787
+  - text elements, defining, 784
+  - text elements, accessing, 499–500
+  - vector elements, sorting, 509–511
+  - visibility of, 844
+- elements (XAML)
+  - basics of, 837–838
+  - control, 842
+  - layout, 843
+  - parent and child, 842
+  - UI, 838–841
+- elements for sketching
+  - dropping, 742–743
+  - masked, 743–744
+  - moving and deleting, 726, 740–741
+- elements under cursors, identifying
+  - basics of, 730–731
+  - context menus and, 732
+  - deleting, 736
+  - dropping, 742
+  - elements moving themselves, 740–741
+  - highlighting and, 732–735
+  - moving, 736–739
+  - views, updating, 739
+- ElementType
+  - defining, 652–653
+  - initializing, 653
+- Ellipse() function, drawing circles with, 671–673, 700
+- ellipsis (...), in function definitions, 204
+- else keyword, indentation and, 98
+- emplace() and emplace_back() functions, 501–502
+- emplace() function template, 545
+- empty() function, containers and, 495, 530, 533, 537, 547
+- encapsulation, 279
+- end() member function, containers and, 494, 495, 547
+- endl
+  - See std::endl
+- EntranceThemeTransition element, 875
+- enum keyword, declaring variables and, 80
+- enumerations
+  - defined, 79
+  - old, 79–81
+  - type-safe, 81–83
+- enumerators, 79
+- erase() function
+  - containers and, 546–547
+  - lists and, 523
+  - map containers and, 534
+  - vectors and, 502
+- errors, dealing with, 18
+- escape sequences, 16, 50–52
+- Euclid's method, 576
+- Event Handler Wizard, 647–650
+- event handlers
+  - adding, 854–855
+  - functions (C++/CX), 836
+- event handling
+  - card back events, 867–869
+  - game control button events, 871–873
+  - shape events, 869–870
+  - for UI elements (XAML), 843–844
+- event-driven programs
+  - defined, 5
+  - Windows programs as, 583
+- events
+  - defined (Windows), 5
+  - in Windows applications, 583
+- examples, listed. See also functions, creating program using
+  - Abstract Classes, 462–464
+  - Addition Operator, Exercising, 346–348
+  - Arithmetic, Exercising Basic, 53–54
+  - Array Names as Pointers, 158–160
+  - Arrays, Passing, 192–193
+  - Arrays, Using, 131–133, 513–514
+  - Arrays of Class Objects, 309–310
+  - Arrays of Pointers, 151–154
+  - Automatic Variables, 73–75
+  - Calling Wrong Destructor, 467–469
+  - Catching Exceptions Thrown by new Operator, 235–237
+  - CGlassBox, Fixing, 456–457
+  - Class Template, Using, 367–369
+  - Classes, Using, 281–282
+  - CMessage Class, Using, 328–329
+  - Comma Operator, 60–61
+  - Complete Overloading of Comparison Operators, 337–399
+  - const, Passing, 199–200
+  - Constructors, Calling, 440–443
+  - Copy Constructors Derived Classes, 448–450
+  - Counting Characters Revisited, 160–162
+  - Counting Instances of Class Types, 312–313
+  - Creeping Inefficiencies, 359–361
+  - Default Values for Constructor Arguments, Supplying, 293–294
+  - Derived Classes, Using, 435–437
+  - Destructor, Simple, 324–326
+  - Efficient Object Copy Operations, 355–356
+  - Empty Console Project, Creating, 17–18
+  - Enumerations, Using, 82–83
+  - Escape Sequences, Using, 51–52
+  - Explicit Use of this, 304–306
+  - Free Store, Using, 165–167
+  - friend, Using to Calculate Surface Area, 300–302
+  - Function Arguments, Omitting, 228–229
+  - Function Pointers, Passing, 226–227
+  - Function Templates, Using, 243–244
+  - Functions, Using, 185–188
+  - Inheritance More Than One Level of, 465–466
+  - Inherited Functions, Using, 455
+  - Input Stream Iterators, Using, 557–559
+  - lambda expressions, Using, 570–574
+  - Lists, Working with, 520–522
+  - Lucky Stars with Pointers, 151–152
+  - Manipulators, Using, 49–50
+  - Map Containers, Using, 548–555
+  - Minimal MFC Application, 606–610
+  - Multidimensional Arrays, Passing, 195–196
+  - Multiple Strings, Storing, 138–140
+  - Nested Classes, Using, 473–474
+  - Nested try Blocks, 233–234
+  - Object Copy Operations, Tracing, 352–354
+  - Objects in Vectors, Storing, 504–508
+  - Operator Overloading, 334–335
+  - Output to the Command Line, 48
+  - Overloaded Functions, Using, 238–240
+  - Overloading Assignment Operators, 342–344
+  - Pass-by-Pointer, 191–192
+  - Pass-by-Reference, 197–198
+  - Passing-by-Value, 190
+  - Perfect Forwarding, 373–376
+  - Pointer Notation When Passing Arrays, 193–194
+  - Pointers, Using, 149–150
+  - Pointers in Vectors, Storing, 509–511
+  - Pointers to Base and Derived Classes, 459–460
+  - Pointers to Classes, 315–316
+  - Pointers to Functions, 223–225
+  - Predicate for Filtering Lists, 525–528
+  - Private Data Members, 298–299
+  - Private Members of Base Classes, Accessing, 438–440
+  - Program, Simple, 27–31
+  - Project for a Win32 Console Application, Creating, 11–13
+  - Protected Members, Using, 444–446
+  - Queue Containers, Using, 530–537
+  - Receiving a Variable Number of Arguments, 204–206
+  - Receiving Command-Line Arguments, 203–204
+  - Recursion in Lambda Expressions, 575–576
+  - Recursive Functions, 214–217
+  - References Returning, 210–212
+  - References with Virtual Functions, Using, 460–461
+  - Returning Bad Pointers, 207–208
+  - rvalue Reference Parameters, Using, 200–202
+  - Scope Resolution Operator, 77–78
+  - sizeof Operator, Using, 154–155
+  - Stacking Words from Text, 422–427
+  - Stack Containers, Using, 538–539
+  - Static Variables, Using in Functions, 213–214
+  - Strings, Comparing, 415–418
+  - Strings, Creating and Joining, 408–410
+  - structs, Using, 269–272
+  - Throwing and Catching Exceptions, 230–231
+  - Vector Size and Capacity, Exploring, 496–499
+  - Windows API Program, Simple, 604–605
+- exceptions
+  - basics of, 229–230
+  - catching, 232–233, 235–237
+  - defined, 164
+  - handling of in MFC, 234–235
+  - memory allocation errors and, 235–237
+  - Nested try Blocks (example), 233–234
+  - rethrowing, 234
+  - throwing, 229–230
+- .exe files, linker and, 7
+- executable modules, creating (MFC), 631
+- executing
+  - continue statements within loops, 116–118
+  - for loops, 111–112
+  - MFC applications, 22
+  - programs, 16
+  - projects and solutions, 16
+- Exercising Basic Arithmetic (example), 53–54
+- explicit type conversion, 56, 64–65
+- expr() function, 250–253
+- expressions
+  - comparison operators and, 371–372
+  - delete operator and, 244–246
+  - evaluating, 250–253
+  - explicit type conversion and, 64
+  - lvalues and rvalues and, 72
+  - old-style casts and, 65
+  - types of, 64
+- extended if statements, 96–98
+- extending
+  - calculator program, 259–261
+  - menus for elements and colors, 644–646
+- eXtensible Markup Language (XML), 836
+- extract() function, substrings and, 261–263
+- ExtTextOut() function, 787–788
+
+## F
+
+- FALSE value, numeric type variables and, 44
+- file scope, 75–78
+- files
+  - application files (MemoryTest project), 845
+  - created by building console applications, 15
+  - object files, defined, 7
+  - viewing project files (MFC), 625
+- fill() algorithm, 564
+- filtering lists (example), 525–528
+- final modifier, 450–451
+- find() algorithm, 564–565
+- find() function
+  - map containers and, 554
+  - searching strings and, 418–419
+- FindElement() function, 731
+- find_first_not_of() function, 426
+- find_first_of() and find_last_of() member functions, 419–422
+- find_first_of() function, 426
+- floating-point numbers, 44–45
+- floating-point value loop counters, 120
+- folders, project folders basics, 10
+- font (MemoryTest project), 849
+- for loops
+  - for concatenating strings and, 410
+  - executing, 111–112

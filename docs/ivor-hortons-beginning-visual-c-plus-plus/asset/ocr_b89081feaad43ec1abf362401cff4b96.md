@@ -1,0 +1,15 @@
+can embed conversion specifiers for subsequent arguments. The format string with the embedded specifiers is the same as for the C function, printf(). Each of the subsequent arguments is converted according to the corresponding format specifier in the first argument, so there must be one format specifier in the format string for each argument after the first. Here the %d specifier converts the value of m_Scale to a decimal string, and this is incorporated into the format string. Other common specifiers you can use are %f for floating point values and %s for string values. Calling SetText() for the CCmdUI object sets the string you supply as the argument in the status bar pane. Calling Enable() for the CCmdUI object causes the pane text to be displayed normally because the BOOL parameter has a default value of TRUE. An explicit argument of FALSE would make the pane text grayed out.
+
+That's all you need for the status bar. If you build Sketcher again, you should have multiple, scrolled windows, each at different scales, with the scale displayed in the status bar in each view.
+
+# USING A LIST BOX
+
+Of course, you don't have to use a spin button to set the scale. You could also use a list box control, for example. The logic for handling a scale factor would be exactly the same, and only the dialog box and the code to extract the value for the scale factor from it would change. If you want to try this out without messing up the development of the Sketcher program, you can copy the complete Sketcher project to another folder and make the modifications to the copy. Deleting part of a Class Wizard-managed project can be a bit messy, so it's a useful experience to have before you really need to do it.
+
+# Removing the Scale Dialog
+
+You first need to delete the definition and implementation of CScaleDialog from the copy of the Sketcher project, as well as the resource for the scale dialog. To do this, go to the Solution Explorer pane, select ScaleDialog.cpp, and press the delete key. Click the Delete button in the dialog that is displayed, unless you want to keep the file; then select ScaleDialog.h and remove it from the project in the same way. Go to Resource View, expand the Dialog folder, click IDD_SCALE_DLG, and press the delete key to remove the dialog resource. Delete the #include directive for ScaleDialog.h from SketchView.cpp.
+
+At this stage, all references to the original dialog class have been removed from the project. Are you all done yet? Almost. The IDs for the resources should have been deleted for you. To verify this, right-click Sketcher.rc in Resource View and select the Resource Symbols menu item from the pop-up, you can check that IDC_SCALE and IDC_SPIN_SCALE are no longer in the list. Of course, the OnViewScale() handler in the CSketchView class still refers to CScaleDialog, so the Sketcher project won't compile yet. You'll fix that when you have added the list box control.
+
+Select the Build > Clean Solution menu item to remove any intermediate files from the project that may contain references to CScaleDialog. After that's done, you can start recreating the dialog resource for entering a scale value.

@@ -1,0 +1,389 @@
+
+## macros (continued)
+
+- DECLARE_MESSAGE_MAP ( ), 890–891, 905
+- DECLARE_SERIAL ( ), 1128, 1135
+- #define directive and, 890
+- _END_MESSAGE_MAP ( ), 906
+- __FUNCTION__ preprocessor macro, 773
+- IMPLEMENT prefix, 1128
+- IMPLEMENT_DYNCREATE ( ), 1125–1128
+- IMPLEMENT_SERIAL ( ), 1136
+- ON_COMMAND, 906
+- RUNTIME_CLASS ( ), 896
+- serialization in classes, 1129
+- main ( ) function, 36, 44
+  - arguments, 273–275, 290–291
+  - namespaces and, 98
+  - terminating execution, 46
+- make_pair ( ) function, 703
+- Mandelbrot set, 851–852
+  - displaying, 853–864
+  - parallel sort algorithm, 866–867
+  - parallel_for algorithm, 857–859
+  - status bar, 861
+  - task group, 871–873
+  - timer, 859–860
+- manipulators, 63–64
+  - setw ( ), 64
+- map containers, 702–714
+  - access objects, 704–705
+  - multimap containers, 714–715
+  - object storage, 703–704
+- map header file, 647
+- map<K, T> container, 647
+- mapping modes (GDI), 947–948
+  - logical coordinates and, 1079
+  - MM_ANISOTROPIC, 947
+  - MM_HIENGLISH, 947
+  - MM_HIMETRIC, 947
+  - MM_ISOTROPIC, 947
+  - MM_LOENGLISH, 947, 1021
+  - MM_LOMETRIC, 947
+  - MM_TEXT, 947
+  - MM_TWIPS, 947
+- masking, 947
+- scalable mapping modes, 1078–1080
+  - scrolling, 1080–1081
+- matrix elements, 1038–1039
+- max ( ) function, 478–479
+  - class templates, 480
+- max ( ) function, 310
+- MAX variable, 330
+- MaxElement ( ) function, 338
+- max_size ( ) function, 636
+- MDI (multiple document interface), 882
+  - applications, creating, 897–899
+- member functions, 366
+  - at ( ), 516
+  - CDC, 1141
+  - class templates, 479–481
+  - classes, 370–372
+  - const, 393–394
+  - CPrintInfo object, 1143
+  - data ( ), 519
+  - definition
+    - outside class, 394–395
+    - positioning, 372
+  - find_first_of ( ), 525–528
+  - find_last_of ( ), 525–528
+  - getline ( ), 567
+  - length ( ), 517
+  - length ( ), 510
+  - map ( ), 510
+  - indirect member selection operator, 362
+  - names, 371
+  - private, 382–385
+    - accessing, 385–386
+    - referencing, 355
+  - static, 397–400
+  - struct, accessing, 355–359, 362
+  - values, incrementing, 355–356
+- members of unions, referencing, 445
+- memory
+  - allocation
+    - dynamic, 201–206, 215, 309, 438–441
+    - errors, 308–309
+    - multidimensional arrays, 206
+  - delete operator, 436
+  - dynamic, debugging, 783–793
+  - free store, 201
+  - heap, 201
+  - leak detection, 789–793
+  - pointers, 202
+  - sharing, between variables, 444–446
+- menu messages
+  - classes for handling, 914–915
+  - functions, 915–916
+  - coding, 916–920
+  - handlers, 913–924
+- menus
+  - associating with classes, 1023–1026
+  - context menus
+    - creating, 1050–1056
+    - implementing, 1022–1038
+    - event handlers, 935
+    - item checks, 937–938
+  - menu bar, adding items, 911
+  - menus, 1030–1038
+  - modifying items, 912
+  - pop-ups, 1026
+  - resources, 910–913
+  - Sketcher, 932–935
+    - deleting elements, 1030–1032, 1052–1053
+    - dropping elements, 1036–1038
+    - elements moving themselves, 1035–1038
+    - moving elements, 1032–1035, 1053–1056
+  - MenuStrip Tasks, 933
+- merge() function, 681
+- message handlers, 904, 908–909
+  - definition, 907
+- message maps, 963–965
+  - OnAbout(), 905
+  - user interface and, 920–924
+- message maps, 904–907
+- messages
+  - categories, 907–908
+  - COMMAND, 914
+  - command messages, processing, 908–909
+  - menu messages
+    - classes for handling, 914–915
+    - coding functions, 916–920
+    - functions, 915–916
+  - MFC, 903–904
+  - mouse, 962–963
+    - capturing, 992–993
+  - radio button messages, 1069
+  - UPDATE_COMMAND_UI, 914
+  - Windows, 811, 822–826
+    - client area, drawing, 829–831
+    - decoding, 823
+    - functions, 827–832
+    - message loop, 822–824
+    - multitasking, 824–826
+    - non-quitting, 822
+    - quit, 822
+    - WM_CONTEXTMENU, 1024
+    - WM_PAINT, 945–946
+- MFC Class Wizard, 1091
+- MFC Extension DLL, 1182–1183
+- MFC (Microsoft Foundation Classes), 3, 835–840
+  - Application Wizard
+    - class definitions, 889–894
+    - class viewing, 888–889
+    - executable model, 894
+    - output, 886–897
+    - project files, 888
+  - applications, creating, 28–30, 880–899
+  - C prefix, 364
+  - CChildFrame, 898
+  - CCmdTarget, 905
+  - CDocument, 876
+  - CEditView, 886
+  - CFormView, 886
+  - CFrameWnd, 837
+  - CHtmlEditView, 886
+  - CHtmlView, 886
+  - CListView, 880
+  - CListView, 886
+  - CMultiDocTemplate, 879
+  - CObject, 879
+  - CView, 879
+  - CWinApp, 879
+  - MyView, 879
+  - MyWnd, 879
+  - Code Application wizard, 875
+  - CRichEditView, 886
+  - CScrollView, 886
+  - CSingleDocTemplate, 879
+  - CStatic, 1060
+  - CTextEditorApp, 886, 890
+  - CTextEditorDoc class, 886, 892
+  - CTreeView, 886
+  - CView, 877, 886
+  - CWinApp, 837
+  - CWnd, 908
+  - document interfaces, 876
+    - SDI (Single Document Interface), 876
+  - documents, 876
+    - linking with views, 878–879
+    - templates, 878–879
+  - exception handling, 307–308
+  - InitInstance() function, 837
+  - message maps, 904–907
+  - messages, 903–904
+  - notification, 836
+  - programming, 836–840
+  - views, 877
+  - Windows applications, 879–880
+- MM_ANISOTROPIC mapping mode, 947
+- MM_HIENGLISH mapping mode, 947
+- MM_HIMETRIC mapping mode, 947
+- MM_ISOTROPIC mapping mode, 947
+- MM_LOENGLISH mapping mode, 947, 1021
+- MM_LOMETRIC mapping mode, 947
+- MM_TEXT mapping mode, 947, 1082
+- MM_TWIPS mapping mode, 947
+- modal dialogs, 1064
+- modeless dialogs, 1064
+- modifying strings, 237–239, 516–520
+- mouse
+  - drawing with, 961–990
+    - bounding rectangles, 975–977
+    - CElement class, 972–973
+    - circles, 981
+    - CLine class, 973–977
+    - curves, 981–984
+    - drawing mode, 984–986
+    - lines, 974–975
+    - message handlers, 963–965, 984–990
+    - messages, 962–963
+    - mouse messages, 962–963
+    - rectangles, 978–979
+  - event handlers, 994–996
+  - messages, 962–963
+  - capturing, 992–993
+  - MouseDown event, 994–996
+  - MouseMove event, 994–996, 1004–1005
+  - MouseUp event, 994–996, 1005–1006
+- Move() function, 1100, 1103–1105
+- MoveElement() function, 1034, 1103–1105, 1132
+- MoveRect() function, 358
+- MoveTo() function, 950
+- m_PenWidth member, 1070
+- MSDN library, accessing, 817
+- MSIL (Microsoft Intermediate Language), 3
+- multidimensional arrays, 177–180, 227–230, 266–267
+  - initializing, 178–180
+  - pointers and, 200–201
+- multimap containers, 714–715
+- multipage printing, implementing, 1144–1155
+- multiple cores, 845–846
+- Multiline property, 1096
+- mutable keyword, 729
+- N
+- named objects, lvalues, 472–477
+- names
+  - class members, 371
+  - functions, 252
+  - properties, reserved, 429
+- namespace keyword, 97–99
+- namespaces, 26, 43, 96–97
+  - declaring, 97–99
+  - multiple, 99–100
+- .NET library, 930
+  - scope, 98
+  - System, 105
+  - using namespace statement, 26
+- naming
+  - program files, 509
+  - variables, 49–50
+- native C++ programs, 2
+- nCmdShow argument, 817
+- NDEBUG, 768–769
+- nested
+  - classes, 590–594
+  - if-else statements, 128–130
+  - if statements, 124–128
+  - nested loops, 154–157
+  - nesting, try block, 306–307
+- .NET Framework, 2
+- .NET library namespaces, 930
+- new operator, 201–203
+  - destructors and, 436
+  - exceptions, 202
+  - variable initialization, 202
+- New Project dialog box, 14
+- newData array, 342
+- newline (\n), 65
+- newline variable, 66
+- Next() function, 221
+- fPaths, 964
+- NonSerialized attribute, 1155
+- normalized rectangles, 977
+- NormalizeRect() function, 977
+- NOT() operator, 132
+- not() function adapter, 650–651
+- notation
+  - Hungarian, 814
+  - Format, 836
+  - MFC, multidimensional arrays, 200–201
+  - programmers programs, 813–814
+- null-terminated strings
+  - comparing, 212–213
+  - copying, 211–212
+  - joining, 210–211
+  - length, 209
+  - searching, 213–215
+- nullptr keyword, 216, 601, 853
+- number( ) function, 326, 347–348
+- numbers
+  - analyzing, 326–330
+  - evaluating, 347–348
+- object-oriented programming, 549–551
+- objects
+  - analyzing, 491–507
+  - arrays, 395–397
+  - class templates, creating, 481–483
+  - classes, declaring, 367
+  - combining, 489–491
+  - comparing, 488–489
+  - const, 393
+  - containers, 646
+  - copying, 466
+  - efficient operations, 471–472
+  - tracing operations, 468–469
+  - creating, 353
+  - declaring, 365
+  - destroying, 436
+  - function objects, 650
+  - templates, 486
+  - namespaces, 472–477
+  - pointers to, 404, 576–578
+  - Random, 221
+  - references to, 404–406
+  - serializing, 1158–1159
+  - storage, map containers, 703–704
+  - string objects, creating, 510–512
+- .ocx extension (OLE Custom Extension), 1179
+- Offset( ) function, 1054
+- old-style type casting, 80–81
+- OnAppAbout( ) function, 890
+- OnAppAbout( ) message handler, 905
+- OnCancel( ) function, 1066
+- OnColorBlack( ) method, 915
+- On_COMMAND macro, 906
+- OnCreate( ) function, 1090–1091
+- OnDraw( ) function, 949–950, 967
+- one-dimensional arrays
+  - searching, 224–227
+  - sorting, 222–224
+- OnElementDelete( ) handler, 1030–1032
+- OnEndPrinting( ) function, 1148
+- OnInitDialog( ) function, 1068, 1076
+- OnInitialUpdate( ) function, 1021, 1083–1084
+- OnLButtonDown( ) function, 963
+- OnLButtonDown( ) handler, 1101
+- OnLButtonUp( ) function, 963
+- OnMouseMove( ) function, 963
+- OnMouseMove( ) handler, 986–990
+- OnOK( ) method, 1066
+- OnPaint( ) handler, 1069
+- OnPrepareDC( ) function, 1020, 1080–1081, 1142, 1149–1150
+- OnPreparePrinting( ) function, 1142, 1147
+- OnPrint( ) function, 1142, 1150
+- OnSerializing attribute, 1156
+- OnUpdateColorBlack( ) handler, 921–922
+- OnViewScale( ) function, 1083–1084
+- OnViewScale( ) handler, 1095
+- OOP (object-oriented programming), 365
+- OperWrite( ) function, 1159
+- operating system, windows and, 810
+- operations on classes, 364–365
+- operator( ) function, 465–466, 650
+- operator( ) function, 491, 538
+- operator+( ) function, 447–448
+  - operator+( ) function definition, 461
+    - as member function, 461
+    - as public, 500
+- operator<( ) function, 451
+- operator=( ) function, 456
+- overload, 470
+- operator> function, 447, 450–452
+- operator functions, 447
+- operator keyword, 447
+- operator precedence, 76–78
+  - changing, 447
+- operators
+  - %, 491
+  - &&, 23
+  - <=, 489
+  - <, 489
+  - ==, 489
+  - + (addition), 459–463
+  - += (assignment), 45
+  - = (assignment), 459
+  - overflowing reference, 455
+  - >> (extraction), 61
+  - -- (decrement), 463–465
+  - ++ (increment), 74

@@ -1,0 +1,345 @@
+
+- Lock method of interface Lock 1059, 1064
+- log method of Math 269
+- logarithm 268
+- logarithmic time run 854
+- logic error 71, 100, 165, 219, 1225
+- logical complement operator ! 242
+- logical decision 56
+- logical input operations 694
+- logical negation ! 242
+- logical negation, or logical NOT (!) operator truth table 243
+- logical operators 239, 242
+- logical output operations 694
+- logical unit 57
+- Logo language 368
+- Long class 707
+- long keyword 1222, 1223
+- long primitive type 228
+- long promotions 276
+- longs method of class SecureRandom 790
+- LongStream interface 762
+- Look-and-Feel Observations
+  - overview 91
+- lookingAt method of class Matcher 651
+- loop 169, 172
+  - body 227
+  - continuation condition 160
+  - counter 217
+  - infinite 169, 179
+  - nested within a loop 182
+  - statement 160
+- loop-continuation condition 217, 218, 219, 221, 223, 227, 228, 238
+- looping 172
+- loosely coupled 453, 454
+- Lord Byron 68
+- Lovelace, Ada 68
+- lowercase letter 60, 90
+
+## M
+- m-by-n array 338
+- machine dependent 61
+- machine language 61
+- machine-language programming 375
+- Macintosh 67
+- MacOS 66, 67, 92
+- main method 91, 92, 130
+- main thread 1025
+- maintainability 899
+- make your point (game of craps) 283
+- making decisions 109
+- Mandelbrot, Benoit 823
+- Manipulation Strings exercise 657
+- "manufacturing" section of the computer 58
+- many-to-many relationship 1109
+- many-to-one mapping 731
+- map elements of a stream 753
+- Map interface 706, 731
+  - containsKey method 734
+  - entry method 739
+  - forEach method 784
+  - get method 734
+  - isEmpty method 734
+  - nested interface Entry 739
+  - of method 739
+  - getOrDefault method 739
+  - get method 734
+  - isEmpty method 734
+- map method of interface IntStream 753
+- method of interface Stream 773, 774
+- Map.Entry interface 789
+- Map.Entry nested interface of Map 739
+- mapping (streams) intermediate operation 752
+- mapToDouble method of interface Stream 785
+- mapToObj method of interface IntStream 761, 763
+- Margin property of a VBox 581
+- MariaDB 1103
+- marker interfaces 486
+- marshal method of class JAXB 684
+- marshalling 680
+- mashups 79
+- massive parallelism 867
+- master file 701
+- Matcher class 617, 651
+  - appendReplacement method 652
+  - appendTail method 652
+  - find method 651
+  - group method 652
+  - lookingAt method 651
+  - matches method 651
+  - replaceAll method 651
+  - replaceFirst method 651
+  - results method 652
+- matcher method of class Pattern 651
+- matches method of class Matcher 651
+- matches method of class Pattern 651
+- matches method of class String 644
+- matching catch block 514
+- Math class 226, 267, 268
+  - abs method 268
+  - ceil method 268
+  - cos method 268
+  - E constant 269
+  - exp method 268
+  - floor method 268
+  - log method 269
+  - max method 268
+  - min method 268
+  - PI constant 269, 300
+  - pow method 226, 267, 268, 300
+  - sin method 268
+  - sqrt method 267, 268, 275
+  - tan method 268
+- Math.PI constant 117
+- MathContext class 413
+- mathematical computations 69
+- Matsumoto, Yukihiro 69
+- Max Height property of a column 582
+- Max Height property of a Pane 582
+- Max Height property of a VBox 581
+- max method
+  - Collections 716, 722
+  - IntStream 764
+  - Math 268
+- Max property of a Slider (JavaFX) 558
+- Max Width property
+  - Button 582
+  - column 582
+  - JavaFX control 557
+  - Pane 582
+- maximum size (JavaFX) 577
+- MaxWidth property of JavaFX controls 577
+- Maze Traversal Using Recursive Backtracking exercise 841
+- Mazes of Any Size exercise 841
+- Media class (JavaFX) 973, 976, 978
+- MediaPlayer class (JavaFX) 973, 976, 978, 979
+  - pause method 980
+  - play method 980
+  - seek method 979
+  - setOnEndOfMedia method 979
+  - setOnError method 979
+  - setOnReady method 979
+- MediaView class (JavaFX) 973, 976, 979
+  - setMediaPlayer method 979
+- memory 56, 58
+- memory buffer 694
+- memory leak 403, 521
+- memory location 101
+- memory-space/execution-time trade-off 732
+- memory unit 58
+- memory utilization 732
+- merge records from tables 1114
+- merge sort 861, 1101
+- merge sort algorithm 861, 866
+- merge symbol in the UML 169
+- merge two arrays 861
+- metadata 1124
+- method 63, 91
+  - local variable 124
+  - parameter list 124
+  - signature 291
+  - static 225
+- method call 64, 266, 271
+- method call forwarding 453
+- method-call stack 274
+- Method calls made within the call fibonacci( 3 ) 818
+- Method calls on the program execution stack 819
+- method declaration 271
+- method header 124
+- method names
+  - camel case naming 123
+- method overloading 290
+- method parameter list 347
+- method reference 759
+  - bound instance method 760
+  - constructor reference 788
+  - static method 761
+  - unbound instance method 774
+- method reference 755
+- methods implicitly final 483
+- Metric Conversion Program 660
+- Microsoft
+  - SQL Server 1103
+- Microsoft Windows 231
+- mileage obtained by automobiles 209
+- Miles-Per-Gallon Calculator app exercise 373
+- min method
+  - min 76, 722
+  - min method of interface IntStream 763
+  - min method of Math 268
+- Min Width property of a column 582
+- MinimumHeight property of JavaFX controls 577
+- minimum size (JavaFX) 577
+- minus sign (-) formatting flag 225
+- MiterWidth property of JavaFX controls 577
+- Mixing Lists exercise 745
+- mobile application 54
+- modal dialog 692, 1137
+- modal window 1173
+- model (in MVC) 553
+- Model-View-Controller (MVC) 553
+- Modifying the Internal Data Representation of a Class (exercise) 421
+- modularizing a program with methods 266
+- module system (Java SE 9) 84
+- monetary calculations 227, 410
+- monitor 1026
+- monitor lock 1026
+- Moore's Law 56
+- Morse Code 660
+- motion information 57
+- mouse 56, 541
+- MouseEvent class (JavaFX) 587
+- MoveTo element of a Path 970
+- Mozilla Foundation 66
+- multi-catch 515
+- multi-core 748
+- multiprocessor processor 58
+- multidimensional array 337, 359
+- multiline statements in JShell 1171
+- multiple class declarations in one source-code file 388
+- multiple inheritance 426
+- multiple-selection statement 160
+- MultipleSelectionModel class (JavaFX) 599
+  - selectedItemProperty method 599
+- multiplication * 102, 103
+- multiplication compound assignment operator *= 186
+- multiplicative operators: /, and % 180
+- multiply method of class BigDecimal 412
+- multiply method of class BigInteger 815
+- multithreading 708, 1017
+- mutable data 1026
+- mutable reduction operations 771
+- mutator method 396
+- mutual exclusion 1026
+- mutually exclusive options 578
+- MVC (Model-View-Controller) 553
+- MyShape hierarchy 499
+  - with MyBoundedShape 500
+- MySQL 82, 1103
+
+## N
+- % format specifier (line separator) 97
+- name collision 912
+- name conflict 912
+- name of a variable 101
+- name of an array 312
+- named constant 316
+- naming convention
+  - GUI (Graphical User Interface) component 554
+  - methods that return boolean 235
+  - naming convention for properties 589
+- nanoTime method of class System 990
+- native keyword 1222
+- natural comparison method 717
+- natural logarithm 268
+- natural order 774
+- negate method of functional interface IntPredicate 781
+- negate method of functional interface Predicate 782
+- nested array initializers 338
+- nested building block 250
+- nested class 382
+- nested control statements 181, 247, 250, 282
+  - Examination results problem 184
+- nested if statements 319, 339, 340, 341, 344
+  - enhanced for statement for 340
+- nested if...else selection statement 167
+- nested if...else selection statement 163, 167, 211, 212
+- nested parentheses 103
+- nested type 586
+- nesting rule 247
+- NetBeans
+  - Inspector window 143
+  - Library window 143
+  - demonstration video (www.deitel.com/books/jhtp11) 88
+  - NetBeans (www.netbeans.org) 71
+- network message: arrival 517
+- networking package 277
+- new keyword 99, 126, 312, 314, 1222
+- new Scanner(System.in) expression 99
+- new state 1019
+- newBufferedReader method of class Files 686
+- newBufferedWriter method of class Files 684
+- newCachedThreadPool method of class Executors 1023
+- newCondition method of interface Lock 1060, 1062
+- newDirectoryStream method of class Files 670
+- newFactory method of interface RowSetProvider 1139
+- newline character 95
+- newline escape sequence (\n) 96, 380
+- next method of Iterator 710
+  - of ResultSet 1124
+  - of Scanner 126
+- nextDouble method of class Scanner 139
+- nextInt method of class Random 279, 282
+- nextLine method of class Scanner 126
+- nextStep operating system 67
+- no-argument constructor 392, 394
+- Node class (JavaFX) 543, 565, 579
+  - layoutX property 963
+  - layoutY property 963
+- node in a JavaFX application 543
+- node in a list 901
+- non-deterministic random numbers 278
+- nonfatal logic error 165
+- nonfatal runtime error 74
+- nonlinear data structures 901
+- NoSuchElementException class 673, 675
+- note in the UML 160
+- Notepad 71
+- notify method of class Object 1045
+- notify method of class Object 451
+- notifyAll method of class Object 1049
+- notifyAll method of class Object 451
+- now method of class Instant 807, 1082
+- null 1122
+- null keyword 127, 140, 312, 900
+- null reserved word 189
+- NullPointerException
+  - constructor 327
+- exception class 890
+- doubleValue method 891
+- number systems 641
+- NumberFormat class 411, 552, 562, 1082
+  - format method 412, 1082
+  - getCurrencyInstance method 412
+  - getPercentInstance method 563, 1082
+  - setRoundingMode method 565
+- numeric classes 707
+
+## O
+- O(1) 848
+- O(log n) 854
+- O(n log n) 866
+- O(n) 848
+- O(n^2) 849
+- object 54, 62
+- Object class 403, 426, 430
+  - clone method 452
+  - equals method 451
+  - finalize method 451
+  - getClass method 451, 481
+  - hashCode method 451
+  - notify method 451, 1045
+  - notifyAll method 451, 1049
+  - toString method 433, 451
+  - wait method 451, 1045
+- object of a derived class 463
