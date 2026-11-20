@@ -1,0 +1,3 @@
+also go through the co_await(), co_yield, and co_return operators in this section. We also learn what generators are and the many generators and Coroutines and C++ for Effective Async.
+
+C++’s development was nothing short of phenomenal, a wonderful breakthrough that solved a slew of problems that programmers had been grappling with for a long time. While this book serves as an excellent introduction for learning about the key principles involved in this behemoth, you should continue on your journey as a learner and developer to fully understand this beast. Best of luck!
