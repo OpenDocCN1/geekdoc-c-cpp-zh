@@ -1509,6 +1509,7 @@
 +   [C/C++ 桌面应用高级指南](docs/mastering-desktop-applications-with-cc/README.md)
 +   [C++ 泛型编程精通：解锁专家级技巧](docs/mastering-generic-programming-in-cunlock-the-secrets-of-expe/README.md)
 +   [精通 Node.js 和 C++：中级开发者终极指南](docs/mastering-nodejs-and-c-the-ultimate-guide-for-intermediate-d/README.md)
++   [Modern C++ 面向对象设计模式高级指南：专家级技能秘密解锁指南](docs/mastering-object-oriented-design-patterns-in-modern-cunlock-/README.md)
 +   [Objective-C 精通：初学者指南](docs/mastering-objective-c-a-beginners-guide/README.md)
 +   [精通 STM32：使用官方 STM32Cube 开发环境，最完整的 ARM Cortex-M 平台分步指南](docs/mastering-stm32---a-step-by-step-guide-to-the-most-complete-/README.md)
 +   [C 语言系统编程大师：文件、进程与 IPC](docs/mastering-system-programming-with-cfiles-processes-and-ipc/README.md)
