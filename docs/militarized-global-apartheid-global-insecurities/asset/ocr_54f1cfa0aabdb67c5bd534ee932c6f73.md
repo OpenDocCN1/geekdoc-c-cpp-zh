@@ -1,0 +1,6 @@
+# MILITARIZED GLOBAL APARTHEID
+
+CATHERINE BESTEMAN
+
+Duke University Press
+Durham and London 2020

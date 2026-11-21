@@ -1574,6 +1574,7 @@
 +   [Microsoft Windows PowerShell 2.0 编程初学者指南，第二版](docs/microsoft-windows-powershell-20-programming-for-the-absolute/README.md)
 +   [Microsoft Word - PIC 微控制器 - C 语言编程](docs/microsoft-word---pic-microcontrollers---programming-in-c/README.md)
 +   [Microsoft WSH 和 VBScript 编程入门指南，第 4 版](docs/microsoft-wsh-and-vbscript-programming-for-the-absolute-begi/README.md)
++   [全球军事化种族隔离（全球不安全）](docs/militarized-global-apartheid-global-insecurities/README.md)
 +   [Minecraft 高级建筑：惊艳作品赏](docs/minecraft-master-builds-a-showcase-of-breathtaking-creations/README.md)
 +   [Mobilized：连接技术业务与未来内部指南](docs/mobilized-an-insiders-guide-to-the-business-and-future-of-co/README.md)
 +   [使用 SAS 的临床试验现代方法：经典、自适应与贝叶斯方法](docs/modern-approaches-to-clinical-trials-using-sas-classical-ada/README.md)
