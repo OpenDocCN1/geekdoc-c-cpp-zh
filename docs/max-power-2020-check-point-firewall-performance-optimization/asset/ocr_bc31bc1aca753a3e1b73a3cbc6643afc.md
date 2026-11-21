@@ -1,0 +1,9 @@
+networking standards and RFCs, and have forced you to completely disable SecureXL on your firewall in order to make the legacy software work correctly through the firewall.
+
+However, there is a technique that allows SecureXL to be selectively disabled for certain IP addresses: sk104468: How to disable SecureXL for specific IP addresses. It involves a `table.def` file change on the Security Management Server with a `f2f_addresses` directive that can be made active with a simple firewall policy push. All traffic matching the host IP addresses specified in this directive will always be sent to the F2F path for processing, and never attempt to be accelerated by SecureXL. It is also possible to disable SecureXL acceleration by port number using this technique, but this option is rarely used.
+
+Suppose the Behemoth's IP address is 192.168.6.66 and we wish to disable SecureXL acceleration for all traffic to and from that system. First off, we need to determine the correct `table.def` file to edit on the Security Management Server. This information can be obtained from sk98339: Location of `table.def` files on Security Management Server, and will typically be the `$FWDIR/lib/table.def` file.
+
+Always consult the SK referenced above to ensure the correct filename has not been changed since this book was published. Changes made to `table.def` files may not survive a Security Management Server (SMS) upgrade, so don't forget to document these manual changes and check them after an upgrade!
+
+We then add the `f2f_addresses` directive in the proper `table.def` file as follows, don't forget to include commas between multiple IP addresses:

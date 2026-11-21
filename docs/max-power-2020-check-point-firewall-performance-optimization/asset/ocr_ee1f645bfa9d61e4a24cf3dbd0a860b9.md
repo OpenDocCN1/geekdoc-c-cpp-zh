@@ -1,0 +1,11 @@
+process/user space in the Gaia OS, and all *fwk** processes are managed by a process called *fwk_forker*. As such all processing by the Firewall Workers shows up in various tools such as *top* as execution in process/user space (*us*). USFW is essentially Check Point's Virtual System Extension (VSX) code with only one Virtual System (VS) defined. Firewall state table storage and all SecureXL processing on the SND/IRQ cores is still located in the kernel even when USFW is enabled.
+
+On firewalls that do not have USFW enabled, there is a limit to the number of cores that can be utilized by CoreXL, due to a Linux kernel limitation that prohibits more than 2GB of code being loaded into the kernel. No more than 40 separate copies of the *fwmod* driver can be loaded due to this kernel limitation (each fwmod copy is ~48MB, and 48MB*40=1.92GB); this is where the longstanding CoreXL 40-core limit is derived from.
+
+USFW avoids this kernel memory limit by instead implementing the Firewall Workers as *fwk** processes outside the kernel, thus allowing many more than just 40 cores to be used simultaneously. Under the USFW paradigm, accessing the Firewall Worker instances from the SND/IRQ cores now involves a trip out of the kernel which imposes a roughly 20% performance penalty, as compared to when USFW is disabled and the Firewall Workers are implemented as modules inside the kernel. For this reason, USFW is only enabled on R80.30 and higher firewalls using Gaia kernel 3.10 if the processing power from additional cores that can be accessed beyond 40 cores offsets the 20% performance penalty.
+
+On firewalls that have 32 or less cores present (whether it is 32 physical cores or 16 cores with SMT/Hyperthreading enabled), USFW should be disabled for better firewall performance. If there are 32 or less cores present and USFW is enabled on your firewall, I'd recommend engaging with the Check Point TAC to determine why USFW is enabled before attempting to disable it.
+
+# USFW: Discovery
+
+**Question: Is USFW enabled on my firewall?**

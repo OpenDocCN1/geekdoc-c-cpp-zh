@@ -1,0 +1,5 @@
+Any devices with nonzero error counters (especially if they are actively incrementing), experiencing CPU load at a perpetually high utilization value, that are unusually low on free memory, or with a suspiciously short uptime should be investigated and hopefully corrected before you begin your tuning efforts on the firewall. You may have just found your main network performance problem and for once the firewall was not completely to blame! Amazing!
+
+# Monitoring Blade Present?
+
+Do you have the Monitoring Blade (CPSB-MNTR) as part of your Security Management Server (SMS) or Multi-Domain Server (MDS) license? These days almost all new SMS and MDS licensing bundles include the Monitoring Blade license, but some older bundles may not. The easiest way to tell is by starting the SmartView Monitor GUI application. To do this from the SmartConsole, select the “Tunnel & User Monitoring” link from the R80+ SmartConsole as shown here:

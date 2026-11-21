@@ -1,0 +1,5668 @@
+- pgno: 0
+  md: '# Memory Thinking
+
+
+    # C & C++
+
+
+    # Windows Diagnostics
+
+
+    Dmitry Vostokov
+
+    Software Diagnostics Services'
+  merge: -1
+  img_proc: true
+- pgno: 1
+  md: '# Memory Thinking for C & C++ Windows Diagnostics
+
+
+    Slides with Descriptions Only
+
+
+    Dmitry Vostokov
+
+
+    Software Diagnostics Services'
+  merge: -1
+  img_proc: true
+- pgno: 2
+  md: '# Memory Thinking for C & C++ Windows Diagnostics: Slides with Descriptions
+    Only
+
+
+    Published by OpenTask, Republic of Ireland
+
+
+    Copyright © 2023 by OpenTask
+
+
+    Copyright © 2023 by Dmitry Vostokov
+
+
+    Copyright © 2023 by Software Diagnostics Services
+
+
+    Copyright © 2023 by Dublin School of Security
+
+
+    All rights reserved. No part of this book may be reproduced, stored in a retrieval
+    system, or transmitted in any form or by any means without the prior written permission
+    of the publisher.
+
+
+    OpenTask books are available through booksellers and distributors worldwide. For
+    further information or comments, send requests to press@opentask.com.
+
+
+    Product and company names mentioned in this book may be trademarks of their owners.
+
+
+    A CIP catalog record for this book is available from the British Library.
+
+
+    ISBN-13: 978-1912636730 (Paperback)
+
+
+    Revision 1.00 (November 2023)'
+  merge: -1
+  img_proc: true
+- pgno: 3
+  md: '# Table of Contents
+
+
+    +   - Table of Contents ...... 3
+
+    +   - Preface ...... 15
+
+    +   - About the Author ...... 16
+
+    +   - Introduction ...... 17
+
+    +   - Original Training Course Name ...... 17
+
+    +   - Prerequisites ...... 18
+
+    +   - Training Goals ...... 19
+
+    +   - Training Principles ...... 20
+
+    +   - Schedule ...... 21
+
+    +   - Training Idea ...... 22
+
+    +   - General C & C++ Aspects ...... 23
+
+    +   - What We Do Not Cover ...... 25
+
+    +   - Windows C & C++ Aspects ...... 26
+
+    +   - Why C & C++? ...... 27
+
+    +   - Which C & C++? ...... 29
+
+    +   - My History of C & C++ ...... 30
+
+    +   - C and C++ Mastery Process ...... 32
+
+    +   - Thought Process ...... 33'
+  merge: -1
+  img_proc: true
+- pgno: 4
+  md: '# Philosophy of Pointers 34
+
+
+    +   Pointer 35
+
+
+    +   Pointer Dereference 36
+
+
+    +   Many to One 37
+
+
+    +   Many to One Dereference 38
+
+
+    +   Invalid Pointer 39
+
+
+    +   Invalid Pointer Dereference 40
+
+
+    +   Wild (Dangling) Pointer 41
+
+
+    +   Pointer to Pointer 42
+
+
+    +   Pointer to Pointer Dereference 43
+
+
+    +   Naming Pointers and Entities 44
+
+
+    +   Names as Pointer Content 45
+
+
+    +   Pointers as Entities 46
+
+
+    # Memory and Pointers 47
+
+
+    +   Mental Exercise 48
+
+
+    +   Debugger Memory Layout 49
+
+
+    +   Memory Dereference Layout 50
+
+
+    +   Names as Addresses 51
+
+
+    +   Addresses and Entities 52'
+  merge: -1
+  img_proc: true
+- pgno: 5
+  md: '+   Addresses and Structures 53
+
+
+    +   Pointers to Structures 54
+
+
+    +   Arrays 55
+
+
+    +   Arrays and Pointers to Arrays 56
+
+
+    +   Strings and Pointers to Strings 57
+
+
+    # Basic Types 58
+
+
+    +   ASCII Characters and Pointers 59
+
+
+    +   Bytes and Pointers 60
+
+
+    +   Wide Characters and Pointers 61
+
+
+    +   Integers 62
+
+
+    +   Long Integers 63
+
+
+    +   Little-Endian System 64
+
+
+    +   Short Integers 65
+
+
+    +   Long Long Integers 66
+
+
+    +   Signed and Unsigned Integers 67
+
+
+    +   Fixed Size Integers 68
+
+
+    +   Booleans 69
+
+
+    +   Bytes 70
+
+
+    +   Size 71'
+  merge: -1
+  img_proc: true
+- pgno: 6
+  md: '+   Alignment 72
+
+
+    +   LLPG4 73
+
+
+    +   Nothing and Anything 74
+
+
+    +   Automatic Type Inference 75
+
+
+    # Entity Conversion 76
+
+
+    +   Pointer Conversion (C-Style) 77
+
+
+    +   Numeric Promotion/Conversion 78
+
+
+    +   Numeric Conversion 79
+
+
+    +   Incompatible Types 80
+
+
+    +   Forcing 81
+
+
+    # Structures, Classes, and Objects 83
+
+
+    +   Structures 84
+
+
+    +   Access Level 85
+
+
+    +   Classes and Objects 86
+
+
+    +   Structures and Classes 87
+
+
+    +   Pointer to Structure 88
+
+
+    +   Pointer to Structure Dereference 89
+
+
+    +   Many Pointers to One Structure 90
+
+
+    +   Many to One Dereference 91'
+  merge: -1
+  img_proc: true
+- pgno: 7
+  md: '+   Invalid Pointer to Structure 92
+
+
+    +   Invalid Pointer Dereference 93
+
+
+    +   Wild (Dangling) Pointer 94
+
+
+    +   Pointer to Pointer to Structure 95
+
+
+    +   Pointer to Pointer Dereference 96
+
+
+    # Memory and Structures 97
+
+
+    +   Addresses and Structures 98
+
+
+    +   Structure Field Access 99
+
+
+    +   Pointers to Structures 100
+
+
+    +   Pointers to Structure Fields 101
+
+
+    +   Structure Inheritance 102
+
+
+    +   Structure Slicing 103
+
+
+    +   Inheritance Access Level 105
+
+
+    +   Structures and Classes II 106
+
+
+    +   Internal Structure Alignment 107
+
+
+    +   Static Structure Fields 108
+
+
+    # Uniform Initialization 109
+
+
+    +   Old Initialization Ways 110
+
+
+    +   New Way {} 111'
+  merge: -1
+  img_proc: true
+- pgno: 8
+  md: 'Uniform Structure Initialization 112
+
+
+    Static Field Initialization 113
+
+
+    # Macros, Types, and Synonyms 114
+
+
+    Macros 115
+
+
+    Old Way 116
+
+
+    New Way 117
+
+
+    # Memory Storage 118
+
+
+    Overview 119
+
+
+    Thread Stack Frames 120
+
+
+    Local Variable Value Lifecycle 121
+
+
+    Stack Allocation Pitfalls 123
+
+
+    Explicit Local Allocation 125
+
+
+    Dynamic Allocation (C-style) 126
+
+
+    Dynamic Allocation (C++) 127
+
+
+    Memory Operators 128
+
+
+    Memory Expressions 129
+
+
+    Local Pointers (Manual) 130
+
+
+    In-place Allocation 132
+
+
+    # Source Code Organisation 133'
+  merge: -1
+  img_proc: true
+- pgno: 9
+  md: '# Logical Layer (Translation Units) 134
+
+
+    # Physical Layer (Source Files) 135
+
+
+    # Inter-TU Sharing 136
+
+
+    # Classic Static TU Isolation 137
+
+
+    # Namespace TU Isolation 138
+
+
+    # Declaration and Definition 139
+
+
+    # TU Definition Conflicts 140
+
+
+    # Fine-grained TU Scope Isolation 141
+
+
+    # Conceptual Layer (Design) 142
+
+
+    # Incomplete Types 143
+
+
+    # References 144
+
+
+    # Type& vs. Type* 145
+
+
+    # Values 146
+
+
+    # Value Categories 147
+
+
+    # Constant Values 148
+
+
+    # Constant Expressions 149
+
+
+    # Functions 150
+
+
+    # Pointers to Functions 151
+
+
+    # Function Pointer Types 153'
+  merge: -1
+  img_proc: true
+- pgno: 10
+  md: '+   Reading Declarations 154
+
+
+    +   Structure Function Fields 155
+
+
+    +   Structure Methods 156
+
+
+    +   Structure Methods (Inlined) 157
+
+
+    +   Structure Methods (Inheritance) 158
+
+
+    +   Structure Virtual Methods 160
+
+
+    +   Structure Pure Virtual Methods 162
+
+
+    +   Structure as Interface 163
+
+
+    +   Function Structure 164
+
+
+    +   Structure Constructors 165
+
+
+    +   Structure Copy Constructor 166
+
+
+    +   Structure Copy Assignment 167
+
+
+    +   Structure Destructor 168
+
+
+    +   Structure Destructor Hierarchy 169
+
+
+    +   Structure Virtual Destructor 170
+
+
+    +   Destructor as a Method 171
+
+
+    +   Conversion Operators 172
+
+
+    +   Parameters by Value 174
+
+
+    +   Parameters by Pointer/Reference 175'
+  merge: -1
+  img_proc: true
+- pgno: 11
+  md: '# Parameters by Ptr/Ref to Const 176
+
+
+    # Possible Mistake 177
+
+
+    # Function Overloading 178
+
+
+    # Immutable Objects 179
+
+
+    # Static Structure Functions 180
+
+
+    # Lambdas 181
+
+
+    # x64 CPU Registers 182
+
+
+    # Instructions and Registers 183
+
+
+    # Memory and Stack Addressing 184
+
+
+    # Memory Cell Sizes 185
+
+
+    # Memory Load Instructions 186
+
+
+    # Memory Store Instructions 187
+
+
+    # Flow Instructions 188
+
+
+    # Function Parameters 189
+
+
+    # Struct Function Parameters 190
+
+
+    # this 191
+
+
+    # Function Objects vs. Lambdas 192
+
+
+    # Captures and Closures 193
+
+
+    # Lambdas as Parameters 195'
+  merge: -1
+  img_proc: true
+- pgno: 12
+  md: '# Lambda Parameter Optimization 197
+
+
+    # Lambdas as Unnamed Functions 199
+
+
+    # std::function Lambda Parameters 201
+
+
+    # auto Lambda Parameters 203
+
+
+    # Lambdas as Return Values 205
+
+
+    # Virtual Function Call 207
+
+
+    # VTBL Memory Layout 208
+
+
+    # VPTR and Struct Memory Layout 209
+
+
+    # Templates: A Planck-length Introduction 210
+
+
+    # Why Templates? 211
+
+
+    # Reusability 212
+
+
+    # Types of Templates 214
+
+
+    # Types of Template Parameters 215
+
+
+    # Type Safety 216
+
+
+    # Flexibility 218
+
+
+    # Metafunctions 219
+
+
+    # Iterators as Pointers 220
+
+
+    # Containers 221
+
+
+    # Iterators 222'
+  merge: -1
+  img_proc: true
+- pgno: 13
+  md: '+   Constant Iterators 223
+
+
+    +   Pointers as Iterators 224
+
+
+    +   Algorithms 225
+
+
+    # Memory Ownership 226
+
+
+    +   Pointers as Owners 227
+
+
+    +   Problems with Pointer Owners 228
+
+
+    # Smart Pointers 229
+
+
+    +   Basic Design 230
+
+
+    +   Unique Pointers 231
+
+
+    +   Handles as Unique Pointers 232
+
+
+    +   Shared Pointers 233
+
+
+    # RAII 234
+
+
+    +   RAII Definition 235
+
+
+    +   RAII Advantages 236
+
+
+    +   Handle RAII 237
+
+
+    # Threads and Synchronization 238
+
+
+    +   Threads in C/C++ 239
+
+
+    +   Threads in C++ Proper 240
+
+
+    +   Synchronization Problems 241'
+  merge: -1
+  img_proc: true
+- pgno: 14
+  md: '+   Synchronization Solution 242
+
+
+    +   Resources 243
+
+
+    +   C and C++ 244
+
+
+    +   Reading Windows-based Code 245
+
+
+    +   Windows (C and C++) 247
+
+
+    +   Training (Windows C and C++) 249'
+  merge: -1
+  img_proc: true
+- pgno: 15
+  md: '# Preface
+
+
+    This full-color reference book is a part of the Accelerated C & C++ for Windows
+    Diagnostics training course organized by Software Diagnostics Services (www.patterndiagnostics.com).
+    The text contains slides, brief notes highlighting particular points, and replicated
+    source code fragments that are easy to copy into your favorite IDE. The book''s
+    detailed Table of Contents makes the usual index redundant. We hope this reference
+    is helpful for the following audiences:
+
+
+    +   - C and C++ developers who want to deepen their knowledge;
+
+    +   - Software engineers developing and maintaining products on Windows platforms;
+
+    +   - Technical support, escalation, DevSecOps, cloud and site reliability engineers
+    dealing with complex software issues;
+
+    +   - Quality assurance engineers who test software on Windows platforms;
+
+    +   - Security and vulnerability researchers, reverse engineers, malware and memory
+    forensics analysts.
+
+
+    If you encounter any error, please use the contact form on the Software Diagnostics
+    Services web site or, alternatively, via Twitter @DumpAnalysis.
+
+
+    Facebook group:
+
+
+    http://www.facebook.com/groups/dumpanalysis
+
+
+    LinkedIn page and group:
+
+
+    https://www.linkedin.com/company/software-diagnostics-institute/
+
+    https://www.linkedin.com/groups/8473045/'
+  merge: -1
+  img_proc: true
+- pgno: 16
+  md: '# About the Author
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_16_0.png)
+
+
+    Dmitry Vostokov is an internationally recognized expert, speaker, educator, scientist,
+    inventor, and author. He founded the pattern-oriented software diagnostics, forensics,
+    and prognostics discipline (Systematic Software Diagnostics and Software Diagnostics
+    Institute (DA+TA: DumpAnalysis.org + TraceAnalysis.org). Vostokov has also authored
+
+
+    over 50 books on software diagnostics, anomaly detection and analysis, software
+    and memory forensics, root cause analysis and problem solving, memory dump analysis,
+    debugging, software trace and log analysis, reverse engineering, and malware analysis.
+    He has over 25 years of experience in software architecture, design, development,
+    and maintenance in various industries, including leadership, technical, and people
+    management roles.
+
+
+    Dmitry also founded Syndromatix, Anolog.io, BriteTrace, DiaThings, Logtellect,
+    OpenTask Iterative and Incremental Publishing (OpenTask.com), Software Diagnostics
+    Technology and Services (former Memory Dump Analysis Services) PatternDiagnostics.com,
+    and Software Prognostics. In his spare time, he presents various topics on Debugging.TV
+    and explores Software Narratology, its further development as Narratology of Things
+    and Diagnostics of Things (DoT), Software Pathology, and Quantum Software Diagnostics.
+
+
+    His current interest areas are theoretical software diagnostics and its mathematical
+    and computer science foundations, application of formal logic, artificial intelligence,
+    machine learning and data mining to diagnostics and anomaly detection, software
+    diagnostics engineering and diagnostics-driven development, diagnostics workflow
+    and interaction.
+
+
+    Recent interest areas also include cloud native computing, security, automation,
+    functional programming, applications of category theory to software development
+    and big data, and diagnostics of artificial intelligence.'
+  merge: -1
+  img_proc: true
+- pgno: 17
+  md: '# Introduction
+
+
+    # Original Training Course Name
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_17_0.png)'
+  merge: -1
+  img_proc: true
+- pgno: 18
+  md: '# Prerequisites
+
+
+    +   - Development experience
+
+    +   - and (optional)
+
+    +   - Basic memory dump analysis
+
+
+    To get most of this training, you are expected to have basic development experience
+    in a programming language other than C or C++ and optional basic memory dump analysis
+    experience. I also included the necessary x64 review for some topics.'
+  merge: -1
+  img_proc: true
+- pgno: 19
+  md: '# Training Goals
+
+
+    +   - Review common fundamentals of C and C++
+
+    +   - Review C++ specifics
+
+    +   - Use WinDbg for learning C and C++ internals
+
+    +   - See how C and C++ knowledge is used during diagnostics and debugging
+
+
+    Our primary goal is to learn C and C++ and its internals in an accelerated fashion.
+    First, we review common C and C++ fundamentals necessary for software diagnostics.
+    Then, we learn various C++ features with a focus on memory and internals. We also
+    see examples of how the knowledge of C and C++ helps in diagnostics and debugging.'
+  merge: -1
+  img_proc: true
+- pgno: 20
+  md: '# Training Principles
+
+
+    +   - Talk only about what I can show
+
+    +   - Lots of pictures
+
+    +   - Lots of examples
+
+    +   - Original content and examples
+
+
+    There were many training formats to consider, and I decided that the best way
+    is to concentrate on slides and code examples you can verify.'
+  merge: -1
+  img_proc: true
+- pgno: 21
+  md: '```
+
+    Schedule
+
+    std::vector<Session> sessions;
+
+    assert(sessions.size() == 12);
+
+    assert(sessions.capacity() > 12);
+
+    ```
+
+
+    I originally planned the training to have only 5 one-hour sessions, but I gradually
+    extended it to 12 sessions to fit all necessary material in sufficient detail.'
+  merge: -1
+  img_proc: true
+- pgno: 22
+  md: '# Training Idea
+
+
+    +   - Reading Windows-based Code training
+
+    +   - Memory dump analysis training
+
+    +   - Reversing training
+
+    +   - Windows API training
+
+
+    For years, people asked me to resume my very old training in reading Windows-based
+    code (see the References part). Finally, I gave in. Attendees of memory dump analysis
+    and reversing training courses asked questions related to C and C++, and I realized
+    that they would have also benefitted if they had this training. This training
+    may also fill some gaps between these courses. Finally, I recently developed the
+    Accelerated Windows API training course (see the References section at the end
+    of the book), where solid knowledge of classic C and C++ is assumed, and the current
+    C and C++ course may provide such knowledge.'
+  merge: -1
+  img_proc: true
+- pgno: 23
+  md: '# # General C & C++ Aspects
+
+
+    +   - Philosophy of pointers
+
+    +   - Structures, classes, and objects
+
+    +   - Promotions and conversions
+
+    +   - Macros, types, and synonyms
+
+    +   - Source code organization, Pimpl
+
+    +   - Pointer deferrence walkthrough
+
+    +   - Functions and function pointers
+
+    +   - Inheritance
+
+    +   - Operators, function objects
+
+    +   - Destructors, virtual destructors
+
+    +   - Local stack variables and values
+
+    +   - Memory operators and expressions
+
+    +   - Alignment
+
+    +   - Slicing
+
+    +   - Iterators as pointers
+
+    +   - Lambdas and their internals
+
+    +   - Threads and synchronization
+
+    +   - Memory and pointers
+
+    +   - Basic types
+
+    +   - Memory and structures
+
+    +   - Uniform initialization
+
+    +   - Memory storage
+
+    +   - References
+
+    +   - Values, lvalues, rvalues
+
+    +   - Constant values and expressions
+
+    +   - Namespaces
+
+    +   - Copy, copy assignment
+
+    +   - Virtual functions, pure methods
+
+    +   - VTBL and VPTR
+
+    +   - Access levels
+
+    +   - Overloading, overriding
+
+    +   - Templates
+
+    +   - Memory ownership, RAII
+
+    +   - Smart pointers
+
+
+    The general C and C++ aspects that we discuss in this course:
+
+
+    +   - Philosophy of pointers
+
+    +   - Structures, classes, and objects
+
+    +   - Promotions and conversions
+
+    +   - Macros, types, and synonyms
+
+    +   - Source code organization, Pimpl
+
+    +   - Pointer deferrence walkthrough
+
+    +   - Functions and function pointers
+
+    +   - Inheritance
+
+    +   - Operators, function objects
+
+    +   - Destructors, virtual destructors
+
+    +   - Local stack variables and values
+
+    +   - Memory operators and expressions
+
+    +   - Alignment
+
+    +   - Slicing'
+  merge: -1
+  img_proc: true
+- pgno: 24
+  md: '+   - Iterators as pointers
+
+    +   - Lambdas and their internals
+
+    +   - Threads and synchronization
+
+    +   - Memory and pointers
+
+    +   - Basic types
+
+    +   - Memory and structures
+
+    +   - Uniform initialization
+
+    +   - Memory storage
+
+    +   - References
+
+    +   - Values, lvalues, rvalues
+
+    +   - Constant values and expressions
+
+    +   - Namespaces
+
+    +   - Constructors, copy, assignment
+
+    +   - Virtual functions, pure methods
+
+    +   - VTBL and VPTR
+
+    +   - Access levels
+
+    +   - Overloading, overriding
+
+    +   - Templates
+
+    +   - Memory ownership, RAII
+
+    +   - Smart pointers'
+  merge: -1
+  img_proc: true
+- pgno: 25
+  md: '# What We Do Not Cover*
+
+
+    +   - Enumerations
+
+    +   - Move constructors and assignment operators
+
+    +   - Deleted and default members
+
+    +   - Universal references
+
+    +   - Concepts
+
+    +   - Coroutines
+
+    +   - Modules
+
+    +   - Tasks
+
+    +   - Ranges
+
+    +   - Container and algorithm semantics and pragmatics
+
+    +   - Container allocators
+
+    +   - Polymorphic allocators
+
+
+    * We promise to include these topics in the second edition
+
+
+    There are some C++ topics that we did not include:
+
+
+    +   - Enumerations
+
+    +   - Move constructors and assignment operators
+
+    +   - Deleted and default members
+
+    +   - Universal references
+
+    +   - Concepts
+
+    +   - Coroutines
+
+    +   - Modules
+
+    +   - Tasks
+
+    +   - Ranges
+
+    +   - Container and algorithm semantics and pragmatics
+
+    +   - Container allocators
+
+    +   - Polymorphic allocators
+
+
+    We promise to include these topics in the second edition of this course.'
+  merge: -1
+  img_proc: true
+- pgno: 26
+  md: '# # Windows C & C++ Aspects
+
+
+    +   - Windows-specific type aliases and macros
+
+    +   - Desktop application walkthrough
+
+    +   - Desktop application improvement
+
+    +   - Service walkthrough
+
+    +   - Command-line application walkthrough
+
+    +   - LLP64
+
+    +   - COM
+
+    +   - Necessary x64 disassembly
+
+    +   - Parameter passing
+
+    +   - Implicit parameter
+
+
+    In addition, we also discuss related Windows aspects, including:
+
+
+    +   - Windows-specific type aliases and macros
+
+    +   - LLP64
+
+    +   - Necessary x64 disassembly
+
+    +   - Parameter passing
+
+    +   - Implicit parameter'
+  merge: -1
+  img_proc: true
+- pgno: 27
+  md: '# # Why C & C++?
+
+
+    +   - Interfacing
+
+    +   - Malware analysis
+
+    +   - Vulnerability analysis and exploitation
+
+    +   - Reversing
+
+    +   - **Diagnostics**
+
+    +   - Low-level debugging
+
+    +   - **OS Monitoring**
+
+    +   - Memory forensics
+
+    +   - **Crash and hang analysis**
+
+    +   - Secure coding
+
+    +   - Static code analysis
+
+    +   - **Trace and log analysis**
+
+
+    First, why did we create this course? Even if you don''t develop in C and C++,
+    the knowledge of C and C++ and their internals is necessary for many software
+    construction and post-construction activities:
+
+
+    +   - Interfacing
+
+    +   - Malware analysis
+
+    +   - Vulnerability analysis and exploitation
+
+    +   - Reversing
+
+    +   - **Diagnostics**
+
+    +   - Low-level debugging
+
+    +   - **OS Monitoring**
+
+    +   - Memory forensics
+
+    +   - **Crash and hang analysis**
+
+    +   - Secure coding
+
+    +   - Static code analysis
+
+    +   - **Trace and log analysis**'
+  merge: -1
+  img_proc: true
+- pgno: 28
+  md: In this training, we mostly look at C and C++ from a software diagnostics perspective.
+    This perspective includes memory dump analysis and, partially, trace and log analysis.
+    The knowledge of C and C++ is tacitly assumed in my other courses, where most
+    abnormal software behavior modeling exercises are written in C and C++. Of course,
+    there is an intersection of what we learn with other areas.
+  merge: -1
+  img_proc: true
+- pgno: 29
+  md: '# # Which C & C++?
+
+
+    +   - C
+
+    +   - C++ as a better C
+
+    +   - Proper C++ (legacy and modern)
+
+    +   - Windows specifics
+
+
+    Which C and C++? We look at a unified presentation approach combining all C and
+    C++ variants. Since this course is about diagnostics and not designing and implementing
+    code, we do not make distinctions. It is not possible to cover all the differences
+    in the short time that we have. We also describe things as they are in Windows
+    programming, not as they ought to be from the latest C++ standards.'
+  merge: -1
+  img_proc: true
+- pgno: 30
+  md: '# My History of C & C++
+
+
+    +   - C from 1987 and C++ from 1989 (Old CV)
+
+    +   - C++ as a better C from 1991
+
+    +   - Implicit design patterns in 1994-1995
+
+    +   - C++ as proper C++ from 2000
+
+    +   - Explicit design patterns in 2000
+
+    +   - C++98/03/STL from 2001
+
+    +   - Windows memory dump analysis from 2003
+
+    +   - [...]
+
+    +   - C++11/14 from 2016
+
+    +   - C++17 from 2017
+
+    +   - Functional programming from 2020
+
+    +   - C++20 from 2023
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_30_0.png)
+
+
+    This history slide is only about C and C++ languages. Despite many years, it is
+    still easy to recall when I started learning C. It was shortly after I started
+    my university education. And although my first programming language was FORTRAN,
+    I read the classic K&R book in a library. C++ is harder to recall, but most likely,
+    it was in 1989, at least according to my old CV, which is the source of truth.
+    I definitely started using C++ in commercial projects around 1991 but used it
+    as a better C, and there was no standard template library (STL) at that time.
+    I recall some fascinating C++ GUI frameworks for MS-DOS, like Zinc. In 1994-1995
+    I designed a word processor for Windows 3.1, and in the process, I implicitly
+    used many design patterns I later discovered in the GOF book in 2000. The authors
+    also use a word processor for illustration. I mainly understood C++ as C++ in
+    2000 when I read a book about CORBA distributed object technology that used C++
+    and also a book about the internals of Windows COM using C++. This also greatly
+    improved my COM programming and debugging skills – I used to debug COM and ActiveX
+    components a lot during the years 1998 – 2000. I continued learning C++ by'
+  merge: -1
+  img_proc: true
+- pgno: 31
+  md: 'reading many books of that time and learned the merits of using STL and also
+    how to use it effectively. In 2001, I joined a company that developed C++ static
+    analysis tools, and this greatly improved my C++ knowledge up to the expert level
+    at that time. C++03 didn''t have major changes compared to C++98, and this is
+    why I included it with C++98 for the year 2001. In 2003, things turned out unexpectedly
+    as I moved from full-time development using C++ to full-time memory dump analysis
+    of C++ programs. I continued using C++03 for writing diagnostic tools, though.
+    In 2016, I learned that the language completely changed with C++11/14. I came
+    back to full-time C++ programming in late 2017, where I also started using language
+    features from C++17. In 2020, I moved to functional programming in Scala, which
+    also influenced my C++ coding for new projects. Now, I have started using C++20
+    - a bit late since C++23 will be available soon (at the time of this writing),
+    and I am switching from Scala to Rust.
+
+
+    # Zinc
+
+
+    https://en.wikipedia.org/wiki/Zinc_Application_Framework
+
+
+    # Old CV
+
+
+    https://opentask.com/Vostokov/CV.htm'
+  merge: -1
+  img_proc: true
+- pgno: 32
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_32_0.png)
+
+
+    Despite high-level features in C++, there’s still much low-level overlap with
+    C, and when I program in C and C++, I mentally compile to memory. This helps when
+    I have a doubt about whether this or that construct is safe. And I also believe
+    that looking at how C and C++ constructs are implemented in memory greatly helps
+    in learning these languages.'
+  merge: -1
+  img_proc: true
+- pgno: 33
+  md: '# Thought Process
+
+
+    +   - C and C++: Memory
+
+    +   - Scala/FP: Functions
+
+    +   - Python: Data
+
+
+    This slide about a thought process when using a programming language is perhaps
+    controversial. With C and C++, we think about memory; with Scala/FP, we think
+    about functions; and with Python, we think about data.'
+  merge: -1
+  img_proc: true
+- pgno: 34
+  md: '# Philosophy of Pointers
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_34_0.png)
+
+
+    We start with pointers, the most important concept in C and also in C++. I originally
+    created this approach in 2015 but now extended it for this training.'
+  merge: -1
+  img_proc: true
+- pgno: 35
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_35_0.png)
+
+
+    Conceptually, a pointer is an entity that refers (or points) to some other entity.
+    We say entity, not an object, so as not to confuse it with objects in C++ or objects
+    in object-oriented programming. This can be my finger, for example, pointing to
+    an apple.'
+  merge: -1
+  img_proc: true
+- pgno: 36
+  md: '# Pointer Dereference
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_36_0.png)
+
+
+    A pointer dereference is an act of getting the entity it references for further
+    inspection or usage. Imagine I point to an apple, and you grab it to eat.'
+  merge: -1
+  img_proc: true
+- pgno: 37
+  md: '# Many to One
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_37_0.png)
+
+
+    Several pointers can refer (or point) to the same entity. For example, two people
+    are pointing to the same apple. So, conceptually, pointers are distinct from entities
+    they point to. Should we call the latter pointees?'
+  merge: -1
+  img_proc: true
+- pgno: 38
+  md: '# Many to One Dereference
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_38_0.png)
+
+
+    Of course, if you dereference the same object, you get the same object. If someone
+    else grabs an apple, I point to, at the same time as you do, you both get the
+    same apple.'
+  merge: -1
+  img_proc: true
+- pgno: 39
+  md: '# Invalid Pointer
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_39_0.png)
+
+
+    Some pointers may be invalid; for example, I may point to an imaginary apple.'
+  merge: -1
+  img_proc: true
+- pgno: 40
+  md: '# Invalid Pointer Dereference
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_40_0.png)
+
+
+    When you dereference an invalid pointer, you get a problem; for example, you fail
+    to get an imaginary apple I point to.'
+  merge: -1
+  img_proc: true
+- pgno: 41
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_41_0.png)
+
+
+    Some pointers are called dangling – they used to point to valid entities some
+    time ago but not anymore, so a dereference fails. You’re reaching for an apple
+    that I point to, but someone snatches it a split second ago.'
+  merge: -1
+  img_proc: true
+- pgno: 42
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_42_0.png)
+
+
+    Since a pointer is also an entity that can be pointed to, there can be a chain
+    of pointers. You point to me; I point to an apple.'
+  merge: -1
+  img_proc: true
+- pgno: 43
+  md: '# Pointer to Pointer Dereference
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_43_0.png)
+
+
+    When we dereference the first pointer, we get an entity, another pointer, which
+    we can also dereference to get the underlying entity. You point to me, but an
+    alien snatches me with an apple I point to. Inside a ship, another alien takes
+    an apple for analysis.'
+  merge: -1
+  img_proc: true
+- pgno: 44
+  md: '# Naming Pointers and Entities
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_44_0.png)
+
+
+    Names are distinct from entities. Names can be programming language identifiers
+    or just unique numbers or IDs.'
+  merge: -1
+  img_proc: true
+- pgno: 45
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_45_0.png)
+
+
+    Pointers, as entities, may contain names, and these names may be names of pointers,
+    too. If a pointer contains only a name, we say the pointer value is the name.
+    So, the pointer value can be another pointer value, and the latter pointer value
+    is the name of some other entity.'
+  merge: -1
+  img_proc: true
+- pgno: 46
+  md: '# Pointers as Entities
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_46_0.png)
+
+
+    Pointer dereference is an act. If we put acts aside, pointers are just entities
+    with some content that can be interpreted as a name if necessary. All these dereferences
+    happen only at runtime. The pointer content (its value) may be invalid for all
+    time without any problem until we use it.'
+  merge: -1
+  img_proc: true
+- pgno: 47
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_47_0.png)
+
+
+    Now, we look at memory representation of pointers and entities they point to.'
+  merge: -1
+  img_proc: true
+- pgno: 48
+  md: '# # Mental Exercise
+
+
+    How many pointers can you count?
+
+
+    | 2ab10908 | 2ab10904 | 2ab10908 | 2ab1090c | 2ab10910 |
+
+    | :--- | :--- | :--- | :--- | :--- |
+
+    | 2ab1008 | ffffffff | 2ab1010 | 2ab100c | 00000000 |
+
+
+    Here, in this picture, entities are the so-called memory cells. Memory cells have
+    addresses that start from 0 and are usually incremented by the so-called pointer
+    size, which is 4 on 32-bit systems and 8 on 64-bit systems. Here, for visual clarity,
+    we use memory cells from a 32-bit system.'
+  merge: -1
+  img_proc: true
+- pgno: 49
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_49_0.png)
+
+
+    When we use a debugger, it prints memory cell addresses and their contents in
+    a certain layout shown on this slide. Some debugger commands use 2-column and
+    some n-column layouts to print memory.'
+  merge: -1
+  img_proc: true
+- pgno: 50
+  md: '# Memory Dereference Layout
+
+
+    | Address | Value | Address | Value | Value |
+
+    | :--- | :--- | :--- | :--- | :--- |
+
+    | 2ab1009: | 2ab1008 | 2ab1009: | 2ab1008 | 2ab1010 |
+
+    | 2ab1004: | ffffffff | 2ab1004: | ffffffff | ???????? |
+
+    | 2ab1008: | 2ab1010 | 2ab1008: | 2ab1010 | 00000000 |
+
+    | 2ab100c: | 2ab100c | 2ab100c: | 2ab100c | 2ab100c |
+
+    | 2ab1010: | 00000000 | 2ab1010: | 00000000 | ???????? |
+
+    | 2ab1014: | 00002000 | 2ab1014: | 00002000 | ???????? |
+
+
+    For a 2-column format, a debugger command may interpret the second column as a
+    pointer. In such a case, the third column is a value from a pointer dereference.
+    Also, notice a case when a pointer points to itself.'
+  merge: -1
+  img_proc: true
+- pgno: 51
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_51_0.png)
+
+
+    To repeat, for memory layout, names are interpreted as addresses, and memory cell
+    content (cell value) can also be interpreted as a memory address.'
+  merge: -1
+  img_proc: true
+- pgno: 52
+  md: '# Addresses and Entities
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_52_0.png)
+
+
+    Entities can be either single cells or multicells. Each part of a multicell can
+    be interpreted as a memory address, if necessary, even if it wasn''t meant to
+    be a memory address.'
+  merge: -1
+  img_proc: true
+- pgno: 53
+  md: '# Addresses and Structures
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_53_0.png)
+
+
+    A structure in memory is a sequential collection of memory cells; some may be
+    multicell and themselves substructures. Each part of a structure, its member,
+    or structure field has its own address as well, in addition to the overall address
+    of the structure.'
+  merge: -1
+  img_proc: true
+- pgno: 54
+  md: '# Pointers to Structures
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_54_0.png)
+
+
+    A structure has its address. A pointer to a structure is a memory cell that contains
+    that address. It has its own address.'
+  merge: -1
+  img_proc: true
+- pgno: 55
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_55_0.png)
+
+
+    An array is a contiguous sequence of n-cells in memory called array elements.
+    Each array element has its own address. Since the size of each array element is
+    fixed and the same, addressing the random element is fast.'
+  merge: -1
+  img_proc: true
+- pgno: 56
+  md: '# Arrays and Pointers to Arrays
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_56_0.png)
+
+
+    The array address is the address of its first element. But a pointer to an array
+    is a different memory cell that contains the array address. This is similar to
+    structures and pointers to structures. An array can be considered as a structure
+    as well.'
+  merge: -1
+  img_proc: true
+- pgno: 57
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_57_0.png)
+
+
+    What about strings? An ASCII string is a zero-terminated array of one-byte memory
+    cells. The address of a string is the address of its first byte. Similar to arrays,
+    a pointer to a string is a memory cell that contains the address of the string,
+    the address of its first element - its first character.'
+  merge: -1
+  img_proc: true
+- pgno: 58
+  md: '# Basic Types
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_58_0.png)
+
+
+    Now, we look at a few fundamental basic types.'
+  merge: -1
+  img_proc: true
+- pgno: 59
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_59_0.png)
+
+
+    We have already looked at ASCII zero-terminated strings and pointers conceptually
+    using memory diagrams. Here, we look at some idiomatic C code.
+
+
+    The code example corresponding to the memory diagram:
+
+
+    ```
+
+    ```c
+
+    char c;
+
+    char *pstr; // pstr == 2ab1000
+
+    &pstr; // 2ab1216
+
+    c = *pstr; // c == ''H''
+
+    ++pstr; // 2ab1001
+
+    c = *pstr; // c == ''e''
+
+    c = *(pstr+1); // c == ''l''
+
+    ```
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 60
+  md: '# Bytes and Pointers
+
+
+    Characters are signed with small integer values from -128 to 127. But if we want
+    to work with bytes with unsigned values from 0 to 255, we need to use unsigned
+    characters. Later, we see what other types are available to work with bytes.
+
+
+    The code example corresponding to the memory diagram:
+
+
+    ```
+
+    unsigned char b;
+
+    unsigned char *pb; // pb == 2ab1000
+
+    &pb; // 2ab1216
+
+    b = *pb; // b == 12
+
+    ++*pb; // 2ab1001
+
+    b = *pb; // b == 34
+
+    b = *(pb+1); // b == 56
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 61
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_61_0.png)
+
+
+    Native Windows strings are UNICODE, and it is natural to use wide characters that
+    occupy two bytes each.
+
+
+    The char example corresponding to the memory diagram:
+
+
+    ```
+
+    ```c
+
+    wchar_t wc;
+
+    wchar_t *pwstr; // pwstr == 2ab1000
+
+    &pwstr; // 2ab1216
+
+    wc = *pwstr; // wc == L''H''
+
+    ++pwstr; // 2ab1002
+
+    c = *pwstr; // c == L''e''
+
+    c = *(pwstr+1); // c == L''\0''
+
+    ```
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 62
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_62_0.png)
+
+
+    The second type we look at now is integers, which occupy 4 bytes.
+
+
+    The code example corresponding to the memory diagram:
+
+
+    ```
+
+    int i;
+
+    int *pi; // 2ab1000
+
+    &pi; // 2ab1216
+
+    i = *pi; // i == 0x2ab1008
+
+    i = *pi; // i == 0x2ab1004
+
+    ++pi; // i == 0xffffff...
+
+    i = *pi; // i == -1
+
+    i = *(pi+1); // i == 0x2ab1010
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 63
+  md: '# Long Integers
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_63_0.png)
+
+
+    Long integers also occupy 4 bytes.
+
+
+    The code example corresponding to the memory diagram:
+
+
+    ```
+
+    ```cpp
+
+    long l;
+
+    long *pl; // 2ab1000
+
+    &pl; // 2ab1216
+
+    l = *pl; // l == 0x2ab1008
+
+    ++pl; // 2ab1004
+
+    l = *pl; // l == 0xffffffff
+
+    l == -1
+
+    l = *(pl+1); // l == 0x2ab1010
+
+    ```
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 64
+  md: '# Little-Endian System
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_64_0.png)
+
+
+    When converting between byte sequences and number values, we need to consider
+    the little-endian system where the least significant digits reside at the lowest
+    memory addresses.
+
+
+    The code example corresponding to the memory diagram:
+
+
+    ```
+
+    char ba[4]; // { 1, 2, 3, 4 }
+
+    int i; // 0x4030201
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 65
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_65_0.png)
+
+
+    Short integers occupy 2 bytes.
+
+
+    The code example corresponding to the memory diagram:
+
+
+    ```
+
+    short s;
+
+    short *ps; // 2ab1000
+
+    &ps; // 2ab1216
+
+    s = *ps; // s == 0x1008
+
+    ++*ps; // 2ab1002
+
+    s = *ps; // s == 0x2ab
+
+    s = *(ps+1); // s == 0xffff
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 66
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_66_0.png)
+
+
+    If we want 8-byte 64-bit integers, we need to use long long.
+
+
+    The code example corresponding to the memory diagram:
+
+
+    ```
+
+    ```cpp
+
+    long long ll;
+
+    long long *ppl; // 2ab1000
+
+    &ppl; // 2ab1216
+
+    ll = *ppl; // ll == 0xffffffffffff''02ab1008
+
+    +*ppl; // 2ab1008
+
+    ll = *ppl; // ll == 0x2ab100c''02ab1010
+
+    ll = *(ppl+1); // ll == 0x2000''00000000
+
+    ```
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 67
+  md: "![](img/3e403d4843226f5247dd4390b24d8e91_67_0.png)\n\nWe need to be careful\
+    \ to use unsigned index variables in classic loops. The following code example\
+    \ loops indefinitely since the loop variable is always positive:\n\n```\n```cpp\n\
+    for (unsigned i = 0xfff; i >= 0; --i)\n{\n    // ... Spiking Thread\n}\n```\n\
+    ```\n\n> **Spiking Thread memory analysis pattern**\n> https://www.dunpanalysis.org/blog/index.php/2007/05/11/crash-dump-analysis-patterns-part-14/"
+  merge: -1
+  img_proc: true
+- pgno: 68
+  md: '# Fixed Size Integers
+
+
+    ```
+
+    uint8_t b;
+
+    uint32_t dw;
+
+    uint64_t qw;
+
+    uintptr_t p;
+
+    ```
+
+
+    It is also possible to be precise and use portable fixed-size types.
+
+
+    The code example:
+
+
+    ```
+
+    uint8_t b;
+
+    uint32_t dw;
+
+    uint64_t qw;
+
+    uintptr_t p;
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 69
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_69_0.png)
+
+
+    C++ also includes a native type for boolean variables. If you want to use it in
+    pure C, you need to include the `stdbool.h` header.
+
+
+    The code example:
+
+
+    ```
+
+    bool b;
+
+    b = true;
+
+    b = false;
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 70
+  md: '# Bytes
+
+
+    +   - `std::byte b;`
+
+    +   - Not a character
+
+    +   - Not an integer
+
+
+    The latest C++ standards also include a distinct type for bytes.
+
+
+    The code example:
+
+
+    ```
+
+    std::byte b;
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 71
+  md: '# Size
+
+
+    +   - sizeof operator
+
+    +   - size_t size = sizeof(int);
+
+    +   - int i; size = sizeof i;
+
+    +   - size = sizeof(1 + 1);
+
+
+    The sizeof operator can evaluate the size of types, variables, and target result
+    types of expressions (without expression evaluation).
+
+
+    The code example:
+
+
+    ```
+
+    size_t size = sizeof(int);
+
+    int i;
+
+    size = sizeof i;
+
+    size = sizeof(1 + 1);
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 72
+  md: '# Alignment
+
+
+    +   - alignof operator
+
+    +   - alignas specifier
+
+    +   - size_t align = alignof(long long);
+
+    +   - long long alignas(4096) ll = 1;
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_72_0.png)
+
+
+    Variables are usually aligned in memory at offsets divisible by their type size
+    value in bytes. You can get default alignment values using the alignof operator
+    and change the default alignment using the alignas specifier.
+
+
+    The code example:
+
+
+    ```
+
+    size_t align = alignof(long long);
+
+    long long alignas(4096) ll = 1;
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 73
+  md: '```
+
+    LLP64
+
+    sizeof(int) == 4
+
+    sizeof(int *) == 8
+
+    sizeof(long) == 4
+
+    sizeof(long long) == 8
+
+    ```
+
+
+    Windows uses the so-called LLP64 data model where only long long integers and
+    pointers are 64-bit.'
+  merge: -1
+  img_proc: true
+- pgno: 74
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_74_0.png)
+
+
+    Two distinct types correspond to the concepts of Nothing and Anything you can
+    find in other programming languages: void and void *. The latter is a pointer
+    to any type.
+
+
+    The code example:
+
+
+    ```
+
+    void foo(void);
+
+    void *p;
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 75
+  md: "![](img/3e403d4843226f5247dd4390b24d8e91_75_0.png)\n\nC++11 added automatic\
+    \ type specification, so the type is deduced from the initializing expression.\n\
+    \nThe code example:\n\n```\nauto a = \"Hello\";\nauto func(decltype(\"Hello\"\
+    ) cstr)\n{\n    return cstr;\n}\n```"
+  merge: -1
+  img_proc: true
+- pgno: 76
+  md: '# Entity Conversion
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_76_0.png)
+
+
+    As you anticipate, the same memory cell addresses and their values are the basis
+    of conversion between different entity types. So, let''s look at some examples.'
+  merge: -1
+  img_proc: true
+- pgno: 77
+  md: '# Pointer Conversion (C-Style)
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_77_0.png)
+
+
+    Pointers can be converted to each other freely because their value is just a memory
+    address. However, when we dereference them, we get the value based on underlying
+    memory contents, which don''t change as illustrated here. Please also note that
+    due to the least significant byte endian convention, the integer value we get
+    differs from the memory layout byte order.
+
+
+    The code example corresponding to the memory diagram:
+
+
+    ```
+
+    unsigned char b; int i;
+
+    unsigned char *pb; // pb == 2ab1000
+
+    &pb; // 2ab1216
+
+    b = *pb; // b == 12
+
+    int *pi = (int *)pb; // pi = 2ab1000
+
+    &pi; // ! 2ab1216
+
+    i = *pi; // i == 0x78563412
+
+    // Intel LSB endian
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 78
+  md: '# Numeric Promotion/Conversion
+
+
+    ```
+
+    char c = ''a''; int n = c;
+
+    short s = c;
+
+    int n = 0x1234; char c = n;
+
+    ```
+
+
+    Values from the lesser range of values can be automatically promoted to types
+    with a wider range of values. The opposite automatic conversion may lose some
+    bits of information and should be carefully reviewed.
+
+
+    The code example:
+
+
+    ```
+
+    char c = ''a'';
+
+    int n = c;
+
+    short s = c;
+
+    int n = 0x1234;
+
+    char c = n;
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 79
+  md: '# Numeric Conversion
+
+
+    ```
+
+    ◎ (type)(expr) // C-Style
+
+    ◎ static_cast<type>(expr)
+
+
+    for (unsigned i = 0xfff; (int)i >= 0; --i)
+
+    {
+
+    }
+
+
+    for (unsigned i = 0xfff; static_cast<int>(i) >= 0; --i)
+
+    {
+
+    }
+
+    ```
+
+
+    In the absence of automatic conversion for compatible types, we can use C-style
+    casts or explicit, specific C++ casts.
+
+
+    The following code examples solve the problem with the infinite loop:
+
+
+    ```
+
+    for (unsigned i = 0xfff; (int)i >= 0; --i)
+
+    {
+
+    }
+
+
+    for (unsigned i = 0xfff; static_cast<int>(i) >= 0; --i)
+
+    {
+
+    }
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 80
+  md: '# Incompatible Types
+
+
+    ```
+
+    (type)(expr) // C-Style
+
+    reinterpret_cast<type>(expr)
+
+    int *p = (int *)1;
+
+    p = reinterpret_cast<int *>(1);
+
+    ```
+
+
+    When types are incompatible, for example, integers and pointers to them, we can
+    use either C-style casts or the specific C++ type reinterpretation cast.
+
+
+    The code example:
+
+
+    ```
+
+    int *p = (int *)1;
+
+    p = reinterpret_cast<int *>(1);
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 81
+  md: "![](img/3e403d4843226f5247dd4390b24d8e91_81_0.png)\n\nDifferent structures\
+    \ are even more incompatible with the failing direct C++ reinterpretation cast.\
+    \ However, we can force reinterpretation of structures by reinterpreting a pointer\
+    \ to a source structure as a pointer to a target structure and then dereferencing\
+    \ it. In such a case, the underlying memory cells are reinterpreted as the target\
+    \ structure field values. You can review the code example after studying the next\
+    \ two sections on structures and memory:\n\n```\n```cpp\nstruct A\n{\n    unsigned\
+    \ int u1;\n    unsigned int u2;\n};\n\nstruct B\n{\n    unsigned long long ull;\n\
+    } b;\n```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 82
+  md: '```
+
+    A a = reinterpret_cast<A>(b);
+
+    A a = *(A*)&b;
+
+    a = *reinterpret_cast<A *>(&b);
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 83
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_83_0.png)
+
+
+    Now, we cover structures, classes, and their objects.'
+  merge: -1
+  img_proc: true
+- pgno: 84
+  md: "![](img/3e403d4843226f5247dd4390b24d8e91_84_0.png)\n\nWe can view structures\
+    \ as collections of fields laid out in memory. Structures may have names or can\
+    \ be anonymous, as on the right.\n\nThe code example:\n\n```\nstruct MyStruct\n\
+    {\n    int field;\n    // ...\n};\nstruct MyStruct myStruct;\nMyStruct myStruct2;\n\
+    struct MyStruct *pMyStruct;\nMyStruct *pMyStruct2;\n\nstruct\n{\n    int field;\n\
+    \    // ...\n} myOtherStruct;\nstruct\n{\n    int field;\n    // ...\n} *pMyOtherStruct;\n\
+    ```"
+  merge: -1
+  img_proc: true
+- pgno: 85
+  md: '# Access Level
+
+
+    ```
+
+    struct MyStruct
+
+    {
+
+    // public:
+
+    int field1;
+
+    private:
+
+    int field2;
+
+    } myStruct;
+
+
+    myStruct.field1 = 1;
+
+    myStruct.field2 = 2;
+
+    ```
+
+
+    Fields with the `private` access specified cannot be referenced from the outside.
+
+
+    The code example:
+
+
+    ```
+
+    struct MyStruct
+
+    {
+
+    // public:
+
+    int field1;
+
+    private:
+
+    int field2;
+
+    } myStruct;
+
+
+    myStruct.field1 = 1;
+
+    myStruct.field2 = 2;
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 86
+  md: "# Classes and Objects\n\n```\nclass MyClass\n{\n   int field; // ...\n};\n\
+    class MyClass myClass;\nMyClass myClass2;\nclass MyClass *pMyClass;\nMyClass *pMyClass2;\n\
+    \nclass\n{\n   int field;\n   // ...\n} myOtherClass;\nclass\n{\n   int field;\n\
+    \   // ...\n} *pMyOtherClass;\n```\n\nClasses have the same structure.\n\nThe\
+    \ code example:\n\n```\nclass MyClass\n{\n   int field; // ...\n};\nclass MyClass\
+    \ myClass;\nMyClass myClass2;\nclass MyClass *pMyClass;\nMyClass *pMyClass2;\n\
+    \nclass\n{\n   int field;\n   // ...\n} myOtherClass;\nclass\n{\n   int field;\n\
+    \   // ...\n} *pMyOtherClass;\n```"
+  merge: -1
+  img_proc: true
+- pgno: 87
+  md: "![](img/3e403d4843226f5247dd4390b24d8e91_87_0.png)\n\nBoth structures and classes\
+    \ are completely the same in C++ and can be used interchangeably. This is why\
+    \ you can always see `struct` in good modern C++ books. The only difference (if\
+    \ we ignore inheritance for now) is the field access, which is public by default\
+    \ in structures and private in classes.\n\n# The code example:\n\n```\n```cpp\n\
+    struct tagStruct\n{\n    // public:\n    int field;\n    // ...\n};\n\nclass tagClass\n\
+    {\n    public: // (private:)\n    int field;\n    // ...\n};\n```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 88
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_88_0.png)
+
+
+    Here, we go again through our conceptual philosophy of pointers pictures and annotate
+    them with C and C++ code.
+
+
+    The code example:
+
+
+    ```
+
+    ```
+
+    MyStruct *pMyStruct = &myStruct;
+
+    ```
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 89
+  md: '# Pointer to Structure Dereference
+
+
+    ```
+
+    MyStruct myStruct = *pMyStruct;
+
+    ```
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_89_0.png)
+
+
+    Here, we dereference a pointer to some structure. We get the structure value and
+    copy-assign it to the myStruct variable.
+
+
+    The code example:
+
+
+    ```
+
+    MyStruct myStruct = *pMyStruct;
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 90
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_90_0.png)
+
+
+    Here, we assign the value of one pointer to another, and both now point to the
+    same structure.
+
+
+    The code example:
+
+
+    ```
+
+    MyStruct *pMyStruct = &myStruct;
+
+    MyStruct *pMyStruct2 = pMyStruct;
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 91
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_91_0.png)
+
+
+    If we dereference both, we get the same value with the same address.
+
+
+    The code example:
+
+
+    ```
+
+    assert(&*myStruct == &*myStruct2);
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 92
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_92_0.png)
+
+
+    Here, we depict an uninitialized pointer that, depending on the memory storage
+    type, can be a NULL pointer or some random value.
+
+
+    The code example:
+
+
+    ```
+
+    MyStruct *pMyStruct;
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 93
+  md: '# Invalid Pointer Dereference
+
+
+    ```
+
+    MyStruct myStruct = *pMyStruct;
+
+    ```
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_93_0.png)
+
+
+    Dereferencing an uninitialized pointer can have undefined behavior, most likely
+    an access violation leading to a crash.
+
+
+    The code example:
+
+
+    ```
+
+    MyStruct *pMyStruct;
+
+    MyStruct myStruct = *pMyStruct;
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 94
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_94_0.png)
+
+
+    Memory for a structure can be dynamically allocated and then deallocated, but
+    if a pointer is not reset to some value easy to check, such as 0, then we have
+    a dangling pointer with its dereferencing resulting in undefined behavior that
+    could lead to further corruption.
+
+
+    The code example:
+
+
+    ```
+
+    MyStruct *pMyStruct = new MyStruct;
+
+    delete pMyStruct;
+
+
+    MyStruct myStruct = *pMyStruct;
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 95
+  md: '# Pointer to Pointer to Structure
+
+
+    ```
+
+    MyStruct *phyStruct = &myStruct;
+
+    MyStruct **ppMyStruct = &phyStruct;
+
+    ```
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_95_0.png)
+
+
+    We can also have pointers to pointers to structures and so on, with double and
+    more dereferences needed to get the value. We''ll see why we need double pointers
+    later when we discuss passing parameters to functions.
+
+
+    The code example:
+
+
+    ```
+
+    MyStruct *pMyStruct = &myStruct;
+
+    MyStruct **ppMyStruct = &pMyStruct;
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 96
+  md: '# Pointer to Pointer Dereference
+
+
+    ```
+
+    MyStruct *pMyStruct = *ppMyStruct;
+
+    MyStruct myStruct = *pMyStruct;
+
+    myStruct = **ppMyStruct;
+
+    ```
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_96_0.png)
+
+
+    Here, we have double dereference illustrated. Please notice an example of Hungarian
+    notation.
+
+
+    The code example:
+
+
+    ```
+
+    MyStruct *pMyStruct = *ppMyStruct;
+
+    MyStruct myStruct = *pMyStruct;
+
+    myStruct = **ppMyStruct;
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 97
+  md: '# Memory and Structures
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_97_0.png)
+
+
+    Now, we look at the memory representation of structures.'
+  merge: -1
+  img_proc: true
+- pgno: 98
+  md: "# Addresses and Structures\n\n![](img/3e403d4843226f5247dd4390b24d8e91_98_0.png)\n\
+    \nA structure in memory is a sequential collection of memory cells; some may be\
+    \ multicell or themselves substructures. Each part of a structure, its member,\
+    \ or structure field has its own address as well, in addition to the overall address\
+    \ of the structure.\n\nThe code example corresponding to the memory diagram:\n\
+    \n```\n```cpp\nstruct OuterStruct\n{\n    int field1;\n    struct InnerStruct1\n\
+    \    {\n        int field1;\n        int field2;\n    } field2;\n    struct InnerStruct2\n\
+    \    {\n        int field;\n    } field3;\n} myStruct;\n```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 99
+  md: '# Structure Field Access
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_99_0.png)
+
+
+    This example shows field addresses and access when we have a structure value.
+
+
+    The code example corresponding to the memory diagram:
+
+
+    ```
+
+    &myStruct;        // 2ab1004
+
+    &myStruct.field1; // 2ab1004
+
+    myStruct.field1;  // ffffffff
+
+    &myStruct.field2; // 2ab1008
+
+    &myStruct.field2.field1; // 2ab1008
+
+    myStruct.field2.field1;  // 2ab1010
+
+    &myStruct.field2.field2; // 2ab100c
+
+    myStruct.field2.field2;  // 2ab100c
+
+    &myStruct.field3; // 2ab1010
+
+    &myStruct.field3.field; // 2ab1010
+
+    myStruct.field3.field; // 0
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 100
+  md: '# # Pointers to Structures
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_100_0.png)
+
+
+    A structure has its address. A pointer to a structure is a memory cell that contains
+    that address. It has its own address.
+
+
+    The code example corresponding to the memory diagram:
+
+
+    ```
+
+    ```cpp
+
+    OuterStruct *pMyStruct = &myStruct;
+
+    myStruct;     // 2ab1004
+
+    pMyStruct;    // 2ab1004
+
+    &pMyStruct;   // 2ab1216
+
+    ```
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 101
+  md: '# Pointers to Structure Fields
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_101_0.png)
+
+
+    This example shows field addresses and access when we have a pointer to a structure
+    value.
+
+
+    The code corresponding to the memory diagram:
+
+
+    ```
+
+    pMyStruct;        // 2ab1004
+
+    &pMyStruct->field1; // 2ab1004
+
+    pMyStruct->field1; // ffffffff
+
+    &pMyStruct->field2; // 2ab1008
+
+    pMyStruct->field2.field1; // 2ab1008
+
+    pMyStruct->field2.field1; // 2ab1010
+
+    &pMyStruct->field2.field2; // 2ab100c
+
+    pMyStruct->field2.field2; // 2ab100c
+
+    &pMyStruct->field3; // 2ab1010
+
+    pMyStruct->field3.field; // 2ab1010
+
+    pMyStruct->field3.field; // 0
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 102
+  md: "# # Structure Inheritance\n\n![](img/3e403d4843226f5247dd4390b24d8e91_102_0.png)\n\
+    \nStructures can inherit fields from other structures. In case of the same field\
+    \ names, the derived structure hides the base structure fields, but they can be\
+    \ accessed by explicit base structure name qualification:\n\n```\n```cpp\nstruct\
+    \ Base\n{\n  int field;\n};\nstruct Derived : Base\n{\n  int field;\n  int field2;\n\
+    } myDerived;\nmyDerived.field;\nmyDerived.Base::field;\nBase *pMyBase = &myDerived;\n\
+    pMyBase->field;\n```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 103
+  md: "# Structure Slicing\n\n```\n```cpp\nstruct Base\n{\n    int field;\n};\n\n\
+    struct Derived : Base\n{\n    int field2;\n} myDerived { 0 };\n\nBase myBase =\
+    \ myDerived;\nmyDerived = myBase;\nmyDerived = static_cast<Derived>(myBase);\n\
+    \nBase *pMyBase = &myDerived;\nDerived *pMyDerived = pMyBase;\nDerived *pMyDerived\
+    \ = static_cast<Derived *>(pMyBase);\n```\n```\n\nIt is possible to copy a derived\
+    \ structure to a base structure variable, but in this case, the former contents\
+    \ are sliced since the base structure occupies less memory. The other way around,\
+    \ from the base structure to the derived, is forbidden by default because the\
+    \ compiler doesn't know how to fill the new derived-only fields. However, this\
+    \ can be forced with a static cast where the derived fields are filled with the\
+    \ existing adjacent memory content, which can be completely random. The same downcast\
+    \ can be done between pointers, but when we try to dereference a target pointer\
+    \ to the derived structure later, we may get random data.\n\nThe code example:\n\
+    \n```\n```cpp\nstruct Base\n{\n    int field;\n};\n```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 104
+  md: "```\n```cpp\nstruct Derived : Base\n{\n    int field2;\n} myDerived { 0 };\n\
+    \nBase myBase = myDerived;\nmyDerived = myBase;\nmyDerived = static_cast<Derived>(myBase);\n\
+    \nBase *pMyBase = &myDerived;\nDerived *pMyDerived = pMyBase;\nDerived *pMyDerived\
+    \ = static_cast<Derived *>(pMyBase);\n```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 105
+  md: "# Inheritance Access Level\n\n```\nstruct Base\n{\n    int field;\n};\nstruct\
+    \ Derived : private Base\n{\n    int field;\n    int field2;\n} myDerived;\nmyDerived.field;\n\
+    myDerived.Base::field;\nBase *pMyBase = &myDerived;\npMyBase->field;\n```\n\n\
+    It is possible to inherit privately. In such a case, the base structure fields\
+    \ are inaccessible from the outside, even with the explicit qualification.\n\n\
+    The code example:\n\n```\nstruct Base\n{\n    int field;\n};\nstruct Derived :\
+    \ private Base\n{\n    int field;\n    int field2;\n} myDerived;\nmyDerived.field;\n\
+    myDerived.Base::field;\nBase *pMyBase = &myDerived;\npMyBase->field;\n```"
+  merge: -1
+  img_proc: true
+- pgno: 106
+  md: "# Structures and Classes II\n\nstruct == * class\n\n```\nstruct Base\n{\npublic:\n\
+    \    int field;\n};\n\nstruct Derived : Base // (public)\n{\n    // ...\n};\n\n\
+    class Base\n{\npublic:\n    int field;\n};\n\nclass Derived : public Base // (private)\n\
+    {\n    // ...\n};\n```\n\nAgain, structures and classes are almost equivalent\
+    \ except for the default inheritance access (and field access), which is, by default,\
+    \ public for structures and private for classes. Public access needs to be specified\
+    \ explicitly for classes. We do not discuss protected access in this training,\
+    \ which is not really relevant for memory thinking when looking at built code.\n\
+    \nThe code example:\n\n```\nstruct Base\n{\npublic:\n    int field;\n};\n\nstruct\
+    \ Derived : Base\n// (public)\n{\n    // ...\n};\n\nclass Base\n{\npublic:\n \
+    \   int field;\n};\n\nclass Derived : public Base\n// (private)\n{\n    // ...\n\
+    };\n```"
+  merge: -1
+  img_proc: true
+- pgno: 107
+  md: "![](img/3e403d4843226f5247dd4390b24d8e91_107_0.png)\n\nFields may be aligned\
+    \ according to their default type alignment, which may introduce gaps, increasing\
+    \ the overall structure size.\n\nThe code example corresponding to the WinDbg\
+    \ output:\n\n```\nstruct Struct\n{\n    bool field1;\n    short field2;\n    long\
+    \ long field3;\n} myStruct;\n#pragma pack(1)\nstruct StructPacked\n{\n    bool\
+    \ field1;\n    short field2;\n    long long field4;\n} myStructPacked;\n```"
+  merge: -1
+  img_proc: true
+- pgno: 108
+  md: "# Static Structure Fields\n\n![](img/3e403d4843226f5247dd4390b24d8e91_108_0.png)\n\
+    \nStatic structure field values are shared between the different objects of the\
+    \ same structure type. They occupy uniquely separate memory cells from the objects'\
+    \ memory.\n\nThe code example corresponding to the WinDbg output:\n\n```\nstruct\
+    \ MyStruct\n{\n    int field;\n    static unsigned shared_field;\n} myStruct1,\
+    \ myStruct2;\n\nunsigned MyStruct::shared_field = 123;\n\nmyStruct1.field = 0;\n\
+    myStruct1.shared_field = 123;\nmyStruct2.field = 1;\n```"
+  merge: -1
+  img_proc: true
+- pgno: 109
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_109_0.png)
+
+
+    Throughout C++ history, there were several ways to initialize variables. Finally,
+    there is some uniform way to do it consistently.'
+  merge: -1
+  img_proc: true
+- pgno: 110
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_110_0.png)
+
+
+    When we omit an initialization value, a variable is considered uninitialized if
+    its memory belongs to certain memory classes, such as stack. For static memory,
+    it may be default-initialized with zero memory values.
+
+
+    The code example:
+
+
+    ```
+
+    OuterStruct *pMyStruct;
+
+    OuterStruct *pMyStruct = NULL;
+
+    OuterStruct *pMyStruct(NULL);
+
+    OuterStruct *pMyStruct = nullptr;
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 111
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_111_0.png)
+
+
+    When we use the new way of initialization in modern C++, we can use empty {} to
+    signal default initialization even for stack memory.
+
+
+    The code example:
+
+
+    ```
+
+    OuterStruct *pMyStruct{};
+
+    OuterStruct *pMyStruct{NULL};
+
+    OuterStruct *pMyStruct{nullptr};
+
+    OuterStruct *pMyStruct{&myStruct};
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 112
+  md: "# Uniform Structure Initialization\n\n```\n```cpp\nstruct OuterStructA\n{\n\
+    \    int field1;\n    struct InnerStruct1\n    {\n        int field1;\n      \
+    \  int field2;\n    } field2;\n    struct InnerStruct2\n    {\n        int field;\n\
+    \    } field3;\n} myStructA {1, {2, 3}, {4}};\n\nstruct OuterStructB\n{\n    int\
+    \ field1{};\n    struct InnerStruct1\n    {\n        int field1{2};\n        int\
+    \ field2{3};\n    } field2;\n    struct InnerStruct2\n    {\n        int field{4};\n\
+    \    } field3;\n} myStructB;\n```\n```\n\nIt is possible to uniformly initialize\
+    \ the structure outside or provide default field initializers in the structure\
+    \ definition.\n\nThe code example:\n\n```\n```cpp\nstruct OuterStructA\n{\n  \
+    \  int field1;\n    struct InnerStruct1\n    {\n        int field1;\n        int\
+    \ field2;\n    } field2;\n    struct InnerStruct2\n    {\n        int field;\n\
+    \    } field3;\n} myStructA {1, {2, 3}, {4}};\n\nstruct OuterStructB\n{\n    int\
+    \ field1[];\n    struct InnerStruct1\n    {\n        int field1{2};\n        int\
+    \ field2{3};\n    } field2;\n    struct InnerStruct2\n    {\n        int field{4};\n\
+    \    } field3;\n} myStructB;\n```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 113
+  md: "![](img/3e403d4843226f5247dd4390b24d8e91_113_0.png)\n\nThe latest C++ standards\
+    \ allow static field initialization inside the structure definition instead of\
+    \ the classic C++ ways of outside initialization (shown in comments).\n\nThe code\
+    \ example:\n\n```\n```cpp\nstruct MyStruct\n{\n    int field;\n    inline static\
+    \ unsigned shared_field{123};\n} myStruct1, myStruct2;\n\n// unsigned MyStruct::shared_field\
+    \ = 123;\n\nmyStruct1.field = 0;\nmyStruct1.shared_field = 123;\nmyStruct2.field\
+    \ = 1;\n```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 114
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_114_0.png)
+
+
+    Type names may be long or inconvenient. There are some ways to construct easier
+    type names.'
+  merge: -1
+  img_proc: true
+- pgno: 115
+  md: '# Macros
+
+
+    ```
+
+    #define TRUE 1
+
+    #define BYTE unsigned char
+
+    #define PBYTE unsigned char *
+
+    #define PMyStruct struct MyStruct *
+
+    ```
+
+
+    The code example:
+
+
+    ```
+
+    #define TRUE 1
+
+    #define BYTE unsigned char
+
+    #define PBYTE unsigned char *
+
+    #define PMyStruct struct MyStruct *
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 116
+  md: '# Old Way
+
+
+    ```
+
+    Old Way
+
+
+    typedef unsigned char BYTE;
+
+    typedef unsigned char *PBYTE;
+
+    typedef unsigned char BYTE, *PBYTE;
+
+    typedef struct {} MyStruct,
+
+    *PMyStruct;
+
+    ```
+
+
+    The code example:
+
+
+    ```
+
+    typedef unsigned char BYTE;
+
+    typedef unsigned char *PBYTE;
+
+    typedef unsigned char BYTE, *PBYTE;
+
+    typedef struct {} MyStruct, *PMyStruct;
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 117
+  md: '```
+
+    New Way
+
+
+    using BYTE = unsigned char;
+
+    using PBYTE = unsigned char *;
+
+    using MyStruct = struct {};
+
+    ```
+
+
+    The code example:
+
+
+    ```
+
+    using BYTE = unsigned char;
+
+    using PBYTE = unsigned char *;
+
+    using MyStruct = struct {};
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 118
+  md: '# Memory Storage
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_118_0.png)
+
+
+    What memory storage is used to store values ultimately influences program behavior
+    and possible defects.'
+  merge: -1
+  img_proc: true
+- pgno: 119
+  md: '# # Overview
+
+
+    +   - Global (link)
+
+    +   - TU static (file)
+
+    +   - Function static
+
+    +   - Local (stack)
+
+    +   - Dynamic (heap)
+
+    +   - Local-dynamic (stack → heap)
+
+    +   - In-place (allocator)
+
+    +   - Polymorphic (allocator)
+
+
+    Here, we show the list of different storage types and talk about them in detail
+    later. We cover the polymorphic allocators in the next edition.'
+  merge: -1
+  img_proc: true
+- pgno: 120
+  md: '# Thread Stack Frames
+
+
+    | | Before function call | | Inside called function | | After return | |
+
+    |---|---|---|---|---|---|---|
+
+    | | 2ab1000: | 2ab1008 | 2ab1000: | 2ab1008 | 2ab1000: | 2ab1008 |
+
+    | | 2ab1004: | ffffffff | 2ab1004: | ffffffff | 2ab1004: | ffffffff |
+
+    | | 2ab1008: | 2ab1010 | 2ab1008: | 2ab1010 | 2ab1008: | 2ab1010 |
+
+    | | 2ab100c: | 2ab109c | 2ab100c: | 2ab109c | 2ab100c: | 2ab109c |
+
+    | | 2ab1010: | 00000000 | 2ab1010: | 00000000 | 2ab1010: | 00000000 |
+
+    | | 2ab1014: | 00002000 | 2ab1014: | 00002000 | 2ab1014: | 00002000 |
+
+
+    When a function is called, a stack frame is allocated in the thread stack memory
+    region to hold local variables'' values.'
+  merge: -1
+  img_proc: true
+- pgno: 121
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_121_0.png)
+
+
+    Since the stack frame memory values can be overwritten after the return from the
+    function by subsequent function calls, local variable values have definite values
+    only during the function call where they were initialized.
+
+
+    The code examples corresponding to the memory diagrams.
+
+
+    Before calling the `foo` function, the memory values below the current stack frame
+    are undefined:
+
+
+    ```
+
+    int *p = foo();
+
+    int i = *p;
+
+    bar();
+
+    int j = *p;
+
+    ```
+
+
+    When we enter the `foo` function, the corresponding stack frame is created. The
+    function code also initializes the local variable `a` with 0 value. The function
+    also returns the stack address of that local variable:'
+  merge: -1
+  img_proc: true
+- pgno: 122
+  md: "```\nint *foo()\n{\n    int a = 0;\n    return &a;\n}\n```\n\nIn the caller,\
+    \ we save that value at that address in the `i` variable. Then we call the `bar`\
+    \ function:\n\n```\nint *p = foo();\nint i = *p;\nbar();\nint j = *p;\n```\n\n\
+    When we enter the `bar` function, the corresponding stack frame is created. The\
+    \ function code also initializes the local variable `a` with 1. Coincidentally,\
+    \ the variable `a` occupies the same stack memory location as the local variable\
+    \ `a` in the previous `foo` function call:\n\n```\nvoid bar()\n{\n    int a =\
+    \ 1;\n}\n```\n\nUpon the return from the `bar` function, we dereference the same\
+    \ `p` address but get a different value:\n\n```\nint *p = foo();\nint i = *p;\n\
+    bar();\nint j = *p;\nassert(i == j);\n```"
+  merge: -1
+  img_proc: true
+- pgno: 123
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_123_0.png)
+
+
+    Please don''t forget that stack frame memory for all function local variables
+    is allocated at the entrance of the function, but individual variables may be
+    initialized at a later time.
+
+
+    The code example corresponding to the memory diagram:
+
+
+    ```
+
+    foo(1);
+
+    ```
+
+
+    When we enter the foo function, the allocated stack frame includes the local variable
+    c, which is initially uninitialized:
+
+
+    ```
+
+    void foo(int i)
+
+    {
+
+    ...
+
+    ...
+
+    }
+
+    ```
+
+
+    If the value of the i function parameter is positive, the initialization of the
+    local variable c is skipped, and the assertion is failed:'
+  merge: -1
+  img_proc: true
+- pgno: 124
+  md: "```\nvoid foo(int i)\n{\n    int a = 0;\n    {\n        int b = 0;\n    }\n\
+    \    if (i)\n        goto end;\n    int c = 0x78563412;\nend:\n    assert(c ==\
+    \ 0x78563412);\n}\n```"
+  merge: -1
+  img_proc: true
+- pgno: 125
+  md: '# Explicit Local Allocation
+
+
+    +   - Microsoft-specific
+
+    +   - _malloca / _freea
+
+    +   - _alloca (deprecated)
+
+
+    It is possible to explicitly allocate memory on the thread stack, for example,
+    for some variable-length array storage. However, be aware of the possible stack
+    overflow.
+
+
+    Microsoft-specific _malloca / _freea
+
+    https://learn.microsoft.com/en-us/cpp/c-runtime-library/reference/malloca
+
+
+    deprecated _alloca
+
+    https://learn.microsoft.com/en-us/cpp/c-runtime-library/reference/alloca'
+  merge: -1
+  img_proc: true
+- pgno: 126
+  md: '# Dynamic Allocation (C-style)
+
+
+    +   - Persistent across function calls
+
+    +   - (m|c|re)alloc
+
+    +   - free
+
+    +   - Can be replaced
+
+
+    There are some advantages to a dynamic memory allocation compared to a local stack
+    allocation. The allocated memory and its values persist across function calls.
+    Since allocations are implemented by library calls, they can be replaced with
+    other libraries and custom code that provides debugging capabilities for tracking
+    memory allocations and deallocations, as well as other checks.'
+  merge: -1
+  img_proc: true
+- pgno: 127
+  md: '# Dynamic Allocation (C++)
+
+
+    +   - Persistent across function calls
+
+    +   - Global operators
+
+    +   - Structure-specific operators
+
+    +   - Can be replaced
+
+
+    C++ has its own implementation of dynamic memory that is often internally implemented
+    by underlying C-style calls and Windows API. However, these high-level allocation
+    facilities are more flexible and customizable to the needs of structure designers.
+    It provides replaceable operators for global allocations for chunks of memory
+    and structure-specific allocations.'
+  merge: -1
+  img_proc: true
+- pgno: 128
+  md: '# Memory Operators
+
+
+    +   - operator new / operator delete
+
+    +   - operator new[] / operator delete[]
+
+    +   - operator new throws std::bad_alloc exception (do not check for nullptr)
+    unless told not to via std::nothrow value
+
+
+    When freeing globally allocated memory, always pay attention to whether it was
+    allocated in the array form to avoid memory leaks, crashes, and other undefined
+    behavior. Also, never check the allocated memory address for `nullptr` as done
+    in the C-style allocations: C++ allocation operators throw an exception instead.'
+  merge: -1
+  img_proc: true
+- pgno: 129
+  md: '# Memory Expressions
+
+
+    +   - Use memory operators
+
+    +   - `new`
+
+    +   - `delete / delete[]`
+
+    +   - `new` throws `std::bad_alloc` exception (do not check for `nullptr`) unless
+    told not to via `std::nothrow` value
+
+
+    Memory allocation expressions are used for allocating memory for values, structures,
+    and their arrays. Internally, they may use memory operators. The same advice for
+    non-array/array deallocation and checking return addresses is applicable here.'
+  merge: -1
+  img_proc: true
+- pgno: 130
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_130_0.png)
+
+
+    When allocating memory dynamically and assigning the memory address to a local
+    variable, we must not forget to free/delete memory before returning from the function
+    to avoid a memory leak.
+
+
+    The code example corresponding to the memory diagram:
+
+
+    ```
+
+    foo();
+
+    ```
+
+
+    When we enter the foo function, the allocated stack frame includes the local variables:
+
+
+    ```
+
+    void foo()
+
+    {
+
+    ...
+
+    ...
+
+    }
+
+    ```
+
+
+    The local variable p contains the address of the allocated memory for an integer
+    value:'
+  merge: -1
+  img_proc: true
+- pgno: 131
+  md: "```\n```cpp\nvoid foo()\n{\n    int *p = new int;\n    ...\n}\n```\n```\n\n\
+    However, before exiting the function, we must free the memory; otherwise, there\
+    \ is a memory leak. Please note that neither `delete` nor `free` change the value\
+    \ of the variable `p`. It becomes a dangling pointer but it is ok because it goes\
+    \ out of scope here and is not reused for dereferencing unless saved somewhere\
+    \ else.\n\n```\n```cpp\nvoid foo()\n{\n    int *p = new int;\n    ...\n    delete\
+    \ p;\n}\n```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 132
+  md: '# # In-place Allocation
+
+
+    +   - Placement new
+
+    +   - #include <new>
+
+    +   - operator new (size_t, void*, ...)
+
+    +   - delete must not be called
+
+
+    ```
+
+    char buf[sizeof(int)];
+
+    int *pi = new(buf) int;
+
+    *pi = 1;
+
+
+    char *pbuf = new char[sizeof(int)];
+
+    pi = new(pbuf) int;
+
+    *pi = 2;
+
+    delete[] pbuf;
+
+    ```
+
+
+    If we want to reuse existing memory buffers, we can use placement new.
+
+
+    The code examples corresponding to the memory diagrams:
+
+
+    ```
+
+    char buf[sizeof(int)];
+
+    int *pi = new(buf) int;
+
+    *pi = 1;
+
+
+    char *pbuf = new char[sizeof(int)];
+
+    pi = new(pbuf) int;
+
+    *pi = 2;
+
+    delete[] pbuf;
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 133
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_133_0.png)
+
+
+    We now discuss C and C++ source code organization.'
+  merge: -1
+  img_proc: true
+- pgno: 134
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_134_0.png)
+
+
+    From a compiler perspective, it works with a translation unit as a whole and converts
+    the source code of a translation unit to an object file. Several object files
+    are combined by a linker into an executable file.'
+  merge: -1
+  img_proc: true
+- pgno: 135
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_135_0.png)
+
+
+    Although one physical source code file corresponds to one translation unit, it
+    is passed through a preprocessor, which, among other things, looks for special
+    directives to include other files, and those files may also contain directives
+    to include other files. You can also see, as in the case of the common.h file,
+    by transitivity of inclusion, that the same file may be included many times.'
+  merge: -1
+  img_proc: true
+- pgno: 136
+  md: '# Inter-TU Sharing
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_136_0.png)
+
+
+    Variables in different translation units having the same name may conflict during
+    the linkage phase.
+
+
+    The code examples corresponding to the diagrams:
+
+
+    ```
+
+    // TU A
+
+    int g_nCounter;
+
+    ```
+
+
+    ```
+
+    // TU B
+
+    extern int g_nCounter;
+
+    int g_nCounter;
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 137
+  md: '# Classic Static TU Isolation
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_137_0.png)
+
+
+    To avoid name conflicts during linkage, C and classic C++ suggest using the static
+    specifier.
+
+
+    The code examples corresponding to the diagrams:
+
+
+    ```
+
+    ```
+
+    // TU A
+
+    static int g_nCounter;
+
+    ```
+
+    ```
+
+
+    ```
+
+    ```
+
+    // TU B
+
+    extern int g_nCounter;
+
+    int g_nCounter;
+
+    ```
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 138
+  md: "![](img/3e403d4843226f5247dd4390b24d8e91_138_0.png)\n\nModern C++ suggests\
+    \ using namespaces instead.\n\nThe code examples corresponding to the diagrams:\n\
+    \n```\n```cpp\n// TU A\nnamespace\n{\n    int g_nCounter;\n}\n```\n```\n\n```\n\
+    ```cpp\n// TU B\nextern int g_nCounter;\nint g_nCounter;\n```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 139
+  md: '# Declaration and Definition
+
+
+    +   - Declaration introduces a name and its type
+
+    +   - Multiple declarations
+
+    +   - Definition describes a type & its memory layout or allocates memory & creates
+    an entity
+
+    +   - One Definition Rule (ODR)
+
+
+    In C and C++, when reasoning about compilation, it is useful to consider the distinction
+    between declaration and definition. The rule of thumb is that the latter usually
+    describes the memory layout. Please also note that a definition is also a declaration.'
+  merge: -1
+  img_proc: true
+- pgno: 140
+  md: '# TU Definition Conflicts
+
+
+    © Example:
+
+
+    ```
+
+    struct S { }; // via thirdparty.h
+
+    //...
+
+    struct S { };
+
+    //...
+
+    S s;
+
+    ```
+
+
+    Multiple declarations of the same entity are allowed, but only one definition
+    is allowed, the essence of ODR, One Definition Rule.
+
+
+    The code example:
+
+
+    ```
+
+    struct S { }; // via thirdparty.h
+
+    //...
+
+    struct S { };
+
+    //...
+
+    S s;
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 141
+  md: '# # Fine-grained TU Scope Isolation
+
+
+    +   - Named namespaces
+
+
+    +   - Example:
+
+
+    ```
+
+    ```cpp
+
+    struct S { }; // via thirdparty.h
+
+    namespace mycode { struct S { }; };
+
+    ...
+
+    mycode::S s;
+
+    using namespace mycode;
+
+    S s2; // ambiguous
+
+    ```
+
+    ```
+
+
+    Named namespaces allow fine-grained scope isolation.
+
+
+    The code example:
+
+
+    ```
+
+    ```cpp
+
+    struct S { }; // via thirdparty.h
+
+    namespace mycode { struct S { }; };
+
+    ...
+
+    mycode::S s;
+
+    using namespace mycode;
+
+    S s2; // ambiguous
+
+    ```
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 142
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_142_0.png)
+
+
+    In the design layer, we may want to separate implementation details.'
+  merge: -1
+  img_proc: true
+- pgno: 143
+  md: "# Incomplete Types\n\n```\nstruct MyStruct; // declaration\n\nstruct MyStruct\
+    \ *pMyStruct; // (declaration and) definition\n\n// PImpl (Pointer to Implementation)\
+    \ idiom\n\nstruct Instrument // (declaration and) definition\n{\n    int getMeasurement();\
+    \ // declaration\n\nprivate:\n    struct InstrumentImpl; // declaration\n    struct\
+    \ InstrumentImpl *pImpl; // definition\n};\n\n```\n\nSuch separation is achieved\
+    \ via incomplete types and the so-called **PIMPL** (Pointer to Implementation)\
+    \ idiom:\n\n```\nstruct MyStruct; // declaration\n\nstruct MyStruct *pMyStruct;\
+    \ // (declaration and) definition\n\n// PImpl (Pointer to Implementation) idiom\n\
+    \nstruct Instrument // (declaration and) definition\n{\n    int getMeasurement();\
+    \ // declaration\n\nprivate:\n    struct InstrumentImpl; // declaration\n    struct\
+    \ InstrumentImpl *pImpl; // definition\n};\n\n```"
+  merge: -1
+  img_proc: true
+- pgno: 144
+  md: '# References
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_144_0.png)
+
+
+    Now, a slide for C++ references. We plan to extend this section in the second
+    edition.'
+  merge: -1
+  img_proc: true
+- pgno: 145
+  md: '# # Type& vs. Type*
+
+
+    +   - The same from a memory perspective
+
+
+    +   - Definition: int& ref{val}; int *ptr{&val};
+
+
+    +   - Dereference: ref; *ptr;
+
+
+    +   - Field access: rStruct.field; pStruct->field; (*pStruct).field;
+
+
+    From the memory perspective, references and pointers are the same thing. The only
+    difference is that you cannot have a dangling reference; it must be initialized.'
+  merge: -1
+  img_proc: true
+- pgno: 146
+  md: '# Values
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_146_0.png)
+
+
+    Let''s now briefly discuss various categories of values. These are what is stored
+    in memory. A pointer value is also a value that is interpreted as a memory address
+    pointing to some other value elsewhere.'
+  merge: -1
+  img_proc: true
+- pgno: 147
+  md: '# Value Categories
+
+
+    +   - lvalues vs. rvalues classification
+
+    +   - Expression: left vs. right
+
+    +   - Memory: lvalue is backed up by memory cell(s)
+
+    +   - Temporaries and literals: rvalue
+
+
+    ```
+
+    int lvalue = rvalue(); lvalue = 1;
+
+    ```
+
+
+    When reading serious C++ documentation, you frequently see the so-called lvalues
+    and rvalues mentioned. Crudely, you can think about them as left and right values
+    in expressions, where the right value can be temporary, and the left value has
+    to be backed up by some memory.
+
+
+    # Classification
+
+
+    https://learn.microsoft.com/en-us/cpp/cpp/lvalues-and-rvalues-visual-cpp'
+  merge: -1
+  img_proc: true
+- pgno: 148
+  md: '```
+
+    # Constant Values
+
+
+    const int cv{1}; int v;
+
+
+    const int *pc;
+
+    int * const cp{&v};
+
+    const int * const cpc{cp};
+
+
+    const int& rc{v}; int& r{v};
+
+    ```
+
+
+    The values can also be constant, facilitating functional programming and code
+    security. Please note that there can be pointers and references to constant values,
+    constant pointers to mutable variables, and both. The way to read such declarations
+    is from right to left.
+
+
+    The code examples:
+
+
+    ```
+
+    const int cv{1}; int v;
+
+    const int *pc;
+
+    int * const cp{&v};
+
+    const int * const cpc{cp};
+
+    const int& rc{v}; int& r{v};
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 149
+  md: '# Constant Expressions
+
+
+    ```
+
+    #define myConst 1
+
+    const int myConst = 1;
+
+    constexpr int myConst = 1;
+
+    ```
+
+
+    There are different ways to define constants for later symbolic use. The C and
+    classic C++ way is to use preprocessor (legacy) and const. The modern way is to
+    use constexpr, which is more flexible.
+
+
+    # Code examples:
+
+
+    ```
+
+    #define myConst 1
+
+    const int myConst = 1;
+
+    constexpr int myConst = 1;
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 150
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_150_0.png)
+
+
+    This section is the largest in the course. We may split it up in the second edition
+    once it grows more.'
+  merge: -1
+  img_proc: true
+- pgno: 151
+  md: "# Pointers to Functions\n\n![](img/3e403d4843226f5247dd4390b24d8e91_151_0.png)\n\
+    \nFunctions are code bytes and, therefore, occupy some memory locations with their\
+    \ start addresses.\n\nThe code examples corresponding to the memory diagram:\n\
+    \n```\n```c\nint foo (int i)\n{\n    // ...\n    return 0;\n}\n```\n```\n\nIt\
+    \ is possible to have pointers and references to functions:\n\n```\n```c\nint\
+    \ (*pf) (int) {foo};\npf = &foo;\nint (&rf) (int) {*pf};\n```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 152
+  md: 'When having a pointer or reference to a function, it is possible to call the
+    function with or without using the dereferencing syntax (*):
+
+
+    ```
+
+    pf(10);
+
+    (*pf)(10);
+
+    rf(10)
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 153
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_153_0.png)
+
+
+    Function pointer type declarations can be done using the classic `typedef` syntax
+    or via the more modern `using` type alias.
+
+
+    The code examples:
+
+
+    ```
+
+    typedef int (*PF)(int);
+
+    using PF = int (*)(int);
+
+    PF func{foo}; func(10);
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 154
+  md: '# Reading Declarations
+
+
+    +   * Right → Left, []right or ()right → Right
+
+
+    +   * Examples:
+
+
+    ```
+
+    const int* const * arr[10];
+
+
+    int (*(*difficult)(int (*)(int), int))(int);
+
+    using DF = PF (*)(PF, int);
+
+    DF difficult2 {difficult};
+
+    ```
+
+
+    It is worth knowing the rules of reading declarations since function pointer types
+    can be quite complicated. The first example reads as an array of 10 elements,
+    with each element a pointer to a pointer of constant pointers to constant integers.
+    The next example is a pointer to a function that accepts a pointer to a function
+    that accepts an integer and returns an integer, and accepts another integer, and
+    returns a pointer to a function that accepts an integer and returns an integer.
+    It can be simplified by using the common subtype PF. We can verify the compatibility
+    of the two descriptions by initialization. GPT-4 is very good at deciphering such
+    types.
+
+
+    ```
+
+    const int* const * arr[10];
+
+
+    int (*(*difficult)(int (*)(int), int))(int);
+
+    using DF = PF (*)(PF, int);
+
+    DF difficult2 {difficult};
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 155
+  md: "# # Structure Function Fields\n\n```\nstruct\n{\n    int field;\n    PF pFunc;\n\
+    } myStruct {0, foo};\n\nmyStruct.pFunc(0);\n```\n\nStructures may contain fields\
+    \ that are pointers to functions: the obvious way to implement OOP in C.\n\nThe\
+    \ code example:\n\n```\nstruct\n{\n    int field;\n    PF pFunc;\n} myStruct {0,\
+    \ foo};\n\nmyStruct.pFunc(0);\n```"
+  merge: -1
+  img_proc: true
+- pgno: 156
+  md: "![](img/3e403d4843226f5247dd4390b24d8e91_156_0.png)\n\nC++ introduced structure\
+    \ or class methods. They can be defined either inside the structure definition\
+    \ (next slide) or outside with the structure name qualification.\n\nThe code example:\n\
+    \n```\n```cpp\nstruct MyStruct\n{\n    int field;\n    PF pFunc;\n    int method\
+    \ (int i);\n} myStruct {0, foo};\n\nint MyStruct::method(int i) { return i; }\n\
+    \nmyStruct.pFunc(0);\nmyStruct.method(0);\n```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 157
+  md: "# Structure Methods (Inlined)\n\n```\nstruct MyStruct\n{\n    int field;\n\
+    \    PF pFunc;\n    int method (int i) { return i; }\n} myStruct {0, foo};\n\n\
+    myStruct.pFunc(0);\nmyStruct.method(0);\n```\n\nThis is an alternative way to\
+    \ define short functions, although it exposes users to implementation details.\n\
+    \nThe code example:\n\n```\nstruct MyStruct\n{\n    int field;\n    PF pFunc;\n\
+    \    int method (int i) { return i; }\n} myStruct {0, foo};\n\nmyStruct.pFunc(0);\n\
+    myStruct.method(0);\n```"
+  merge: -1
+  img_proc: true
+- pgno: 158
+  md: "![](img/3e403d4843226f5247dd4390b24d8e91_158_0.png)\n\nIn the case of inheritance,\
+    \ like with fields, the derived structure methods hide methods with the same name\
+    \ in the base type unless explicit base type name qualification is used. However,\
+    \ when we have a pointer to a base type, then the base type method is called even\
+    \ if the actual object belongs to a derived type:\n\n```\n```cpp\nstruct Base\n\
+    {\n    int method (int i) { return i; }\n};\n\nstruct Derived : Base\n{\n    int\
+    \ method (int i) { return ++i; }\n} myDerived;\n\nmyDerived.method(0);\nmyDerived.Base::method(0);\n\
+    ```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 159
+  md: '```
+
+    Base *pMyBase = &myDerived;
+
+    pMyBase->method(0);
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 160
+  md: "# Structure Virtual Methods\n\n```\nstruct Base\n{\n    int method (int i)\
+    \ { return i; }\n    virtual int vmethod (int i) { return i; }\n};\n\nstruct Derived\
+    \ : Base\n{\n    int method (int i) { return ++i; }\n    virtual int vmethod (int\
+    \ i) override { return ++i; }\n} myDerived;\n\nBase *pMyBase = &myDerived;\npMyBase->method(0);\n\
+    pMyBase->vmethod(0);\npMyBase->Base::vmethod(0);\n```\n\nThis previous slide problem\
+    \ is solved by introducing type-independent call virtual methods. In this case,\
+    \ the method of derived type is called when we have a pointer of a base type to\
+    \ it. The override specifier guarantees that we override the correct base method\
+    \ instead of introducing the new one by mistake:\n\n```\nstruct Base\n{\n    int\
+    \ method (int i) { return i; }\n    virtual int vmethod (int i) { return i; }\n\
+    };\n\nstruct Derived : Base\n{\n    int method (int i) { return ++i; }\n    virtual\
+    \ int vmethod (int i) override { return ++i; }\n} myDerived;\n\nBase *pMyBase\
+    \ = &myDerived;\npMyBase->method(0);\n```"
+  merge: -1
+  img_proc: true
+- pgno: 161
+  md: '```
+
+    pMyBase->vmethod(0);
+
+    Base::vmethod(0);
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 162
+  md: "```\nStructure Pure Virtual Methods\n\nstruct ...\n{\n    int method (int i)\
+    \ { return i; }\n    virtual int ... (int i) = 0;\n};\n\nstruct Derived : ...\n\
+    {\n    int method (int i) { return ++i; }\n    virtual int vmethod (int i) override\
+    \ { return ++i; }\n} myDerived;\n\n*pMyBase = &myDerived;\npMyBase->vmethod(0);\n\
+    ```\n\nIf we want to make sure we never define objects of the base type and make\
+    \ sure we override all pure virtual methods in the derived type, we can make the\
+    \ virtual function pure virtual by using = 0.\n\nThe code example:\n\n```\nstruct\
+    \ Base\n{\n    int method (int i) { return i; }\n    virtual int vmethod (int\
+    \ i) = 0;\n};\n\nstruct Derived : Base\n{\n    int method (int i) { return ++i;\
+    \ }\n    virtual int vmethod (int i) override { return ++i; }\n} myDerived;\n\n\
+    Base *pMyBase = &myDerived;\npMyBase->vmethod(0);\n```"
+  merge: -1
+  img_proc: true
+- pgno: 163
+  md: "# # Structure as Interface\n\n```\n```cpp\nstruct Interface\n{\n    virtual\
+    \ int vmethod1(int i) = 0;\n    virtual int vmethod2(int i) = 0;\n};\n\nstruct\
+    \ Implementer : Interface\n{\n    virtual int vmethod1(int i) override { return\
+    \ ++i; }\n    virtual int vmethod2(int i) override { return ++++i; }\n} myObject;\n\
+    \nInterface *pIface = &myObject;\npIface->vmethod1(0);\n```\n```\n\nPure virtual\
+    \ functions allow specifying abstract interfaces the derived types have to implement.\n\
+    \nThe code example:\n\n```\n```cpp\nstruct Interface\n{\n    virtual int vmethod1(int\
+    \ i) = 0;\n    virtual int vmethod2(int i) = 0;\n};\n\nstruct Implementer : Interface\n\
+    {\n    virtual int vmethod1(int i) override { return ++i; }\n    virtual int vmethod2(int\
+    \ i) override { return ++++i; }\n} myObject;\n\nInterface *pIface = &myObject;\n\
+    pIface->vmethod1(0);\n```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 164
+  md: "# # Function Structure\n\n```\nstruct MyFunction\n{\n    int field[1];\n  \
+    \  int operator()() { return field; }\n} myFunction;\n\nmyFunction();\n```\n\n\
+    Functions may also encapsulate state. The best way to do it is via structures\
+    \ that implement function call operators.\n\nThe code example:\n\n```\nstruct\
+    \ MyFunction\n{\n    int field[1];\n    int operator()() { return field; }\n}\
+    \ myFunction;\n\nmyFunction();\n```"
+  merge: -1
+  img_proc: true
+- pgno: 165
+  md: "# # Structure Constructors\n\n```\n```cpp\nstruct MyFunction\n{\n    MyFunction():\
+    \ field(1) { }\n    MyFunction(int _field): field(_field) { }\n    int field;\n\
+    \    int operator()() { return field; }\n} myFunction, myFunction2(2);\n\nmyFunction();\n\
+    myFunction2();\n```\n```\n\nNow, we come to traditional OOP topics in classic\
+    \ C++. Constructors are methods with or without arguments for structure initialization\
+    \ with custom initialization logic inside, for example, acquiring required resources.\n\
+    \nThe code example:\n\n```\n```cpp\nstruct MyFunction\n{\n    MyFunction(): field(1)\
+    \ { }\n    MyFunction(int _field): field(_field) { }\n    int field;\n    int\
+    \ operator()() { return field; }\n} myFunction, myFunction2(2);\n\nmyFunction();\n\
+    myFunction2();\n```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 166
+  md: "# Structure Copy Constructor\n\n```\nstruct MyFunction\n{\n    MyFunction():\
+    \ field(){} \n    MyFunction(int _field): field(_field) {} \n    MyFunction(const\
+    \ MyFunction& src): \n        field(src.field) { ++field; } \n    int field; \n\
+    \    int operator()() { return field; } \n} myFunction; \n\nMyFunction myFunction2(myFunction);\
+    \ \nMyFunction myFunction3 = myFunction;\n```\n\nWhen we copy objects but need\
+    \ complex copying logic or nontrivial memory management copy constructor methods\
+    \ are quite handy. We pass the source object reference as const if we don't plan\
+    \ to modify it.\n\nThe code example:\n\n```\nstruct MyFunction\n{\n    MyFunction():\
+    \ field(){} \n    MyFunction(int _field): field(_field) {} \n    MyFunction(const\
+    \ MyFunction& src): \n        field(src.field) { ++field; } \n    int field; \n\
+    \    int operator()() { return field; } \n} myFunction; \n\nMyFunction myFunction2(myFunction);\
+    \ \nMyFunction myFunction3 = myFunction;\n```"
+  merge: -1
+  img_proc: true
+- pgno: 167
+  md: "```\nStructure Copy Assignment\n\nstruct MyFunction\n{\n    MyFunction(): field(){}\
+    \ }\n    MyFunction(int_field): field(_field){}\n    MyFunction(const MyFunction&\
+    \ src):\n        field(src.field) { ++field_; }\n    MyFunction& operator=(const\
+    \ MyFunction& src)\n    { if (this != &src) { ++field = src.field; }\n      return\
+    \ *this; }\n    int field;\n    int operator()() { return field; }\n} myFunction;\n\
+    \nMyFunction myFunction2;\nmyFunction2 = myFunction;\n```\n\nIn the case of nontrivial\
+    \ assignments, we can implement an assignment operator. We, however, should be\
+    \ careful not to copy to itself (this), and we return the non-const reference\
+    \ to self (*this) to allow chained copies.\n\n```\nstruct MyFunction\n{\nMyFunction():\
+    \ field(){} }\nMyFunction(int_field): field(_field){}\nMyFunction(const MyFunction&\
+    \ src):\n    field(src.field) { ++field; }\nMyFunction& operator=(const MyFunction&\
+    \ src)\n{ if (this != &src) { ++field = src.field; }\n  return *this; }\nint field;\n\
+    int operator()() { return field; }\n} myFunction;\n\nMyFunction myFunction2;\n\
+    myFunction2 = myFunction;\n```"
+  merge: -1
+  img_proc: true
+- pgno: 168
+  md: "# Structure Destructor\n\n```\nstruct MyFunction\n{\n    MyFunction(): field(){}\
+    \ \n    ~MyFunction() { /* close resources */ }\n    MyFunction(int const field):\
+    \ field(field) {}\n    MyFunction(const MyFunction& src):\n        field(src.field)\
+    \ { ++field; }\n    MyFunction& operator=(const MyFunction& src)\n    {\n    \
+    \    if (this != &src) { ++field = src.field; }\n        return *this;\n    }\n\
+    \    int field;\n    int operator()() { return field; }\n};\n{ MyFunction myFunction;\
+    \ }\n```\n\nWhat if we want some complex logic, for example, releasing resources\
+    \ when the local object goes out of scope, or we delete it? Destructor is a method\
+    \ that is called automatically in such a case.\n\n```\nstruct MyFunction\n{\n\
+    \    MyFunction(): field(){} \n    ~MyFunction() { /* close resources */ }\n \
+    \   MyFunction(int const field): field(field) {}\n    MyFunction(const MyFunction&\
+    \ src):\n        field(src.field) { ++field; }\n    MyFunction& operator=(const\
+    \ MyFunction& src)\n    {\n        if (this != &src) { ++field = src.field; }\n\
+    \        return *this;\n    }\n    int field;\n    int operator()() { return field;\
+    \ }\n};\n{\n    MyFunction myFunction;\n}\n```"
+  merge: -1
+  img_proc: true
+- pgno: 169
+  md: "# Structure Destructor Hierarchy\n\n```\n```cpp\nstruct IFunction\n{\n    ~IFunction()\
+    \ { }\n    virtual int operator()() = 0;\n};\n\nstruct MyFunction : IFunction\n\
+    {\n    ~MyFunction() { /* close resources */ }\n    int field;\n    int operator()()\
+    \ override { return field; }\n};\n\nIFunction *pIFunction = new MyFunction;\n\
+    pIFunction->operator()();\n(*pIFunction)();\ndelete pIFunction; // ~IFunction()\n\
+    ```\n```\n\nConceptually, destructors are just like a normal method, so the wrong\
+    \ one may be called when we have a pointer of base type to an object of a derived\
+    \ type.\n\n```\n```cpp\nstruct IFunction\n{\n    ~IFunction() { }\n    virtual\
+    \ int operator()() = 0;\n};\n\nstruct MyFunction : IFunction\n{\n    ~MyFunction()\
+    \ { /* close resources */ }\n    int field;\n    int operator()() override { return\
+    \ field; }\n};\n\nIFunction *pIFunction = new MyFunction;\npIFunction->operator()();\n\
+    (*pIFunction)();\ndelete pIFunction; // ~IFunction()\n```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 170
+  md: "# Structure Virtual Destructor\n\n```\nstruct IFunction\n{\n    virtual ~IFunction()\
+    \ {}\n    virtual int operator()() = 0;\n};\n\nstruct MyFunction : IFunction\n\
+    {\n    ~MyFunction() override { /* close resources */ }\n    int field;\n    int\
+    \ operator()() override { return field; }\n};\n\nIFunction *pIFunction = new MyFunction;\n\
+    pIFunction->operator()();\n(*pIFunction)();\ndelete pIFunction; // ~MyFunction()\n\
+    ```\n\nTo make sure that the correct destructors are called, it is recommended\
+    \ to make them virtual too:\n\n```\nstruct IFunction\n{\n    virtual ~IFunction()\
+    \ {}\n    virtual int operator()() = 0;\n};\n\nstruct MyFunction : IFunction\n\
+    {\n    ~MyFunction() override { /* close resources */ }\n    int field;\n    int\
+    \ operator()() override { return field; }\n};\n\nIFunction *pIFunction = new MyFunction;\n\
+    pIFunction->operator()();\n(*pIFunction)();\ndelete pIFunction; // ~MyFunction()\n\
+    ```"
+  merge: -1
+  img_proc: true
+- pgno: 171
+  md: "![](img/3e403d4843226f5247dd4390b24d8e91_171_0.png)\n\nSince a destructor is\
+    \ also a method, it is possible to call it directly in cases where we should not\
+    \ use standard delete methods, for example, when objects are allocated using placement\
+    \ new:\n\n```\nstruct Resource\n{\n    Resource() { /* acquire */ }\n    ~Resource()\
+    \ { /* release */ }\n\nprivate:\n    int m_hData;\n};\n\nchar buf[sizeof(Resource)];\n\
+    Resource *pResource = new(buf) Resource();\n// ...\npResource->~Resource();\n\
+    ```"
+  merge: -1
+  img_proc: true
+- pgno: 172
+  md: "![](img/3e403d4843226f5247dd4390b24d8e91_172_0.png)\n\nSources for copy constructors\
+    \ and copy assignment operators are of the same type. What if we want to assign\
+    \ a different structure type? We can define custom conversion operators (it is\
+    \ also possible to use a “conversion” constructor):\n\n```\n```cpp\nstruct A\n\
+    {\n    unsigned int u1;\n    unsigned int u2;\n};\n\nstruct B\n{\n    unsigned\
+    \ long long ull;\n    operator A()\n    {\n        return A\n        {\n     \
+    \       (unsigned int)(ull & 0xFFFFFFFF),\n            (unsigned int)(ull >> 32)\n\
+    \        };\n    };\n};\n```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 173
+  md: '```
+
+    } }
+
+    } b;
+
+    A a = b;
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 174
+  md: "# # Parameters by Value\n\n+   - Original value doesn't change\n+   - Inefficient/efficient\
+    \ (basic types)\n+   - Slicing (passing derived as base)\n+   - Copy constructor/destructor\n\
+    \n```\nvoid func(MyStruct ms) {\n  ms.field = 0;\n}\nfunc(myStruct);\n\nvoid func(int\
+    \ i) {\n  i = 0;\n}\nfunc(1);\n```\n\nWhen we pass parameters by values, any modifications\
+    \ inside functions are lost once we return. Passing basic types by value is efficient,\
+    \ but passing structures are not unless they are very simple: various functions\
+    \ may be called, for example, copy constructors and destructors unless optimized\
+    \ by a compiler. There is also a possibility of slicing when inheritance is used.\n\
+    \nThe code examples:\n\n```\nvoid func(MyStruct ms) {\n  ms.field = 0;\n}\nfunc(myStruct);\n\
+    \nvoid func(int i) {\n  i = 0;\n}\nfunc(1);\n```"
+  merge: -1
+  img_proc: true
+- pgno: 175
+  md: "# # Parameters by Pointer/Reference\n\n+   - Original value may change\n+ \
+    \  - Efficient/inefficient (basic types)\n+   - Pointer/reference is passed by\
+    \ value\n+   - Pointer by pointer (by pointer)\n\n```\nvoid func(MyStruct *pms)\n\
+    {\n pms->field = 0; }\nfunc(&myStruct);\n\nvoid func(int& ri)\n{\n ri = 0; }\n\
+    int i{0};\nfunc(i);\n```\n\nIf we want efficiency for structures and also preserve\
+    \ changes to original values, we need to pass by reference. Again, this may be\
+    \ inefficient for basic types.\n\nThe code examples:\n\n| void func(MyStruct *pms)\
+    \ | void func(int& ri) |\n|---|---|\n| { pms->field = 0; } | { ri = 0; } |\n|\
+    \ func(&myStruct); | int i{0}; |\n| | func(i); |"
+  merge: -1
+  img_proc: true
+- pgno: 176
+  md: '# # Parameters by Ptr/Ref to Const
+
+
+    +   - Original value doesn''t change
+
+    +   - Efficient/inefficient (basic types)
+
+    +   - Pointer/reference is passed by value
+
+    +   - Can pass temporary values
+
+
+    ```
+
+    void func(const MyStruct *pms)
+
+    { pms->field = 0; }
+
+    func(&myStruct);
+
+
+    void func(const int &ri)
+
+    { ri = 0; }
+
+    func(int(0));
+
+    ```
+
+
+    If we only want efficiency for structures, we need to pass by reference to const.
+    In such a case, we also cannot modify the original values.
+
+
+    The code examples:
+
+
+    ```
+
+    void func(const MyStruct *pms)
+
+    { pms->field = 0; }
+
+    func(&myStruct);
+
+
+    void func(const int &ri)
+
+    { ri = 0; }
+
+    func(int(0));
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 177
+  md: '# # Possible Mistake
+
+
+    +   - Original value doesn''t change ...
+
+    +   - ... but you want to make sure
+
+    +   - You used languages with implicit references
+
+    +   - You should use const& instead
+
+
+    ```
+
+    void func(const MyStruct ms)       void func(const MyStruct& ms)
+
+    { ms.field = 0; }                  { ms.field = 0; }
+
+
+    func(myStruct);                    func(myStruct);
+
+    ```
+
+
+    If you come from languages that use implicit references, you may omit & by mistake:
+
+
+    ```
+
+    void func(const MyStruct ms)       void func(const MyStruct& ms)
+
+    { ms.field = 0; }                  { ms.field = 0; }
+
+
+    func(myStruct);                    func(myStruct);
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 178
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_178_0.png)
+
+
+    Function overloading allows reusing the same function names for functions with
+    different numbers and types of parameters.
+
+
+    cvdump
+
+
+    https://github.com/microsoft/microsoft-pdb
+
+
+    The code example:
+
+
+    ```
+
+    int funco (int i);
+
+    int funco (int i, int j);
+
+    int funco (long &rl);
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 179
+  md: "# Immutable Objects\n\n```\n```cpp\nstruct MyStruct\n{\n    MyStruct(int _field)\
+    \ : field{_field} { }\n    int get() const { return field; }\n    void set(int\
+    \ newval) { field = newval; }\nprivate:\n    int field;\n} myStruct(1);\nconst\
+    \ MyStruct& myCStruct{myStruct};\nmyCStruct.get();\nmyCStruct.set(2);\n```\n```\n\
+    \nIf you have const objects, you are only allowed to call methods that have the\
+    \ const specifier in their definition.\n\nThe code example:\n\n```\n```cpp\nstruct\
+    \ MyStruct\n{\n    MyStruct(int _field) : field{_field} { }\n    int get() const\
+    \ { return field; }\n    void set(int newval) { field = newval; }\nprivate:\n\
+    \    int field;\n} myStruct(1);\nconst MyStruct& myCStruct{myStruct};\nmyCStruct.get();\n\
+    myCStruct.set(2);\n```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 180
+  md: "# Static Structure Functions\n\n```\n```cpp\n// multithreading issues are ignored\
+    \ here\nstruct MyStruct\n{\n    MyStruct(int _field) : field{_field} { ++count;\
+    \ }\n    int get() const { return field; }\n    void set(int newval) { field =\
+    \ newval; }\n    static auto get_count()\n    {\n        field++;\n        return\
+    \ count;\n    };\n\nprivate:\n    int field;\n    inline static unsigned count{0};\n\
+    } myStruct1(1), myStruct2(2);\n\nMyStruct::get_count();\nassert(myStruct1.get_count()\
+    \ == myStruct2.get_count());\n© 2021 Heiko Jugeler / Nico Josuttis\n```\n```\n\
+    \nStatic structure functions are only allowed to access static structure fields\
+    \ shared among objects:\n\n```\n```cpp\n// multithreading issues are ignored here\n\
+    struct MyStruct\n{\n    MyStruct(int _field) : field{_field} { ++count; }\n  \
+    \  int get() const { return field; }\n    void set(int newval) { field = newval;\
+    \ }\n    static auto get_count()\n    {\n        field++;\n        return count;\n\
+    \    };\n\nprivate:\n    int field;\n    inline static unsigned count{0};\n} myStruct1(1),\
+    \ myStruct2(2);\n\nMyStruct::get_count();\nassert(myStruct1.get_count() == myStruct2.get_count());\n\
+    ```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 181
+  md: '# # Lambdas
+
+
+    +   - Interlude: necessary x64 disassembly
+
+    +   - Unnamed function objects
+
+    +   - A function parameter
+
+    +   - Optionally captures context
+
+    +   - A return value
+
+
+    Before discussing lambdas introduced in C++11 and their internals, we take a brief
+    tour around basic x64 disassembly.'
+  merge: -1
+  img_proc: true
+- pgno: 182
+  md: '# x64 CPU Registers
+
+
+    +   - RAX > EAX > AX ≡ (AH, AL)   RAX 64-bit   EAX 32-bit
+
+    +   - ALU: RAX, RDX
+
+    +   - Counter: RCX
+
+    +   - Memory copy: RSI (src), RDI (dst)
+
+    +   - Stack: RSP
+
+    +   - Next instruction: RIP
+
+    +   - New: R8 – R15, Rx(D|W|B)
+
+
+    There are familiar 32-bit CPU register names, such as EAX, that are extended to
+    64-bit names, such as RAX. Most of them are traditionally specialized, such as
+    ALU, counter, and memory copy registers. Although, now they all can be used as
+    general-purpose registers. There is, of course, a stack pointer, RSP, and it also
+    takes the role of a frame pointer, which is also used to address local variables
+    and saved parameters. It can be used for stack reconstruction. In Microsoft compiler
+    code generation implementations, RBP is also used as a general-purpose register.
+    An instruction pointer RIP is saved in the stack memory region with every function
+    call, then restored on return from the called function. In addition, the x64 platform
+    features another eight general-purpose registers, from R8 to R15.'
+  merge: -1
+  img_proc: true
+- pgno: 183
+  md: "# # Instructions and Registers\n\n```\n⊙ Opcode DST, SRC\n\n⊙ Examples:\n\n\
+    mov rax, 10h             ; RAX ← 0x10\nmov r13, rdx             ; R13 ← RDX\n\
+    add r10, 10h             ; R10 ← R10 + 0x10\nimul edx, ecx            ; EDX ←\
+    \ EDX * ECX\ncall rdx                 ; RDX already contains\n               \
+    \          ;   the address of func (&func)\n                         ; PUSH RIP;\
+    \ &func → RIP\nsub rsp, 30h             ; RSP ← RSP-0x30\n                   \
+    \      ; make room for local variables\n```\n\nThis slide shows a few examples\
+    \ of CPU instructions involving operations with registers, such as moving a value\
+    \ and doing arithmetic. The direction of operands is opposite to the AT&T x64\
+    \ disassembly flavor if you are accustomed to default GDB disassembly on Linux."
+  merge: -1
+  img_proc: true
+- pgno: 184
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_184_0.png)
+
+
+    Before we look at operations with memory, let''s look at a graphical representation
+    of memory addressing where for simplicity, I use 64-bit (or 8-byte) memory cells.
+    A thread stack is just any other memory region, so instead of RSP, any other register
+    can be used. Please note that the stack grows towards lower addresses, so to access
+    the previously pushed values, you need to use positive offsets from RSP.'
+  merge: -1
+  img_proc: true
+- pgno: 185
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_185_0.png)
+
+
+    Here, each memory cell is 8-bit (or one byte). When we have a register pointing
+    to memory, and we want to work with the value at that address, we need to specify
+    the size of memory cells to work with, for example, BYTE PTR if we want to work
+    with a byte, DWORD PTR if we want to work with 32-bit double words, and QWORD
+    PTR if we want to work with 64-bit quad words. There''s also WORD PTR for 16-bit
+    values. This notation is different from Linux GDB, where we have bytes, half-words,
+    words, and double words.'
+  merge: -1
+  img_proc: true
+- pgno: 186
+  md: '# Memory Load Instructions
+
+
+    +   Opcode DST, PTR [SRC+Offset]
+
+
+    +   Opcode DST
+
+
+    +   Examples:
+
+
+    ```
+
+    mov rax, qword ptr [rsp+10h] ; RAX <-
+
+    mov ecx, dword ptr [28] ; ECX <-
+
+    pop rdi ; RDI <-
+
+    lea r8, [rsp+20h] ; R8 <-
+
+    ```
+
+
+    Constants are encoded in instructions, but if we need arbitrary values, we must
+    get them from memory. Square brackets show memory access relative to an address
+    stored in some register.'
+  merge: -1
+  img_proc: true
+- pgno: 187
+  md: '# # Memory Store Instructions
+
+
+    +   - Opcode PTR [DST+Offset], SRC
+
+
+    +   - Opcode DST|SRC
+
+
+    +   - Examples:
+
+
+    ```
+
+    ```
+
+    mov qword ptr [rbp-20h], rcx ; 64-bit value at address RBP-0x20
+
+    ; * RCX
+
+    mov byte ptr [9], 1 ; 8-bit value at address 9 + 1
+
+    push rsi ; RSP = RSP - 8
+
+    ; value at address RSP + RSI
+
+    inc dword ptr [rcx] ; 32-bit value at address RCX *
+
+    ; 1 + 32-bit value at address RCX
+
+    ```
+
+    ```
+
+
+    Storing is similar to loading.'
+  merge: -1
+  img_proc: true
+- pgno: 188
+  md: '# Flow Instructions
+
+
+    +   Opcode DST
+
+
+    +   Opcode PTR [DST]
+
+
+    +   Examples:
+
+
+    ```
+
+    ```
+
+    jmp 0x007f7f6 9ef2f008 ; RIP <- 0x7f6f9ef2f008
+
+    (goto 0x7f6f9ef2f008)
+
+    jmp qword ptr [rax+0x10] ; RIP <- value at address RAX+0x10
+
+    call 0x007f7f6 9ef2f008 ; RSP <- 8
+
+    0x007f7f6 9ef2f1057: ; value at address RSP <- 0x7f7f69ef2f1057
+
+    ; RIP <- 0x7f6f9ef2f1040
+
+    ; (goto 0x7f6f9ef2f1040)
+
+    ```
+
+    ```
+
+
+    Goto (an unconditional jump) is implemented via the JMP instruction. Function
+    calls are implemented via CALL instruction. For conditional branches, please look
+    at the official Intel documentation. We don''t use these instructions in our exercises.'
+  merge: -1
+  img_proc: true
+- pgno: 189
+  md: '# Function Parameters
+
+
+    +   - foo(...);
+
+    +   - Right to left PUSH (x86)
+
+    +   - Left to right RCX, RDX, R8, R9, stack (x64)
+
+
+    On the x86 32-bit platform, C and C++ function parameters are pushed from right
+    to left to stack. On the x64 platform, the first 4 parameters from left to right
+    are moved to CPU registers, and the rest are passed via stack locations.'
+  merge: -1
+  img_proc: true
+- pgno: 190
+  md: '# # Struct Function Parameters
+
+
+    +   - ECX (x86) / RCX (x64)
+
+
+    Implicit struct object memory address (::myStruct)
+
+
+    +   - Right to left PUSH (x86) / RDX, R8, R9, stack (x64)
+
+
+    Struct function parameters (MyStruct::foo(...));
+
+
+    When an object struct nonstatic member function is called, the first parameter
+    is implicit. It is an object address to help methods differentiate between objects
+    of the same structure type and reference correct fields’ memory. The rest of the
+    parameters are passed as usual.'
+  merge: -1
+  img_proc: true
+- pgno: 191
+  md: "```\nthis\nstruct MyStruct\n{\n    int a;\n    int foo(int i);\n    MyStruct*\
+    \ myAddress() { return this; }\n} myStruct;\n\n// myStruct.myAddress() == &myStruct\n\
+    \nint MyStruct::foo(/* MyStruct* this, */ int i)\n{\n    return a + i + this->a\
+    \ + (*this).a;\n}\n```\n\nThe address of the current object is contained in this\
+    \ pointer inside C++ source code. It can be used to refer to the current object\
+    \ fields and methods and also can be dereferenced.\n\nThe code example:\n\n```\n\
+    struct MyStruct\n{\n    int a;\n    int foo(int i);\n    MyStruct* myAddress()\
+    \ { return this; }\n} myStruct;\n\n// myStruct.myAddress() == &myStruct\n\nint\
+    \ MyStruct::foo(/* MyStruct* this, */ int i)\n{\n    return a + i + this->a +\
+    \ (*this).a;\n}\n```"
+  merge: -1
+  img_proc: true
+- pgno: 192
+  md: "# Function Objects vs. Lambdas\n\n```\n```cpp\nstruct lambda_1\n{\n    auto\
+    \ operator()(int x) { return -x; }\n} negate;\n\n// int negate(int)\nauto negate\
+    \ = [](int x) { return -x; };\nnegate(10);\n\n[[int x) { return -x; }](10);\n\n\
+    // mov edx, 0Ah\n// lea rcx,[rsp+130h] ; &negate\n// call <lambda_1>::operator()\n\
+    ```\n```\n\nLambdas are internally implemented as function objects.\n\nThe code\
+    \ example:\n\n```\n```cpp\nstruct lambda_1\n{\n    auto operator()(int x) { return\
+    \ -x; }\n} negate;\n\n// int negate(int)\nauto negate = [](int x) { return -x;\
+    \ };\nnegate(10);\n\n[[int x) { return -x; }](10);\n\n// mov edx, 0Ah\n// lea\
+    \ rcx,[rsp+130h] ; &negate\n// call <lambda_1>::operator()\n```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 193
+  md: "# # Captures and Closures\n\n```\n{\n    int b=0;\n    auto negate1 = [](int\
+    \ x) { return b - x; };\n    auto negate2 = [b](int x) { return b - x; };\n  \
+    \  auto negate3 = [&b](int x) { return b - x; };\n    auto negate4 = [=](int x)\
+    \ { return b - x; };\n    auto negate5 = [&](int x) { return b - x; };\n    auto\
+    \ negate6 = [b](int x) { return b - x; };\n}\n// [?]\nret;\nLambda::S(Lambda::O\
+    \ *):\n    mov     edx, ptr [rsp+8], rdx\n    mov     ecx, ptr [rsp+8], rcx\n\
+    \    mov     qword ptr [rsp+8], rdx\n    mov     qword ptr [rsp+8], rcx\n    mov\
+    \     qword ptr [rsp+8], rax\n    mov     qword ptr [rsp+8], rax\n    mov    \
+    \ qword ptr [rsp+8], rax\n    ret\n// [?]\nstruct Lambda::S() {\n    int b;\n\
+    \    int operator()(int a) { return b-a; }\n};\nLambda::S(Lambda::O *):\n    mov\
+    \     edx, ptr [rsp+8], rdx\n    mov     ecx, ptr [rsp+8], rcx\n    mov     qword\
+    \ ptr [rsp+8], rdx\n    mov     qword ptr [rsp+8], rcx\n    mov     qword ptr\
+    \ [rsp+8], rax\n    mov     qword ptr [rsp+8], rax\n    mov     qword ptr [rsp+8],\
+    \ rax\n    ret\n```\n\nInside lambda code, it is possible to use local objects\
+    \ from the outer scope either by copy or by reference. This mechanism is internally\
+    \ implemented by lambda function objects.\n\nThe code example:\n\n```\n{\n   \
+    \ int b=0;\n    auto negate1 = [b](int x) { return b - x; };\n    auto negate2\
+    \ = [b](int x) { return b - x; };\n    auto negate3 = [&b](int x) { return b -\
+    \ x; };\n    auto negate4 = [=](int x) { return b - x; };\n    auto negate5 =\
+    \ [&](int x) { return b - x; };\n    auto negate6 = [b](int x) { return b - x;\
+    \ };\n}\n```"
+  merge: -1
+  img_proc: true
+- pgno: 194
+  md: 'The pseudo-code examples and the corresponding assembly language:
+
+
+    ```
+
+    ```
+
+    // [-]
+
+    struct lambda_5 {
+
+    struct B;
+
+    int b;
+
+    lambda_5(int rb) : b(rb) {}
+
+    auto operator()(int x) { return b+x; }
+
+    };
+
+    negated;
+
+    lambda_5 lambda_5;
+
+    mov qword ptr [rsp+10h], rdx
+
+    mov qword ptr [rsp+8], rcx
+
+    mov rax, qword ptr [rsp+8]
+
+    mov qword ptr [rsp+18h], rax
+
+    mov ecx, dword ptr [rcx]
+
+    mov edx, dword ptr [rax+4]
+
+    mov rax, qword ptr [rsp+8]
+
+    ret
+
+    ```
+
+    ```
+
+
+    ```
+
+    ```
+
+    // []
+
+    struct lambda_6 {
+
+    struct rb;
+
+    int rb(int rb) : rb(rb) {}
+
+    auto operator()(int x) { return rb+x; }
+
+    };
+
+    negated;
+
+    lambda_6 lambda_6;
+
+    mov qword ptr [rsp+10h], rdx
+
+    mov qword ptr [rsp+8], rcx
+
+    mov rax, qword ptr [rsp+8]
+
+    mov qword ptr [rsp+18h], rax
+
+    mov ecx, dword ptr [rcx]
+
+    mov edx, dword ptr [rax+4]
+
+    mov rax, qword ptr [rsp+8]
+
+    ret
+
+    ```
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 195
+  md: "# # Lambdas as Parameters\n\n```\nauto negate = [](int x) { return -x; };\n\
+    int apply(int arg, int (*pf)(int)) {\n    return pf(arg);\n}\nint apply2(int arg,\
+    \ decltype(negate) f) {\n    return f(arg);\n}\nvoid foo() {\n    // apply(100,\
+    \ negate::<lambda>::lambda_invoker_cdecl)\n    apply(100, negate);   apply2(102,\
+    \ negate);\n}\napply:\n    push rbp\n    sub rsp, 32\n    mov edx, DWORD PTR [rsp+48]\n\
+    \    mov rcx, QWORD PTR [rsp+40]\n    call QWORD PTR [rip+0x2e8]\n    add rsp,\
+    \ 32\n    pop rbp\n    ret\napply2:\n    mov rax, QWORD PTR [rip+0x2e8]\n    mov\
+    \ rdx, QWORD PTR [rip+0x2e8]\n    mov rcx, QWORD PTR [rip+0x2e8]\n    jmp rax\n\
+    \    add DWORD PTR [rip+0x2e8], eax\n    add BYTE PTR [rax], al\n    ret\n```\n\
+    \nLambdas can be passed as function parameters. We use decltype to specify their\
+    \ type. If a normal function pointer is expected, then a special invoker function\
+    \ is internally called that takes care of the call. If the lambda type parameter\
+    \ is expected, the lambda function object operator() is called.\n\n```\nauto negate\
+    \ = [](int x) { return -x; };\nint apply(int arg, int (*pf)(int)) {\n    return\
+    \ pf(arg);\n}\nint apply2(int arg, decltype(negate) f) {\n    return f(arg);\n\
+    }\nvoid foo() {\n    // apply(100, negate::<lambda>::lambda_invoker_cdecl)\n \
+    \   apply(100, negate);   apply2(102, negate);\n}\n```"
+  merge: -1
+  img_proc: true
+- pgno: 196
+  md: "# The corresponding assembly language fragments:\n\n```\n```asm\napply:\n \
+    \   mov     qword ptr [rsp+10h], rdx\n    mov     dword ptr [rsp+8], ecx\n   \
+    \ mov     rbx, 30h\n    mov     rax, qword ptr [rsp+80h]\n    mov     qword ptr\
+    \ [rsp+20h], rax\n    mov     rcx, [rsp+20h]\n    call    qword ptr [rsp+20h]\n\
+    \    add     rsp, 30h\n    ret\n```\n```\n\n```\n```asm\napply2:\n    // sizeof(negate)\
+    \ == 1\n    mov     byte ptr [rsp+10h], dl\n    movzx   eax, byte ptr [rsp+8]\n\
+    \    sub     rbx, 20h\n    mov     rcx, qword ptr [rsp+30h]\n    lea     rcx,\
+    \ [rsp+20h]\n    call    negate.<lambda>::operator()\n    add     rsp, 20h\n \
+    \   ret\n```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 197
+  md: "# Lambda Parameter Optimization\n\n```\nauto negate = [](int x) { return -x;\
+    \ };\nint apply3(int . . . , const decltype(negate)& crf)\n{\n    return crf(.\
+    \ . );\n}\n\nvoid bar()\n{\n    apply3(. . . , negate);\n}\n\napply:\n    quad\
+    \ ptr [rax+18], rdx\nsub    rsp, 24h\n...\n```\n\nIf you pass lambdas by reference,\
+    \ there is no function object copy.\n\nThe code example and the corresponding\
+    \ assembly language:\n\n```\nauto negate = [](int x) { return -x; };\nint apply3(int\
+    \ arg, const decltype(negate)& crf)\n{\n    return crf(arg);\n}\n\nvoid bar()\n\
+    {\n    apply3(103, negate);\n}\n```"
+  merge: -1
+  img_proc: true
+- pgno: 198
+  md: 'In the disassembly, we see the function object address passed via RDX that
+    later becomes an implicit RCX parameter for the operator():
+
+
+    ```
+
+    apply3:
+
+    mov     qword ptr [rsp+10h],rdx
+
+    mov     dword ptr [rsp+8],ecx
+
+    sub     rsp,28h
+
+    mov     edx,dword ptr [rsp+30h]
+
+    mov     rcx,qword ptr [rsp+38h]
+
+    call    negate::<lambda>::operator()
+
+    add     rsp,28h
+
+    ret
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 199
+  md: "# # Lambdas as Unnamed Functions\n\n```\nint apply(int arg, int (*pf)(int))\n\
+    {\n    return pf(arg);\n}\n\nvoid foo()\n{\n    int b()0;\n    apply(100, [](int\
+    \ x) -> int { return -x-4; });\n    apply(100, [=](int x) { return -x-b; });\n\
+    }\nlea    rdx,[rip+0x...]\nmov    ecx,0x64\ncall   ...\nlambda_invoke_cdecl\n\
+    sub    rsp,28h\nmov    ...\nlea    rcx,[lambda_invoker::operator()]\nadd    ...\n\
+    ret\n```\n\nHowever, the most common usage of lambdas is unnamed functions in\
+    \ a local context. In such a case, a temporary function object is created. However,\
+    \ no content capture is allowed if lambdas are passed where function pointers\
+    \ are expected.\n\nThe code example and the corresponding assembly language:\n\
+    \n```\nint apply(int arg, int (*pf)(int))\n{\n    return pf(arg);\n}\n\nvoid foo()\n\
+    {\n    int b()0;\n    apply(100, [](int x) -> int { return -x-4; });\n    apply(100,\
+    \ [=](int x) { return -x-b; });\n}\n```"
+  merge: -1
+  img_proc: true
+- pgno: 200
+  md: '```
+
+    ```
+
+    lea rdx, [''2''::<<lambda_1>::<lambda_invoker_cdecl>]
+
+    mov ecx, 64h
+
+    call apply
+
+    ...
+
+    lambda_invoker_cdecl:
+
+    mov dword ptr [rsp+8], ecx
+
+    sub rsp, 38h
+
+    mov edx, dword ptr [rsp+40h]
+
+    lea rcx, [rsp+20h]
+
+    call ''2''::<<lambda_1>::<lambda_operator()
+
+    add rsp, 38h
+
+    ret
+
+    ```
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 201
+  md: "![](img/3e403d4843226f5247dd4390b24d8e91_201_0.png)\n\nTo allow passing lambdas\
+    \ to capture context, we can use `std::function`.\n\nThe code example and the\
+    \ corresponding assembly language:\n\n```\nint apply4(int arg, std::function<int(int)>\
+    \ f)\n{\n    return f(arg);\n}\n\nvoid foo()\n{\n    int b{0};\n    apply4(100,\
+    \ [=](int x) -> int { return -x; });\n}\n```"
+  merge: -1
+  img_proc: true
+- pgno: 202
+  md: "In disassembly, we see the function object constructor that captures the context:\n\
+    \n```\nmov     dword ptr [rsp+19Ch],0\nlea     rax,[rsp+148h]\nmov     qword ptr\
+    \ [rsp+0B8h],rax\nlea     rdx,[rsp+19Ch]\nlea     rcx,[rsp+70h]\ncall    '2':<lambda_1>::<lambda_1>\
+    \ (00007ff6`39b41de0)\nmov     rdx,rax\nmov     rcx,qword ptr [rsp+0B8h]\ncall\
+    \    std::function<int __cdecl(int)>::function<int\n        _cdecl(int)>::<lambda_1>,0>\n\
+    mov     qword ptr [rsp+0B8h],rax\nmov     rdx,qword ptr [rsp+0B8h]\nmov     ecx,64h\n\
+    call    apply4\n```"
+  merge: -1
+  img_proc: true
+- pgno: 203
+  md: "# # auto Lambda Parameters\n\n```\n```cpp\nint apply5(int arg, const auto&\
+    \ f) {\n    return f(arg);\n}\n\nvoid foo() {\n    int b[0];\n\n    apply5(100,\
+    \ [](int x) -> int { return -x; });\n}\n```\n```\n\nTo capture the context and\
+    \ allow more flexibility and efficiency, the modern way is to use auto.\n\nThe\
+    \ code example and the corresponding assembly language:\n\n```\n```cpp\nint apply5(int\
+    \ arg, const auto& f) {\n    return f(arg);\n}\n\nvoid foo() {\n    int b[0];\n\
+    \n    apply5(100, [](int x) -> int { return -x; });\n}\n```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 204
+  md: 'In disassembly, we see all necessary functions are generated automatically:
+
+
+    ```
+
+    mov dword ptr [rsp+154h], 0
+
+    lea rdx, [rsp+154h]
+
+    lea rcx, [rsp+88h]
+
+    call ''2'':<lambda_1>::<lambda_1>
+
+    mov rdx, rax
+
+    mov ecx, 64h
+
+    call apply5<2''>::<lambda_1> >
+
+    ...
+
+    apply5<2''>::<lambda_1> >:
+
+    mov dword ptr [rsp+10h], rdx
+
+    mov dword ptr [rsp+8], ecx
+
+    sub rsp, 28h
+
+    mov edx, dword ptr [rsp+30h]
+
+    mov rcx, qword ptr [rsp+38h]
+
+    call ''2'':<lambda_1>::operator()
+
+    add rsp, 28h
+
+    ret
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 205
+  md: "![](img/3e403d4843226f5247dd4390b24d8e91_205_0.png)\n\nIt is possible to return\
+    \ lambdas and thus mimic the so-called currying feature of functional programming.\n\
+    \nThe code example and the corresponding assembly language:\n\n```\nauto getFunc(int\
+    \ par)\n{\n    return [par](int x) { return x - par; };\n}\n\nvoid foo()\n{\n\
+    \    getFunc(200)(16);\n}\n```"
+  merge: -1
+  img_proc: true
+- pgno: 206
+  md: 'The disassembly shows that we return the underlying function object:
+
+
+    ```
+
+    mov edx,0C8h
+
+    lea rcx,[rsp+70h]
+
+    call getFunc
+
+    mov qword ptr [rsp+0B8h],rax
+
+    mov edx,10h
+
+    mov rcx,qword ptr [rsp+0B8h]
+
+    call ''getFunc'':''?'':<lambda_1>::operator()
+
+    ...
+
+    getFunc:
+
+    mov dword ptr [rsp+10h],edx
+
+    mov qword ptr [rsp+8],rcx
+
+    sub rsp,28h
+
+    lea rdx,[rsp+38h]
+
+    mov rcx,qword ptr [rsp+30h]
+
+    call ''getFunc'':''?'':<lambda_1>::<lambda_1>
+
+    mov rax,qword ptr [rsp+30h]
+
+    add rsp,28h
+
+    ret
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 207
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_207_0.png)
+
+
+    This section provides an overview of virtual function calls in C++.'
+  merge: -1
+  img_proc: true
+- pgno: 208
+  md: "![](img/3e403d4843226f5247dd4390b24d8e91_208_0.png)\n\nThese virtual function\
+    \ calls are implemented uniformly by having a specific virtual function table\
+    \ (VTB) for each structure where the addresses of the base structure methods are\
+    \ replaced with those of the derived structure methods, if any.\n\nThe code examples\
+    \ corresponding to the memory diagram:\n\n```\nstruct Base\n{\n    virtual void\
+    \ vmethod1 () {}\n    virtual void vmethod2 () {}\n} myBase;\n\nstruct Derived\
+    \ : Base\n{\n    int field;\n    void vmethod2 () override {}\n} myDerived;\n\
+    ```"
+  merge: -1
+  img_proc: true
+- pgno: 209
+  md: '# # VPTR and Struct Memory Layout
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_209_0.png)
+
+
+    Every object whose structure has virtual methods has an implicit virtual function
+    table pointer (VPTR) as its first member containing an address of the corresponding
+    structure virtual functions table. Therefore, each virtual function call from
+    a base structure pointer is a type-independent call where the target function
+    address is easily calculated based on the address of the virtual function table
+    and virtual function offset.
+
+
+    The code examples corresponding to the memory diagram:
+
+
+    ```
+
+    Base *pMyBase = &myBase;
+
+    pMyBase->vmethod2();
+
+    pMyBase = &myDerived;
+
+    pMyBase->vmethod2();
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 210
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_210_0.png)
+
+
+    C++ templates and template metaprogramming are a vast universe. We only cover
+    a Planck-length distance in this introduction.'
+  merge: -1
+  img_proc: true
+- pgno: 211
+  md: '# Why Templates?
+
+
+    # Why Templates?
+
+
+    +   - Less code to write, reusability
+
+    +   - Better abstractions, type safety
+
+    +   - Performance, flexibility
+
+    +   - Metafunctions, metaprogramming
+
+
+    In the following slides, we briefly cover various “why” aspects.'
+  merge: -1
+  img_proc: true
+- pgno: 212
+  md: "# Reusability\n\n![](img/3e403d4843226f5247dd4390b24d8e91_212_0.png)\n\nTemplates\
+    \ allow us to write less code with higher abstractions, delegating implementation\
+    \ details to a compiler. The compiler checks that template arguments are compatible,\
+    \ for example, that they implement the required operations and methods.\n\nThe\
+    \ code example:\n\n```\ntemplate<typename T>\nT add (const T& op1, const T& op2)\n\
+    {\n    return op1 + op2;\n}\n\nvoid foo()\n{\n    add<int>(1, 2);\n    add<struct\
+    \ S>(struct S(1), struct S(2));\n}\n```"
+  merge: -1
+  img_proc: true
+- pgno: 213
+  md: "```\nstruct S\n{\n    S(int _val) : val(_val) {}\n    S operator+(const S&\
+    \ s) const\n    {\n        return S(val + s.val);\n    }\n    int val;\n};\n\n\
+    // S operator+(const S& s1, const S& s2)\n// {\n//     return S(s1.val + s2.val);\n\
+    // }\n```"
+  merge: -1
+  img_proc: true
+- pgno: 214
+  md: "![](img/3e403d4843226f5247dd4390b24d8e91_214_0.png)\n\nThe following code provides\
+    \ examples for struct, function, and (recent) variable template categories:\n\n\
+    ```\n```cpp\ntemplate <typename T> struct TStruct { T data; };\nstruct TStruct<int>\
+    \ ts;\n\nstruct FStruct\n{\n    template <typename T> T zero() { return T(0);\
+    \ }\n} fs;\nfs.zero<int>();\n\ntemplate <typename T> T zero{0};\nauto z = zero<int>;\n\
+    ```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 215
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_215_0.png)
+
+
+    There are two categories of template parameters: type and non-type.
+
+
+    The code example and the corresponding assembly language:
+
+
+    ```
+
+    template <int> decltype(c) constant() { return c; }
+
+    constant<1>();
+
+    ```
+
+
+    Non-type template parameters allow generation of the very compact code with a
+    distinct purpose:
+
+
+    ```
+
+    call constant<>
+
+    ...
+
+    constant<1>:
+
+    257 00007FFF6''daa73fa0 mov eax,1
+
+    257 00007FFF6''daa73fa5 ret
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 216
+  md: "# # Type Safety\n\n```\n```cpp\ntemplate <typename T>\nT add (const T& op1,\
+    \ const T& op2)\n{\n    return op1 + op2;\n}\n\nvoid foo()\n{\n    add(struct\
+    \ M(1), struct M(2));\n}\n```\n```\n\n```\n```cpp\nstruct S\n{\n    S(int _val)\
+    \ : val(_val) {}\n    S operator+(const S & s) const {\n        return S(val +\
+    \ s.val);\n    }\n    int val;\n};\n\nstruct M\n{\n    M(int _val) : val(_val)\
+    \ {}\n    int val;\n};\n```\n```\n\nCompared to pointer casting, the general template\
+    \ code enforces type safety by checking the required operations and compatible\
+    \ types.\n\nThe code example:\n\n```\n```cpp\nstruct S\n{\n    S(int _val) : val(_val)\
+    \ {}\n    S operator+(const S& s) const {\n        return S(val + s.val);\n  \
+    \  }\n    int val;\n};\n\nstruct M\n{\n    M(int _val) : val(_val) {}\n    int\
+    \ val;\n};\n```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 217
+  md: "```\ntemplate <typename T>\nT add (const T& op1, const T& op2)\n{\n    return\
+    \ op1 + op2;\n}\n\nvoid foo()\n{\n    add(struct M(1), struct M(2));\n}\n```"
+  merge: -1
+  img_proc: true
+- pgno: 218
+  md: "```\nFlexibility\n\ntemplate<>\nstruct M add<struct M> (const struct M& op1,\n\
+    \                 const struct M& op2)\n{\n    return op1.val + op2.val;\n}\n\n\
+    void foo()\n{\n    add<struct M>(struct M(1), struct M(2));\n}\n\ntemplate<> decltype(13)\
+    \ constant<13>() { return 14; }\n```\n\nIt is also possible to specialize template\
+    \ definitions for specific types for performance and other reasons.\n\nThe code\
+    \ example:\n\n```\ntemplate<>\nstruct M add<struct M> (const struct M& op1,\n\
+    \                 const struct M& op2)\n{\n    return op1.val + op2.val;\n}\n\n\
+    void foo()\n{\n    add<struct M>(struct M(1), struct M(2));\n}\n\ntemplate<> decltype(13)\
+    \ constant<13>() { return 14; }\n```"
+  merge: -1
+  img_proc: true
+- pgno: 219
+  md: "```\nMetafunctions\n\n// f: Value -> Value\n// mf: Type -> Type\n\ntemplate\
+    \ <typename T>\nstruct Pointer\n{\n    // typedef T* type;\n    using type = T*;\n\
+    };\n\nPointer<int>::type pInt; // int *pInt;\nPointer<int*>::type ppInt; // int\
+    \ **ppInt;\nPointer<struct M>::type pM; // struct M *pM;\n```\n\nMetafunctions\
+    \ transform type: they take types as parameters and return types as output.\n\n\
+    The code example:\n\n```\n// f: Value -> Value\n// mf: Type -> Type\n\ntemplate\
+    \ <typename T>\nstruct Pointer\n{\n    // typedef T* type;\n    using type = T*;\n\
+    };\n\nPointer<int>::type pInt; // int *pInt;\nPointer<int*>::type ppInt; // int\
+    \ **ppInt;\nPointer<struct M>::type pM; // struct M *pM;\n```"
+  merge: -1
+  img_proc: true
+- pgno: 220
+  md: '# Iterators as Pointers
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_220_0.png)
+
+
+    Now, we take a bird’s eye view of standard library containers, iterators, and
+    algorithms from a pointer perspective.'
+  merge: -1
+  img_proc: true
+- pgno: 221
+  md: '# Containers
+
+
+    +   - std::array
+
+    +   - std::vector
+
+    +   - std::deque
+
+    +   - std::(forward_)list
+
+    +   - std::(unordered_)(multi)set
+
+    +   - std::(unordered_)(multi)map
+
+    +   - std::stack
+
+    +   - std::(priority_)queue
+
+
+    There are many container types in the standard C++ library (formerly called STL,
+    Standard Template Library). In this course edition, we don''t delve into their
+    specifics. We hope the names intuitively suggest their semantics.'
+  merge: -1
+  img_proc: true
+- pgno: 222
+  md: "# Iterators\n\n```\nstd::vector<int> v{1, 2, 3, 4, 5};\nstd::vector<int>::iterator\
+    \ it = v.begin();\n\nwhile (it != v.end())\n{\n    std::cout << *it;\n    ++it;\n\
+    }\n\nint a[5]{ 1, 2, 3, 4, 5 };\nint *pa = &a[0];\n\nwhile (pa != &a[5])\n{\n\
+    \    std::cout << *pa;\n    ++pa;\n}\n```\n\nAn iterator is a pointer abstraction.\
+    \ You can move it (depending on container semantics) like a pointer increment/decrement,\
+    \ and you can dereference it like a pointer to get a value:\n\n```\nstd::vector<int>\
+    \ v{1, 2, 3, 4, 5};\nstd::vector<int>::iterator it = v.begin();\n\nwhile (it !=\
+    \ v.end())\n{\n    std::cout << *it;\n    ++it;\n}\n\nint a[5]{ 1, 2, 3, 4, 5\
+    \ };\nint *pa = &a[0];\n\nwhile (pa != &a[5])\n{\n    std::cout << *pa;\n    ++pa;\n\
+    }\n```"
+  merge: -1
+  img_proc: true
+- pgno: 223
+  md: "# Constant Iterators\n\n```\n```cpp\nstd::vector<int> v{1, 2, 3, 4, 5};\nstd::vector<int>::const_iterator\
+    \ cit = v.cbegin();\nwhile (cit != v.end())\n{\n    std::cout << *cit;\n    ++cit;\n\
+    }\n\nint a[5]{ 1, 2, 3, 4, 5 };\nconst int *cpa = &a[0];\nwhile (cpa != &a[5])\n\
+    {\n    std::cout << *cpa;\n    ++cpa;\n}\n```\n```\n\nLike a pointer to constant\
+    \ values, there are constant iterators:\n\n```\n```cpp\nstd::vector<int> v{1,\
+    \ 2, 3, 4, 5};\nstd::vector<int>::const_iterator cit = v.cbegin();\nwhile (cit\
+    \ != v.end())\n{\n    std::cout << *cit;\n    ++cit;\n}\n\nint a[5]{ 1, 2, 3,\
+    \ 4, 5 };\nconst int *cpa = &a[0];\nwhile (cpa != &a[5])\n{\n    std::cout <<\
+    \ *cpa;\n    ++cpa;\n}\n```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 224
+  md: "# Pointers as Iterators\n\n```\nint a[5]{ 1, 2, 3, 4, 5 };\nint *itar = std::begin(arr);\n\
+    // auto itarr = std::begin(arr);\nwhile (itar != std::end(arr))\n{\n    std::cout\
+    \ << *itar;\n    ++itar;\n}\n\nconst int *citar = std::cbegin(arr);\nwhile (citar\
+    \ != std::cend(arr))\n{\n    std::cout << *citar;\n    ++citar;\n}\n```\n\nPointers\
+    \ can also be considered as iterators:\n\n```\nint a[5]{ 1, 2, 3, 4, 5 };\nint\
+    \ *itar = std::begin(arr);\n// auto itarr = std::begin(arr);\nwhile (itar != std::end(arr))\n\
+    {\n    std::cout << *itar;\n    ++itar;\n}\n\nconst int *citar = std::cbegin(arr);\n\
+    while (citar != std::cend(arr))\n{\n    std::cout << *citar;\n    ++citar;\n}\n\
+    ```"
+  merge: -1
+  img_proc: true
+- pgno: 225
+  md: '# # Algorithms
+
+
+    ```
+
+    ```cpp
+
+    std::vector<int> v{2, 1, 3, 5, 4};
+
+    std::sort(v.begin(), v.end());
+
+
+    int arr[5]{ 2, 1, 3, 5, 4 };
+
+    std::sort(std::begin(arr), std::end(arr));
+
+    ```
+
+    ```
+
+
+    Both iterators and containers and pointers as iterators and arrays can be used
+    with the C++ standard library algorithms.
+
+
+    The code examples:
+
+
+    ```
+
+    ```cpp
+
+    std::vector<int> v{2, 1, 3, 5, 4};
+
+    std::sort(v.begin(), v.end());
+
+
+    int arr[5]{ 2, 1, 3, 5, 4 };
+
+    std::sort(std::begin(arr), std::end(arr));
+
+    ```
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 226
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_226_0.png)
+
+
+    We now look at common memory ownership problems and see how they are resolved
+    in modern C++.'
+  merge: -1
+  img_proc: true
+- pgno: 227
+  md: '# Pointers as Owners
+
+
+    +   - Ownership of dynamic memory after allocation
+
+    +   - Contain the address of allocated memory
+
+    +   - Can try Read/Write/Execute/Release
+
+
+    Pointers can be considered owners of dynamically allocated memory since they contain
+    the address, and that memory can be accessed through them.'
+  merge: -1
+  img_proc: true
+- pgno: 228
+  md: '# Problems with Pointer Owners
+
+
+    +   - Shared ownership after copying a pointer content
+
+    +   - Leak: overwriting the previous address without release
+
+    +   - Multiple release
+
+    +   - Dangling pointers pointing to already released memory
+
+    +   - Leak: no release before going out of scope
+
+
+    However, manual pointer usage is prone to multiple errors due to possible shared
+    ownership, crashes due to possible multiple releases, and memory leaks due to
+    dangling pointers and going out of scope.'
+  merge: -1
+  img_proc: true
+- pgno: 229
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_229_0.png)
+
+
+    To solve memory ownership problems, modern C++ included several kinds of smart
+    pointers in its standard library.'
+  merge: -1
+  img_proc: true
+- pgno: 230
+  md: '# Basic Design
+
+
+    +   - A structure with operators mimicking pointer behavior such as dereferencing
+
+    +   - Encapsulates raw pointers
+
+    +   - Restricts undesirable behavior
+
+    +   - Contains reference count that tracks copies
+
+    +   - Provides a destructor to release memory if the reference count becomes 0
+
+
+    A smart pointer should include functionality similar to raw pointers for seamless
+    use during the refactoring of legacy code and simultaneously eliminate most, if
+    not all, problems with raw pointer usage.'
+  merge: -1
+  img_proc: true
+- pgno: 231
+  md: "```\nUnique Pointers\nstd::unique_ptr<int> foo(std::unique_ptr<int> pPar)\n\
+    {\n    std::unique_ptr<int> pint(PintPar.release());\n    assert(PintPar == nullptr);\n\
+    \    int n = *pint; // *pint.get();\n    return pint;\n}\n\nvoid barU()\n{\n \
+    \   std::unique_ptr<int> PintPar(new int(0));\n    std::unique_ptr<int> PintRes;\n\
+    \    assert(PintRes == nullptr);\n    PintRes = foo(std::move(PintPar));\n   \
+    \ assert(PintPar == nullptr && PintRes != nullptr);\n}\n```\n\nFor smart pointers\
+    \ without sharing functionality, the unique_ptr should be used. Copying must transfer\
+    \ ownership, making the source nullptr.\n\nThe code example:\n\n```\nstd::unique_ptr<int>\
+    \ foo(std::unique_ptr<int> pPar)\n{\n    std::unique_ptr<int> pint(PintPar.release());\n\
+    \    assert(PintPar == nullptr);\n    int n = *pint; // *pint.get();\n    return\
+    \ pint;\n}\n\nvoid barU()\n{\n    std::unique_ptr<int> PintPar(new int(0));\n\
+    \    std::unique_ptr<int> PintRes;\n    assert(PintRes == nullptr);\n    PintRes\
+    \ = foo(std::move(PintPar));\n    assert(PintPar == nullptr && PintRes != nullptr);\n\
+    }\n```"
+  merge: -1
+  img_proc: true
+- pgno: 232
+  md: "# Handles as Unique Pointers\n\n```\n```cpp\n// HANDLE hXXX = CreateXXX(...);\n\
+    // CloseHandle(hXXX);\n\nauto hDeleter =\n    [](auto ph)\n    {\n        if (ph\
+    \ && (*ph != INVALID_HANDLE_VALUE))\n            ::CloseHandle(*ph);\n    };\n\
+    \nusing Handle = std::unique_ptr<HANDLE, decltype(hDeleter)>;\n```\n```\n\nResource\
+    \ handles are good candidates for unique pointers, but they should be supplied\
+    \ with a custom deletion mechanism.\n\nThe code example:\n\n```\n```cpp\n// HANDLE\
+    \ hXXX = CreateXXX(...);\n// CloseHandle(hXXX);\n\nauto hDeleter =\n    [](auto\
+    \ ph)\n    {\n        if (ph && (*ph != INVALID_HANDLE_VALUE))\n            ::CloseHandle(*ph);\n\
+    \    };\n\nusing Handle = std::unique_ptr<HANDLE, decltype(hDeleter)>;\n```\n\
+    ```"
+  merge: -1
+  img_proc: true
+- pgno: 233
+  md: "# Shared Pointers\n\n```\n```cpp\nstd::shared_ptr<int> foos(std::shared_ptr<int>\
+    \ PintPar)\n{\n    std::shared_ptr<int> pint(PintPar);\n    assert(pintPar !=\
+    \ nullptr &&\n           pint.use_count() == 3 && pintPar.use_count() == 3);\n\
+    \    int n = *pint;\n    return pint;\n}\n\nvoid bars()\n{\n    std::shared_ptr<int>\
+    \ PintPar(new int(0));\n    std::shared_ptr<int> pintRes;\n    assert(pintRes\
+    \ == nullptr &&\n           pintRes.use_count() == 0 && pintPar.use_count() ==\
+    \ 1);\n    pintRes = foos(PintPar);\n    assert(pintPar != nullptr && pintRes\
+    \ != nullptr &&\n           pintRes.use_count() == 2 && pintPar.use_count() ==\
+    \ 2);\n}\n```\n```\n\nIf we want to freely copy pointers around with all new copies\
+    \ pointing to the same memory, then the shared_ptr is our choice:\n\n```\n```cpp\n\
+    std::shared_ptr<int> foos(std::shared_ptr<int> PintPar)\n{\n    std::shared_ptr<int>\
+    \ pint(PintPar);\n    assert(pintPar != nullptr &&\n           pint.use_count()\
+    \ == 3 && pintPar.use_count() == 3);\n    int n = *pint;\n    return pint;\n}\n\
+    \nvoid bars()\n{\n    std::shared_ptr<int> PintPar(new int(0));\n    std::shared_ptr<int>\
+    \ pintRes;\n    assert(pintRes == nullptr &&\n           pintRes.use_count() ==\
+    \ 0 && pintPar.use_count() == 1);\n    pintRes = foos(PintPar);\n    assert(pintPar\
+    \ != nullptr && pintRes != nullptr &&\n           pintRes.use_count() == 2 &&\
+    \ pintPar.use_count() == 2);\n}\n```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 234
+  md: '# RAII
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_234_0.png)
+
+
+    Finally, the RAII idiom is specifically about managing resources, including memory,'
+  merge: -1
+  img_proc: true
+- pgno: 235
+  md: "![](img/3e403d4843226f5247dd4390b24d8e91_235_0.png)\n\nAn RAII structure encapsulates\
+    \ simultaneous “atomic” resource acquisition and initialization in its constructors\
+    \ and includes resource release logic in its destructor.\n\nThe code example:\n\
+    \n```\n```cpp\nstruct Resource\n{\n    Resource()\n    {\n        // acquire resource,\
+    \ e.g., new\n        // initialize resource, e.g., set memory values to 0\n  \
+    \  }\n\n    ~Resource()\n    {\n        // release resource, e.g., delete\n  \
+    \  }\n};\n```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 236
+  md: "# # RAII Advantages\n\n+   - Resource safety\n+   - Resource life-cycle predictability\n\
+    +   - Exception safety\n\n```\n```cpp\nvoid foo { Resource r; }\n```\n```\n\n\
+    ```\n```cpp\ntry\n{\n    Resource r;\n    throw -1;\n}\ncatch (...)\n{\n}\n```\n\
+    ```\n\nThere are several advantages to using the RAII idiom. When going out of\
+    \ scope, it automatically releases a resource due to a called destructor:\n\n\
+    ```\n```cpp\nvoid foo { Resource r; }\n```\n```\n\nIn the presence of exceptions,\
+    \ the destructor releases the acquired resource automatically. All these contribute\
+    \ to the predictable resource life cycle.\n\n```\n```cpp\ntry\n{\n    Resource\
+    \ r;\n    throw -1;\n}\ncatch (...)\n{\n}\n```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 237
+  md: "# Handle RAII\n\n```\nstruct RAII_HANDLE : Handle\n{\n    RAII_HANDLE(HANDLE\
+    \ h) : Handle(gh, hDeleter), h(h) {}\n    void operator= (HANDLE h) { Handle::reset();\
+    \ h = h;\n        Handle::reset(ah); }\n    operator HANDLE() const { return h;\
+    \ }\n\nprivate:\n    HANDLE h;\n};\n\nint foo ()\n{\n    RAII_HANDLE hFile = ::CreateFile(...);\n\
+    \    if (hFile == INVALID_HANDLE_VALUE)\n        return -1;\n    // ...\n    return\
+    \ 0;\n}\n```\n\nThe code example of encapsulating Windows handles using the RAII\
+    \ idiom.\nWe reuse the Handle type from the previous Handles as Unique Pointers\n\
+    slide:\n\n```\nstruct RAII_HANDLE : Handle\n{\n    RAII_HANDLE(HANDLE h) : Handle(gh,\
+    \ hDeleter), h(h) {};\n    void operator= (HANDLE h) { Handle::reset(); h = h;\n\
+    \        Handle::reset(ah); }\n    operator HANDLE() const { return h; }\n\nprivate:\n\
+    \    HANDLE h;\n};\n\nint foo ()\n{\n    RAII_HANDLE hFile = ::CreateFile(...);\n\
+    \    if (hFile == INVALID_HANDLE_VALUE)\n        return -1;\n    // ...\n    return\
+    \ 0;\n}\n```"
+  merge: -1
+  img_proc: true
+- pgno: 238
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_238_0.png)
+
+
+    Our final section in this edition is about threads and synchronization in C++.'
+  merge: -1
+  img_proc: true
+- pgno: 239
+  md: "# # Threads in C/C++\n\n```\n```cpp\n// typedef DWORD (WINAPI *PTHREAD_START_ROUTINE)(\n\
+    //     LPVOID lpThreadParameter\n// );\n// typedef PTHREAD_START_ROUTINE LPTHREAD_START_ROUTINE;\n\
+    \nDWORD WINAPI threadProc (void *param)\n{\n    Sleep((int)param * 1000);\n  \
+    \  return 0;\n}\n\nvoid foo()\n{\n    CreateThread(NULL, 0, threadProc, (void\
+    \ *)5, 0, NULL);\n}\n```\n```\n\nTraditional C/C++ threading using raw Windows\
+    \ API is limited. Passing any parameter type and casting it is error-prone.\n\n\
+    The code example:\n\n```\n```cpp\n// typedef DWORD (WINAPI *PTHREAD_START_ROUTINE)(\n\
+    //     LPVOID lpThreadParameter\n// );\n// typedef PTHREAD_START_ROUTINE LPTHREAD_START_ROUTINE;\n\
+    \nDWORD WINAPI threadProc (void *param)\n{\n    Sleep((int)param * 1000);\n  \
+    \  return 0;\n}\n\nvoid foo()\n{\n    CreateThread(NULL, 0, threadProc, (void\
+    \ *)5, 0, NULL);\n}\n```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 240
+  md: "# Threads in C++ Proper\n\n```\n// functions, function objects, lambdas\nvoid\
+    \ threadProcCpp(int param, std::wstring msg)\n{\n    ::Sleep(param * 1000);\n\
+    \    ::MessageBox(NULL,\n        (L\"New Thread Created! \" + msg).c_str(),\n\
+    \        L\"Thread Check\", MB_OK | MB_SETFOREGROUND);\n}\n\nvoid foo()\n{\n \
+    \   std::thread threadCpp(threadProcCpp, 6, L\"Hello\");\n    // ...\n    threadCpp.join();\n\
+    \    // std::jthread threadCpp(threadProcCpp, 6, L\"Hello\");\n}\n```\n\nThe proper\
+    \ C++ standard library thread allows the utilization of the power of modern C++\
+    \ abstractions. Please also note the existence of jthread that combines both thread\
+    \ creation and join:\n\n```\n// functions, function objects, lambdas\nvoid threadProcCpp(int\
+    \ param, std::wstring msg)\n{\n    ::Sleep(param * 1000);\n    ::MessageBox(NULL,\n\
+    \        (L\"New Thread Created! \" + msg).c_str(),\n        L\"Thread Check\"\
+    , MB_OK | MB_SETFOREGROUND);\n}\n\nvoid foo()\n{\n    std::thread threadCpp(threadProcCpp,\
+    \ 6, L\"Hello\");\n    // ...\n    threadCpp.join();\n    // std::jthread threadCpp(threadProcCpp,\
+    \ 6, L\"Hello\");\n}\n```"
+  merge: -1
+  img_proc: true
+- pgno: 241
+  md: "```\nSynchronization Problems\n\nlong long counter{0};\nvoid threadProcCpp(std::wstring\
+    \ msg)\n{\n  while (true)\n  {\n    std::wcout << msg << L\": \" << ++counter\
+    \ << std::endl;\n  }\n}\nvoid foo()\n{\n  std::jthread thread1(threadProcCpp,\
+    \ L\"Hello1\");\n  std::jthread thread2(threadProcCpp, L\"Hello2\");\n}\n// Hello2:\
+    \ 1694\n// : 1695\n```\n\nIn the code example, the output from << operators from\
+    \ different threads is mixed and looks like garbage:\n\n```\nlong long counter{0};\n\
+    void threadProcCpp(std::wstring msg)\n{\n  while (true)\n  {\n    std::wcout <<\
+    \ msg << L\": \" << ++counter << std::endl;\n  }\n}\nvoid foo()\n{\n  std::jthread\
+    \ thread1(threadProcCpp, L\"Hello1\");\n  std::jthread thread2(threadProcCpp,\
+    \ L\"Hello2\");\n}\n// Hello2: 1694\n// : 1695\n```"
+  merge: -1
+  img_proc: true
+- pgno: 242
+  md: "![](img/3e403d4843226f5247dd4390b24d8e91_242_0.png)\n\nThe following code example\
+    \ solves the data race problem by guarding access via scoped_lock that is implemented\
+    \ using mutex:\n\n```\nstd::atomic<long> counter{0};\nstd::mutex m;\n\nvoid threadProcCpp(std::wstring\
+    \ msg)\n{\n    while (true)\n    {\n        std::scoped_lock lock {m};\n     \
+    \   std::wcout << msg << L\": \" << ++counter << std::endl;\n    }\n}\n\nvoid\
+    \ foo()\n{\n    std::jthread thread1(threadProcCpp, L\"Hello1\");\n    std::jthread\
+    \ thread2(threadProcCpp, L\"Hello2\");\n}\n```"
+  merge: -1
+  img_proc: true
+- pgno: 243
+  md: '# Resources
+
+
+    ![](img/3e403d4843226f5247dd4390b24d8e91_243_0.png)
+
+
+    Now, I have a few slides about references and resources for further reading.'
+  merge: -1
+  img_proc: true
+- pgno: 244
+  md: '![](img/3e403d4843226f5247dd4390b24d8e91_244_0.png)
+
+
+    My reading list up to C++17:
+
+
+    # **My Road to Modern C++**
+
+
+    https://www.linkedin.com/pulse/my-road-modern-c-dmitry-vostokov/
+
+
+    # **cppreference**
+
+
+    https://en.cppreference.com/w/
+
+
+    Two recent books are also recommended:
+
+
+    A Tour of C++, Third Edition
+
+
+    Embracing Modern C++ Safely'
+  merge: -1
+  img_proc: true
+- pgno: 245
+  md: '# Reading Windows-based Code
+
+
+    © Legacy Windows code and C language
+
+
+    +   * Part 1
+
+    +   * Part 2
+
+    +   * Part 3
+
+    +   * Part 4
+
+    +   * Part 5
+
+    +   * Part 6
+
+
+    In 2004, I developed training sessions for reading Windows-based code. It combines
+    Windows-specific types with required C language knowledge to follow basic SDK
+    samples.
+
+
+    +   * Part 1 https://patterndiagnostics.com/Training/Reading-Windows-based-CodePart1.pdf
+
+    +   * Part 2 https://patterndiagnostics.com/Training/Reading-Windows-based-CodePart2.pdf
+
+    +   * Part 3 https://patterndiagnostics.com/Training/Reading-Windows-based-CodePart3.pdf
+
+    +   * Part 4 https://patterndiagnostics.com/Training/Reading-Windows-based-CodePart4.pdf
+
+    +   * Part 5 https://patterndiagnostics.com/Training/Reading-Windows-based-CodePart5.pdf'
+  merge: -1
+  img_proc: true
+- pgno: 246
+  md: '# Part 6
+
+
+    https://patterndiagnostics.com/Training/Reading-Windows-based-Code-Part6.pdf'
+  merge: -1
+  img_proc: true
+- pgno: 247
+  md: '# # Windows (C and C++)
+
+
+    +   - Programming Windows, 5th Edition
+
+    +   - ATL Internals
+
+    +   - Windows Graphics Programming: Win32 GDI and DirectDraw
+
+    +   - Introduction to 3D Game Programming with DirectX 12
+
+    +   - Windows via C/C++
+
+    +   - Introducing Windows 7 for Developers
+
+    +   - Mastering Windows 8 C++ App Development
+
+    +   - Mastering Windows 8 C++ App Development
+
+    +   - Windows System Programming, 4th Edition
+
+    +   - Windows 10 System Programming
+
+    +   - Windows Kernel Programming, 2nd Edition
+
+    +   - Concurrent Programming on Windows
+
+    +   - The Old New Thing
+
+    +   - Fundamentals of Audio & Video Programming for Games
+
+    +   - Software Application Development: A Visual C++, MFC, and STL Tutorial
+
+    +   - Dump2Picture
+
+
+    # ## The Old New Thing
+
+
+    https://devblogs.microsoft.com/oldnewthing/
+
+
+    The following project illustrates idioms like RAII in the context of Windows API:
+
+
+    # ## Dump2Picture
+
+
+    https://bitbucket.org/softwarediagnostics/dump2picture
+
+
+    The following Windows C and C++ books are recommended:
+
+
+    +   - Programming Windows, 5th Edition
+
+    +   - ATL Internals
+
+    +   - Windows Graphics Programming: Win32 GDI and DirectDraw
+
+    +   - Introduction to 3D Game Programming with DirectX 12
+
+    +   - Windows via C/C++
+
+    +   - Introducing Windows 7 for Developers'
+  merge: -1
+  img_proc: true
+- pgno: 248
+  md: '+   Mastering Windows 8 C++ App Development
+
+    +   Windows System Programming, 4th Edition
+
+    +   Windows 10 System Programming
+
+    +   Windows Kernel Programming, 2nd Edition
+
+    +   Concurrent Programming on Windows
+
+    +   Fundamentals of Audio & Video Programming for Games
+
+    +   Software Application Development: A Visual C++, MFC, and STL Tutorial'
+  merge: -1
+  img_proc: true
+- pgno: 249
+  md: '# Training (Windows C and C++)
+
+
+    +   - Practical Foundations of Windows Debugging, Disassembling, Reversing, Second
+    Edition
+
+    +   - Accelerated Windows Memory Dump Analysis, Sixth Edition
+
+    +   - Accelerated Windows Debugging, Third Edition
+
+    +   - Accelerated Disassembly, Reconstruction and Reversing, Third Edition
+
+    +   - Accelerated Windows API for Software Diagnostics
+
+
+    Additional training courses that use Windows C and C++:
+
+
+    +   - **Practical Foundations of Windows Debugging, Disassembling, Reversing,
+    Second Edition**
+
+    +     https://www.patterndiagnostics.com/practical-foundations-windows-debugging-disassembling-reversing
+
+    +   - **Accelerated Windows Memory Dump Analysis, Sixth Edition**
+
+    +     https://www.patterndiagnostics.com/accelerated-windows-memory-dump-analysis-book
+
+    +   - **Accelerated Windows Debugging, Third Edition**
+
+    +     https://www.patterndiagnostics.com/accelerated-windows-debugging-book'
+  merge: -1
+  img_proc: true
+- pgno: 250
+  md: '# Accelerated Disassembly, Reconstruction and Reversing, Third Edition
+
+
+    https://www.patterndiagnostics.com/accelerated-disassembly-reconstruction-reversing-book
+
+
+    # Accelerated Windows API for Software Diagnostics
+
+
+    https://www.patterndiagnostics.com/accelerated-windows-api-book'
+  merge: -1
+  img_proc: true

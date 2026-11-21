@@ -1,0 +1,14 @@
+$2|x_1 - x_2|$, which proves that $f^{-1}$ is continuous. We now identify the derivative of $f^{-1}$. Let $x \in \mathcal{Y}$ and $y = f(x) \in \mathcal{W}$. Let $z \in \mathbb{R}^D$, such that $y+z \in \mathcal{W}$. We define $h = f^{-1}(y+z) - f^{-1}(y) = f^{-1}(f(x)+z) - x$, which means that $f(x+h) = f(x)+z$. Note that $|h| \le 2|z|$. We have
+
+$|f^{-1}(y+z) - f^{-1}(y) - [\nabla f(x)]^{-1}z| = |h - [\nabla f(x)]^{-1}(f(x+h) - f(x))|$  
+$= |-[\nabla f(x)]^{-1}(f(x+h) - f(x) - \nabla f(x)h)|$  
+$\le 2|f(x+h) - f(x) - \nabla f(x)h|$  
+$\le 2|h| \epsilon(h) \quad \text{where } \lim_{|h|\to 0} \epsilon(h) = 0.$
+
+We rewrite the remainder term as a function of the increment of $z$ by writing $\eta(z) = \epsilon(f^{-1}(y+z) - f^{-1}(y)) = \epsilon(h)$. By the continuity of $f^{-1}$, we still have $\lim_{|z|\to 0} \eta(z) = 0$. This inequality thus becomes
+
+$|f^{-1}(y+z) - f^{-1}(y) - [\nabla f(x)]^{-1}z| \le 4|z||\eta(z)|,$
+
+which proves that $\nabla f^{-1}(y) = [\nabla f(x)]^{-1} = [\nabla f(f^{-1}(y))]^{-1}$. (In dimension $D=1$, the formula $(f^{-1})'(y) = \frac{1}{f'(f^{-1}(y))}$ is easily recognizable.)
+
+NOTE - It is possible to relax the regularity assumption by assuming that $f$ is merely differentiable, with $\nabla f(x)$ invertible for all $x \in \Omega$, irrespective of the continuity of its derivative. In the $C^1$ case, Banach's fixed-point theorem directly guaranteed the existence and uniqueness of the solution $z$ to the equation $f(z) = y$, for a fixed $y$. The continuity of $x \mapsto \nabla f(x)$ stands as the key equation in constructing a suitable contraction. In fact, the surjective nature of $f$ is not problematic. Indeed, suppose that $f(0) = 0$ and $\nabla f(0) = I$. Then, by the definition of differentiability, $f(x) - x = f(x) - f(0) - \nabla f(0)x = \epsilon(x)x$, with $\lim_{|x|\to 0} \epsilon(x) = 0$. So, there exists an $r > 0$, such that for every $|x| \le r$, we have $|\epsilon(x)| \le 1/2$ and therefore $|f(x) - x| \le r/2$. It follows that for every $|y| \le r/2$, the function $\Phi : x \mapsto y + x - f(x)$ satisfies $|\Phi(x)| \le |y| + |x - f(x)| \le r$ for every $x \in B(0, r)$. Therefore, $\Phi$ is a continuous function that maps the ball $B(0, r)$ onto itself. By Brouwer's theorem (see Appendix 4, theorem A4.1), $\Phi$ has a fixed point $x_*$ in $B(0, r)$, which is the solution of $f(x) = y$. Demonstrating that $f$ is also injective is the more subtle point. In dimension $D=1$, the conclusion follows from a simple application of Rolle's theorem. We introduce the differential function $\psi : x \mapsto \psi(x) = f(x) - y$. If $\psi(x_1) = \psi(x_2) = 0$, then there exists $u \in ]x_1, x_2[$, such that $\psi$ is maximal in $u$ and $\psi'(u) = 0 = 2(f(u) - y)f'(u)$, which contradicts the assumption that $f'$ does not vanish. This approach can be generalized to every dimension [SAI 02].

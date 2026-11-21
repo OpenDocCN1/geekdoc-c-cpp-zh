@@ -1,0 +1,7 @@
+36. In genetics, certain characteristics of a plant (among other living things) are governed by three possible genotypes, denoted by AA, Aa, and aa. Suppose the probabilities of each type in a particular population is \(\theta^2\), \(2\theta(1 - \theta)\), \((1 - \theta)^2\), respectively, where \(0 < \theta < 1\). In a random sample of \(n\) plants, let \(X_1\), \(X_2\), \(X_3\) denote the numbers of each genotype. Derive the most powerful test to test \(H_0: \theta = 0.4\) versus \(H_A: \theta = 0.7\). The critical region can be specified by an expression involving \(X_1\) and \(X_2\).
+
+37. Let \(X_1, X_2, \dots, X_n\) be a random sample from a normal distribution with unknown mean \(\mu\) and unknown variance \(\sigma^2\). Suppose we wish to test \(H_0: \mu = \mu_0\) versus \(H_A: \mu < \mu_0\) at significance level \(\alpha\). Show that the likelihood ratio test reduces to a one-sided \(t\) test.
+
+38. Let \(X_1, X_2, \dots, X_n\) be a random sample from the uniform distribution over \([0, \theta]\). Suppose we wish to test \(H_0: \theta = 5\) versus \(H_A: \theta < 5\) at significance level \(\alpha = 0.05\). Use the likelihood ratio test to find the critical region.
+
+39. Let \(X_1, X_2, \dots, X_n \sim N(\mu_1, \sigma^2)\) and \(Y_1, Y_2, \dots, Y_m \sim N(\mu_2, \sigma^2)\) are random samples, where \(\mu_1, \mu_2\), and \(\sigma^2\) are unknown. Suppose we wish to test \(H_0: \mu_1 = \mu_2\) versus \(H_A: \mu_1 < \mu_2\) at significance level \(\alpha\). Show that the likelihood ratio test reduces to a one-sided, two-sample \(t\) test.

@@ -1,0 +1,9 @@
+historical data for 28 days, but this can be increased by editing the `/etc/sysconfig/sysstat` file.
+
+cpview's historical data is stored in a database format in directory `/var/log/CPView_history`, and can only be viewed directly from the CLI by using the cpview utility itself. A great tool called CPViewer was recently introduced to easily browse cpview history files and cpinfo files as well, see this CheckMates article for more details: CPViewer - visualize your cpview/cpinfo files in 5 minutes.
+
+The historical data stored by sar can only be queried with the sar command itself, but a readable text copy of all sar's historical values for a particular day is also stored in the file `/var/log/sa/sarXX`, where XX is the day number of the month. (Note that the very similar looking filename `/var/log/sa/saXX` is what the sar command itself queries when executed in historical mode and is not directly human-readable). The sarXX file is great for searching with grep or just for just looking around the date and time of a performance problem, and is essentially the equivalent of running `sar -A` (show all statistics) for that date.
+
+# Running sar and cpview Historical Reports
+
+The best way to illustrate how to run historical reports is with an example: Suppose the date is November 20, 2017. You've received reports stating that on November 19th at about 2:00pm, while you were offsite attending a very informative CheckMates user community event, degraded performance was experienced on the network. Generally speaking you'll want to begin examining historical data taken about 30 minutes before the issue began, get a quick feel for how everything was behaving before the issue started, then step forward into the problem period to see how things changed. The cpview command to run for our example would be `cpview -t`, then hit the "t" key and enter timestamp "Nov 19 2017 13:30:00" to reach that point in time.

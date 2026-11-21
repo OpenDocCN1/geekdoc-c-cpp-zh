@@ -1,0 +1,102 @@
+
+## xiv List of Figures
+
+- Figure 2-19: Using ethtool -a to Check Interface Flow Control Settings .... 74
+- Figure 2-20: Using ethtool to View NIC Error Counters .... 76
+- Figure 2-21: Using ethtool to Check NIC Speed .... 78
+- Figure 2-22: Gaia Web Interface NIC Speed Setting .... 79
+- Figure 2-23: Checking Temperatures and Fan Speeds with cpstat .... 81
+- Figure 2-24: Checking Power Supply and Motherboard Voltages .... 82
+- Figure 2-25: Using tcpdump to View STP Traffic .... 86
+- Figure 2-26: Displaying Cisco Spanning Tree Detail .... 87
+- Figure 2-27: Checking Portfast Setting on Cisco .... 89
+- Figure 3-28: A Private Firewall-Core Router Transit Network .... 93
+- Figure 3-29: Non-private Transit Network between Firewall and Core Router .... 94
+- Figure 3-30: Symmetric Traffic Path from Server to Internal Network .... 97
+- Figure 3-31: Asymmetric Traffic Path to the Internet for Server .... 98
+- Figure 3-32: ICMP Redirect from Core Router to Force Symmetric Path for Server .... 100
+- Figure 3-33: Gaia Web Interface ARP Maximum Entries Setting .... 108
+- Figure 4-34: Using lsmod to Check USFW State on an 8-core Firewall .... 114
+- Figure 4-35: R80+ SmartConsole License Report .... 115
+- Figure 4-36: top Command Showing Aggregate CPU Load .... 117
+- Figure 4-37: Using cpwd_admin list to Find Restarting Firewall Processes .... 118
+- Figure 4-38: Viewing Monitored Daemon Crashes from cpview .... 119
+- Figure 4-39: A Process Consuming Excessive CPU .... 120
+- Figure 4-40: Using pstree to Help Identify a CPU-Hogging Process .... 120
+- Figure 4-41: Viewing Gaia Memory Statistics with free -m .... 123
+- Figure 4-42: Viewing Check Point Kernel Memory Statistics – USFW Disabled .... 127
+- Figure 4-43: Viewing Check Point Kernel Memory Statistics – USFW Enabled .... 128
+- Figure 4-44: Capacity Optimization Screen – “Automatically” Setting .... 129
+- Figure 4-45: Using fw ctl conntab to View Connection Idle Timers .... 132
+- Figure 4-46: cpview Overview Screen .... 134
+- Figure 4-47: cpview I/O screen .... 138
+- Figure 4-48: Using sar -n EDEV to Determine When Network Errors Occurred .... 140
+- Figure 4-49: Viewing Historic CPU Utilization with sar -P .... 141
+- Figure 4-50: Using top to Display Aggregate CPU Utilization .... 142
+- Figure 5-51: Firewall Cluster Load Sharing Options .... 147
+- Figure 5-52: Using clusterXL_admin to Initiate a Failover .... 151
+- Figure 5-53: Using the SmartView Monitor GUI to Initiate a Failover .... 152
+- Figure 5-54: Checking Cluster Status with cphaprob state .... 154
+- Figure 5-55: Checking Cluster Interfaces Status with cphaprob -a if .... 155
+- Figure 5-56: Cluster Synchronization Network Statistics .... 160
+- Figure 5-57: Delayed Synchronization Setting .... 161
+- Figure 5-58: Selective Synchronization Service Setup .... 164
+- Figure 5-59: Selective Synchronization Policy Rules .... 164
+- Figure 5-60: Cluster Member Recovery Setting .... 168
+- Figure 6-61: Using lsmod to Check USFW State on an 8-core Firewall .... 176
+- Figure 6-62: Examining RX-DRP Counter with netstat -ni .... 179
+- Figure 6-63: RX-DRP & RX-OVR Advancing in Lockstep .... 182
+- Figure 6-64: Checking for Early Termination of SoftIRQ Runs .... 189
+- Figure 6-65: Viewing Core Affinities with fw ctl affinity -l -r .... 193
+- Figure 6-66: Viewing SND/IRQ & Firewall Worker Core Allocations .... 205
+- Figure 6-67: Changing Firewall Worker Core Allocations with cpconfig .... 205
+- Figure 6-68: Changing Core Allocations via Gaia Web Interface .... 206
+- Figure 6-69: Checking CoreXL Licensing Status .... 213
+- Figure 6-70: Example Open Hardware Firewall Licensed for 8 Cores .... 213
+- Figure 6-71: Example Check Point 4600 Appliance Licensed for 2 Cores .... 213
+- Figure 6-72: Example Showing Effects of a Licensing "Core Crunch" .... 214
+- Figure 7-73: Diagnosing a Licensing "Core Crunch" .... 215
+- Figure 7-74: Checking for Manual Interface Affinities in the fwaffinity.conf File .... 223
+- Figure 7-75: Viewing SecureXL Acceleration Statistics with fwaccel stats -s .... 225
+- Figure 7-76: Viewing SecureXL Acceleration Statistics with fwaccel stats -s .... 227
+- Figure 7-77: Viewing Heavy Use of Accelerated Path (SXL) with fwaccel stats -s .... 236
+- Figure 7-78: Viewing Heavy Use of the PSLXL Path with fwaccel stats -s .... 236
+- Figure 7-79: Path Percentages Not Adding Up to 100% in Output of fwaccel stats -s .... 237
+- Figure 7-80: Processor Affinities with SMT Enabled .... 243
+- Figure 7-81: Configuring f2f_addresses to Selectively Disable SecureXL .... 246
+- Figure 7-82: Verifying a SecureXL Exclusion on the Firewall .... 246
+- Figure 7-83: SecureXL Fragmentation Statistics Displayed by fwaccel stats .... 250
+- Figure 7-84: Firewall Worker Fragmentation Statistics Displayed by fw ctl pstat .... 250
+- Figure 7-85: Inspection Settings IP Fragments Checkbox .... 252
+- Figure 8-86: Firewall Network Management Topology Screen .... 261
+- Figure 8-87: Firewall Interface Topology Settings – eth1 .... 262
+- Figure 8-88: Firewall Interface Topology Settings – eth2 .... 263
+- Figure 8-89: New “Network defined by routes” Setting on R80.20+ Firewalls .... 265
+- Figure 8-90: Object “Internet” in R80+ Management .... 267
+- Figure 8-91: SmartConsole Geo Policy Configuration .... 271
+- Figure 8-92: SmartConsole Updatable GEO Locations Objects .... 273
+- Figure 8-93: Adding GEO Updatable Objects .... 275
+- Figure 8-94: Selecting the GEO Updatable Object for North Korea .... 276
+- Figure 8-95: GEO Updatable Objects in the Policy .... 276
+- Figure 8-96: Geo Policy Firewall Profile Settings .... 277
+- Figure 8-97: Geo Policy for Specific Countries .... 278
+- Figure 8-98: Using Geo Policy to Block a Specific Country .... 279
+- Figure 8-99: Sample Policy Demonstrating that “Any” is the Enemy .... 284
+- Figure 8-100: Using fwaccel stats to Check Rulebase Templating .... 286
+- Figure 8-101: Checking Rulebase Templating – Templates Disabled .... 287
+- Figure 8-102: Viewing a High % of Templating Optimization with fwaccel stats –s .... 288
+- Figure 8-103: Viewing a Low % of Templating Optimization with fwaccel stats –s .... 289
+- Figure 8-104: SecureXL Accept Templates Partially Disabled .... 290
+- Figure 8-105: Security Policy Rule Utilizing a Service that Disables Templating .... 290
+- Figure 8-106: Typical Outbound Internet Access Policy Rule .... 292
+- Figure 8-107: New Templating Rule Splitting Services Out from a Lower Rule .... 292
+- Figure 8-108: Broadcast Logging Suppression Policy Rule .... 296
+- Figure 8-109: Checking Status of NAT Templates with fwaccel stats .... 299
+- Figure 8-110: NAT Templates Disabled by Policy Condition .... 299
+- Figure 8-111: Displaying NAT Cache Statistics .... 301
+- Figure 8-112: Many to Fewer Hide NAT Setup Example .... 306
+- Figure 8-113: A Missing Explicit Cleanup Rule Flagged by the SmartConsole .... 308
+- Figure 8-114: Changing the Default Action of the Implicit Cleanup Rule .... 309
+- Figure 8-115: APCL/URLF Explicit Cleanup Rules Comparison .... 310
+- Figure 8-116: Setting APCL/URLF Bandwidth Limits .... 312
+- Figure 8-117: APCL/URLF Categorization Mode: Background or Hold? .... 314
