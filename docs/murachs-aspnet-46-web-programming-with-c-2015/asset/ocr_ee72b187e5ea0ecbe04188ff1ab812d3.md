@@ -1,0 +1,9 @@
+# How to group ListView data
+
+Another feature of the ListView control is its ability to group data so it’s displayed in two or more columns. In figure 16-8, for example, you can see the beginning of a ListView control that groups product data into two columns.
+
+The easiest way to create a control like this is to select the Tiled layout from the Configure ListView dialog box. When you do that, Layout and Group templates like the ones shown here are generated. In addition, the GroupItemCount property is included for the ListView control. This property determines the number of columns in the group, and it’s set to 3 by default.
+
+When you use Tiled layout, the Layout template includes a nested table just like it does for the Grid layout. In this case, though, the id attribute of the nested table is set to groupPlaceholderContainer to indicate that it will contain a placeholder where groups of data will be displayed. This placeholder is defined by the single row for the table, whose id attribute is set to groupPlaceholder. Then, the row that’s defined by the Group template is substituted for this row at runtime.
+
+The row in the Group template defines the placeholder for the items in the group. This row contains a single column with an id attribute that’s set to itemPlaceholder. Just as it does when it’s included in the Layout template, this id indicates where the data from the data source is displayed. Then, the other templates determine how the data is displayed. To do that, these templates must contain a single td element that’s substituted for the td element in the Group template when the application is run.

@@ -1,0 +1,15 @@
+# # How to create a Web API service
+
+As more websites and mobile devices use Ajax to communicate with web services, two main problems with SOAP-based web services have been exposed. First, SOAP requests and responses are verbose, leading to slower network speeds for large requests or responses. Second, the XML returned by a SOAP service must be parsed before it can be used.
+
+REST-based web services address these concerns in two ways. First, because the requests are made using the HTTP protocol, the requests and data are in the URL and HTTP request body, just like any other HTTP request made by a browser. Second, the response to a REST service is usually in JSON format, which is more compact than XML. If, for example, you look at the XML of the SOAP response as described in figure 24-5, you’ll see a response that is several lines long, even though the equivalent JSON response is one line. Beyond that, a JSON response is a JavaScript object, which means that it can be consumed by JavaScript with little or no parsing.
+
+Now, you can use Web API (Application Programming Interface) to create and consume Web API services. This feature uses the ASP.NET MVC framework to create REST web services that can return either JSON or XML to a client. In the next chapter, you’ll learn more about ASP.NET MVC so what follows is just an introduction to how it can be used to develop Web API services.
+
+# # How to start a Web API service
+
+To start a Web API service, you use the procedure in figure 24-9. This is the same procedure you use to create any ASP.NET Web Application, except you choose the Web API template from the New ASP.NET dialog box. After you create the service application, the Project_Readme.html file is displayed. This page provides information about the service and includes links for getting additional information.
+
+When you create a Web API service this way, numerous files and folders are created by default. In most cases, though, you’ll only work with the App_Data, Models, and Controllers folders. As a result, you will usually want to adjust the starting files and folders. This figure, for example, shows you how to adjust the folders and files for a Categories service that’s like the WCF service you just studied. After you add the database and C# files to the application, you will want to develop the controller in the Controllers folder. This file will provide the methods for your service.
+
+One way to start the controller is to use the Rename command to rename the ValuesController file so its name is more appropriate. The benefit of this is that you can use the default methods that it provides as a guide to coding your own methods. The other way to develop the controller is to add a new controller. Then, you can copy and paste the default action methods from the ValuesController file into the new file and then delete the ValuesController file.

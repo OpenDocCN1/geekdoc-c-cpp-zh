@@ -1,0 +1,281 @@
+
+### M
+
+- MVC application (Web API service), 852-853
+- MVC design pattern, 866-867
+
+### N
+
+- Name property
+  - ControlParameter element, 454-455
+  - cookie, 294-295
+- Namespace declaration, 26-27
+  - class, 132-133
+- Nav (Bootstrap), 362-363
+- nav element (HTML5), 87
+- Navbar (Bootstrap), 364-367
+  - for authentication, 722-723
+  - setting active item in code, 372-374
+- NavigateUrl property (hyperlink control), 214-215
+- Navigation property (entity class), 644-645
+- Nested master page, 320
+- NetFlix (Ajax), 804-805
+- Network, 6-7
+- network element (Web.config file), 762-763
+- NextPageImageUrl property (PagerSettings element), 498-499
+- NextPageText property (PagerSettings element), 498-499
+- NextPreviousPagerField control, 579-581
+- Non-primary key, 414-415
+- Normalize.css style sheet, 96-97
+- NuGet package, 128-129
+  - ASP.NET Identity, 718-719
+  - Bootstrap, 106-107
+  - FriendlyUrls, 382-383
+  - jQuery validation, 56-57
+  - unobtrusive validation, 250-251
+  - Web API service, 856
+- Null, 418-419
+- NullDisplayText property (GridView field), 488-489
+- Numeric PagerField control, 579-581
+
+### O
+
+- Object context (Entity Data Model), 646-647, 652-653
+- ObjectDataSource control, 597-635
+  - OldValuesParameterFormatString property (ObjectDataSource control), 616-617, 618
+- One-click publish, 786-799
+- One-to-many relationship, 416-417
+- One-to-one relationship, 416-417
+- One-way binding, 652-653
+- Open method (SqlConnection class), 600-601
+- Open Web Interface for .NET (OWIN), 718-719
+- Opening tag (HTML), 84-85
+- Operation (web service), 840-841
+- OperationContract attribute, 840-841
+- Operator property (required field validator), 254-255
+- Optimistic concurrency, 434-435, 478-479
+  - effect on parameters, 616-617, 618
+  - GridView control, 506-507
+- ORDER BY clause (SELECT statement), 142-143, 422-423
+- Output parameter (SQL), 430-431
+- Output window, 186-187
+- Overriding default content of master page, 320-321
+- OWIN (Open Web Interface for .NET), 718-719
+- OwinContext object (ASP.NET Identity), 718-719, 724-725, 734-735
+
+### P
+
+- Package Manager Console (PMC), 748-751
+- Packages.config file, 22-23
+- Page caching (browser), 778-779, 780-781
+- Page directive, 24-25
+- Page events, 64-65
+- Page_Error method, 770-771, 772-773
+- Page_Load method, 26-27
+- PageButtonCount property (PagerSettings element), 498-499
+- PagedControlID property (DataPager control), 580-581
+- PageIndexChanged event (DetailsView control), 541
+- PageIndexChanging event (DetailsView control), 541
+- PagerSettings element
+  - DetailsView control, 531, 532-533
+  - GridView control, 497, 498-499
+- PagerStyle element
+  - DetailsView control, 531, 532-533
+  - GridView control, 491, 496-497
+- PageTemplate element (DetailsView control), 531, 532-533
+- PageSize property
+  - DataPager control, 580-581
+  - GridView control, 499, 658-659
+- Paging
+  - customizing for a GridView control, 498-499
+  - DetailsView control, 532-533
+  - ListView control, 578-581
+- Paging (continued)
+  - ObjectDataSource control, 630-635
+  - rows in a GridView control, 496-497
+- Panel control, 238-239
+- Papercut SMTP server application, 758-759
+- Parameter class, 509
+- Parameter element, 455
+- Parameterless constructor (data access class), 612
+- Parameters
+  - defining for SELECT statement, 460-461
+  - for update delete and insert methods, 616-617
+  - passing to select method, 614
+- Parameters property (SqlCommand class), 600-601
+- Partial page refresh, 804-805
+- Password (changing), 728-730
+- Path, 6-7
+  - with routing, 372-373
+- Performance (monitoring), 192-193
+- Performance tip, 188
+- Permanent redirection, 382-383
+- Persistent cookie, 294-295, 296-297
+- PMC (Package Manager Console), 748-751
+- POP (Post Office Protocol), 756-757
+- Position property (PagerSettings element), 498-499
+- POST method (Web API service), 857
+- Post Office Protocol (POP), 756-757
+- POST request, 780-781
+- Post-Redirect-Get (PRG) pattern, see PRG pattern
+- Postback, 64-65
+- PostBackUrl property (Button control), 136-137, 218-219
+- PostedFile property (file upload control), 216-217
+- PreprocessRequest method (resolver object), 387, 404-405
+- PreRender event, 64-65
+- PreRender event handler
+  - GridView control, 492-493
+  - session state, 284-285
+- Presentation layer, 598-599
+- PreviousPage property (Page class), 136-137
+- PreviousPageImageUrl property (PagerSettings element), 498-499
+- PreviousPageText property (PagerSettings element), 498-499
+- PRG (Post-Redirect-Get) pattern
+  - back-button problem, 778-779, 780-781
+  - FriendlyUrls, 390
+  - MVC redirection, 890-891
+- Primary key, 414-415
+  - effect on parameters, 616-617, 618
+  - Primary key table, 416-417
+- Product class (Shopping Cart application), 152-155
+- Product List application
+  - DataList, 472-475
+  - GridView control, 500-503
+  - ListView control, 584-589
+  - model binding, 660-665
+  - ObjectDataSource control, 606-611
+  - SqlDataSource control, 472-477
+- Product Maintenance application
+  - DetailsView control, 544-547
+  - model binding, 676-687
+- ProductDB class, 610-611
+  - model binding, 684-687
+- ProfileParameter element, 455
+- Project template, 32-33
+- Properties (of a control), 48-49
+- Properties window (Visual Studio), 38-39, 48-49
+- Property (CSS), 94-95
+- PropertyName property (ControlParameter element), 455
+- ProviderName property (SqlDataSource control), 443
+- Proxy (Ajax), 810-811
+- Proxy class (web service), 848-849
+- Public property, 322-323
+- Publish methods, 786-787
+- Publish options, 790-791
+- Publish profile, 788-789
+- Publish Web wizard, 786-799
+- PUT method (Web API service), 857
+
+### Q
+
+- Query Builder, 458-459
+- Query expression (LINQ to Entities), 646-647, 652-653
+- Query path (Include method), 648
+- Query string, 300-301, 368-369
+- Querying a table, 422-423
+- QueryStringParameter element, 454-455
+- Quick Action light bulbs, 62-63
+
+### R
+
+- RA (Registration authority), 700-701
+- RAD (Rapid Application Development), 12-13
+- Radio button classes (Bootstrap), 340-341
+- Radio button control, 212-213
+- Radio button list control, 228-229
+  - binding, 469
+- Range validator, 54-55, 256-257
+- Rapid Application Development (RAD), 12-13
+- Razor code, 882-883, 884-885, 886-887, 888-889
+- Razor data binding, 888-889
+- Razor syntax, 875
+- Razor view engine, 874-875
+- Read method (SqlDataReader class), 600-601
+- ReadOnly mode
+  - DetailsView control, 528-529
+  - FormView control, 555
+- ReadOnly property
+  - GridView field, 488-489
+  - text box control, 210-211
+- Record, 414-415
+- Redirect method, 134-135
+  - secure connection, 704-705, 706-707
+- Redirection (MVC), 890-891
+- RedirectPermanent method, 134-135
+- References folder (unobtrusive validation), 250-251
+- Reflection, 604, 612-613, 616
+- Refresh-button problem, 778-783
+- Register page (Web Forms template), 724-726
+- RegisterRoutes method
+  - ASP.NET routing, 394-495
+- RouteConfig class, 382-383, 403
+- Registration authority (RA), 700-701
+- Regular expression, 258-259, 260-261
+- Regular Expression Editor, 258-259
+- Regular expression validator, 258-259
+- Relational database, 414-431
+- Relative URL, 138-139
+- Reload method (object collection), 649-650
+- Remove method
+  - application state and caching, 290-291
+  - cookie collection, 296-297
+  - ListItemCollection object, 226-227
+  - object collection, 648-649, 670-671
+  - session state object, 282-283, 150-151
+  - view state object, 280-281
+- RemoveAt method (ListItemCollection object), 226-227
+- Renaming folders and files, 130-131
+- Render, 8-9
+- RenderBody method, 882-883
+- RenderSection method, 882-883
+- RepeatColumns property (list controls), 228-229
+- RepeatDirection property (list controls), 228-229
+- Repeater control, 462
+  - displaying thumbnails, 374-375
+- RepeatLayout property (list controls), 228-229
+- Representational State Transfer (REST), 836-837
+- Required field validator, 54-55, 252-253
+- Resolver object (FriendlyUrls), 386-387
+  - custom, 386-387, 404-405
+- ResolveURL method (page), 372-373
+- Responsive web design, 104-105
+- REST service, 836-837, 852, 856, 858
+- Result set, 422-423
+- Result table, 422-423
+- Return type (select method), 654-655
+- ReturnValue property (e argument), 624
+- Rich Internet application (RIA), 804-805
+- Role (authorization), 732-733
+- RoleManager object (ASP.NET Identity), 719, 736-737
+- Roles (with Web Forms template), 734-735
+- RoleStore object (ASP.NET Identity), 719
+- Root folder, 128-129
+- Round trip, 10-11
+- Route, 382-383, 394-395
+- Route collection, 382-383, 394-395
+  - combined routing, 402-403
+- Route parameter
+  - ASP.NET routing, 394-395, 396-397
+  - combined routing, 402-403
+  - FriendlyUrls, 384-385
+- Route pattern, 854-855, 874-875
+- RouteConfig class, 382-383
+  - with ASP.NET routing, 394-395
+- RouteData property (page), 396-397, 403
+- RouteParameter element, 396-397, 455
+- Router, 6
+- Routes property (RoutesTable class), 382-383, 394-395
+- RouteValueDictionary object, 394-395
+- Routing
+  - ASP.NET, 392-401
+  - MVC, 874-875
+- Routing framework, 854-855, 874-875
+- Row
+  - database table, 414-415
+  - inserting in GridView control, 508-509
+- RowCancelingEdit event (GridView control), 507
+- RowDataBound event (GridView control), 507
+- RowDeleted event (GridView control), 506-507
+- RowDeleting event (GridView control), 506-507
+- RowEditing event (GridView control), 507
+- RowFilter property (DataView class), 146-147

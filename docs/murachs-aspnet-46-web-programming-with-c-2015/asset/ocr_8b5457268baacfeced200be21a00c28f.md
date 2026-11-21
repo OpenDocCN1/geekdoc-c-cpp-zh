@@ -1,0 +1,11 @@
+# # How to add a web form to a web application
+
+If you start a web application from the ASP.NET Empty template, you’ll need to add a *web form* to the project. To do that, you can use the Add New Item dialog box shown in figure 2-3. From this dialog box, you select the Web Form template. Then, you enter the name you want to use for the new form and click the Add button to add it to your web application.
+
+After you click Add, three files are added to your project. For instance, if you change the name in the dialog in this figure to Default, then files named Default.aspx, Default.aspx.cs, and Default.aspx.designer.cs will be added to the project. The Default.aspx file contains the HTML and ASP code that defines the form, and the Default.aspx.cs file contains the C# code that determines how the form works. The Default.aspx.designer.cs file contains generated code used by Visual Studio, and you shouldn’t need to edit this file. After these files are added to the project, Visual Studio displays the aspx file for the web form.
+
+Another way to add a web form is to use the Add→Web Form command in the shortcut menu for the project. When you choose this command, the dialog box that’s displayed only lets you specify the name for the form.
+
+To add an existing web form from another web application to your web application, you can use the third procedure in this figure. You might want to do that if you need to create a form that’s similar to a form in another web application. When you add the aspx file for a form, the code-behind and designer files are added too. Then, you can modify the aspx and C# code so the form works the way you want it to in your new web application.
+
+When you add an existing web form in this way, you should know that the form will retain the name of the project it came from as the namespace name. Although the application will run correctly, the different namespace name might be confusing. Because of that, you should consider changing the name in the namespace declaration for the code-behind and in the Inherits attribute of the Page directive for the aspx file so they match the name of the current project.

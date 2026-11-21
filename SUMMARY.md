@@ -1612,6 +1612,7 @@
 +   [多线程和并发：面试问题与答案，助力你的Java职业生涯](docs/multithreading-and-concurrency-interview-questions-and-answe/README.md)
 +   [Murach 的 C# 2010 ASP.NET 4 Web 编程（Murach：培训与参考）](docs/murachs-aspnet-4-web-programming-with-c-2010-murach-training/README.md)
 +   [Murach's C# 2012 ASP.NET 4.5 Web编程（Murach培训与参考）](docs/murachs-aspnet-45-web-programming-with-c-2012-murach-trainin/README.md)
++   [Murach's C# 2015 ASP.NET 4.6 Web 编程](docs/murachs-aspnet-46-web-programming-with-c-2015/README.md)
 +   [Murach's ASP.NET 4.6 C Web 编程 2015：训练与参考](docs/murachs-aspnet-46-web-programming-with-c-2015-training-refer/README.md)
 +   [Murach's Eclipse Java 入门指南](docs/murachs-beginning-java-with-eclipse/README.md)
 +   [Murach's C++ 2008 培训与参考指南](docs/murachs-c-2008-murach-training-reference/README.md)
