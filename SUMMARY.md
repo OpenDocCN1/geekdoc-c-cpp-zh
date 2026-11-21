@@ -1614,6 +1614,7 @@
 +   [Murach's ASP.NET 4.6 C Web 编程 2015：训练与参考](docs/murachs-aspnet-46-web-programming-with-c-2015-training-refer/README.md)
 +   [Murach's Eclipse Java 入门指南](docs/murachs-beginning-java-with-eclipse/README.md)
 +   [Murach's C# 2010：训练与参考](docs/murachs-c-2010-training-reference/README.md)
++   [Murach's C 2015：培训与参考](docs/murachs-c-2015-training-reference/README.md)
 +   [Murach's C# 第7版](docs/murachs-c-7th-edition-murach-books/README.md)
 +   [Murach's C++ 编程指南](docs/murachs-c-programming-de/README.md)
 +   [Murach's MySQL 第二版](docs/murachs-mysql-2nd-edition/README.md)
