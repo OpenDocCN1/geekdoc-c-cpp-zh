@@ -1,0 +1,14 @@
+level_changes:
+- line: 10
+  before: 3
+  after: 2
+- line: 14
+  before: 3
+  after: 2
+- line: 26
+  before: 3
+  after: 2
+text_changes:
+- line: 80
+  before: 3.1. 母羊母亲的活体重量和体况评分，以及母羊出生体重
+  after: 3.1. 母羊的活体重量和体况评分，以及子代出生体重
