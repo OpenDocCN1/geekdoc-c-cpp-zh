@@ -1646,6 +1646,7 @@
 +   [R 非线性时间序列分析](docs/nonlinear-time-series-analysis-with-r/README.md)
 +   [非线性波动方程：解析与计算技术：AMS 专题会议 非线性波与可积系统 2013年4月13-14日 ... Boulder, CO (当代数学)](docs/nonlinear-wave-equations-analytic-and-computational-techniqu/README.md)
 +   [C语言笔记](docs/notes-of-c-language/README.md)
++   [NSHipster：Cocoa 与 Objective C 的冷门话题](docs/nshipster-obscure-topics-in-cocoa-objective-c/README.md)
 +   [C 数值算法 1996](docs/numerical-algorithms-with-c-1996/README.md)
 +   [C# 中的数值方法、算法与工具](docs/numerical-methods-algorithms-and-tools-in-c/README.md)
 +   [工程师数值方法，第6版](docs/numerical-methods-for-engineers-6th-edition/README.md)
