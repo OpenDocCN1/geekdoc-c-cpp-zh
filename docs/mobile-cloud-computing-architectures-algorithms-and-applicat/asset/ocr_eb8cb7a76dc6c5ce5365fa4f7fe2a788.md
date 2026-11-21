@@ -1,0 +1,17 @@
+# 12.2.1 Cloud Computing Architecture
+
+Many cloud companies are increasingly motivated to create optimized business models for various aspects of cloud. Here, a hierarchical classification of business model is presented [3]. The business model consists of the following three technical layers:
+
++   1. Infrastructure as a service: This layer helps to enable technologies. There are two types of infrastructure business models: The first model provides storage capacity and the second model provides computation power. Amazon offers storage capacity (S3) and computing power (EC2). A majority of pricing models of cloud computing are pay per use or based on subscription of services to facilitate or map virtualization technologies. CSPs organize infrastructures in a cluster-like structure. The cloud providers who offer pure resource services can enrich their offers via value-added services, which can manage the hardware underlying this layer.
+
++   2. Platform as a service: This layer is located above the infrastructure layer in the cloud, providing value-added services from technical and business perspectives. In the development platform, application codes are written by developers and the applications run in a web-based manner, without the need to worry about scalability when application usage grows. Morph lab and Google App Engine provide platform for managing grails. Different business platforms such as Microsoft and Salesforce have gained attention for managing tailored business applications.
+
++   3. Software as a service: This is the top layer and works as the interface between users and cloud. It delivers the application via the infrastructure layers. An example of SaaS or B2B sector is SAP, which is used to deliver service-oriented business solution over the web. Xignite offers services on a pay-per-use basis.
+
+# 12.2.2 Current Offerings of Cloud Computing
+
+To fulfill user demands, cloud providers such as IBM, Google, and Oracle have to extend their resources to provide services for computation, storage, database, and application. The offered cloud services can be categorized into storage, billing, accounting, business process management, storage database, marketplace, data sharing, data processing, and web service. Pay per use is the simplest pricing model in which customers pay a fixed price for the usage of a fixed unit. If mass production and widespread delivery make price negotiation impractical, then the pay-per-use model is employed [3]. Another pricing model is the subscription model in which users subscribe to a combination of services for a longer time (monthly or yearly) for a fixed price. A simple pricing model is always preferred by users and providers. Durkee [3] has shown that dynamic pricing policies are more efficient than static pricing policies. A market in which cloud providers have scarce resources and high demand, capacity allocation depends on customer choice, classification, and appropriate pricing. Cloud providers can gain higher revenue by offering customized products with additional services based on the same commodity.
+
+# 12.2.3 Pricing Strategies of Cloud
+
+Every CSP offers services to customers at the lowest possible price because many cloud users select price as their primary decision criteria. In this way, many CSPs entering

@@ -1,0 +1,19 @@
+Another Hadoop-based approach was presented [15] to use mobile devices as a resource provider. Here, the offloading manager module performs the sending and receiving jobs from and to mobile devices and creates virtual machines on the surrogates. On a surrogate device, the tasks are executed on a virtual machine acting as a protected space, thus ensuring the security of device data.
+
+The "Cuckoo" [16] framework is based on java stub/proxy model. It offloads the task to any resource that runs a java virtual machine such as Amazon EC2 or local mini cloud, cluster of laptops, or mobiles. Cuckoo’s offloading objectives are to enhance performance and reduce battery usage. Here, applications have to be written in such a way that they support remote as well as local execution. There is an advantage of parallelism, as Cuckoo generates the same code for the remote version of the application and can run on multicore computers, for instance. If the remote resource or network connectivity is not available, then the application can run on the local device entirely. There are two applications, “eyeIdentify” and “PhotoShoot,” based on Cuckoo, which have gained speedup of 60% and reduce battery consumption to 40%.
+
+# ## 3.6.1.1.2 Virtual Machine Migration
+
+A live migration is where memory image of a virtual machine (VM) from a source server is transferred to another server without any interruption in execution.
+
+MAUI [17] uses virtual machine migration and code partitioning, both approaches saving energy. Here, offloading is done from the device to a local or remote server. Code partitioning is done in MAUI dynamically and during runtime. MAUI decides whether an application will be offloaded or not if the resource is available in the remote server.
+
+Clone cloud [18] is another VM migration technique where part of the application is offloaded to a resourceful server through 3G or Wi-Fi. Here, mobile applications are unmodified and there is no need of any annotating method because clone devices are used. “Clone” is a mirror image of the smartphone created on cloud and running on a virtual machine. Compared to the device, the clone has a better resource and computational environment. A cost analysis model is used to compare the cost between the offloading task in cloud and in monolithic execution. Clone cloud has been tested over applications such as virus scanner, image search, and privacy-preserving advertising on Android phones using clone laptops running on the Ubuntu platform. Clone cloud architecture is shown in Figure 3.8.
+
+MobiCloud [19] is another service-oriented approach that uses cloud computing and a mobile ad hoc network (MANET). Here, each node is considered as service node used as service provider or service broker depending on its computational capabilities and available resources. Every service node is incorporated onto the cloud as a virtualized component and is mirrored in the cloud. The main objective of MobiCloud is to provide a secure service architecture and a virtual trusted and provisioning domain.
+
+# ## 3.6.1.2 Cost-Benefit analysis
+
+A cost-benefit analysis is very important in MCC to measure the cost of offloading and determine whether offloading a task will be beneficial or not. In Kumar and Lu [20], a model has been proposed to calculate the cloud cost, which is divided into two parts as follows:
+
++   1. Total cost of ownership (TCO): TCO is a financial estimate to determine the costs associated with owning and managing an IT infrastructure. But from a cloud perspective, it is used to estimate commercial value of cloud investment and also

@@ -1,0 +1,15 @@
+# 3.8.3 Mobile Gaming
+
+Games have always been a very interesting feature of mobile devices. But many times, games need high processing power, storage, and battery consumption, so in mobile gaming (m-gaming), the game execution takes place completely or partially in the cloud, and gamers interact with the screen interface of the mobile devices. Offloading multimedia code into the cloud reduces the power consumption of the device. MAUI [17] is an energy-aware mechanism that offloads the multimedia code into the cloud. But it does not offload all the multimedia code to the cloud. To mitigate the offloading cost, it partitions the multimedia code at runtime. Experiments show that MAUI [17] saves 27% energy in video games and 45% energy in a chess game. Dinh et al. [3] proposed utilizing a rendering adaptation technique, a new cloud-based m-gaming in which the game rendering parameters are dynamically adjusted based on the gamers’ demands and communication constraints. The rendering adaptation method focuses on the minimization of the number of objects in the display list and scaling of the complexity of rendering operations to maximize the user experience and, at the same time, communication quality and cost.
+
+# 3.8.4 Mobile Health Monitoring
+
+Appropriate and real-time health monitoring of a patient is a very challenging and important issue nowadays. In a conventional healthcare system, nurses monitor the patient’s health, record the data, and forward to doctors and other medical staff. All these activities are manually done, which introduces delay. In case of an emergency, the patient’s health condition can change rapidly, and thus real-time monitoring without delay is needed. To make this possible, sensor cloud computing [44–46], which is another application of MCC, is introduced in a conventional healthcare system. Because sensor cloud computing is a combination of wireless sensor networks and cloud computing, sensor nodes are attached to the patient’s body or to various kinds medical devices such as x-ray, ECG, MRI, and so on. The sensor nodes will collect the data and send them immediately to the cloud. Then doctor’s or medical staff can access these data without any delay using the Internet. Microsoft’s HealthVault and IBM’s SmartHealth provide a cloud solution for health monitoring on a very large scale throughout the world.
+
+# 3.9 Research Challenges in Mobile Cloud Computing
+
+MCC has come up with many brilliant ideas but still there are some challenges that need to be solved.
+
+# 3.9.1 Connectivity between Mobile Device and Cloud
+
+MCC is all about mobility. Here, a mobile device is connected to a distant cloud. Because of continuous mobility, disconnection becomes a vital problem. Suppose a device is connected through a 3G network with the cloud. Now, if the device moves to such a place where 3G network is not available, connection with cloud will be broken. Cloudlet [5] or Clone cloud [18] has reduced the connectivity problem to an extent, but it is maximum for stationary devices and not always for mobile devices. It is useful in places such as shopping malls, airports, and so on.

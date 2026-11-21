@@ -1,0 +1,144 @@
+
+- 4.8 Mobile Data Offloading Using Opportunistic Communication 93
+- 4.8.1 System Model 93
+- 4.8.2 Target-Set Selection 94
+- 4.8.3 Greedy, Heuristic, and Random Algorithms 95
+- 4.9 Three-Tier Architecture of Mobile Cloud Computing 95
+- 4.10 Requirements of Data Offloading 96
+- 4.11 Performance Analysis of Offloading Techniques 97
+- 4.11.1 Analysis of Energy Consumption in Offloading for Different Data Amounts 97
+- 4.11.2 Amounts of Energy Consumption in Offloading for Different Connectivity 98
+- 4.12 Multi-Cloud Offloading in Mobile Cloud Computing Environment 98
+- 4.12.1 Performance Analysis of Multi-Cloud Offloading Schemes 99
+- 4.13 Conclusion 100
+- Questions 100
+- References 100
+
+## 5. Green Mobile Cloud Computing 103
+- 5.1 Introduction 103
+- 5.2 Green Mobile Computing 104
+- 5.2.1 Green Data Center 105
+- 5.2.2 Green Macrocell Base Station 105
+- 5.2.3 Green Femtocell Base Station 105
+- 5.2.4 Green Mobile Device 111
+- 5.2.5 Green Mobile Application and Services 111
+- 5.3 Green Mobile Network 112
+- 5.3.1 Congestion Control for Energy-Efficient Mobile Network 112
+- 5.3.2 Energy Efficiency of Femtocell, Microcell, and Picocell Network over Macrocell-Based Mobile Network 113
+- 5.4 Green Cloud Computing 117
+- 5.4.1 Green Cloud Servers 118
+- 5.4.2 Green Cloud Data Center 119
+- 5.4.3 Green Cloud Hardware 120
+- 5.4.4 Green Cloud Software 120
+- 5.4.5 Green Wired or Wireless Network 120
+- 5.5 Green Mobile Cloud Computing 121
+- 5.5.1 Energy Saving in Mobile Cloud Computing Infrastructures 121
+- 5.5.2 Issues and Requirements for Green MCC 123
+- 5.6 Green Mobile Devices Using Mobile Cloud Computing 123
+- 5.6.1 Computation Offloading 123
+- 5.6.2 Resource Management 127
+- 5.7 Green Femtocell Using Mobile Cloud Computing 128
+- 5.8 Green Seamless Service Provisioning with Mobile Cloud Computing 129
+- 5.8.1 Architecture of a Mobile Ad Hoc Cloud 129
+- 5.8.2 Functioning of Mobile Ad Hoc Cloud 132
+- 5.8.2.1 Module 1: Service Discovery 133
+- 5.8.2.2 Module 2: Seamless Services 133
+- 5.8.2.3 Module 3: Offloading Decisions 134
+- 5.8.3 Issues and Challenges of Mobile Ad Hoc Cloud 134
+
+- 5.9 Green Location Sensing within Mobile Cloud Computing Environment ..... 135
+- 5.10 Conclusion ..... 137
+- Questions ..... 137
+- References ..... 138
+
+## 6. Resource Allocation in Mobile Cloud Computing ..... 141
+- 6.1 Introduction ..... 142
+- 6.2 Significance of Resource Allocation in Mobile Cloud Computing ..... 142
+- 6.3 Resource-Allocation Strategies in Mobile Cloud Computing ..... 142
+- 6.3.1 Semi-Markov Decision Process (SMDP)-Based Resource Allocation in MCC ..... 143
+- 6.3.1.1 System Model of Cloud ..... 144
+- 6.3.1.2 System States of Cloud ..... 144
+- 6.3.1.3 Actions of Cloud ..... 144
+- 6.3.1.4 Dropping Probability ..... 144
+- 6.3.1.5 Comparison of SMDP with Greedy Approach ..... 145
+- 6.3.2 Task Scheduling Using Activity-Based Costing Algorithm ..... 146
+- 6.3.2.1 Activity-Based Costing Algorithm ..... 146
+- 6.3.2.2 Performance of ABC Algorithm ..... 148
+- 6.3.3 Resource Allocation Using Middleware ..... 148
+- 6.3.3.1 Architecture of Middleware ..... 150
+- 6.3.3.2 Resource-Allocation Strategies ..... 151
+- 6.3.4 Energy-Aware Resource Allocation ..... 152
+- 6.3.4.1 Green Cloud Architecture ..... 152
+- 6.3.4.2 Energy-Aware Data Center Resource Allocation ..... 154
+- 6.3.5 Resource Allocation in MCC Using Entropy-Based FIFO Method ..... 155
+- 6.3.6 Auction Mechanism for Resource Allocation in MCC ..... 157
+- 6.4 Research Challenges in Resource Allocation in Mobile Cloud Computing ..... 158
+- 6.4.1 Energy-Aware Memory Management ..... 158
+- 6.4.2 Maintaining Strict Service-Level Agreements (SLAs) ..... 158
+- 6.4.3 Merging of Different Resource-Allocation Strategies ..... 158
+- 6.5 Conclusion ..... 159
+- Questions ..... 159
+- References ..... 159
+
+## 7. Sensor Mobile Cloud Computing ..... 161
+- 7.1 Introduction ..... 161
+- 7.2 Wireless Sensor Network ..... 162
+- 7.2.1 Different Deployment Technologies of WSN ..... 162
+- 7.2.2 Architecture of WSN ..... 163
+- 7.3 Sensor Cloud ..... 163
+- 7.3.1 Architecture of Sensor Cloud ..... 164
+- 7.3.2 Benefits of Sensor Cloud ..... 165
+- 7.3.3 Extension of Sensor Cloud with Mobile ..... 165
+- 7.4 Sensor Mobile Cloud Computing ..... 167
+- 7.4.1 Architecture of Sensor Mobile Cloud Computing ..... 167
+- 7.4.2 Service Life Cycle Model of Sensor Mobile Cloud Computing ..... 169
+- 7.4.3 System Architecture for a Rescue Service Model ..... 170
+- 7.4.3.1 Performance Analysis of Rescue Service Model ..... 171
+- 7.5 Internet of Things....................................................173
+- 7.6 Urban Sensing..........................................................173
+- 7.6.1 Opportunistic Sensing............................................174
+- 7.6.2 Participatory Sensing............................................175
+- 7.7 Application............................................................175
+- 7.7.1 A Complete Architecture of Health Service Model...............176
+- 7.8 Challenges of Sensor Mobile Cloud Computing.......................178
+- 7.9 Conclusion.............................................................179
+- Questions....................................................................179
+- References...................................................................180
+
+## 8. Mobile Social Cloud Computing........................................183
+- 8.1 Introduction...........................................................184
+- 8.2 Mobile Social Cloud Architecture....................................185
+- 8.3 Resource Sharing in Mobile Social Cloud...........................187
+- 8.3.1 Motivation for Contribution of Resources........................188
+- 8.3.2 Social Capital.....................................................188
+- 8.3.3 Virtualized Resources............................................188
+- 8.3.4 Banking............................................................188
+- 8.3.5 Registration.......................................................188
+- 8.3.6 Social Market......................................................189
+- 8.4 Warehousing and Analyzing Social Data Using Cloud.................191
+- 8.4.1 Architecture of Analysis and Warehousing of Social Network Data............................................................191
+- 8.4.2 Case Study on Tweet Data Analysis................................193
+- 8.4.2.1 Tweet Mapping....................................................193
+- 8.4.2.2 Mood Probabilities.............................................194
+- 8.5 Social Compute Cloud: Sharing and Allocating Resources............195
+- 8.5.1 Architecture of Social Compute Cloud............................196
+- 8.6 3D Visualization of Social Network Data...........................197
+- 8.6.1 Visualization of Social Network Data............................197
+- 8.6.2 OLP Data Analysis and Cube Generation...........................197
+- 8.6.3 MVC-Based Model for Visualization...............................198
+- 8.7 Security in Mobile Social Cloud.....................................199
+- 8.7.1 Security in Social Network.......................................200
+- 8.7.1.1 Purpose of Attackers...........................................200
+- 8.7.1.2 Method of Attacks..............................................201
+- 8.7.2 Resource Allocation for Security Services.......................201
+- 8.8 Trust in Mobile Social Cloud........................................202
+- 8.8.1 Trust Inference in Social Networks..............................203
+- 8.8.2 Trust Contextualizing in Social Clouds..........................204
+- 8.8.3 Social Cloud Exchange Structure.................................204
+- 8.8.3.1 Prior Expectation..............................................204
+- 8.8.3.2 Social Interchange.............................................205
+- 8.8.3.3 Completion.....................................................205
+- 8.9 Applications of Mobile Social Cloud...............................206
+- 8.9.1 Cloud-Assisted Adaptive Video Streaming.........................206
+- 8.9.2 Personal Emergency Preparedness Plan............................207
+- 8.9.2.1 System Architecture............................................207
