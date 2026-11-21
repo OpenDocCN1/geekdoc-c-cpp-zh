@@ -1,0 +1,15 @@
+Case (ii): \(\theta_1 = \theta_3\). In this case, by the TPP, we must have \(\theta_2 < \theta_1 = \theta_3\), and from above, we would obtain \(\bar{\lambda}_1 < \bar{\lambda} < \bar{\lambda}_3\). By the strict quasiconvexity of \(\theta\), whether \(\bar{\lambda} > \bar{\lambda}_2\), \(\bar{\lambda} < \bar{\lambda}_2\), or \(\bar{\lambda} = \bar{\lambda}_2\), we must have \(\bar{\theta} = \theta(\bar{\lambda}) < \theta_1 = \theta_3\). Now we can analyze the three cases of \(\bar{\lambda} > \bar{\lambda}_2\), \(\bar{\lambda} < \bar{\lambda}_2\), and \(\bar{\lambda} = \bar{\lambda}_2\) similar to above in order to conclude that the new TPP contains a minimizing solution.
+
+c. Let \(\theta(\lambda) = -3\lambda - 2\lambda^2 + 2\lambda^3 + 3\lambda^4\) for \(\lambda \ge 0\). Hence, we get \(\theta(0) = 0\) and \(\theta(1) = 0\), and so we try \(\lambda = 1/2\) to obtain \(\theta(1/2) = -25/16 = -1.5625\). Thus, \((\lambda_1, \lambda_2, \lambda_3) = (0, 1/2, 1)\) yields a TPP, with \(\theta_1 = 0\), \(\theta_2 = -1.5625\), and \(\theta_3 = 0\). For this case, we get \(b_{31} = 1\) and \(a_{31} = 1\). Thus, \(\bar{\lambda} = \frac{1}{2} = \bar{\lambda}_2\). Using \(\varepsilon = 0.1\) for the sake of illustration, we replace \(\bar{\lambda}\) at \(0.5 + \varepsilon/2\), say, i.e., \(\bar{\lambda} = 0.55\), which yields \(\theta(0.55) = -1.6477 < \theta(\bar{\lambda})\). Thus, the new TPP is given by \((0.5, 0.55, 1)\) with the interval of uncertainty being \(0.5\). We can continue in this fashion until \(\bar{\lambda}_3 - \bar{\lambda}_1 \le \varepsilon\). The actual optimal solution for this instance is \(\lambda^* = 0.638\) (to a tolerance of \(0.001\)) with \(\theta(\lambda^*) = -1.7116\).
+
+# 8.12 a. We need to show that if \(\theta_1 = \theta_2 = \theta_3 \equiv \theta\), then \(\min\{\theta(\lambda) : \lambda \ge 0\} = \theta\).
+
+By contradiction, suppose that \(\min\{\theta(\lambda) : \lambda \ge 0\} = \theta(\lambda^*) < \theta\). Then by the strict quasiconvexity of \(\theta(\lambda)\), since \(\max\{\theta(\lambda^*), \theta(\lambda_i)\} = \theta(\lambda_i) = \theta, \forall i = 1, 2, 3\), we obtain:
+
++   (i) If \(\lambda^* < \lambda_1\), then \(\theta(\lambda) < \theta, \forall \lambda \in (\lambda^*, \lambda_2)\), which contradicts that \(\theta(\lambda_1) = \theta\) because \(\lambda_1 \in (\lambda^*, \lambda_2)\).
+
++   (ii) If \(\lambda_1 < \lambda^* < \lambda_2\), then \(\theta(\lambda) < \theta, \forall \lambda \in I \equiv (\lambda_1, \lambda^*) \cup (\lambda^*, \lambda_3)\), which contradicts that \(\theta(\lambda_2) = \theta\) because \(\lambda_2 \in I\).
+
++   (iii) If \(\lambda^* > \lambda_2\), then \(\theta(\lambda) < \theta, \forall \lambda \in (\lambda_2, \lambda^*)\), which contradicts that \(\theta(\lambda_3) = \theta\) because \(\lambda_3 \in (\lambda_2, \lambda^*)\)).
+
+Therefore, \(\min\{\theta(\lambda) : \lambda \ge 0\} = \theta\). \(\square\)

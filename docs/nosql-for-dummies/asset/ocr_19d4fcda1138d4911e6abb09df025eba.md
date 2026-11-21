@@ -1,0 +1,3 @@
+Actually, it’s not so much master-master clustering as it is global data replication, which enables data to be replicated, asynchronously, to datacenters spread throughout the world.
+
+The flip side to a single-cluster, worldwide spread is that a “split brain syndrome” (also called a _network partition_) can develop when networks go down. This situation requires repairing a replica server’s data when the network comes back up. Cassandra supports a read-repair mechanism to alleviate this problem, but data can become inconsistent if a split brain syndrome goes on too long.

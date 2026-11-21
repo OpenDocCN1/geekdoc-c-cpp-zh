@@ -1,0 +1,13 @@
+Next, define a \( k \times k \) matrix \( T = [t_{ij}] \), where \( t_{ii} = 1 \) for \( i = 1, \dots, k \), \( t_{i,i+1} = -1 \) for \( i = 1, \dots, k-1 \), and \( t_{ij} = 0 \) otherwise. Then, \( \lambda = T\delta \) where \( \lambda = (\lambda_1, \dots, \lambda_k)' \) and \( \delta = (\delta_0, \delta_1, \dots, \delta_{k-1})' \). The matrix \( T \) is upper triangular with ones along the diagonal, and is therefore invertible.
+
+To see how the other restrictions in \( \lambda \) and \( \delta \) are related via this relationship, note that because \( \delta_0 = 1 \), \( 0 \le \delta_j \le 1 \) for \( j = 1, \dots, k-1 \), and because \( \delta_i = 0 \) implies that \( \delta_j = 0 \) for all \( j > i \), we have that all elements of the vector \( \lambda \) computed via \( \lambda = T\delta \) lie in the interval \( [0, 1] \). Moreover, \( e' \lambda = e' T\delta = \delta_0 = 1 \), where \( e \) is a conformable vector of ones. Also, since \( \delta = T^{-1}\lambda \), where \( T^{-1} \) is an upper triangular matrix whose diagonal entries and all entries above it are equal to 1, we obtain \( \delta_0 = 1 \) and \( 0 \le \delta_j \le 1 \) for \( j = 1, \dots, k-1 \) whenever \( \lambda_j \ge 0 \) for \( j = 1, \dots, k \) and \( \sum_{j=1}^k \lambda_j = 1 \). What remains to be verified is that the two nonlinear requirements are also equivalent.
+
+Consider the requirement “ \( \lambda_p \lambda_q = 0 \) if \( \mu_p \) and \( \mu_q \) are not adjacent,” and suppose that for some \( p \in \{1, \dots, k-1\} \) we have \( \lambda_p > 0 \) and \( \lambda_{p+1} > 0 \). Then \( \lambda_j = 0 \) for the remaining indices \( j \). From the relationship between \( \lambda \) and \( \delta \) (in particular, using \( \delta = T^{-1}\lambda \)) we then obtain
+
+\(\delta_j = 1\) for \( j = 0, 1, \dots, p-1 \)
+\(\delta_p = \lambda_{p+1} = 1 - \lambda_p\), and
+\(\delta_{p+r} = 0\) for \( r = 1, \dots, k-p \).
+
+Also, if \( \lambda_p = 1 \) for some \( p \in \{1, \dots, k\} \) and \( \lambda_j = 0 \) for all \( j \neq p \), then \( \delta_j = 1 \) for \( j \le p \), and \( \delta_j = 0 \) for \( j > p \). Thus the requirement “ \( \delta_i > 0 \) implies that \( \delta_j = 1 \) for \( j < i \)” is met.
+
+It can be shown similarly by viewing the form of \( \lambda = T\delta \) that if \( \delta_j, j = 0, 1, \dots, k-1 \), satisfy the restriction that “ \( \delta_j > 0 \) implies that \( \delta_j = 1 \) for \( j \)
