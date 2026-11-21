@@ -1626,6 +1626,7 @@
 +   [C 与 C++ 世界导航指南：代码大师](docs/navigating-the-worlds-of-c-and-c-masters-of-code/README.md)
 +   [NET 7 与 C# 11 简明指南](docs/net-7-and-c-11-succinctly/README.md)
 +   [NET 8 和 C# 12 精简指南](docs/net-8-and-c-12-succinctly/README.md)
++   [.NET 面试题](docs/net-interview-questions-around-600-plus-interview-questions-/README.md)
 +   [C++ 网络编程](docs/networking-programming-with-c/README.md)
 +   [C++ 网络编程：构建高效通信系统指南](docs/networking-programming-with-c-build-efficient-communication-/README.md)
 +   [神经语言程序傻呆 way指南](docs/neuro-linguistic-programming-workbook-for-dummies/README.md)

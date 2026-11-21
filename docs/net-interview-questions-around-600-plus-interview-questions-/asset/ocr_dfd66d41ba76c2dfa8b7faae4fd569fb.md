@@ -1,0 +1,3 @@
+spawn 100 threads to service the 100 request. It's very much practically possible that you can have different locale in different threads. So when we set a culture we can not set it for the whole application as it will affect all the requests. So when we set a culture we set it to a particular thread rather to the whole application.
+
+Note : Phon!!! Big chapter right. Yes even I feel the same thing. But I am sure that we have covered most of the points. But yes who knows what's up in the mind of the interviewer....We can be just prepared for the worst.
