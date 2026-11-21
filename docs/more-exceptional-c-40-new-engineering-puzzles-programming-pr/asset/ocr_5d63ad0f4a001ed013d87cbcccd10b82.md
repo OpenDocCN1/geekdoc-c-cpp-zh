@@ -1,0 +1,14 @@
+# ITEM #: THE TOPIC OF THIS PUZZLE
+DIFFICULTY: X
+
+The topic tag and difficulty rating gives you a hint of what you’re in for. Note that the difficulty rating is my subjective guess at how difficult I expect most people will find each problem, so you may well find that a “7” problem is easier for you than some “5” problem. Since writing *Exceptional C++*, I’ve regularly received e-mail saying that “Item #N is easier (or harder) than that!” It’s common for different people to vote “easier” and “harder” for the same Item. Ratings are personal; any Item’s actual difficulty for you really depends on your knowledge and experience and could be easier or harder for someone else. In most cases, though, you should find the rating to be a good rule-of-thumb guide to what to expect.
+
+You might choose to read the whole book front to back; that’s great, but you don’t have to. You might decide to read all the Items in a section together because you’re particularly interested in that section’s topic; that’s cool, too. Except where there are what I call a “miniseries” of related problems which you’ll see designated as “Part 1,” “Part 2,” and so on, the Items are pretty independent, and you should feel free to jump around, following the many cross-references among the Items in the book, as well as some references to *Exceptional C++*. The only guidance I’ll offer is that the miniseries are designed to be read consecutively as a group; other than that, the choice is yours.
+
+# Namespaces, Typename, References, and Other Conventions
+
+I make quite a few recommendations in this book, and I won’t give you guidelines that tell you to do something I don’t already do myself. That includes what I do in my own example code throughout this book. I’ll also bow to existing practice and modern style, even when it really makes no material difference.
+
+On that note, a word about namespaces: In the code examples, if you see a using-directive at file scope in one example and at function scope in another example a few pages or Items later, there’s no deeper reason than that’s what felt right and aesthetically pleasing to me for that particular case; for the rationale, turn to Item 40. In the narrative text itself, I’ve chosen to qualify standard library names with std:: when I want to emphasize that it’s the standard facility I’m talking about. Once that’s established, I’ll generally switch back to using the unqualified name.
+
+When it comes to declaring template parameters, I sometimes come across people who think that writing class instead of typename is old-fashioned, even though there’s no functional difference between the two and the standard itself uses class
