@@ -1576,6 +1576,7 @@
 +   [Microsoft WSH 和 VBScript 编程入门指南，第 4 版](docs/microsoft-wsh-and-vbscript-programming-for-the-absolute-begi/README.md)
 +   [全球军事化种族隔离（全球不安全）](docs/militarized-global-apartheid-global-insecurities/README.md)
 +   [Minecraft 高级建筑：惊艳作品赏](docs/minecraft-master-builds-a-showcase-of-breathtaking-creations/README.md)
++   [高性能计算的 C 与 Java 混合](docs/mixing-c-and-javatm-for-high-performance-computing/README.md)
 +   [Mobilized：连接技术业务与未来内部指南](docs/mobilized-an-insiders-guide-to-the-business-and-future-of-co/README.md)
 +   [使用 SAS 的临床试验现代方法：经典、自适应与贝叶斯方法](docs/modern-approaches-to-clinical-trials-using-sas-classical-ada/README.md)
 +   [现代 C 入门指南](docs/modern-c/README.md)

@@ -1,0 +1,3 @@
+# Acknowledgments
+
+Thanks to David Koester and Brian Sroka for their help reviewing data and findings and for sharing their experience and perspectives on high-performance embedded computing. Thanks to Amy Lee Kazura with her assistance in implementing some of the timing and profiling libraries. Thanks to Evy MacDade whose early research of related research helped focus this work. Thanks to Claire Cragin who reviewed this report most diligently.
