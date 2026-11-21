@@ -1,0 +1,21 @@
++   126. Create generic names for related specific procedures. (173)
++   127. Use optional arguments to avoid replication. (176)
++   128. Use elemental procedures to create rank-insensitive code. (177)
++   129. Use the result clause for function return values. (178)
++   130. Use the generic form of intrinsic functions. (179)
++   131. Use a preprocessor to automate generation of generic code via CoCo. (180)
++   132. Use a preprocessor to automate generation of generic code via the C language preprocessor. (180)
+
+# Chapter 11. Object Orientation
+
++   133. Define every derived type in its own module, along with its type-specific procedures. (184)
++   134. Use a unique name for every derived type. (185)
++   135. Declare any data component of a derived type that is not required for computation-intensive calculations to be private. Provide access to its components so declared using type-bound accessor procedures. (186)
++   136. Whenever possible, initialize the components of derived types in their definition. Always initialize pointer components to null (.). (189)
++   137. Initialize all derived-type parameters in the definition of parameterized derived types. (190)
++   138. Always use keywords in structure constructors. (191)
++   139. Always use keywords to specify the values of type parameters when declaring parameterized derived types and when initializing them using structure constructors. (193)
++   140. For derived types requiring extensive initialization, consider using user-defined structure constructors. (193)
++   141. For derived types requiring extensive initialization, consider using a defined assignment. (195)
++   142. Write type-bound procedures to implement inheritance and polymorphism. (197)
++   143. Create generic specifications for type-bound bindings that perform similar tasks but have distinct dummy arguments. (200)

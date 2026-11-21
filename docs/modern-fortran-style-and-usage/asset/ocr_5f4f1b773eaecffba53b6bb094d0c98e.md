@@ -1,0 +1,21 @@
++   61. Use assumed-shape arrays as dummy array arguments in subprograms. (80)
++   62. Use assumed-length or deferred-length allocatable character dummy arguments. (82)
++   63. Provide simple runtime argument checking at the beginning of procedures. (82)
++   64. Create private “argument parameter” types for better compile-time checking of valid values. (85)
++   65. Write recursive procedures so they have a beginning, a middle, and an end. (86)
++   66. Use recursion to simplify locally scoped data. (87)
++   67. Take advantage of tail recursion when possible. (89)
++   68. Write code that avoids side effects. (90)
++   69. Separate initialization from computation to maintain computational purity. (91)
++   70. Use subroutines instead of functions when returning results through the argument list. (94)
++   71. Avoid unintentional aliasing. (94)
+
+# Chapter 7. Programming Conventions
+
++   72. Declare all variables. To enforce this rule, always include the statement implicit none in all program units. (98)
++   73. Assign data object attributes on the same statement as their declaration. (99)
++   74. Initialize all pointers to have an initial association status of disassociated using the intrinsic function null. (99)
++   75. Do not initialize variables in their declaration unless necessary. (100)
++   76. Use assumed-length character notation when declaring named constants of intrinsic type character. (101)
++   77. Use named constants instead of “magic numbers” and frequently use character strings. (101)
++   78. Set mathematical constants using known precise values. (102)

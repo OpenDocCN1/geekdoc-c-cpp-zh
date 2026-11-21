@@ -1,0 +1,248 @@
+
+
+- [47] Kit, Edward. *现实世界中的软件测试：改进流程*. ACM Press, 1995.
+- [48] Koelbel, Charles H., David B. Loveman, Robert S. Schreiber, Guy L. Steele Jr., and Mary E. Zosel. *高性能Fortran手册*. Cambridge, MA: MIT Press, 1994.
+- [49] McVoy, Larry, and Carl Staelin. http://www.bitmover.com/lmbench.
+- [50] LAM/MPI并行计算. http://www.lam-mpi.org/.
+- [51] Mattson, Timothy G., Beverly A. Sanders, and Berna L. Massingill. *并行编程模式*. Boston, MA: Pearson Education, Inc., 2005.
+- [52] McConnell, Steve. *代码完整*. Redmond, WA: Microsoft Press, 1993.
+- [53] McConnell, Steve. *代码完整*. 第2版. Redmond, WA: Microsoft Press, 2004.
+- [54] Metcalf, Michael, and John Reid. *F编程语言*. New York: Oxford University Press, 1996.
+- [55] Metcalf, Michael, John Reid, and Malcolm Cohen. *Fortran 95/2003详解*. Oxford, United Kingdom: Oxford University Press, 2004.
+- [56] Metcalf, Michael. *高效FORTRAN 77*. Oxford, United Kingdom: Oxford University Press, 修订重印版, 1986.
+- [57] Misfeldt, Trevor, Gregory Bumgardner, and Andrew Gray. *C++风格要素*. New York: Cambridge University Press, 2004.
+- [58] MPICH – MPI的可移植实现. http://www-unix.mcs.anl.gov/mpi/mpich.
+- [59] netcdf，一种网络通用数据格式. http://www.unidata.ucar.edu/software/netcdf.
+- [60] 田纳西大学和橡树岭国家实验室Netlib存储库. http://www.netlib.org.
+- [61] Oliveira, Suely, and David Stewart. *编写科学软件：良好风格指南*. New York: Cambridge University Press, 2006.
+- [62] OpenMP：简单、可移植、可扩展的SMP编程. http://www.openmp.org.
+- [63] *IEEE Std 1003.9-1992 IEEE信息技术标准 – POSIX FORTRAN 77语言接口 – 第1部分：系统应用程序接口(API)绑定*. 电气和电子工程师学会, Inc., 1992.
+- [64] Reid, John. 下一代Fortran标准中的共数组. ISO/IEC JTC1/SC22/WG5 N1747, 2008年10月31日.
+- [65] Roark, Raymond J., and Warren C. Young. *应力与应变公式*. 第5版. New York: McGraw-Hill, 1975.
+- [66] Roberts, Eric. *递归思维*. New York: John Wiley & Sons, 1984.
+- [67] Sale, A. H. J. FORTRAN语句的分类. *计算机杂志* 14, no. 1.
+- [68] 美国公法107–204, *2002年萨班斯-奥克斯利法案*.
+- [69] Shonkwiler, Ronald W., and Lew Lefon. *并行和向量科学计算导论*. New York: Cambridge University Press, 2006.
+- [70] Siever, Ellen, Stephen Figgins, and Aaron Weber. *Linux宝典：桌面快速参考*. 第4版. Sebastopol, CA: O’Reilly Press & Associated, Inc., 2003.
+- [71] Smith, Alan Jay. *缓存存储器*. ACM计算机调查, 1982年9月.
+- [72] Steele Jr., Guy L., and W. Daniel Hillis. *数据并行算法*. ACM通讯, 1986年12月.
+- [73] Stroustrup, Bjarne. *C++程序设计语言*. 第3版. Upper Saddle River, NJ: Addison-Wesley, 1997.
+- [74] Apache Subversion, http://subversion.apache.org/.
+- [75] Vermeulen, Allan, Scott W. Ambler, Greg Bumgardner, Eldon Metz, Trevor Misfeldt, Jim Shur, and Patrick Thompson. *Java风格要素*. New York: Cambridge University Press, 2000.
+- [76] von Hagen, William. *GCC权威指南*. 第2版. Berkeley, CA: Apress, 2006.
+- [77] Vowels, R. A. *F和Fortran中的算法与数据结构*. Tucson, AZ: Unicomp, 1998.
+- [78] Zwillinger, Daniel. *标准数学表和公式*. 第31版. Boca Raton, FL: Chapman and Hall/CRC Press LLC, 2003.
+
+## Index
+
+- 抽象派生类型, 210
+- **访问** = 规格, 161
+- 访问器过程, 25, 46, 132, 177, 186
+- 动作规格, 144
+- 别名, 94
+- all内置过程, 227
+- 可分配的
+  - 数组, 103
+  - 字符, 111
+  - 共维, 246
+  - 多态变量, 213
+  - 标量, 111
+- 可分配属性, 18, 99, 102, 120, 123, 205, 246
+- 分配语句, 29, 111, 120, 123, 133
+- allocated内置过程, 134
+- 备用返回, 275
+- Amdahl定律, 217
+- any内置过程, 227
+- 参数类型, 85
+- 参数, 78
+  - 实际参数, 62, 63, 69, 74, 79
+  - 虚拟参数, 41, 50, 53, 56, 57, 62, 69, 77, 82, 116, 117, 167, 197, 213
+  - 可选参数, 74, 77, 79, 171, 176
+  - 传递对象虚拟参数, 199, 201, 214
+  - 参数传递, 82
+  - 过程参数, 125
+  - 验证, 5
+- 算术IF语句, 277
+- 数组
+  - 可分配的, 103
+  - 截面, 222
+- 数组构造器, 22
+- 指针数组, 117
+- 数组截面, 115
+- ASCII, 138
+- 赋值GO TO语句, 278
+- 关联构造, 14, 34, 35, 94
+- associated内置过程, 99
+- 假定长度字符, 82, 101
+- 假定形状数组, 71, 80
+- 假定大小数组, 71, 80
+- 异步属性, 96, 151
+- 异步I/O等待, 150
+- 属性
+  - 可分配的, 18, 99, 102, 120, 123, 205, 246
+  - 异步的, 96, 151
+  - 绑定, 264
+  - 类, 110, 213, 214
+  - 共维, 243
+  - 连续的, 135
+  - 维, 18, 99
+  - 扩展, 28, 209
+  - 外部的, 165
+  - 意图, 50, 53, 57, 74, 117
+  - 不可覆盖的, 212
+  - 不传递, 201
+  - 可选的, 18, 74, 77, 79
+  - 参数, 99, 101
+  - 传递, 74, 201
+  - 指针, 18, 29, 62, 65, 99, 103, 115, 116, 117, 119, 125, 205, 213
+  - 私有的, 47, 48, 49, 99, 186, 198, 212
+  - 受保护的, 46, 47
+  - 公有的, 47, 49, 80, 99, 186, 187, 198
+  - 保存的, 46, 47, 56, 89, 99, 100, 103, 104, 111
+  - 目标, 18, 62, 94, 99
+  - 值, 60
+  - 易变的, 96, 151
+- 属性, 99
+- 回退语句, 143, 160
+- 基对象, 210, 211
+- bind(C)语句, 263
+- 绑定属性, 264
+- 绑定语句, 262
+- 二分带宽, 225
+- bit_size内置过程, 260
+- 空白公用块, 271
+- 块, 34
+- 块构造, 137
+- 广播, 222
+- 字节, 285
+- C
+  - 配套编译器, 263
+  - 互操作性, 81, 263
+  - 预处理器, 180
+- c_f_pointer内置过程, 287
+- 缓存, 134, 218
+- 情况, 10
+- CASE构造, 129
+- 中央处理器, 134
+- 字符内置类型, 82, 101, 111, 281
+- 字符语句, 111
+- 字符集, 10, 33
+- 类属性, 110, 213, 214
+- CLASS IS语句, 214
+- CLASS关键字, 183, 213, 214
+- 关闭语句, 141, 143, 144
+- cmplx内置过程, 128
+- 共数组, 5, 23, 243
+- 共数组, 216
+- CoCo预处理器, 180
+- 代码
+  - 格式, 20
+- 代码块, 14
+- 共维属性, 243
+- 公用块, 271, 273
+- 编译级联, 165, 167
+- 组件
+  - 过程指针, 126
+- 计算GO TO语句, 277
+- 条件编译, 180
+- 构造
+  - 关联, 14, 34, 35, 94
+  - 块, 137
+  - 情况, 129
+  - DO CONCURRENT, 5, 57, 216, 222
+  - DO, 14, 34, 281, 284
+  - FORALL, 14, 34, 55, 131, 223
+  - IF, 14, 34, 136, 277, 283
+  - SELECT CASE, 14, 34, 276, 278, 279
+  - SELECT TYPE, 214
+  - WHERE, 14, 34, 55, 131, 226
+- 构造, 14, 15, 34, 136
+  - 命名的, 34, 35
+- 容器处理器, 211, 215, 295
+- CONTAINS语句, 104, 198
+- 连续属性, 135
+- 续行
+  - 行, 15, 20
+  - 标记, 20
+- CONTINUE语句, 136, 283
+- count内置过程, 227
+- CPU, 134
+- Cray指针, 287
+- cshift内置过程, 224
+- CVS, 41
+- CYCLE语句, 34
+- 数据并行计算, 220, 221
+- 死锁, 242
+- 释放语句, 133
+- 调试, 204
+- 解码, 284
+- 深拷贝, 114
+- 推迟的类绑定过程, 210
+- 定义的赋值, 119, 195, 204
+- 派生类型, 28, 50, 78, 102, 120, 123, 184, 185, 189, 204, 213
+- 派生类型I/O (DTIO), 148, 204
+- 派生类型参数, 190, 193
+- 维属性, 18, 99
+- 分布式内存, 219
+- DO CONCURRENT构造, 5, 57, 216, 222
+- DO构造, 14, 34, 131, 281, 284
+- DO变量, 33, 281
+- 双精度, 281
+- 虚拟参数, 53, 57, 116, 117
+- 动态数据结构, 113, 115
+- EBCDIC, 138
+- 编辑
+  - 描述符, 282, 283
+- 元素过程, 79, 171, 177, 222
+- 元素操作, 222
+- 封装, 183, 186
+- 编码, 284
+- END = 规格, 143
+- ENDFILE语句, 143
+- ENTRY语句, 273
+- eoshift内置过程, 224
+- EQUIVALENCE语句, 94
+- ERR = 规格, 143
+- ERMSG = 选项, 133
+- 错误消息, 163
+- ERROR_UNIT内置命名常量, 141
+- EXIT语句, 34
+- 显式形状数组, 71
+- 显式形状数组, 80
+- 扩展属性, 28, 209
+- 外部属性, 165
+- EXTERNAL语句, 125
+- 外部子程序, 80, 165, 167
+- 文件, 165
+- 文件规格, 144
+- 文件存储单元, 145
+- FINAL语句, 26, 205
+- FINAL子程序, 26, 119, 205, 207
+- 终结, 26, 205, 207
+- 浮点
+  - 异常处理, 253
+  - 字面量, 23
+- 浮点相等, 250
+- FMT = 规格, 155, 160
+- FORALL构造, 14, 34, 55, 131, 223
+- FORALL语句, 55, 56, 131, 223
+- 分叉/合并, 220
+- FORM = 规格, 160
+- 格式
+  - 回退, 146, 159
+  - 规格, 156, 157
+- FORMAT语句, 146, 155, 159
+- 自由源代码形式, 9
+- 函数, 53
+- 垃圾回收, 123
+- 泛型绑定, 171, 200
+- 泛型接口块, 171, 173
+- 泛型过程, 171
+- get_command_arg内置过程, 7
+- 全局变量, 46, 271, 273
+- GO TO语句, 136
+- gprof, 217
+- 图形内核系统, 78
+- 高性能Fortran, 220
+- 混合系统, 220
+
