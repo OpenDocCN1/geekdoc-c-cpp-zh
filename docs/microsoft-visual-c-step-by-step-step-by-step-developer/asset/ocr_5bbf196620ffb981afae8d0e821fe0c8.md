@@ -1,0 +1,13 @@
+Note The decision as to whether to catch unhandled exceptions explicitly in a method depends on the nature of the application you're building. In some cases, it makes sense to catch exceptions as close as possible to the point at which they occur. In other situations, it's more useful to let an exception propagate back to the method that invoked the routine that threw the exception and handle the error there.
+
+# Using checked and unchecked integer arithmetic
+
+Chapter 2 discussed how to use binary arithmetic operators such as + and * on primitive data types such as int and double. You should also recall that the primitive data types have a fixed size. For example, a C# int is 32 bits. Because int has a fixed size, you know exactly the range of values that it can hold: –2147483648 to 2147483647.
+
+Tip If you want to refer to the minimum or maximum value of int in code, you can use the int.MinValue or int.MaxValue properties.
+
+The fixed size of the int type creates a problem. For example, what happens if you add 1 to an int whose value is currently 2147483647? The answer is that it depends on how the application is compiled. By default, the C# compiler generates code that allows the calculation to overflow silently, and you get the wrong answer. (In fact, the calculation wraps around to the largest negative integer value, and the result generated is –2147483648.) The reason for this behavior is performance: integer arithmetic is a common operation in almost every program, and adding the overhead of overflow checking to each integer expression could lead to very poor performance. In most cases, the risk is acceptable because you know (or hope!) that your int values won't reach their limits. If you don't like this approach, you can turn on overflow checking.
+
+Tip You turn overflow checking on and off in Visual Studio 2022 by setting the project properties. In Solution Explorer, select YourProject (where YourProject is the actual name of the project). On the Project menu, select YourProject Properties. In the Project Properties dialog, select the Build tab. Select the Advanced button in the lower-right corner of the page. Finally, in the Advanced Build Settings dialog, select or clear the Check For Arithmetic Overflow/Underflow checkbox.
+
+Regardless of how you compile an application, you can use the checked and unchecked keywords to turn on and off integer arithmetic overflow checking in parts of an application that you think need it (or don't). These keywords override the compiler option specified for the project.

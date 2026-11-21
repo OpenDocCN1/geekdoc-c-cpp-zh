@@ -1,0 +1,9 @@
+# Quick reference
+
+| To | Do this |
+| :--- | :--- |
+| Create a task and run it | Use the static Run method of the Task class to create and run the task in a single step. For example: Task task = Task.Run(() => doWork()); private void doWork() { ... // The task runs this code when it is started } Or, create a new Task object that references a method to run and call the Start method. For example: Task task = new Task(doWork); Task.Start(); |
+| Wait for a task to finish | Call the wait() method of the Task object. For example: ... Task.Wait(); Or use the await operator (only in an async method). For example: await task; |
+| Wait for several tasks to finish | Call the static WaitAll method of the Task class, and specify the tasks to wait for. For example: Task task1 = ...; Task task2 = ...; Task task3 = ...; Task task4 = ...; Task.WaitAll(task1, task2, task3, task4); |
+| Specify a method to run in a new task when a task has completed | Call the ContinueWith method of the task and specify the method as a continuation. For example: Task task = new Task(doWork); task.ContinueWith(doMoreWork, TaskContinuationOptions.NotOnFaulted); |
+| Perform loop iterations and statement sequences by using parallel tasks | Use the Parallel.For and Parallel.ForEach methods to perform loop iterations by using tasks. For example: Parallel.For(0, 100, performLoopProcessing); ... private void performLoopProcessing(int x) { // Perform loop processing } Or use the Parallel.Invoke method to perform concurrent method calls by using separate tasks. For example: Parallel.Invoke( doWork, doMoreWork, doYetMoreWork ); |

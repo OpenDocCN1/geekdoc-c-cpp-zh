@@ -1,0 +1,328 @@
+
+- ShowAsync() method, 41
+- showStepsClick method, 145
+- single quotation mark ('), 129
+- .sln suffix, 52
+- slow method, 601, 604
+- Solution Explorer pane, Visual Studio 2022, 13–14
+- Solution 'TestHello', Solution Explorer, 13
+- solutions, loading, 52
+- SortedList<TKey, TValue> collection class, 446, 454–455
+- sorting and searching data, 437
+- Span<T> type, 437–438
+- SQL (Structured Query Language), 514
+- SQL SELECT commands, Entity Framework, 728
+- square, calculating area of, 629–630
+- Square and Circle classes
+  - accessing members, 340
+  - modifying, 334–335
+  - testing, 326–328
+  - using with interfaces, 322–326
+- square brackets ([])
+  - terminology, 68
+  - using with arrays, 252
+- stack and heap, using, 219–221
+- Stack<T> collection class, 446, 452–453
+- statement scope, understanding, 142
+- statements. See also methods
+  - associating with different values, 132
+  - break, 143
+  - continue, 143
+  - do, 142–150
+  - executing, 151
+  - for, 140–142
+  - grouping with blocks, 117–118
+  - overview, 45–46
+  - running, 151
+  - while, 135–140
+- static classes, understanding, 199
+- static fields, declaring and accessing, 204
+- static keyword, using to define methods, 208
+- static members, writing, 200–202
+- static methods and data
+  - overview, 197–198
+  - shared fields, 198
+  - static classes, 199
+  - static fields, 199
+  - static using statements, 200–202
+  - static methods, calling, 200–202, 204
+- static properties, declaring, 371
+- static using statements, 200–202
+- Step Into, using with do statement, 148–150
+- stepping through methods. See Visual Studio Debugger
+- steps, showing, 147
+- Stopwatch type, 568
+- string data type, 50
+- string interpolation, 60, 72
+- string keyword, type and class, 237
+- string type, 206
+- strings, reading characters of, 126–129
+- Struct icon, IntelliSense, 17
+- struct keyword, using, 237, 240
+- structs, == and != operators, 547
+- structure types
+  - creating and using, 242–245
+  - declaring, 249
+- structure variables
+  - copying, 245–247
+  - declaring, 240, 249
+  - initializing to values, 249
+  - nullable versions of, 240
+- Structured Query Language (SQL), 514
+- structures
+  - vs. classes, 238–240
+  - declaring, 237–238
+  - handling large ones, 248
+  - initialization, 240–245
+  - and operators, 238
+  - types, 236–237
+  - using, 238
+- structures and classes, comparing behaviors of, 246–247
+- styles, applying to UI, 674–685
+- subtract (-) operator, 59
+- subtractValues method, 66
+- summary functions, invoking, 524
+- summary methods, using with Select method, 520–521. See also methods
+- support and errata, xxxv
+- Swagger generator, 733–734
+
+## T
+
+- switch expressions, using with pattern matching, 129–131
+- switch statements, using, 124–129, 225–226
+- symmetric operators, creating, 540–541, 553. See also operators
+- synchronization, canceling, 627–628
+- synchronization primitives, coordinating tasks, 625–627
+- synchronizing
+  - access to shared pool of resources, 640
+  - concurrent access to data, 621–624
+  - tasks and implementing thread-safe access, 640
+  - threads to wait for events, 640
+- Synchronous I/O anti-pattern, 600
+- syntax, defined, 46
+- System namespace, 22
+- system requirements, xxi–xxx
+- System.Array class, 256, 469
+- System.Collections.Generic namespace, 418, 442, 445
+- System.Console class, 23
+- System.Diagnostics.Stopwatch object, watch variable, 568
+- System.IComparable and System.IComparable<T> interfaces, 424–425
+- System.Linq namespace, Enumerable class, 522–523
+- System.Numerics namespace, Complex struct, 544–547
+- System.Object class, 221, 292
+- System.Random class, 252
+- System.Runtime.dll assembly, 23. See also DLLs (dynamic-link libraries)
+- System.Threading namespace, 625
+- tabular layout, implementing using Grid control, 659–667
+- TabularHeaderStyle style, 680
+- Task class
+  - features of, 562
+  - using to implement parallelism, 566–576, 622
+- task exceptions, handling using AggregateException class, 594–596
+- Task List window, using, 208
+- Task objects
+  - increasing CPU use, 576
+  - using with GraphDemo application, 573–576
+- Task type, using, 601
+- Task<Result> class, 609
+- TaskContinuationOptions type, 565
+- TaskCreationOptions enumeration, 564–565
+- tasks. See also canceled tasks; cooperative cancellation; faulted tasks; multitasking
+  - using Microsoft .NET; parallel tasks
+  - canceling using Parallel class, 576–580
+  - cancellation token, 582–584
+  - confirming cancellation, 588–589
+  - controlling, 563–565
+  - cooperative cancellation, 582–594
+  - creating, 563–565
+  - creating and running, 597
+  - creating continuations, 564
+  - displaying status of, 590–592
+  - enabling cancellation, 598
+  - handling exceptions, 598
+  - memory allocation and efficiency, 613–614
+  - running, 563–565
+  - scheduling, 564
+  - specifying methods for, 597
+  - synchronizing primitives for coordination of, 625–627
+  - synchronizing for thread-safe access, 640
+  - threads and ThreadPool, 562–563
+  - waiting for finishing, 597
+- TemperatureMonitor class, 502
+- TestHello, Solution Explorer, 14, 22
+- text file viewer, creating, 136
+- TextBlock controls
+  - Grid Row attribute, 662
+  - vs. TextBox control, 30, 32, 34
+  - using with Visual State Manager, 671
+- TextBox controls
+  - data binding, 704–705
+  - using, 601
+  - using with Visual State Manager, 671
+- UWP app, 651–657
+
+## U
+
+- thread safety
+  - adding to methods in collection classes, 629
+  - and Dispose method, 357–358
+- threads. See also asynchronous methods
+  - and garbage collection, 344–345
+  - making wait for events, 640
+  - synchronizing, 640
+  - and ThreadPool, 562–563
+  - using to calculate pi, 631–634
+- thread-safe collection, 636. See also collection classes
+- Thread.Sleep method, 582
+- throw and switch statements, 126
+- throw exceptions, using, 174–175
+- tilde (~), using with finalizers, 341
+- Time struct, 238–241
+- Tips, explained, xxviii
+- title ComboBox controls, implementing data binding for, 700–701
+- // TODO: comments, 190, 208, 307–308, 617, 619–620. See also commenting code
+- Toolbox, showing and hiding, 31
+- ToString method, 243–244, 268, 296, 312, 390, 525
+- Tree<TItem> class
+  - adding enumerator to, 480–481
+  - creating, 426–430
+  - IEnumerable<TItem> interface, 475–476
+  - testing, 430–433
+  - using iterator with, 479–481
+- Tree<TItem> objects, querying data in, 525–530
+- TreeEnumerator class, creating, 470–474
+- triangle, modeling, 383–385
+- Triangle public class, 383–384
+- try block
+  - calculating pi, 632–633
+  - writing, 154–155, 592–593
+- try/catch statement block, 159–163, 506. See also catching exceptions
+- tuples and methods, 80–82
+- type inference and new operator, 184
+- UI (user interface)
+  - applying styles to, 674–685
+  - creating, 29–36
+  - error reporting, 752–755
+  - long-running operations, 752–755
+  - updating, 766–767
+  - updating for ViewModel, 766–767
+  - windows in, 28
+- uint keyword, type and structure, 237
+- Universal Windows Platform (UWP)
+  - device families, 642
+  - WinUI 3.0 and Win32 API, 642
+- ulong keyword, type and structure, 237
+- unary operators, 69, 538
+- unassigned local variables, 51
+- unhandled exceptions, 155–156, 159–163, 173–174
+- user interface (UI)
+  - applying styles to, 674–685
+  - creating, 29–36
+  - error reporting, 752–755
+  - long-running operations, 752–755
+  - updating, 766–767
+  - updating for ViewModel, 766–767
+  - windows in, 28
+- user-defined conversion operators, 552
+- user-interface events, 503–504
+- ushort keyword, type and structure, 237
+- using directive
+  - explained, 22–23
+  - and IDisposable interface, 347–348
+  - static keyword in, 200–202
+  - thread safety and Dispose method, 358
+- ViewModel, 708
+- Util class, 279
+- Utils.Sum method, testing, 285
+- UWP (Universal Windows Platform)
+  - device families, 642
+  - WinUI 3.0 and Win32 API, 642
+- UWP apps. See also Adventure Works Customers app; REST web service; web services
+  - adapting layout, 667–674
+  - adding buttons to views, 713
+  - adding commands to ViewModel, 706–715
+  - adding More button, 759–761
+  - AdventureWorks REST web service operations, 736–744
+  - AdventureWorks web API project, 729–730
+  - applying styles to UI, 674–685
+  - Azure SQL Database server, 719–724
+  - building with Blank App template, 645–649
+  - capabilities supported, 645
+  - connecting to, 719–723
+  - vs. Console apps, 96
+  - creating, 44, 686
+  - creating entity models, 728–734
+  - creating ViewModel, 702–706
+  - custom styles, 686
+  - Customers entity model, 730–734
+  - data binding, 672, 688–694, 699–701
+  - deploying web service to cloud, 746–751
+  - displaying customers, 759–761
+  - displaying data, 688–694
+  - enhanced searching, 745–746
+  - examining, 37–39
+  - features of, xxvi, 643–645
+  - form factors and orientations, 661–665
+  - gestures, 643
+  - implementing enhanced searching, 745–746
+  - lifetime, 643–644
+  - Model-View-ViewModel pattern, 687–688
+  - nameof operator, 699
+  - overview, 641–642
+  - Package.appxmanifest file, 644
+  - packaging, 644
+  - pages in, 28
+  - partial classes, 188
+  - removing unwanted columns, 724–728
+  - REST web service, 735–751
+  - restricted operations, 644
+  - retrieving block of customers, 744–745
+  - retrieving data from databases, 717–728
+  - running in debug mode, 36
+  - scalable user interface, 649–659, 686
+  - searching for data, 761–767
+  - structures created in, 388
+  - tabular layout with Grid control, 659–667
+  - testing, 666–667
+  - uploading to use web services, 752–761
+  - uploading to Windows Store, 644
+  - user interface, 686
+  - Visual Studio Manager, 667–674
+  - Windows Runtime, 336
+
+## V
+
+- value parameters, using, 208–211
+- value type variables, copying, 205–211, 229
+- value types, explained, 205
+- values. See also numeric values
+  - assigning to variables, 132, 216
+  - boxing and unboxing, 230
+  - changing for variables, 133–134
+  - comparing for expressions, 132
+  - determining equivalence, 132
+  - returning from methods, 80–82, 109
+  - in variables, 48, 72
+- ValueTask generic type, 614
+- var keyword
+  - and methods, 74
+  - using with LINQ, 518
+- variables. See also implicitly typed local variables
+  - adding amounts to, 151
+  - vs. arrays, 251
+  - assigning values to, 72, 132, 216
+  - camelCase notation, 48
+  - changing values of, 72, 133–134
+  - declaring, 48–49, 72, 206
+  - and fields, 83–84
+  - identifying as pointers, 227
+  - incrementing and decrementing, 69–70, 72
+  - initializing, 211
+  - in methods, 185
+  - naming, 48, 369
+  - and scope, 82
+  - specifying numeric values, 49–50
+  - subtracting amounts from, 151
+  - variables defined with type parameter, initializing, 475
+- Variant type, 71
+- Vehicles solution, opening, 301
