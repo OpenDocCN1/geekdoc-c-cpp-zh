@@ -1549,6 +1549,7 @@
 +   [Java EE 架构师微服务：Java EE 架构师手册附录](docs/microservices-for-java-ee-architects-addendum-for-the-java-e/README.md)
 +   [Microsoft® ASP.NET 4 步步进阶指南](docs/microsoft-aspnet-4-step-by-step-step-by-step-developer/README.md)
 +   [Microsoft .NET - 企业级应用架构（第2版）（开发者参考）](docs/microsoft-net---architecting-applications-for-the-enterprise/README.md)
++   [Microsoft .NET 基础 [MTA] 考试 98-372](docs/microsoft-net-fundamentals-mta-exam-98-372/README.md)
 +   [Microsoft (r) visual c# 2015 - 面向对象编程入门指南](docs/microsoft-r-visual-c-2015---an-introduction-to-object-orient/README.md)
 +   [Microsoft SharePoint 2010 实战指南](docs/microsoft-sharepoint-2010-unleashed-includes-index/README.md)
 +   [Microsoft SharePoint Foundation 2010 逐步指南](docs/microsoft-sharepoint-foundation-2010-step-by-step---includes/README.md)
