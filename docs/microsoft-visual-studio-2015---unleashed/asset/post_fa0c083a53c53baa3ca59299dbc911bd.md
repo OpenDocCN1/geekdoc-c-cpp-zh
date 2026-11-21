@@ -1,0 +1,303 @@
+
+- ribbons
+- customizing, 1045
+- handling, 1046-1047
+- Solution Explorer toolbar, 194
+- Windows Forms Document Outline toolbar, 218
+- Buy Domains button (Azure web apps toolbar), 499
+
+## C
+
+- C#, 9
+  - anonymous types, 137-138
+  - async keyword, 1087
+  - asynchronous programming, 157-159
+  - attributes, 126
+  - auto-implemented properties, 147-148
+  - await keyword, 1087
+  - brace matching, 324
+  - breakpoints, triggering, 246
+  - classes
+    - behaviors, overriding, 101-102
+    - constructors, 98-99
+    - defining, 93
+    - fields/properties, 94-96
+    - hiding members, 102
+    - inheritance, 100-101
+    - member accessibility, 97-98
+    - overloading methods, 103
+    - static members, 99
+  - code editor, 68, 229
+  - code snippets, adding, 312
+  - collection initializers, 136-137
+  - comment tasks example, 326
+  - constants, defining, 113
+  - constructor snippet XML format, 316
+  - covariance/contravariance
+    - custom generic classes, 156
+    - defined, 155
+    - delegates, 156
+    - generic collections, 156
+  - .csproj extension, 181
+  - custom code snippet code listing, 319-320
+  - data types
+    - common, listing of, 110
+    - conversions, 111-113
+    - decision structures, 116
+    - If...Then...Else, 116-117
+  - switch...Case, 118
+  - dynamic data type, 149
+  - dynamic objects
+    - calling, 153-154
+    - creating, 150-153
+    - executing, throwing objects, 154
+  - enumerations, 99-100
+  - events
+    - defining, 128-130
+    - listening for, 131
+    - raising, 130
+  - exceptions
+    - filtering, 128
+    - handling, 127-128
+  - extension methods, 138-139
+  - friend assemblies, 145-146
+  - groups
+    - arrays, 122-123
+    - collections, 123-125
+    - tuples, 125-126
+  - image viewer application code, 1031-1034
+  - ImagePage.xaml.cs code listing, 1108-1110
+  - interfaces, defining, 104
+  - JavaScript similarities, 795-797
+  - lambda expressions, 143-145
+  - LINQ, 142-143
+  - local type inference, 132-134
+  - logical/conditional operators, 116
+  - loops
+    - Do...While, 121
+    - For...Each, 120
+    - For...Next, 119
+  - methods
+    - defining, 96
+    - returns values, defining, 96-97
+  - namespaces, 106-109
+  - new features, 85-86
+    - index initializers, 92-93
+    - lambda expressions, 92
+    - NameOf expression, 90-91
+    - null-conditional operators, 86-88
+    - read-only auto properties, 88-90
+    - string interpolation, 91-92
+    - using statement, 91
+  - object initializers, 134-136
+
+- C++, 9
+- Cache TagHelper, 767
+- CachedAttribute attribute, 1057
+- CachedDataHostItem class, 1058
+- CachedDataItem class, 1058
+- CalculateCtrl controller, 1187-1188
+- calculatePace() method, 1186
+- Call Hierarchy window, 236-237
+- CallBase() function, 318
+- camel casing (strings), 200
+- Canvas control, 999-1000
+- capabilities, requesting, 1090
+- Caption property (windows), 615
+- Capture Screenshots command (Windows Store menu), 1102
+- casting, 112
+- catalogs (MEF), 686
+- categories (automation), 604
+- Category property (TaskItem object), 621
+- CDbl keyword, 112
+- ceil() method (Math object), 804
+- cell edits, customizing, 572-574
+- Change app service plan button (Azure web apps toolbar), 499
+- Change Signature dialog box, 364
+- change tracking, 292
+- ChangeCase() method (EditPoint objects), 636
+- charAt() method (strings), 802
+- CharLeft() method (EditPoint objects), 636
+- charms (Windows), 1066
+- CharRight() method (EditPoint objects), 636
+- Chart.js library, 834
+- :checkbox jQuery filter, 822
+- :checked jQuery filter, 822
+- Checked property (TaskItem object), 621
+- childNodes property (document object), 813
+- CInt keyword, 112
+- class designer, 281
+- class diagrams, creating, 281
+- class relationships, 284
+  - associations, 285-286
+  - inheritance, 284
+  - interfaces, implementing, 285
+- classes, adding, 283
+- code
+  - adding to classes, 287
+  - comments, creating, 287
+  - items
+    - adding, 282-283
+    - hiding, 287
+    - launching, 281
+  - members, displaying, 282
+  - methods, creating, 287
+  - refactoring code, 366-367
+  - Toolbox, 282
+- Class Details window, 287
+- Class keyword, 94
+- Class View and Properties window, 368
+- Class View New Folder button (Class View window toolbar), 202
+- Class View Setting button (Class View window toolbar), 202
+- Class View window, 201
+  - panes
+    - members, 205
+    - objects, 203-205
+  - search bar, 203
+  - toolbar, 202
+- ClassCleanup class, 341
+- classes
+  - accessing from Solution Explorer, 198
+  - action result, 754
+  - ASP.NET models, creating, 744-745
+  - AssemblyCleanup, 341
+  - AssemblyInitialize, 341
+  - Assert, 344-345
+  - assertion methods, 344
+  - collections of objects, verifying, 345
+  - overloads, 345
+  - strings, verifying, 345
+  - associations, 285-286
+  - behaviors, overriding, 101-102
+  - BikeLogListVm, 865
+  - Binding, 1012
+  - BitmapSource, 1023
+  - BlurBitmapEffect, 1028
+  - button, 1186
+  - CachedDataHostItem, 1058
+  - CachedDataItem, 1058
+  - class designer, adding, 283
+  - ClassCleanup, 341
+  - ClassInitialize, 341
+  - code, adding, 287
+  - CodeMetricDisplayControl, 698
+  - CodeMetricViewportAdornment, 704-706
+  - CollectionAssert, 345
+  - collections, 123-125
+    - generic, 125
+    - standard, 124
+  - ColorSelectorPackage, 675-677
+  - Command, 660-663
+    - constructors, 98-99
+  - Control, 278
+  - ControlTemplate, 1008
+  - Customer, 933
+  - CustomerDetailsViewComponent, 785
+  - CustomerProfile, 932
+  - data
+    - annotations, adding, 746-747
+    - attribute, 745-746
+    - context, creating, 748
+  - DataGridViewComboBoxColumn, 572
+  - DataSource, 341
+  - DataTemplate, 1025
+  - defining, 93
+  - DeploymentItem, 341
+  - diagrams, creating, 281
+  - DynamicObject, 150
+  - EditorClassifier1, 690
+  - EditorClassifier1Format, 690
+  - EditorMargin1, 691
+  - ExpectedException, 341
+  - fields, defining, 94-95
+  - files, 719
+- FolderBrowserDialog, 1028
+- FormatConvertedBitmap, 1027
+- FormRegion1, 1052
+- Frame, 1093, 1118
+- generic, 156
+- GridView
+  - data model link, 1083
+  - item templates, 1083
+  - SelectionChanged event handler, 1082
+- HomeController, 741
+  - action methods, 742
+  - code listing, 741
+- HostType, 341
+- Ignore, 341
+- ImageFile, 1085
+- ImageList, 1088
+- inheritance, 100-101, 284
+  - interfaces
+    - defining, 104
+    - implementing, 285
+- Invoice, 334
+  - ComputeTotal method, 334
+  - totals unit test, adding, 335-336
+- KnownFolders, 1088
+- MainWindow, 1024
+- MEF, 685
+- members
+  - accessibility, 97-98
+  - class designer, displaying, 282
+  - hiding, 102
+  - static/shared, 99
+- message, 1050
+- methods
+  - defining, 96
+  - overloading, 103
+  - returns values, defining, 96-97
+- navbar, 842
+- Package, 658-660
+- Panel, 967
+- read-only properties, 95-96
+- RotateTransform, 1027
+- ScaleTransform, 529
+- ServerDocument, 1058
+- SqlCommand, 561
+- SqlConnection, 561
+- StorageFile, 1088
+- StorageFolder, 1088
+- StringAssert, 345
+- structures, compared, 105
+- Style, 1007
+- SuspensionManager, 1099
+- test, 331
+- test attribute, 341-342
+- TestClass, 341
+- TestCleanup, 341
+- TestContext, 339-340
+  - accessing, 340
+  - methods, 339
+  - properties, 339
+- TestInitialize, 341
+- TestMethod, 341
+- TestProperty, 341
+- Timeout, 341
+- ToolStrip, 972
+- ToolStripItem, 975
+- ToolTip, 972
+- Tuple, 125
+- UserControl, 278, 982
+- ViewportAdornment1, 694
+- WCF service, creating, 933
+- Web API services
+  - controller, 901
+  - model, 899
+- WMI classes node (Server Explorer), 209-210
+- WPF
+  - Application, 991
+  - base element, 990
+  - Control, 990
+  - DispatcherObject, 990
+  - Visual, 990
+- classification types (code editor), 687
+- classifiers, exporting, 690-691
+- ClassInitialize class, 341
+- ClassName() function, 318
+- cleaning up unit tests, 343-344
+- Clear All DataTips command (Debug menu)
+  - active debug session, 408
+  - at rest, 406
+- clear() method
+- LogCtrl controller, 1191

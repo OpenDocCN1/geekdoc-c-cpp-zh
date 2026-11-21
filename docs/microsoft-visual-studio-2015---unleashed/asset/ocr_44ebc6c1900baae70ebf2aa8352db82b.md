@@ -1,0 +1,5 @@
+![](bbox=[0.14, 0.07, 0.86, 0.4])
+
+# FIGURE 6.2 Word wrapping in the editor.
+
+The other option on the Text Editor Options dialog box, Enable Virtual Space, is a mutually exclusive feature to word wrapping. That is, you can enable virtual space or word wrapping, but not both. Virtual space refers to the capability to type text anywhere within the editor window without entering a bunch of spaces or tabs in the text area. This feature is useful when you want to place, for example, a code comment to the right of a few lines of code. Instead of tabbing each code comment over (or inserting padding spaces before them) to get them to indent and line up nicely, you can simply place the cursor at the exact column within the text editor where you want your comments to appear. See Figure 6.3 for an example; the code comment “floating in virtual space” that you see in the screenshot is not preceded by spaces or tabs. It was simply typed directly into its current position.

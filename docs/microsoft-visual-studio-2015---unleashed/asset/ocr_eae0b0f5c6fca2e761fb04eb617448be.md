@@ -1,0 +1,3 @@
+```
+Employee newEmp = new Employee();
+```

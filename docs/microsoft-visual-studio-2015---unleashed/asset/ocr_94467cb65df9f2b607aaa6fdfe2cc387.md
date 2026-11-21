@@ -1,0 +1,8 @@
+```
+@section Scripts {
+    <script src="@Url.Content ("~/lib/jquery-validation/jquery.validate.js")"></script>
+    <script src="@Url.Content (
+        "~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js")">
+    </script>
+}
+```

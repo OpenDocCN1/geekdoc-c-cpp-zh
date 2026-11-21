@@ -1570,6 +1570,7 @@
 +   [Microsoft Visual C# 步步进阶，第九版](docs/microsoft-visual-c-step-by-step-ninth-edition/README.md)
 +   [Microsoft Visual C# 从入门到精通 (Step by Step 开发者)](docs/microsoft-visual-c-step-by-step-step-by-step-developer/README.md)
 +   [Microsoft Visual Studio 2010 初学者指南：学习使用 C#、VB.NET、ASP.NET 和 Silverlight；从零开始构建应用程序；自定义集成开发环境](docs/microsoft-visual-studio-2010-a-beginners-guide-learn-to-use-/README.md)
++   [Microsoft Visual Studio 2015 高级指南](docs/microsoft-visual-studio-2015---unleashed/README.md)
 +   [Microsoft Visual Studio 2015 解锁指南](docs/microsoft-visual-studio-2015-unleashed/README.md)
 +   [Microsoft Windows PowerShell 2.0 编程初学者指南，第二版](docs/microsoft-windows-powershell-20-programming-for-the-absolute/README.md)
 +   [Microsoft Word - PIC 微控制器 - C 语言编程](docs/microsoft-word---pic-microcontrollers---programming-in-c/README.md)

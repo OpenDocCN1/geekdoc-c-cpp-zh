@@ -1,0 +1,7 @@
+```
+public CodeMetricDisplayControl()
+{
+    InitializeComponent();
+}
+}
+```

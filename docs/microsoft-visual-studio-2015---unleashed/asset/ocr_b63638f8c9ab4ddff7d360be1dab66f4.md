@@ -1,0 +1,3 @@
+```
+entities.Employees.AddObject(newEmp);
+```
