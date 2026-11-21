@@ -1,0 +1,7 @@
+# UP FOR DISCUSSION
+
++   1. What do the terms syntactic sugar and syntactic salt mean? From your knowledge of the C# programming language, list as many syntactic sugar and salt features as you can.
+
++   2. Have you ever been victimized by a computer error? For example, were you ever incorrectly denied credit, billed for something you did not purchase, or assigned an incorrect grade in a course? How did you resolve the problem? On the Web, find the most outrageous story you can involving a computer error.
+
++   3. Search the Web for information about educational video games in which historical simulations are presented in an effort to teach students about history. For example, Civilization IV is a game in which players control a society as it progresses through time. Do you believe such games are useful to history students? Does the knowledge gained warrant the hours it takes to master the games? Do the makers of the games have any obligations to present history factually? Do they have a right to penalize players who choose options of which the game writers disapprove (such as using nuclear weapons or allowing slavery)? Do game creators have the right to create characters who possess negative stereotypical traits—for example, a person of a specific nationality portrayed as being stupid, weak, or evil? Would you like to take a history course that uses such games?

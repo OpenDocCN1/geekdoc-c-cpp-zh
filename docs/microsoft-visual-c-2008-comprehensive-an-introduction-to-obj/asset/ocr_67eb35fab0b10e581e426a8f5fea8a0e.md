@@ -1,0 +1,17 @@
+# CHAPTER SUMMARY
+
+» Using structures that hold objects is convenient, but they perform poorly because casting, downcasting, boxing, and unboxing are required. Additionally, compile-time safety is not provided. Generics provide a compromise between the flexibility of creating structures that can handle any object type and the safety of checking for correct data types.
+
+» When the programming logic within methods is the same, writing multiple overloaded versions is inefficient. Instead, you can write a generic method that works with any data type. To create a generic method, you include a type parameter list, which is a list of generic data types contained between angle brackets that follows a generic method's name. The only requirement is that the data type passed to the method works with all the statements coded within the method.
+
+» When the compiler encounters a call to a generic method, it uses type inferencing to determine the generic type in the method from the argument type. When you compile generic C# code, the compiler turns it into IL, which contains placeholders for the actual data types that will be used when a method call is made. This eliminates the boxing that would be necessary with simple data types if the only version of your method accepted an object reference. When you call a generic method, you can use explicit type arguments to indicate the exact type that should be used; insert a type name within angle brackets between the method name and the parentheses that contain the argument list.
+
+» Generic type parameters can be used to declare parameter types, the return type, and local variable types within a method. You can only declare a type parameter once in the type parameter list, but the type parameter can appear any number of times in the method's parameter list. You can also declare multiple type parameters to stand for different types in the same method.
+
+» Like other methods, generic methods can be overloaded. When you create more than one generic method in a program, you can reuse the type parameter names. When you overload generic methods, you risk creating ambiguous method calls, just as you do when you overload nongeneric methods. You can overload a generic method with a nongeneric one, even if they have the same number of parameters.
+
+» Unless every operation in a generic method can be performed on any data type, the method will not compile. When a class implements an interface, it is guaranteed that specific methods are included. A type constraint is a clause that restricts the type of argument that can be supplied to a generic parameter. You can apply multiple constraints to a type parameter using a comma-separated list.
+
+» A generic class describes a class that is not specific to a data type. A declaration for a generic class includes a type parameter list in angle brackets after the class name. You can also include constraints on its type parameters.
+
+» The C# library contains a List<T> class in the System.Collections.Generic namespace; that namespace contains several classes that allow you to create strongly typed collections of data. The List<T> class allows you to use an index to access individual elements, so that it operates like an array. The class contains nearly 40 useful methods, including ones to search and sort the contained list.

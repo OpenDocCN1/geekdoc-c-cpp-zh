@@ -1,0 +1,344 @@
+
+## INDEX
+
+- creating, 853-857
+- doubly linked lists, 858
+- using, 858
+- LinkedList<T> class, 858
+- LinkedLists, 477, 477-480
+- LINQ, 622, 636, 636-639, 657-658
+- overview, 636-639
+- sorting and grouping data, 648-651, 661-663
+- using with Access Database tables, 642-647
+- list(s), linked, 852-858
+- ListBoxes, 490-494, 491
+- List<T> class, 908-912
+- building and searching, 913-916
+- creating objects to use in, 916-917
+- methods, 909
+- modifying build and search program to use, 917-919
+- properties, 908
+- literal constants, 46
+- literal string, 9
+- LNC. See Leszynski naming convention (LNC)
+- local variables, 208
+- locking objects, 693, 703-704
+- logic, 3
+- logical XOR operator (^), 930
+- logic-planning tools, 92-94
+- long data type, 47, 54, 848
+- long data type conversion, 65
+- loop(s), 131-153, 132
+- accumulating totals, 146-147
+- counted, 135
+- definite, 135
+- do loop, 141-143
+- exception handling, 386-388
+- for loop, 138-140, 150-153
+- improving performance, 148-149
+- indefinite, 135
+- infinite, 133
+- inner, 143
+- nested, 143-146
+- outer, 143
+- overview, 132
+- posttest, 143
+- pretest, 143
+- while loops, 133-138, 149-153
+- loop body, 132
+- loop control variable, 133
+- lossless data compression, 736
+
+### M
+
+- machine language, 2
+- main menu, 433
+- Main() method, 11-12, 441-442
+- alternate ways to write, 23-25
+- main window, Forms as, 429-431
+- markup, 762
+- match attribute, 767
+- matrices, 181
+- MaximumSize property, 501
+- menu strips, 502, 502-504
+- MenuStrip Controls, 502-504
+- Message property, Exception class, 376-379
+- MessageBox(es), 416
+- adding functionality to buttons, 423-425
+- creating, 416-422, 446-447
+- MessageBoxDefaultButton values, 420
+- MessageBoxIcon values, 420
+- MessageBoxOptions values, 420
+- method(s), 4, 6, 199-240, 200
+- See also specific methods
+- accessibility, 202
+- ambiguous, avoiding, 231-233
+- called. See called methods
+- calling (invoking), 4, 200, 233-234
+- calling. See calling methods
+- Convert class, 74
+- creating, 251-252
+- generic. See generic methods
+- hiding implementation, 205-206
+- instance, 252
+- interface with object, 6
+- nonstatic, 203, 267
+- output parameters, 221-223
+- overloading, 225-231, 232, 237-238
+- overriding, 286
+- overview, 200-201
+- parameter arrays, 223-225
+- parentheses in names, 4
+- passing arrays to, 215-219
+- passing objects to, 275-276
+- predicate, 909
+- receiving parameters, 234-235
+- reference parameters, 221-223, 235-237
+- requiring a single argument, 207-210
+- requiring multiple arguments, 210-212
+- return type, 203
+- returning values, 212-215, 234-235
+- scope, 204
+- signatures, 226
+- static, 203
+- type, 203
+- value parameters, 219-221
+- with no parameters and no return value, 201-205
+- method body, 10, 201
+- method declarations (method definitions; method headers), 201, 201-203
+- method headers, 10
+- method mode, 471
+- method type, 203
+- Microsoft Office Access, 632, 632-633
+- LINQ queries, 642-647
+- retrieving data from, 639-642
+- Microsoft Visual Studio 2008, 28
+- MinimumSize property, 501
+- minus sign (-)
+- pre- and postfix decrement operators (-), 62
+- subtraction operator, 58
+- mission critical, 372
+- modal dialog boxes, 422
+- modulus (%), 58
+- Monitor class, 693
+- MonthCalendar Control, 494, 494-498
+- mouse events, event handling, 547-549
+- multidimensional arrays, 181
+- multifile assemblies, 206, 931-934, 932
+- multimedia, 735, 735-743
+- adding images to applications, 735-738
+- adding Windows Media Player to applications, 741-743, 748-750
+- creating applications with image and sound, 748-750
+- creating interactive applications using IDE, 738-741
+- creating interactive graphics using IDE, 738-741
+- multiple Exceptions, catching, 379-383, 495-496
+- multiple inheritance, 341
+- multiplication operator (*), 58, 930
+- multithreading, 675-706, 676
+- creating Threads, 698-699
+- overview, 676-678
+- parameterless ThreadStart delegates, 688-689
+- Thread life cycle, 678-684
+- Thread priorities, 689-692
+- Thread properties, 684-688
+- unsynchronized and synchronized threads, 692-698, 699-704
+
+### N
+
+- naked type constraints, 901
+- Name property, Threads, 684
+- named constants, 71
+- defining, 71-72
+- namespaces, 10
+- negotiation, 780
+- nested if statements, 98
+- nested loops, 143-146
+- nested method calls, 215
+- nesting layouts, 828-830
+- .NET Framework types, IntelliSense, 935-937
+- netmodule files, 932, 932-933
+- new operator, 163
+- nodes, 435, 852
+- peeking at, 859
+- popping, 859
+- pushing to top of stack, 859
+- nonlinear data structures, 863
+- nonstatic methods, 203, 267
+- nonvolatile storage, 576
+- normalization, 628
+- not equal to operator (!=), 63, 930
+- NOT operator, 113
+- number format, 57
+- numeric data type, conversion, 64-65
+
+### O
+
+- object(s), 5
+- attributes. See attributes
+- creating, 253-255, 292-294
+- declaring arrays of, 284-290, 296-298
+- declaring arrays of objects, 284-289
+- declaring in Visual Studio IDE, 440
+- default value of, 269
+- GUI. See GUI objects
+- interface with methods, 6
+- invoking, 288
+- locking, 693, 703-704
+- methods. See method(s); See also specific methods
+- passing to methods, 275-276
+- states, 5
+- Object class, 329, 329-334
+- Equals() method, 332-335
+- GetHash() method, 332-333
+- GetType() method, 331
+- ToString() method, 331-332
+- object initializers, 276, 276-279
+- object-oriented programming, 4, 4-7
+- one-dimensional arrays, 181
+- one-time binding, 786
+- one-way binding, 786
+- OnPaint() method, 719-721
+- opacity, 724
+- opening files, 583
+- operands, 58
+- operator(s). See also specific operators
+- arithmetic. See arithmetic operators
+- associativity, 929-930
+- binary, 58-59, 111, 281
+- comparison, 62-63
+- decrement, 62
+- overloading, 280-284
+- precedence, 59, 929-930
+- primary, 930
+- ternary, 111
+- unary, 61, 111, 281, 930
+- operator() method, 282-284
+- operator precedence, 59, 929-930
+- OR logic, 119-121
+- OR operators, 119-121
+- appropriate use, 116
+- Boolean logical inclusive OR, 105, 930
+- combining, 105-107
+- conditional (||), 104-105, 930
+- incorrect use, 116-117
+- order of operation, 59, 929-930
+- orderby operator, 648, 648-649
+- organizing classes, 261-262
+
+### P
+
+- /out compiler option, 28
+- out of scope, 139
+- outer loops, 143
+- output parameters, 221, 221-223
+- output tab, 433
+- overloaded constructors, 295-296
+- overloading methods, 225, 225-230, 237-238
+- ambiguous methods, 232
+- generic methods, 895-896
+- overloading operators, 280-284
+- override keyword, 338-339
+- overriding, 286
+- base class methods, 323-326
+- Padding property, 501
+- Paint event, 719
+- painting, 719, 719-721
+- Panel, 501
+- parallel arrays, 170, 171, 172
+- parameter(s), 9
+- actual, 208
+- formal, 208
+- implicit, 257
+- methods receiving, 234-235
+- output, 221-223
+- passing to constructors, 270-272
+- reference, 221-223
+- value, 219-221
+- parameter arrays, 223-225
+- Parameter Info ToolTip, IntelliSense, 937
+- parameterized type, 888
+- parameterless constructors, 1
+- parameterless ThreadStart delegates, 688-689
+- parent classes, 315
+- parentheses ( ( ))
+- arithmetic expressions, 59
+- combining AND and OR operators, 106-107
+- method names, 4
+- partial keyword, 437
+- Pascal casing, 4
+- passing arrays to methods, 215-219
+- by reference, 217
+- passing by reference, 217
+- path(s), 577
+- path command, changing, 21
+- Peek() method, 859
+- Queue class, 861
+- peeking at nodes, 859
+- peers, 689
+- Pen class, 717, 717-718
+- percent format, 57
+- percent sign (%), remainder operator (modulus), 58
+- performance of loops, improving, 148-149
+- period (.), dot operator, 937
+- permanent storage devices, 576
+- persistent storage, 577
+- PictureBoxes, 487, 487-490
+- pipe (|)
+- Boolean logical inclusive OR, 105, 930
+- conditional OR operator (||), 104, 104-105, 930
+- pixels, 716
+- placeholders, 51, 51-52
+- plus sign (+)
+- add and assign operator (+=), 60, 930
+- addition operator, 58
+- concatenating strings, 53-54
+- postfix increment operator (++), 61
+- prefix increment operator (++), 61
+- PNG. See Portable Network Graphic (PNG)
+- Point objects, 717
+- polygon(s), 734, 734-735
+- Polygon class, WPF graphics, 811-812
+- polymorphism, 6, 6-7, 225
+- Pop() method, 859
+- popping nodes, 859
+- Portable Network Graphic (PNG), 736
+- postfix decrement operators (--), 62
+- posttest loops, 143
+- precedence, 929
+- operators, 59, 929-930
+- precision specifiers, 56
+- predicate(s), usefulness, 919-920
+- predicate delegates, 909
+- predicate methods, 909
+- prefix decrement operators (--), 62
+- preprocessor, 441
+- preprocessor directives, 441
+- pretest loops, 143
+- primary keys, 261, 623, 623
+- identifying, 627-628
+- notation, 629
+- primitive data, 8
+- priorities, 689
+- threads, 689-692
+- Priority property, Threads, 684
+- private access, 202
+- private access modifier, 11
+- private methods, public fields with, 263-266
+- procedural programming, 4-7
+- procedural programs, 4
+- procedure(s), 4. See also method(s)
+- program(s), 2
+- procedural, 4
+- simple, 8-12
+- program comments, 15, 15-16
+- program files, 576
+- programming
+- object-oriented, 4-7
+- procedural, 4-7
+- programming conventions, 14
+- programming languages, high-level, 2-3
+- projection operators, 637
+- prompts, 73
+- properties, 5, 256
+- attached, 780
+- auto-implemented, 259-260, 294

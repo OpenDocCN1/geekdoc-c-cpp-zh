@@ -1,0 +1,9 @@
+![](bbox=[0.21, 0.11, 0.55, 0.48])
+
+Figure 6-33 Output of the BorderDemo2 program
+
+Methods are overloaded correctly when they have the same identifier but their parameter types are different. For example, you could write several methods with the same identifier and one could accept an int, another two ints, and another three ints. A fourth version could accept an int followed by a double int, and another could accept a double followed by an int. Yet another version could accept no parameters. The parameter identifiers in overloaded methods do not matter; it is only the method identifier and parameter list types that cause a method to be overloaded.
+
+Instead of overloading methods, you can choose to use methods with different names to accept the diverse data types, and you can place a decision within your program to determine which version of the method to call. However, it is more convenient to use one method name and then let the compiler determine which method to use. Overloading a method also makes it more convenient for other programmers to use your method in the future. Frequently, you create overloaded methods in your classes not because you need them immediately, but because you know client programs might need multiple versions in the future, and it is easier for programmers to remember one reasonable name for tasks that are functionally identical except for parameter types.
+
+> In this book you have seen the Console.WriteLine() method used with a string parameter, a numeric parameter, and with no parameter. You have also seen it used with several parameters when you use a format string along with several variables. Therefore, you know Console.WriteLine() is an overloaded method.

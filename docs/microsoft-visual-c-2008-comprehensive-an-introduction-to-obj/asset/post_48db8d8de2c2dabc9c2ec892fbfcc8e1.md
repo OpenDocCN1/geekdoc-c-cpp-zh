@@ -1,0 +1,95 @@
+
+## GLOSSARY
+
+- **semantic errors**—the type of logical errors that occur when you use a correct word in the wrong context.
+- **sentinel value**—a value that a user must supply to stop a loop.
+- **sequence structure**—a unit of program logic in which one step follows another unconditionally.
+- **sequential access file**—a data file in which each record is read in order based on its position in the file; usually the records are stored in order based on the value in some field.
+- **serialization**—the process of converting objects into streams of bytes.
+- **set accessors**—methods in properties that allow use of the assignment operator with a property name.
+- **setter**—another term for a class property’s set accessor.
+- **short**—an integral data type that can hold a signed numeric value in two bytes.
+- **short-circuit evaluation**—the C# feature in which parts of an AND or OR expression are evaluated only as far as necessary to determine whether the entire expression is true or false.
+- **side effect**—an unintended consequence of an operation.
+- **signature**—a method’s name and parameter list.
+- **significant digits**—specifies the mathematical accuracy of the value.
+- **single-dimensional array**—an array whose elements you can access using a single subscript. Also see one-dimensional array.
+- **singly linked list**—a list that begins with a reference to the first node, and in which each node contains a reference to a single next node; the list ends when a node’s link is null. Contrast with doubly linked list.
+- **snap lines**—lines that appear in a design environment to help you align new Controls with others already in place.
+- **Solution Explorer**—a portion of the Visual Studio IDE that allows you to view and manage project files and settings.
+- **Sort() method**—a member of the System.Array class that arranges array items in ascending order.
+- **source code**—the statements you write when you create a program.
+- **stack**—a specialized form of linked list in which nodes are added or removed only from the top of the list. Contrast with queue.
+- **standard numeric format strings**—strings of characters expressed within double quotation marks that indicate a format for output.
+- **start tags**—XML document element delimiters; they begin with a left angle bracket (<).
+- **StartsWith()**—a String method that returns true if the object string starts with the characters contained in the argument string.
+- **starvation**—a state that occurs when a Thread cannot make any progress because of the priorities of other Threads.
+- **state of an object**—the collective value of all of an object’s attributes at any point in time.
+- **static**—a keyword that indicates that a method will be executed through a class and not by an object.
+- **step value**—the amount by which a loop control variable is altered on each iteration, especially in a for loop.
+- **storyboard**—a series of drawings that depicts the general plot outline of a movie or animation.
+- **stream**—a pipeline or channel through which bytes are input from and output to a file.
+- **string**—a data type that can hold a series of characters.
+- **strongly typed**—describes a language in which severe restrictions are placed on what data types can be mixed.
+- **struct**—a C# data type that is similar to a class that is typically used to encapsulate small groups of related values.
+- **Structured Query Language (SQL)**—the most common language that database administrators use to access data in their tables.
+- **stylesheets**—documents that specify how to render data stored in an XML document.
+- **subclass**—a derived class; a child class; a class that has inherited from a base class.
+- **subscript**—an integer contained within square brackets that indicates the position of one of an array's elements. Also see index.
+- **superclass**—a base class; a parent class; a class that is the basis for inheritance.
+- **sweep angle**—the number of degrees over which an arc is drawn.
+- **switch**—a keyword that starts a switch structure.
+- **switch expression**—a condition in a switch statement enclosed in parentheses.
+- **switch structure**—tests a single variable against a series of exact matches.
+- **syntactic sugar**—describes any programming construct that makes programs easier to read and write.
+- **syntax**—the set of grammar rules in a programming language.
+- **syntax error**—an error that occurs when a programming language is used incorrectly.
+- **System.Array**—a built-in class that defines fields and methods that belong to every array.
+- **System namespace**—a scheme built into the C# compiler that holds commonly used classes.
+- **table**—a name frequently used by mathematicians when referring to an array. Also see matrix.
+- **tables**—database files, so called because their contents are arranged in rows and columns.
+- **tags**—the markup indicators used in XML and XAML.
+- **ternary**—describes an operator that requires three arguments.
+- **this reference**—the reference to an object that is implicitly passed to an instance method of its class.
+- **thread**—the flow of execution of one set of program statements.
+- **Thread class**—a class used to create threads in addition to an application's main thread.
+- **ThreadPriority enumeration**—a defined list of thread priorities in C#.
+- **thread scheduling**—the process by which an operating system allocates processor time to each running thread.
+- **thread synchronization**—the process of excluding all but one thread from an object to avoid timing errors when accessing data.
+- **ThreadStart delegate**—a method that a Thread executes.
+- **timeslicing**—the concept of sharing processor time.
+- **TLA**—a three-letter abbreviation for three-letter abbreviation; it is the most popular type of abbreviation in technical terminology.
+- **token**—a block of text within a string that represents an entity or field.
+- **Toolbox tab**—a portion of the Visual Studio IDE that contains controls you can drag onto a Form so that you can develop programs visually, using a mouse.
+- **transition**—the changes that occur for the duration of an animation.
+- **transitive**—inheriting all the members of one's ancestors.
+- **tree**—a nonlinear data structure in which each node contains multiple self-referential links. Also, a metaphor used to describe the structure of an XML document.
+- **triggers an event**—causes an event to occur. Also see fires an event and raises an event.
+- **try block**—a block that contains code that might create exceptions you want to handle.
+- **two-dimensional arrays**—multidimensional arrays that have two or more columns of values for each row.
+- **two-way binding**—binding that exists when a change in a source causes a change in the target, and any change in the target causes a change in the source. Contrast with one-way binding.
+- **type constraint**—a clause that restricts the type of argument that can be supplied to a generic parameter in a generic method or class.
+- **type inferencing**—the act performed by a compiler when it uses the argument type in a call to a generic method to determine the method’s generic type.
+- **type parameter list**—a list of generic data types contained between angle brackets that follows the name of each generic method and generic class.
+- **type precedence**—a hierarchy of data types used to determine the unifying type in arithmetic expressions containing dissimilar data types.
+- **uint**—an integral data type that can hold an unsigned numeric value in four bytes.
+- **ulong**—an integral data type that can hold an unsigned numeric value in eight bytes.
+- **unary operators**—operators used with one operand.
+- **unboxing**—the process of converting an object reference into a simple type.
+- **Unicode**—a 16-bit coding scheme for characters.
+- **Unified Modeling Language (UML)**—graphical tools that programmers and analysts use to describe systems.
+- **unifying type**—the type chosen for an arithmetic result when operands are of dissimilar types.
+- **unreachable**—describes code statements that can never execute under any circumstances because the program logic “can’t get there.” Also see dead code.
+- **ushort**—an integral data type that can hold an unsigned numeric value in two bytes.
+- **using clause, or using directive**—code that declares a namespace.
+- **value parameter**—a parameter to a method that receives a copy of the value passed to it. Contrast with reference parameter and output parameter.
+- **value types**—data types that hold a value; they are predefined types such as int, double, and char. Contrast with reference type.
+- **var**—a data type that creates an implicitly typed variable.
+- **variable**—a named location in computer memory that can hold different values at different points in time.
+- **variable declaration**—the statement that names a variable; it includes the data type that the variable will store, an identifier that is the variable’s name, an optional assignment operator and assigned value when you want a variable to contain an initial value, and an ending semicolon.
+- **verbatim identifier**—an identifier with an @ prefix.
+- **version attribute**—in an XML document, the attribute that specifies the XML version used by the document.
+- **virtual method**—a method whose behavior is determined by the implementation in a child class.
+- **visible**—describes a class member that has not been hidden.
+- **void**—a keyword that indicates that a method does not return any value when called.
+- **volatile**—the type of computer storage that is lost when power is lost.
