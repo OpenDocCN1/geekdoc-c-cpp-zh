@@ -1585,6 +1585,7 @@
 +   [现代 C++ 编程速成课程：通过实用示例和实践项目掌握 C++17 和 C++20](docs/modern-c-programming-crash-course-master-c17-and-c20-with-ha/README.md)
 +   [现代 C++ 编程学习路径：如何通过现代最佳实践掌握 C++？](docs/modern-c-programming-learning-path-how-can-you-master-c-with/README.md)
 +   [现代 C++ 教程：C++11／14／17／20 快速上手](docs/modern-c-tutorial-c11141720-on-the-fly/README.md)
++   [现代 C++23 快速启动高级指南：高级编程包括可变参数模板、lambda、异步 IO、多线程和线程同步](docs/modern-c23-quickstart-pro-advanced-programming-including-var/README.md)
 +   [C++ 现代 CMake：轻松构建前沿技术](docs/modern-cmake-for-c-effortlessly-build-cutting-edge/README.md)
 +   [现代计算金融：基于 C++ 专业级实现的 AAD 与并行模拟](docs/modern-computational-finance-aad-and-parallel-simulations-wi/README.md)
 +   [现代计算金融：衍生品与 xVA 脚本编程 2](docs/modern-computational-finance-scripting-for-derivatives-and-x/README.md)

@@ -1,0 +1,3 @@
+And then, we pass the PoolAllocator as a template argument to which allows the vector to use the custom allocator for managing its memory. Here, the std::vector allocates memory for Particle objects using the custom memory pool, reducing the overhead associated with dynamic memory allocation.
+
+In short, we can significantly reduce the overhead associated with dynamic memory allocation and optimize memory usage for situations like real-time systems or high-performance computing, where performance and resource control are critical.
