@@ -1537,6 +1537,7 @@
 +   [C & C++ Linux 内存诊断内存思维](docs/memory-thinking-for-c-c-linux-diagnostics/README.md)
 +   [C & C++ Windows 诊断的内存思维](docs/memory-thinking-for-c-c-windows-diagnostics/README.md)
 +   [C & C++ Windows 诊断的内存思维：仅描述幻灯片](docs/memory-thinking-for-c-c-windows-diagnostics-slides-with-desc/README.md)
++   [元算法学：健壮、低成本、高质量系统的模式](docs/meta-algorithmics-patterns-for-robust-low-cost-high-quality-/README.md)
 +   [肿瘤微环境中的代谢编程与免疫抑制](docs/metabolic-programming-and-immune-suppression-in-the-tumor-mi/README.md)
 +   [Metal 教程：Metal 游戏引擎开发入门指南，第 1 版](docs/metal-by-tutorials-beginning-game-engine-development-with-me/README.md)
 +   [Metal 教程（第二版）：使用 Metal 的游戏引擎开发入门指南](docs/metal-by-tutorials-second-edition-beginning-game-engine-deve/README.md)

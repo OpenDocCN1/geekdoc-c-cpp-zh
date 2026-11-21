@@ -1,0 +1,11 @@
+![](bbox=[0.26, 0.09, 0.74, 0.16])
+
+![](bbox=[0.26, 0.17, 0.74, 0.45])
+
+Figure 2.2 Variable-sequence-based parallelism by task example. In (a) the length of the boxes Task A, Task B, Task C, and Task D are proportional to the processing time required to complete each task. In (b), a four-processor design is shown. Two of the processors are used to perform Tasks A and C, which happen to take a similar time to process as the time the other two processors require to perform Tasks B and D. In this example, our sequential variability is such that Task C requires output from Task A, and Task D requires output from Task B, with no other dependencies. See text for details
+
+The queue-based parallelism by task shown in Figure 2.1 is very simple. Each processor—one, two, and four are shown in Figures 2.1a, b, and c, respectively—can perform every task in the pipeline. This requires either replication of code or multi-processor access to the same code, and in general is not a poor design choice. However, in some cases, depending on the overall system architecture, a more complicated processor design, where individual processors have access to different sets of codes and thus perform different operations, is desirable. This type of scheduling is discussed in more detail in Section 2.2.3.
+
+A second simple pattern for parallelism by task is the variable-sequence-based pattern as shown in Figure 2.2. There is sequence variability whenever a larger pipeline can be split into two or more smaller pipelines—even as individual tasks—that can proceed independently of each other. An example may be an automatic speech recognition (ASR) system in which A is a determination of amplitude (loudness), B is an assessment of spectrum peaks in the voice, C is a determination of mood (e.g., anger), and D is an assessment of gender/nationality/regionality. A simple ASR engine may determine C based on A but not B, and determine D based on B but not A. Such a simplified ASR pipeline matches the example of Figure 2.2.
+
+Just because you can do something does not mean you should. Why would we select the architecture in Figure 2.2 over the architecture in Figure 2.1, even with the reduced number

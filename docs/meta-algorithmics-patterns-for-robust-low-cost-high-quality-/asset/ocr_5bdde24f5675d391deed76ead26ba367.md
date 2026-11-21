@@ -1,0 +1,14 @@
+very timely feedback allowed me to send a second draft to Wiley (before deadline! I’ve heard that “never happens” from my friend and fellow author Bob Ulichney), where otherwise a very sloppy, choppy first draft would have had to suffice. Thanks to Marie Vans for her extra pair of eyes on the proofs.
+
+On the science of meta-algorithmics, big thanks go to Sherif Yacoub, who framed out several of patterns with me more than a decade ago. His analytical and design expertise greatly affected Chapter 7 in particular. I’d also like to thank Xiaofan Lin for excellent collaboration on various meta-algorithmic experiments (part of speech tagging and OCR, for example), not to mention his great leadership on voting patterns. My friend and colleague Igor Boyko worked with me on early meta-algorithmic search approaches. Yan Xiong also worked on several of the original experiments, and in particular discovered hybrid ways to perform journal splitting. John Burns led the team comprising all these ibersmart researchers, and was tremendously supportive of early work.
+
+I would be remiss at best to fail to mention Doug Heins, my friend and confidant, who has the most meta-algorithmic mind of anyone I know. That’s right, it has improved accuracy, robustness and cost (yes cost—I owe a lot to him, but to date he has not charged me!). My deep thanks also to Dave Wright, who has extended meta-algorithms to fantasy football and other areas. In addition to his great insights from the kernel meta-algorithmic text classification work, Dave continues to be a source of wisdom and perspective for me.
+
+I can only begin to thank all my wonderful collaborators in the various domains—imaging to security to biometrics to speech analysis—covered in this book. Particular mention, however, goes to Guy Adams, Stephen Pollard, Reed Ayers, Henry Sang, Dave Isaacson, Mary Lutges, David Auter, Dalong Li and Matt Gaubatz. I wish to separately thank Margaret Sturgill, with whom I have collaborated for 18 years in various hybrid system architecture, classification and imaging projects.
+
+Finally, a huge thanks to my many supportive friends, including Dave Barry (the man of positive energy), Jay Veazey (the wise mentor and font of insight), Joost van Der Water, Dave Klaus, Mick Keyes, Helen Balinsky, Gary Disposi and Ellis Gayles, who have encouraged me throughout the book creation process. I hope this does not disappoint!
+
+If you perform a Tessellation and Recombination pattern on the above paragraphs, the output would be quite obvious. I am a lucky man indeed. Thanks so much!
+
+Steve Simske
+17 April 2013

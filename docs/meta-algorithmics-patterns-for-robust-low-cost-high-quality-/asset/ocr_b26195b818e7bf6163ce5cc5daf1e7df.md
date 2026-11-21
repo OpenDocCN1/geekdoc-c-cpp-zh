@@ -1,0 +1,17 @@
+be performed before (or after) binarization and before any character recognition has been performed. Warp detection is readily performed, for example, using the following steps:
+
++   1. Partition the image into sections, typically 100–400 (e.g., 10–20 rows and columns in the image).
+
++   2. For each partition, or subregion, create a histogram of the intensity values. Determine if the histograms are indicative of text or other structured content such as tables, by computing the bimodality of the histogram. Text and tabular regions, which typically have bimodal intensity histograms and relatively short mean run lengths of dark pixels, can be used directly to determine warp. Nontabular regions instead must be converted to their edge maps before determining warp, since the edges of images, logos, and so on, will be used to determine warp.
+
++   3. Hough transform methods are used on the intensity values of the text and tabular regions, and on the edges of the nontabular regions, to provide the primary orientation angles of the content. If these are not orthogonal, or if there are not sharp peaks in the angle histograms, then warp is likely present in the image.
+
+If warp is present, dewarping is performed (Ezaki et al., 2005). Next, document skew and orientation are detected and, where appropriate, corrected. Orientation detection accuracy is improved if the language family is understood.
+
+The domain-specific work of OCR is then performed. Language identification is used to reduce the relevant character set (in ASCII/Unicode), greatly reducing the errors that occur if the character sets of multiple languages are being simultaneously classified. Font identification can be used to further reduce character errors. Font identification includes the determining the font style (e.g., serif vs. sans-serif) and the font family (e.g., Courier, Times Roman, or Arial). Once this is established, special character (symbol, boldface, italics, underline, superscript, subscript) identification and tagging can be much more accurately assessed. Symbolic fonts are identified and with increasing accuracy distinguished from logos, equations, and other special glyphs.
+
+At this stage, OCR has been successfully performed. However, modern OCR engines have incorporated significant additional analysis technologies over the past decade. For example, OCR engines are increasingly proficient at properly segmenting the text components in mixed-language documents; for example, extracting Spanish terms from predominantly German-language text.
+
+OCR engines also incorporate specialized identification technologies, including table recognition and table field extraction, form recognition and indexing, mathematical equation recognition, logo brand identification, and graphics recognition. OCR engines output this data along with all of the logical zoning information: connected component bounding box and polygon information, column aggregation, and even article extraction (flowed text identification and stitching).
+
+Each of the OCR analyses can be performed with varying degrees of parallelism. For example, upfront the captured images can be processed as separate pages for multi-page documents, or different partitions of a single page image. Once text regions have been identified, they can be morphologically analyzed separately. Tables, document-internal forms, and other specialized document zones can be processed in dedicated parallel pipelines. In addition, document

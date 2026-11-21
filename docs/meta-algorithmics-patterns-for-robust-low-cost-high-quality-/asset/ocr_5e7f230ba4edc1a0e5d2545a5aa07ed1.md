@@ -1,0 +1,17 @@
+where $n_{subimages}$ is the number of subimages, $t_{proc(mean)}$ is the mean processing time, and $t_{proc(max)}$ is the maximum processing time.
+
+Table 5.7 shows that this ratio of mean/maximum processing time reduces EP from 2, 4, and 8 to 1.786, 1.881, and 3.241, respectively. This means the percent throughput improvement, designated %TI, is significantly less than the predicted value for each set of subimages. The value %TI is defined as
+
+%TI = \(\left( \frac{EP - 1}{EP} \right) \times 100\%.\)
+
+The actual values for %TI are 44.0%, 46.8%, and 69.2%, respectively, for two, four, and eight subimages. These values are only 10.2% higher, on the mean, than the *structural-reframing*-related throughput improvement percentages of 33.2%, 51.1%, and 60.9%, respectively, for two, four, and eight subimages (Tables 5.3, 5.4, and 5.5). Thus, in this example, structural reframing and actual parallel processing itself have similar relative improvements on throughput.
+
+I have gone into great detail in this example for another reason. In illustrating the different relative impact of structural reframing on the processing time for different document image processing tasks—for example, the generally negative effect of subimage processing on thresholding time versus the highly positive impact of subimage processing on segmentation and classification time—I wish to emphasize the importance of domain expertise in the parallelization process. The need for domain expertise extends to the decision of how many subimages to form in order to not affect the accuracy of the important document image processing output. Applying domain knowledge and the data obtained to the current example, the following overall design recommendations are made:
+
++   1. Thresholding and skew detection will be performed on the entire image before any subimage formation. When a global threshold is employed, it makes sense to use all of the image data for the threshold determination, since by the *central limit theorem* a better estimate of the means of each of the peaks will be obtained. The same argument holds for skew determination, and is appropriate since we assume the individual document has only one skew angle. In addition, performing skew detection on the entire image actually improves throughput over the four and eight subimage cases.
+
++   2. Before segmentation and classification, subdivide the image into eight subimages and then perform the associated document image processing. We do not further subdivide (e.g., into 16 subimages) as the data in Table 5.3 indicate that this will not further improve throughput. Moreover, at some point, the subimages will be small enough that segmentation and classification will become less accurate.
+
+It should be noted that a global threshold will not always be the right approach. In cases of nonuniform illumination or image background, a local threshold may be employed. It should also be noted that the optimum subdivision is in general a function of the computing device's capabilities and the image size. For images of approximately the same size processed on the same device, the optimal subdivision is consistent.
+
+Given these recommendations, the architecture for the document image processing task is given in Figure 5.7. Using this architecture, all document image processing tasks are

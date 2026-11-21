@@ -1,0 +1,7 @@
+![](bbox=[0.315, 0.095, 0.645, 0.555])
+
+Figure 2.4 Recursively scalable task parallelism example of Figure 2.3 with cost of unwrapping/rewrapping (numbers on arrows) and processing (numbers in boxes) indicated on each path and node. The selected nodes are shaded. The total cost is [6+42] + [8+3+4+3+3+6+4+3+4+3+5] + [7+3+3+3+3+5+6+6+5+1] + [9+46] = 48 + 38 + 41 + 55 = 182, or a reduction of 21.9% over the largest Task A (223) or a reduction of 11.6% over the use of the first layer of subtasks A1, A2, A3, A4, which is [6+42] + [8+34] + [7+54] + [9+46] = 206
+
+parallelism that effectively maps a single, highly parallel representation of a task to many like subtasks. The greater relative complexity of the pattern shown in Figures 2.3 and 2.4 is provided by the recursion capabilities. The recursive nature of the pattern extends to the manner in which each task associates with each of its subtasks. The association includes (1) a list of subtasks; (2) the means to unwrap the data and operations in the invoking task to create input for each of the subtasks, which includes in some cases the replication of data; (3) the means to perform the subtasks; and (4) the means to rewrap the output of each subtask to create the full task output.
+
+These associations are directly related to the costs shown in Figure 2.4. Note that the shaded boxes in Figures 2.4 are the levels of parallelism by task chosen for the overall deployment. Turned sideways, it can be seen that Figure 2.4 is actually a tree structure and so the optimal
