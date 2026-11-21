@@ -1605,6 +1605,7 @@
 +   [MS Course 10266A 使用 Microsoft Visual Studio 2010 的 C# 编程 培训版 卷 2](docs/ms-course-10266a-programming-in-c-with-microsoft-visual-stud/README.md)
 +   [多臂老虎机分配指数](docs/multi-armed-bandit-allocation-indices/README.md)
 +   [多臂老虎机分配指数：Gittins /多臂老虎机分配指数](docs/multi-armed-bandit-allocation-indices-gittinsmulti-armed-ban/README.md)
++   [多核与GPU编程：集成方法（第2版）（第2部分，共3部分，讲座）](docs/multicore-and-gpu-programming-an-integrated-approach-second-/README.md)
 +   [多生物序列对齐：评分函数、算法与评估 (Wiley 生物信息学丛)](docs/multiple-biological-sequence-alignment-scoring-functions-alg/README.md)
 +   [使用 SAS 进行多重比较与多重检验（第二版）](docs/multiple-comparisons-and-multiple-tests-using-sas-second-edi/README.md)
 +   [R语言多因子分析示例](docs/multiple-factor-analysis-by-example-using-r-chapman-hallcrc-/README.md)

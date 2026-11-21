@@ -1,0 +1,11 @@
+![](bbox=[0.196, 0.106, 0.846, 0.296])
+
+# FIGURE 6.8 The computation conducted by the vector addition code in Listing 6.5.
+
+above devices comply to IEEE 754,11 but this does not guarantee that the GPU-generated results will match the CPU ones, as modern CPUs tend to exceed the requirements of IEEE 754 in terms of accuracy. It is obvious that such checks should not be carried over to the production version of a software system.
+
+GPUs follow a different paradigm from CPUs in the architectural design of their memory subsystem. In order for CPUs to operate at full speed, they need to have quick access to seemingly random data locations in main memory. Contemporary main memory technology (DDR4 and even DDR5 RAM) is relatively slow, thus requiring the incorporation of big on-chip memory caches (multiple levels of caches are a common feature). For example, AMD’s Ryzen 9 5950X has a total of 73 MiB of on-chip cache, organized in three levels.
+
+On the other hand, GPUs as part of their job to filter and transform huge amounts of graphical information need to process big collections of contiguous data that are to be read and operated upon once, without requiring that they are kept on chip for subsequent operations. This means that GPUs benefit from big data buses and they can do with small or no on-chip cache memories. This picture has changed slightly since the introduction of CUDA, with on-chip memories getting bigger and incorporating caches in order to more efficiently support generic computation.
+
+The biggest discrepancy between CPU and GPU memory organizations lies in the fact that the GPU memory hierarchy is not transparent to the programmer. GPUs have faster on-chip memory which occupies a separate address space than the off-chip one. CUDA programs can – and should – take advantage of this faster memory by moving frequently used data to it. CPU programs can be designed to exploit cache locality (e.g., by restricting the amount of data they work on at a time, so that they all fit in the cache), but in the GPU world we have to explicitly manage data movement between the two types of memory.
