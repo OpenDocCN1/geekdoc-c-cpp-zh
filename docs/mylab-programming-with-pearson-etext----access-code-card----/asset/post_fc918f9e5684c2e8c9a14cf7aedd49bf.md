@@ -1,0 +1,316 @@
+
+- Standard Library 203
+- class string 493
+- cout object 660
+- deque class template 663
+- exception classes 759
+- exception hierarchy 758
+- function objects 781
+- headers 214, 986
+- list class template 659
+- map class template 672
+- multimap class template 670
+- multiset class template 665
+- priority_queue adapter class 677
+- queue adapter class templates 676
+- set class template 668
+- stack adapter class 673
+- vector class template 651
+- standard output object (cout) 451
+- standard output stream (cout) 19
+- standard output stream object (cout) 600
+- standard string libraries 565
+- Standard Template Library 639
+- "vector" function of the computer 7
+- state bits 569
+- statement 41, 69
+- statement spread over several lines 56
+- statement terminator (;) 41
+- break 175, 178, 198
+- continue 178, 198, 199
+- do...while 168, 169, 190
+- for 159, 161, 190
+- if 53, 56, 190, 191
+- if...else 190
+- return statement 393
+- switch 169, 176, 190
+- throw 382
+- try 319
+- while 158, 168, 190, 191
+- static array initialization 292
+- static array initialization and automatic array initialization 292
+- static binding 527
+- static_cast<int> 173
+- static data member 300, 418, 419
+- static data member cracking the static data of objects of class 421
+- static data storage 419
+- static keyword 227
+- static linkage specifier 945
+- static member object 394, 996
+- static local variable 229, 231, 291, 694
+- static member 419
+- static member function 419
+- static storage 225
+- static storage duration 226, 228, 228
+- static storage-class specifier 225
+- static_cast 143, 184
+- static_cast (compile-time type-checking) 281
+- static_cast operator 132
+- status bits 589
+- std namespace 850
+- std::cin 46
+- std::cout 41
+- std::endl stream manipulator 47
+- __STDC__ predefined symbolic constant 992
+- <cstring> header 213, 742, 758
+- StopWatch 27
+- "sticky" setting 382
+- sticky setting 167, 183
+- STL 639
+- stream insertion types 657
+- stream function 870
+- stof function 870
+- stof function 870
+- stoi function 870
+- stol function 870
+- stoll function 870
+- storage alignment 881
+- storage duration 225
+- dynamic 226
+- static 226
+- thread 226
+- thread 226
+- storage unit specifiers 225
+- extern 225
+- mutable 225
+- register 225
+- static 225
+- storage-class specifier 897
+- stoul function 870
+- stoull function 870
+- str member function 868
+- str stream class of class stringstream 867
+- strstream 867
+- straight-line form 50, 51
+- straight-line 151
+- strcat function of header <cstring> 903, 905
+- strchr 915
+- strcmp function of header <cstring> 903, 906
+- strcpy function of header <cstring> 904
+- strcspn function of header <cstring> 915, 916
+- stream 574
+- stream extraction operator 566
+- stream insertion operator << ("put to") 466, 55, 246, 434, 440, 462, 566, 69, 268, 460, 466
+- stream I/O class hierarchy 601
+- stream input 566, 569
+- stream input/output 40
+- stream insertion operator << ("put to") 42, 43, 48, 246, 434, 440, 462, 566, 604, 493
+- stream manipulator 47, 167, 573, 581, 601
+- stream insertion operators 133
+- boolalpha 183, 585
+- dec 574
+- fixed 133, 584
+- hex 575
+- internal 375, 581
+- left 167, 580
+- noboolalpha 585
+- noshowbase 589
+- noscientific 579
+- noshowpoint 574, 579, 581
+- nouppercase 579, 585
+- oct 574
+- right 580
+- scientific 584
+- setbase 574
+- setfill 375, 382, 582
+- setprecision 133, 167, 574
+- setw 167, 586
+- showbase 583
+- showpoint 133, 579
+- showpos 581
+- std::endl (end line) 47
+- stream of characters 41
+- stream operation failed 41
+- stream operation failed 589
+- stream output 566
+- string header 213
+- string class 461
+- size function 616
+- string assignment 851, 852
+- string assignment and concatenation 852
+- string concatenation 809
+- string class 72, 434, 437, 851
+- at member function 438
+- size member function 93
+- substring member function 95, 437
+- string class copy constructor 850
+- string class from the Standard Library 213
+- string concatenation 853
+- string concatenation 851, 875
+- string constant 588
+- string conversion function 910
+- atof 911
+- atoi 912
+- atol 912
+- strtod 913
+- strtol 913
+- strtoul 914
+- string header 859
+- string find member functions 859
+- <string> header 72, 850, 85
+- string insert functions 863
+- string insert member function 863
+- string iterators 875
+- string length 909
+- string literal 41, 358
+- string member functions 203
+- string objects 203
+- empty string 77
+- initial value 77
+- string of characters 41
+- string operations 41
+- strchr 916
+- strcspn 916
+- strpbrk 917
+- strrchr 917
+- strspn 917
+- strstr 917
+- strlen 919
+- string stream processing 867
+- string::npos 861
+- strings as full-fledged objects 358
+- Strings library 393
+- Strings Ending with Ed 931
+- strlen function 904, 909
+- strcat function 903, 905
+- strcmp function 904, 906
+- strcpy function 903, 904
+- Stroustrup, B. 10
+- strpbrk 915, 917
+- strrchr 915, 917
+- strspn 917
+- strstr 915, 918
+- strtod 910, 912
+- strtok function 904, 908
+- strtol 911, 913, 913
+- strtoul 911, 914
+- struct 880, 914
+- structure 880, 987
+- structure definition 880, 984
+- structure members default to private 880
+- structure name 880
+- structure type 880
+- structured program 186
+- structured programming 5, 105, 107, 180
+- structured programming summary 186
+- Inheritance Hierarchy 515
+- Student-poll-analysis program 515
+- subclass 483
+- subobject of a base class 956
+- subproblem 249
+- subscript 279
+- subscript operator 279
+- subscript operator 664
+- subscript operator [] 853
+- subscript operator [] used with strings 851
+- subscript out of range for map 671
+- subscript through a vector 657
+- subscripted name used as an rvalue 458
+- subscribing 662
+- subscribing with a pointer and an offset 357
+- substr 856
+- substring member function of class string 95, 856
+- substring member function of string 437
+- substr 470
+- substring length 470
+- subscripting of string 856
+- using one pointer from another 353
+- subtraction 7, 49, 50
+- sum of the elements of an array 286
+- Summing an Averaging Elements in a List 815
+- Summing Integers 196
+- summing integers with the for statement 164
+- superclass 483
+- supermarket simulation 817
+- survey 289, 291
+- swap algorithm 711, 731
+- swap member function of class string 856
+- swap member function of containers 642
+- swap member function of list 662
+- swap ranges algorithm 710, 711, 731
+- swapping strings 856
+- swapping two strings 856
+- swapping values 855
+- switch 178, 553
+- switch multiple-selection statement 169, 176, 190
+- switch multiple-selection statement activity diagram with break 177
+- symbol 850
+- symbol values 973
+- symbolic constant 986, 987, 989, 999
+- symbolic constant NDEBUG 922
+- symbolic constant PI 988
+- symmetric key encryption 875
+- symmetric operation of an encryptor and a decryptor 590
+- syntax error 730
+- syntax error 41
+
+### T
+
+- tab 56
+- tab escape sequence \t 175
+- tab key 41
+- table sub 42
+- table of values 304
+- table compute 27
+- table format 242
+- Tabular Output exercise 152
+- tail of a list 821
+- tail of a queue 778, 799
+- tail pointer 821
+- tails 21
+- takes function 205
+- tangent 205
+- tape 600
+- Target-Heart-Rate Calculator 103
+- Tax Payers Alternatives 199
+- TCP (Transmission Control Protocol) 28
+- TCP/IP 28
+- technical publications 32
+- Telephone Number Word Generator 656
+- tellg function of istream 607
+- tellp function of ostream 607
+- template 778, 781, 987
+- template argument specifier for a type parameter 773
+- dependent name 796
+- template definition 347
+- template keyword 346
+- template keywords 346, 767
+- template parameter 767
+- template parameter list 246
+- template object 467
+- temporary value 132, 212
+- terminate 7
+- terminate a loop 126
+- terminate a program 754
+- terminate normally 604
+- terminating a program 42
+- terminating condition 250
+- terminating null character 359, 360, 865, 904, 909
+- terminator right brace (}) of a block 288
+- termination condition 291
+- termination housekeeping 393
+- termination of exception handling 745
+- termination phase 125
+- termination test 255
+- ternary conditional operator (? :) 254
+- ternary operator 113
+- test 678
+- test characters 213
+- test state bits after an I/O operation 569
+- Testing Characters with the <cctype> Functions 929
+- text analysis 933
+- text editor 605
+- text file 621
+- text processing program 39
+- text substitution 988
+- The "FairTax" 199

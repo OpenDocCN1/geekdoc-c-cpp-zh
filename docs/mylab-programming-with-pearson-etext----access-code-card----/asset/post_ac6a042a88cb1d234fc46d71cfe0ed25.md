@@ -1,0 +1,312 @@
+
+- include guard 378, 380
+- #include <cstdlib> 133
+- #include <cstring> 40
+- #include preprocessor directive 986
+- #include preprocessor directive 210
+- insertion algorithm 716, 717, 732
+- including a header multiple times 380
+- increment a pointer 353
+- instance class variable 158, 162
+- increment an iterator 648
+- increment operator 445
+- incrementing 340, 340
+- indefinite repetition 125
+- indentation 56, 110, 114
+- independent software vendor (ISV) 111, 111
+- index access 279
+- indexed list 662
+- indexed list 821
+- indirect base class 485
+- indirect derivation 444
+- indirect object 356, 550
+- indirection operator (*) 337, 340
+- inefficient reference a value 335
+- inefficient sorting algorithm 834
+- inequality 946
+- inequality operator (!=) 454
+- inequality operator keywords 946
+- infinite loop 117, 131, 155, 162, 249
+- infix expression 816
+- infix notation 816
+- infix-to-postfix conversion algorithm 816
+- Infix-to-Postfix Conversion 816
+- inheritance 16
+- inheritance constructors 510
+- inheritance constructors from base class 510
+- inherit implementation 560
+- inherit implementation 560
+- inherit members 533, 560
+- inherit members of an existing class 483
+- Inheritance
+- inherently for university
+- communityMembers 484
+- inheritance 16, 379, 385, 483, 485
+- examples 484
+- hierarchy 527
+- inheritance vs. interface inheritance 536
+- multiple 950
+- relationships of the I/O-related classes 567, 601
+- virtual inheritance 957
+- inheriting interface vs inheriting implementation 560
+
+- initial size 198
+- initial state in the UML 186
+- initial value of a control variable 158, 159
+- initialization phase 125
+- initialize a pointer 336
+- initialize pointer to nullPtr (null pointer) 786
+- initializer 282
+- initializer list 282, 359
+- initializer_list 725
+- Initializer_list class template 158
+- initializing an array's elements to zeros and printing the array 282
+- initializing multidimensional arrays 304
+- initializing the elements of an array with a declaration 283
+- inline 237, 465, 989
+- inline function 236
+- inline function 387
+- inline function to calculate the area of a cube 237
+- inline keyword 236
+- inner_block 238
+- inner_product algorithm 732
+- input iterators algorithms 50
+- input_pair 804, 810
+- inorderTraversal 810
+- inplace_merge algorithm 715, 732
+- input a line of text 571
+- input and output stream iterators 645
+- input device 6
+- input from string in memory 214
+- input function 646, 648, 696, 699, 702, 705, 713, 716
+- input line of text into an array 369
+- input/output (I/O) 203
+- input/output library functions 214
+- input/output of objects 108
+- input/output stream 108
+- input/output stream header <iostream> 40
+- sequence 645
+- input stream 569, 570
+- input stream object 470
+- input stream object (cin) 46
+- input unit 6
+- Inputting Decimal, Octal and Hexadecimal Values 397
+- inserting from strings into memory 867
+- insert function of associative containers 667, 671
+- insert member function of class string 868
+- inserting number function of containers 642
+
+- insert number function of sequence 657
+- Insert-Delete-Anywhere in a Linked List 820
+- insert function template 713
+- insertion 778
+- insertion at back of vector 650
+- insertion sort 832, 834, 842, 843
+- insertion sort algorithm 832
+- insertion sort algorithm 832
+- insertion efficiency 825
+- insertion of a class 75
+- instant access processing 621
+- instant message 4
+- instant-access application 611
+- instantiation 19
+- instantiation cycle 374
+- instructor resources for C++ How to Program, 9e xxxi
+- int 41, 46, 211
+- int & 836
+- int operands promoted to double 132
+- integer 41, 45, 154
+- integer constant 434
+- Integer class definition 755
+- integer division 49, 132
+- integer promotion 132
+- IntegerPower 269
+- integers promoted to (cast) 583
+- integers promoted with 0x or 0X (hexadecimal) 583
+- IntegerSet class 430
+- integer constant expression 169
+- integrated development environment (IDE) 17
+- interest on deposit 199
+- interest rate 165, 196
+- interface 87
+- Interface Builder 27
+- interface inheritance 536
+- interface inheritance 87
+- interface layer 4 581
+- internal stream manipulator 375, 579, 581
+- International Electrotechnical Commission (IEC) 842
+- International Standards Organization (ISO) 2, 10
+- Internet 27
+- Internet Protocol (IP) 28
+- Internet telephony 29
+- Intranet TV 4
+- interpreter 10
+- intToFloat 264
+- invalid_argument class 758
+- invalid_argument exception 657
+- invalid_argument exception class 381
+
+- Invoice class (exercise) 102
+- invoke_ method 103
+- invoking non-const member function on a const object 402
+- <iomanip> header 213, 986, 565, 574
+- <ios_base> header 133
+- IOS 25
+- ios_base class 587
+- ios_base precision function 574
+- setf member function 576
+- ios::ate file open mode 602
+- ios::ate file open mode 603
+- ios::beg seek direction 607
+- ios::binary file open mode 603, 616, 619
+- ios::cur seek direction 607
+- ios::end seek direction 607
+- ios::in file open mode 603, 605
+- ios::out file open mode 603
+- ios::trunc file open mode 603
+- <iostream> header 40, 213, 565, 566, 986, 173, 600
+- total algorithm 732
+- IP (Internet Protocol) 28
+- file transfer 27
+- is-a 953
+- is-a relationship (inheritance) 483, 512
+- is_heap algorithm 724, 732
+- is_heap_until algorithm 724, 732
+- is_partitioned algorithm 731
+- is_permutation algorithm 731
+- is_sorted algorithm 731
+- is_sorted_until algorithm 731
+- isalnum 898, 898
+- isalpha 898, 898
+- iscntrl 898, 898
+- isdigit 898, 898, 900
+- isgraph 898, 901
+- islower 898, 900
+- ISO 2
+- isspace 898, 901
+- ispunct 898, 901
+- isspace 898, 901
+- istream 567
+- istream class 607, 612, 619, 626, 628
+- seek function 572
+- seekg function 607
+- tellg function 607
+- istream member function ignore 442
+- istreambuf_iterator 645
+- istringstream 869
+- istringstream class 867, 869
+- isupper 898, 908
+- isxdigit 898, 908
+- iterheap algorithm 710, 711, 731
+
+- iterating 322
+- iterating 118, 255, 257
+- iteration of a loop 118
+- Iterative factorial solution 256
+- iterative solution 249, 257
+- <iterator> 713, 715
+- <iterator> header 214
+- iterator 291, 669, 685, 686, 667
+- iterator 643, 644, 645, 648, 667, 866
+- iterator invalidation 692
+- iterator operations 648
+- iterator random access past end the end of container 644
+- iterator pointing to the first element of the container 644
+- iterator typedef 647
+- iterator_category hierarchy 647
+- Jacopini, G. 107, 190
+- Java programming language 13, 27
+- JavaScript 10
+- Jobs, Steve 26
+- justified field 582
+- Kernel 25
+- key 664
+- keyboard 5 19, 46, 173, 371, 564, 566, 600
+- keyboard input 131
+- key-value pair 641, 669, 671, 672
+- keyword 41
+- and 109
+- and_eq 947
+- auto 467
+- bitand 946
+- bitor 947
+- bool 947
+- class 246, 767
+- compl 946
+- const 236
+- const 236
+- enum 222
+- enum class 223
+- enum struct 223
+- explicit 81, 469
+- export 946
+- inline 236
+- mutable 941
+- namespace 943, 945
+- not 946
+- not_eq 946
+- or 946
+- or_eq 947
+- private 76
+- public 68
+- register 203
+- static 227
+- table of keywords 109
+
+### Keywords (cont.)
+
+- template 767
+- throw 746
+- typedef 565
+- typename 246, 767
+- void 69
+- volatile 69
+- xor_eq 947
+
+### Knight's Tour
+
+- brute force approaches exercise 331
+- closed tour test exercise 332
+- exercise 329
+
+## L
+
+- label 228
+- labels in a switch structure 228
+- Lady Ada Lovelace 12
+- lambda expression 691, 729
+- lambda function 729
+- lambda introspection 730
+- LAMP 30
+- large object 239
+- last_in_first_out (LIFO) 233
+- late binding 641, 673, 734
+- order 766, 769
+- late binding 527
+- leading 0 583
+- leading digit leading 0X 579, 583
+- left brace 803, 818
+- left brace { 41, 44
+- left child 803
+- left justification 167, 581
+- left node 809
+- left-rotate (<<) 434, 885, 885, 891, 892, 929
+- left side of an assignment 185, 280, 587, 948
+- left shift operator 167, 579, 580
+- left subtree 803, 806, 808, 810, 819
+- left-to-right pass of an expression 816
+- left-associativity 143
+- left value 185
+- left-shift assignment operator (<<=) 893
+- left-rotate operator (<<) 566
+- left-to-right associativity 56
+- left-to-right evaluation 50, 52
+- legacy C code 987
+- legacy code 992
+- length member function of class string 851
+- length of a string 359
+- length of a substring 470
+- length_error exception 657, 758, 857
+- less function object 727
+- less_equal function object 727
+- less<double> 669
