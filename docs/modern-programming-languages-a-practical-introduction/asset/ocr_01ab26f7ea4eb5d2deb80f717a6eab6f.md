@@ -1,0 +1,13 @@
+in the `implements` clause to the set of interfaces implemented by the class, and it adds all the methods of those interfaces to the set of methods the class is obliged to define. This is still fairly simple. An `implements` clause does not affect parts C and D.
+
+An `extends` clause is more complicated. It affects all four properties. It adds all the methods of the base class to C and all the fields of the base class to D—that is what is usually meant by _inheritance_, that the implementation of the base class is inherited by the derived class. It also adds all the interfaces implemented by the base class to A and adds all the methods that the base class is obliged to define to B. This is also a form of inheritance; the derived class inherits the interfaces and method obligations of the base class.
+
+Consider the previous class `PeekableStack`. It extends the class `Stack`, and the class `Stack` implements the `Worklist` interface. Accordingly, `PeekableStack` also has `Worklist` as one of the interfaces it implements, though it does not say so explicitly. It inherits the `Worklist` interface from `Stack`. Because of this inherited interface, any variable of type `Worklist` is permitted to refer to an object of the class `PeekableStack`.
+
+A class thus inherits all four properties back along its whole chain of ancestors in the inheritance tree. Normally, it ends up with all of its obligations satisfied; that is, the final set C is a superset of the final set B. Normally, it is an error if a class ends up with any obligations that it does not satisfy. A class can be declared `abstract`, in which case it need not meet all its obligations. A class whose only function is to serve as a base class that other classes will extend, like the `Graphic` example above, is often declared this way. A class can also declare an `abstract` method, which is a way of adding to the method obligations for the class without using an interface. But space doesn't permit exploring abstract methods and classes further.
+
+# ### 15.5 Multiple Inheritance and How to Live without It
+
+A Java class extends only a single base class. This is not true of all object-oriented languages. C++ allows a class to extend multiple base classes. This seems simple enough at first. A class would just inherit all the fields and methods from all the base classes, right? But there are, as always, complications.
+
+Imagine that you are creating a `MultiFunction` class as part of the software controlling a multi-function printer—one that serves as a printer, copier, scanner, and fax machine. Since it should have the abilities of the different machines it replaces, you might want to use multiple inheritance for it, like this:

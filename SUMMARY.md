@@ -1593,6 +1593,7 @@
 +   [现代计算金融：基于 C++ 专业级实现的 AAD 与并行模拟](docs/modern-computational-finance-aad-and-parallel-simulations-wi/README.md)
 +   [现代计算金融：衍生品与 xVA 脚本编程 2](docs/modern-computational-finance-scripting-for-derivatives-and-x/README.md)
 +   [Modern Fortran 实战](docs/modern-fortran-in-practice/README.md)
++   [现代编程语言 实践指南](docs/modern-programming-languages-a-practical-introduction/README.md)
 +   [现代 Web 开发：理解领域、技术与用户体验（开发者参考）](docs/modern-web-development-understanding-domains-technologies-an/README.md)
 +   [模块化 Java：OSGi 与 Spring 灵活应用构建指南 (Pragmatic Programmers)](docs/modular-java-creating-flexible-applications-with-osgi-and-sp/README.md)
 +   [模块化本体论：第四届国际工作会议 (WoMO 2010) 论文集](docs/modular-ontologies-proceedings-of-the-fourth-international-w/README.md)

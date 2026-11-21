@@ -1,0 +1,13 @@
+was organizing a conference: the Dartmouth Summer Research Project on Artificial Intelligence. The Dartmouth conference, held in the summer of 1956, marked the birth of a new field. It was the first organized workshop on artificial intelligence; in fact, it was the first use of the term artificial intelligence. It was also the first meeting of many of the future leaders of the field, including John McCarthy, Marvin Minsky, Alan Newell, and Herbert Simon.
+
+At the Dartmouth conference, Alan Newell, J. C. Shaw, and Herbert Simon had the most impressive demonstration. They had implemented a system called Logic Theorist that could automatically prove theorems of propositional logic. Logic Theorist was written in a language called IPL, which had support for processing linked lists. The use of linked lists was novel and caught the attention of McCarthy.4 McCarthy wanted a language for his AI projects. He was working with sentences and formulas, and he realized that list-processing capabilities would be useful. He also realized that IPL was not the answer. IPL was a very low-level language closely tied to the architecture of the JOHNNIAC computer. McCarthy had read about the Fortran project and wanted to work in a high-level language.
+
+In fact, the first language McCarthy worked with was an extension of Fortran. A group at IBM was inspired to work on an AI problem by the Dartmouth conference. Their problem involved proofs in plane geometry. To support it they extended Fortran with list-processing capabilities. McCarthy was a consultant on the project, and the resulting language was called FLPL, Fortran List Processing Language. But FLPL did not satisfy McCarthy. By writing some AI applications, including systems for playing chess and for doing symbolic differential calculus, McCarthy discovered some missing features that he wanted.
+
+For one thing, he wanted a conditional expression. Fortran had a three-way conditional branch statement, which jumped to one of three labeled targets depending on whether a numeric expression was negative, zero, or positive:
+
+```
+IF (A-B) 5,6,7
+```
+
+But what McCarthy found he needed was a conditional expression, like those now used in ML and Java: a short-circuiting expression `if a then b else c`, whose value is the value of either b or c. One important application for a conditional expression, as you saw back in Chapter 5, is to control recursion—another feature McCarthy found he really wanted in a language. (A program to do symbolic differentiation works out much more neatly if it can be written recursively, since the

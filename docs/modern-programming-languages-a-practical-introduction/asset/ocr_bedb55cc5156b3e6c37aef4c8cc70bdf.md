@@ -1,0 +1,12 @@
++   - Passing as a parameter
++   - Storing in a variable
++   - Storing in an array
++   - Returning from a procedure
+
+Each combination, each position in the grid, that is *not* permitted by the language amounts to a special case that the programmer must remember. To avoid special cases, a language design should permit every combination. This is a design principle called *orthogonality*, that every meaningful combination of primitive concepts in the language should be legal. Orthogonality is just another way of avoiding special cases. The Algol languages avoided special cases more thoroughly than any of their contemporaries. By Algol 68, every position in the grid above is legal, and that is only a small sample of its orthogonality.
+
+The Algol languages also pioneered many of the techniques of language definition and implementation and much of the terminology today used for describing languages. BNF grammars were first used in the definition of Algol 60. An operational semantics was part of the definition of Algol 60. Terms such as *block*, *identifier*, *declaration*, *coercion*, and *activation record* were first used in their modern sense in descriptions of the Algol languages.
+
+In spite of all these wonderful qualities, Algol was never dominant among implemented programming languages systems. IBM began an implementation of Algol 58, but eventually decided to concentrate on Fortran instead. Several languages were implemented that were extensions of Algol 58. (Jovial was one of these, the official scientific programming language of the U.S. Air Force for many years.) Implementations of Algol 60 were used occasionally in America and more widely in Europe. But even in Europe, Algol 60 did not become the dominant language for scientific programming or drive Fortran out of its niche. Algol 68 had only a few full implementations and never widely used. The most important direct use of the Algol languages was not for person-to-machine communication, but for person-to-person: Algol 60 was the standard language for scholarly publication of algorithms for 20 years.
+
+If the Algols were so much more advanced than their contemporaries, why were they not more widely used? There are many possible reasons. For one thing, the Algol languages lacked some of the machine-specific features that programmers wanted, such as support for I/O. Another reason is that the Algol languages included some awkward inventions, such as by-name parameter passing. Another possible reason is that the Algol designs led the way from too far out in front. The
