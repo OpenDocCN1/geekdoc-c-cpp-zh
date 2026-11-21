@@ -1,0 +1,7 @@
+![](bbox=[0.085, 0.065, 0.745, 0.505])
+
+# Figure 5-6 Incorrect logic when an unwanted semicolon is mistakenly added to the loop in the FourHellos program
+
+Within a correctly functioning loop's body, you can change the value of the loop control variable in a number of ways. Many loop control variable values are altered by incrementing, or adding to them, as in Figures 5-2 and 5-3. Other loops are controlled by reducing, or decrementing, a variable and testing whether the value remains greater than some benchmark value. A loop for which the number of iterations is predetermined is called a definite loop or counted loop. Often, the value of a loop control variable is not altered by arithmetic, but instead is altered by user input. Perhaps you want to continue performing some task while the user indicates a desire to continue. In that case, you do not know when you write the program whether the loop will be executed two times, 200 times, or not at all. This type of loop is an indefinite loop.
+
+Consider a program that displays a bank balance and asks if the user wants to see what the balance will be after one year of interest has accumulated. Each time the user indicates she wants to continue, an increased balance appears. When the user finally indicates she has had enough, the program ends. The program appears in Figure 5-7, and a typical execution appears in Figure 5-8.

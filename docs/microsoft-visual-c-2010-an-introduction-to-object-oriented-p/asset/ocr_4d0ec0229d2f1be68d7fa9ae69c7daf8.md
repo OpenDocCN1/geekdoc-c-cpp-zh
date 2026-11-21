@@ -1,0 +1,13 @@
+different fields; write questions that select specific records from a table for viewing; and perform other tasks.
+
++   Creating a useful database requires a lot of planning and analysis. You must decide what data will be stored, how that data will be divided between tables, and how the tables will interrelate. For each table you must decide what columns are needed, provide names for them, and 'enter' data. In most tables you create for a database, you want to identify a primary key, which is the column that makes each record different from all others. A shorthand way to describe a table is to use the table name followed by parentheses that contain all the field names, with the primary key underlined.
+
++   A query is a request to retrieve information from a database using syntax that the database software can understand. The most common language that database administrators use to access data in their tables is Structured Query Language, or SQL. The basic form of the SQL command that retrieves selected records from a table is SELECT-FROM-WHERE.
+
++   Microsoft Office Access is a relational database that is part of the Microsoft Office system. In Access, a database developer can type field names for the data that will be stored and can assign an appropriate data type for each. After a table's design has been completed, a user can enter data into the table.
+
++   An implicitly typed variable has a data type that is inferred from the expression used to initialize the variable. When you use an implicitly typed variable, an object's set of allowed properties and methods is not fixed when the code is written, but is determined when the program executes. Implicitly typed variables are used frequently in LINQ statements, which access data stored in a database.
+
++   The LINQ (Language INtegrated Query) Project provides a set of general-purpose standard operators that allow queries to be constructed using syntax that is easy to understand. This syntax is similar to SQLs, and the compiler can check it for errors. The operators defined in LINQ can be used to query arrays, enumerable classes, XML, relational databases, and other sources. Some keywords in the LINQ vocabulary include select, from, and where.
+
++   To add a database table to a Windows Forms project, you can add a data source to your project and drag a table onto your form. The table's data is bound to the form, and you are supplied with a grid in which you can view the data.

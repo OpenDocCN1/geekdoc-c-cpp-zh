@@ -1,0 +1,7 @@
+# Up For Discussion
+
++   1. In this chapter, you learned the difference between public, private, and protected class members. Why are some programmers opposed to classifying class members as protected? Do you agree with them?
+
++   2. Playing computer games has been shown to increase the level of dopamine in the human brain. High levels of this substance are associated with addiction to drugs. Suppose you work for a company that manufactures games and it decides to research how its games can produce more dopamine in the brains of players. Would you support the company's decision?
+
++   3. If you are completing all the programming exercises in this book, you know that it takes a lot of time to write and test programs that work. Professional programs require even more work. In the workplace, programs frequently must be completed by strict deadlines—for example, a tax-calculating program must be completed by year's end, or an advertising Web site must be completed by the launch of the product. Programmers often find themselves working into the evenings or weekends to complete rush projects at work. How would you feel about having to do this? What types of compensation would make the extra hours worthwhile for you?

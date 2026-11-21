@@ -1,0 +1,2 @@
++   [Microsoft Visual Studio 2010 初学者指南：学习使用 C#、VB.NET、ASP.NET 和 Silverlight；从零开始构建应用程序；自定义集成开发环境](README.md)
++   [Microsoft Visual Studio 2010 初学者指南：学习使用 C#、VB.NET、ASP.NET 和 Silverlight；从零开始构建应用程序；自定义集成开发环境](microsoft-visual-studio-2010-a-beginners-guide-learn-to-use-.md)

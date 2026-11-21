@@ -1,0 +1,47 @@
+level_changes:
+- line: 254
+  before: 2
+  after: 3
+- line: 262
+  before: 2
+  after: 3
+- line: 303
+  before: 2
+  after: 3
+- line: 309
+  before: 2
+  after: 3
+- line: 5432
+  before: 2
+  after: 3
+- line: 20874
+  before: 2
+  after: 3
+- line: 20882
+  before: 2
+  after: 3
+- line: 20984
+  before: 2
+  after: 3
+- line: 21052
+  before: 2
+  after: 3
+- line: 21084
+  before: 2
+  after: 3
+text_changes:
+- line: 254
+  before: '& 编程'
+  after: 过程化和面向对象编程
+- line: 2094
+  before: 使用 字符串 数据类型
+  after: 使用字符串数据类型
+- line: 10219
+  before: 图 9-9 使用包含属性的 Employee 类的 CreateEmployeee2 应用程序
+  after: 图 9-9 使用包含属性的 Employee 类的 CreateEmployee2 应用程序
+- line: 10223
+  before: 图 9-10 CreateEmployeee2 应用程序的输出
+  after: 图 9-10 CreateEmployee2 应用程序的输出
+- line: 13070
+  before: 扩展方法是你可以编写以添加到任何类型的方法。
+  after: 使用扩展方法
