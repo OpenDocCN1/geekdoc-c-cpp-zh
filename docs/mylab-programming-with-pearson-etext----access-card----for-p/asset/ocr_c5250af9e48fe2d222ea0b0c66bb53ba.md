@@ -1,0 +1,14 @@
+You might have wondered why we needed to use the member function set_net_pay to set the value of the net_pay member variable. You might be tempted to rewrite the start of the member function definition as follows:
+
+```
+void HourlyEmployee::print_check( )
+{
+    net_pay = hours * wage_rate;    illegal use of net_pay
+}
+```
+
+As the comment indicates, this will not work. The member variable net_pay is a private member variable in the class Employee, and although a derived class like HourlyEmployee inherits the variable net_pay, it cannot access it directly. It must use some public member function to access the member variable net_pay. The correct way to accomplish the definition of print_check in the class HourlyEmployee is the way we did it in Display 15.6 (and part of which was displayed earlier).
+
+The fact that name and net_pay are inherited variables that are private in the base class also explains why we needed to use the accessor functions get_name and get_net_pay in the definition of HourlyEmployee::print_check instead of simply using the variables name and net_pay. You cannot mention a private inherited member variable by name. You must instead use public accessor and mutator member functions (such as get_name and set_name) that were defined in the base class. (Recall that an accessor function is a function that allows you to access member variables of a class, and a mutator function is one that allows you to change member variables of a class. Accessor and mutator functions were covered in Chapter 10.)
+
+The fact that a private member variable of a base class cannot be accessed in the definition of a member function of a derived class often seems wrong to people. After all, if you are an hourly employee and you want to change your name, nobody says, “Sorry name is a private member variable of the class Employee.” After all, if you are an hourly employee, you are also an employee. In Java, this is also true; an object of the class HourlyEmployee is also an object of the class Employee. However, the laws on the use of private member variables and member functions must be as we described, or else their privacy would be compromised. If private member variables of a class were accessible in member function definitions of a derived class, then anytime you wanted to access a private member variable, you could simply create a derived class and access it in a member function of that class, which would mean that all private member variables would be accessible to anybody who wanted to put in a little extra effort. This adversarial scenario illustrates the problem, but the big problem is unintentional errors, not intentional subversion. If private member variables of a class were accessible in member function definitions of a derived class, then the member variables might be changed by mistake or in inappropriate ways. (Remember, accessor and mutator functions can guard against inappropriate changes to member variables.)

@@ -1622,6 +1622,7 @@
 +   [Murach's C# 第7版](docs/murachs-c-7th-edition-murach-books/README.md)
 +   [Murach's C++ 编程指南](docs/murachs-c-programming-de/README.md)
 +   [Murach's MySQL 第二版](docs/murachs-mysql-2nd-edition/README.md)
++   [Problem Solving with C++ 的 Mylab Programming with Pearson Etext 访问卡](docs/mylab-programming-with-pearson-etext----access-card----for-p/README.md)
 +   [C 与 C++ 世界导航指南：代码大师](docs/navigating-the-worlds-of-c-and-c-masters-of-code/README.md)
 +   [NET 7 与 C# 11 简明指南](docs/net-7-and-c-11-succinctly/README.md)
 +   [NET 8 和 C# 12 精简指南](docs/net-8-and-c-12-succinctly/README.md)
