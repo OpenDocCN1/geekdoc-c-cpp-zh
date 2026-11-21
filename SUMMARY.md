@@ -1560,6 +1560,7 @@
 +   [Microsoft Visual C# 2010 步步为营](docs/microsoft-visual-c-2010-step-by-step-step-by-step-developer/README.md)
 +   [Microsoft Visual C# 2012：面向对象编程入门指南](docs/microsoft-visual-c-2012-an-introduction-to-object-oriented-p/README.md)
 +   [Microsoft Visual C# 2017：面向对象编程入门指南](docs/microsoft-visual-c-2017-an-introduction-to-object-oriented-p/README.md)
++   [Visual C# 2010 从入门到精通](docs/microsoft-visual-c-sharp-2010-step-by-step/README.md)
 +   [Microsoft Visual C# 步步教程 - 第十版](docs/microsoft-visual-c-step-by-step---tenth-edition/README.md)
 +   [Microsoft Visual C# 循渐教程 (第10版)](docs/microsoft-visual-c-step-by-step-10th-edition/README.md)
 +   [Microsoft Visual C# 从入门到精通（第8版）（开发人员参考）](docs/microsoft-visual-c-step-by-step-8th-edition-developer-refere/README.md)
