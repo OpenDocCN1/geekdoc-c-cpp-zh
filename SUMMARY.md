@@ -1557,6 +1557,7 @@
 +   [Microsoft SharePoint Foundation 2010 逐步指南](docs/microsoft-sharepoint-foundation-2010-step-by-step---includes/README.md)
 +   [Microsoft SQL Server 2012 管理：MCSA 认证及进阶实战技能（考试 70-461, 70-462 和 70-463）](docs/microsoft-sql-server-2012-administration-real-world-skills-f/README.md)
 +   [Microsoft Visual C# 2010 逐步步指南 eBook](docs/microsoft-visual-c-2010-step-by-step-ebook/README.md)
++   [Microsoft Visual C# 2010 步步为营](docs/microsoft-visual-c-2010-step-by-step-step-by-step-developer/README.md)
 +   [Microsoft Visual C# 2012：面向对象编程入门指南](docs/microsoft-visual-c-2012-an-introduction-to-object-oriented-p/README.md)
 +   [Microsoft Visual C# 2017：面向对象编程入门指南](docs/microsoft-visual-c-2017-an-introduction-to-object-oriented-p/README.md)
 +   [Microsoft Visual C# 步步教程 - 第十版](docs/microsoft-visual-c-step-by-step---tenth-edition/README.md)
