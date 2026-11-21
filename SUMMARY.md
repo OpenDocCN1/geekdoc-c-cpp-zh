@@ -1607,6 +1607,7 @@
 +   [多生物序列对齐：评分函数、算法与评估 (Wiley 生物信息学丛)](docs/multiple-biological-sequence-alignment-scoring-functions-alg/README.md)
 +   [使用 SAS 进行多重比较与多重检验（第二版）](docs/multiple-comparisons-and-multiple-tests-using-sas-second-edi/README.md)
 +   [R语言多因子分析示例](docs/multiple-factor-analysis-by-example-using-r-chapman-hallcrc-/README.md)
++   [多线程和并发：面试问题与答案，助力你的Java职业生涯](docs/multithreading-and-concurrency-interview-questions-and-answe/README.md)
 +   [Murach 的 C# 2010 ASP.NET 4 Web 编程（Murach：培训与参考）](docs/murachs-aspnet-4-web-programming-with-c-2010-murach-training/README.md)
 +   [Murach's ASP.NET 4.6 C Web 编程 2015：训练与参考](docs/murachs-aspnet-46-web-programming-with-c-2015-training-refer/README.md)
 +   [Murach's Eclipse Java 入门指南](docs/murachs-beginning-java-with-eclipse/README.md)
