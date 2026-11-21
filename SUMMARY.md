@@ -1628,6 +1628,7 @@
 +   [NET 7 与 C# 11 简明指南](docs/net-7-and-c-11-succinctly/README.md)
 +   [NET 8 和 C# 12 精简指南](docs/net-8-and-c-12-succinctly/README.md)
 +   [.NET 面试题](docs/net-interview-questions-around-600-plus-interview-questions-/README.md)
++   [网络性能建模与仿真](docs/network-performance-modeling-and-simulation/README.md)
 +   [C++ 网络编程](docs/networking-programming-with-c/README.md)
 +   [C++ 网络编程：构建高效通信系统指南](docs/networking-programming-with-c-build-efficient-communication-/README.md)
 +   [神经语言程序傻呆 way指南](docs/neuro-linguistic-programming-workbook-for-dummies/README.md)

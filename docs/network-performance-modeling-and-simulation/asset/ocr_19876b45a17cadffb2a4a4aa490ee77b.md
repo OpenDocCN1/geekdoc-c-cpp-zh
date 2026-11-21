@@ -1,0 +1,9 @@
+![](bbox=[0.33, 0.13, 0.66, 0.32])
+
+Finally, a few words are needed to comment on the numerical results in Table 3.2, which reports the cardinality of the tangible and vanishing state spaces of the various GSPN models presented so far, in the case of two servers (S = 2), for an increasing number of queues. While a linear growth with N was already achieved with the model in Fig. 3.9, that already exhibits a tangible state space cardinality equal to 3N, the reduction of immediate transitions allows the elimination of vanishing markings, so that the cardinality of the whole state space of the final model equals 3N. This is extraordinarily less than the number of states of the original simple GSPN model we started with!
+
+# 3.4. SWN REDUCTIONS
+
+In Colored Petri Nets (CPNs), tokens have an identity called “color”. Many different types of CPNs were defined in the literature. We consider here Stochastic Well-Formed Nets (SWNs)⁸. In the following we provide a brief introduction to SWNs, with a particular attention to those aspects of the formalism that are more relevant in this context; the style is very informal, mainly based on examples, like the SWN model of a set of three switches given in Fig. 3.14, and the one of the random polling model given in Fig. 3.15. Readers can refer to the literature¹²⁸ for a complete definition of the formalism and for a study of the relationships between SWNs and other colored nets.
+
+Each place of a SWN model has an associated set, called color domain. Given a place p, its color domain C(p) identifies the permissible colors of the tokens in place p. In the SWN model of the three switches shown in Fig. 3.14, both places P1 and P2 have the same associated color domain Q = {q1, q2, q3}, the set of all switch identities. In the
