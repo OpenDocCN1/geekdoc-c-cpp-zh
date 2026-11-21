@@ -1528,6 +1528,7 @@
 +   [建模与科学计算的数学（数学与统计）](docs/mathematics-for-modeling-and-scientific-computing-mathematic/README.md)
 +   [Matlab 编程与问题解决入门指南（第2版）– Elsevier Butterworth-Heinemann](docs/matlab---a-practical-introduction-to-programming-and-problem/README.md)
 +   [MATLAB 6E：编程与问题解决入门指南](docs/matlab-6e-a-practical-introduction-to-programming-and-proble/README.md)
++   [Matlab 编程与问题求解入门指南 第二版](docs/matlab-a-practical-introduction-to-programming-and-problem-s/README.md)
 +   [Matlab 第四版：编程与问题解决入门指南](docs/matlab-fourth-edition-a-practical-introduction-to-programmin/README.md)
 +   [MATLAB 第二版：编程与问题求解实用入门指南](docs/matlab-second-edition-a-practical-introduction-to-programmin/README.md)
 +   [MATLAB 第三版：编程与问题求解实用入门指南](docs/matlab-third-edition-a-practical-introduction-to-programming/README.md)
