@@ -1,0 +1,11 @@
+# The aspx code
+
+Figure 6-15 presents the aspx code for the CheckOut page. Here, you can see the use of the label elements and the server controls. For brevity, though, the required field validators for the text boxes and drop-down list aren’t shown.
+
+To start, notice how the attributes for the form element are set. Because the DefaultFocus attribute is set to the first text box on the form, the user will be able to use the Tab key to move from the first text box to those that follow. Because the DefaultButton attribute is set to the Check Out button, the user will be able to press the Enter key to submit the form to the server.
+
+Then, notice that the TextMode attribute of the first text box is set to Email. It becomes the HTML5 type attribute of the input element that is rendered for the text box. Similarly, the TextMode attribute of the phone number text box is set to Tel, although that control isn’t included in this aspx code. Both of these attributes indicate what type of data is expected, and the browsers for some mobile devices will display keyboards that are appropriate for those entries.
+
+Of special note is the way the drop-down lists use a SQL data source to add list items for each state to the list. The text that’s displayed for each item is the state name, and the value for each item is the state code. The ListItem object that is coded within the drop-down list sets the Text and Value fields for the first item in the list to empty strings. Then, if the user doesn’t select an item from the list, a required field validator will be activated so the form won’t be submitted to the server.
+
+This code also shows how some of the attributes for server controls are used. For instance, the MaxLength attribute of the text box for the zip code limits the number of characters that can be entered to 5. The RepeatColumns attribute of the check box list is set to 2, and you can see how that is rendered in the previous figure. Similarly, the RepeatDirection attribute of the radio button list is set to Horizontal, and you can see how that is rendered in the previous figure.

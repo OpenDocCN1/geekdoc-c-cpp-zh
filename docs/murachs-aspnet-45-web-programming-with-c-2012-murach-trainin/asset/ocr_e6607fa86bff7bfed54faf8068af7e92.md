@@ -1,0 +1,15 @@
+# How to set the focus, default button, tab order, and access keys for a form
+
+Before you learn how to use specific server controls, figure 6-3 shows you how to do some housekeeping for the controls on a form. First, it shows you how to set the control that receives the focus when the form is rendered in the browser. To do that, you can use the DefaultFocus attribute of the form. In the aspx example in this figure, this attribute is set to the txtName control, which is the first text box on the form, so the user can start entering data in that text box.
+
+Second, this figure shows how to set the default button for a form. That's the button that's activated by default when you press the Enter key. To identify that button, you set the DefaultButton attribute of the form. In the aspx example in this figure, this attribute is set to the btnSubmit button. Because of that, the form is posted back to the server when the Enter key is pressed, and the event handler for the Click event of that button is executed.
+
+Third, this figure shows how to set the tab order for the controls on a form. That's the order in which the focus is moved from one control to another when the user presses the Tab key. By default, this is the sequence of controls in the HTML, not including labels, and most browsers include links in the tab order. That means that if you set the focus to the first control on the form, the tab order is likely to work the way you want it to. Otherwise, you can use the TabIndex attribute to set the tab order for specific controls, but you usually won't need to do that.
+
+Last, this figure shows how to set the access keys for the controls on a form. These let the user select controls by using keyboard shortcuts. If, for example, you designate F as the access key for an input field that accepts a customer's first name, the user can move the focus directly to this field by pressing Alt+F in Internet Explorer, Chrome, or Safari browsers.
+
+To create an access key, you add the AccessKey attribute to the control you want to create the keyboard shortcut for. Note, however, that the access keys that you define can conflict with the access keys that are defined for a browser. Because of that, you'll want to be sure to test them with all the modern browsers.
+
+When you use access keys with text boxes that are identified by label elements or Label controls, you can assign the access key to the label and then underline the appropriate letter of the label. In this case, you should also code the for attribute for a label element or the AssociatedControlID attribute for a Label control to specify the control that should receive the focus when the user presses the access key.
+
+You can also specify an access key for a button control as illustrated by the aspx code in this figure. However, you can't underline the access key in a Button control. That's because buttons are rendered by an input element that has "submit" as its type attribute, and that type of element doesn't provide a way to format the text that's displayed by the button.

@@ -1,0 +1,11 @@
+# How to create a master page
+
+Figure 9-2 shows how to create a master page, and it also shows the starting aspx code for a master page. This code includes two ContentPlaceHolder controls: one in the head element and one in the form element. The one in the head element can contain any element that would normally be coded within the head element, such as links to external style sheets or JavaScript files. The one in the form element marks the location where the content from the content page will displayed.
+
+To develop the content of the master page, you add elements outside of the ContentPlaceHolder controls. This is illustrated by the Visual Studio example at the top of this figure. Here, you can see that an image has been added to a header element at the top of the page, and four links have been added to a nav element that is displayed on the side of the page. Like any page, you can add HTML elements and server controls to a master page. You can also structure the page with HTML5 semantic elements and format the page with CSS.
+
+Although a master page starts with only two content placeholders, you can create other placeholders if you need to. You might want to do that, for example, to create a page layout that has custom content in several areas. To create another content placeholder, you simply drag the ContentPlaceHolder control from the Standard group of the Toolbox onto the master page and give it a unique ID.
+
+Because an application can have more than one master page, you can use one master page for one set of pages within a site and another master page for another set of pages. That way, you can give each set of pages a distinctive page layout. For example, you can use one master page for all of the shopping pages of a web site, and another master page for the checkout pages. Then, each content page specifies which master page to use.
+
+If you look at the starting code for a master page, you can see that it starts with a Master directive with attributes that are similar to those in the Page directive for a content page. Although it isn’t included in the starting Master directive, another important attribute is the ClientIDMode attribute. You’ll learn about this attribute next.

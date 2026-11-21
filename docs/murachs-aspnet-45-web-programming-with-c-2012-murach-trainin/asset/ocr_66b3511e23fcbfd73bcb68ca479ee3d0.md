@@ -1,0 +1,7 @@
+# # How to test a web site in two or more browsers at the same time
+
+As you learned in chapter 3, you always need to test your web sites in all of the common browsers to prevent browser incompatibilities. For database applications, though, you also need to test your applications in two or more browsers at the same time. That way, you can find and correct concurrency errors. Those errors can occur when two different users try to make changes to the same row in a database table at the same time.
+
+Figure 5-2 shows how to run your web site in more than one browser on your own computer when you're using IIS Express. This is possible because IIS Express, which hosts your web site, automatically starts when you open Visual Studio. This means that as long as Visual Studio is running, you can run your site in more than one browser. You just need to know the URL of your site.
+
+The easiest way to get the URL is to run your web site from within Visual Studio using one of the methods in the previous figure. Then, copy the URL from the browser's address bar and paste it into one or more additional browsers. This is illustrated by the Internet Explorer and Firefox browsers in this figure. In this example, Internet Explorer was opened by Visual Studio so the Visual Studio debugger can be used to debug any errors that occur. Then, the Firefox browser was opened separately and the URL was copied from Internet Explorer into the Firefox address bar.

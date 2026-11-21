@@ -1,0 +1,158 @@
+level_changes:
+- line: 907
+  before: 2
+  after: 1
+- line: 909
+  before: 3
+  after: 1
+- line: 2030
+  before: 2
+  after: 1
+- line: 3165
+  before: 2
+  after: 1
+- line: 4424
+  before: 2
+  after: 1
+- line: 4912
+  before: 2
+  after: 1
+- line: 6130
+  before: 2
+  after: 1
+- line: 7000
+  before: 2
+  after: 1
+- line: 7931
+  before: 2
+  after: 1
+- line: 8621
+  before: 2
+  after: 1
+- line: 9101
+  before: 2
+  after: 1
+- line: 9103
+  before: 2
+  after: 1
+- line: 9980
+  before: 2
+  after: 1
+- line: 9982
+  before: 2
+  after: 1
+- line: 9990
+  before: 2
+  after: 1
+- line: 10637
+  before: 2
+  after: 1
+- line: 11522
+  before: 2
+  after: 1
+- line: 12696
+  before: 2
+  after: 1
+- line: 13859
+  before: 2
+  after: 1
+- line: 14618
+  before: 2
+  after: 1
+- line: 15949
+  before: 2
+  after: 1
+- line: 15951
+  before: 2
+  after: 1
+- line: 15959
+  before: 2
+  after: 1
+- line: 16371
+  before: 2
+  after: 1
+- line: 16373
+  before: 2
+  after: 1
+- line: 17023
+  before: 2
+  after: 1
+- line: 17816
+  before: 2
+  after: 1
+- line: 18157
+  before: 2
+  after: 1
+- line: 18159
+  before: 2
+  after: 1
+- line: 18163
+  before: 2
+  after: 1
+- line: 18973
+  before: 2
+  after: 1
+- line: 19778
+  before: 2
+  after: 1
+- line: 20731
+  before: 2
+  after: 1
+- line: 20910
+  before: 2
+  after: 1
+text_changes:
+- line: 4253
+  before: Description
+  after: 描述
+- line: 4332
+  before: Perspective
+  after: 透视
+- line: 4340
+  before: Terms
+  after: 术语
+- line: 4359
+  before: Summary
+  after: 摘要
+- line: 5016
+  before: Common control events
+  after: 常见控件事件
+- line: 5026
+  before: A Click event handler
+  after: Click 事件处理程序
+- line: 5045
+  before: A Load event handler that changes the data in server controls
+  after: 更改服务器控件中数据的 Load 事件处理程序
+- line: 5057
+  before: A method that gets data from controls and puts them into a Customer object
+  after: 从控件获取数据并将其放入 Customer 对象的方法
+- line: 5074
+  before: Description
+  after: 描述
+- line: 5132
+  before: How to use the common server controls
+  after: 如何使用常用服务器控件
+- line: 8235
+  before: Attributes of the MasterType directive
+  after: MasterType 指令的属性
+- line: 8276
+  before: Description
+  after: 描述
+- line: 8364
+  before: Description
+  after: 描述
+- line: 13717
+  before: The Order.aspx 文件
+  after: Order.aspx 文件
+- line: 13743
+  before: The Order.aspx.cs 文件
+  after: Order.aspx.cs 文件
+- line: 18686
+  before: The ProductView.cs file
+  after: ProductView.cs 文件
+- line: 18698
+  before: The ProductViewList.cs file
+  after: ProductViewList.cs 文件
+- line: 18746
+  before: The form element in the Default.aspx file
+  after: Default.aspx 文件中的 form 元素

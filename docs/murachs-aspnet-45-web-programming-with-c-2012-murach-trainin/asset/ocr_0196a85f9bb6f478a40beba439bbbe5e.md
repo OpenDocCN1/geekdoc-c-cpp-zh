@@ -1,0 +1,3 @@
+not, the user will be redirected to the Login page so he can log in. Once the user supplies a valid user name and password for a user with admin privileges, the browser will be redirected to the Maintenance page.
+
+On the MyAccount and Maintenance pages, the LoginStatus control lets users log out when they're done. This removes the authentication ticket from the browser. As a result, the application won't remember the user the next time the user attempts to access the application, even if the user has selected the Remember Me check box to store the authentication ticket in a persistent cookie.
