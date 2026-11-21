@@ -1579,6 +1579,7 @@
 +   [Minecraft 高级建筑：惊艳作品赏](docs/minecraft-master-builds-a-showcase-of-breathtaking-creations/README.md)
 +   [高性能计算的 C 与 Java 混合](docs/mixing-c-and-javatm-for-high-performance-computing/README.md)
 +   [Mobilized：连接技术业务与未来内部指南](docs/mobilized-an-insiders-guide-to-the-business-and-future-of-co/README.md)
++   [C# 基于模型的软件测试与分析](docs/model-based-software-testing-and-analysis-with-c/README.md)
 +   [使用 SAS 的临床试验现代方法：经典、自适应与贝叶斯方法](docs/modern-approaches-to-clinical-trials-using-sas-classical-ada/README.md)
 +   [现代 C 入门指南](docs/modern-c/README.md)
 +   [现代 C++ 设计：成为一名熟练的 C++ 设计师](docs/modern-c-design-become-a-skilled-c-designer/README.md)
