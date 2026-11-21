@@ -1,0 +1,7 @@
+![](bbox=[0.156, 0.086, 0.542, 0.316])
+
+Figures 5.5 and 5.6 present histograms of the observed pulse rate and diastolic blood pressure measurements. Although neither variable has a perfectly normal distribution, the distributions of observations are not highly asymmetric and no transformations will be used in the monotone regression imputation process.
+
+We should note here that these exploratory graphics are unweighted and reflect the distributions of pulse rate and diastolic blood pressure among the observed sample cases aged 8+ in the NHANES 2009–2010 MEC data set. Due to differential sample selection probabilities for respondents in differing demographic groups, they are not equivalent to graphs that depict the estimated distributions of these physiological measurements in the U.S. household population that the weighted NHANES 2009–2010 sample represents.
+
+As described above, we next create (from PROC SURVEYMEANS, though any SURVEY procedure will do) replicate weights based on the entire data set using the strata and cluster variables (SDMVSTRA and SDMVPSU) and the MEC 2-year weight (WTMEC2YR). PROC SURVEYMEANS with a VARMETHOD=JACKKNIFE (OUTWEIGHTS=) option is used to create an output data set with replicate weights to be used in subsequent analysis of completed data sets with the jackknife repeated replication method rather than the default Taylor Series Linearization method. We also request an output data set of jackknife coefficients for use in subsequent analyses with the OUTJKCOEFS=REPWT_COEF_C5_EX2 option of the

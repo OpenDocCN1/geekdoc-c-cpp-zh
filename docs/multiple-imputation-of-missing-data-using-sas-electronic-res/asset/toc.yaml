@@ -1,0 +1,74 @@
+level_changes:
+- line: 98
+  before: 2
+  after: 1
+- line: 268
+  before: 2
+  after: 1
+- line: 1431
+  before: 2
+  after: 1
+- line: 1714
+  before: 2
+  after: 1
+- line: 2748
+  before: 2
+  after: 1
+- line: 3536
+  before: 2
+  after: 1
+- line: 4192
+  before: 2
+  after: 1
+- line: 4627
+  before: 2
+  after: 1
+- line: 4759
+  before: 2
+  after: 1
+- line: 241
+  before: 2
+  after: 3
+- line: 256
+  before: 2
+  after: 3
+- line: 412
+  before: 2
+  after: 3
+- line: 452
+  before: 2
+  after: 3
+- line: 1440
+  before: 3
+  after: 2
+- line: 1462
+  before: 3
+  after: 2
+- line: 1539
+  before: 3
+  after: 2
+- line: 1716
+  before: 3
+  after: 2
+- line: 2758
+  before: 3
+  after: 2
+- line: 3538
+  before: 3
+  after: 2
+- line: 4202
+  before: 3
+  after: 2
+text_changes:
+- line: 412
+  before: 2.2.2 归因模型的分布假设
+  after: 2.2.2 插补模型的分布假设
+- line: 416
+  before: 2.3 缺失值多重归因的算法
+  after: 2.3 缺失值多重插补的算法
+- line: 420
+  before: 2.3.1 多重归因算法的一般理论
+  after: 2.3.1 多重插补算法的一般理论
+- line: 3500
+  before: 输出6.16：基于多步骴插补的PROC MIANALYZE模型信息、方差信息和参数估计
+  after: 输出6.16：基于多步骤插补的PROC MIANALYZE模型信息、方差信息和参数估计

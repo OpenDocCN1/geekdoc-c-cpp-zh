@@ -1,0 +1,11 @@
+Output 6.1 identifies three distinct missing data groups: Group 1 with 180 records (90.0%) fully observed, Group 2 with 9 records (4.5%) with missing data on just INFFARC, and Group 3 with 11 records (5.5%) missing on both INFFARC and SELF_HEALTH. The missing data pattern is monotone with the greatest percentage of missing values for the binary variable, INFFARC, a lesser missing data count for SELF_HEALTH, and complete observations for ORAL_CON, AGE, and SMOKE. The imputation model for our multiple imputation will include these five variables. Several of the variables shown in the Missing Data Patterns grid will not be included in the imputation model (ID, IMPUTE_SELF_HEALTH, and IMPUTE_INFFARC). Recall from previous chapters that the latter two variables are “imputation flag” variables that are used in later analyses to indicate which values of INFFARC and SELF_HEALTH have been imputed and which are observed values.
+
+The following block of SAS code performs the multiple imputation with NIMPUTE=5 to produce five imputation repetitions. A SEED value is specified to ensure that the results of this PROC MI imputation can be exactly repeated at a future time. The five repetitions of the imputed data set will be output to the SAS file, c6_ex1out. The CLASS statement is used to declare ORAL_CON, SMOKE, INFFARC, and SELF_HEALTH as classification variables. The monotone order is specified in the VAR statement by listing all of the fully observed variables first followed in order of increasing percentage of missing data by SELF_HEALTH and INFFARC. The MONOTONE LOGISTIC statement defines the imputation method for the binary and ordinal variables with missing data, INFFARC and SELF_HEALTH. The DETAILS option requests output showing the estimated logistic regression model parameters in the predictive equation for SELF-HEALTH, based on the original observed data and each completed imputation repetition.
+
+```
+proc mi data=c6_ex1 nimpute=5 seed=608 out=c6_ex1out;
+class oral_con smoke infarct self_health;
+var oral_con age smoke self_health infarct;
+monotone logistic (self_health/details) logistic
+(infarct);
+```
