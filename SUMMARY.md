@@ -1593,6 +1593,7 @@
 +   [现代计算金融：衍生品与 xVA 脚本编程 2](docs/modern-computational-finance-scripting-for-derivatives-and-x/README.md)
 +   [Modern Fortran 实战](docs/modern-fortran-in-practice/README.md)
 +   [现代 Web 开发：理解领域、技术与用户体验（开发者参考）](docs/modern-web-development-understanding-domains-technologies-an/README.md)
++   [模块化 Java：OSGi 与 Spring 灵活应用构建指南 (Pragmatic Programmers)](docs/modular-java-creating-flexible-applications-with-osgi-and-sp/README.md)
 +   [模块化本体论：第四届国际工作会议 (WoMO 2010) 论文集](docs/modular-ontologies-proceedings-of-the-fourth-international-w/README.md)
 +   [More OCaml：算法、方法与趣闻](docs/more-ocaml-algorithms-methods-and-diversions/README.md)
 +   [MS 10266A 使用 Visual Studio 2010 的 C# 编程第 1 卷学生手册第 1 卷](docs/ms-10266a--programming-in-c-with-visual-studio-2010-vol-1-st/README.md)
