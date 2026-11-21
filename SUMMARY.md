@@ -1544,6 +1544,7 @@
 +   [Metal 教程（第二版）：使用 Metal 的游戏引擎开发入门指南](docs/metal-by-tutorials-second-edition-beginning-game-engine-deve/README.md)
 +   [Michaelis Lippert C 6.0 精髓](docs/michaelis-lippert-essential-c-60/README.md)
 +   [Micro:bit IoT C 语言实，第二版](docs/microbit-iot-in-c-second-edition/README.md)
++   [MicroC OS II 实时内核 (With CD-ROM)](docs/microc-os-ii-the-real-time-kernel-with-cd-rom/README.md)
 +   [微控制器理论与应用：基于 PIC18F（第二版）](docs/microcontroller-theory-and-applications-with-the-pic18f-seco/README.md)
 +   [C语言微控制器：Cortex-M 及以后](docs/microcontrollers-with-c-cortex-m-and-beyond/README.md)
 +   [Stata 微观计量经济学指南：第一卷：截面数据与面板数据回归方法](docs/microeconometrics-using-stata-volume-i-cross-sectional-and-p/README.md)
