@@ -1636,6 +1636,7 @@
 +   [HTML5 和 CSS3 的新视角：全面指南](docs/new-perspectives-on-html5-and-css3-comprehensive/README.md)
 +   [NLP：NLP 技术——建立自信并克服恐惧（含免费生命大师工具包) (NLP书籍，NLP 技术，NLP 初学者指南，NLP 神经语言编程，NLP 呆瓜指南第 3 卷)](docs/nlp-nlp-techniques--build-confidence-overcome-fear-free-life/README.md)
 +   [No Bugs！：在 C 和 C++ 中交付无错误代码](docs/no-bugs-delivering-error-free-code-in-c-and-c/README.md)
++   [Node.js 从新手到忍者](docs/nodejs-novice-to-ninja/README.md)
 +   [名称集合：计算机科学中的名称与对称性](docs/nominal-sets-names-and-symmetry-in-computer-science/README.md)
 +   [非线性微分方程与动力学系统：轨迹与振荡轨迹的常微分方程](docs/non-linear-differential-equations-and-dynamical-systems-ordi/README.md)
 +   [使用 R 工具的非线性参数优化](docs/nonlinear-parameter-optimization-using-r-tools/README.md)
