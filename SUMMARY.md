@@ -1633,6 +1633,7 @@
 +   [C++ 网络编程](docs/networking-programming-with-c/README.md)
 +   [C++ 网络编程：构建高效通信系统指南](docs/networking-programming-with-c-build-efficient-communication-/README.md)
 +   [神经语言程序傻呆 way指南](docs/neuro-linguistic-programming-workbook-for-dummies/README.md)
++   [Microsoft Office 365 & Excel 2016 新视角 全面教师版](docs/new-perspectives-microsoft-office-365-excel-2016-comprehensi/README.md)
 +   [HTML5 和 CSS3 的新视角：全面指南](docs/new-perspectives-on-html5-and-css3-comprehensive/README.md)
 +   [Ng-Book：Angular 9 完整指南](docs/ng-book-the-complete-guide-to-angular-9/README.md)
 +   [NLP：NLP 技术——建立自信并克服恐惧（含免费生命大师工具包) (NLP书籍，NLP 技术，NLP 初学者指南，NLP 神经语言编程，NLP 呆瓜指南第 3 卷)](docs/nlp-nlp-techniques--build-confidence-overcome-fear-free-life/README.md)
