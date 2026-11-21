@@ -1,0 +1,13 @@
+This should give you some idea of how complicated the file structure for a project can be. For this relatively simple application, three form files and one class file were created by the developer. And nine namespaces and the Program.cs and app.config files were added to the project automatically. The Program.cs file contains the C# code that starts the application and runs the first form of the application.
+
+# How to work with Visual Studio's windows
+
+In figure 1-11, the Toolbox isn’t visible. Instead, it’s hidden at the left side of the window. Then, when you need the Toolbox, you can click on its tab to display it. This is just one of the ways that you can adjust the windows in the IDE so it’s easier to use. This figure also presents many of the other techniques that you can use.
+
+By default, the Toolbox is docked at the edge of the application window and is hidden so it appears as a tab. To display a hidden window, you click on its tab. If you want the window to remain open when you click on another window, you can click the window’s Auto Hide button. The Auto Hide button looks like a pushpin, as illustrated by the button near the upper right corner of the Properties window. To hide the window again, click its Auto Hide button.
+
+You can also undock a window so it floats in the middle of the IDE, outside the IDE, or even on a separate monitor. That includes windows that are docked at the edge of the IDE, like the Toolbox and the Solution Explorer, as well as the tabbed windows in the middle of the IDE. To undock one of these windows, you drag it by its title bar or tab or double-click its title bar or tab. In this figure, for example, you can see that the Solution Explorer window that was docked at the right side of the IDE is now floating in the middle of the IDE. Although we don’t recommend this arrangement of windows, it should give you an idea of the many ways that you can arrange them.
+
+With Visual Studio 2012, you can also pin a window in the Form Designer so it’s easy to access. This is illustrated by the tab for the frmInvestment.cs file in this figure. When a window is pinned, it’s displayed at the left side of the Form Designer. That makes it easy to display the window if the tabs for all the windows you have open can’t be displayed in the designer at the same time.
+
+If you experiment with these techniques for a few minutes, you’ll see that they’re easy to master. Then, as you get more comfortable with Visual Studio, you can adjust the windows so they work best for you.

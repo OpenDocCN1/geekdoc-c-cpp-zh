@@ -1616,6 +1616,7 @@
 +   [Murach's Eclipse Java 入门指南](docs/murachs-beginning-java-with-eclipse/README.md)
 +   [Murach's C++ 2008 培训与参考指南](docs/murachs-c-2008-murach-training-reference/README.md)
 +   [Murach's C# 2010：训练与参考](docs/murachs-c-2010-training-reference/README.md)
++   [Murach's C♯ 2012：培训与参考](docs/murachs-c-2012-training-reference/README.md)
 +   [Murach's C 2015：培训与参考](docs/murachs-c-2015-training-reference/README.md)
 +   [Murach's C# 第7版](docs/murachs-c-7th-edition-murach-books/README.md)
 +   [Murach's C++ 编程指南](docs/murachs-c-programming-de/README.md)

@@ -1,0 +1,77 @@
+level_changes:
+- line: 40
+  before: 3
+  after: 1
+- line: 41
+  before: 3
+  after: 1
+- line: 59
+  before: 2
+  after: 1
+- line: 178
+  before: 2
+  after: 1
+- line: 2139
+  before: 2
+  after: 1
+- line: 2147
+  before: 2
+  after: 1
+- line: 8001
+  before: 2
+  after: 1
+- line: 10934
+  before: 2
+  after: 1
+- line: 11927
+  before: 2
+  after: 1
+- line: 13011
+  before: 2
+  after: 1
+- line: 13876
+  before: 2
+  after: 1
+- line: 14291
+  before: 2
+  after: 1
+- line: 14293
+  before: 2
+  after: 1
+- line: 14301
+  before: 2
+  after: 1
+- line: 15075
+  before: 2
+  after: 1
+- line: 15913
+  before: 2
+  after: 1
+- line: 16763
+  before: 2
+  after: 1
+- line: 17927
+  before: 2
+  after: 1
+- line: 18600
+  before: 2
+  after: 1
+- line: 19224
+  before: 2
+  after: 1
+- line: 19978
+  before: 2
+  after: 1
+- line: 21095
+  before: 2
+  after: 1
+- line: 21942
+  before: 2
+  after: 1
+text_changes:
+- line: 0
+  before: Murach's C♯ 2012：培训与参考
+  after: Murach's C# 2012：培训与参考
+- line: 11865
+  before: 练习13-1 创建使用类的客户维护应用程序
+  after: 练习 13-1 创建使用类的客户维护应用程序

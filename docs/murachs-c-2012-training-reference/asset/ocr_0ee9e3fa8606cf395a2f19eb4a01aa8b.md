@@ -1,0 +1,13 @@
+# Introduction
+
+C# is an elegant, object-oriented language that uses syntax that's similar to C++ and Java. As a result, it provides an easy migration path for C++ and Java developers who want to leverage the power of the .NET Framework. In addition, C# provides an opportunity for Visual Basic developers to learn a powerful language that's in the C++ family without leaving the comfort of the Visual Studio development environment.
+
+And if you're ready to add C# to your skill set, there's no better way to do that than with this book. It's helped thousands of programmers learn the C# language ever since the first edition came out in 2002. Now, this 2012 edition has been updated throughout to make it easier than ever for you to gain the C# and Visual Studio skills that employers are looking for in today's application developers.
+
+# Who this book is for
+
+This book is for anyone who wants to learn how to use C# 2012 for developing professional Windows Forms applications using Visual Studio 2012 and the .NET Framework. That includes the entire range of developers from complete beginners to experienced Java, C++, and Visual Basic programmers.
+
+To make that possible, this book uses a unique, topic-based approach that lets you set your own pace. For example, section 1 guides you through the basics of using the Visual Studio IDE and C# 2012. Whether you're a Java or C++ programmer or a complete beginner, you can get up to speed quickly with this development environment by reading this section and doing the exercises at the end of each chapter. And if you're a Visual Basic programmer who is already comfortable with an earlier release of Visual Studio, you can skim this section to learn just the new VS 2012 features that it presents.
+
+Sections 2 and 3 use the same approach to teach the skills that you need to become productive with the C# language. If you're familiar with another language in the C++ family, such as Java, you should be able to move through this section quickly, focusing on the classes and methods that are available from the .NET Framework. Conversely, if you're already familiar with .NET, you can focus on the details of the C# syntax. And if you're new to both C# and .NET, you'll find that the material is broken down into manageable bites and organized in a logical sequence, so you can take as much time as you need to master one topic before moving on to the next. In each case, you're going to learn C# at a pace that's right for you.

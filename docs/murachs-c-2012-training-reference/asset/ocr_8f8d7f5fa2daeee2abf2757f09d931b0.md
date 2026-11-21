@@ -1,0 +1,7 @@
+# How to create and view the installation files for a Setup program
+
+When you finish configuring an InstallShield project, you build it to generate the files that will be used to install the application. By default, a single file named setup.exe is generated. Then, you can store that file in a central location such as on a server, and you can run it from any computer to install it on that computer.
+
+Before you can do that, though, you need to know where the setup.exe file is stored when it's generated. To find out, you can click the Open Release Folder button in the InstallShield toolbar (the one with the folder icon on it). In figure 25-11, for example, you can see that the setup file for the Future Value application was stored in the FutureValueSetup\Express\SingleImage\DiskImages\DISK1 subdirectory of the project directory for the FutureValueSetup project.
+
+If you want to deploy an application from a CD or DVD, you can do that too. In that case, you need to select the CD_ROM or DVD-5 option from the Solution Configurations combo box. (The default option for an InstallShield project is SingleImage.) Then, when you build the project, the compiler will generate all of the files you need, including the setup.exe file, and you can burn those files to a CD or DVD.
