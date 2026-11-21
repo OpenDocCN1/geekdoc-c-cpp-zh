@@ -1,0 +1,7 @@
+Shift+Tab keys and only the directories and files that start with those characters will be listed. You can also enter an asterisk (*) followed by one or more characters to display just the files with an extension that starts with those characters.
+
+# How to use the Visual Studio Code Editor
+
+Figure 19-6 shows how to create a source file at the command prompt and then start the Visual Studio Code Editor so you can enter code into that file. To start, you enter the change directory command to change to the directory where you want to create the file. Then, you use the copy command with the CON keyword and the name of the source file to create the file. Here, CON refers to the console keyboard.
+
+At that point, you could enter the required code at the command prompt. However, you’re much more likely to use the Code Editor. To start this editor, you first need to indicate that you don’t want to enter code at the command prompt. To do that, you press Ctrl+Z to signal the end of file, followed by the Enter key. Then, you can enter the name of the source file at the command prompt to display it in the Code Editor, and you can use this editor just as you learned in chapter 3 to enter and edit code.

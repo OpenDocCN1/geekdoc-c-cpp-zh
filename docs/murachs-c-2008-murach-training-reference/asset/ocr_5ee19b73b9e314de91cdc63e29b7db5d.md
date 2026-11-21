@@ -1,0 +1,17 @@
+# How to use generic methods to validate an entry
+
+Since it’s common to check text boxes for valid data, it often makes sense to create generic methods like the ones shown in figure 7-9 for data validation. These methods perform the same types of validation described in the previous figure, but they work for any text box instead of a specific text box.
+
+In this figure, the IsPresent method checks to make sure the user has entered data in a text box. This method accepts two parameters and returns a Boolean value. The first parameter is a variable that refers to the text box, and the second parameter is a string that contains a name that describes the text box. If the user hasn’t entered any characters into the text box, this method displays a dialog box with a message that includes the name parameter. Then, it moves the focus to the text box. Finally, it returns a false value. However, if the user has entered one or more characters, the method returns a true value.
+
+The IsDouble method accepts the same parameters as the IsPresent method, but it uses a try-catch statement to check if the value entered by the user is a double value. If it isn’t, the ToDouble method of the Convert class will throw an exception and the statements in the catch block will be executed. These statements display a dialog box with an appropriate message, move the focus to the text box, and return a false value.
+
+Once you understand how the IsDouble method works, you can code methods for other numeric types. For example, you can code an IsInt32 method that uses the ToInt32 method to check if the user has entered a valid int value.
+
+The IsWithinRange method begins with the same two parameters as the IsPresent and IsDouble methods, but it includes two additional parameters: min and max. These parameters contain the minimum and maximum values that can be entered into the text box.
+
+The IsWithinRange method begins by converting the value the user entered into the text box to a double value. Then, it uses an if statement to check if the double value is within the range specified by the min and max parameters. If not, this method displays a dialog box with an appropriate message, moves the focus to the text box, and returns a false value.
+
+Since the IsWithinRange method uses the double type, which is the widest (most accurate) numeric data type, this method works with all numeric types. This works because all numeric types can be implicitly cast to the double type. If, for example, you pass arguments of the int type to the min and max parameters, they will be cast to the double type.
+
+The code at the bottom of this figure shows how to call these three methods to make sure a valid double value has been entered in the Monthly Investment text box. First, this code calls the IsPresent method to make sure the user has entered one or more characters. Then, it calls the IsDouble method to make sure the user has entered a string that can be successfully converted to a double value. Finally, it calls the IsWithinRange method to make sure that this double value is greater than or equal 1 and less than or equal to 1000. If all three methods return a true value, this code displays a dialog box that indicates that the entry is valid.

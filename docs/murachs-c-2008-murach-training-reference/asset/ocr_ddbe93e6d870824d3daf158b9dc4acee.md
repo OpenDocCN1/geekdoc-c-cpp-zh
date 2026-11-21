@@ -1,0 +1,11 @@
+# How to use breakpoints
+
+Although you can enter break mode when you encounter an exception, you can also set a breakpoint to enter break mode at the statement of your choice. Breakpoints are particularly useful for determining the cause of logical errors. A logical error is an error that causes an application to produce inaccurate results without throwing an exception.
+
+Figure 11-3 reviews the techniques for setting and clearing breakpoints that you learned in chapter 5. When you run an application after setting a breakpoint, it will enter break mode when it reaches the breakpoint but before the statement at the breakpoint is executed. At that point, you can use the debugging tools described in this chapter to check the state of the application. When you’re ready to continue, you can press F5 or click on the Continue button, or you can use the Step commands described in the next figure.
+
+For some applications, you may want to set more than one breakpoint. You can do that either before you begin the execution of the application or while the application is in break mode. Then, when the application is run, it will stop at the first breakpoint. And when you continue execution, the application will run up to the next breakpoint.
+
+Once you set a breakpoint, it remains until you remove it. In fact, it remains even after you close the project. If you want to remove a breakpoint, you can use one of the techniques presented in this figure. You can also temporarily disable all breakpoints as described here.
+
+You can also work with breakpoints from the Breakpoints window. For example, you can disable a breakpoint by removing the check mark in front of the breakpoint. Then, the breakpoint remains in the Breakpoints window, but it is disabled until you enable it again. To disable or enable all breakpoints, you can use the Disable All Breakpoints/Enable All Breakpoints button that’s available from the Breakpoints window. Similarly, you can use the Delete All Breakpoints button to remove all breakpoints.

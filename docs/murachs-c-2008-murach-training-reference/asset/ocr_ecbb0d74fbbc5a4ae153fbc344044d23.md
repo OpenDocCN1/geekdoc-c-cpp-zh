@@ -1,0 +1,9 @@
+# # How to view the class documentation
+
+Once you add comments to a class, Visual Studio will use them when it displays the screen tips that appear in the Visual Studio Code Editor window. This is illustrated in figure 16-4.
+
+In the first example, when I typed the Validator class and a double colon, the IntelliSense feature displayed a list of the static members of the Validator class. Then, I used the arrow keys to select the IsPresent method. When I did that, Visual Studio displayed a screen tip that includes the signature of the IsPresent method along with its description provided by the comments shown in the previous figure. The second example is similar except the screen tip displays the signature and comments for a property.
+
+Although the comments for the members of a class are most useful from outside the class, you can also display the comments in screen tips from within the class. To do that, the class must use the member internally. For example, the Title property that’s defined by the Validator class is used by each of the methods within that class. If you want to display the comments for that property from one of those methods, you just place the cursor within the property name and then press Ctrl+J.
+
+You should also know that Visual Studio can display the comments for a class only if the source code for that class is available to the application. In the screen tips in this figure, for example, you can assume that the Validator class is part of the project that’s using it. In the remaining topics of this chapter, however, you’ll learn how to store classes like this in a separate project called a class library. When you do that, only the compiled code will be available to the project that uses the class, so the comments for that class won’t be displayed.

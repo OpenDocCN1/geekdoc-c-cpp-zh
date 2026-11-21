@@ -1,0 +1,13 @@
+# # How to convert numbers to formatted strings
+
+Figure 4-12 shows the standard codes that you can use to format a number when you convert it to a string. To use any of these codes with the ToString method, you simply code it as an argument of this method as illustrated in the first group of statements in this figure. Notice in these examples that the formatting code must be enclosed in double quotes.
+
+You can also include an indicator after any of the numeric formatting codes. In most cases, this integer indicates the number of decimal places in the resulting string. For example, if you specify the code "C0" for the value 19.95, that number will be converted to $20. Note that if you don’t specify the number of decimal places, two decimal places are assumed.
+
+If you specify a number on the D or d formatting code, it indicates the minimum number of digits in the result. Since these formatting codes are used with integers, that means that the value is padded on the left with zeros if the number you specify is greater than the number of digits in the integer. If, for example, you specify the code "d3" for the number 28, it will be converted to 028.
+
+Another way to format numbers is to use the Format method of the String class. Since this is a static method, you access it directly from the String class rather than from an instance of this class. You must also provide two arguments.
+
+The first argument is a string literal that contains the format specification for the value to be formatted, and the second argument is the value to be formatted. The syntax for the format specification is shown in this figure. Here, the index indicates the value to be formatted, and the format code specifies how the value is to be formatted. Although you can format up to three values using the Format method, you’ll typically use it to format a single value. In that case, the index value will be 0. In chapter 9, you’ll learn how to use this method to format two or three values.
+
+The second group of statements in this figure shows how to use the Format method. As you can see, these statements perform the same functions as the statements that use the ToString method. In this case, though, these statements use literal values so you can see what the values look like before they’re formatted. Notice in these statements that the format specification is enclosed in braces. In addition, the entire argument is enclosed in double quotes.

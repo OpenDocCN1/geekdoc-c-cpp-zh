@@ -1,0 +1,11 @@
+# The .NET Framework
+
+To give you a more detailed view of the .NET Framework, figure 1-3 presents its main components. As you can see, the .NET Framework provides a common set of services that application programs written in a .NET language such as C++ can use to run on various operating systems and hardware platforms. The .NET Framework is divided into two main components: the .NET Framework Class Library and the Common Language Runtime.
+
+The .NET Framework Class Library consists of segments of pre-written code called classes that provide many of the functions that you need for developing .NET applications. For instance, the Windows Forms classes are used for developing Windows Forms applications. The ASP.NET classes are used for developing Web Forms applications. And other classes let you work with databases, manage security, access files, and perform many other functions.
+
+Although it's not apparent in this figure, the classes in the .NET Framework Class Library are organized in a hierarchical structure. Within this structure, related classes are organized into groups called namespaces. Each namespace contains the classes used to support a particular function. For example, the System::Windows::Forms namespace contains the classes used to create forms and the System::Data namespace contains the classes you use to access data.
+
+The Common Language Runtime (CLR) provides the services that are needed for executing any application that's developed with one of the .NET languages. This is possible because all of the .NET languages comply to a common intermediate language, which you'll learn more about in figure 1-5. The CLR also provides the Common Type System (CTS) that defines the data types that are used by all .NET languages. Because all of the .NET applications are managed by the CLR, they are sometimes referred to as managed applications.
+
+If you're new to programming, you might not understand this diagram completely, but that's all right. For now, all you need to understand is the general structure of the .NET Framework and the terms that have been presented so far. As you progress through this book, this diagram will make more sense, and you will become more familiar with each of the terms.

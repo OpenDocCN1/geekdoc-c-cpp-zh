@@ -1,0 +1,4 @@
+# Some of the generic interfaces defined by the .NET Framework
+
+The generic collections of the .NET Framework work with the generic interfaces described in figure 15-8. If you compare these with the interfaces presented in figure 15-2, you'll see that most of these generic interfaces have corresponding regular interfaces. However, the generic interfaces use angle brackets to specify the data type for the interface, just as generic classes use angle brackets to specify the data type for the class. In addition, the generic interfaces are stored in the System::Collections::Generic namespace and were designed to work with the generic collections stored in that namespace.
+If you decide to define your own generic collection, such as the CustomList<> class shown in the previous figure, you may want to implement some of these interfaces. You'll learn how to implement the IComparable<> interface in the next figure.
