@@ -1,0 +1,13 @@
+determination of how effective the treatment was as well as monitoring of the progress of the lesions. The occlusal overload in bruxing patients can also be detected and monitored by OCT (Demjan et al. 2010).
+
+The literature shows the possibility of measuring the progression of abrasion and attrition lesions by SS-OCT (1060 nm), suggesting that a color chart can be made to identify the distance between the incisal edge and the smooth surface affected by attrition, as well as it being possible to measure the areas and volume losses by 3D reconstruction of OCT images (Marcautean et al. 2014b). In the same way, the progression of non-cavitated erosion lesions can be successfully monitored by SS-OCT (1325 nm), in which the backscattered intensity at 40 µm depth provided useful information about the degree of demineralization in an orange juice erosive model, as well as it being possible to monitor the lesion depth in a positive relation with the porosity of enamel (Chew et al. 2014). The authors state that the backscattered signal measurements in shallower regions more than 40 µm are easily confused with specular surface reflectance; however, although the OCT allowed the analysis of the lesions in depth and did not confuse lesions with surface staining, the authors observed that the OCT presented a low correlation with the erosion intervals used in the study, thus suggesting that the quantitative light fluorescence (QLF) is still the most appropriate technique to monitor the progression of erosion.
+
+For quantification of dental erosion lesions, OCT is a useful tool to determine the depth of the lesions, as well as the area and volume of them (de Moraes et al. 2017; Pereira et al. 2018) (Figure 3.5). The OAC can also be applied to determine the degree of demineralization of the lesions, as well as to verify the effectiveness of preventive strategies or treatments (Pereira et al. 2018).
+
+Recently, it was noticed that the OAC can also be related with surface roughness (Habib et al. 2018), which is indispensable to distinguish the erosion lesions from sound or abraded surfaces (Hara et al. 2016). In this way, it is possible not only to quantify the demineralization in depth but also to determine the progression of lesions.
+
+Another proposed way to quantify and monitor enamel erosion is to determine the enamel thickness. The study of Wilder-Smith & cols (Wilder-Smith
+
+![](bbox=[0.11, 0.81, 0.89, 0.9])
+
+FIGURE 3.5 Analysis of root dentin erosion area (right image) and depth (left image) on OCT images.

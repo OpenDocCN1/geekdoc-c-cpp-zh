@@ -1,0 +1,15 @@
+Mapping biopsy site, follow up of PMOL, and defining surgical margins can be significantly improved under OCT analysis. However, the image analysis should be performed by a trained professional, and some innovations on image algorithm analysis should improve its feasibility, as already done in ophthalmology. To be used in clinical practice, OCT probes need to easily access every site of the mouth, and some advances should be made in this sense.
+
+# References
+
++   - Ahn, Y. C., Chung, J., Wilder-Smith, P., Chenb, Z. Multimodality approach to optical early detection and mapping of oral neoplasia. 2011. *Journal of Biomedical Optics* 16: 076007.
++   - Chen, P. H., Wu, C. H., Yen, F. E. et al. 2018. Combination of structural and vascular optical coherence tomography for differentiating oral lesions of mice in different carcinogenesis stages. *Biomedical Optics Express* 9: 1461–1476.
++   - Davies, K., Connolly, J. M., Dockery, P., Wheatley, A.M., Olivo, M., Keogh, I. 2015. Point of care optical diagnostic technologies for the detection of oral and oropharyngeal dysplasia and cancer. *Oral Oncology* (SCC), *Surgeon* 6: 321–329.
++   - De Leonibus, E., Abbate, M., Cascioli, O. et al. 2020. Value of full-field optical coherence tomography imaging for the histological assessment of head and neck cancer. *Lasers in Surgery and Medicine* 52: 768–778.
++   - Enghal, A. S., Betz, T., Vogler, V. et al. 2017. Intraoperative assessment of laryngeal pathologies with optical coherence tomography integrated into a surgical microscope. *Lasers in Surgery and Medicine* 49: 490–497.
++   - Erickson-Bhatt, S. J., Mesa, K. J., Marjanovic, M. et al. 2018. Intraoperative optical coherence tomography of the human thyroid: feasibility for surgical assessment. *Translational Research* 195: 13–24.
++   - Ferrante di Ruffano, L., Dinnes, J., Deeks, J. J. et al. 2018. Optical coherence tomography for diagnosing skin cancer in adults. *Cochrane Database of Systematic Reviews* 12: CD013189.
++   - Hamdoon, Z., Jerjes, W., Upile, T. et al. 2013. Optical coherence tomography in the assessment of suspicious oral lesions: an immediate ex-vivo study. *Photodiagnosis and Photodynamic Therapy* 10:17e27.
++   - Heidari, A. E., Pham, T. T., Ilgner, U. I. et al. 2020. The use of optical coherence tomography and convolutional neural networks to distinguish normal and abnormal oral mucosa. *Journal of Biophotonics* 13: e201900221.
++   - Jerjes, W., Upile, T., Conne, B. et al. 2010. In vitro examination of suspicious oral lesions using optical coherence tomography. *British Journal of Oral and Maxillofacial Surgery* 48: 18–25.
++   - Lee, H. S., Shin, S. W., Bae, K. J. et al. 2016. Preliminary study of optical coherence tomography imaging to identify microscopic extrathyroidal extension in patients with papillary thyroid carcinoma: OCT for extrathyroidal extension. *Lasers in Surgery and Medicine* 48: 371–376.

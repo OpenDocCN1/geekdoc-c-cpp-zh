@@ -1,0 +1,7 @@
+![](bbox=[0.16, 0.11, 0.86, 0.54])
+
+FIGURE 12.7.2 OCT images of multilayer scattering tape with axial spatial period profiles and magnified portions for two selected locations. (a,b) before and (c,d) after top surface displacement of 30 nm. Images (a,c) are second frames and images (b,d) are fifteenth frames. Lateral and depth scale bars are 500 μm. Reprinted with permission from (Alexandrov et al. 2014c) © Royal Society of Chemistry.
+
+Conventional OCT has a fairly restricted capacity to track biochemical distribution and changes within living organisms. It is because OCT cannot distinguish the signals from different molecules and the background nor detect incoherent processes like Raman scattering or fluorescence emission. To address this issue, significant effort has been taken to develop sophisticated strategies that can provide additional ex vivo, in vitro, and in vivo molecular information to OCT devices (Yang 2005). For many different techniques, to make images of living samples with molecular or nanoselectivity, it usually requires the use of labels, or contrast agents. In the case of OCT, its combination with contrast agents can enhance its diagnostic capabilities, and nanoparticles are peculiarly suitable as contrast agents for reflection-based or scattering-based imaging methods.
+
+Currently, S-OCT also benefits from the fast development of nanotechnology. Many nanoparticles, such as gold nanorods, nanoshells and nanocages, have
