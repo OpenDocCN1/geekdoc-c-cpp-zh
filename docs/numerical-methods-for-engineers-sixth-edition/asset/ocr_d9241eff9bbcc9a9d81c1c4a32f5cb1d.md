@@ -1,0 +1,17 @@
+we also include a discussion of numerical integration of unequally spaced data. This is a very important topic because many real-world applications deal with data that is in this form.
+
+All the above material relates to closed integration, where the function values at the ends of the limits of integration are known. At the end of Chap. 21, we present open integration formulas, where the integration limits extend beyond the range of the known data. Although they are not commonly used for definite integration, open integration formulas are presented here because they are utilized extensively in the solution of ordinary differential equations in Part Seven.
+
+The formulations covered in Chap. 21 can be employed to analyze both tabulated data and equations. Chapter 22 deals with three techniques that are expressly designed to integrate equations and functions: Romberg integration, adaptive quadrature, and Gauss quadrature. Computer algorithms are provided for these methods. In addition, methods for evaluating improper integrals are discussed.
+
+In Chap. 23, we present additional information on numerical differentiation to supplement the introductory material from Chap. 4. Topics include high-accuracy finite-difference formulas, Richardson’s extrapolation, and the differentiation of unequally spaced data. The effect of errors on both numerical differentiation and integration is discussed. Finally, the chapter is concluded with a description of the application of several software packages for integration and differentiation.
+
+Chapter 24 demonstrates how the methods can be applied for problem solving. As with other parts of the book, applications are drawn from all fields of engineering.
+
+A review section, or epilogue, is included at the end of Part Six. This review includes a discussion of trade-offs that are relevant to implementation in engineering practice. In addition, important formulas are summarized. Finally, we present a short review of advanced methods and alternative references that will facilitate your further studies of numerical differentiation and integration.
+
+# PT6.3.2 Goals and Objectives
+
+Study Objectives. After completing Part Six, you should be able to solve many numerical integration and differentiation problems and appreciate their application for engineering problem solving. You should strive to master several techniques and assess their reliability. You should understand the trade-offs involved in selecting the “best” method (or methods) for any particular problem. In addition to these general objectives, the specific concepts listed in Table PT6.3 should be assimilated and mastered.
+
+Computer Objectives. You will be provided with software and simple computer algorithms to implement the techniques discussed in Part Six. All have utility as learning tools. Algorithms are provided for most of the other methods in Part Six. This information will allow you to expand your software library to include techniques beyond the trapezoidal rule. For example, you may find it useful from a professional viewpoint to have software to implement numerical integration and differentiation of unequally spaced data. You may also want to develop your own software for Simpson’s rules, Romberg integration, adaptive integration, and Gauss quadrature, which are usually more efficient and accurate than the trapezoidal rule.

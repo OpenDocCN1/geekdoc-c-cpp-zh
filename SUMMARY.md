@@ -1654,6 +1654,7 @@
 +   [C# 中的数值方法、算法与工具](docs/numerical-methods-algorithms-and-tools-in-c/README.md)
 +   [工程师数值方法，第6版](docs/numerical-methods-for-engineers-6th-edition/README.md)
 +   [工程师数值方法](docs/numerical-methods-for-engineers-ise/README.md)
++   [工程师的数值方法 第六版](docs/numerical-methods-for-engineers-sixth-edition/README.md)
 +   [妊娠期间营养限制和产仔数影响年老母羊后代的摄食行为、饲料偏好和福利](docs/nutrient-restriction-during-pregnancy-and-litter-size-affect/README.md)
 +   [编程世界：软件开发职业指南](docs/o-universo-da-programação-um-guia-de-carreira-em-desenvolvim/README.md)
 +   [早产青少年肥胖与高血压、高血管紧张素II水平及低血管紧张素(1-7)水平相关](docs/obesity-is-associated-with-higher-blood-pressure-and-higher-/README.md)
