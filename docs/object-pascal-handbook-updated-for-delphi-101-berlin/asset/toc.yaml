@@ -1,0 +1,23 @@
+level_changes:
+- line: 8
+  before: 2
+  after: 1
+- line: 99
+  before: 2
+  after: 1
+- line: 5624
+  before: 2
+  after: 1
+- line: 11509
+  before: 2
+  after: 1
+- line: 16596
+  before: 2
+  after: 1
+- line: 16606
+  before: 2
+  after: 1
+text_changes:
+- line: 8529
+  before: 290 - 10：属性和事件
+  after: 10：属性和事件

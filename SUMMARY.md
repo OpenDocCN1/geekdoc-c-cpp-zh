@@ -1683,6 +1683,7 @@
 +   [C++ 面向对象编程 第二版](docs/object-oriented-programming-with-c-second-edition/README.md)
 +   [Objective-C 面向对象编程](docs/object-oriented-programming-with-objective-c/README.md)
 +   [面向对象的软件工程：敏捷统一方法论](docs/object-oriented-software-engineering-an-agile-unified-method/README.md)
++   [Object Pascal 手册（Delphi 10.1 Berlin 更新版）](docs/object-pascal-handbook-updated-for-delphi-101-berlin/README.md)
 +   [Objective-C](docs/objective-c/README.md)
 +   [Objective-C 与 iOS 编程：Apple iPhone 和 iPad 应用开发简易方法](docs/objective-c-and-ios-programming-a-simplified-approach-to-dev/README.md)
 +   [Objective C 高级指南](docs/objective-c-big-need-ranch-guides/README.md)

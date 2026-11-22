@@ -1,0 +1,7 @@
+# # 18: other core rtl classes
+
+If the TObject class and the System unit can be considered to all effect as being a structural part of the language, something needed by the compiler itself for building any application, everything else in the runtime library can be considered as optional extensions to the core system.
+
+The RTL has a very large collection of system functions, encompassing the most common standard operations and partially dating back to the Turbo Pascal days, pre-dating the Object Pascal language. Many units of the RTL are collections of functions and routines, including core units (sysutils), mathematical functions (math), string operations (stringutils) and date and time processing (DateUtils) and the like.
+
+In this book I don't really want to delve into this more traditional part of the RTL, but rather focus on core classes, that are foundations of the visual component libraries used in Object Pascal (VCL and FireMonkey) and also of other subsystems. The TComponent class, for example, defines the concept of “component-based” architecture. It is also fundamental for memory management and other base features. The TPersistent class is key for streaming component representations.
