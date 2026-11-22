@@ -1,0 +1,98 @@
+level_changes:
+- line: 11
+  before: 2
+  after: 1
+- line: 17
+  before: 2
+  after: 1
+- line: 40
+  before: 2
+  after: 1
+- line: 119
+  before: 2
+  after: 1
+- line: 121
+  before: 3
+  after: 2
+- line: 125
+  before: 3
+  after: 2
+- line: 223
+  before: 2
+  after: 1
+- line: 227
+  before: 3
+  after: 2
+- line: 261
+  before: 3
+  after: 2
+- line: 370
+  before: 2
+  after: 1
+- line: 634
+  before: 3
+  after: 2
+- line: 660
+  before: 3
+  after: 2
+- line: 664
+  before: 2
+  after: 1
+- line: 766
+  before: 2
+  after: 1
+- line: 770
+  before: 2
+  after: 1
+- line: 774
+  before: 2
+  after: 1
+- line: 778
+  before: 2
+  after: 1
+- line: 780
+  before: 3
+  after: 2
+- line: 805
+  before: 2
+  after: 3
+- line: 890
+  before: 2
+  after: 1
+- line: 894
+  before: 2
+  after: 1
+- line: 898
+  before: 3
+  after: 2
+- line: 906
+  before: 3
+  after: 2
+- line: 969
+  before: 3
+  after: 2
+- line: 1011
+  before: 2
+  after: 1
+- line: 1015
+  before: 2
+  after: 1
+text_changes:
+- line: 766
+  before: '**CRediT 作者贡献声明**'
+  after: CRediT 作者贡献声明
+- line: 770
+  before: '**数据可用性**'
+  after: 数据可用性
+- line: 774
+  before: '**致谢**'
+  after: 致谢
+- line: 778
+  before: '**附录 A. 实验设置**'
+  after: 附录 A. 实验设置
+- line: 780
+  before: '**A.1. 实例生成**'
+  after: A.1. 实例生成
+- line: 784
+  before: '**A.1.1. VRP-VCSD 实例**'
+  after: A.1.1. VRP-VCSD 实例
