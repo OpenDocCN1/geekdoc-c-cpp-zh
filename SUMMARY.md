@@ -1725,6 +1725,7 @@
 +   [知识管理的组织设计（聚焦）](docs/organizational-design-for-knowledge-management-focus/README.md)
 +   [SAS 中的过度离散模型](docs/overdispersion-models-in-sas/README.md)
 +   [新 C++ (C++ 0x) 概览](docs/overview-of-the-new-c-c-0x/README.md)
++   [科学家的 Python 工具](docs/p-y-t-h-o-n-t-o-o-l-s-f-o-r-s-c-i-e-n-t-i-s-t-s/README.md)
 +   [并行与分布式处理技术与应用](docs/parallel-and-distributed-processing-techniques-and-applicati/README.md)
 +   [并行计算机：架构与编程](docs/parallel-computers-architecture-and-programming/README.md)
 +   [并行编程：实用方法、模型与当前局限性](docs/parallel-programming-practical-aspects-models-and-current-li/README.md)
