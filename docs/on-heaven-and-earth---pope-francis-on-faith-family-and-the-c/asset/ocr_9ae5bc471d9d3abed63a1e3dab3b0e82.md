@@ -1,0 +1,7 @@
+people get closer to G-d? Those that present themselves as knowing the absolute truth, judging everyone else and their actions with condescension, have gotten used to the frequent practice of this disgraceful pagan principle. Paganism is a central theme in biblical literature. When ancient Israel performed sacrifices on Yom Kippur,21 they needed to take two goats. Tradition says that the goats needed to be as similar as possible.22 One would be sacrificed to G-d, while the other would be sacrificed out in the desert, carrying with it the sins of the people. This naturally begs the question, “Does G-d really need sacrifices?” Maimonides23 thought that men felt they ought to do it as a show of gratitude, and G-d conceded them the opportunity to get closer to Him in that way—but with certain limitations. For example, there were no human sacrifices. Since men felt the need to express themselves with offerings, He regulated them. Getting back to the previous topic, when I study this aspect of the Yom Kippur ritual, I wonder, “Why did the two goats need to be similar?” The answer I found was that sometimes one might find different things packed in the same wrapping. One can speak in the name of G-d and use clothing that symbolizes purity or spiritually uplifting actions, yet from under this same mantle the worst things can ooze out.
+
+21 Leviticus 16
+
+22 Mishnah Yoma 6:1
+
+23 The Guide for the Perplexed, part III, chap. 52

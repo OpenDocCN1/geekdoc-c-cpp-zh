@@ -1708,6 +1708,7 @@
 +   [Octa Marathon题库：C++认证专业程序员：最后时刻指南](docs/octa-marathon-dump-c-certified-professional-programmer-last-/README.md)
 +   [ODS 技巧：SAS 输出增强指南](docs/ods-techniques-tips-for-enhancing-your-sas-output/README.md)
 +   [高度可变客户基础和随机需求 车辆路由问题的离线近似动态规划](docs/off-line-approximate-dynamic-programming-for-the-vehicle-rou/README.md)
++   [天与地：教皇方济各论21世纪信仰、家庭与教会](docs/on-heaven-and-earth---pope-francis-on-faith-family-and-the-c/README.md)
 +   [论天地：方朗济教皇谈21世纪的信仰、家庭与教会](docs/on-heaven-and-earth-pope-francis-on-faith-family-and-the-chu/README.md)
 +   [C++ 面向对象编程实战](docs/oops-with-c-programming/README.md)
 +   [操作系统：三个部分](docs/operating-systems-three-easy-pieces/README.md)
