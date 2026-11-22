@@ -1,0 +1,217 @@
+level_changes:
+- line: 340
+  before: 2
+  after: 1
+- line: 342
+  before: 3
+  after: 2
+- line: 1170
+  before: 2
+  after: 1
+- line: 1172
+  before: 3
+  after: 2
+- line: 1189
+  before: 3
+  after: 2
+- line: 1193
+  before: 4
+  after: 3
+- line: 1213
+  before: 4
+  after: 3
+- line: 1264
+  before: 4
+  after: 3
+- line: 1268
+  before: 4
+  after: 3
+- line: 1281
+  before: 2
+  after: 3
+- line: 1291
+  before: 2
+  after: 3
+- line: 1293
+  before: 3
+  after: 4
+- line: 1310
+  before: 2
+  after: 3
+- line: 1331
+  before: 2
+  after: 3
+- line: 1337
+  before: 2
+  after: 3
+- line: 1341
+  before: 2
+  after: 3
+- line: 1350
+  before: 2
+  after: 3
+- line: 1361
+  before: 2
+  after: 3
+- line: 1390
+  before: 2
+  after: 3
+- line: 1394
+  before: 2
+  after: 3
+- line: 1404
+  before: 2
+  after: 3
+- line: 1406
+  before: 3
+  after: 4
+- line: 1419
+  before: 2
+  after: 3
+- line: 3249
+  before: 2
+  after: 1
+- line: 3251
+  before: 3
+  after: 2
+- line: 3264
+  before: 3
+  after: 2
+- line: 5424
+  before: 2
+  after: 1
+- line: 5426
+  before: 3
+  after: 2
+- line: 5439
+  before: 3
+  after: 2
+- line: 7546
+  before: 2
+  after: 1
+- line: 7548
+  before: 3
+  after: 2
+- line: 7559
+  before: 3
+  after: 2
+- line: 10321
+  before: 2
+  after: 1
+- line: 10323
+  before: 3
+  after: 2
+- line: 10338
+  before: 3
+  after: 2
+- line: 12373
+  before: 2
+  after: 1
+- line: 12375
+  before: 3
+  after: 2
+- line: 12393
+  before: 3
+  after: 2
+- line: 14976
+  before: 2
+  after: 1
+- line: 14978
+  before: 3
+  after: 2
+- line: 15001
+  before: 2
+  after: 2
+- line: 17162
+  before: 2
+  after: 1
+- line: 17164
+  before: 3
+  after: 2
+- line: 17177
+  before: 3
+  after: 2
+- line: 18701
+  before: 2
+  after: 1
+- line: 18703
+  before: 3
+  after: 2
+- line: 18717
+  before: 3
+  after: 2
+- line: 20544
+  before: 2
+  after: 1
+- line: 20546
+  before: 3
+  after: 2
+- line: 20555
+  before: 3
+  after: 2
+- line: 21601
+  before: 2
+  after: 1
+- line: 21603
+  before: 3
+  after: 2
+- line: 21614
+  before: 3
+  after: 2
+- line: 22831
+  before: 2
+  after: 1
+- line: 22833
+  before: 3
+  after: 2
+- line: 22856
+  before: 3
+  after: 2
+text_changes:
+- line: 15342
+  before: 示例 8.2 下面是提取 `pres` 中存储的字符串的三个子串的两种方法。在第一个版本中，我们使用字符串库复制函数。请注意，程序员无需显式分配
+    ‘\0’ 来结束子串的唯一情况是，提取的子串包含源字符串的结尾。我们在提取“quincy”时看到了这种情况。当然，如果为 `middle` 分配的空间不足以容纳复制的子串，`strcpy`
+    会溢出 `middle`。
+  after: 示例 8.2
+- line: 18490
+  before: Chapter Review
+  after: 章节复习
+- line: 18496
+  before: Quick-Check Exercises
+  after: 快速检查练习
+- line: 18541
+  before: Answers to Quick-Check Exercises
+  after: 快速检查练习答案
+- line: 18581
+  before: Review Questions
+  after: 复习题
+- line: 18625
+  before: Programming Projects
+  after: 编程项目
+- line: 22628
+  before: 12.9 Common Programming Errors
+  after: 12.9 常见编程错误
+- line: 22638
+  before: Chapter Review
+  after: 章节复习
+- line: 22648
+  before: NEW C CONSTRUCTS
+  after: 新的 C 构造
+- line: 22655
+  before: NEW C CONSTRUCTS (continued)
+  after: 新的 C 构造（续）
+- line: 22663
+  before: NEW C CONSTRUCTS (continued)
+  after: 新的 C 构造（续）
+- line: 22677
+  before: Quick-Check Exercises
+  after: 快速检查练习
+- line: 22710
+  before: Answers to Quick-Check Exercises
+  after: 快速检查练习答案
+- line: 22729
+  before: Review Questions
+  after: 复习题
+- line: 24527
+  before: C 语言聚焦 VIVO 320
+  after: C 语言聚焦
