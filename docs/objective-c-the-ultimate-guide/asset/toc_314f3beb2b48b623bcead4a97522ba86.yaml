@@ -1,0 +1,419 @@
+level_changes:
+- line: 37
+  before: 2
+  after: 1
+- line: 39
+  before: 3
+  after: 2
+- line: 2337
+  before: 2
+  after: 1
+- line: 2339
+  before: 3
+  after: 2
+- line: 2348
+  before: 3
+  after: 2
+- line: 2352
+  before: 3
+  after: 2
+- line: 3741
+  before: 2
+  after: 1
+- line: 3743
+  before: 3
+  after: 2
+- line: 3750
+  before: 3
+  after: 2
+- line: 3754
+  before: 3
+  after: 2
+- line: 3778
+  before: 3
+  after: 2
+- line: 3786
+  before: 3
+  after: 2
+- line: 3794
+  before: 3
+  after: 2
+- line: 3810
+  before: 3
+  after: 2
+- line: 3824
+  before: 3
+  after: 2
+- line: 3839
+  before: 3
+  after: 2
+- line: 3848
+  before: 3
+  after: 2
+- line: 3856
+  before: 3
+  after: 2
+- line: 3860
+  before: 3
+  after: 2
+- line: 3869
+  before: 3
+  after: 2
+- line: 3883
+  before: 3
+  after: 2
+- line: 3900
+  before: 3
+  after: 2
+- line: 5925
+  before: 2
+  after: 1
+- line: 5927
+  before: 3
+  after: 2
+- line: 6781
+  before: 2
+  after: 1
+- line: 6783
+  before: 3
+  after: 2
+- line: 6810
+  before: 3
+  after: 2
+- line: 6820
+  before: 3
+  after: 2
+- line: 6828
+  before: 3
+  after: 2
+- line: 6906
+  before: 1
+  after: 2
+- line: 6910
+  before: 1
+  after: 2
+- line: 6925
+  before: 1
+  after: 2
+- line: 6932
+  before: 1
+  after: 3
+- line: 6943
+  before: 1
+  after: 3
+- line: 6952
+  before: 1
+  after: 3
+- line: 6958
+  before: 1
+  after: 3
+- line: 6963
+  before: 1
+  after: 3
+- line: 6970
+  before: 1
+  after: 3
+- line: 6988
+  before: 1
+  after: 3
+- line: 7068
+  before: 1
+  after: 3
+- line: 7071
+  before: 1
+  after: 3
+- line: 7077
+  before: 1
+  after: 3
+- line: 7081
+  before: 1
+  after: 3
+- line: 7084
+  before: 1
+  after: 3
+- line: 7105
+  before: 1
+  after: 3
+- line: 7112
+  before: 1
+  after: 3
+- line: 7127
+  before: 1
+  after: 3
+- line: 7134
+  before: 1
+  after: 3
+- line: 7146
+  before: 1
+  after: 3
+- line: 7156
+  before: 1
+  after: 3
+- line: 7162
+  before: 1
+  after: 3
+- line: 7167
+  before: 1
+  after: 3
+- line: 7174
+  before: 1
+  after: 3
+- line: 7222
+  before: 2
+  after: 1
+- line: 7400
+  before: 2
+  after: 1
+- line: 7556
+  before: 1
+  after: 2
+- line: 7570
+  before: 1
+  after: 2
+- line: 7578
+  before: 1
+  after: 2
+- line: 7580
+  before: 2
+  after: 3
+- line: 7590
+  before: 2
+  after: 3
+- line: 7608
+  before: 1
+  after: 2
+- line: 7618
+  before: 1
+  after: 2
+- line: 7633
+  before: 2
+  after: 1
+- line: 7635
+  before: 3
+  after: 2
+- line: 8033
+  before: 2
+  after: 3
+- line: 8060
+  before: 2
+  after: 3
+- line: 8089
+  before: 2
+  after: 3
+- line: 8105
+  before: 2
+  after: 3
+- line: 8113
+  before: 2
+  after: 3
+- line: 8119
+  before: 2
+  after: 3
+- line: 8134
+  before: 2
+  after: 3
+- line: 8145
+  before: 2
+  after: 3
+- line: 8180
+  before: 2
+  after: 3
+- line: 8189
+  before: 2
+  after: 3
+- line: 8204
+  before: 2
+  after: 3
+- line: 8298
+  before: 2
+  after: 1
+- line: 8793
+  before: 2
+  after: 1
+- line: 8797
+  before: 3
+  after: 2
+- line: 8803
+  before: 3
+  after: 2
+- line: 8811
+  before: 3
+  after: 2
+- line: 8821
+  before: 3
+  after: 2
+- line: 8825
+  before: 3
+  after: 2
+- line: 8829
+  before: 3
+  after: 2
+- line: 8841
+  before: 3
+  after: 2
+- line: 8867
+  before: 3
+  after: 2
+- line: 8871
+  before: 3
+  after: 2
+- line: 8879
+  before: 3
+  after: 2
+- line: 8883
+  before: 3
+  after: 2
+- line: 8887
+  before: 3
+  after: 2
+- line: 8891
+  before: 3
+  after: 2
+- line: 8895
+  before: 3
+  after: 2
+- line: 8899
+  before: 3
+  after: 2
+- line: 9173
+  before: 2
+  after: 1
+- line: 9231
+  before: 2
+  after: 1
+- line: 9379
+  before: 2
+  after: 1
+- line: 9508
+  before: 2
+  after: 1
+- line: 10436
+  before: 3
+  after: 2
+- line: 10468
+  before: 3
+  after: 2
+text_changes:
+- line: 224
+  before: 8 ■ Objective-C
+  after: ''
+- line: 268
+  before: MAC OS 安装
+  after: macOS 安装
+- line: 274
+  before: WINDOWS 安装
+  after: Windows 安装
+- line: 3308
+  before: 100 ■ Objective-C
+  after: ''
+- line: 567
+  before: OBJECTIVE-C 变量声明
+  after: Objective-C 变量声明
+- line: 620
+  before: OBJECTIVE-C 左值和右值
+  after: Objective-C 左值和右值
+- line: 835
+  before: OBJECTIVE-C 中的逻辑运算符
+  after: Objective-C 中的逻辑运算符
+- line: 909
+  before: OBJECTIVE-C 中的运算符优先级
+  after: Objective-C 中的运算符优先级
+- line: 934
+  before: OBJECTIVE-C 中的循环
+  after: Objective-C 中的循环
+- line: 1180
+  before: BLOCKS TAKE ARGUMENTS AND RETURN VALUES
+  after: Blocks take arguments and return values
+- line: 1196
+  before: BLOCKS USING THE TYPE DEFINITIONS
+  after: Blocks using the type definitions
+- line: 1229
+  before: NUMBERS IN OBJECTIVE-C
+  after: Numbers in Objective-C
+- line: 1288
+  before: ARRAYS IN OBJECTIVE-C
+  after: Arrays in Objective-C
+- line: 1302
+  before: DECLARING ARRAYS
+  after: Declaring Arrays
+- line: 1318
+  before: ARRAYS INITIALIZATION
+  after: Arrays Initialization
+- line: 1342
+  before: ACCESSING ARRAY ELEMENTS
+  after: Accessing Array Elements
+- line: 1373
+  before: ARRAYS IN OBJECTIVE-C IN DEPTH
+  after: Arrays in Objective-C in Depth
+- line: 1388
+  before: OBJECTIVE-C 中的指针
+  after: Objective-C 中的指针
+- line: 1411
+  before: OBJECTIVE-C 中的指针究竟是什么？
+  after: Objective-C 中的指针究竟是什么？
+- line: 1455
+  before: OBJECTIVE-C 空指针
+  after: Objective-C 空指针
+- line: 1482
+  before: 关于 OBJECTIVE-C 指针的详细信息
+  after: 关于 Objective-C 指针的详细信息
+- line: 1494
+  before: OBJECTIVE-C 中的字符串
+  after: Objective-C 中的字符串
+- line: 2002
+  before: Objective-C 中的 TypeDEF
+  after: Objective-C 中的 typedef
+- line: 2466
+  before: OBJECTIVE-C 的特性
+  after: Objective-C 的特性
+- line: 2476
+  before: OBJECTIVE-C 类的定义
+  after: Objective-C 类的定义
+- line: 3927
+  before: ENVIRONMENT SETUP
+  after: Environment Setup
+- line: 3943
+  before: INTERFACE BUILDER
+  after: Interface Builder
+- line: 3949
+  before: SIMULATOR FOR IOS
+  after: Simulator for iOS
+- line: 3955
+  before: FIRST IPHONE APPLICATION
+  after: First iPhone Application
+- line: 3978
+  before: FIRST iOS APPLICATION'S CODE
+  after: First iOS Application's Code
+- line: 4149
+  before: iOS 中的 ACTIONS 和 OUTLETS
+  after: iOS 中的 Actions 和 Outlets
+- line: 4186
+  before: iOS 中的 DELEGATES
+  after: iOS 中的 Delegates
+- line: 4344
+  before: IOS 中的加速度计
+  after: iOS 中的加速度计
+- line: 4388
+  before: IOS 中的通用应用程序
+  after: iOS 中的通用应用程序
+- line: 6387
+  before: 创建 VIDEO App
+  after: 创建 Video App
+- line: 7482
+  before: 何时应该使用装饰器模式？
+  after: 何时应该使用观察者模式？
+- line: 7486
+  before: 装饰器风格设计示例
+  after: 观察者风格设计示例
+- line: 8461
+  before: OBJECTIVE-C：异常和错误
+  after: Objective-C：异常和错误
+- line: 9313
+  before: AUTHENTICATION
+  after: Authentication
+- line: 9327
+  before: DIFFERENCE BETWEEN OBJECTIVE AND OTHER LANGUAGES
+  after: Difference between Objective-C and Other Languages
+- line: 9353
+  before: C++ LANGUAGE AND OBJECTIVE-C
+  after: C++ Language and Objective-C

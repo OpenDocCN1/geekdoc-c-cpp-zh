@@ -1,0 +1,13 @@
+behavior. A start method, for example, in an object-oriented programming interface, may start an operation, an archive method, and a draw method, for example, might output an image. The method name does not tell which action is started, which information is saved, or which picture is drawn. These procedures may be performed differently by distinct objects.
+
+Methods are, therefore, a vocabulary of abstract activities. To make one of those behaviors concrete, you must associate the method with an object. This is accomplished by designating the object as the message's recipient. The process that is started, the data archived, and the rendered picture are all determined by the item you choose as the recipient.
+
+Methods are called via a specific receiver since they are objects (the owner of the method and the data structure the method will act on). The same procedure might be implemented differently by different receivers. As a result, various receivers might respond to the same message differently. A message's outcome can't be determined just based on the message or method name; it additionally relies on the object that receives the message.
+
+The messaging metaphor nicely captures the concept that actions may be abstracted from their specific implementations by separating the message (the requested behavior) from the receiver (the owner of a method that can react to the request).
+
+Objective-C offers considerable support for designing object-oriented iOS iPad apps. However, the field of object-oriented programming is vast. It is not hyperbole to say that whole volumes have been written on the subject. As a result, a comprehensive review of object-oriented software development is outside the scope of this book. Instead, we will present the fundamental notions of object-oriented programming before describing the concept as it applies to Objective-C application development. Again, while we aim to offer the essential knowledge you need in this chapter, if we are inexperienced with Objective-C programming, we recommend reading a copy of Objective-C 2.0 Essentials.
+
+The main goal of the Objective-C programming language is to add object orientation to the C programming language, and classes, also known as user-defined types, are the central feature of Objective-C that support object-oriented programming.
+
+A class is used to specify an object's form, and it combines data representation and data manipulation methods into a single package. Members of a class are the data and methods contained within it.
