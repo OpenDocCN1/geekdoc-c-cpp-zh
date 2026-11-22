@@ -1662,6 +1662,7 @@
 +   [对象与经典软件工程](docs/object-oriented-and-classical-software-engineering/README.md)
 +   [面向对象与经典软件工程 第8版](docs/object-oriented-and-classical-software-engineering-8th-editi/README.md)
 +   [面向对象与函数式编程：C# 与 Python 示例](docs/object-oriented-and-functional-programming-examples-in-c-and/README.md)
++   [面向对象编程](docs/object-oriented-programming/README.md)
 +   [C++ 面向对象编程](docs/object-oriented-programming-in-c/README.md)
 +   [C# 面向对象编程实战](docs/object-oriented-programming-in-c-succinctly/README.md)
 +   [Java 面向对象编程：在家参加课堂讲座](docs/object-oriented-programming-in-java-attend-class-lecturers-f/README.md)
