@@ -1,0 +1,13 @@
+the stronger will be the need for coordination, necessitating the use of complex and costly means of coordination which have the potential to cause conflict. Process design consists, first, of designing these means of integration of the units, taking account of the peculiarities of the organization (the contingency variables guiding the design of the strategy and structure which, themselves, will guide the design of the processes) and, second, of seeking coherence between these processes and the other components of the model (the people and incentive systems).
+
+# 2.1.2.2.5. Structure
+
+The structure relates to the design of the differentiation of the organizational units. It is designed with four parameters in mind: the specialization, the form, the power distribution and the services. To begin with, the specialization reflects the type and amount of specialized knowledge used to carry out the organization’s activities. Next, the form pertains to the range of subordination at each level of the structure. The power distribution refers to the concepts of centralization and decentralization, in its vertical dimension and to the distribution of power pertaining to the tasks delegated to the organizational units (subsidiaries, business units, boards of directors and departments), in its lateral dimension. Finally, the services are constructed on the basis of the functions, the products, the markets, the geographic areas and the workflows.
+
+The chosen design must integrate the criteria arising from the strategy and from the structure. The different facets of the organizational design must be harmoniously aligned with one another, so as to send a clear and consistent message to the company’s employees. The model enables directors to influence the performance and culture by way of the different facets of the organizational design, with each structure bringing its own advantages and disadvantages. Once the structure has been chosen, it is possible to remedy its drawbacks by taking action on the other components of the design.
+
+Drawing inspiration from the star model and basing our reasoning on the results of the work on knowledge management, we have created a model of a knowledge-oriented organization, which we call the “learning organization design”. This model, which we shall now present, serves as a framework to define the topics where we are going to seek the conditions favoring and/or limiting the development of knowledge management in the organization.
+
+# 2.2. Proposal of an organizational design for knowledge management: “learning organization design”
+
+Today, research in the field of knowledge management is considered to be a true field of research in its own right, involving different disciplines of management:

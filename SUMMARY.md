@@ -1720,6 +1720,7 @@
 +   [Oracle Database 12c PL/SQL 编程](docs/oracle-database-12c-plsql-programming/README.md)
 +   [Oracle 嵌入式编程与应用开发](docs/oracle-embedded-programming-and-application-development/README.md)
 +   [Oracle SQL Developer Data Modeler 数据库设计精通 (Oracle Press)](docs/oracle-sql-developer-data-modeler-for-database-design-master/README.md)
++   [知识管理的组织设计（聚焦）](docs/organizational-design-for-knowledge-management-focus/README.md)
 +   [SAS 中的过度离散模型](docs/overdispersion-models-in-sas/README.md)
 +   [新 C++ (C++ 0x) 概览](docs/overview-of-the-new-c-c-0x/README.md)
 +   [并行与分布式处理技术与应用](docs/parallel-and-distributed-processing-techniques-and-applicati/README.md)

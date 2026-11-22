@@ -1,0 +1,15 @@
+In addition, qualitative data analysis (of which the best-known technique is content analysis) is the most widely used method to study interviews or qualitative observations [KRI 03]. This method involves transcribing the qualitative data, constructing an analysis grid, codifying the information collected and processing it. The analysis describes the material from the inquiry and looks at its meaning. This section goes into detail about the main stages of content analysis [AND 05].
+
+Content analysis is based on the construction of a referential framework against which to compare the content of the text. Depending on the objectives of the study, this framework may be established in advance or progressively be constructed over the course of the analysis of the collected information. The content analysis may be lexical or thematic: a lexical analysis draws on the redundancy of language to examine the terms that are most frequently employed. A thematic analysis is based on the analysis of the meanings of the respondent’s discourse. As a result, each response in an interview or fragment of discourse is assigned to one of the thematic categories which the examination has revealed.
+
+# 3.4.1.1. Transcription of the interviews
+
+Before beginning the analysis, the first stage is to take an inventory of the information collected and record the information in written form [AND 05]. This text, known as a verbatim, represents the raw data from the investigation. Indeed, the transcription organizes the material from the inquiry in a format that is directly accessible by analysis.
+
+# 3.4.1.1.1. Nature of the qualitative data collected
+
+The qualitative data collected, which are in the form of texts (words, phrases and linguistic expression) and symbolic information (gestures, tone of voice, impressions, etc.), arise from the transcription of the interviews, notes of observations on the ground, various types of written documents (reports, minutes, articles and publications on the intranet) and previously published texts (press articles, reviews, etc.). To serve the objective of the study at hand, once they are analyzed, those data are used to document, describe and evaluate a situation or a phenomenon, to compare and explain the conditions for development of the knowledge resource within a group.
+
+# 3.4.1.1.2. Transcription of the interviews
+
+This task is done by hand [SIL 00]. It involves the word-for-word noting of everything that the respondent says, without altering the text at all, without interpretation and without abridgment. Transcription is a lengthy and thankless task. Andreani and Conchon [AND 05] estimate that, for each hour of interview time, it takes 2 to 3 hours to type the 6–8,000 words into the text processing program Word. In this case, the task took much longer, given the fact that there were words said in
