@@ -1,0 +1,7 @@
+QP-nano maintains the global status of all active object event queues in the application in the single byte called the QF_readySet_. As shown in Figure 12.5, QF_readySet_ is a bitmask that represents a “ready-set” of all nonempty event queues in the system. Each bit in the QF_readySet_ byte corresponds to one active object. For example, the bit number n is 1 in QF_readySet_, if and only if the event queue of the active object with priority n+1 is nonempty (bits are traditionally numbered starting from 0 while priorities in Q-nano are numbered from 1). With this representation, posting an event to an empty queue with priority p sets the bit number p-1 in the QF_readySet_ bitmap to 1. Conversely, removing the last event from the queue with priority q clears the bit number q-1 in the QF_readySet_ bitmap. Obviously, all operations on the global QF_readySet_ bitmap must occur inside critical sections.
+
+![](bbox=[0.15, 0.41, 0.85, 0.72])
+
+# 12.4.2 Posting Events from the Task Level (QActive_post())
+
+Listing 12.14 shows the implementation of the QActive_post() function, which is used for posting events from one active object to another. You should never use this function to post events from the ISRs, because it uses task-level interrupt locking policy.

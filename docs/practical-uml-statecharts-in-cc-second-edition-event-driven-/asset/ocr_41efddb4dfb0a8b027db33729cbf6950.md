@@ -1,0 +1,13 @@
++   (1) The Q_ROM macro allows enforcing placing the constant objects, such as lookup tables, constant strings, and the like, in ROM rather than in the precious RAM. On CPUs with the Harvard architecture (such as 8051 or the Atmel AVR), the code and data spaces are separate and are accessed through different CPU instructions. The compilers often provide specific extended keywords to designate code or data space, such as the “__code” extended keyword in the IAR 8051 compiler. Here, for the 80x86 CPU, the definition of the Q_ROM macro is empty.
+
++   (2) The macro Q_ROM_VAR specifies the kind of the pointer to be used to access the ROM objects because many compilers provide different-sized pointers for accessing objects in various memories. Constant objects allocated in ROM often mandate the use of specific-size pointers (e.g., far pointers) to get access to ROM objects. An example of valid Q_ROM_VAR macro definition is __far (Freescale HC(S)08 compiler).
+
+NOTE
+
+Macros Q_ROM and Q_ROM_VAR refer to the different parts of the object declaration. The macro Q_ROM specifies the ROM memory type to allocate an object. This allows compilers generating different instructions for accessing such ROM objects for CPUs with the Harvard architecture. On the other hand, the macro Q_ROM_VAR specifies the size of the pointer (e.g., the “far” pointer) to access the ROM data, so it refers just to the size of the object’s address, not to the object itself. The Q_ROM_VAR macro is useful for the von Neumann machines.
+
+If you don’t define macros Q_ROM or Q_ROM_VAR, the qep.h header file will provide default empty definitions, which means that no special extended keywords are necessary to correctly allocate and access the constant objects.
+
++   (3) The macro Q_SIGNAL_SIZE configures the qsignal type (see Section 4.3.1). If the macro is not defined, the default of 1 byte will be chosen in qep.h. The valid Q_SIGNAL_SIZE values 1, 2, or 4 correspond to QSignal of uint8_t, uint16_t, and uint32_t, respectively. The QSignal data type determines the dynamic range of numerical values of signals in your application.
+
++   (4) Porting QEP requires providing the C99-standard exact-width integer types that are consistent with the CPU and compiler options used. For newer C and C++ compilers, you simply need to include the standard header file <stdint.h> provided by the compiler vendor. For prestandard compilers, you need to provide the typedefs for the six basic exact-width integer types.

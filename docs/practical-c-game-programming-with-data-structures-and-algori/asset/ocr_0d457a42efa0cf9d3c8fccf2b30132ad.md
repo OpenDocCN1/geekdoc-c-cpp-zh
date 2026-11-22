@@ -1,0 +1,7 @@
+raylib's rlights module provides support for multiple light sources. It includes both a vertex shader and a fragment shader specifically for lighting calculations. To use it, you need to include the rlights.h header in your main program. The rlights.h header defines a Light structure, which stores information such as the position, direction, type, and properties of each light. It supports both directional and point lights. It also supplies its own vertex and fragment programs. The vertex program is located at resources/shaders/glsl330/lighting.vs, while the corresponding fragment program is at resources/shaders/glsl330/lighting.fs (https://github.com/PacktPublishing/Practical-C-Game-Programming-with-Data-Structures-and-Algorithms/tree/main/resources/shaders/glsl330).
+
+The demo project Demo6Light is ported from raylib's lighting sample code to Knight. It shows how to use the rlights module. In this example shown in Figure 6.6, four light sources are used in the scene. By holding the right mouse button, you can rotate the camera and observe how the lighting affects the surface of the robot model from different angles. Pressing Y, R, G, and B toggles each individual light source on or off, letting you see how each one contributes to the final lighting effect.
+
+![](bbox=[0.13, 0.43, 0.87, 0.77])
+
+Figure 6.6 - Rendering with multiple light sources

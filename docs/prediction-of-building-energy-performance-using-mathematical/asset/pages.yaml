@@ -1,0 +1,1732 @@
+- pgno: 0
+  md: '# Prediction of building energy performance using mathematical gene-expression
+    programming for a selected region of dry-summer climate
+
+
+    Majed Alzara a , Muhammad Faisal Rehman b , Furqan Farooq c,d , Mujahid Ali e,*
+    , Ashraf A. A. Beshr f , Ahmed.M. Yosri g,* , S.B. A El Sayed h
+
+
+    +   a Department of Civil Engineering, College of Engineering, Jouf University,
+    72388, Sakaka, Saudi Arabia
+
+    +   b The Department of Architecture, University of Engineering and Technology
+    Peshawar, Abbottabad Campus, Pakistan
+
+    +   c NUST Institute of Civil Engineering (NICE), School of Civil and Environmental
+    Engineering (SCEE), National University of Sciences and Technology (NUST), Sector
+    H-12, Islamabad 44000, Pakistan
+
+    +   d Department of Civil Engineering, University of Engineering and Technology
+    (UET), Peshawar, 25000, Pakistan
+
+    +   e Military Institute of Service (MIS), Ministry of Defence (MoD), Rawalpindi,
+    43600, Pakistan
+
+    +   f Department of Transport Systems, Traffic Engineering and Logistics, Faculty
+    of Transport and Aviation Engineering, Silesian University of Technology, Katowickiego
+    Street, 40-009, Katowice, Poland
+
+    +   g Public Works Engineering Department, Faculty of Engineering, Mansoura University,
+    Egypt
+
+    +   h Department of Mathematics, Faculty of Girls, Arts Science and Education,
+    Shoubra Benha University, Cairo, Egypt
+
+
+    # ARTICLE INFO
+
+
+    +   Keywords:
+
+    +   Mathematical gene-expression programming
+
+    +   Building energy performance
+
+    +   Energy prediction
+
+    +   Heating load
+
+    +   Cooling load
+
+    +   Machine learning
+
+
+    # ABSTRACT
+
+
+    Developing energy-efficient buildings considering building design parameters can
+    help reduce buildings'' energy consumption. The energy efficiency of residential
+    buildings is considered a top priority for the energy policies of a country. Thus,
+    this study utilizes gene-expression programming (GEP) to estimate the energy performance
+    of residential buildings. The energy consumption data were gathered using the
+    EnergyPlus energy simulation software for a residential building with 768 data
+    points. The input parameters considered for the heating load (H1) and cooling
+    load (C1), including relative compactness, surface area, wall area, roof area,
+    overall building height, glazing orientation, glazing area, and distribution of
+    glazing area. Different GEP predictive models with varying parameters for building
+    H1 and C1 were developed, and the best-performing prediction model was selected.
+    In addition, several statistical indices were used to measure the performance
+    of the proposed GEP models. The results revealed that GEP14 gives the most robust
+    performance for H1 having R2 value of 0.997, RMSE value of 0.002, and mean absolute
+    percentage error value >0.9 is H1, and C1 having R2 value (GEP11). Furthermore,
+    the mean absolute error (MAE) values for both the predictive models H1 and C1
+    by prediction models were relatively less for both the training and testing databases.
+    The sensitivity and parametric analysis reveal that the overall height (H2), roof
+    area (A4), and glazing area (A2) were the most influential parameters for both
+    predictive models. Thus, GEP results demonstrate the robust performance in predicting
+    the building energy.
+
+
+    # 1. Introduction
+
+
+    Buildings cause considerable global energy consumption and carbon dioxide (CO2)
+    emissions (Robinson et al., 2014). Moreover, the construction industry is responsible
+    for between 39% and 40% of all energy used and 38%–36% of CO2 emissions. Energy
+    production from fossil fuels is a significant contributor to CO2 emissions. As
+    a result, air pollution and global warming are exacerbated (Robinson et al., 2014).
+    Growing concern about energy consumption (EC) and its persistent
+
+
+    negative impact on the environment has given rise to the study of the energy performance
+    of buildings (EPB) (Ahmad et al., 2014; Yu et al., 2010; Olsina-Alonso et al.,
+    2023). Most of the EC in buildings is utilized for heating, ventilation, and air
+    conditioning, which are crucial for controlling internal conditions (Zhou et al.,
+    2020). In addition, building energy consumption has continuously increased over
+    the past decades worldwide due to an increase in population (Zhou et al., 2020;
+    Roy et al., 2020; Gonzalez-Torres et al., 2022). Consequently, the construction
+    of energy efficient buildings is necessary to improve the energy performance of
+    buildings due to the rising rate of energy demand driven by the
+
+
+    * Corresponding author.
+
+    ** Corresponding author.
+
+    E-mail addresses: majedalzara@ju.edu.sa (M. Alzara), faisal.rehman@uetpeshawar.edu.pk
+    (M.F. Rehman), faruqan@cuiatd.edu.pk (F. Farooq), mail@pol.pl (M. Ali), aabeshr@mans.edu.eg
+    (A.A.A. Beshr), amyosri@ju.edu.sa (Ahmed.M. Yosri), sbelayed@ju.edu.sa (S.B. A
+    El Sayed).'
+  merge: -1
+  img_proc: true
+- pgno: 1
+  md: '| Abbreviation | Definition |
+
+    | :--- | :--- |
+
+    | H_l | Simulated heating load of building |
+
+    | C_l | Simulated cooling load of building |
+
+    | EC | Energy consumption of building |
+
+    | EPB | Energy performance of buildings |
+
+    | H''_l | Predictive heating load of buildings |
+
+    | GA | Genetic algorithm |
+
+    | GP | Genetic programming |
+
+    | GEP | Gene-expression programming |
+
+    | ML | Machine learning |
+
+    | C''_l | Predictive cooling load of building |
+
+
+    ![](img/cbe16d47944e150c1a3a49032cf88148_1_0.png)
+
+
+    increasing population (González-Torres et al., 2022). Therefore, it is essential
+    to calculate the accurate EC (heating and cooling load) of a building to maintain
+    comfortable indoor conditions for the development of energy-efficient buildings.
+
+
+    The previous two buildings’s energy usage has traditionally been computed by two
+    approaches: strategy-based physical modeling and data-driven methods. EnergyPlus,
+    Equest, and Ecotect are a few examples of software packages for building energy
+    simulations using physical models. Building energy simulations have become often
+    used to study the design and operation processes of buildings (Pan et al., 2023).
+    Using physical modeling-based simulations, the energy of a building can be evaluated
+    under varying boundary conditions (Kavaklioglu, 2018). The mentioned software
+    using construction specifications, operation schedules, HVAC design data, climate,
+    sky, and solar/shading data evaluates building EC (Pan et al., 2023). Furthermore,
+    researchers (Bai et al., 2019; Xu et al., 2022; Sajedi et al., 2020; Chou and
+    Bui, 2014) have observed the variations in EC by defining the ranges of different
+    building design parameters. Jian and Xing (2019) developed a method for residential
+    buildings to estimate EC (Jian and Xing, 2019) compared to a study to observe
+    the energy savings at the city-scale residential building stock using a genetic
+    algorithm during extreme heatwave events in Austin, Texas (hot-humid climate).
+    The author indicated that improving cooling system efficiency has a more significant
+    impact on demand reduction during peak hours, as these hours account for approximately
+    65% of daily electricity savings. Fumo et al. (2021) evaluated the EC in two climates
+    by introducing the benchmark model for numerical
+
+
+    simulation in EnergyPlus software. The author reveals that the difference between
+    the monthly electrical and fuel EC of a residential building in Atlanta, GA, and
+    Meridian climates was not more than 10%. Olofsson et al. (Olofsson and Mahilia,
+    2012) also simulated the EC for single family buildings in Sweden for a space
+    heating demand of relatively cold and mild climate by the TEKLA energy simulation
+    program. Thus, the author demonstrated that it is crucial to consider essential
+    decisions during the early stage of building design to reduce EC. Along with reviewing
+    energy simulations to evaluate the EC in buildings. Thus, it is possible to accurately
+    assess the impact of different building design options using advanced dedicated
+    energy simulation software (Fumo, 2014). However, it may take a long time and
+    require specialized expertise. Hence, developing mathematical prediction models
+    by machine learning (ML) methods has gained interests as it depicts significant
+    performance in making predictive models (Liu et al., 2020; Khan et al., 2021;
+    Zheng et al., 2023a; Farooq et al., 2021a). Artificial intelligence (AI) based
+    ML prediction models have been utilized to estimate energy consumption of buildings
+    in different climates (Khan et al., 2022; Alrashed (Kursuncu et al., 2022; Amiri
+    and Hatami, 2022; Tam et al., 2022; Ehsani et al., 2022), support vector machines
+    (Li et al., 2022a; Wang et al., 2022; Goel et al., 2022), decision trees (Rajakarunakaran
+    et al., 2022; Li et al., 2022b; Khan et al., 2022; Shah et al., 2022a), random
+    forest (Gunimati et al., 2023; Verma et al., 2023; Li et al., 2022a; Rizvon and
+    Jayakumar, 2022), and ensemble algorithms with bagging and boosting (Nafees et
+    al., 2022; Mohammadi et al., 2023; Ullah et al., 2022a; Yang et al., 2023). Fumo
+    et al. (Fumo and Rafe Biswas, 2015) energy regression analysis to predict the
+    energy consumption of residential buildings. The author observed that different
+    building and environmental parameters influence the accuracy of multiple linear
+    regression models. Xu et al. (2019) proposed the EC for 17 building stock analysis
+    (SNA) with the ANN technique. Fan et al. (2017) built in Nanjing, China. According
+    to the study’s findings, the proposed SNA-ANN technique could estimate EC with
+    a 90.28% degree of accuracy for all building types. Wang et al. (2019) proposed
+    different predictive ML algorithms to predict the hourly heating EC for urban
+    residential buildings in China. They proposed extreme gradient boosting (XGBoost),
+    random forest (RF), artificial neural network (ANN), gradient boosting decision
+    tree (GBDT), and support vector regression (SVR) for the development of the EC
+    prediction model. They author reveals that XGBoost is the most effective method
+    for predicting the EC in residential buildings in China. Chae et al. (2016) built
+    an ensemble model using three ANN algorithms to forecast commercial building electricity
+    use on a sub-hourly basis. The results showed that the ensemble model outperformed
+    the daily peak loads by using the electricity consumption at 15-min intervals
+    for a commercial building complex with reasonable accuracy. Furthermore, the ML
+    methods were also used to estimate the heating load (H_l) and cooling load (C_l)
+    of buildings. Kumar et al. (2018) developed a novel method to forecast the cooling
+    and heating loads of buildings using extreme learning machine (ELM) through structural
+    design attributes. The author observed that the proposed ELM method outperformed
+    other ANN, SVM, radial basis function networks (RBFN), and RF methods in terms
+    of precision. However, a genetic programming (GP) based method has demonstrated
+    superior performance compared to previous ML methods in predicting the EC of buildings.
+    Catalci et al. (2015) observed the thermal performance behavior of buildings by
+    estimating the COP of residential buildings. The author concluded that the results
+    provided by the GP model produce more accurate prediction results compared to
+    other state-of-the-art techniques. In addition, the significance of applying machine
+    learning approaches in civil engineering domain by scientometric review for building
+    energy is illustrated in Fig. 1.
+
+
+    Likewise, the gene-expression programming (GEP) method, a GP method, has been
+    used to anticipate the energy-performance behavior of buildings. Applying the
+    GEP method for predicting long and short-term energy EC (Suh et al., 2022a; Gunimati
+    et al., 2023) is acceptable for conventional commercial buildings in Adana, Turkey.
+    The R² value is'
+  merge: -1
+  img_proc: true
+- pgno: 2
+  md: '![](img/cbe16d47944e150c1a3a49032cf88148_2_0.png)
+
+
+    # Fig. 2. Flowchart for the GEP predictive models development.
+
+
+    # Table 1 Building design parameters for the evaluation of energy simulations
+    in selected building models.
+
+
+    | Energy performance | Parameters names | Representation | Possible value | Units
+    | Range |
+
+    | :--- | :--- | :--- | :--- | :--- | :--- |
+
+    | Performance variables | Relative compactness | R<sub>c</sub> | (0.62-0.99) |
+    - | 0.36 |
+
+    | | Wall area | A<sub>w</sub> | (245-416) | m<sup>2</sup> | 171.50 |
+
+    | | Overall height | H | (3.50-7.00) | m | 3.50 |
+
+    | | Roof area | A<sub>r</sub> | (110-220.50) | m<sup>2</sup> | 110.25 |
+
+    | | Surface area | A<sub>s</sub> | (514-808) | m<sup>2</sup> | 294.00 |
+
+    | | Glazing area distribution | D<sub>g</sub> | (0-5) | % of A<sub>g</sub> | 5.00
+    |
+
+    | | Glazing area | A<sub>g</sub> | (0-0.40) | m<sup>2</sup> | 0.40 |
+
+    | | Glazing Orientation | G<sub>o</sub> | (2.00-5.00) | (°) | 3.00 |
+
+    | Performance objectives | Heating load | Hl | (6.01-43.1) | kWh/m<sup>2</sup>
+    | 37.09 |
+
+    | | Cooling load | Cl | (10.9-48.03) | kWh/m<sup>2</sup> | 37.13 |
+
+
+    0.993, and the RRMSE value is 0.362. The R<sup>2</sup> value is 0.993, and the
+    RRMSE value is 0.362. Consequently, many researchers have predicted the EC in
+    buildings based on simulation results considering the building design parameters
+    by employing different ML methods (Camara et al., 2016; Nozari et al., 2023; Zhou
+    et al., 2022; Jiang et al., 2022). However, there is no research related to the
+    prediction of Hl and Cl by the GEP method in previous literature. As a result,
+    the GEP produces a more accurate prediction of building energy hyperparameters
+    than those in this case. The state-of-the-art GEP prediction would be able to
+    provide a novel mathematical expression on the expression tree of programming
+    considering the relative compactness, surface area, wall
+
+
+    area, roof area, overall height, orientation, glazing area, and glazing area distribution
+    as building envelope parameters, which has predicted the C<sub>h</sub> and C<sub>h</sub>
+    of building. The paper''s contribution to the research field provides an easy
+    understanding of mathematical expressions for building heating and cooling loads
+    consuming fewer resources. The following questions were addressed in this study:
+
+
+    +   1. To what optimum values of working hyperparameters will the GEP model achieve
+    the best-performing predictive model for EC prediction based on Hl and Cl?'
+  merge: -1
+  img_proc: true
+- pgno: 3
+  md: '# Table 2
+
+    Data analysis of parameters.
+
+
+    | Descriptive statistics | Relative compactness | Surface area | Wall area | Roof
+    area | Overall height | Glazing Orientation | Glazing area | Glazing area distribution
+    | Heating load | Cooling load |
+
+    |---|---|---|---|---|---|---|---|---|---|---|
+
+    | Abbreviations | Rc | A | Aw | Ar | H | Go | Ag | Gd | Hl | Cl |
+
+    | Minimum | 0.764 | 671.708 | 318.5 | 176.604 | 5.25 | 3.5 | 0.294 | 2.812 | 22.307
+    | 24.587 |
+
+    | Standard Error | 0.003 | 3.178 | 1.574 | 1.629 | 0.063 | 0.040 | 0.004 | 0.055
+    | 0.364 | 0.343 |
+
+    | Median | 0.75 | 673.75 | 318.5 | 183.75 | 5.25 | 3.5 | 0.25 | 3 | 18.95 | 22.08
+    |
+
+    | Mode | 0.98 | 514.5 | 294 | 220.5 | 7 | 2 | 0.1 | 1 | 15.16 | 21.33 |
+
+    | Standard Deviation | 0.105 | 88.986 | 43.626 | 45.165 | 1.751 | 1.118 | 0.133
+    | 1.550 | 10.090 | 9.513 |
+
+    | Variance | 0.011 | 7759.164 | 1903.27 | 2039.963 | 3.066 | 1.251 | 0.017 | 2.405
+    | 101.812 | 90.502 |
+
+    | Kurtosis | -0.706 | -1.059 | 0.116 | -1.776 | -2.005 | -1.361 | -1.327 | -1.148
+    | -1.245 | -1.147 |
+
+    | Skewness | 0.05 | -0.205 | 0.034 | -0.428 | -0.319 | 0.361 | -0.060 | 0.088
+    | 0.645 | 0.747 |
+
+    | Range | 0.36 | 294 | 171.5 | 110.25 | 3.5 | 3 | 0.4 | 5 | 37.09 | 37.13 |
+
+    | Minimum | 0.62 | 514.5 | 245 | 110.25 | 3.5 | 2 | 0 | 0 | 6.01 | 10.9 |
+
+    | Maximum | 0.98 | 808.5 | 416.5 | 220.5 | 7 | 5 | 0.4 | 5 | 43.1 | 48.03 |
+
+
+    # Table 3
+
+    Pearson correlation-matrix to the inputs and output (H1) parameters.
+
+
+    | | Rc | A | Aw | Ar | H | Go | Ag | Gd | Hl |
+
+    |---|---|---|---|---|---|---|---|---|---|
+
+    | Rc | 1 | | | | | | | | |
+
+    | Rc | -0.991 | 1 | | | | | | | |
+
+    | Aw | -0.203 | 0.195 | 1 | | | | | | |
+
+    | Ar | -0.868 | 0.880 | -0.292 | 1 | | | | | |
+
+    | H | 0.827 | -0.858 | 0.280 | -0.97251 | 1 | | | | |
+
+    | Go | 0 | 0 | 0 | 0 | 0 | 1 | | | |
+
+    | Ag | 1.23E-17 | 1.32E-16 | -8E-19 | -1.4E-16 | 1.86E-18 | 0 | 1 | | |
+
+    | D1 | 1.76E-17 | -3.6E-16 | 0 | -1.1E-16 | 0 | 0 | 0.212 | 1 | |
+
+    | Hl | 0.622 | -0.658 | 0.455 | -0.861 | 0.859 | -0.002 | 0.269 | 0.087 | 1 |
+
+
+    # Table 4
+
+    Pearson correlation-matrix to the inputs and output (C2) parameters.
+
+
+    | | Rc | A | Aw | Ar | H | Go | Ag | Gd | Cl |
+
+    |---|---|---|---|---|---|---|---|---|---|
+
+    | Rc | 1 | | | | | | | | |
+
+    | Rc | -0.991 | 1 | | | | | | | |
+
+    | Aw | -0.203 | 0.195 | 1 | | | | | | |
+
+    | Ar | -0.868 | 0.840 | -0.292 | 1 | | | | | |
+
+    | H | 0.827 | -0.858 | 0.280 | -0.972 | 1 | | | | |
+
+    | Go | 0 | 0 | 0 | 0 | 0 | 1 | | | |
+
+    | Ag | 1.23E-17 | 1.32E-16 | -8E-19 | -1.4E-16 | 1.86E-18 | 0 | 1 | | |
+
+    | D2 | 1.76E-17 | -3.6E-16 | 0 | -1.1E-16 | 0 | 0 | 0.212 | 1 | |
+
+    | Cl | 0.634 | -0.675 | 0.427 | -0.862 | 0.895 | 0.014 | 0.207 | 0.050 | 1 |
+
+
+    +   2. After the statistical evaluation, what would be the best performing GEP
+    predictive models for H1, and C1 based on the energy simulations of residential
+    buildings in selected climate zone?
+
+
+    +   3. What would be the most influential parameters from selected building design
+    parameters for H1 and C2 predictive models by sensitivity analysis?
+
+
+    This study follows a novel research framework to get the results according to
+    the defined objectives, showing the acceptable performance of GEP modeling for
+    predicting H1 and C1 of residential buildings.
+
+
+    # 2. Methodology of study
+
+
+    # 2.1. Research framework
+
+
+    Researchers employ ML-algorithms as a median to predict the
+
+
+    attributes. (Imran et al., 2022). To get the intended conclusion, ML-algorithms
+    use data to do classification and regression (Mangalathu and Jeon, 2018; Chou
+    and Tasi, 2012; Feng et al., 2020). ML-algorithms are gaining popularity due to
+    the advanced computational abilities employed in the industry. This study employed
+    GEP to assess the performance of the approach. This approach was selected based
+    on their performance of handling of the energy effect. This method is widely known
+    in the ML domain, and their widespread descriptions can be found in the literature
+    (Mohtasham Moein et al., 2023; Liang et al., 2022; Song et al., 2021; Li et al.,
+    2022a). The flowchart of the overall work is illustrated in Fig. 2. This study
+    comprises five significant steps for making predictive analysis as namely:
+
+
+    +   (1) Evaluation by simulation for HL and CL of a residential building
+
+
+    +   (2) Data analysis and visualization'
+  merge: -1
+  img_proc: true
+- pgno: 4
+  md: '![](img/cbe16d47944e150c1a3a49032cf88148_4_0.png)
+
+
+    Fig. 3. (a–h). Heat map for the relationship of energy evaluation parameters with
+    $H_i$ in residential buildings.
+
+
+    +   (3) GEP models construction by the division of datasets into training, testing,
+    and validation datasets
+
+    +   (4) Model evaluation and externally validation for the development of prediction
+    model of $H_i$ and $C_i$
+
+    +   (5) Parametric and sensitivity responsiveness of the developed model.
+
+
+    # 2.2. Description of building model for energy consumption database
+
+
+    # 2.2.1. Building model
+
+
+    Energy simulations to observe the performance of buildings are crucial and popular
+    techniques to get responses with multiple variations in boundary conditions for
+    building design. The building models were created using Ecotect building simulation
+    software. As a result, 12 different cube-shaped residential building models with
+    the same overall
+
+
+    dimension of (3 x 53 x 5) were created according to the building conditions. These
+    chosen building models were all made of the same material and had the same volume,
+    but the surface area of each model (cube) was different. The study used three
+    types of glazing areas, which was expressed as percentages of the floor area ($A_g$).
+    The distribution scenarios for the glazing area are described in the study, which
+    was simulated for the performance objectives (Samia and Khamis, 2012a).
+
+
+    # a) Building performance parameters
+
+
+    The energy consumption simulations for the $H_i$ and $C_i$ of these residential
+    building models were performed according to the main building design parameters,
+    which could influence the building performance results for evaluating EC. These
+    parameters were also used as the input variables for creating different GEP prediction
+    models for the prediction'
+  merge: -1
+  img_proc: true
+- pgno: 5
+  md: '![](img/cbe16d47944e150c1a3a49032cf88148_5_0.png)
+
+
+    ![](img/cbe16d47944e150c1a3a49032cf88148_5_1.png)
+
+
+    ![](img/cbe16d47944e150c1a3a49032cf88148_5_2.png)
+
+
+    ![](img/cbe16d47944e150c1a3a49032cf88148_5_3.png)
+
+
+    Fig. 3. (continued).
+
+
+    of H1 and C1. The relative compactness (Rc), surface area (As), wall area (Aw),
+    roof area (Ar), overall building height (Hl), glazing orientation (Go), glazing
+    area (Ag), and distribution of glazing area (Dg) were the building design parameter
+    to evaluate the EG for the H1 and C1, of selected 12 building models depicted
+    as in Table 1.
+
+
+    # 2.2.2. Database for energy consumption of heating load and cooling load
+
+
+    There is a growing tendency toward simulating the many energy-related components
+    of buildings, even though it is difficult to guarantee that the findings of a
+    simulation would entirely match facts in the real world (here H1 and C1). Despite
+    this, the simulated results provide a solid idea of the anticipated percentage
+    change and any underlying trend of the actual data. This makes it possible to
+    compare the amount of energy used by different structures (Wan et al., 2011).
+    Based on energy
+
+
+    simulations for both H1 and C1, a database of 768 BC results in both loads were
+    generated. Hence, GEP modeling work toward the development of an EC prediction
+    model for residential buildings in a specific climate region is developed. It
+    is very important to understand the behavior of the data before working on the
+    GEP method of machine learning to develop prediction models. The data was analyzed
+    and visualized before the division of the data into different datasets for the
+    working of GEP.
+
+
+    # 2.2.3. Data analysis and visualization
+
+
+    In most applications for data analysis, the initial stage is an investigation
+    of the statistical properties of the variables. Therefore, the building design
+    parameters are described using descriptive statistical analysis along with the
+    target values of H1 and C1 in Table 2. The statistical summary makes it clear
+    that both the lowest possible and the'
+  merge: -1
+  img_proc: true
+- pgno: 6
+  md: '![](img/cbe16d47944e150c1a3a49032cf88148_6_0.png)
+
+
+    highest possible values for each of the parameters are presented. In addition
+    to that, the values for the standard deviation (SD), kurtosis, and skewness are
+    presented in Table 2. If the value of SD is small, then most of the values are
+    concentrated around the mean. Whereas if it is great, then the values are more
+    dispersed (Edjabou et al., 2017). The skewness of a probability distribution for
+    a real-valued random variable measures the degree to which it deviates from the
+    mean. It may be either positive or negative or even undefined, as stated by Sharma
+    et al. (Sharma and Jhajj, 2020). Moreover, Brown et al. (Brown and Greco, 2006)
+    proposed that a kurtosis value of -10 to +10 is acceptable in making the statistical
+    evaluation of the dataset.
+
+
+    Furthermore, the number of points is a crucial role in the success of newly constructed
+    models (Gandomi and Roke, 2015). Moreover, the accuracy of the AI model’s prediction
+    is mostly influenced by the data feature, data size, and the intrinsic link among
+    inputs and outputs (Maeda, 2018). The inter-dependency and multi-collinearity
+    must be evaluated since they complicates the AI-model interpretation (Azim et
+    al., 2020). For this purpose, the Spearman rank correlation coefficient was used
+    to calculate the correlation between the two output variables (H_i and G_i of
+    buildings) based on the distribution of input variables. The coefficient of determination
+    (R_ss) between the x_i and y_i variables can be thought of as the (xy)_i element
+    of the 1 x J symmetric correlation'
+  merge: -1
+  img_proc: true
+- pgno: 7
+  md: '![](img/cbe16d47944e150c1a3a49032cf88148_7_0.png)
+
+
+    # Fig. 4. (continued).
+
+
+    matrix. In the Pearson''s correlation matrix, the sum of the diagonal elements
+    (the correlations of the variables) is always 1 (Shretha, 2020). Hence, it is
+    evident that all parameters have significant impact. Especially R_c, A_w, A_n,
+    and H_o have a major impact on the H_t and G_t of buildings as illustrated in
+    Table 3 and Table 4. Including an excessive number of inputs with little correlation
+    to the desired output can also negatively affect model performance and increase
+    complexity. Thus, the number of design parameters chosen is eight. This will be
+    suitable for the functioning GEP to use in the developed of prediction models
+    based on AI.
+
+
+    # 2.3. Gene expression programming
+
+
+    The term “genetic algorithm” (GA) refers to a set of algorithms that uses the
+    principles of evolution to search for and optimize a solution to a problem. Genetic
+    programming (GP) was first developed by Cramer in 1985, and then refined by Koza
+    employing a broader range of geometric forms and sizes. Candida-Ferreira (2002)
+    originally proposed the GEP. GEP is a genotype/phenotype evolutionary algorithm
+    that is used in the field of computer programming. It is responsible for the generation
+    of intricate tree-like computer-programs or models that tend to learn and adapt
+    by changing their shapes, sizes, and structure in a manner that is analogous to
+    that of a living organism. The GEP model''s prediction employing relatively basic
+    mathematical expressions results in greater robustness and more accurate predictions
+    than alternative models (Salih et al., 2022; Alhmary et al., 2022; Ayoubi et al.,
+    2020). There has been a quick development of this mathematical formula in the
+    field of geotechnical engineering over the past decade, and it is also easily'
+  merge: -1
+  img_proc: true
+- pgno: 8
+  md: '![](img/cbe16d47944e150c1a3a49032cf88148_8_0.png)
+
+
+    In GEP, the crossover phase includes replacing a randomly selected branch of the
+    parent tree with another in order to increase fitness (Emamgholizadeh et al.,
+    2015). Fig. 7 depicts the overall procedure of the crossover step. Two offspring
+    are produced as a result of this process, and they carry both of their parent''s
+    material (Shahmansouri et al., 2020). As shown in Fig. 8, the mutation technique
+    at a particular node involves replacing a randomly selected branch of the parental
+    tree with a newly formed branch to produce offspring.
+
+
+    Furthermore, studies suggest that the GEP approach outperforms classic regression
+    techniques in several ways. GEP, unlike other approaches, does not rely on preset
+    functions. This shows that it may be superior for modeling and obtaining clear
+    mathematical formulations in multivariate research (Shahmansouri et al., 2020).
+    It is frequently recognized as superior to other regression algorithms and neural
+    networks.
+
+
+    # 2.3.1. GEP models development
+
+
+    GeneXproTools, version 5.0, was used to implement the GEP algorithm (Emamgholizadeh
+    et al., 2015). From data loading to code generation, the effectiveness and precision
+    of models will be greatly enhanced by using GeneXproTools, a robust data processor
+    that accommodates both continuous and categorical variables and missing values.
+    It can generate several models from massively different data sets and locate source
+    code written in each programming language, such MATLAB, C++, or Visual Basic.
+    Based on recommendations from the existing literature, and several trial runs,
+    the optimal values for the GEP algorithm''s parameters were determined as illustrated
+    in Table 5 and Table 6 (Kolar et al., 2021; Subramanian et al., 2022; Pareek and
+    Chaudhry, 2021). The initial best set of GEP parameters for both HL and CL predictive
+    models were found via trial and error, as mentioned in Table 5 & Table 6. The
+    final optimized model is selected based on model evaluation and validation, which
+    is in the latter part of this study.
+
+
+    ![](img/cbe16d47944e150c1a3a49032cf88148_8_1.png)
+
+
+    adaptable to use in real-world situations (Aithoey et al., 2022). Fig. 5 is a
+    flowchart depicting the fundamental GEP operating mechanism.
+
+
+    The first step in GEP modeling is to generate random chromosomes for specific
+    numbers using the Karva language (which represents symbols). To solve a problem
+    using GEP, usually five components, i.e., terminal set (input variables and constants),
+    the function set, GEP control parameters (population size, crossover, etc.), fitness
+    function, and termination criteria need to be specified. There is a threshold
+    criterion linked to the number of new populations is generated using the genetic
+    operators of crossover, mutation, transposition, and so on. If this population
+    meets the requirement or approximation, the maximum number of generations, the
+    program ends.
+
+
+    GEP represents all issues using expression trees (ETs) made up of functions, constants,
+    operators, and variables. Fig. 6 depicts an ET diagram of a chromosome with the
+    mathematical formulation for (Log (D)+(1 x a)).
+
+
+    # 2.4. Model evaluation and validation
+
+
+    Previous research has shown that the chosen building design factors are critical
+    in establishing the HL and CL in residential buildings (Song et al., 2021; Ullah
+    et al., 2022b, 2022c; Javed et al., 2020a, 2020b; Nafees et al., 2021; Ahmad et
+    al., 2021; Farooq et al., 2021b). All 768 entries from the supplementary database
+    were run via the GenX tool (GEP), with 70% used for training and 30%. The Normalized
+    Mean Bias Error (NMBE), Root means square error (RMSE), Nash-Sutcliffe efficiency
+    (NSE), model performance index (c), coefficient of correlation (R), mean absolute
+    percentage error (MAPE), and coefficient of regression (R²) (see Eqs. (1)-(8),
+    respectively) have been used to evaluate the performance adaptability to all proposed
+    GEP models for the prediction of HL and CL of residential buildings.
+
+
+    $$ \text{NMBE} = \frac{1}{N} \sum_{i=1}^{n} \frac{(x_i - y_i)}{x} $$ (1)
+
+
+    $$ R^2 = 1 - \frac{\sum |x_i - y_i|}{\sum (x_i - \bar{x})^2} $$ (2)
+
+
+    $$ \text{MAE} = \frac{1}{N} \sum |x_i - y_i| $$ (3)
+
+
+    $$ \text{MAPE} = \frac{1}{N} \sum \left| \frac{x_i - y_i}{x_i} \right| $$ (4)
+
+
+    $$ \text{RMSE} = \sqrt{\frac{1}{N} \sum (x_i - y_i)^2} $$ (5)'
+  merge: -1
+  img_proc: true
+- pgno: 9
+  md: '![](img/cbe16d47944e150c1a3a49032cf88148_9_0.png)
+
+
+    ![](img/cbe16d47944e150c1a3a49032cf88148_9_1.png)
+
+
+    RRMSE = \sqrt{\frac{1}{N} \sum_{i=1}^{N} (xi - yi)^2}
+
+    (6)
+
+
+    \rho = \frac{RRMSE}{1 + R}
+
+    (7)
+
+
+    NSE = 1 - \frac{\sum_{i=1}^{N} (xi - yi)^2}{\sum_{i=1}^{N} (xi - \bar{x})^2}
+
+    (8)
+
+
+    where, yi and xi are the ith predicted and targeted output values, x̄ and x̄ are
+    the predicted and targeted output averages, and N is the number of observations
+    in the sample. The prediction model''s performance and accuracy improve as the
+    root mean square error (RMSE), mean absolute
+
+
+    error (MAE), and the significance levels are all reduced to lower values. Lower
+    values of RMSE, MAE, and ρ, while higher values of R, R², and NSE, indicate good
+    predictive model performance and precision (Zheng et al., 2023b). Furthermore,
+    the R value greater than 0.8, an R2 value closer to unity, an RMSE value closer
+    to or equal to zero, and a value [0] to approaching zero all contribute to better
+    model calibration (Jiao et al., 2023).
+
+
+    # 2.5. Sensitivity and parameter analysis for validated model
+
+
+    To verify the proposed models in AI-based modeling are resilient and have good
+    performance on different types of data, it is necessary to conduct several different
+    investigations (Azim et al., 2020). Studies that focus on sensitivity and parameters
+    tend to validate the robustness of suggested GEP models, regardless of whether
+    these models are based on'
+  merge: -1
+  img_proc: true
+- pgno: 10
+  md: '# Table 5 GeneXPro tool settings for the development of different prediction
+    models to predict HL of building.
+
+
+    | Proposed models | Parameters for running the program | | | | | | | Model selection
+    parameters | |
+
+    |---|---|---|---|---|---|---|---|---|---|
+
+    | | No. of inputs Used variables | No. of Chromosomes | Head size,Number genes
+    | No. of literals | Duration (min) | Linking Function | R² | RMSE |
+
+    | GEP1 | 6.4 | 30 | 8.3 | 43.16 | 120 | Addition | 0.87 | 8.87 |
+
+    | GEP2 | | | 8.3 | 39.10 | 100 | – | 0.88 | 8.71 |
+
+    | GEP3 | 6.5 | 30 | 8.3 | 44.17 | 80 | – | 0.93 | 6.48 |
+
+    | GEP4 | | 50 | 8.3 | 37.12 | 70 | – | 0.84 | 9.91 |
+
+    | GEP5 | | | | 42.21 | 60 | – | 0.90 | 7.77 |
+
+    | GEP6 | 6.6 | 50 | 10.5 | 83.24 | 60 | – | 0.91 | 7.49 |
+
+    | GEP7 | | | | 81.26 | 50 | – | 0.89 | 7.88 |
+
+    | GEP8 | | | | 77.26 | 40 | Multiplication | 0.90 | 7.74 |
+
+    | GEP9 | | 100 | 10.3 | 49.31 | 120 | Addition | 0.10 | 8.48 |
+
+    | GEP10 | | | | 49.18 | 100 | – | 0.82 | 10.49 |
+
+    | GEP11 | | | | 49.15 | 80 | – | 0.91 | 7.22 |
+
+    | GEP12 | | 150 | 8.5 | 65.23 | 70 | – | 0.85 | 9.58 |
+
+    | GEP13 | | | | 68.18 | 60 | Subtraction | 0.88 | 8.45 |
+
+    | GEP14 | | | | 54.34 | 50 | Addition | 0.88 | 8.53 |
+
+    | GEP15 | | | | 72.19 | 40 | – | 0.88 | 8.46 |
+
+    | GEP16 | 5.4 | 200 | 3.5 | 28.8 | 120 | – | 0.84 | 9.82 |
+
+    | GEP17 | | | | 33.10 | 100 | – | 0.85 | 9.44 |
+
+    | GEP18 | | | | 42.43 | 40 | – | 0.84 | 9.36 |
+
+    | GEP19 | | 5.5 | | 40.10 | 70 | – | 0.89 | 8.08 |
+
+    | GEP20 | | | | 37.9 | 60 | – | 0.91 | 9.58 |
+
+
+    # Table 6 GeneXPro tool settings for the development of different prediction models
+    to predict HL of building.
+
+
+    | Trial No. | Parameters for running the program | | | | | | | Model selection
+    parameters | |
+
+    |---|---|---|---|---|---|---|---|---|---|
+
+    | | No. of inputs Used variables | No. of Chromosomes | Head size, Number of genes
+    | No. of literals | Duration (min) | Linking Function | R² | RMSE |
+
+    | GEP1 | 6.4 | 30 | 8.3 | 36.9 | 120 | Addition | 0.81 | 0.64 |
+
+    | GEP2 | | 30 | 8.3 | 39.9 | 80 | – | 0.78 | 0.68 |
+
+    | GEP3 | 6.5 | | | 34.10 | 80 | – | 0.75 | 0.77 |
+
+    | GEP4 | | 50 | 8.3 | 36.7 | 70 | – | 0.75 | 0.73 |
+
+    | GEP5 | | | | 36.9 | 60 | – | 0.77 | 0.70 |
+
+    | GEP6 | 6.6 | 50 | 10.5 | 79.23 | 50 | – | 0.81 | 0.64 |
+
+    | GEP7 | | | | 77.22 | 50 | – | 0.83 | 0.59 |
+
+    | GEP8 | | | | 79.22 | 40 | Multiplication | 0.85 | 0.56 |
+
+    | GEP9 | | 100 | 10.3 | 33.11 | 120 | Addition | 0.87 | 0.73 |
+
+    | GEP10 | | | | 49.18 | 100 | – | 0.89 | 0.72 |
+
+    | GEP11 | | | | 49.15 | 80 | – | 0.81 | 0.72 |
+
+    | GEP12 | | 150 | 8.5 | 64.16 | 70 | – | 0.83 | 0.60 |
+
+    | GEP13 | | | | 76.18 | 60 | Subtraction | 0.85 | 0.72 |
+
+    | GEP14 | | | | 78.14 | 50 | Addition | 0.85 | 0.71 |
+
+    | GEP15 | | | | 78.19 | 40 | – | 0.87 | 0.71 |
+
+    | GEP16 | 5.4 | 200 | 3.5 | 32.6 | 120 | – | 0.88 | 0.68 |
+
+    | GEP17 | | | | 38.11 | 100 | – | 0.86 | 0.59 |
+
+    | GEP18 | | | 5.5 | 42.10 | 80 | – | 0.85 | 0.66 |
+
+    | GEP19 | | | | 40.8 | 70 | – | 0.84 | 0.68 |
+
+    | GEP20 | | | | 35.6 | 60 | – | 0.84 | 0.65 |
+
+
+    physical processes. The understanding how sensitive a produced model is to a change
+    in the parameters studied can be obtained by a sensitivity-analysis (SA) of the
+    whole database. The SA is utilized to inspect the relative impact of the input
+    factors under consideration here on the estimated HL and CL of residential buildings.
+    The SA is calculated using Eq. (9) and Eq. (10) for the supplementary database
+    (N = 768 in the current study) for a given input variable Xi.
+
+
+    where, the average values of the other input parameters are appended constant
+    and f_min (Xi) and f_max (Xi) represent the lower and upper bounds of the estimated
+    output grounded on the i-th input domain, respectively. According to the range
+    of values from 0 to 1 (SA= 0 refers to least influence, SA= 1 means greater influence)
+    for SA, it can be seen how much of an effect each input parameter has on the predicted
+    output variables.
+
+
+    # 3. Results and discussion
+
+
+    # 3.1. GEP predicative models
+
+
+    The GEP models for the H_L and C_L of buildings were developed after optimizing
+    the databases (training and testing dataset), which contain 768 records in total.
+    The R values for H_L were 0.967 and 0.954 for training and testing datasets (Table
+    7), while for C_L these values were 0.961 and 0.943, respectively. R-values demonstrate
+    that the proposed models have an excellent ability to anticipate. Further, GEP14
+    and GEP11 predictive models have a lower magnitude of MAE compared to'
+  merge: -1
+  img_proc: true
+- pgno: 11
+  md: '| Datasets | Model evaluation parameters | GEP14 for HL | GEP11 for CL |
+
+    | :--- | :--- | :--- | :--- |
+
+    | Training dataset | R | 0.967 | 0.961 |
+
+    | | R² | 0.934 | 0.918 |
+
+    | | NMBE (%) | 2.1 | 1.19 |
+
+    | | MAE (kWh/m²) | 1.904 | 2.144 |
+
+    | | MAPE (%) | 0.086 | 0.087 |
+
+    | | RMSE (kWh/m²) | 2.811 | 3.09 |
+
+    | | R-RMSE (%) | 1.21 | 1.12 |
+
+    | | σ | 0.065 | 0.065 |
+
+    | | NSE | 0.912 | 0.879 |
+
+    | Testing dataset | R | 0.954 | 0.943 |
+
+    | | R² | 0.925 | 0.894 |
+
+    | | NMBE (%) | 0.1 | 1.19 |
+
+    | | MAE (kWh/m²) | 1.903 | 2.132 |
+
+    | | MAPE (%) | 8.60 | 0.867 |
+
+    | | RMSE (kWh/m²) | 2.811 | 3.09 |
+
+    | | R-RMSE (%) | 0.956 | 0.125 |
+
+    | | σ | 0.065 | 0.066 |
+
+    | | NSE | 0.912 | 0.912 |
+
+
+    all other proposed models of GEP, i.e., 1.904 and 1.903 for H_l and 2.214 and
+    2.13 for C_l for training and testing datasets, respectively. Additionally, the
+    values of NMBE for both training and testing datasets are better than the other
+    proposed GEP''s predictive model for predicting H_l and C_l of residential buildings,
+    depicted in (Table 7).
+
+
+    Furthermore, the performance indices (p and NSE) for the evaluated prediction
+    model''s training and testing datasets (Table 6) were higher than the rest. Overall,
+    the GEP114 for H_l and the GEP11 for C_l of buildings were successfully evaluated
+    and developed to predict H_l and C_l of residential buildings in a selected climate
+    region.
+
+
+    # 3.1.1. GEP heating and cooling load mathematical expressions and expression
+    trees
+
+
+    The mathematical expression and their expression trees (ETs) are generated based
+    on the primary purpose of the ML method''s application, which is to develop the
+    simple mathematical expression based on GEP for the estimation of H_l and C_l
+    of buildings.
+
+
+    # a. Formulation and ETs of heating load for residential buildings
+
+
+    Predictive heating load (H_l) = A x B + C - D (11)
+
+
+    A = ((log Rc - Aw) + √(Ag - 9.46))² (12)
+
+
+    B = ((Ar x As) / Rc) x ((10.68 - Ar) / (Dg - Aw)) (13)
+
+
+    C = A_c + (e^(5.41 - Ar)) + R_c (14)
+
+
+    D = H_o + ((-9.06 x Ag) / Rc)² - A_v (15)
+
+
+    ![](img/cbe16d47944e150c1a3a49032cf88148_11_0.png)
+
+
+    Fig. 9. Expression tree of GEP predictive model for heating load of buildings.
+
+
+    # b. Formulation and ET of cooling load for residential buildings
+
+
+    Predictive cooling load (C_l) = √A x (B x ln(C)) / D (16)
+
+
+    A = √(Aw / (1.76 - (Ho x Ar))) + √(Ho + 0.68) (17)
+
+
+    B = ((1 / 1.53Rc) x (A_v + R_c)) (18)
+
+
+    C = log(√(30.35Ar + (H_l x A_v))) + log(Ho / 2.92) (19)
+
+
+    D = (Rc / √((Aw - Ho) + 10.4Rc)) + 2.49 (20)'
+  merge: -1
+  img_proc: true
+- pgno: 12
+  md: '| S. No. | Equation | Condition | GEP model for H1 (GEP14) | GEP model for
+    C11 (GEP11) |
+
+    |---|---|---|---|---|
+
+    | 1 | \( R_s = R_i \sqrt{R_i} \) | \( 0.8 < R \) | 0.967 | 0.961 |
+
+    | | \( \sqrt{(R^2 - Rm^2)} \) | \( 0.5 < Rm \) | 0.383 | 0.507 |
+
+    | 3 | \( R_s^2 = 1 \) | \( R_0^2 = 1 \) | 0.759 | 0.953 |
+
+    | 4 | \( \sum_{i=1}^n (d_i - x^p)^2 ... \) | \( R_0^2 \cong 1 \) | 0.998 | 0.986
+    |
+
+    | 5 | \( k = \sum_{i=1}^n \frac{(x_i - y_i)}{y_i} \) | \( 0.85 < k < 1.15 \) |
+    1.143 | 1.118 |
+
+    | 6 | \( k^* = \sum_{i=1}^n \frac{(x_i - y_i)}{y_i} \) | \( 0.85 < k^* < 1.15
+    \) | 0.987 | 1.036 |
+
+    | 7 | \( n = (R^2 - R_0^2) \) | \( n < 1 \) | 0.392 | 0.099 |
+
+    | 8 | \( m = \frac{(R^2 - R_0^2)}{(R^2 - R^2)} \) | \( m < 1 \) | 0.805 | 0.315
+    |
+
+
+    Moreover, Figs. 9 and 10 represents the ETs of the above-mentioned equation of
+    H1 and C11 with four ETs. Each ETs demonstrates input parameters roles in making
+    predictive equation with some variables. Moreover, sub head (1–4) of ETs corresponds
+    to Eqs (11)–(20). These expression trees are interconnected with different linkage
+    functions namely as addition, subtraction, division, and multiplication. In addition,
+    ETs also includes input parameters ranging from d0 to d2 with added constants
+    to give accurate empirical relationship.
+
+
+    # 3.2. External validation of model
+
+
+    A model''s precision is determined by the external validation process. The entire
+    method can be more accurate when the scores are high for external validation.
+    The ratio between input and output variables must be at least 3 for the model
+    to function well (Jiao et al., 2023). Seven hundred sixty-eight data points were
+    used, each representing one of the eight variables discussed above (the sample-to-variable
+    ratio was 96, which is exceptionally high and best describes the accuracy of buildings''
+    HL and CL predictive models. The research community proposes several methods for
+    validating a model with external statistical parameters (Azim et al., 2020). The
+    slope of the regression line (K or K) is used by Golbrakh et al. (Golbrakh and
+    Tropsch, 2002) to verify the validity of their model. Using both observed and
+    anticipated data, this line quantifies the precision of the model. The model will
+    interact persist at values over 0.8 or near 1 (Azim et al., 2020). Table 8 contains
+    all these independent tests for validating H1 and C11 external predicting models.
+
+
+    Based on the estimation of the GEP model for H1 and C11 predicting models and
+    GEP11 for estimating C11 of buildings were validated after the model evaluation.
+    Out of all the GEP-proposed predictive models, these are the most accurate and
+    efficient in predicting H1 and C11 for selected buildings.
+
+
+    ![](img/cbe16d47944e150c1a3a49032cf88148_12_0.png)
+
+
+    ![](img/cbe16d47944e150c1a3a49032cf88148_12_1.png)
+
+
+    ![](img/cbe16d47944e150c1a3a49032cf88148_12_2.png)
+
+
+    ![](img/cbe16d47944e150c1a3a49032cf88148_12_3.png)
+
+
+    Fig. 10. Expression tree of GEP predictive model for heating load of buildings.
+
+
+    ```
+
+    \( C_L = \frac{(\sqrt{\frac{A_v}{1.76 - (0.1 A_v)}} + \sqrt{H_0 + 0.68}) \times
+    ((\frac{1}{1.5 R_x}) \times (A_w + R_x) \times \log(\sqrt{30.35 A_r (H_0 + A_g)})
+    + \log(\frac{h_b}{1.5 R_x}))}{\sqrt{(A_s + h_b)} \cdot 10 R_c} + 2.49 \)
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 13
+  md: '![](img/cbe16d47944e150c1a3a49032cf88148_13_0.png)
+
+
+    ![](img/cbe16d47944e150c1a3a49032cf88148_13_1.png)
+
+
+    ![](img/cbe16d47944e150c1a3a49032cf88148_13_2.png)
+
+
+    ![](img/cbe16d47944e150c1a3a49032cf88148_13_3.png)
+
+
+    Fig. 11. (a & b). Comparison of actual and predicted heating load of buildings.
+
+
+    # 3.2.1. Comparison for heating and cooling load GEP models
+
+
+    (Fig. 11(a) and (b) is a graphical representation of the H1'' and C1'' cross plots
+    for actual and expected values by the developed models utilizing GEP. The plots
+    have shown a linear fit close to the unity, which is ideal for the ML-based predictive
+    model (Golafshani et al., 2020). Moreover, (Fig. 12 a & b), error histograms show
+    that 78% of the H1'' and C1'' data points predicted by GEP predictive models have
+    an error range between 5 and 5 kPa. It shows that the error scatter is concentrated
+    towards zero, as is necessary for verifying. Overall, both GEP predictive models
+    for H1'' and C1'' (GEP14 and GEP11 respectively) have the same trend for error
+    distribution, as depicted in (Fig. 11 a & b). The predictive model drastically
+    reduced statistical errors, demonstrating that they correctly represented the
+    contribution of all indicated input factors to H1'' and C1'' (Fig. 12 a& b).
+
+
+    Fig. 12. (a) Error distribution plot for predictive model of H1'' of buildings
+    (b) Error distribution plot for predictive model CL of buildings.
+
+
+    # 3.2.2. Comparing GEP''s predictive model to past research
+
+
+    The results of this study were verified by comparing them to existing prediction
+    models (Tsanas and Xifara, 2012b). Their validity was further established, as
+    depicted in (Fig. 14). It can be observed from (Fig. 13) that the values of MSE
+    and RMSE of the GEP predictive model (GEP14) for H1'' of buildings are lower compared
+    to the iteratively reweighted least squares (IRLS) and random forest (RF) methods
+    (Tsanas and Xifara, 2012b), which were used in a previous study to predict H1''
+    for buildings. Similarly, the trend was the same for the prediction model of C1''
+    of buildings concerning IRLS and RF. Moreover, a comparison has been made between
+    the findings of this study and the application of several machine learning methods
+    to predict the energy consumption of buildings. For example, Olu-Ajayi et al.
+    (2022) proposed a machine learning-based prediction model to predict the energy
+    consumption of 5000 non-domestic buildings in the U.K. They concluded that the
+    Deep Neural Network (DNN) executed better than other proposed machine learning
+    and deep learning methods in this study, showing more than 90% value of R^2 for
+    both training and testing datasets. In another study, Jiang et al. (2022) predicted
+    the energy use intensity (EUI) of urban buildings in the Manhattan borough of
+    New York City using the semi-supervised deep learning prediction model.'
+  merge: -1
+  img_proc: true
+- pgno: 14
+  md: '![](img/cbe16d47944e150c1a3a49032cf88148_14_0.png)
+
+
+    ![](img/cbe16d47944e150c1a3a49032cf88148_14_1.png)
+
+
+    Fig. 14. Comparison of findings of study with previous study.
+
+
+    autoregressive integrated and moving averages (ARIMA) and Artificial Neural Networks
+    approach (ANN) to predict the seasonal energy consumption of residential buildings
+    in the U.S. The results of this study have shown that the neural network model
+    has a slight superiority over the statistical ARIMA model, and those models were
+    not directional. In this study, ANN has shown slightly lower MAE values for the
+    prediction model in the training and testing datasets. Based on above mentioned
+    comparisons, it is concluded that the accuracy of the prediction models for H.L.
+    and CL of buildings provided by the predictive models GEP14 and GEP11, respectively,
+    is acceptable and accurate to give robust results for E.C. in buildings.
+
+
+    ![](img/cbe16d47944e150c1a3a49032cf88148_14_2.png)
+
+
+    Fig. 13. (a) Comparison of Actual and Predictive H_L'' of buildings (b) Comparison
+    of Actual and Predictive C_L'' of buildings.
+
+
+    # 3.3. Results of sensitivity and parametric analysis
+
+
+    This study showed that the multi-fold semi-supervised learning method based on
+    deep neural networks (DUMSL-DNN) performed better than the optimal DNN model,
+    with a more than 90% value for R^2 and a 0.332 value for MAE. Further, Zhou et
+    al. (2022) conducted a study to observe the accuracy of prediction for electricity
+    utilization of buildings at the University of Wollongong, Australia, using data-driven
+    strategies (long-short-term memory (LSTM) and reinforcement learning (RL)) models.
+    The results of this study showed that an RL-based LSTM (RL-LSTM) model performed
+    better than a simple LSTM developed model with a lower MAPE. Furthermore, Nazir
+    et al. (2023) developed a prediction model based on GEP to evaluate the energy
+    consumption of phase-change material incorporated buildings in the tropical savanna
+    climate zone. They established that the GEP prediction model showed a more than
+    95% value of R^2 for predicting the energy consumption of a particular building.
+    Additionally, Camara et al. (2016) proposed statical
+
+
+    As seen in (Fig. 15), the sensitivity-analysis results of the input variables
+    used to calculate the H_l and C_l of structures are generically represented. It
+    is evident that Ho, Ai, As, and Ag are the most sensitive parameters for predicting
+    H_l in buildings, with 35%, 28.4%, 22.3%, and 15.6% relative contributions, respectively.
+    Additionally, the predictive models for predicting C_l in buildings are influenced
+    by the parameters Ag, Rc, and Rt, with relative contributions of 45.3%, 24.3%,
+    12.7%, 13%, and 9.8%, respectively. Furthermore, the sensitivity analysis revealed
+    that the Go does not affect the model, indicating that changes in the Go in the
+    do not affect EC in buildings for both H_l and C_l. Overall, the findings of the
+    sensitivity analysis for both H_l and C_l are according to the actual physical
+    behavior of selected building design parameters, which are considered to develop
+    the prediction model for GEP.
+
+
+    Further in the study, the parametric analysis for the available input variables
+    was done to explore the influence of each input variable on the targeted variables
+    (H_l and C_l), as shown in Fig. 1(c(a)-b)). A precise increment modified each
+    input while other parameters were held constant to increase accuracy and evaluate
+    the competency of GEP predictive models. The results of H_l and C_l buildings
+    of parametric analysis (Fig. 16 (a-b)) have revealed that the accuracy of prediction
+    models for the developed proposed models of H_l and C_l (GEP14 and GEP11, respectively).
+    The parametric analysis for both GEP prediction models of H_l and C_l has confirmed
+    the similar behavior of all input variables according to their sensitivity during
+    the predictions. Overall, the GEP predictive models for the prediction of H_l
+    and C_l of buildings were established after the prediction behavior of models
+    was compared to the actual physical behavior of buildings by taking these building
+    design parameters for construction into account.
+
+
+    Finally, the GEP predictive models were used to find the different'
+  merge: -1
+  img_proc: true
+- pgno: 15
+  md: '![](img/cbe16d47944e150c1a3a49032cf88148_15_0.png)
+
+
+    Fig. 15. Sensitivity analysis of both predictive models for HL and CL of buildings.
+
+
+    levels of H1 and C1 for the buildings depicted in Tables 9 and 10.
+
+
+    # 4. Conclusion
+
+
+    This study provides an innovative application of gene-expression programming (GEP)
+    by developing predictive models of the building design parameters to estimate
+    heating and cooling loads for 12 different cube-shaped residential model buildings.
+    The relative compactness (Rc), surface area (As), wall area (Aw), roof area (Ar),
+    overall building height (Ho), building orientation (BO), glazing area (Ag), and
+    distribution of glazing area (Dg) were input variables. The heating and cooling
+    loads of buildings are target variables to develop the prediction models by GEP.
+    The GEP models were developed by developing the prediction containing the findings
+    of 768 tests measuring various aspects of heating and cooling energy usage. In
+    total, 537 data points were used for training, with the remaining 231 used for
+    validation. The heating and cooling loads of proposed buildings can be easily
+    predicted on the selected building design parameters using the developed GEP predictive
+    mathematical models. The following conclusions can be drawn based on the results
+    presented.
+
+
+    +   1. The data analysis has shown a strong correlation between input and output
+    variables, allowing us to propose prediction models by gene-expression programming
+    based on the available database for building heating and cooling loads.
+
+    +   2. The accuracy of GEP models increases with head size, the number of genes,
+    and the number and size of subpopulations but decreases with the number of chromosomes
+    and literals initially and increases with generation.
+
+    +   3. The performance of the proposed GEP models was evaluated and validated
+    by statistical parameters to develop a more robust and accurate model for predicting
+    building heating and cooling loads. GEP114 and GEP111 were developed to predict
+    building heating and cooling loads (H1 and C1).
+
+    +   4. The comparison of this study with previous research has revealed that the
+    GEP predictive models for HL and CL are more accurate by giving fewer MSE and
+    RMSE values.
+
+    +   5. The sensitivity analysis for both predictive models of H1 and C1 of buildings
+    has revealed that building height was the most influential building parameter
+    to predict H1 and C1, with a relative importance of around 50% in the prediction
+    models.
+
+    +   6. The parametric study has revealed that the performance of building parameters,
+    which were taken as input variables to develop the'
+  merge: -1
+  img_proc: true
+- pgno: 16
+  md: '![](img/cbe16d47944e150c1a3a49032cf88148_16_0.png)
+
+
+    # (a)
+
+
+    ![](img/cbe16d47944e150c1a3a49032cf88148_16_1.png)
+
+
+    # (c)
+
+
+    ![](img/cbe16d47944e150c1a3a49032cf88148_16_2.png)
+
+
+    # (b)
+
+
+    ![](img/cbe16d47944e150c1a3a49032cf88148_16_3.png)
+
+
+    # (d)
+
+
+    Fig. 16. Parametric analysis of predictive models for HL and CL of buildings.'
+  merge: -1
+  img_proc: true
+- pgno: 17
+  md: '![](img/cbe16d47944e150c1a3a49032cf88148_17_0.png)
+
+
+    ![](img/cbe16d47944e150c1a3a49032cf88148_17_1.png)
+
+
+    ![](img/cbe16d47944e150c1a3a49032cf88148_17_2.png)
+
+
+    ![](img/cbe16d47944e150c1a3a49032cf88148_17_3.png)
+
+
+    # Fig. 16. (continued).
+
+
+    # Table 9
+
+    Evaluations of the heating load for the developed GEP predictive model.
+
+
+    | Predictive Energy consumption | Relative compactness | Surface area | Wall area
+    | Roof area | Overall height | Glazing Orientation | Glazing area | Glazing area
+    distribution | Heating load |
+
+    |---|---|---|---|---|---|---|---|---|---|
+
+    | Abbreviations | - | Rc | As | Aw | Ar | Ho | Go | Ag | Dg | HL (kWh/m³) |
+
+    | Min. | 0.74 | 686 | 245 | 220.5 | 3.5 | 2 | 0 | 0 | 9.52 |
+
+    | Max. | 0.76 | 661.5 | 416.5 | 122.5 | 7 | 3 | 0.4 | 5 | 43.01 |
+
+
+    # Table 10
+
+    Evaluations of the cooling load for the developed GEP predictive model.
+
+
+    | Predictive Energy consumption | Relative compactness | Surface area | Wall area
+    | Roof area | Overall height | Glazing Orientation | Glazing area | Glazing area
+    distribution | Cooling load |
+
+    |---|---|---|---|---|---|---|---|---|---|
+
+    | Abbreviations | - | Rc | As | Aw | Ar | Ho | Go | Ag | Dg | CL (kWh/m³) |
+
+    | Min. | 0.74 | 686 | 245 | 220.5 | 3.5 | 4 | 0 | 0 | 13.47 |
+
+    | Max. | 0.76 | 661.5 | 416.5 | 122.5 | 7 | 2 | 0.4 | 1 | 40.05 |'
+  merge: -1
+  img_proc: true
+- pgno: 18
+  md: 'prediction models, has an overall trend like the actual physical behavior according
+    to the climatic conditions of the selected region.
+
+
+    # Funding
+
+
+    The authors extend their appreciation to the Deputyship for Research & Innovation,
+    Ministry of Education in Saudi Arabia for funding this research work through the
+    project number 222302.
+
+
+    # CRediT authorship contribution statement
+
+
+    Majed Alazra: Methodology, Conceptualization, Visualization, Validation, Writing
+    – review & editing. Muhammad Faisal Rehman: Methodology, Conceptualization, Visualization,
+    Validation, Writing – review & editing. Furqan Farooq: Writing, Data curation,
+    Modeling. Mujahid Ali: Methodology, Conceptualization, Visualization, Validation,
+    Writing – review & editing. Ashraf A.A. Beshr: Methodology, Conceptualization,
+    Visualization, Validation, Writing – review & editing. Ahmed.M. Yosri: Methodology,
+    Conceptualization, Visualization, Validation, Writing – review & editing. S.B.
+    A El-Sayed: Writing, Data curation, Modeling.
+
+
+    # Declaration of competing interest
+
+
+    There is no Conflict of Interest with all Authors.
+
+
+    # Data availability
+
+
+    No data was used for the research described in the article.
+
+
+    # Appendix A. Supplementary data
+
+
+    Supplementary data to this article can be found online at https://doi.org/10.1016/j.engappai.2023.106958.
+
+
+    # References
+
+
+    +   Ahmad, A.S., Hassan, M.Y., Abdullah, M.P., Rahman, H.A., Hussin, F., Abdullah,
+    S.Saidur, R., 2014. A review on applications of ANN and SVM for building electrical
+    energy consumption forecasting. Renew. Sustain. Energy Rev. 33, 102–109. https://doi.org/10.1016/j.rser.2014.01.069.
+    Ahmad, A., Ostrowski, K.A., Malska, M., Farooq, F., Mehmood, I., Nafees, A., 2021.
+    Comparative study of supervised machine learning algorithms for predicting the
+    compressive strength of self-compacting concrete at elevated temperature. Materials
+    (Basel) 14, 4222. https://doi.org/10.3390/ma14154222. Alhoiseh, F., Amin, M.N.,
+    Khan, K., Usman, M.M., Khan, M.A., Javed, M.F., Sabri, S.M.B., Murtaza, M., Oluwafemi,
+    O., Alrasheedi, M., 2021. Prediction of concrete durability characteristics for
+    crack width detection of self-healing concrete. Case Stud. Constr. Mater. 17,
+    e01610 https://doi.org/10.1016/j.cscm.2022.e01610. Antunes, A.C., Cunha, V., Gomes,
+    M.G., Correia, K.F., Durability performance of concrete including slag and recycled
+    aggregate concrete with artificial neural networks (ANN). Constr. Build. Mater.
+    325 https://doi.org/10.1016/j.conbuildmat.2022.126828. Awoyera, P.O., Adesina,
+    I., Vitória, O., Avolos-Gabazon, Z., 2020. Estimating strength properties of geopolymer
+    self-compacting concrete using machine learning techniques. J. Mater. Res. Technol.
+    9, 9016–9026. https://doi.org/10.1016/j.jmrt.2020.05.072. Azim, Y., Wang, J.,
+    Javed, M.F., Iqbal, M.F., Mahmood, Z., Wang, F., Feng, L., Qiu, 2020. Prediction
+    model for compressive arch action capacity of RC frame structures under catenary
+    action. Eng. Struct. 228 https://doi.org/10.1016/j.engstruct.2020.111640. Brown,
+    S.C., Greene, J.A., 2006. The wisdom development scale: translating the conceptual
+    to the concrete. J. Coll. Student Dev. 47, 1–19. https://doi.org/10.1353/csd.2006.0002.
+    Bu, D.T., Moayedi, H., Anastasiou, D., Foong, L.K., 2019. Predicting heating and
+    cooling loads in energy-efficient buildings using two hybrid intelligent models.
+    Appl. Sci. 9, 2478 https://doi.org/10.3390/app9122478. Camara, A., Feixiang, W.,
+    Xiuqi, L., 2016. Energy consumption forecasting using seasonal ARIMA with artificial
+    neural networks models. Int. J. Bus. Manag. 11, 231. https://doi.org/10.5539/ijbm.v11n1p231.
+    Carlucci, S., Causone, F., de Rosa, P., Piroli, G., 2015. Prediction of energy
+    performance of residential buildings: a genetic programming approach. Energy Build.
+    102, 67–74. https://doi.org/10.1016/j.enbuild.2015.05.013.
+
+
+    +   Chae, Y.T., Horesh, B., Hwang, Y., Lee, Y.M., 2016. Artificial neural network
+    model for forecasting sub-hourly electricity usage in commercial buildings. Energy
+    Build. 111, 184–194. https://doi.org/10.1016/j.enbuild.2015.11.045. Chou, J.S.,
+    Bui, D.K., 2014. Modeling heating and cooling loads by artificial intelligence
+    for energy-efficient buildings. Energy Build. 82, 437–446. https://doi.org/10.1016/j.enbuild.2014.07.036.
+    Chou, J.S., Tsai, C.F., 2012. Concrete compressive strength analysis using a combined
+    optimization method of genetic algorithm and least square support vector regression.
+    Constr. Build. Mater. 24, 52–60. https://doi.org/10.1016/j.conbuildmat.2012.02.021.
+    Edjabou, M.E., Martin-Fernandez, J.A., Scheutz, C., Astrup, T.F., 2017. Statistical
+    analysis of solid waste composition data: arithmetic mean, standard deviation
+    and analysis of variance. Waste Manag. 69, 13–23. https://doi.org/10.1016/j.wasman.2017.08.036.
+    Ehsani, M., Moghadam Nejad, F., Hajipour, P., 2022. Developing an optimized fault
+    detection and diagnosis model for VRF air-conditioning systems using machine learning
+    methods and random forest methods. Int. J. Refrig. Eng. https://doi.org/10.1016/j.ijrefrig.2022.10.002.
+    El-Attar, S., 1998. Energy exchange analysis. D. Ashrafi, T. Ghorbani, H., 2015.
+    Estimation of solar cell conversion efficiency using genetic expression programming
+    (GEP) and multivariate adaptive regression splines (MARS). J. Hydrol. 529, 1590–1600.
+    https://doi.org/10.1016/j.jhydrol.2015.08.025. Farooq, F., 2022. Predictive modeling
+    for sustainable high-performance concrete from industrial waste: a comparison
+    and optimization of models using ensemble learners. J. Clean. Prod. 292, 126032.
+    Farooq, F., Czarnecki, S., Niewiadomski, P., Al-Aam, A., Alabduljabbar, H., Ostrowski,
+    K. A., Silva-Woznicki, K., Nowotarski, T., Malaszewski, S., 2021b. A comparative
+    study on prediction of the compressive strength of self-compacting concrete modified
+    with metakaolin. J. Build. Eng. 43, 103149. https://doi.org/10.1016/j.jobe.2021.103149.
+    Feng, D.C., Liu, Z.T., Wang, X.D., Zhang, Z.M., Sze, X.X., 2020. Failure columns
+    based on machine learning method for high-rise buildings under blast loads. J.
+    Build. Eng. 29 https://doi.org/10.1016/j.jobe.2019.101216. Ferreira, C., 2001.
+    Gene expression programming: a new adaptive algorithm for solving problems. Complex
+    Syst. 13, 87–129. https://doi.org/10.2500/1076-2787-2001-13-1-87. Fumo, N., 2014.
+    A review on the basics of building energy estimation. Renew. Sustain. Energy Rev.
+    31, 53–60. https://doi.org/10.1016/j.rser.2013.11.040. Fumo, N., Rafe Biswas,
+    M.A., 2015. Regression analysis for prediction of residential energy consumption.
+    Renew. Sustain. Energy Rev. 47, 332–343. https://doi.org/10.1016/j.rser.2015.03.017.
+    Fumo, N., Torres, M.J., Broomfield, K., 2021. A multiple regression approach for
+    calculation of residential building energy models. J. Build. Eng. 43, 102874 https://doi.org/10.1016/j.jobe.2021.102874.
+    Gandhmi, A.H., Roke, D.A., 2015. Assessment of artificial neural network and genetic
+    programming as predictive tools. Adv. Eng. Software 88, 63–72. https://doi.org/10.1016/j.advengsoft.2015.06.009.
+    Ghamasi, A., Alavi, A.E., Gandomi, A.H., Hasanebad, S., 2023. Prediction of concrete
+    compressive strength using GGBFS and fly ash using multilayer perceptron algorithm,
+    compressive strength and k-nearest neighbor regression. Asian J. Civ. Eng. 24,
+    697–707. Geer, S., Gheshlaghi, S.N., Pal, M., 2022. Modelling of tensile strength
+    ratio of bituminous concrete mixes using support vector machines and M5 model
+    tree. Int. J. Pavement Eng. 23, 1254–1264. https://doi.org/10.1080/10298436.2020.1812415.
+    Golafshani, E.M., Behnood, A., Arabzadeh, M., 2020. Predicting the compressive
+    strength of normal and high-performance concretes using ANN and ANFIS hybridized
+    with grey wolf optimizer. Constr. Build. Mater. 232 https://doi.org/10.1016/j.conbuildmat.2019.117666.
+    Golbraikh, A., Tropsha, A., 2002. Beware of q2! In: J. Mol. Graph. Model. Elsevier,
+    pp. 269–276. https://doi.org/10.1016/S1093-3263(02)00123-1. Govil, P., Singh,
+    R.P., 2020. Prediction of compressive strength of concrete. Yan, D., 2022. A review
+    on building energy information: trends, end-uses, fuels and drivers. Energy Rep.
+    8, 626–637. https://doi.org/10.1016/j.egyr.2021.11.280. Iram, H., Ibrahim, M.A.,
+    Alshboul, S., Razaq, A., Ajmal, I., 2022. Latest concrete compressive strength
+    prediction models using machine learning techniques: a review containing data
+    and GGBFS materials. Constr. Build. Mater. 325, 126525 https://doi.org/10.1016/j.conbuildmat.2022.126525.
+    Jafari, M., Marzban, A., 2021. Earthquake risk assessment for city-scale residential
+    building stock during extreme heatwave events using genetic algorithm-neuronfuzzy
+    network matching. Clean Technol. Environ. Policy 24, 2081–2098. Javed, M.F., Amin,
+    M.N., Shah, M.I., Khan, K., Iftikhar, B., Farooq, F., Adam, F., Alouesy, R., Alabduljabbar,
+    H., 2020a. Applications of gene expression programming and regression techniques
+    for predicting the compressive strength of bagasse ash based concrete. J. Build.
+    Eng. 26, 787. https://doi.org/10.1016/j.jobe.2019.101390. Javed, M.F., Farooq,
+    F., Rehman, S.A., Akbar, A., Khan, M.A., Adam, F., Alouesy, R., Javed, M.Y., Farooq,
+    U., Rehman, S.K.U., Khalil, S., Rehman, M.U., Rehman, S.K.U., Ur Rehman, S.K.U.,
+    Rehman, S.K.U., Ur Rehman, S.K.U., Rehman, S.K.U., Ur Rehman, S.K.U., 2020b. New
+    prediction model for compressive strength of concrete using ANN and ANFIS hybridized
+    with evolutionary approach. Crystals 10, 1–33. https://doi.org/10.3390/cryst10070541.
+    Jiang, F., Ma, J., Li, Z., Ding, Y., 2022. Prediction of energy usage intensity
+    of urban buildings using the semi-supervised deep learning model. Energy 249.
+    https://doi.org/10.1016/j.energy.2021.123631.'
+  merge: -1
+  img_proc: true
+- pgno: 19
+  md: '+   Jiao, H, Wong, Y, Li, L, Arif, M, Farooq, F, Alaskar, A. 2023. A novel
+    approach in forecasting compressive strength of concrete with carbon nanotubes
+    as nanomaterials. Mater. Today Commun. 106335 https://doi.org/10.1016/j.mtcomm.2023.106335.
+
+    +   Kamaruzzaman, S.N., Pitt, M., Fauzi, M.F.A. Heating and cooling loads using
+    partial least squares towards efficient residential building design. J. Build.
+    Eng. 48, 467-475. https://doi.org/10.1016/j.jobe.2018.104.016.
+
+    +   Khan, M.A., Alqahtani, A.S., Alam, M.M., Adam, F., Alyousef, R. 2021. Compressive
+    strength of fly-ash-based geopolymer concrete by gene expression programming and
+    random forest. Adv. Civ. Eng. 2021 https://doi.org/10.1155/2021/6618407.
+
+    +   Khan, M.A., Wani, M., Amin, M.N., Adam, F., Ahmad, A., Al-Rashed, A.A. 2022.
+    Comparison of prediction models based on machine learning for the compressive
+    strength prediction of recycled aggregate concrete. Materials (Basel) 15. https://doi.org/10.3390/ma15051487.
+
+    +   Kolar, D., Lipušić, D., Pajak, M., Gudlin, M. 2021. Intelligent fault diagnosis
+    of rotary machine by convolutional neural network with automatic hyper-parameters
+    tuning using bayesian optimization. Sensors 21, 2411. https://doi.org/10.3390/s21072411.
+
+    +   Kumar, S., Pal, S.K., Singh, R.P. 2018. A novel method based on extreme learning
+    machine to predict heating and cooling load through design and structural parameters.
+    Energy Build. 176, 226-236. https://doi.org/10.1016/j.enbuild.2018.06.056.
+
+    +   Kursuncu, B., Gençel, O., Bayraktar, O.Y., Shi, J., Nematzadeh, M., Kaplan,
+    G. 2022. Optimizing the prediction of compressive strength of concrete using hybrid
+    genetic algorithm and artificial neural networks. Construct. Build. Mater. 337
+    https://doi.org/10.1016/j.conbuildmat.2022.127575.
+
+    +   Li, X., Chen, X., Jiwong, A.P., Hu, J. 2022a. Assessment of damage in hydraulic
+    concrete based on ultrasonic pulse velocity and machine model and hierarchical
+    clustering analysis of acoustic emission. Struct. Control Health Monit. 29 https://doi.org/10.1002/stc.2904.
+
+    +   Li, Y., Zhang, W., Wei, T. 2022b. Compressive strength prediction of basalt
+    fiber reinforced concrete via random forest algorithm. Mater. Today Commun. 30
+    https://doi.org/10.1016/j.mtcomm.2022.103117.
+
+    +   Li, L., Li, Y., Li, Y., Li, Y., Li, Y. 2022c. ... fractional derivative concrete
+    creep model by Bayesian optimization. Mater. Struct. Constr. 55 https://doi.org/10.1617/s11527-022-02054-z.
+
+    +   Li, P., Ali Khan, M., Ahmed, M.G., Hasan Awan, H., Zafar, A., Painuly, J.,
+    Jiaz, M., Farooq, U. 2022. Prediction of thermal conductivity of concrete using
+    a mixture of modified tyre rubber in concrete: machine learning based novel predictive
+    model. Chem. Phys. Lett. 793, 139478 https://doi.org/10.1016/j.cplett.2022.139478.
+
+    +   Lisanisa, L., Wulandari, A., Purnama, H. 2022. Prediction of heating and cooling
+    load of residential building using ensemble machine learning models for predicting
+    creep behavior of concrete. Cem. Concr. Compos. 125, 104295 https://doi.org/10.1016/j.cemconcomp.2021.104295.
+
+    +   Liu, Y., Zhang, X., Zhang, Y., Zhang, Y., Zhang, Y. 2022. ... study in China.
+    J. Clean. Prod. 272 https://doi.org/10.1016/j.jclepro.2020.122542.
+
+    +   Mada, T., 2018. Technical note: how to reliably compare the performance of
+    machine-learning algorithms? Artif. Intell. Rev. 52, 2871-4 https://doi.org/10.1007/s10462-017-9614-6.
+    June 6, 2023.
+
+    +   Mangalathu, S., Jeon, J.S., 2018. Classification of failure mode and prediction
+    of shear strength of reinforced concrete members using finite machine learning
+    techniques. Struct. Eng. 160, 98-94 https://doi.org/10.1061/(ASCE)ST.1943-541X.0001908.
+
+    +   Mangalathu, S., Burges, A., Jeon, J.S., 2023. Modeling the chloride migration
+    of recycled aggregate concrete using ensemble learners for sustainable building
+    construction. J. Clean. Prod. 407, 136696 https://doi.org/10.1016/j.jclepro.2023.136696.
+
+    +   Mosallavi, A., Mosallavi, A., Rahnamay, R.K., Ghazvinsadeh Moussavinajad,
+    S.H., Bristow, J., Aramvar, V., Karakuzoan, M. 2023. Predictive models for concrete
+    properties using machine learning and deep learning approaches: a review. J. Build.
+    Eng. 70 https://doi.org/10.1016/j.jobe.2022.106470.
+
+    +   Nafise, A., Javed, M.F., Khan, S., Nair, K., Farooq, F., Alam, M., Mustafa,
+    M., Yatim, N. 2021. Predictive modeling of mechanical properties of silica fume-base
+    green concrete using machine learning algorithms. AIP Conf. Proc. 2353 https://doi.org/10.1063/5.0075131.
+
+    +   Nafise, A., Khan, S., Javed, M.F., Alrowais, R., Mohan, A.M., Mohamed, A.,
+    Yatim, N. 2022. Forecasting the mechanical properties of plastic concrete containing
+    polypropylene fiber using machine learning algorithms. Polymers (Basel) 14, 1583.
+    https://doi.org/10.3390/polym14081583.
+
+    +   Nazir, K., Memon, S.A., Suryabanshi, A., Ahmad, A. 2023. Energy consumption
+    prediction of residential buildings using machine learning algorithms in the tropical
+    savanna climate zone. J. Build. Eng. 68 https://doi.org/10.1016/j.jobe.2023.106115.
+
+    +   Olio-Ayala, P., Llopis-Roca, F., Llorens-Cases, J., López-González, L.M. 2023.
+    Energy-efficient purpose of buildings directive implementation in southern European
+    countries: a review. Energy Build. 281 https://doi.org/10.1016/j.enbuild.2022.112751.
+
+    +   Oluwagbemi, O., Oluwagbemi, O. 2012. Modeling and simulation of the energy
+    use in an occupied residential building in cold climate. Appl. Energy 91, 432-438
+    https://doi.org/10.1016/j.apenergy.2011.10.002.
+
+    +   Oluwagbemi, O., Akinlabi, S., Shukla, P., Mufudzi, F., Ajayi, S. 2022. Building
+    energy consumption prediction in residential buildings using deep learning and
+    other machine learning techniques. J. Build. Eng. 45 https://doi.org/10.1016/j.jobe.2021.103406.
+
+
+    +   Pan, Y., Zhu, M., Li, Y., Yang, L., Ying, Y., Yin, R., Ying, Y., Jin, X.,
+    Wang, Z., Feng, F., Huang, S., Hou, D., Xu, L., Yin, R., Yuan, X. 2023. Building
+    energy simulation and its application for building performance optimization: a
+    review of methods, tools, and potential advances. Adv. Appl. Energy 10 https://doi.org/10.1016/j.adapen.2023.100135.
+
+    +   Pardoe, Y., Stone, A., Bunn, R., 2022. Machine learning for thermal comfort
+    prediction and qualification with auto-tuning of hyper-parameters. Soft Comput.
+    25, 14155-14170. https://doi.org/10.1007/s00500-021-06222-2.
+
+    +   Pardalos, P.M., Romeijn, H.E., 2002. Handbook of Global Optimization, Vol.
+    2. Michel, V., Therton, B., Gridel, O., Blondel, M., Prettenhofer, P., Weiss,
+    R., Dubourg, V., Vanderplas, J., Passos, A., Cournapeau, D., Brucher, M., Perrot,
+    M., Duchesnay, E. 2011. Scikit-learn: machine learning in Python. J. Mach. Learn.
+    Res. 12, 2825-2830. https://scikit-learn.org/...
+
+    +   Prajapatsukarn, S.A., Louadi, A.R., Muthanna, S., Pandit, H., Ali, S., Alrasooli,
+    A., Elamvazuthi, I., Perumal, T., Nallagownden, P., Abdul Aziz, N.A. 2022. Prediction
+    of strength and analysis in self-compacting concrete using machine learning based
+    regression techniques. Adv. Eng. Software 173. https://doi.org/10.1016/j.advengsoft.2022.103230.
+
+    +   Rizvan, S.S., Jayakumar, K. 2022. Strength prediction models for recycled
+    aggregate concrete using Random Forests, ANN and LSSO. J. Build. Pathol. Rehabil.
+    7 https://doi.org/10.1007/s41062-021-00145-0.
+
+    +   Robinson, S., Malik, A.K., Singh, G., Singh, D., Yadav, M.K., Birlak, I.,
+    Acee, M., El-Awady, O., El-Gohary, N., Mahfouz, T., Gauri, M., Jos, S.K., Kandil,
+    A.A. 2014. Civil Engineering Grand Challenges: Opportunities for Data Sensing,
+    Information Sharing, and Knowledge Discovery. https://doi.org/10.1061/9780784413945.143.
+
+    +   Roy, S.S., Samui, P., Nagode, J., Jain, H., ShivakumaranKishore, V., Mohammadzadeh,
+    R. 2020. Knowledge Discovery in Urban Heat Island Using Machine Learning. https://doi.org/10.1007/978-3-030-21317-7.
+
+    +   Sajjad, M., Khan, S.U., Khan, N., Haq, I.U., Ullah, A., Lee, M.Y., Baik, S.W.
+    2020. Prediction of heating and cooling loads of residential building via multi-output
+    model. Sensors (Switzerland) 20, 1-19. https://doi.org/10.3390/s20226419.
+
+    +   Shah, S.A.R., Azam, M., Eldin, H.M.S., Barakat, O., Anwar, M.K., Bashir, Y.
+    2022a. Prediction of compressive strength of concrete using machine learning approaches:
+    a review. Case studies in construction materials using machine learning techniques:
+    an application of advanced decision making approaches. Buildings 12, https://doi.org/10.3390/buildings12070914.
+
+    +   Shah, M.I., Javed, M.F., Alam, F., Aldababsh, H. 2022b. Machine learning modeling
+    for predicting the compressive strength of concrete containing copper slag. Constr.
+    Build. Mater. 314, 125534. https://doi.org/10.1016/j.conbuildmat.2021.125534.
+
+    +   Sharma, S., Choudhary, M., Bergar, M., Ghamat, S. 2020. Compressive strength
+    prediction of eco-friendly GGBS-based geopolymer concrete using GEP method. J.
+    Build. Eng. 31, 101326 https://doi.org/10.1016/j.jobe.2020.101326.
+
+    +   Sharma, S., Choudhary, M., Bergar, M., Ghamat, S. 2020. ... standard deviation,
+    SNR, skewness and kurtosis. In: Lect. Notes. Civ. Eng. Springer, pp. 59-70. https://doi.org/10.1007/978-981-15-8181-2_5.
+
+    +   Shrestha, N., 2020. Detecting multicollinearity in regression analysis. Am.
+    J. Appl. Math. 8, 39-42 https://doi.org/10.11648/j.ajam.20200802.12.
+
+    +   Song, H., Ahmad, A., Farooq, F., Ostrowski, K.A., Madzik, T., Garczynski,
+    S., Aslam, F. 2021. Predicting the compressive strength of concrete with fly ash
+    admixture using machine learning algorithms. Build. Mater. 308, 125021 https://doi.org/10.1016/j.conbuildmat.2021.125021.
+
+    +   Subramanian, M., Shanmugavelu, N., Nandhini, P.S. 2022. On fine-tuning deep
+    learning models for early detection of parkinson''s disease using voice disease
+    identification in maize leaves. Neural Comput. Appl. 34, 13951-13968.
+
+    +   Tan, W.V.W., Butera, F., Le, K.N.S., Li, C.F.P., Evangelisti, A.C.J. 2022.
+    A prediction model for energy consumption in buildings. Mater. 244 https://doi.org/10.1016/j.matdes.2022.112668.
+
+    +   Tesfamariam, S., Cattaneo, S. 2022. Quantitative estimate of energy performance
+    of residential buildings using statistical machine learning tools. Energy Build.
+    49, 560-567. https://doi.org/10.1016/j.enbuild.2012.03.003.
+
+    +   Tesfamariam, S., Cattaneo, S. 2022. ... prediction of energy performance of
+    residential buildings using statistical machine learning tools. Energy Build.
+    49, 560-567. https://doi.org/10.1016/j.enbuild.2012.03.003.
+
+    +   Ullah, H.S., Khushnood, R.A., Farooq, F., Ahmad, J., Vatin, N.I., Etaati,
+    D.Y.Z. 2022a. Energy consumption prediction of buildings using machine learning
+    techniques: individual and ensemble machine learning approaches. Materials (Basel)
+    15, 3166. https://doi.org/10.3390/ma15093166.
+
+    +   Ullah, H.S., Khushnood, R.A., Farooq, F., Ahmad, J., Vatin, N.I., Etaati,
+    D.Y.Z., Etaati, Z., Ali, M., Ullah, H.S., Khushnood, R.A., Farooq, F., Ahmad,
+    J., Vatin, N.I., Etaati, D.Y.Z., Etaati, Z., Ali, M. 2022b. Prediction of compressive
+    strength of sustainable foam concrete using machine learning techniques. Materials
+    (Basel) 15, 3166. https://doi.org/10.3390/ma15093166.
+
+    +   Ullah, H.S., Khushnood, R.A., Ahmad, J., Farooq, F. 2022c. Predictive modeling
+    of building energy consumption using machine learning algorithms: a review. J.
+    Build. Eng. 56, 104746. https://doi.org/10.1016/j.jobe.2022.104746.
+
+    +   Verma, M., Upreti, K., Khan, M.R., Alam, M.S., Ghosh, S., Singh, P. 2023.
+    Prediction of compressive strength of concrete using machine learning algorithms.
+    Algorithm. Springer. pp. 170-179. https://doi.org/10.1007/978-3-031-25088-9_14.
+
+    +   Wan, K.K.W., Li, D.H.W., Lam, J.C. 2011. Future trends of building heating
+    and cooling loads and energy consumption in different climates. Build. Environ.
+    46, 223-234. https://doi.org/10.1016/j.buildenv.2010.07.016.'
+  merge: -1
+  img_proc: true
+- pgno: 20
+  md: 'Wang, P., Lu, L., Li, Q., 2019. Multi-criteria comprehensive study on predictive
+    algorithms of hourly heating energy consumption for residential buildings. Sustain.
+    Cities Soc. 49 https://doi.org/10.1016/j.scs.2019.101623.
+
+
+    Wang, S., Xu, B., Zhu, Z., Li, J., Lu, J., 2022. Reliability analysis of concrete
+    gravity dams based on an improved particle swarm optimization algorithm. Appl.
+    Sci. 12 https://doi.org/10.3390/app12213215.
+
+
+    Xu, X., Wang, W., Hong, T., Chen, J., 2019. Incorporating machine learning with
+    building energy simulation: A review on methods and applications. Energy Build.
+    186, 90–97. https://doi.org/10.1016/j.enbuild.2019.01.002.
+
+
+    Xu, Y., Li, F., Asgar, A., 2022. Prediction and optimization of heating and cooling
+    loads in a residential building based on multi-layer perceptron neural network
+    and firefly optimization algorithms. Energy 240. https://doi.org/10.1016/j.energy.2021.122692.
+
+
+    Yang, J., Jang, P., Nassir, R.U.D., Sahabi, S.A., Sulaiman, M., Daifulla, A.F.,
+    2023. Experimental investigation on the mechanical properties of a ceramic waste
+    powder concrete – an approach towards sustainable construction. J. Mater. Res.
+    Technol. 23, 3676–3696. https://doi.org/10.1016/j.jmrt.2023.02.024.
+
+
+    Yu, Z., Haghighat, F., Fung, B.C.M., Yoshino, H., 2010. A decision tree method
+    for building energy demand modeling. Energy Build. 42, 1637–1646. https://doi.org/10.1016/j.enbuild.2010.04.006.
+
+
+    Zheng, W., Zaman, A., Farooq, F., Althoey, F., Alakhras, A., Alkharas, A., 2022a.
+    Sustainable prediction of concrete compressive strength waste material: Individual
+    algorithms optimized ensemble approaches. Mater. Today Commun. 35 https://doi.org/10.1016/j.mtcomm.2023.105901.
+
+
+    Zheng, W., Zaman, A., Farooq, F., Althoey, F., Alakhras, A., Alkharas, A., 2022b.
+    Sustainable predictive model of concrete utilizing waste ingredient: Individual
+    algorithms with optimized ensemble approaches. Mater. Today Commun. 35, 105901
+    https://doi.org/10.1016/j.mtcomm.2023.105901.
+
+
+    Zhou, J., 2020. Employing artificial bee colony and particle swarm techniques
+    for optimizing a neural network in prediction of heating and cooling loads of
+    residential buildings. J. Clean. Prod. 254 https://doi.org/10.1016/j.jclepro.2020.120080.
+
+
+    Zhou, X., Lin, W., Kumar, R., Cui, P., Ma, Z., 2022. A data-driven strategy using
+    long short term memory models and reinforcement learning to predict building electricity
+    consumption. Appl. Energ. 306. https://doi.org/10.1016/j.apenergy.2021.118078.'
+  merge: -1
+  img_proc: true

@@ -1,0 +1,12 @@
+responsiveness of the simple “vanilla” kernel is not sufficient, you can employ a nonblocking, run-to-completion (RTC) preemptive kernel. As described in Section 6.3.8 in Chapter 6, such an RTC kernel provides deterministic, preemptive priority-based execution of event-driven systems at a fraction of the cost, complexity, and porting effort associated with any conventional blocking RTOS. In Chapter 10, I describe a lightweight, preemptive RTC kernel called QK, which is part of the QP event-driven platform.
+
+In this section I describe porting QF to the µC/OS-II RTOS. I have chosen µC/OS-II as an example because it provides an excellent case study of a traditional priority-based, preemptive RTOS that is superbly documented in the book Micro-C/OS-II: The Real-Time Kernel, by Jean J. Labrosse [Labrosse 02].
+
+To focus the discussion of the port, I employ identical configuration to that described in the Micro-C/OS-II book. I use a standard 80x86-based PC running any variant of Windows and the Borland Turbo C++ 1.01 compiler³ configured to generate code for “large” memory models. This configuration allows you to easily try the working port on your desktop without any investment in embedded hardware or the specific compiler. The QF port to µC/OS-II is located in the <qp>\qp\ports\80x86\ucos2\tcp\p101\1\ directory.
+
+NOTE
+µC/OS-II is a commercial product of Micrium Inc. (www.micrium.com). With the kind permission from Micrium, the code accompanying this book contains precompiled object-modules for µC/OS-II v2.86 (the latest version as of this writing) as well as the external header files (see Listing 8.1(13) for the location of these files). Note that the version 2.86 is several generations newer than the version 2.60 published in the Micro-C/OS-II book. You need to contact Micrium Inc. to obtain the latest µC/OS-II source code and documentation.
+
+Even though I had to settle on a concrete CPU and compiler to actually let you execute the code, I have carefully designed the provided QF port to µC/OS-II to be generic and applicable to most CPUs and compilers to which µC/OS-II has been ported. In the case of porting QF to an external RTOS (µC/OS-II in this case), the RTOS forms an indirection layer that insulates QF from the CPU and the nonportable compiler extensions. What this means is that you still need to port the RTOS to the specific CPU and compiler, but you don’t need to modify the QF port to the RTOS because the RTOS API does not change.
+
+3 The Micro-C/OS-II book uses the newer Borland C++ 4.5 compiler.

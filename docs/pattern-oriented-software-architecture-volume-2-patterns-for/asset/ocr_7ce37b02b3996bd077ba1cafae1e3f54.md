@@ -1,0 +1,7 @@
+data structures and methods every proxy supports. It also performs all necessary operations on the thread-specific object set before invoking the designated method on the thread-specific object. Parameterization can remove the indirection associated with polymorphism, which can improve the proxy's performance.
+
+A key design problem that arises when using the parameterized type strategy is selecting a convenient mechanism to access the methods of thread-specific objects encapsulated by a proxy. In particular, different types of thread-specific objects have different interfaces. The mechanism for accessing these objects cannot therefore define any concrete service methods. This differs from the polymorphism strategy described above.
+
+One way to address this problem is to use smart pointers [Mey95], such as `operator->`, also known as the C++ arrow operator [Str97]. This operator allows client application threads to access the proxy as if they were accessing the thread-specific object directly. The `operator->` method receives special treatment from the C++ compiler. It first obtains a pointer to the appropriate type of thread-specific object, then delegates the original method invoked on it.
+
+Another generic way to access the methods of thread-specific objects is to apply the Extension Interface pattern [141]. This solution introduces a generic method for the proxy that allows clients to retrieve the concrete interfaces supported by the configured thread-specific object.

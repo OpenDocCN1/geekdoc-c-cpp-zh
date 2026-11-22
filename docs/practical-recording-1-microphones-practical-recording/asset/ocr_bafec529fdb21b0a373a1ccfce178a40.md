@@ -1,0 +1,21 @@
+audience; things can often go wrong, leading to impromptu variations in the arrangement. While knowing that this can happen might add to the rush of playing live, unless you pay careful attention to your fellow performers and exercise a little self-discipline when working with multiple computers, things can go more than just slightly wrong and the entire performance could descend into farce.
+
+If you're using sequencing applications on multiple computers simultaneously onstage, they can be synchronised via MIDI clock. However, if one of you is just adding effects or playing a VST instrument from a MIDI keyboard, MIDI synchronisation is obviously no more necessary than it would be if he was playing a violin.
+
+Even with two sequencers, it might not be necessary to synchronise them. As long as they're not both used for percussion (if one were supplying the kick drum and the other the snare, for instance, synchronisation would be vital) it might be enough to set both sequencers to the same tempo and start both machines on a signal.
+
+Synchronising machines via MIDI clock works well but is a little complicated to set up. As well as hooking up the MIDI cables correctly, you have to decide which of the computers is to be the master and which the slave, and then you'll need to read the software manual to find out how to go about setting this up. (Most applications feature a dialog or menu item enabling you to assign master or slave status to the respective computers.) You could even hook up a separate device and use it as clock master, whose sole job is to generate clock signals, in which case both or all of the computers would be designated as slaves.
+
+If you aren't using a dedicated time-code generator, the decision of which computer should serve as the clock master should be based on the roles played by the various computers during the gig. For example, if there's only one sequencer being used, the role of clock master should logically be assigned to it rather than, say, to a software synth running on one of the other computers and supplying only arpeggios. Of course, even the most logical choice isn't always the best one, so be prepared to experiment if you run into difficulties.
+
+Whoever ends up using the computer assigned as clock master has considerable responsibility. Before each song starts, he has to check that the correct tempo has been set (and although this might seem obvious, this is a frequent source of frustration), that everyone is ready, that all the files have been loaded and that all the necessary parameter changes have been made.
+
+![](bbox=[0.542, 0.268, 0.936, 0.318])
+
+Live's Tap function provides great flexibility live. If the song is in 4/4, playback begins after the fourth tap
+
+The same goes at the end of the song. If the ending is predetermined, whoever's using the clock-master computer should check that the sequencer isn't in Cycle mode and that playback really does stop at that point, rather than looping back to the beginning, which could prove embarrassing. If it's an open-ended song with no definite ending, it's his responsibility to call a halt to the proceedings.
+
+Of course, even though the MIDI clocks of the computers are perfectly in sync, their audio signals might not be, and this could be due to the fact that they have different latencies. As I explained earlier, latency is the time it takes for a computer to process the data involved in performing tasks – in this case, the delay between pressing a key and hearing the sound. If you're using several computers on stage and latency differences become noticeable, these latencies need to be harmonised, and this is generally done by adjusting the buffer size of one or more of the computers in the network in an attempt to find the lowest common denominator – ie the lowest latency with which all the computers in the system are capable of functioning without drifting apart.
+
+Finding the lowest common denominator is only important if one or more of you are playing notes. If you're not doing anything that needs to be split-second perfect, you're best off erring on the side of caution and setting a fairly high latency value – perhaps as high as 50ms or 100ms – to make sure you don't overtax

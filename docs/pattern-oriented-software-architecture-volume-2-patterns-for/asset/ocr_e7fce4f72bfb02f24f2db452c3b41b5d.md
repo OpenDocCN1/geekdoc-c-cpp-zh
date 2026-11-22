@@ -1,0 +1,11 @@
+Allocating a separate reactor to each of the multiple threads can also be useful for certain types of real-time applications [SMFG00]. For example, different reactors can be associated with threads running at different priorities. This design provides different quality of service levels to process indication events for different types of synchronous operations.
+
+Note that event handlers are only serialized within an instance of the Reactor pattern. Multiple event handlers in multiple threads can therefore run in parallel. This configuration may necessitate the use of additional synchronization mechanisms if event handlers in different threads access shared state concurrently. The Variants section describes techniques for adding concurrency control to reactor and event handler implementations.
+
++   5 Implement the concrete event handlers. Concrete event handlers derive from the event handler interface described in Implementation activity 1 (186) to define application-specific functionality. Three subactivities must be addressed when implementing concrete event handlers.
+
++   5.1 Determine policies for maintaining state in concrete event handlers. An event handler may need to maintain state information associated with a particular request. In our example, this could occur when an operating system notifies the logging server that only part of a logging record was read from a Socket, due to the occurrence of transport-level flow control. As a result, a concrete event handler may need to buffer the logging record fragment and return to the reactor's event loop to await notification that the remainder of the record has arrived. The concrete event handler must therefore keep track of the number of bytes read so that it can append subsequent data correctly.
+
++   5.2 Implement a strategy to configure each concrete event handler with a handle. A concrete event handler performs operations on a handle. The two general strategies for configuring handles with event handlers are:
+
++   • Hard-coded: This strategy hard-codes handles, or wrapper facades (47) for handles, into the concrete event handler. This strategy is straightforward to implement, but is less reusable if different types of handles or IPC mechanisms must be configured into an event handler for different use cases.

@@ -1,0 +1,31 @@
+# Creating a Condition
+
+On the surface, the behavior of the Ace program is very straightforward: It does something interesting only if the die roll is 1, and it doesn’t do that interesting thing in any other case. While it is a simple idea, the implications are profound. The same simple mechanism in the Ace program is the foundation of all complicated computer behavior, from flight simulators to heart monitors. Look at the code for the Ace program and see if you can spot the new element:
+
+```
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html lang="EN" dir="ltr" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>Ace!</title>
+</head>
+<body>
+<h1>Ace!</h1>
+<h3>Demonstrates if statement</h3>
+<div>
+<?php
+$roll = rand(1,6);
+print "You rolled a $roll";
+if ($roll == 1){
+print "<h1>That's an ace!!!!!</h1>";
+} // end if
+print "<br />";
+print "<img src = \\"die$roll.jpg\\" alt = \\"die: $roll\\" />";
+?>
+</div>
+<p>
+Refresh this page in the browser to roll another die.
+</p>
+</body>
+</html>
+```

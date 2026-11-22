@@ -1,0 +1,3 @@
+Serial port programming is a crucial skill in the world of embedded systems and hardware interfacing. In this chapter, we will walk through the process of writing a simple C program that communicates with a device over a serial port.
+
+Before we start, it's important to note that serial port programming can be highly platform-dependent. The code examples in this chapter will be based on POSIX-compliant systems like Linux and macOS. If you're using a different system, such as Windows, you may need to use different functions and libraries.

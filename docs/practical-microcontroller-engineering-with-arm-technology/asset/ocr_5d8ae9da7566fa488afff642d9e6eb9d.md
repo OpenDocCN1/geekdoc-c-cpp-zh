@@ -1,0 +1,17 @@
+corresponding USB Receive Hub Address Endpoint n (USBRXHUBADDRn) and USB Receive Hub Port Endpoint n (USBRXHUBPORTn) or the USB Transmit Hub Address Endpoint n (USBTXHUBADDRn) and USB Transmit Hub Port Endpoint n (USBTXHUBPORTn) registers. In addition, the speed at which the device operates, full or low, must be recorded in the USB Type Endpoint 0 (USBTYPE0) (endpoint0), USBHost Configure Transmit Type Endpoint n (USBTXTYPEn) or USB Host Configure Receive Type Endpoint n (USBRXTYPEn) registers for each endpoint that is accessed by the device.
+
+For hub communications, the settings in these registers record the current allocation of the endpoints to the attached USB devices. To maximize the number of devices supported, the USB host controller allows this allocation to be changed dynamically by simply updating the address and speed information recorded in these registers. Any changes in the allocation of endpoints to device functions must be made following the completion of any ongoing transactions on the endpoints affected.
+
+The USB host controller does not start a transaction until the bus has been inactive for at least the minimum inter-packet delay. The controller also does not start a transaction unless it can be finished before the end of the frame. If the bus is still active at the end of a frame, then the USB host controller assumes that the target device has malfunctioned, and the USB controller suspends all transactions and generates a babble interrupt.
+
+**Host SUSPEND and USB RESET** If the SUSPEND bit in the USBPOWER register is set, the USB host controller completes the current transaction and then stops the transaction scheduler and frame counter. No further transactions are started and no SOF packets are generated and transmitted.
+
+To exit SUSPEND mode, set the RESUME bit and clear the SUSPEND bit. While the RESUME bit is set, the USB host controller generates RESUME signal on the bus. After 20 ms, the RESUME bit must be cleared, at which point the frame counter and transaction scheduler start. The host supports the detection of a remote wake-up.
+
+If the RESET bit in the USBPOWER register is set, the USB host controller generates USB RESET signal on the bus. The RESET bit must be set for at least 20 ms to ensure correct resetting of the target device. After the CPU has cleared the bit, the USB host controller starts its frame counter and transaction scheduler.
+
+**Connect/Disconnect** A session is started by setting the SESSION bit in the USBDevice Control (USBDEVCTL) register, enabling the USB controller to wait for a device to be connected. When a device is detected, a connect interrupt is generated. The device speed can be determined by reading the USBDEVCTL register; the bit FSDEV =1 is for a full-speed device, and the bit LSDEV =1 is for a low-speed device. The USB controller must generate a RESET interrupt to the device, and then the USB host controller can begin device enumeration. If the device is disconnected while a session is in progress, a disconnect interrupt is generated.
+
+# 9.4.5.3 The OTG Mode
+
+To conserve power, the USB On-The-Go (OTG) mechanism allows VBUS (5 V) to only be powered up when required and to be off when the bus is not in use. VBUS is always supplied by the A device on the bus.

@@ -1,0 +1,7 @@
+typing on the keyboard. When the keyboard interrupt happens to come close enough after the clock tick, it might just manage to preempt one of the philosopher tasks. The keyboard ISR always posts an event to the Table object, and because Table has the highest priority in the system, upon the exit from ISR_kbd(), QK performs an asynchronous context switch to the Table active object. When this happens, you'll see that the preemption counter for one of the Philosopher tasks will increment on the screen (see Figure 10.10).
+
+![](bbox=[0.121, 0.314, 0.816, 0.588])
+
+Figure 10.10: DPP application with QK running in a DOS console.
+
+If you want to examine an asynchronous preemption closer, you can use the debugger built into the Turbo C++ IDE. You load the project DPP-DBG.PRJ (located in <qp>\qp\examples\80x86\bkc\tcpp101\1\dpp) into the IDE and open the file qk_ext.c that I have specifically added to this project, even though it is already included in the qk.lib library. You set a breakpoint inside QK_scheduleExt() indicated as label (1) in Figure 10.11 (see also Listing 10.12(9)). Next, select Run | Arguments... to define a command-line argument around 100. Now you can run the program. When you start typing on the keyboard, eventually you should hit the breakpoint (asynchronous preemption). You can step through the code from there. Figure 10.11 shows an example of my debug session.

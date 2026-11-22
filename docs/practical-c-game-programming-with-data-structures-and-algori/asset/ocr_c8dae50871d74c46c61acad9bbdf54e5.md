@@ -1,0 +1,11 @@
+Building on this, the chapter moved on to selection algorithms. It covered random selection, which is useful for picking elements from a dataset. Weighted random selection was also discussed, allowing developers to assign different probabilities to various outcomes, which is ideal for games where certain items or events are rarer than others. Additionally, exclusive selection, which ensures no repetitions, was explored as spawning characters. These concepts were brought to life through C++ code examples in Demo3a and Demo3b, showcasing practical implementations.
+
+Shuffling was introduced next, with a detailed explanation of the Fisher-Yates shuffle algorithm. This technique was demonstrated by shuffling a deck of cards. Demo3c showed the step-by-step process of how the Fisher-Yates algorithm is applied in C++ to randomize the order of cards in a deck.
+
+Following shuffling, some C++ STL sorting functions were introduced. The `quick_sort` function was used in Demo3d, demonstrating how to efficiently arrange cards in a hand, ensuring they are sorted in proper order.
+
+The chapter then shifted focus to procedural generation, a powerful method for dynamically creating game content. In this section, the random acrylic maze generator algorithm was used to build a maze with one entrance and one exit, providing a hands-on example of procedural generation in action. Demo3e illustrated the step-by-step process of generating the maze.
+
+Finally, the chapter concluded with a discussion on object pooling, a technique for managing memory efficiently by reusing a fixed pool of objects rather than creating and destroying them repeatedly. This section demonstrated how object pooling is applied to manage a limited number of bullets in a game. By employing an exponential growth strategy, the object pool expands as needed.
+
+In the next chapter, the focus shifts to techniques for displaying 2D graphics and creating visual effects, setting the stage for the visual aspects of game development.

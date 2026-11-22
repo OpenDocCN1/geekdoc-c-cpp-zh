@@ -1,0 +1,15 @@
+![](bbox=[0.19, 0.1, 0.905, 0.26])
+
+Figure 6.27. The 1-KB erased flash memory block (0x0000-0x13FF). (Reproduced with permission from ARM® Limited. Copyright by ARM Limited.)
+
+# ## 6.7.1.2 Programming Flash Memory for Multiple Words with the DRA Method (Interrupt Driven)
+
+As we discussed in Sections 6.2.2.10~6.2.2.12, three control registers are used to control and manage the Flash controller to implement the interrupt strategy in flash memory:
+
++   1. Flash Controller Raw Interrupt Status Register (FCRIS). The macro for this register is FLASH_FCRIS_R (Figure 6.21). This register contains the raw interrupt status. The related bit is set whenever a flash-operation-related interrupt is generated if the associated bits on the FCIM register are set. Among bits, only two bits, bit[1] and bit[0], in this register are closely related to the data erasing and writing operations.
++      - Bit[1] is the Programming Raw Interrupt Status (PRIS) bit. The value on this bit indicates the running status of the programming or erasing process. If this bit is 0, it means that the current writing or erasing operation is not complete. If this bit is set to 1, it indicates that the current writing or erasing operation is complete. This status is sent to the interrupt controller when the PMASK bit in the FCIM register is set. This bit is cleared by writing a 1 to the PMISC bit in the FCMISC register. The macro of the this bit is FLASH_FCRIS_PRIS (Figure 6.22).
++      - Bit[0] is the Access Raw Interrupt Status (ARIS) bit. The value on this bit indicates the running status of the access to the flash memory block. If this bit is 0, it means that no any improperly access to flash memory block has been occurred. If this bit is set to 1, it indicates that an attempt to access a protected flash block has occurred. The macro of this bit is FLASH_FCRIS_ARIS (Figure 6.22). This status is sent to the interrupt controller when the AMASK bit in the FCIM register is set. This bit is cleared by writing a 1 to the AMISC bit in the FCMISC register.
+
++   2. Flash Controller Interrupt Mask Register (FCIM). The macro for this register is defined as FLASH_FCIM_R (Figure 6.21). This register contains bits to control whether a raw interrupt condition is promoted to an interrupt sent to the processor. If a mask bit is set to 1, the related raw interrupt is sent to the NVIC; otherwise, if a mask bit is clear to 0, the raw interrupt is blocked and cannot be sent to the NVIC. Among bits, only two bits, bit[1] and bit [0], in this register are used to mask or unmask interrupts related to flash memory data erase or write operations.
++      - Bit[1] is the Programming Interrupt Mask (PMASK) bit. If this bit is set to 1, it enables the PRIS in the FCRIS register to be sent to the NVIC to generate an interrupt request to the processor. Otherwise if it is 0, it masks the PRIS and disables it to be sent out. The macro for this bit is FLASH_FCIM_PMASK (Figure 6.22).
++      - Bit[0] is the Access Interrupt Mask (AMASK) bit. If this bit is set to 1, it enables the ARIS in the FCRIS register to be sent to the NVIC to generate an interrupt request to the

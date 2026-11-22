@@ -1,0 +1,283 @@
+
+## J-K
+
+- -j option
+- myisampack utility, 1059
+- mysqlbinlog utility, 1077
+- JOIN keyword, 1001
+- --join option (myisampack utility), 1059
+- joins, 84, 90, 150-151
+  - benefits of indexing for, 306
+  - cross joins, 152
+  - forcing order of, 313
+  - inner joins, 152-153
+  - left and right outer joins, 154-158
+  - qualified column references, 153
+  - query optimization, 315
+  - rewriting subqueries as, 164-165
+  - in SELECT statements, 1001
+  - self-joins, 153
+- join_buffer_size system variable, 667, 901
+
+- key_cache_block_size system variable, 672, 902, 1057
+- key_cache_limit system variable, 672, 902
+- Key_reads status variable, 927
+- Key_read_requests status variable, 927
+- Key_writes status variable, 927
+- Key_write_requests status variable, 927
+- --keys option (mysqlshow utility), 1119
+- --keys-used option (myisamchk utility), 1054
+- keywords
+  - case sensitivity, 106
+  - in column definitions, 959
+- kill command (mysqladmin utility), 1075
+- KILL statement, 986
+
+- -k option
+  - myisamchk utility, 1054
+  - mysqlshow utility, 1119
+- -K option (mysqldump utility), 1107
+- keep_files_on_create system variable, 901
+- --keepoid option (mysqlhotcopy utility), 1115
+- key caches, 336-337, 671
+- KEY clause, 960
+- key files, 732
+- KEY() function, 966
+- Key_blocks_not_flushed status variable, 927
+- Key_blocks_unused status variable, 927
+- Key_blocks_used status variable, 927
+- KEY_BLOCK_SIZE index option, 956
+- KEY_BLOCK_SIZE table option, 963
+- --key_buffer_size option, 763
+- key_buffer_size system variable, 661, 671-672, 901, 1057
+- key_cache_age_threshold system variable, 673, 901
+
+## L
+
+- -L option
+  - mysql client program, 1065
+  - mysqld, 1087
+  - mysqlimport client program, 1117-1118
+- -l option
+  - mysqlbinlog utility, 1077
+  - mysqldump utility, 1108
+- labels for control structure statements, 1029
+- --language option (mysqld), 1087
+- LANGUAGE SQL characteristic value, 954
+- language system variable, 902
+- languages for error messages, selecting, 684
+- large_files_support system variable, 902
+- --large-pages option (mysqld), 1087
+- large_pages system variable, 902
+- large_page_size system variable, 902
+- LAST_DAY() function, 861
+- last_insert_id system variable, 922
+- LAST_INSERT_ID() function, 255, 262, 264, 886
+- Last_query_cost status variable, 927
+- last_insert_id() method (PDO class), Web:1213
+- --lc-time-names option (mysqld), 1087
+- lc_time_names system variable, 902
+- LCASE() function, 844
+- --ldata option (mysql_install_db shell script), 1072
+- League. See U.S. Historical League example
+- LEAST() function, 833
+- LEAVE statement, 1031
+- --ledir option (mysqld_safe shell script), 1103
+- LEFT JOIN keyword, 1001
+- left joins, 87, 154-158
+- LEFT OUTER JOIN keyword, 1001
+- LEFT() function, 844
+- leftmost prefixes, 309
+- length of strings, determining, 210
+- LENGTH() function, 210, 803, 844
+- less than (<) operator, 819
+- less than or equal to (<=) operator, 820
+- LEVEL clause, 852
+- libmysql.dll, 416, 625
+  - producing executable binary, 419-420
+  - writing embedded server applications, 416-417
+- --libmysqld-libs option (mysql_config utility), 1071
+- library files, 534
+- --libs option (mysql_config utility), 1071
+- --libs_r option (mysql_config utility), 1071
+- license system variable, 902
+- LIKE clause, 145, 662, 668, 959, 964, 1007-1011, 1021, 1024
+- LIKE operator, 73, 268-269, 315, 826
+
+- LIMIT clause, 67-68, 80, 168, 453, 971, 1002, 1025-1028
+  - limiting
+    - query results, 67-68
+    - resource consumption, 642-643
+- --line-numbers option (mysql client program), 1062
+- LINEAR keyword, 966
+- LINEFROMTEXT() function, 878
+- LINEFROMWKB() function, 877
+- LINES clause, 989
+- --lines-terminated-by option
+  - mysqldump utility, 1112
+  - mysqlimport client program, 1118
+- LINESTRING data type, 8, 12
+- LINESTRINGFROMTEXT() function, 878
+- LINESTRINGFROMWKB() function, 877
+- linking client programs, 360-363, Web:1122-Web:1123
+- Linux RPM distributions, installing, 783-784
+- Linux variants, server startup, 620
+- list partitioning, 132
+- LIST() function, 965
+- listening for connections, 629-630
+- LN() function, 836
+- LOAD DATA LOCAL statement, 326
+- LOAD DATA statement, 56, 326, 681, 986, 990
+- LOAD INDEX INTO CACHE statement, 673, 991
+- load_defaults() function, 372, 375
+- LOAD_FILE() function, 886
+- loading data, query optimization in, 326-329
+- LOCAL capability, enabling/disabling, 681
+- LOCAL keyword, 56, 663, 970, 986
+- --local option (mysqlimport client program), 1117
+- --local-infile option
+  - mysql client program, 1062
+  - mysqld, 1088
+- --local-load option (mysqlbinlog utility), 1077
+- localhost
+  - as hostname, 633
+  - TCP/IP connections to, Web:1145
+- localization, 681
+  - character set support, configuring, 684-685
+  - error message language, selecting, 684
+  - time zone support, configuring, 682-683
+- --localhost option, 586
+- LOCALTIME() function, 861
+- LOCALTIMESTAMP() function, 861
+- local_infile system variable, 902
+- LOCATE() function, 845
+- LOCK IN SHARE MODE clause, 1003
+- LOCK TABLE statement, 740, 991-992
+- LOCK TABLES privilege, 716, 980
+- LOCK TABLES statement, 183, 330
+- --lock-all-tables option (mysqldump utility), 751, 1108
+- --lock-tables option
+  - mysqldump utility, 1108
+  - mysqlslap client program, 1118
+- locked_in_memory system variable, 902
+- locking. See also external locking; internal locking
+  - with advisory locking functions, 875-876
+  - query optimization and, 329-331
+    - changing scheduling priorities, 331
+    - concurrent inserts, 332-333
+    - delayed inserts, 331-332
+    - row-level locking, 712
+    - tables, 183
+- log files. See logs
+
+- --log option
+  - mysqld, 1088
+  - mysqld_multi shell script, 1101
+- log replication, 657-658
+- log rotation, 654, 657
+- log system variable, 902
+- log tables, 652-653, 659
+- --log-bin option (mysqld), 1088
+- --log-bin-index option (mysqld), 1088
+- log_bin system variable, 902
+- log_bin_trust_function_creators system variable, 295, 903
+- --log-error option
+  - mysqld, 1088
+  - mysqldump utility, 1109
+  - mysql_safe shell script, 1103
+- log_error system variable, 903
+- --log-isam option (mysqld), 1088
+- --log-long-format option (mysqld), 1088
+- --log-output option (mysqld), 1088
+- log_output system variable, 903
+- --log-queries-not-using-indexes option (mysqld), 1089
+- log_queries_not_using_indexes system variable, 903
+- --log-short-format option (mysqld), 1089
+- --log-slave-updates option (mysqld), 1097
+- log_slave_updates system variable, 903
+- --log-slow-admin-statements option (mysqld), 1089
+- --log-slow-queries option (mysqld), 1089
+- log_slow_queries system variable, 903
+- --log-tc option (mysqld), 1089
+- --log-tc-size option (mysqld), 1089
+- --log-update option (mysqld), 1090
+- --log-warnings option (mysqld), 1090
+- log_warnings system variable, 903
+- LOG() function, 836
+- LOG2() function, 837
+- LOG10() function, 837
+- logical AND operator, 824
+- logical exclusive-OR operator, 825
+- logical negation operator, 824
+- logical operators, 62, 266, 824-825
+- logical OR operator, 825
+- login accounts
+  - for multiple servers, 688
+  - for MySQL user, creating, 782
+  - for running server, 617-618
+- logrotate utility, 656
+- logs, 645
+  - binary log, 650-651
+  - enabling, 646
+  - error log, 648
+    - on Unix, 648-649
+    - on Windows, 649
+  - expiration methods, 653-654
+    - automating, 658-659
+    - log replication, 657-658
+    - log rotation, 654-657
+    - log table expiration/rotation, 659
+  - flushing, 647
+  - general query log, 649
+  - importance of security for, 700
+  - list of, 599-602
+  - for multiple servers, 687-688
+  - output destinations for, 652-653
+  - relay log, 652
+  - rotating, 607
+  - slow-query log, 649-650
+- LOGS flush option, 977
+- long-form options, 1039-1040, 1048
+- long_query_time system variable, 904
+- LONGBLOB data type, 230, 806
+- LONGTEXT data type, 230, 808
+- looks_like_number() function, Web:1197
+- LOOP statement, 1031
+- loops, fetching rows, 448
+- --loose- option prefix, 1040
+
+- --low-priority option (mysqlimport client program), 1118
+- --low-priority-updates option (mysqld), 1090
+- LOWER() function, 211, 845
+- lower_case_file_system system variable, 904
+- lower_case_table_names system variable, 904
+- lowercase, 904
+- lowercase_flocking, 107
+- LOW_PRIORITY keyword, 330-331, 971, 985-986, 1028
+- low-priority_updates system variable, 904
+- LPAD() function, 845
+- LTRIM() function, 846
+
+## M
+
+- -m option
+  - myisamchk utility, 1054
+  - mysqlcheck client program, 1081
+- Mac OS X systems, server startup, 621
+- mailing lists, subscribing to, 780
+- maintenance. See preventive maintenance
+- MAKEDATE() function, 861
+- Makefile, creating, 361-363
+- MAKETIME() function, 861
+- MAKE_SET() function, 846
+- management of accounts, 630-631
+  - changing/resetting passwords, 644-645
+  - granting privileges, 634-643
+  - revoking privileges, 643-644
+  - specifying account name, 632-634
+  - specifying hostname, 634
+  - viewing privileges, 643
+- MASTER option, 977, 995
+- MASTER_CONNECT_RETRY parameter definition, 947
+- --master-data option (mysqldump utility), 1109
+- MASTER_HOST parameter definition, 947

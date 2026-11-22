@@ -1,0 +1,23 @@
+having to move each channel fader and risk disturbing the balance, you can route the output from all the channels of the drum set to a single group. Then, when you move the group fader, it affects the entire drum kit as a whole, while the balance between the various instruments remains intact.
+
+On the other hand, if your audio hardware offers additional outputs, these can be put to all kinds of uses. With eight outputs, for example, you could create both a stereo and a surround 5.1 mix or create a separate foldback mix for each performer, each tailored to give prominence to their own instrument.
+
+# Effects And Instruments
+
+As well as being able to control the volume level and pan position of each channel, most software sequencers also offer a number of other parameters and functions, with most programs having equalisers and sometimes dynamic processors, too. However, rather than offering a fixed set of functions in the input channels, most sequencers are designed to provide slots into which effects plug-ins can be inserted. Nearly all the software sequencers currently on the market come bundled with a selection of plug-ins, while there are also hundreds of plug-ins in various formats available from third-party developers.
+
+As on a hardware mixer, with a software sequencer you can insert an effects processor directly into the signal chain of a single input channel (ie an insert effect, whereby the entire signal of that channel, and only that channel, passes through it) or you can make it available to all channels (ie a send effect, which is fed with signals from a separate buss taking varying amounts of each channel's signal, with the rest remaining in the channel itself). As a rule, then, an insert accepts all of the signal of a single channel, whereas a send effect accepts part of the signal of two or more channels.
+
+Unlike a hardware processor, a plug-in can be used as many times as you like in various instances scattered around the mixer. However, each time you use a plug-in, it imposes an additional burden on the host computer's CPU. But as long as your system has enough power (and with a fully stocked G5 you should be able to run over 100 plug-ins at once), you can insert
+
+multiple plug-ins in the same channel to create an effects chain.
+
+You'll often find software synths and samplers in the form of plug-ins. Unlike effects plug-ins, these create audio signals rather than process them. Like their hardware counterparts, they generate audio signals in response to MIDI messages, so their input is MIDI while their output is audio. Other than that, they function like normal audio tracks – for example, they can be inserted into the signal chain after the tone generator, where they can be fed MIDI data from a MIDI track, while this track is being recorded. In live performance, the source is likely to be a MIDI keyboard.
+
+# Automation And Recall
+
+The mixers of all the larger audio sequencers offer two features called total recall and automation, which means that they allow you to record not only the static settings of all the parameters at various moments but also how you move the controls in real time as the song plays. For instance, if you push the fader of the sax channel at the start of the sax solo and pull back the fader slightly when the solo is finished, the same movements will be repeated each time the track plays back, with the fader moving as though under the influence of an unseen hand.
+
+It's not just volume faders and pan pots that can be automated like this; you can also automate the knobs, switches and faders controlling the parameters of any effect or instrument plug-in that's currently loaded. Also, not only will they record your interaction with the controls in real-time but most sequencers enable you to edit the resulting data (displayed graphically) as well as draw in new automation data with the mouse. In this respect, data generated at the mixer is no different from performance data – it can be built up track by track and mistakes can be corrected at any time.
+
+Although total recall is something that should never be taken for granted in a hardware mixer, it's almost universal in software mixers because the song document already contains all the data relating to the mixer settings, so whenever you save the document and close the application, the layout of the mixer, the routing, the channel assignment and the

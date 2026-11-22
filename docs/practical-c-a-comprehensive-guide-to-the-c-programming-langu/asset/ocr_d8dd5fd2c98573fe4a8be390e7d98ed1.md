@@ -1,0 +1,1 @@
+This will create a dynamic library named `libmathlib.so` that contains the `mathlib.o` object file.

@@ -1,0 +1,7 @@
+# 16.7 “Subroutines” and “functions”
+
+Those readers who have learned other programming language(s) before encountering Perl might be surprised that Perl uses the keyword sub to define functions, and that I have been using the terms “function” and “subroutine” interchangeably – as mentioned earlier, for languages other than Perl, subroutines and functions are two different things. A subroutine does something – it carries out an action, for instance it changes the values of its arguments in some systematic way, displays the arguments in some format, or the like; a function calculates a value and returns it for use by another part of the program, commonly without changing anything. And this difference in purpose is reflected, in many programming languages, by different notation conventions.
+
+In Perl there is no difference between subroutines and functions. All the user-defined functions we have looked at so far contained a return statement returning a value to the part of the program which called the function; but a Perl function does not have to contain a return statement. Here is a function which takes a string as argument and prints out its words (elements separated by whitespace) on separate lines, in other words it carries out an action rather than returning a value:
+
+![](bbox=[0.11, 0.5, 0.93, 0.89])

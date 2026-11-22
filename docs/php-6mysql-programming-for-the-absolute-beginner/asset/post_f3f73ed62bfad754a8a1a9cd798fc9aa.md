@@ -1,0 +1,380 @@
+
+- data structures, 357-359
+- SpyMaster system, 428-430
+- Story program, 50-55
+- detecting size of arrays, 118
+- development environments, installing, 5-7
+- DevPHP, 7
+- directories
+  - files, 215-222
+  - handles, creating, 218
+- display errors, 16
+- displaying single segments, 371-374
+- distance
+  - queries, 166-167
+  - storing, 168
+- documents
+  - building, 254-255
+  - XML. See XML
+- drive systems, loading files from, 210-212
+- drop-down menus, building, 269-271
+- dropping tables, 342
+- Drupal, 302-303
+
+### E
+- editing
+  - games, 202-203, 234-243
+  - records, 381-385, 425, 454-456
+  - SQL tables, 450-454
+  - tables, 346
+- editors, 7
+- Edit Record module, 429
+- editRecord.php program, 440-441
+- Edit Table module, 429
+- editTable.php program, 439-440
+- elements
+  - CSS, 308. See also CSS
+  - forms
+    - reading, 43, 47-48
+    - selecting, 50
+  - item, 308
+  - select, reading, 48-49
+  - XML, 318. See also XML
+- else clause, 68-69
+- embedding URLs, 40-42
+- empty data sets, applying, 182
+- encapsulation, 272
+  - code, viewing, 87-88
+  - functions, 81-84
+- ending HTML, 99
+- endless loops, 111-113
+- end of files, checking for, 212
+- Entity Relationship Diagrams, 397, 416-417
+- environments
+  - databases, 6
+  - development, installing, 5-7
+  - PHP, 6
+- equals sign (=), 25
+- equal to (==) operators, 64-65
+- errors
+  - debugging, 162
+  - display, 16
+  - inconsistent data problems, 393-394
+  - semicolons, 27
+- escaping strings, 375
+- evaluate() function, 142-145
+- Excel CSV formats, 347
+- executing MySQL, 331-332
+- existing CMSs, 300-301
+- existing servers, using, 4-5
+- exists, loops, 113-114
+- exporting tables, 346-350
+- expressions, applying regular, 219-221
+- Extensible Markup Language. See XML
+- extensions, 17-18
+- extracting
+  - data from XML files, 316, 324-325
+  - years and months from dates, 406-407
+
+### F
+- Fancy Old Man program, 119-120
+- fclose() function, 209
+- fgets() function, 212
+- fields
+  - forms
+    - counting with, 127-129
+    - hiding, 130
+  - list boxes, building from, 466-468
+  - lists, troubleshooting, 394
+  - multiple field queries, 42
+  - names, 368-369
+  - object properties, 369
+  - regular, applying, 461
+  - text, determining length of, 337
+  - types, selecting, 458-459
+  - VARCHAR, 337
+- file() command, 225-226
+- file() function, 214
+- files
+  - access modifiers, viewing, 208-209
+  - action attributes, 36-37
+  - classes, reusing, 280-282
+  - closing, 209-210
+  - directories, 215-222
+  - end of, checking for, 212
+  - file systems, saving to, 205-207
+  - handles, creating, 208
+  - HTML, building, 240-243
+  - httpd.conf, 11
+  - importing, 255
+  - lists, 218-219, 228-229
+  - loading, 210-212, 214, 225-226
+  - main.xml, 313
+  - master, building, 240
+  - modifying, 214-215
+  - opening, 207-208, 246-247
+  - reading, 212
+  - selecting, 219
+  - text, formatting, 222-226
+  - viewing, 11
+  - writing to, 209
+  - XML, 316, 324-325. See also XML
+- filling games, 187-189
+- filter_has_var() function, 77, 123
+- filter_input_array() function, 125
+- filter_input() function, 38, 81
+- firewalls, 10. See also security
+- firstPass() function, 137-139
+- floating-point values, 60
+- flow control, 58-59
+- fopen() function, 207-208
+- foreach loops
+  - arrays, 153-155
+  - associative arrays, 159
+  - XML, 319
+- foreach.php program, 154-155
+- foreign keys, 460
+- list boxes, 461
+- for loops
+  - counting with, 103-105
+  - modifying, 106-109
+- formatting
+  - agent tables, 401-403
+  - arrays
+    - associative, 155-159
+    - multidimensional, 163-169
+  - buttons, 467-468
+  - conditions, 63-64
+  - constructors, 286-288
+  - databases, 333-336
+  - directory handles, 218
+  - Excel CSV formats, 347
+  - file handles, 208
+  - forms, 293, 433-434
+  - functions, 84, 90
+  - instances, critter classes, 275
+  - joins, 411-412
+  - lists from arrays, 290-292
+  - objects, 273-276
+  - preformatted queries, building, 42-43
+  - properties, setters, 279
+  - queries, 365-366
+  - random numbers, 58-61
+  - super forms, 267-269
+  - tables, 264-267, 292-293, 333-334, 345-350
+  - from two-dimensional arrays, 291-292
+  - text, 222-226
+- formReader.php program, 160
+- forms
+  - arrays
+    - applying in, 121-125
+    - HTML, 124-125
+    - reading from, 125-126
+  - Ask A Question, 34-38
+  - building, 176, 456-458
+  - data
+    - embedding with URLs, 40-42
+    - sending without, 39
+  - elements
+    - reading, 43, 47-48
+    - selecting, 50
+  - fields
+    - counting with, 127-129
+    - hiding, 130
+    - formatting, 293
+  - HTML, building, 35-36
+  - input, responding to, 296
+  - objects, building, 294-295
+  - printing, 237-238
+  - queries, creating, 433-434
+  - records, editing, 454-456
+  - results
+    - comparing, 75-78
+  - viewing, 270-271
+  - super, creating, 267-269
+- Fortran language, 105
+- fputs() function, 209
+- frames, 304
+- FROM_DAYS() function, 406
+- functions
+  - addWord(), 189
+  - array(), 117, 158
+  - Boolean, 77
+  - buildBottom(), 257
+  - buildTop(), 257
+  - calcNumPetals, 97-98
+  - chorus(), 88-89
+  - creating, 84, 90
+  - DATETIMEDIFF(), 404-405
+  - encapsulation, 81-84
+  - evaluate(), 142-145
+  - fclose(), 209
+  - fgets(), 212
+  - file(), 214
+  - filter_has_var(), 77, 123
+  - filter_input(), 38, 81
+  - filter_input_array(), 125
+  - firstPass(), 137-139
+  - fopen(), 207-208
+  - fputs(), 209
+  - FROM_DAYS(), 406
+  - htmlentities(), 317
+  - input_has_vars(), 78
+  - isset(), 134
+  - key(), 155
+  - libraries, building, 431
+  - mail(), 226
+  - mysql_connect(), 363
+  - mysql_fetch_field(), 368
+  - mysql_query(), 365
+  - mysqli_real_escape_string(), 375
+  - NOW(), 404
+  - openDir(), 218
+  - parseList(), 185-186
+  - preg_replace(), 219
+  - printDice(), 96-97
+  - printForm(), 98-99, 123
+  - printGreeting(), 95-96
+  - rand(), 58
+  - readDir(), 218
+  - readFile(), 214
+  - rtrim(), 177
+  - setType(), 33
+  - showDice(), 97
+  - showEdit(), 231-233
+  - showPeople(), 123
+  - showTest(), 229-231
+  - split(), 176-177
+  - SQL(), 403-407
+  - str_replace(), 214
+  - strstr(), 178
+  - strtoupper(), 185
+  - substr(), 177-178
+  - unset(), 134
+  - values, parameters and, 84-90
+  - verse(), 89-90
+
+### G
+- games. See also code
+  - Adventure Generator program, 327-330
+  - climbing, 186-187
+  - editing, 202-203, 234-243
+  - filling, 187-189
+  - Petals Around the Rose program, 58-59, 93-99
+  - playing, 203-204, 244-247
+  - Poker Dice program, 135-150
+  - printing, 197-199
+  - puzzle boards, creating, 195-196
+  - QuizMachine.php program, 226-251
+  - Quiz Machine program, 202-205
+  - Word Search program, 179-200
+- generating
+  - basic arrays, 116-117
+  - multiple conditions, 354-355
+  - variables, 386
+  - for code, 376-377
+  - generic tags, adding, 288-290
+  - get method, 39-40
+  - getter methods, 279-280
+  - global registration, 19
+  - groups, radio, 49-50
+
+### H
+- handles
+  - directories, creating, 218
+  - files, creating, 208
+- headers
+  - adding, 288-290
+  - viewing, 306-307
+- hello.html web page, 13
+- hero database, connecting, 362-366
+- hiding forms, 130
+- hiJacob.php program, 23-25
+- hiUser.php program, 37
+- htmlentities() function, 317
+- HTML (Hypertext Markup Language)
+  - associative arrays, 169-170
+  - ending, 99
+  - files, building, 240-243
+  - forms
+    - arrays, 124-125
+    - building, 35-36
+    - multidimensional arrays, 165-166
+    - PHP commands, adding, 11-12
+    - printing, 386
+  - starting, 94
+- SuperHTML object, 254-272
+- tables
+  - building from queries, 449-450
+  - editing SQL tables, 450-454
+  - retrieving data from, 366-378
+- httpd.conf file, 11
+- HTTP (Hypertext Transfer Protocol), 127
+- Hypertext Transfer Protocol. See HTTP
+
+### I
+- if statements, 61-66
+- imageIndex.php program, 215-218
+- images, printing, 60-61
+- importing files, 255
+- inconsistent data problems, 393-394
+- indexes, imageIndex.php program, 215-218
+- inheritance, 272
+  - from parent classes, 282-284
+- initializing sentry variables, 104-105, 113
+- input, 21
+  - forms, responding to, 296
+- input_has_vars() function, 78
+- INSERT command, 339-340
+- installing
+  - Apache, 4-5
+  - development environments, 5-7
+  - MySQL, 331
+  - PHP, 4-5
+  - XAMPP, 7-8
+- instances
+  - critter classes, 275
+  - SuperHTML objects, 256
+- integers, 33
+- interfaces
+  - main screens, viewing, 422-423
+  - simpleXML API, 314
+- interpolation, strings, 26
+- isolating layouts, 300
+- isset() function, 134
+- item element, 308
+
+### J
+- joins
+  - creating, 411-412
+  - queries, adding conditions, 413-414
+  - tables, 411
+  - views, storing, 414-415
+  - WHERE clauses, 412
+
+### K
+- keeping persistent data, 126-130
+- keepIt array, 139
+- key() function, 155
+- keys
+  - foreign, 460
+  - list boxes, 461
+  - primary
+    - applying, 459-460
+    - configuring, 338
+
+### L
+- layouts, isolating, 300
+- length of text fields, determining, 337
+- letters, adding, 196-197
+- libraries
+  - dbLib, 434-435
+  - DbLib module, building, 446-466
+  - functions, building, 431
+  - non-library code, writing, 432-446
+- LIKE clause, 354
+- limiting
+  - columns, 352
+  - rows, 353
+- lines, splitting, 226
+- linkDemo.html page, 39

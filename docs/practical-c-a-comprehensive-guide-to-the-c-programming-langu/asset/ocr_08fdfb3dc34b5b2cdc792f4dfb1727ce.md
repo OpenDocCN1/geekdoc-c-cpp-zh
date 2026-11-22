@@ -1,0 +1,3 @@
+# 5.3 UNIT TESTING C CODE WITH CHECK FRAMEWORK
+
+The Check framework is a popular tool used for unit testing in C, enabling developers to ensure their code functions as expected under various conditions. It provides mechanisms to create automated tests, where each test is isolated and checks a small bit of functionality in the program. With features like automatic test discovery, setup/teardown operations, and diverse types of assertions, Check makes unit testing in C efficient and effective.

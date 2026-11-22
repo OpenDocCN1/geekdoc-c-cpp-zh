@@ -1,0 +1,7 @@
+state that is simultaneously the superstate of the source and the target states.) The transition sequence involves the exit of all states up to the LCA (but without exiting the LCA itself), followed by the recursive entry into the target state, followed by “drilling” into the target state configuration with the initial transitions until a leaf state is reached.
+
+Listing 4.12 shows the omitted part of the QHsm_dispatch() function that implements the general case of a state transition. A large part of the complexity of this part of the code results from the optimization of the workload required to efficiently execute the most frequently used types of state transitions. The optimization criterion used in the transition algorithm is to “minimize” the number of invocations of state-handler functions, in particular the “empty” invocations (with the reserved QEP_EMPTY_SIG), which serve only for eliciting the superstate of a given state handler. The strategy is to order the possible source-target state combinations in such a way that the information about the state hierarchy gained from earlier steps can be used in later states. Figure 4.6 shows such ordering of state transition topologies. This ordering is the basis for the transition algorithm in Listing 4.12.
+
+![](bbox=[0.12, 0.53, 0.88, 0.78])
+
+Figure 4.6: Ordering of transition types from simplest to progressively more complex in the transition algorithm (Listing 4.12).

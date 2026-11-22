@@ -1,0 +1,21 @@
++   • TYPE = _engine_name_
++   
++   This is a deprecated synonym for the ENGINE table option. MySQL recognizes it but generates a warning until MySQL 5.2.5, at which point it is unavailable.
+
++   • UNION = (_tbl_list_)
++   
++   This option is used for MERGE tables. It specifies a comma-separated list of the MyISAM tables that make up the MERGE table.
+
+**Trailing select statement.** If a _select_stmt_ clause is specified (as a trailing SELECT statement), the table is created using the contents of the result set returned by the statement. Rows that duplicate values in a unique index are either ignored or replace existing rows according to whether IGNORE or REPLACE is specified. If neither is specified, the statement aborts with an error.
+
+**Trailing LIKE clause.** If a trailing LIKE _tbl_name_2 clause is given, the table is created as an empty copy of _tbl_name_2. You must have the SELECT privilege for _tbl_name_2. The copy will include the same column definitions, index definitions, and table options, with these exceptions: The DATA DIRECTORY and INDEX DIRECTORY table options are not copied, nor are foreign key definitions.
+
+**Foreign key support.** The InnoDB storage engine provides foreign key support. A foreign key in a child table is indicated by FOREIGN KEY, an optional foreign key ID, a list of the columns that make up the foreign key, and a REFERENCES definition. The ID, if given, is ignored until InnoDB automatically creates an index for the foreign key; in that case, _fk_name_ becomes the index name. The REFERENCES definition names the parent table and columns to which the foreign key refers, and indicates what to do when a parent table row is deleted. The default actions are to prevent deletes or updates to the parent or child tables that would compromise referential integrity. The RESTRICT and so NO ACTION actions are the same as specifying no action. The ON DELETE and ON UPDATE clauses may be given to specify explicit actions. The actions that InnoDB implements are CASCADE (delete or update the corresponding child table rows) and SET NULL (set the foreign key columns in the corresponding child table rows to NULL). The SET DEFAULT action is not implemented and InnoDB issues an error.
+
+MATCH clauses in REFERENCE definitions are parsed but ignored. If you specify a foreign key definition for a storage engine other than InnoDB, the entire definition is ignored.
+
+For further discussion of foreign keys, see Section 2.1.4, “Foreign Keys and Referential Integrity.”
+
+**Partitioning options.** MySQL 5.1 introduces support for table partitioning, a feature that enables you to define tables for which storage is divided into different sections. The following discussion provides a brief summary of the syntax for defining table partitions. See Section 2.6.2.6, “Using Partitioned Tables,” for other discussion and examples, and the MySQL Reference Manual for additional information.
+
+A partitioning description begins with PARTITION BY and a partitioning function that computes a value for each table row. This value determines which partition a row is stored in. The description optionally may also include these components:

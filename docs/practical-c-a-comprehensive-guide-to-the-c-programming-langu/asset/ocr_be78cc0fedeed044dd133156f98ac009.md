@@ -1,0 +1,3 @@
+items successfully read or written. If this number is less than the number of items you expected to read or write, there was an error.
+
+Writing and reading structures to and from files is a powerful technique that allows you to save complex data types and share data between different runs of your program or different programs. However, it's important to handle files and memory carefully to avoid errors and data corruption.

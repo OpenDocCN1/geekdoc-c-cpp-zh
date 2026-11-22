@@ -1,0 +1,267 @@
+
+- Web应用程序开发, 500-501
+- Apache Web服务器设置, 502-503
+- CGI.pm模块, 转义HTML/URL文本, 506
+- CGI.pm模块, 输入参数, 504
+- CGI.pm模块, 面向对象接口, 503-504
+- CGI.pm模块, 输出生成, 504-506
+- CGI.pm模块, 将参数传递给脚本, 507-510
+- 连接到MySQL服务器, 510-512
+- 数据库浏览器, 513-517
+- FULLTEXT索引搜索, 524-525
+- 成绩记录分数浏览器, 517-521
+- 模式匹配搜索, 521-524
+- 美国历史联盟共同兴趣搜索, 521-525
+- DBI脚本, Web:1178
+- DBI_DRIVER环境变量, Web:184, Web:1205
+- DBI_DSN环境变量, 464, Web:184, Web:1205
+- $DBI::err变量, 444
+- $DBI::errstr变量, 444
+- DBI_PASS环境变量, 464, Web:184, Web:1205
+- DBI_TRACE环境变量, 470, Web:1205
+- DBI_USER环境变量, 464, Web:184, Web:1205
+- DEALLOCATE PREPARE语句, 970
+- debug命令(mysqladmin实用程序), 1074
+- --debug-check选项, 1041
+- --debug-info选项, 1041
+- --debug选项, 1041
+
+- Perl的DBI API中的调试, 468.另请参见故障排除
+  - 使用print语句, 468-469
+  - 使用跟踪, 469-471
+- 调试函数(C API), Web:1175
+- DECIMAL数据类型, 213, 221-222, 801
+- 十进制格式, 203
+- 声明语句, 1031-1033
+- DECLARE语句, 1031-1033
+- DECLARE...CONDITION语句, 1032
+- DECLARE...CURSOR语句, 1032
+- DECLARE...HANDLER语句, 1032
+- 在Perl的DBI API中声明变量, 439
+- DECODE()函数, 872
+- decode_bits变量(myisamchk实用程序), 1057
+- 解密函数, 871-875
+- DEFAULT属性, 225, 245
+- DEFAULT CHARACTER SET表选项, 961
+- DEFAULT子句, 218-219, 1032
+- DEFAULT COLLATE表选项, 962
+- 指定默认列值, 218-219
+- 默认数据目录位置, 586
+- 默认数据库
+  - 设置, 34
+  - 在mysql客户端程序中指定, 1059
+- DEFAULT()函数, 885
+- DEFAULT关键字, 665, 960, 984
+- 更改默认存储引擎, 670
+- --default-character-set选项(mysqld), 213, 1041, 1085
+- --default-collation选项(mysqld), 1085
+- --default-storage-engine选项(mysqld), 1086
+- --default-table-type选项(mysqld), 1086
+- --default-time-zone选项(mysqld), 1086
+- default_week_format系统变量, 893
+
+- --defaults-extra-file选项, 1045-1046
+- --defaults-file选项, 1046
+- --defaults-group-suffix选项, 1047
+- defined()方法(Perl的DBI API), 456-457
+- DEFINER子句, 300, 952, 968-969
+- 整理表碎片, 324
+- DEGREES()函数, 836
+- --delay-key-write选项(mysqld), 745, 1068
+- 延迟插入, 255, 331-332
+- DELAYED关键字, 330-332, 985
+- --delayed-insert选项(mysqldump实用程序), 1107
+- Delayed_errors状态变量, 925
+- delayed_insert_limit系统变量, 893
+- Delayed_insert_threads状态变量, 925
+- delayed_insert_timeout系统变量, 893
+- delayed_queue_size系统变量, 665, 893
+- Delayed_writes状态变量, 925
+- delay_key_write系统变量, 893
+- DELAY_KEY_WRITE表选项, 327, 962
+- DELETE权限, 715
+- --delete选项(mysqlimport客户端程序), 1117
+- DELETE语句, 91-93, 970-971
+  - 级联删除, 187
+  - 多表删除, 173-174
+- --delete-master-logs选项(mysqldump实用程序), 1107
+- 删除。另请参见移除
+  - 逐个删除所有行, 260
+  - 匿名帐户, 615
+  - 行, 91-93
+- delimiter命令(mysql客户端程序), 1029, 1066
+- --delimiter选项(mysql客户端程序), 1062
+- 重新定义分隔符, 291, 1029
+
+- 依赖项, PHP在C API上, 528
+- 已弃用的SQL语句列表, 937
+- DES_DECRYPT()函数, 872
+- DES_ENCRYPT()函数, 872
+- DES_KEY_FILE刷新选项, 977
+- --des-key-file选项(mysqld), 1086
+- DESC关键字, 65
+- DESCRIBE语句, 40, 145, 971
+- --description选项(myisamchk实用程序), 1053
+- DETERMINISTIC特性值, 954
+- 开发版测试, 697
+- 评估API的开发时间, 354, 356
+- DIMENSION()函数, 879
+- 美国历史联盟示例的目录
+  - 生成, 478-484
+  - 生成HTML格式的目录, 497-500
+- PHP脚本的目录位置, 529
+- 脏读, 181
+- DISABLE KEYS子句, 328, 943
+- --disable-keys选项(mysqldump实用程序), 1107
+- --disable-log-bin选项(mysqlbinlog实用程序), 1077
+- 禁用
+  - LOCAL功能, 681
+  - 选项, 1039
+- DISCARD TABLESPACE子句, 943
+- disconnect()方法(DBI数据库句柄), Web:1186
+- --disconnect-slave-event-count选项(mysqld), 1097
+- DISJOINT()函数, 882
+- 整数值的显示大小, 221
+- DISTANCE()函数, 883
+- DISTINCT关键字, 76, 566, 868-869, 998, 1026
+
+- DISTINCTROW关键字, 998
+- 分发。另请参见二进制分发
+- 除法运算符, 817
+- div_precision_increment系统变量, 893
+- DO子句, 299, 952, 972
+- do()方法(DBI数据库句柄), 446-447, Web:1186
+- DOUBLE数据类型, 219, 222, 223, 226, 802
+- DOUBLE PRECISION数据类型, 222
+- DROP子句, 943
+- drop命令(mysqladmin实用程序), 1074
+- DROP DATABASE语句, 114, 590, 972
+- DROP DEFAULT子句, 942
+- DROP EVENT语句, 973
+- DROP FOREIGN KEY子句, 943
+- DROP FUNCTION语句, 973
+- DROP INDEX语句, 141, 328, 943, 973
+- DROP KEY子句, 943
+- DROP PARTITION子句, 945
+- DROP PRIMARY KEY子句, 943
+- DROP权限, 715
+- DROP PROCEDURE语句, 973
+- DROP SERVER语句, 973
+- DROP TABLE语句, 135-136, 593, 973
+- DROP TRIGGER语句, 974
+- DROP USER语句, 615, 631, 974
+- DROP VIEW语句, 974
+- 删除
+  - 数据库, 114
+  - 索引, 141, 328
+  - 表, 135-136
+- --dry-run选项(mysqlhotcopy实用程序), 1114
+- DSN(数据源名称), 532, Web:1210
+- DUAL伪表, 998
+- 转储文件, 748-755
+- --dump-date选项(mysqldump实用程序), 1107
+
+- dump_results()方法(DBI语句句柄), Web:1192
+- --dump-slave选项(mysqldump实用程序), 1107
+- UNION语句结果中的重复行, 167
+- Perl的DBI API中的动态属性, Web:1205
+
+### E
+
+- \e命令(mysql客户端程序), 1067
+- -e选项
+  - mysqladmin实用程序, 1054
+  - mysql客户端程序, 1062-1065
+  - mysqlcheck客户端程序, 1080
+  - mysqldump实用程序, 1107
+- -E选项(mysqldump实用程序), 1073
+- edit命令(mysql客户端程序), 1067
+- 编辑权限, 703-706
+- ego命令(mysql客户端程序), 1067
+- ELSE子句, 1030
+- ELSEIF子句, 1030
+- ELT()函数, 831
+- --embedded选项(mysql_config实用程序), 1071
+- 嵌入式服务器库, 25
+  - C API, 416
+  - 生成可执行二进制文件, 419-420
+  - 编写嵌入式服务器应用程序, 416-417
+- --embedded-libs选项(mysql_config实用程序), 1071
+- ENABLE KEYS子句, 328, 944
+- --enable-locking选项(mysqld), 1086
+- --enable-named-pipe选项(mysqld), 1094
+- --enable-pstack选项(mysqld), 1086
+- 启用
+  - 自动恢复, 744-745
+  - LOCAL功能, 681
+  - 日志, 646
+  - 选项, 1039
+  - 安全客户端连接, 732-734
+  - 安全服务器连接, 732
+- ENCODED BY选项, 988
+- ENCODED()函数, 873
+- 编码字符串(C API), 405-407
+- ENCRYPT()函数, 873
+- 加密
+  - 用户授权表中密码的加密, 722
+  - SSL加密连接, 731-735
+- 加密函数, 871, 875
+- ENDPOINT()函数, 880
+- end_html()函数(CGI.pm模块), 505
+- ENGINE子句, 50, 123-124, 592, 962
+- ENUM数据类型, 50, 228, 231, 237, 809
+- ENVELOPE()函数, 880
+- 环境变量, 1049, 1051
+  - 在connect()方法(DBI类)中, Web:1184
+  - 在Perl的DBI API中, Web:1205
+- 相等运算符, 818
+- EQUALS()函数, 882
+- err属性(Perl的DBI API), Web:1205
+- err()方法(DBI句柄), Web:1195
+- --err-log选项(mysqld_safe shell脚本), 1102
+- 错误处理, 367
+  - C API, 367-370
+  - Perl的DBI API, 443-446
+  - MySQL编程, 343-344
+  - PHP API, 533, 550-552, Web:1222
+- 错误日志, 600, 645, 648
+  - 在多个服务器上, 688
+  - 在Unix上, 648-649
+  - 在Windows上, 649
+- 错误消息
+  - 语言, 选择, 684
+  - 在PHP API中抑制, 552
+
+- 错误报告函数(C API), Web:1149, Web:1165-Web:1166
+- errorCode()方法
+  - PDO类, 550, Web:1212
+  - PDOStatement对象, Web:1217
+- errorInfo()方法
+  - PDO类, 550, Web:1212
+  - PDOStatement对象, Web:1218
+- error_count系统变量, 922
+- ERROR_FOR_DIVISION_BY_ZERO模式, 253, 914
+- errstr属性(Perl的DBI API), Web:1205
+- errstr()方法(DBI句柄), Web:1195
+- 转义字符, 827
+- 转义序列, 830
+  - 在LOAD DATA语句中, 987
+  - 在选项文件中, 1048
+  - 对于字符串, 205-206
+- escape()函数(CGI.pm模块), 506
+- ESCAPED BY选项, 988
+- escapeHTML()函数(CGI.pm模块), 506
+- 转义HTML/URL文本(CGI.pm模块), 506
+- 评估API, 350-357
+- --event选项, 751
+- EVENT权限, 716, 980
+- 事件调度器, 298-300
+- event_scheduler系统变量, 893
+- 事件, 298-300
+- --events选项(mysqldump实用程序), 1107
+- EVERY子句, 299
+- 精确值数值数据类型, 203-204, 219, 221-222, 799-801
+- 查找示例C客户端程序, 360
+- 示例数据库。另请参见样本数据库
+- --example选项(mysqld_multi shell脚本), 1101
+- EXAMPLE存储引擎, 121

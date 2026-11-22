@@ -1,0 +1,12 @@
+| $l_s$ | 80 | 112 | 128 | 192 | 256 |
+|---|---|---|---|---|---|
+| RSA key length (bits) | 1024 | 2048 | 3072 | 7680 | 15360 |
+| ECC key length (bits) | 160 | 224 | 256 | 384 | 512 |
+
+In cryptography, the security level of a symmetric encryption algorithm is defined as the number of operations needed to break the algorithm when \( l_s \)-bit key is used. For example, the number of elementary operations needed to break a block cipher encryption scheme is equal to \( 2^{l_s} \) [15]. The same result can be retrieved from Vernam's one-time pad where \( c = m \oplus k \). The attacker has theoretically to try \( 2^{l_s} \) possibilities to find the good key \( k \) to recover \( m \) from \( c \). Nowadays, \( l_s \) has to be at least equal to 80 bits. As such, the key research will take \( O(2^{80}) \) steps. Using a 4 GHz processor, we need around 9 million years to try all the possibilities, assuming that each possibility is computed during a clock cycle.
+
+In asymmetric cryptography, the security level of an algorithm is set with respect to the hardness of the factoring integer (the case of RSA) or solving the ECDLP (the case of ECDSA). This concept of security level sets the length in bits of RSA and EC keys. Table 12.1 presents the equivalence between the lengths of RSA and EC keys, respectively, to the security level \( l_p \), where \( l_s \) corresponds to the length in bits of a symmetric key \( k \).
+
+It is clear from Table 12.1 that it is more interesting to use EC keys than RSA keys when asymmetric cryptography is needed. For example, the current key size recommendation for legacy public schemes is 2048 bits. A vastly smaller 224-bit ECC key offers the same level of security. This advantage only increases with the security level. For example, a 3072-bit legacy key and 256-bit ECC key are equivalent, something that becomes important as stronger security systems become mandated and devices get smaller. ECC usage is expanding because elliptic curves require less storage, less power, less memory, and less bandwidth. They permit the implementation of cryptography in platforms that are constrained, such as wireless devices, handheld computers, and smart cards. They also provide a big gain in situations where efficiency is important.
+
+12.1.5.2 Elliptic Curve Digital Signature Algorithm We present, in this section, the ECDSA, which is the elliptic curve analog of the digital

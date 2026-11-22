@@ -1,0 +1,284 @@
+level_changes:
+- line: 41
+  before: 2
+  after: 3
+- line: 73
+  before: 2
+  after: 3
+- line: 127
+  before: 2
+  after: 3
+- line: 131
+  before: 3
+  after: 2
+- line: 197
+  before: 2
+  after: 3
+- line: 227
+  before: 2
+  after: 3
+- line: 371
+  before: 2
+  after: 3
+- line: 457
+  before: 2
+  after: 3
+- line: 694
+  before: 2
+  after: 3
+- line: 786
+  before: 2
+  after: 3
+- line: 939
+  before: 2
+  after: 3
+- line: 992
+  before: 2
+  after: 3
+- line: 1035
+  before: 2
+  after: 3
+- line: 1081
+  before: 2
+  after: 3
+- line: 1212
+  before: 2
+  after: 3
+- line: 1224
+  before: 2
+  after: 3
+- line: 1388
+  before: 2
+  after: 3
+- line: 1428
+  before: 2
+  after: 3
+- line: 1472
+  before: 2
+  after: 3
+- line: 1505
+  before: 2
+  after: 3
+- line: 1654
+  before: 2
+  after: 3
+- line: 1764
+  before: 2
+  after: 3
+- line: 2179
+  before: 2
+  after: 3
+- line: 2328
+  before: 2
+  after: 3
+- line: 2364
+  before: 2
+  after: 3
+- line: 2385
+  before: 2
+  after: 3
+- line: 2406
+  before: 2
+  after: 3
+- line: 2429
+  before: 2
+  after: 3
+- line: 2433
+  before: 2
+  after: 3
+- line: 2541
+  before: 2
+  after: 3
+- line: 2601
+  before: 2
+  after: 3
+- line: 2764
+  before: 2
+  after: 3
+- line: 2766
+  before: 2
+  after: 3
+- line: 2865
+  before: 2
+  after: 3
+- line: 2949
+  before: 2
+  after: 3
+- line: 2965
+  before: 2
+  after: 3
+- line: 2971
+  before: 2
+  after: 3
+- line: 2975
+  before: 2
+  after: 3
+- line: 2985
+  before: 2
+  after: 3
+- line: 3015
+  before: 2
+  after: 3
+- line: 3075
+  before: 2
+  after: 3
+- line: 3110
+  before: 2
+  after: 3
+- line: 3118
+  before: 2
+  after: 3
+- line: 3150
+  before: 2
+  after: 3
+- line: 3248
+  before: 2
+  after: 3
+- line: 3263
+  before: 2
+  after: 3
+- line: 3464
+  before: 2
+  after: 3
+- line: 3500
+  before: 2
+  after: 3
+- line: 3527
+  before: 2
+  after: 3
+- line: 3580
+  before: 2
+  after: 3
+- line: 3623
+  before: 2
+  after: 3
+- line: 3687
+  before: 2
+  after: 3
+- line: 3720
+  before: 2
+  after: 3
+- line: 3750
+  before: 2
+  after: 3
+- line: 3780
+  before: 2
+  after: 3
+- line: 4093
+  before: 2
+  after: 3
+- line: 4305
+  before: 2
+  after: 3
+- line: 4325
+  before: 2
+  after: 3
+- line: 4376
+  before: 2
+  after: 3
+- line: 4632
+  before: 2
+  after: 3
+- line: 4863
+  before: 2
+  after: 3
+- line: 4877
+  before: 2
+  after: 3
+- line: 4931
+  before: 2
+  after: 3
+- line: 4977
+  before: 2
+  after: 3
+- line: 5114
+  before: 2
+  after: 3
+- line: 5203
+  before: 2
+  after: 3
+- line: 5283
+  before: 2
+  after: 3
+- line: 5367
+  before: 2
+  after: 3
+- line: 5399
+  before: 2
+  after: 3
+- line: 5449
+  before: 2
+  after: 3
+- line: 5599
+  before: 2
+  after: 3
+- line: 5620
+  before: 2
+  after: 3
+- line: 5733
+  before: 2
+  after: 3
+- line: 5765
+  before: 2
+  after: 3
+- line: 5813
+  before: 2
+  after: 3
+- line: 5913
+  before: 2
+  after: 3
+- line: 5947
+  before: 2
+  after: 3
+- line: 5961
+  before: 2
+  after: 3
+- line: 6034
+  before: 2
+  after: 3
+- line: 6108
+  before: 2
+  after: 3
+text_changes:
+- line: 227
+  before: 2.2 Programming Exercises
+  after: 2.2 编程练习
+- line: 277
+  before: 3 Data
+  after: 3 数据
+- line: 279
+  before: 3.1 Questions
+  after: 3.1 问题
+- line: 371
+  before: 4.1 Questions
+  after: 4.1 问题
+- line: 2971
+  before: 方案 10.3
+  after: 解答 10.3
+- line: 3015
+  before: 方案 11.1 calloc.c
+  after: 解答 11.1 calloc.c
+- line: 3075
+  before: 方案 11.3
+  after: 解答 11.3
+- line: 3110
+  before: 方案 11.4
+  after: 解答 11.4
+- line: 3248
+  before: 方案 12.3
+  after: 解答 12.3
+- line: 3263
+  before: 方案 12.4
+  after: 解答 12.4
+- line: 4931
+  before: Solution 16.1 age.c
+  after: 解答 16.1 age.c
+- line: 4977
+  before: Solution 16.3 clock.c
+  after: 解答 16.3 clock.c
+- line: 5114
+  before: Solution 16.8
+  after: 解答 16.8
+- line: 5203
+  before: Solution 16.9
+  after: 解答 16.9

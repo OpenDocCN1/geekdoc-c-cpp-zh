@@ -1,0 +1,267 @@
+
+
+-   内部安全性, 699
+-   数据目录, 访问权限, 701-702
+-   数据目录, 锁定, 702-706
+-   选项文件, 锁定, 707-708
+-   需保护的文件类型, 700-701
+-   Unix 套接字文件, 锁定, 706-707
+-   新安装, 610-616
+-   设置账户密码, 610-615
+-   设置其他服务器密码, 615
+-   密码, 644
+-   遗忘, 627
+-   在选项文件中, 375
+-   在 PHP API 中
+-   代码封装, 534-539
+-   隐藏字段, 570
+-   SSL 加密连接, 731-735
+-   对于存储程序/视图, 300-301
+-   用户特定选项文件的, 1049
+-   安全函数, 871, 875
+-   SEC_TO_TIME() 函数, 863
+-   SELECT 语句中的 select 选项, 998-999
+-   SELECT 权限, 716
+-   SELECT 语句, 58, 91, 150, 997, 1003
+-   计算的查询结果, 68-70
+-   查询结果中的日期, 70-73
+-   在 Perl 的 DBI API 中, 441
+-   生成摘要, 75-84
+-   连接, 84-90
+-   限制查询结果, 67-68
+-   模式匹配, 73-74
+-   排序查询结果, 65-66
+-   指定检索条件, 60-63
+-   子查询, 90-91
+-   语法, 159
+-   CREATE TABLE 语句末尾的 SELECT 语句, 964
+-   用户定义变量, 74-75
+-   Select_full_join 状态变量, 928
+-   Select_full_range_join 状态变量, 928
+
+-   select_limit 变量 (mysql 客户端程序), 1066
+-   Select_range 状态变量, 928
+-   Select_range_check 状态变量, 928
+-   Select_scan 状态变量, 928
+-   selectall_arrayref() 方法 (DBI 数据库句柄), 456, Web:1189
+-   selectall_hashref() 方法 (DBI 数据库句柄), Web:1189
+-   selectcol_arrayref() 方法 (DBI 数据库句柄), Web:1189
+-   选择, 350
+-     要索引的列, 308-311
+-     数据类型, 280-287, 322-326
+-     数据库, 112
+-     默认数据库, 34
+-     错误消息语言, 684
+-     索引类型, 310
+-     MySQL 版本, 780
+-     数值数据类型, 225-226
+-     存储引擎可用性, 669-670
+-     字符串数据类型, 240-241
+-   selectrow_array() 方法 (DBI 数据库句柄), 453, Web:1190
+-   selectrow_arrayref() 方法 (DBI 数据库句柄), Web:1190
+-   selectrow_hashref() 方法 (DBI 数据库句柄), Web:1190
+-   自连接, 153
+-   分号 (;), 语句终止符, 30
+-   SEPARATOR 关键字, 869
+-   序列, AUTO_INCREMENT 属性
+-   添加到表中, 260
+-   说明, 254-256
+-   在没有 AUTO_INCREMENT 的情况下生成, 262-264
+-   对于 InnoDB 表, 259
+-   相关问题, 259-260
+-   对于 MEMORY 表, 259
+-   对于 MyISAM 表, 256-258
+-   重新排序列, 261-262
+-   SERIAL 数据类型, 801
+
+-   SERIALIZABLE 事务隔离级别, 181, 1006
+-   服务器访问, 防止在
+-   维护期间, 739-740
+-   使用数据库锁定, 743
+-   使用单个表锁定, 740-743
+-   服务器连接
+-   使用 C API, 363-366
+-   在 PHP API 中关闭, 533
+-   建立/终止, 28-30, 93-95
+-   在 PHP API 中打开, 532
+-   使用选项处理 (C API), 384-389
+-   SSL 支持 (C API), 410-416
+-   服务器关闭, 626
+-   服务器启动, 788
+-   设置系统变量, 663-664, 889
+-   指定选项, 624-626
+-   在 Unix 上, 616-621
+-   在 Windows 上, 621-624
+-   --server-id 选项
+-   mysqlbinlog 实用程序, 1078
+-   mysqld, 1099
+-   server_id 系统变量, 912
+-   服务器端预处理语句 (C API), 422-434
+-   服务器, 580, 588. 另请参见 mysqld
+-   复制
+-   数据库之间, 755-756
+-   表之间, 122
+-   启用安全连接, 732
+-   监听连接, 629-630
+-   多个服务器, 685-688
+-   配置, 688-690
+-   mysqld_multi 脚本, 691-693
+-   在 Windows 上运行, 693-695
+-   设置密码, 615
+-   指定启动选项, 690-691
+-   在没有
+-   连接的情况下重新获得控制权, 626
+-   调优, 600
+-   SESSION 关键字, 663, 668, 1006
+
+-   仅会话系统变量, 661, 921-924
+-   显示其值, 890
+-   设置, 1004
+-   SESSION_USER() 函数, 887
+-   SET CHARACTER SET 语句, 1005
+-   SET 数据类型, 228, 231-237, 809
+-   SET DEFAULT 子句, 942
+-   SET GLOBAL 语句, 1004
+-   SET LOCAL 语句, 1004
+-   SET NAMES 语句, 212, 1005
+-   SET PASSWORD 语句, 613, 644, 1005
+-   SET SESSION 语句, 1004
+-   SET 语句, 55, 75, 177, 664, 743, 984, 990, 1004-1005, 1027-1028
+-   SET TRANSACTION 语句, 182, 1006
+-   --set-auto-increment 选项 (myisamchk 实用程序), 1055
+-   --set-charset 选项 (myisamchk 实用程序), 1055
+-   --set-collation 选项
+-   myisamlog 实用程序, 1078
+-   mysqldump 实用程序, 1110
+-   --set-collation 选项 (myisamchk 实用程序), 1055
+-   --set-variable 选项, 1043-1044
+-   setAttribute() 方法
+-   PDO 类, Web:1215
+-   PDOStatement 对象, Web:1221
+-   setFetchMode() 方法 (PDOStatement 对象), Web:1221
+-   SHA1() 函数, 874
+-   SHA2() 函数, 874
+-   共享表空间, 591
+-   配置, 674-679
+-   重新定位, 606
+-   共享内存连接, 629
+-   --shared-memory 选项 (mysqld), 1095
+-   --shared-memory-base-name 选项, 1043
+
+-   shared_memory 系统变量, 912
+-   shared_memory_base_name 系统变量, 912
+-   Shell
+-     别名, 95
+-     命令历史记录, 94-95
+-   左移位运算符, 823
+-   右移位运算符, 823
+-   --short-form 选项 (mysqlbinlog 实用程序), 1078
+-   短形式选项, 1039
+-   SHOW BINLOG EVENTS, 1008
+-   SHOW CHARACTER SET 语句, 109, 207, 238, 804, 1008
+-   SHOW COLLATION 语句, 109, 207, 238, 804, 1009
+-   SHOW COLUMNS FROM 语句, 145
+-   SHOW COLUMNS 语句, 1009-1010
+-   SHOW COUNT(*) ERRORS 语句, 1012
+-   SHOW COUNT(*) WARNINGS 语句, 1024
+-   SHOW CREATE DATABASE 语句, 113
+-   SHOW CREATE SCHEMA 语句, 1010
+-   SHOW CREATE TABLE 语句, 124, 141-142, 145, 238
+-   SHOW DATABASES 权限, 714
+-   SHOW DATABASES 语句, 41, 145, 590, 1011
+-   SHOW ENGINE INNODB MUTEX 语句, 1011
+-   SHOW ENGINE INNODB STATUS 语句, 192, 930, 1011
+-   SHOW ENGINE 语句, 1011
+-   SHOW ENGINES 语句, 115, 1011
+-   SHOW ERRORS 语句, 1012
+-   SHOW EVENTS 语句, 1012
+-   SHOW FIELDS 语句, 1009
+-   SHOW FULL COLUMNS 语句, 41, 239
+
+-   SHOW FUNCTION STATUS 语句, 1012
+-   SHOW GLOBAL VARIABLES 语句, 1024
+-   SHOW GRANTS 语句, 643, 1013
+-   SHOW INDEX FROM 语句, 145
+-   SHOW INDEX 语句, 141, 1013-1014
+-   SHOW INNODB STATUS 语句, 1014
+-   SHOW MASTER LOGS 语句, 1014
+-   SHOW MASTER STATUS 语句, 771, 1014-1015
+-   SHOW MUTEX STATUS 语句, 1015
+-   SHOW OPEN TABLES 语句, 1015
+-   SHOW PRIVILEGES 语句, 1016
+-   SHOW PROCEDURE STATUS 语句, 1012
+-   SHOW PROCESSLIST 语句, 1016-1017
+-   SHOW SESSION VARIABLES 语句, 1024
+-   SHOW SLAVE HOSTS 语句, 1017
+-   SHOW SLAVE STATUS 语句, 658, 772-773, 1017, 1021
+-   SHOW 语句, 40, 145-146, 1006-1007
+-   SHOW STATUS 语句, 660, 667-668, 924, 1021
+-   SHOW TABLE STATUS 语句, 145, 1021-1023
+-   SHOW TABLE TYPES 语句, 1023
+-   SHOW TABLES FROM 语句, 592
+-   SHOW TABLES 语句, 41, 145-146, 1023
+-   SHOW TRIGGERS 语句, 1023
+-   SHOW VARIABLES 语句, 110, 586, 660, 662, 890, 1024
+-   SHOW VIEW 权限, 716, 980
+-   SHOW WARNINGS 语句, 252, 1024
+-   --show-slave-auth-info 选项 (mysqld), 1100
+-   --show-warnings 选项 (mysql 客户端程序), 1064
+
+-   ShowErrorStatement 属性 (Perl 的 DBI API), Web:1199
+-   关闭, 626
+-   shutdown 命令 (mysqladmin 实用程序), 1076
+-   SHUTDOWN 权限, 714
+-   shutdown_timeout 变量 (mysqladmin 实用程序), 1074
+-   $$SIG{__DIE__} 信号处理程序, 444
+-   --sigint-ignore 选项 (mysql 客户端程序), 1064
+-   SIGN() 函数, 839
+-   SIGNED 属性, 224
+-   --silent 选项, 1043
+-   SIN() 函数, 839
+-   获取单行结果 (Perl 的 DBI API), 452-453
+-   --single-transaction 选项 (mysqldump 实用程序), 751, 754, 1110
+-   --skip-column-names 选项 (mysql 客户端程序), 1064
+-   --skip-event 选项, 751
+-   --skip-extended-insert 选项, 751
+-   skip_external_locking 系统变量, 912
+-   --skip-grant-tables 选项 (mysqld), 764, 1092
+-   --skip-host-cache 选项 (mysqld), 1092
+-   --skip-kill-mysqld 选项 (mysql_safe Shell 脚本), 1103
+-   --skip-line-numbers 选项 (mysql 客户端程序), 1065
+-   --skip-locking 选项 (mysqld), 1092
+-   --skip-name-resolve 选项 (mysqld), 1092
+-   mysql_install_db Shell 脚本, 1072
+-   --skip-networking 选项 (mysqld), 1092
+-   skip_networking 系统变量, 912
+-   --skip-new 选项 (mysqld), 1092
+
+-   --skip-opt 选项 (mysqldump 实用程序), 749-750, 1111
+-   --skip-routines 选项, 751
+-   --skip-safemalloc 选项 (mysqld), 1092
+-   --skip-show-database 选项 (mysqld), 1092
+-   skip_show_database 系统变量, 912
+-   --skip-slave-start 选项 (mysqld), 1100
+-   --skip-stack-trace 选项 (mysqld), 1093
+-   --skip-symlink 选项 (mysqld), 1093
+-   --skip-syslog 选项 (mysql_safe Shell 脚本), 1103
+-   --skip-thread-priority 选项 (mysqld), 1093
+-   --skip-triggers 选项, 751
+-   SLAVE 选项, 978, 996
+-   START SLAVE 语句中的从服务器选项, 1025
+-   从服务器, 770, 774-775
+-   --slave-allow-batching 选项 (mysqld), 1100
+-   slave_allow_batching 系统变量, 912
+-   slave_compressed_protocol 系统变量, 912
+-   --slave-load-tmpdir 选项 (mysqld), 752, 1100
+-   slave_load_tmpdir 系统变量, 913
+-   slave_net_timeout 系统变量, 913
+-   Slave_open_temp_tables 状态变量, 928
+-   Slave_retried_transactions 状态变量, 928
+-   --slave-skip-errors 选项 (mysqld), 1100
+-   slave_sql_errors 系统变量, 913
+-   slave_transaction_retries 系统变量, 913
+-   --sleep 选项 (mysqladmin 实用程序), 1073
+-   SLEEP() 函数, 887
+-   Slow_launch_threads 状态变量, 929
+-   slow_launch_time 系统变量, 913
+

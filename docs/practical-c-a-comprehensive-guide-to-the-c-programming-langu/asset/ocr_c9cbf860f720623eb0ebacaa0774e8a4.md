@@ -1,0 +1,1 @@
+This concludes our chapter on extending Java with user-created libraries in C. The main takeaway here is that while Java is a powerful language on its own, there are times when native methods can provide the functionality that Java alone cannot. With careful use, native methods can make your Java applications more versatile and capable.

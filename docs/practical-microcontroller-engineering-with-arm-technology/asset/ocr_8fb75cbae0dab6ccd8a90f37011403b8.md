@@ -1,0 +1,18 @@
+• In line 19, the ReadKeypad( ) function is called again to try to get the second pressed key.
+• Now compare the second reading key-code with the first one. If both are the same, this means that a key has been really pressed and it is not a bouncing or a vibration. Then the key code is assigned to the Port B to display it in line 21.
+• The InitKeypad( ) function starts at line 25.
+• In line 27, the RCGC2 register is initialized and configured to enable GPIO Ports A, B, and D by setting its bits 0, 1 and 3 to 1. This setting can be done by using an OR operator to combine all of these bits together (refer to Figure 4.28 in Chapter 4 for RCGC2 register). A pointer is used since the system control register RCGC2 has been defined as an element in a SYSCTL structure pointer in the TM4C123GH6PM.h header file.
+• The codes in lines 28~33 are used to configure GPIO Ports to provide different input/output functions. The ports B and D are configured as output ports, and the port A is configured to work as an input port.
+• The ReadKeypad( ) function starts at line 35.
+• Three local variables, col, row, and rowNum, are declared in line 37. These variables are used to scan the keypad to get the row and the column number for the pressed key. The variables row and rowNum represent the current row number and the maximum row number and they are initialized to 0 and 4, respectively.
+• A constant char array row_select[ ] is declared in line 38. This array contains 4 rows starting from 0x1 to 0x8, which are corresponding to four pins, PD0~PD3, in the GPIO Port D. This array is used to continuously provide a row number to scan all four rows in the keypad to get a column from which the key is pressed.
+• A while( ) loop is used in line 39 with the rowNum as the loop condition. In this way, this loop will be executed until all four rows have been scanned and the row number gets its maximum value rowNum.
+• Inside the while( ) loop, first all rows are disabled in line 41 by assigning 0xF0 to the Port D Direction register. This step is necessary since we try to avoid any hardware vibration and bouncing caused by pressing any key. Therefore before we can start our scanning process, all rows are disabled to avoid any possible bouncing.
+• In line 42, a row number in the row_select[ ] array is sent to the Port D Direction register to enable that row and set that row to HIGH.
+• Then a 0xF is sent to the Port D Data register to try to set all lower four pins, PD0~PD3, to HIGH in line 43. In fact, only one row (pin) is set to HIGH since only one row is selected by row_select[ ] array in line 42.
+• In line 44, four pins at Port A, PA5~PA2, are read back and assigned to the local variable col to check if any column is HIGH, which means that a key is pressed.
+• If one of the columns is HIGH or the col is nonzero, break and stop the while( ) loop in line 45.
+• If the col equals to 0, which means that no column is HIGH and no key is pressed, the row number row is incremented by 1 to continue the next loop in line 46.
+• In line 48, if the col is nonzero and a key is pressed, first all rows are disabled to avoid any vibration and bouncing caused by the hardware.
+• If all four rows have been scanned and no any column is HIGH, which means that no key has been pressed, the function returns a 0 in line 49.
+• For the nonzero value in the col, the key code or key number is calculated based on the column number col in lines 51~54 and returned to the main program.

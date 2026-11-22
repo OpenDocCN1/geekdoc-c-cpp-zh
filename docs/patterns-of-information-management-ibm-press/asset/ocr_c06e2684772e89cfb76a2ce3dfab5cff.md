@@ -1,0 +1,11 @@
+# Preface
+
+# About This Book
+
+Information is the heart of any organization’s operation. It defines who is involved, what activities are taking place, and the assets being brought to bear to create its goods and services. Managing information takes a multidisciplinary approach because it pervades every aspect of the organization’s life. We must consider where information comes from; consider how it is distributed, protected, governed, and monitored; as well as ensure it is used appropriately at its destination.
+
+From a technical point of view, a myriad of technologies have emerged to tackle different aspects of information management. There is the Service Oriented Architecture (SOA) technology that makes information available to remote systems; databases and files systems to store information; messaging technology that sends notifications between systems; extract, transform, load (ETL) technology for moving and transforming large quantities of information; federated queries; big data technologies; replication technology; data quality and metadata tools; distributed security technology; analytics; archiving processes; and many more. For the architect, the choice of technology is overwhelming and there is a strong temptation to just stick with the technology we know well. The result is that our designs can become unbalanced, with too much focus on one dimension of the problem.
+
+This book contains architecture patterns that characterize the typical information issues associated with distributed systems. They demonstrate how the seemingly competing technologies for information management, SOA, and business process management can be blended to create an effective, interconnected, and ordered IT landscape, making it both manageable and efficient.
+
+The patterns are built around a supply chain metaphor. Information is supplied to the organization, processed, moved around, processed some more, and then output as some form of information product, such as a report or dashboard. Through this analogy, we cover how an organization can manage its information to support its operation effectively, balancing quality, availability, breadth, precision, and timeliness cost.

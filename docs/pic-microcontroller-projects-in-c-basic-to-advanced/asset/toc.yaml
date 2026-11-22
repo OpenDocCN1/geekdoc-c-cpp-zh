@@ -1,0 +1,86 @@
+level_changes:
+- line: 58
+  before: 2
+  after: 1
+- line: 67
+  before: 3
+  after: 2
+- line: 75
+  before: 3
+  after: 2
+- line: 158
+  before: 2
+  after: 1
+- line: 198
+  before: 3
+  after: 2
+- line: 228
+  before: 3
+  after: 2
+- line: 578
+  before: 2
+  after: 3
+- line: 614
+  before: 2
+  after: 3
+- line: 1579
+  before: 2
+  after: 1
+- line: 1581
+  before: 3
+  after: 2
+- line: 2035
+  before: 2
+  after: 1
+- line: 6068
+  before: 2
+  after: 1
+- line: 6070
+  before: 3
+  after: 2
+- line: 11773
+  before: 2
+  after: 1
+- line: 11775
+  before: 3
+  after: 2
+- line: 22970
+  before: 2
+  after: 1
+- line: 22974
+  before: 3
+  after: 2
+- line: 23001
+  before: 3
+  after: 2
+- line: 23026
+  before: 3
+  after: 2
+text_changes:
+- line: 12021
+  before: 项目 2—使用带可变 CPU 时间分配的轮询多任务 590
+  after: 项目 7.19—使用带可变 CPU 时间分配的轮询多任务 590
+- line: 12028
+  before: 项目 7.19—步进电机控制项目—简单单极电机驱动 598
+  after: 项目 7.20—步进电机控制项目—简单单极电机驱动 598
+- line: 14042
+  before: Project 7.4—RFID Lock
+  after: 项目 7.4—RFID 锁
+- line: 14072
+  before: Project 7.5—Complex SPI Bus Project
+  after: 项目 7.5—复杂 SPI 总线项目
+- line: 18037
+  before: Project 7.11—Barometer, Thermometer and Altimeter Display on a GLCD
+  after: 项目 7.11—气压计、温度计和高度计显示 (GLCD)
+- line: 19110
+  before: Project 7.14—使用以太网—基于 UDP 的控制
+  after: 项目 7.14—使用以太网—基于 UDP 的控制
+- line: 19142
+  before: Project 7.15—数字信号处理—低通 FIR 数字滤波器项目
+  after: 项目 7.15—数字信号处理—低通 FIR 数字滤波器项目
+- line: 21157
+  before: 项目 1——使用协作式多任务
+  after: 项目 7.19—使用协作式多任务
+- line: 21466
+  before: 项目 2—使用带有可变 CPU 时间分配的轮询多任务
+  after: 项目 7.20—使用带有可变 CPU 时间分配的轮询多任务

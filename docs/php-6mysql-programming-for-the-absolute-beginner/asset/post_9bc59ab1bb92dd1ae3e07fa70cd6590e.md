@@ -1,0 +1,132 @@
+
+- Assigning Numeric Values 33
+- Using Mathematical Operators 33
+- Creating a Form to Ask a Question 34
+- Building an HTML Page with a Form 35
+- Setting the Action Attribute to a Script File 36
+- Writing a Script to Retrieve the Data 37
+- Sending Data without a Form 39
+- Understanding the get Method 39
+- Using a URL to Embed Form Data 40
+- Working with Multiple Field Queries 42
+- Building a Pre-formatted Query 42
+- Reading Input from Other Form Elements 43
+- Introducing the borderMaker Program 43
+- Building the borderMaker.html Page 44
+- Reading the Form Elements 47
+- Reading Select Elements 48
+- Reading Radio Groups 49
+- Returning to the Story Program 50
+- Designing the Story 50
+- Building the HTML Page 52
+- Building the Story 54
+- Summary 56
+
+## Chapter 3 CONTROLLING YOUR CODE WITH CONDITIONS AND FUNCTIONS 57
+
+- Examining the Petals around the Rose Game 57
+- Creating a Random Number 58
+- Viewing the Roll Em Program 58
+- Printing a Corresponding Image 60
+- Using the if Statement to Control Program Flow 61
+- Introducing the Ace Program 61
+- Creating a Condition 63
+- Exploring Comparison Operators 64
+- Creating an if Statement 65
+- Working with Negative Results 66
+- Demonstrating the Ace or Not Program 66
+- Using the else Clause 68
+- Working with Multiple Values 69
+- Writing the Binary Dice Program 69
+- Using Multiple else if Clauses 71
+- Using the switch Structure to Simplify Programming 72
+- Building the Switch Dice Program 73
+- Using the switch Structure 74
+- Combining a Form and Its Results 75
+- Responding to Checkboxes 78
+- Using Functions to Encapsulate Parts of the Program 81
+- Examining the This Old Man Program 82
+- Creating New Functions 84
+- Using Parameters and Function Values 84
+- Examining the Param.php Program 85
+- Looking at Encapsulation in the Main Code Body 87
+- Returning a Value: The chorus() Function 88
+- Accepting a Parameter in the verse() Function 89
+- Managing Variable Scope 90
+- Looking at the Scope Demo 91
+- Returning to the Petals Game 93
+- Starting HTML 94
+- Main Body Code 94
+- The printGreeting() Function 95
+- The printDice() Function 96
+- The showDie() Function 97
+- The calcNumPetals() Function 97
+- The printForm() Function 98
+- The Ending HTML Code 99
+- Summary 99
+
+## Chapter 4 LOOPS AND ARRAYS 101
+
+- Introducing the Poker Dice Program 102
+- Counting with the for Loop 103
+- Initializing a Sentry Variable 104
+- Setting a Condition to Finish the Loop 105
+- Changing the Sentry Variable 105
+- Building the Loop 106
+- Modifying the for Loop 106
+- Using a while Loop 110
+- Repeating Code with a while Loop 110
+- Recognizing Endless Loops 111
+- Building a Well-Behaved Loop 113
+- Working with Basic Arrays 114
+- Generating a Basic Array 116
+- Using a Loop to Examine an Array's Contents 117
+- Using the array() Construct to Preload an Array 117
+- Detecting the Size of an Array 118
+- Improving This Old Man with Arrays and Loops 118
+- Building the place Array 120
+- Writing Out the Lyrics 121
+- Using Arrays in Forms 121
+- Arranging an HTML Form to Create an Array 124
+- Reading an Array from a Form 125
+- Keeping Persistent Data 126
+- Counting with Form Fields 127
+- Storing Data in the Text Box 129
+- Using a Hidden Field for Persistence 130
+- Using a Session Variable to Store Data 130
+- Starting the Session 133
+- Working with Session Data 133
+- Using Sessions Well 134
+- Writing the Poker Dice Program 135
+- Setting Up the XHTML 135
+- Building the Main Code Body 135
+- Starting Up the Game 136
+- Playing the Game 136
+- Creating the First Pass Output 137
+- Building the Second Pass Output 139
+- Creating the evaluate() Function 142
+- Counting the Dice Values 145
+- Counting Pairs, Twos, Threes, Fours, and Fives 146
+- Looking for Two Pairs 147
+- Looking for Three of a Kind and a Full House 147
+- Checking for Four of a Kind and Five of a Kind 148
+- Checking for Straights 148
+- Cashing Out 149
+- Summary 150
+
+## Chapter 5 Better Arrays and String Handling 151
+
+- Introducing the Word Search Program 151
+- Using the foreach Loop to Work with an Array 153
+- Introducing the foreach.php Program 154
+- Creating an Associative Array 155
+- Examining the assoc.php Program 156
+- Building an Associative Array 156
+- Building an Associative Array with the array() Function 158
+- Using foreach with Associative Arrays 159
+- Using Built-In Associative Arrays 159
+- Introducing the formReader.php Program 160
+- Reading the $_REQUEST Array 160
+- Creating a Multidimensional Array 163
+- Building the HTML for the Basic Multidimensional Array 165
+- Responding to the Distance Query 166

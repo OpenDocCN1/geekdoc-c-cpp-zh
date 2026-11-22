@@ -1,0 +1,376 @@
+
+- building, 421
+  - main screens, viewing, 422-423
+  - non-library code, writing, 432-446
+  - query results, viewing, 423
+  - records
+    - adding, 426-427
+    - deleting, 426-427
+    - editing, 425
+    - updating, 425-426
+  - tables, viewing, 424-425
+
+- applying
+  - arrays, 114-117, 121-125
+  - databases, 334-335
+  - empty data sets, 182
+  - multiple values, 69-72
+  - numeric variables, 31
+  - primary keys, 459-460
+  - "r" access modifier, 212
+  - regular expressions, 219-221
+  - regular fields, 461
+  - variables in scripts, 23
+  - while loops, 110-113
+  - XML, 312
+
+- Aptana, 7
+- array() function, 117, 158
+- arrays, 101
+  - $place, 120
+  - $_REQUEST, 160-163
+  - applying, 114-117
+  - associative
+    - built-in, 159-163
+    - creating, 155-159
+    - foreach loops, 159
+    - two-dimensional, 169-173
+  - attributes, 157
+  - files, reading, 212
+  - foreach loops, 153-155
+  - forms
+    - applying in, 121-125
+    - HTML, 124-125
+    - reading from, 125-126
+  - generating, 116-117
+  - kept, 139
+  - lists, creating from, 290-292
+  - loops, viewing, 117
+  - multidimensional, 163-169
+  - preloading, 117-118
+  - sizing, 118
+  - strings, breaking into, 176-177
+  - This Old Man program, 118-121
+  - two-dimensional, formatting tables from, 291-292
+- arrow syntax (->), 257
+- ASCII values, 179
+- Ask A Question forms, 34-38
+- assigning
+  - numeric values, 33
+  - values to variables, 25-26
+- associative arrays
+  - built-in, 159-163
+  - creating, 155-159
+  - foreach loops, 159
+  - two-dimensional, 169-173
+- assoc.php program, 156
+- asXML() method, 317
+- attributes
+  - action, 36-37
+  - arrays, 157
+  - XML, 313
+- backwards, counting, 108-109
+- badSpy database, 392-393
+- badWhile.php program, 112
+- basicArray.php program, 114
+- basic arrays, 114. See also arrays
+
+- generating, 116-117
+- basicMultiArray program, 164
+- Binary Dice program, 69-71
+- blocks, 300, 310-311
+- Boolean functions, 77
+- borderMaker.php program, 43-50
+- borders, CSS, 43-50
+- break statement, 75
+- brute force approach, 186
+- buildButton() function, 377-378
+- building
+  - ad hoc lists, 263-264
+  - applications, 421. See also applications
+  - associative arrays, 156-158
+  - borderMaker.html pages, 44-47
+  - classes. SuperHTML object, 285-286
+  - constructors, 278-279
+  - DbLib modules, 446-466
+  - definition lists, 291
+  - documents, 254-255
+  - drop-down menus, 269-271
+  - forms, 35-36, 176, 456-458
+  - HTML files, 240-243
+  - libraries of functions, 431
+  - list boxes, 466-468
+  - lists, 263-264
+  - loops, 106
+  - main logic, 182-184
+  - master files, 240
+  - objects for forms, 294-295
+  - operation table, 409-411
+  - pre-formatted queries, 42-43
+  - QuizMachine.php control pages, 227-234
+  - select objects, 295-296
+  - story.php pages, 54-55
+  - Story program HTML pages, 52-54
+  - tables, data normalization, 400-403
+  - two-dimensional associative arrays, 172-173
+  - viewQuery.php program, 436-439
+  - views, 407-415
+  - web pages, 256-257
+  - well-behaved loops, 113-114
+- buildTable() method, 266
+- buildTop() function, 257
+- built-in associative arrays, 159-163
+- buttons
+  - creating, 467-468
+  - Submit, 34
+
+### c
+
+- calcNumPetals function, 97-98
+- cartoonifier.php program, 212
+- cascading style sheets. See CSS
+- case sensitivity, 312
+- characters
+  - newline (\n), 185
+  - ranges, 220
+  - text fields, determining length of, 337
+  - translating, 179
+  - values, starting, 193
+- checkboxes, responding to, 78-81
+- checking list boxes, 386
+- chorus() function, 88-89
+- classes
+  - Critter, creating instances, 275
+  - files, reusing, 280-282
+  - methods, adding, 276-280
+  - parent, inheritance from, 282-284
+  - properties, retrieving, 275-276
+  - SimpleCritter, defining, 274
+  - SuperHTML object, 285-286
+- clauses
+  - else, 68-69
+  - LIKE, 354
+  - multiple else if, 71-72
+  - ORDER BY, 355-356
+  - WHERE, 353
+  - adding, 412-413
+  - joins, 412
+- clearing games, 186-187
+- closing files, 209-210
+- CMSs (content management systems), 299-303
+  - existing, 301-303
+  - SimpleCMS system, 303-311
+  - XCMSs, 323-325
+- code
+  - Ace or Not program, 66-69
+  - Ace program, 61-62
+  - addRecord.php program, 444
+  - Adventure Generator program, 327-330, 356-359, 370
+  - assoc.php program, 156
+  - badWhile.php program, 112
+  - basicArray.php program, 114
+  - basicMultiArray program, 164
+  - Binary Dice program, 69-71
+  - borderMaker.php program, 43-50
+  - cartoonifier.php program, 212
+  - countByFive.php program, 106-108
+  - dbMaster program, 421-422
+  - debugging, 162
+  - deleteRecord.php program, 443-444
+  - display errors, 16
+  - editRecord.php program, 440-441
+  - editTable.php program, 439-440
+  - encapsulation, viewing, 87-88
+  - Fancy Old Man program, 119-120
+  - foreach.php program, 154-155
+  - formReader.php program, 160
+  - hiJacob.php program, 23-25
+  - hiUser.php program, 37
+  - HTML, printing, 386
+  - imageIndex.php program, 215-218
+  - listSegments.php program, 379
+  - loadSonnet.php program, 210
+  - mailMerge.php program, 223
+  - main body
+    - Petals game, 94
+    - Poker Dice program, 135-136
+  - main logic, building, 182-184
+  - non-library code, writing, 432-446
+  - Old Man program, 82-84
+  - Param.php program, 85-87
+  - Persistence program, 128
+  - Petals Around the Rose program, 58-59, 93-99
+  - Pigify program, 179
+  - Pig Latin Translator program, 173-176
+  - Poker Dice program, 102-103, 135-150
+  - processAdd.php program, 444-446
+  - Properties.php program, 258
+  - QuizMachine.php program, 202-205, 226-251
+  - repeating, 110-111
+  - Roll Em program, 58-60
+  - saveSonnet.php program, 205-207
+  - showAdventure.php program, 379
+  - showHero program, 363
+  - showHeroTable.php program, 367
+  - showSegment.php program, 371
+  - simpleFor.php program, 103
+  - spyMaster.php program, 433
+  - Story program, 21-23, 50-55
+  - style, 65
+  - Switch Dice program, 72-75
+  - testing, 134
+  - This Old Man program, arrays, 118-121
+  - ThreePlusFive.php program, 31-32
+  - Tip of the Day, 19-20
+  - updateRecord.php program, 441-443
+  - variables, generating, 376-377
+  - viewing, 24, 305-306
+  - viewQuery.php program, 436-439
+  - Word Search program, 151-153, 179-200
+  - XML, viewing, 317
+  - XMLDemo program, 315
+- columns, limiting, 352
+- combining tables, 411
+- commands, 214. See also functions
+  - DESCRIBE, 338-339
+  - file(), 225-226
+  - INSERT, 339-340
+  - PHP, adding, 11-12
+  - phpInfo(), 13
+  - SELECT, 340-341
+  - SOURCE, 342-343
+  - UNIX, 219
+- Comma-Separated Value (CSV), 347
+- comments, SQL, 342
+- comparing forms and results, 75-78
+- comparison operators, 64-65
+- concatenation
+  - data normalization, 407
+  - operators, 178
+- conditions
+  - adding, 353-354
+  - creating, 63-64
+  - joined queries, adding, 413-414
+  - loops
+    - building to continue, 113
+    - configuring to finish, 105
+    - multiple, generating, 354-355
+    - negative results, 66
+- configuring
+  - action attributes, 36-37
+  - agent tables, 401-403
+  - Apache, 10
+- arrays, multidimensional, 163-169
+- Ask A Question forms, 34-38
+- associative arrays, 155-159
+- buttons, 467-468
+- conditions, 63-64
+- to finish loops, 105
+- constructors, 286-288
+- CSS styles, 446
+- databases, 333-336
+- data normalization, 400-401
+- directory handles, 218
+- file handles, 208
+- forms, 293
+- queries, 433-434
+- functions, 84, 90
+- instances, critter classes, 275
+- joins, 411-412
+- main logic, 238-239
+- multi-line strings, 30-31
+- objects, 273-276
+- PHP, 16
+- primary keys, 338
+- properties, setters, 279
+- queries, 365-366
+- response pages, 181-182
+- security, 9-10
+- super forms, 267-269
+- tables, 333-334, 345-350
+- variables, 446-447
+- strings, 25
+- confirming adds, 427
+- connecting
+  - databases, 332, 361-366, 370-371, 436, 447
+  - See also databases
+  - data connections, 376-377
+  - servers, MySQL, 344-345
+- constructors
+  - building, 278-279
+  - creating, 286-288
+- content blocks, viewing, 310-311
+- content management systems. See CMSs
+- contributing content, 300
+- converting numbers, 406
+- cookies, 131, 134
+- countByFive.php program, 106-108
+- counters, tracking, 131
+- counting, 146-147
+  - backwards, 108-109
+  - with form fields, 127-129
+  - with for loops, 103-105
+  - values, 145-146
+- Create New Table section, 345
+- CREATE TABLE statement, 338
+- CREATE VIEW statement, 408
+- Critter class instances, 275
+- CSS (cascading style sheets)
+  - borders, 43-50
+  - styles, 211, 446
+  - tables, 309
+  - viewing, 307-309
+- CSV (Comma-Separated Value), 347
+- curly braces {}, 84
+- customizing variables, 28-29
+
+### d
+
+- databases, 327. See also MySQL
+  - applying, 334-335
+  - badSpy, 392-393
+  - connecting, 322, 361-366, 370-371, 436, 447
+  - CREATE TABLE statement, 338
+  - creating, 333-336
+  - environments, 6
+  - managing, 330-331
+  - modifying, 386-389
+  - phpMyAdmin, 343-344
+  - selecting, 365
+  - spy, 392
+  - tables. See tables
+- data connections, 376-377
+- data normalization
+  - badSpy database, 392-393
+  - concatenation, 407
+  - configuring, 400-401
+  - design, 395-400
+  - inconsistent data problems, 393-394
+  - many-to-many relationships, 415-420
+  - spy database, 392
+  - SQL functions, 403-407
+  - tables, building, 400-403
+  - views, building, 407-415
+- data types, MySQL, 336
+- DATEDIFF() function, 404-405
+- dates, 404. See also numbers
+- dbLib library, 434-435
+- dbLib module
+  - building, 446-466
+  - reusing, 469
+- dbMaster program, 421-422
+- debugging, 162, 436
+  - code, 162
+- decimal points, 33
+- defining
+  - relationship types, 398-399
+  - SimpleCritter class, 274
+- definition lists, building, 291
+- Delete Record module, 429
+- deleteRecord.php program, 443-444
+- deleting records, 426-427, 462-463
+- dependencies, ensuring functional, 398
+- DESCRIBE command, 338-339
+- design. See also configuring
+  - CMSs, 304
+  - data normalization, 395-400

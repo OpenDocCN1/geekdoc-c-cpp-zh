@@ -1,0 +1,249 @@
+
+- shared master pattern, 603
+- single view information supply chain pattern, 222
+- supply chain pattern, 222
+- snapshot data pattern, 564-565
+- snapshot provisioning pattern, 188
+- stable key pattern, 314-315
+- staged routing pattern, 409
+- staging area pattern, 355
+- standardize data pattern, 544
+- state driven process, 478-479
+- streaming analytics node pattern, 382
+- subject area definition pattern, 135
+- summarized routing pattern, 420
+- synchronized consolidation pattern, 423
+- synchronized distribution pattern, 434
+- synchronized masters pattern, 616
+- tenant scope pattern, 284
+- triggering information service pattern, 252
+- user private provisioning pattern, 168
+- user shared provisioning pattern, 179
+- valid values definition pattern, 138
+- virtual information collection pattern, 265
+- workload offload pattern, 625
+- extended coverage pattern, 33, 285-286
+- external sensor trigger pattern, 453, 462-465
+
+### F
+- filtered consolidation flow, 66
+- filtered consolidation pattern, 420, 424-427
+- filtered routing flow, 65
+- filtered routing pattern, 407, 416-418
+
+- flow of information, information nodes, 14-15
+- forces
+- aggregate key pattern, 307-308
+- agile business process pattern, 474
+- application node pattern, 326
+- application private provisioning pattern, 169
+- bespoke application process pattern, 471
+- broadcast distribution pattern, 444
+- buffered routing pattern, 413
+- cache provisioning pattern, 184
+- caller's key pattern, 310
+- cascading information supply chain pattern, 211
+- centralized master pattern, 604-606
+- channel data, 549
+- classify data pattern, 547
+- clerical review process pattern, 487-488
+- collaborative editing process pattern, 479-480
+- complete scope pattern, 281
+- consolidating information supply chain pattern, 223
+- correct data pattern, 551
+- daisy chain provisioning pattern, 173
+- derive relationship pattern, 562
+- derive value pattern, 561
+- distributed activity status pattern, 591
+- enrich data pattern, 545
+- event correlation node pattern, 359
+- event-based provisioning pattern, 196
+- external sensor trigger pattern, 463
+
+- filtered consolidation pattern, 424-425
+- filtered routing pattern, 416
+- golden reference pattern, 610-611
+- hierarchical information supply chain pattern, 226
+- historical system of record pattern, 620
+- hub interchange information supply chain pattern, 215-216
+- hybrid usage pattern, 275
+- independent consolidation pattern, 450
+- independent distribution pattern, 442
+- information access audit pattern, 636-637
+- information activity hub pattern, 373
+- information activity pattern, 110
+- information analysis node pattern, 387
+- information archiving process pattern, 498
+- information asset hub pattern, 368-369
+- information asset pattern, 108
+- information broadcasting process pattern, 511
+- information brokers pattern, 344
+- information centric organization pattern, 73-74
+- information change trigger pattern, 461
+- information code pattern, 127
+- information collection pattern, 255
+- information configuration pattern, 139
+- information content node pattern, 330
+- information cube pattern, 340-341
+
+- information decision definition process pattern, 521
+- information deployment process pattern, 503
+- information element patterns, 101
+- information entry patterns, 289-290
+- information event pattern, 113
+- information event store pattern, 364
+- information ever-greening process pattern, 496
+- information federation process pattern, 507
+- information flow pattern, 403
+- information governance program pattern, 88-89
+- information guard pattern, 567-568
+- information identification patterns, 131
+- information key pattern, 295-297
+- information lineage pattern, 159
+- information link pattern, 123
+- information location pattern, 145
+- information management obligation pattern, 78-79
+- information management principle pattern, 84
+- information management strategy pattern, 81-82
+- information mart pattern, 338
+- information matching process pattern, 494
+- information metric pattern, 125
+- information mining store pattern, 390
+- information mirror store pattern, 362
+- information model pattern, 141-142
+
+- information monitoring pattern, 638-639
+- information node management process pattern, 529
+- information node patterns, 321
+- information node upgrade pattern, 587-588
+- information node detecting processes pattern, 523
+- information pattern, discovery process pattern, 519
+- information payload pattern, 120
+- information probe patterns, 573
+- information process pattern, 466
+- information processing variables pattern, 115
+- information profile tracking processes pattern, 485
+- information provisioning patterns, 163
+- information queueing process pattern, 503
+- information reengineering steps pattern, 535
+- information registry pattern, 607-608
+- information relocation process pattern, 505
+- information remediation process pattern, 490
+- information replication process pattern, 501
+- information reporting processes pattern, 481-482
+- information request pattern, 396-397
+- information scavenging process pattern, 516
+- information schema pattern, 144
+- information service patterns, 239
+
+- information service trigger pattern, 458
+- information solution patterns, 579-580
+- information store pattern, 335
+- information streaming process pattern, 380-382
+- information summarizing process pattern, 514
+- information summary pattern, 117
+- information supply chain patterns, 200-202
+- information trigger patterns, 450
+- information user pattern, 92-94
+- information validation process pattern, 492
+- information values profile pattern, 157
+- information values report pattern, 153
+- information warehouse patterns, 377-378
+- link entries pattern, 553
+- linking information provisioning pattern, 182-183
+- local information service patterns, 244
+- local key patterns, 298
+- local scope pattern, 283
+- look-up table node pattern, 357
+- managed archive pattern, 634
+- manual information trigger pattern, 454
+- map-reduce node pattern, 383
+- master usage pattern, 268
+- merge entries pattern, 557
+- mirror key pattern, 306
+- mirroring provisioning pattern, 189
+- natural key pattern, 303
+- new information node pattern, 582-584
+
+- next best action pattern, 630
+- operational analytics pattern, 628
+- operational health monitoring process pattern, 527
+- operational status store pattern, 366
+- ordered consolidation pattern, 427
+- ordered distribution pattern, 439
+- packaged application process pattern, 473
+- partitioned distribution pattern, 436
+- partitioned routing pattern, 410
+- partner collaboration pattern, 598
+- peer exchange information supply chain, 230
+- performance provisioning pattern, 193-194
+- performance reporting pattern, 627
+- physical information collection pattern, 259-261
+- queue manager pattern, 349
+- recovery provisioning pattern, 197
+- recycled key patterns, 300-301
+- reference usage pattern, 271
+- remote information service patterns, 247
+- restructure data pattern, 540
+- sample data patterns, 565
+- sandbox usage pattern, 277
+- scheduled information trigger pattern, 456
+- scheduling process pattern, 530
+- search node pattern, 333
+- semantic integration pattern, 594-595
+- semantic mapping pattern, 151
+
+- semantic tagging pattern, 149
+- separate entries pattern, 559
+- service oriented provisioning pattern, 180
+- shared master pattern, 601-602
+- single view information supply chain pattern, 220
+- smooth data pattern, 564
+- snapshot provisioning pattern, 187
+- stable key pattern, 313
+- staging routing pattern, 406
+- staging area pattern, 353
+- standardize data pattern, 542-543
+- state driven process, 476-477
+- streaming analytics node pattern, 380
+- subject area definition pattern, 135
+- synchronized routing pattern, 418
+- synchronized consolidation pattern, 422
+- synchronized distribution pattern, 432
+- synchronized masters pattern, 614
+- transient scope pattern, 284
+- triggering information service pattern, 250-251
+- user private provisioning pattern, 168
+- user shared provisioning pattern, 177-179
+- valid values definition pattern, 137
+- virtual information collection pattern, 264
+- workload offload pattern, 624
+- function-centric access pattern, 571
+
+### G
+- glossaries, subject area definition pattern, 136
+- golden reference pattern, 40, 599, 610-613
+
+### H
+- hard-coded behavior, information configuration pattern, 139
+- hierarchical information supply chain pattern, 209, 225-229
+- historical system of record pattern, 29, 119, 618-624
+- historical values pattern, 318
+- hub interchange information supply chain pattern, 195, 209, 215-219
+- hybrid usage, 45, 63
+- hybrid usage pattern, 198, 229, 266, 274-277
+
+### I
+- icons, information collection icon, 7
+- identity propagation pattern, 571
+- identity verification pattern, 95, 571
+- improving information management, 4-6
+- independent consolidation pattern, 420, 429-432
+- independent distribution pattern, 433, 441-444
+- information access audit pattern, 633, 636-638
+- information activity hub, 46, 112
+- information activity hub pattern, 361, 372-376, 591
+- information activity pattern, 45, 102, 107, 110-112, 116, 468
+- information analysis node, 64
+- information analysis node pattern, 386-389, 392, 626
+- information architecture, 99

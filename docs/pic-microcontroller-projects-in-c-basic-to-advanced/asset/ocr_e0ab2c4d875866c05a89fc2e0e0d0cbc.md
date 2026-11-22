@@ -1,0 +1,5 @@
+![](bbox=[0.13, 0.08, 0.89, 0.6])
+
+# Figure 6.11: Circuit Diagram of the Project.
+
+The program consists of a function called getkeypad that reads the pressed keys, and the main program. Variable MyKey stores the key value (0–15) pressed, variables Op1 and Op2 store the first and the second numbers entered by the user, respectively. All these variables are cleared to zero at the beginning of the program. A while loop is then formed to read the first number and store in variable Op1. This loop exits when the user presses the ENTER key. Similarly, the second number is read from the keyboard in a second while loop. Then, the operation to be performed is read and stored in variable MyKey, and a switch statement is used to perform the required operation and store the result in variable Calc. The result is converted into a string array using function LongToStr and leading blank characters are removed. The program displays the result on the LCD, waits

@@ -1,0 +1,98 @@
+# F
+
+-F option
+mysamchk utility, 1054
+mysql client program, 1080-1081
+mysqldump utility, 1108
+
+-f option
+mysamchk utility, 1058
+mysql client program, 1062
+mysqldump utility, 1073
+mysqlbinlog utility, 1077
+mysqldump client program, 1117
+
+Falcon log, 647
+Falcon storage engine, 120
+auto-recovery, 744
+configuring, 680
+for multiple servers, 688
+Falcon tables
+backups of, 754-755
+database directory files for, 592
+file size constraints, 597
+falcon_page_size system variable, 680
+falcon_serial_log_dir system variable, 680
+
+FALSE constant, 213
+
+FAST option, 949
+
+--fast option
+mysamchk utility, 1054
+mysql client program, 1080
+
+FEDERATED storage engine, 120
+FEDERATED tables, 134-135, 592
+
+fetch mode in PDO setting, 545
+FETCH statement, 1033
+
+fetch() method, 448
+PHP API, 541
+DBI statement-handle, Web:1193
+PDOStatement object, 544-545,
+Web:1218
+
+fetchAll() method (PDO constants),
+Web:1228
+
+fetchall_arrayref() method (DBI statement-handle), 455, Web:1193
+
+fetchall_hashref() method (DBI statement-handle), Web:1193
+
+fetchColumn() method (PDOStatement object), 544, Web:1219
+
+fetchHashKeyName attribute (DBI API for Perl), Web:1199
+
+fetching rows (DBI API for Perl), 448-452
+complete result sets, 454-456
+counting as fetching, 452
+single-row results, 452-453
+
+fetch_object() method (PDOStatement object), Web:1219
+
+fetchrow_array() method (DBI statement-handle), 442, 448, Web:1194
+
+fetchrow_arrayref() method (DBI statement-handle), 450, Web:1194
+
+fetchrow_hashref() method (DBI statement-handle), 450, Web:1194
+
+FIELD() function, 831
+fields, hidden fields in PHP API, 568, 570
+
+FIELDS clause, 988
+--fields-enclosed-by option
+mysqldump utility, 1112
+mysql client program, 1118
+
+--fields-escaped-by option
+mysqldump utility, 1112
+mysqldump client program, 1118
+
+--fields-optionally-enclosed-by option
+mysqldump utility, 1112
+mysql client program, 1118
+
+--fields-terminated-by option
+mysqldump utility, 1112
+mysql client program, 1118
+
+file descriptors, reserving, 909
+file operations for tables, 592-593
+
+FILE privilege, 713, 729-730
+file size constraints on tables, 596-597
+
+filename suffixes for PHP scripts, 528
+filenames, case sensitivity, 106

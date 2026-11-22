@@ -1,0 +1,11 @@
+This component starts executing immediately after its init() method is invoked successfully.
+
+The ease with which new component implementations can be replaced dynamically exemplifies the flexibility and extensibility provided by the Component Configurator pattern. In particular, no other configured components in an application should be affected when the Component_Configurator removes or reconfigures the Time_Server component.
+
+# Known Uses
+
+The Windows NT Service Control Manager (SCM). The SCM allows a master SCM process to initiate and control administrator-installed service components automatically using the message-based strategy described in the Implementation section. The master SCM process initiates and manages system service components by passing them various control messages, such as PAUSE, RESUME, and TERMINATE, that must be handled by each service component. SCM-based service components can run as separate threads within either a single-service or a multi-service server process. Each installed service component is responsible for configuring itself and monitoring any communication endpoints, which can be more general than socket ports. For instance, the SCM can control named pipes and shared memory.
+
+Modern operating system device drivers. Most modern operating systems, such as Solaris, Linux, and Windows NT, provide support for dynamically configured kernel-level device drivers. These drivers can be linked into and unlinked out of the system dynamically via hooks, such as the init(), fini(), and info() functions defined in SVR4 UNIX [Rago93]. These operating systems apply the Component Configurator pattern to allow administrators to reconfigure the operating system kernel without having to shut it down, recompile, and statically relink new drivers and restart it.
+
+Java applets. The applet mechanism in Java supports dynamic downloading, initializing, starting, stopping, and terminating of Java applets. Web browsers implement the infrastructure software to actually download applets and prepare them for execution. The class java.applet.Applet provides empty methods init(), start(), stop(), and destroy(), to be overridden in application-specific subclasses. Java therefore uses the inheritance-based strategy described in the Implementation section. The four life-cycle hook

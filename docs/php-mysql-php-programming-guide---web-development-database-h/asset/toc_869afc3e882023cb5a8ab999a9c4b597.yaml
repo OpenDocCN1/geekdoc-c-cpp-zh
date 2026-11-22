@@ -1,0 +1,39 @@
+level_changes:
+- line: 284
+  before: 2
+  after: 3
+- line: 398
+  before: 2
+  after: 3
+- line: 454
+  before: 2
+  after: 3
+- line: 730
+  before: 2
+  after: 3
+text_changes:
+- line: 0
+  before: PHP MySQL 编程指南：Web 开发、数据库 & 黑客 (Java, C++, Ruby, HTML, 程序员, 黑客, 计算机编程, Python,
+    SQL, ... iOS, 应用, Rails, Android, watchOS, macOS)
+  after: PHP MySQL 编程指南：Web 开发、数据库 & 黑客
+- line: 22
+  before: 第1章：MySQL简介
+  after: 第 1 章：MySQL简介
+- line: 284
+  before: 使用PHP将数据插入MySQL表
+  after: 使用 PHP 将数据插入 MySQL 表
+- line: 348
+  before: 第4章：使用PHP显示和操作MySQL数据库中的数据
+  after: 第 4 章：使用 PHP 显示和操作 MySQL 数据库中的数据
+- line: 350
+  before: 使用PHP从MySQL数据库显示数据
+  after: 使用 PHP 从 MySQL 数据库显示数据
+- line: 398
+  before: 使用PHP从MySQL表中删除数据
+  after: 使用 PHP 从 MySQL 表中删除数据
+- line: 454
+  before: '使用PHP UPDATE语句更新MySQL表中的记录:'
+  after: '使用 PHP UPDATE 语句更新 MySQL 表中的记录:'
+- line: 730
+  before: 2) 篡改网站
+  after: 2). 篡改网站

@@ -1,0 +1,5 @@
+In this code, the PDF document is first loaded, and a specific page is selected for conversion. The size of the page in the PDF document is then obtained, and a scaling factor for a 300 DPI resolution is calculated. A new Cairo surface is created with the scaled dimensions, and the page from the PDF document is rendered onto this surface. The surface is then saved as a PNG image.
+
+The output of this code will be a PNG image representation of the specified page of the PDF document, rendered at a resolution of 300 DPI. This resolution is achieved due to the page size returned by `poppler_page_get_size()`, which is measured in points where 1 point equals 1/72 of an inch.
+
+Using Poppler's C API in this manner allows you to convert specific pages of PDF documents to high-resolution images, which can be beneficial for various purposes such as preparing data for OCR tasks.
