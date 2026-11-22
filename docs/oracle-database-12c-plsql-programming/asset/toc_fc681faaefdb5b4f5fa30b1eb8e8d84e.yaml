@@ -1,0 +1,41 @@
+level_changes:
+- line: 10486
+  before: 1
+  after: 2
+- line: 2450
+  before: 1
+  after: 3
+- line: 2452
+  before: 1
+  after: 3
+- line: 27212
+  before: 1
+  after: 3
+- line: 28441
+  before: 1
+  after: 3
+- line: 2919
+  before: 1
+  after: 3
+text_changes:
+- line: 22233
+  before: 列表分段
+  after: 列表分区
+- line: 22258
+  before: 图13-3. 列表分段插入示例
+  after: 图13-3. 列表分区插入示例
+- line: 22298
+  before: 间隔分段
+  after: 间隔分区
+- line: 31496
+  before: 第8章：事务
+  after: 第 8 章：事务
+- line: 31526
+  before: 第9章：重做与撤销
+  after: 第 9 章：重做和撤销
+- line: 31547
+  before: 第10章：数据库表
+  after: 第 10 章：数据库表
+- line: 31587
+  before: 第11章：索引
+  after: 第 11 章：索引

@@ -1717,6 +1717,7 @@
 +   [优化 C++：提升性能的实证技术](docs/optimized-c-proven-techniques-for-heightened-performance/README.md)
 +   [C++ 优化指南](docs/optimizing-c-plus-plus/README.md)
 +   [C++ 软件优化](docs/optimizing-software-in-c/README.md)
++   [Oracle Database 12c PL/SQL 编程](docs/oracle-database-12c-plsql-programming/README.md)
 +   [Oracle 嵌入式编程与应用开发](docs/oracle-embedded-programming-and-application-development/README.md)
 +   [Oracle SQL Developer Data Modeler 数据库设计精通 (Oracle Press)](docs/oracle-sql-developer-data-modeler-for-database-design-master/README.md)
 +   [SAS 中的过度离散模型](docs/overdispersion-models-in-sas/README.md)
