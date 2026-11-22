@@ -1700,6 +1700,7 @@
 +   [Objective-C 编程：Big Nerd Ranch 指南](docs/objective-c-programming-the-big-nerd-ranch-guide/README.md)
 +   [Objective-C 编程：Big Nerd Ranch 指南，第 2 版](docs/objective-c-programming-the-big-nerd-ranch-guide-2e-big-nerd/README.md)
 +   [Objective-C 编程：Big Nerd Ranch 指南](docs/objective-c-programming-the-big-nerd-ranch-guide-big-nerd-ra/README.md)
++   [Objective-C 简明指南](docs/objective-c-succinctly/README.md)
 +   [Objective-C：快速启动指南](docs/objective-c-visual-quickstart-guide-visual-quickstart-guides/README.md)
 +   [Objective-C Pocket手册：[针对 Mac OS X 10.7 和 iOS 5 的新版本并支持 ARC 机制已更新]](docs/objective-c-карманный-справочник-обновлено-с-учетом-новой-ве/README.md)
 +   [论天地：方朗济教皇谈21世纪的信仰、家庭与教会](docs/on-heaven-and-earth-pope-francis-on-faith-family-and-the-chu/README.md)
