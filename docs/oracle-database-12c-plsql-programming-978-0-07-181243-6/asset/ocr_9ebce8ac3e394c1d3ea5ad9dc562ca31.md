@@ -1,0 +1,13 @@
+| Data Type | Raw Code | Description |
+| :--- | :--- | :--- |
+| ROWID | 69 | The ROWID data type column contains a 10-byte representation of a Base 64 binary data representation retrieved as the ROWID pseudocolumn. The ROWID pseudocolumn maps to a physical block on the file system or raw partition. It has the following prototype: ROWID |
+| UROWID | 208 | The UROWID data type column contains a maximum of 4,000 bytes, and it is the Base 64 binary data representation of the logical row in an index-organized table. The optional size parameter sets the size in bytes for the UROWID values. It has the following prototype: UROWID [ (size) ] |
+| XMLType | 112 | The XMLType data type column contains a maximum of 4,000 bytes, and it is the Base 64 binary data representation of the logical row in an index-organized table. The optional size parameter sets the size in bytes for the XMLType values. It has the following prototype: XMLType [ (size) ] |
+
+Spatial data types and user-defined data types don't quite fit nicely into Table B-2. Spatial data types are Oracle-provided object types. User-defined SQL data types fall into three categories: object types (which may have methods), collections of a single column (or Attribute Data Types [ADTs] according to Oracle's documentation), and collections of object types (or user-defined types [UDTs]). This appendix shows you how to implement and evolve basic object types, and Chapter 11 shows you how to implement object types, subtypes, and their respective PL/SQL object bodies.
+
+You can also find examples using these Oracle SQL data types in the Oracle Database Application Developer's Guide - Fundamentals and Oracle Database Application Developer's Guide - Large Objects. The most frequently used data types are the BLOB, BFILE, CLOB, DATE, FLOAT, NUMBER, STRING, TIMESTAMP, and VARCHAR2 data types. International implementations also use the TIMESTAMP WITH LOCAL TIME data type to regionalize Virtual Private Databases available in the Oracle Database 12c product family.
+
+# # Data Definition Language (DDL)
+
+The DDL commands let you create, replace, alter, drop, rename, and truncate database objects, permissions, and settings. You require a database instance before you can create, replace, alter, drop, rename, and truncate database objects. When you installed the Oracle database, the installation script created a clone of a sample database. Alternatively, the installation program could have used the CREATE command to build a database instance. After creating the database instance, you can then use the ALTER command to change settings for the instance or for given sessions. Sessions last the duration of a connection to the database instance.
