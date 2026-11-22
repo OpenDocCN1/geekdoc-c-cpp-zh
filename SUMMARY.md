@@ -1729,6 +1729,7 @@
 +   [并行与分布式处理技术与应用](docs/parallel-and-distributed-processing-techniques-and-applicati/README.md)
 +   [并行计算机 2：架构、编程与算法](docs/parallel-computers-2-architecture-programming-and-algorithms/README.md)
 +   [并行计算机：架构与编程](docs/parallel-computers-architecture-and-programming/README.md)
++   [数据科学的并行计算：R, C++ and CUDA 示例](docs/parallel-computing-for-data-science-with-examples-in-r-c-and/README.md)
 +   [并行编程：实用方法、模型与当前局限性](docs/parallel-programming-practical-aspects-models-and-current-li/README.md)
 +   [Intel Parallel Studio XE 并行编程](docs/parallel-programming-with-intel-parallel-studio-xe-wrox-prog/README.md)
 +   [OpenACC 并行编程](docs/parallel-programming-with-openacc/README.md)
