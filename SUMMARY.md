@@ -1730,6 +1730,7 @@
 +   [并行计算机 2：架构、编程与算法](docs/parallel-computers-2-architecture-programming-and-algorithms/README.md)
 +   [并行计算机：架构与编程](docs/parallel-computers-architecture-and-programming/README.md)
 +   [并行编程：实用方法、模型与当前局限性](docs/parallel-programming-practical-aspects-models-and-current-li/README.md)
++   [Intel Parallel Studio XE 并行编程](docs/parallel-programming-with-intel-parallel-studio-xe-wrox-prog/README.md)
 +   [OpenACC 并行编程](docs/parallel-programming-with-openacc/README.md)
 +   [实用文本分析的解析模式式（数学、计算、语言与生活：数学语言学与语言理论前沿，1）](docs/parsing-schemata-for-practical-text-analysis-mathematics-com/README.md)
 +   [爱尔兰驾照考试：必备指南](docs/passing-your-driving-test-in-ireland-the-essential-guide/README.md)
