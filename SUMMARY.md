@@ -1664,6 +1664,7 @@
 +   [面向对象与函数式编程：C# 与 Python 示例](docs/object-oriented-and-functional-programming-examples-in-c-and/README.md)
 +   [C++ 面向对象编程](docs/object-oriented-programming-in-c/README.md)
 +   [C# 面向对象编程实战](docs/object-oriented-programming-in-c-succinctly/README.md)
++   [Java 面向对象编程：在家参加课堂讲座](docs/object-oriented-programming-in-java-attend-class-lecturers-f/README.md)
 +   [C++ 面向对象编程](docs/object-oriented-programming-through-c/README.md)
 +   [基于 C++ 的面向对象编程：符合最新 JNTU (Kakinada) 2014 规范教学大纲](docs/object-oriented-programming-through-c-as-per-the-latest-syll/README.md)
 +   [C# 面对象编程使用指南](docs/object-oriented-programming-using-c/README.md)
