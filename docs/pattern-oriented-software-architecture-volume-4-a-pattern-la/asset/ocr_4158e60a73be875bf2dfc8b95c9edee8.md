@@ -1,0 +1,5 @@
+support. In the business process layer we can separate the warehouse management functionality, comprising all administrative tasks, from the material flow control functionality that controls the systems at the entity level. In the infrastructure layer, each different functionality, such as logging, reporting, and persistence, can also be separated, and the access layer can comprise a separate southbound gateway for each supported entity-level-system.² The following diagram illustrates this layering.
+
+![](bbox=[0.15, 0.28, 0.85, 0.72])
+
+2 Note that this diagram only shows functionality that plays a role in our pattern story. In the real world the business process, business object, and infrastructure layers of a warehouse management process control system include much more functionality, for example for alarm management, monitoring and control, and security. In addition, we bend UML notation to our needs and use the package symbol to denote a domain object. The packet symbol allows us to denote that a domain object can—like a service—consist of more than one component or class.

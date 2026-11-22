@@ -1,0 +1,11 @@
+Calling a method on the adapter maps the request onto the adaptee—the instance of the class being reused. Result data structures returned by the component are transformed into the result data structures expected by the calling client.
+
+![](bbox=[0.582, 0.195, 0.618, 0.21])
+
+An OBJECT ADAPTER shields clients from a specific decision to use an existing implementation in a new context, while still integrating with a uniform client interface. If the adaptee interface changes, corresponding modifications in the application are localized in the adapter. These interface changes are transparent to the adapter's clients.
+
+The adapter class itself may be based on an EXPLICIT INTERFACE (281) that its clients expect or require. The implementation of the adapter normally relies on composition. During construction, either the adapter initializes an instance of the adaptee directly or, in the case of a looser relationship, it receives an instance of the adapter. Pluggable adapters can be defined either with respect to an adaptee instance passed in on construction, or with respect to a parameterized type. Regardless of which construction variant is used, calls on the adapter are forwarded to the adaptee.
+
+An OBJECT ADAPTER may introduce an additional level of indirection and an additional object creation. This cost is not necessarily incurred if the adaptee's representation is embedded within that of the adapter. For C++, a data member of the adaptee type is contained in this way, and the adapter method calls can be inlined to minimize overhead. For C#, the adaptee would have to be a struct type. In other cases, such as accessing via a pointer, or in other languages such as Java, the indirection and extra creation cost will always be incurred.
+
+The more complex the mapping between the interface required by clients and the interface provided by the adaptee becomes, the more expensive the mapping can become, in terms of runtime resources, performance, and development effort. If the application cannot afford this overhead, consider not using the adaptee at all, or refactor the code to allow simpler adaptation.

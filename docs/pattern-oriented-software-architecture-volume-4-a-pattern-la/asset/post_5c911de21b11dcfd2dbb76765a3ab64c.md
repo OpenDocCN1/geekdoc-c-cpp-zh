@@ -1,0 +1,16 @@
+
+- Warehouse management process control system (continued)
+- non-functional properties 557, 563–564, 569
+- availability 63
+- component distribution 273–274, 276, 308–309
+- component integration 64
+- dynamic configuration 63–64
+- human-computer interaction 64
+- performance 62
+- persistence 63
+- portability 63
+- scalability 63
+- warehouse topology
+- architecture 129–155
+- Web service 25, 30–32, 212, 215
+- World Wide Web (WWW) 29–31

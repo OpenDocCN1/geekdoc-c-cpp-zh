@@ -1,0 +1,11 @@
+# 6.4 Demultiplexing ORB Core Events
+
+One responsibility of an ORB core is to demultiplex I/O events from multiple clients and dispatch them to their associated event handlers. For example, a server-side ORB core listens for new client connections, reads General Inter-ORB Protocol (GIOP) request messages from connected clients, and writes GIOP reply messages back to the clients. To ensure responsiveness to multiple clients, an ORB core waits for connection, read, and write events to occur on multiple socket handles, via operating system event demultiplexing mechanisms such as `select`, `/dev/epoll`, `WaitForMultipleObjects`, and threads. The following problems make it hard to develop this layer of middleware:
+
++   Hard-coded event demultiplexers. One way to develop an ORB is to hard-code it to use a single event demultiplexing mechanism such as `select`. Relying on one event demultiplexing mechanism is undesirable, however, because no single mechanism is the most efficient for all platforms and application requirements. For example, `WaitForMultipleObjects` is more efficient than `select` on Windows, whereas `/dev/epoll` is a more efficient demultiplexing mechanism than `select` on Linux.
+
++   Tightly coupled event demultiplexing and event handling code. Another way to develop an ORB core is to tightly couple its event demultiplexing code with the code that handles the events, such as the GIOP protocol processing code. However, this prevents the demultiplexing code from being reused as a black box component by other applications that use communication middleware, including Web servers [HPS97] or video-on-demand applications [MSS00]. In addition, if new ORB strategies for threading or request scheduling algorithms are introduced, substantial portions of the ORB core must be rewritten.
+
+How can an ORB implementation decouple itself from a single event demultiplexing mechanism, and decouple its demultiplexing code from its event handling code?
+
+Use a REACTOR (259) to reduce coupling and increase the extensibility of an ORB core by supporting demultiplexing and dispatching of multiple

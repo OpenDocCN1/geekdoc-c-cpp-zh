@@ -1,0 +1,11 @@
+The handle object ensures, transparently, that the shared object is disposed of on behalf of its clients without producing either dangling references or memory leaks.
+
+♦♦♦♦
+
+The handle object's lifecycle methods are responsible for tracking the number of references to, and managing the lifetime of, the shared object. When there are no more references, when a handle itself is about to be destroyed or re-bound to another object, is when the (no longer) shared object can be disposed of. In C++ the operations in question are the constructors, destructor, and assignment operator for the handle.
+
+There are two basic options for implementing handle objects. An Explicitly Counted Object [Hen01b] tracks the references to the shared object via reference counting, so that there is an explicit, physical count. By contrast, Linked Handles [Hen01b] introduces bidirectional links between the handle objects, so that they are aware of both the shared object and other handle objects referring to the shared object. However, Linked Handles cannot be made thread-safe with any kind of reasonable efficiency, so they are not applicable for objects shared between threads.
+
+An explicit count avoids the penalties of linking COUNTING HANDLES and makes the task of checking sharing against a specific limit such as zero simple and explicitly visible. It is easy to determine when a Counting Handle is the last one to point to the shared object and it must delete it upon its own deletion.
+
+There are three placement options for the reference count for an Explicitly Counted Object. An Embedded Count places the counter within the shared object itself. [Hen01b] This option is efficient time-wise and space-wise, requiring only a single heap allocation not much larger than the allocation of an uncounted version of the shared object. If it is impossible, hard, or inappropriate to add an Embedded Count to the shared object, for example if there is no access to its source code, we can introduce a Detached Count, which is a separate object that holds the reference count for the shared object [Hen01b]. A Detached Count does not affect the type of the shared object, and is managed exclusively by the Counting Handles. The Detached Count is created when the shared object is

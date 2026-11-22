@@ -1,0 +1,7 @@
+data. It was also popular in speech recognition applications until appropriate deterministic solutions were discovered.
+
+From a general perspective, BLACKBOARD is a specialized variant of SHARED REPOSITORY, but one that addresses a different set of forces whose resolution requires a different computational approach. Although the applicability of BLACKBOARD is definitely narrower than that of SHARED REPOSITORY, these differences justify its description as a pattern in its own right.
+
+The Shared Repository pattern is also described in Enterprise Integration Patterns [HoWo03], under the name Shared Database. Its focus there is on (enterprise) application integration—in contrast to coordinating the control flow of a data-driven applications, which is the scope of the pattern in the context of our pattern language. As with PIPES AND FILTERS, some sources also see SHARED REPOSITORY as a fundamental style for interprocess communication [Fow03a] [HoWo03] [VKZ04]. We do not share this perspective in the context of our pattern language for distributed computing, and consider the pattern as an approach to partitioning the functionality of an application.
+
+The final pattern we present in this chapter, DOMAIN OBJECT, supports the encapsulation of self-contained responsibilities in an application within a defined software realization. Such encapsulation allows us to address the specific functional, operational, and developmental requirements of this responsibility explicitly, directly, and independently of other DOMAIN OBJECT realizations.

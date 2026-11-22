@@ -1,0 +1,3 @@
+![](bbox=[0.29, 0.1, 0.88, 0.73])
+
+Through Object Manager we offer a different perspective on three overlapping patterns in the documented pattern space: Manager [Som97], Object Lifetime Manager [LGS00], and Resource Lifecycle Manager [POSA3]. All three patterns address important aspects of component and resource management, such as obtaining access to resources and controlling their lifetime. None of the patterns cover

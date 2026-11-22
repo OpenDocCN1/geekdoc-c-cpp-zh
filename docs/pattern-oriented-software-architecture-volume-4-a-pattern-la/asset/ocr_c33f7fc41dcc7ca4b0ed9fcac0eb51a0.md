@@ -1,0 +1,5 @@
+The following diagram outlines a simplified example configuration for the warehouse topology domain object.
+
+![](bbox=[0.1, 0.16, 0.9, 0.57])
+
+Using a BUILDER arrangement to configure concrete instances of the warehouse topology domain object supports simplicity, efficiency, and correctness. Simplicity is supported because neither clients of the warehouse topology nor its domain functionality are responsible for the correctness of the configuration. Instead, there is a separate dedicated entity: the builder. Efficiency is supported because the builder is internal to the warehouse topology domain object, so that the implementation of its configuration process can take advantage from having access to and knowledge of the warehouse topology's concrete design and implementation. Correctness is supported because the builder realizes an explicitly coded and tested configuration strategy that integrates the different configuration options in the right order and the right place.

@@ -1736,6 +1736,7 @@
 +   [OpenACC 并行编程](docs/parallel-programming-with-openacc/README.md)
 +   [实用文本分析的解析模式式（数学、计算、语言与生活：数学语言学与语言理论前沿，1）](docs/parsing-schemata-for-practical-text-analysis-mathematics-com/README.md)
 +   [爱尔兰驾照考试：必备指南](docs/passing-your-driving-test-in-ireland-the-essential-guide/README.md)
++   [模式导向软件架构 第4卷：分布式计算的模式语言](docs/pattern-oriented-software-architecture-volume-4-a-pattern-la/README.md)
 +   [C 模式](docs/patterns-in-c/README.md)
 +   [Paulos：第二部分 8051 实时操作系统](docs/paulos-part-ii-an-8051-real-time-operating-system/README.md)
 +   [Pearson 定制计算机科学（算法设计与 C 语言编程；密苏里大学哥伦比亚分校）](docs/pearson-custom-computer-science-algorithm-design-and-c-progr/README.md)

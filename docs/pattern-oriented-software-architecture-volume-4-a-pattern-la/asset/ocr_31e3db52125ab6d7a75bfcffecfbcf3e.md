@@ -1,0 +1,11 @@
+The domain model serves as the foundation for a system's software architecture, which becomes an expression of the model as it evolves.
+
+❖❖❖
+
+A Domain Model provides the initial step in transforming requirements into a sustainable software architecture and implementation. Defining a precise model for the structure and workflow of an application domain, including their variations, helps to map requirements to concrete software entities and check whether requirements are complete and self-consistent. Missing requirements can be identified, fuzzy requirements clarified, and unnecessary requirements removed. As a result, the responsibilities and boundaries of a system's architecture are scoped properly. A well-formed domain model also makes it easier meet a system's quality of service requirements, because they can be assigned to the specific elements and workflows to which they apply in the model. A domain model also fosters communication between software professionals, domain experts, and customers, because its elements are based on the terminology used in the application domain.
+
+In general, a domain model is created using an appropriate method, such as Domain-Driven Design [Evans03] or Domain Analysis [CLF93]. Several specialized methods support the expression of variabilities in a domain, such as Commonality/Variability Analysis [Cope98] and Feature Modeling [CzEI02]. Domain-specific patterns can further support the creation of a domain model: they offer representations for recurring arrangements of common abstractions and workflows within a domain, including their potential variations. Domain-specific patterns are documented in a variety of domains, such as telecommunication, health care, and corporate finance [Fow97] [Ris01] [PLoPD1] [PLoPD2] [PLoPD3] [PLoPD4] [PLoPD5].
+
+Once the domain model has matured to the point where it adequately portrays the functional responsibilities of an application, as well as their variations, the next step is to transform the model into a concrete architecture that expresses and supports this functionality, and which addresses a range of quality of service requirements such as performance, scalability, availability, adaptability, and extensibility.
+
+Several patterns help to arrange and connect the elements of a domain model to support specific styles of computation. For example,

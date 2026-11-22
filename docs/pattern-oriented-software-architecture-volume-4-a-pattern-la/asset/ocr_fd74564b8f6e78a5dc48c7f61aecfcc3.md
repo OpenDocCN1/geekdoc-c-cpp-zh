@@ -1,0 +1,3 @@
+include what the concepts are about, which other detailed properties should be explored, and—most interestingly—how all the concepts relate to one another to form a consistent and coherent view onto patterns.
+
+We leave the answers to these questions to the next POSA volume, On Patterns and Pattern Languages, which will form the closure of the Pattern-Oriented Software Architecture series. Watch out for it!

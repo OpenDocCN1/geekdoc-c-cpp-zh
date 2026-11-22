@@ -1,0 +1,9 @@
+Clients only communicate with the handle object, which in turn is configured with a body that is an instance of the required implementor class. Method calls on the handle are forwarded to the associated body to perform the implementation. The handle may also be responsible for managing the lifecycle of the body.
+
+♦♦♦♦
+
+Using a Bridge makes clients of an object depend directly only on an interface: the implementation decision and detail is encapsulated. Consequently, clients are unaffected by implementation changes. Similarly, changes in an object's interface do not ripple through to its implementation if the new handle interface can be mapped onto the existing body, for example with an OBJECT ADAPTER (438). This strict separation of concerns can incur a performance overhead, however, due to the additional level of indirection introduced by using BRIDGE. The shorter the execution time of the body, the higher this performance penalty becomes.
+
+Either side of a Bridge structure can be concrete, or based on a class hierarchy. In the latter case, it is often based on two EXPLICIT INTERFACES (281): one for the abstraction hierarchy, one for the implementation hierarchy. Concrete implementations of the body hierarchy are often realized as ENCAPSULATED IMPLEMENTATIONS (313). The handle must choose a suitable, specific concrete implementation for the body, which may be linked dynamically at runtime.
+
+Normally the body instance is exclusive to a given handle, but if it is immutable it can be shared. Sharing is sometimes also used as a space optimization when the cost of modifying the body can be deferred. AUTOMATED GARBAGE COLLECTION (519) helps to prevent the accidental destruction of a body by multiple handle instances. If garbage collection is not supported, the handle can be implemented as a COUNTING HANDLE (522) to keep track of the number of handles using the body.
