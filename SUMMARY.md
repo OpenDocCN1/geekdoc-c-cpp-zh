@@ -1799,6 +1799,7 @@
 +   [.NET 性能高级指南：优化你的 C# 应用](docs/pro-net-performance-optimize-your-c-applications/README.md)
 +   [使用 C++ 进行问题解决、抽象与设计](docs/problem-solving-abstraction-and-design-using-c/README.md)
 +   [C 语言问题解决与程序设计（第7版）](docs/problem-solving-and-program-design-in-c-7th-edition/README.md)
++   [C 语言问题求解与程序设计 全球版](docs/problem-solving-and-program-design-in-c-global-edition/README.md)
 +   [C 语言 问题求解与程序设计 MyProgrammingLab & eText 访问代码 第8版](docs/problem-solving-and-program-design-in-c-with-myprogrammingla/README.md)
 +   [C 和 Python 中的问题解决：编程练习与解决方案，第一部分](docs/problem-solving-in-c-and-python-programming-exercises-and-so/README.md)
 +   [计算机与 C 语言编程解决问题指南](docs/problem-solving-using-computers-and-c-programming/README.md)

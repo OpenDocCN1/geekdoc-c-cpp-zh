@@ -1,0 +1,9 @@
+# FIGURE 1.1
+
+The Intel® Core™ i7 processor chip contains the full circuitry of a central processing unit in an integrated circuit whose small size and low power requirements make it suitable for use in mobile internet devices. (Intel Corporation Pressroom Photo Archives)
+
+![](bbox=[0.28, 0.11, 0.92, 0.52])
+
+computer chip (processor chip) a silicon chip containing the circuitry for a computer processor
+
+Using today's technology, the entire circuitry of a computer processor can be packaged in a single electronic component called a computer or processor chip (Fig. 1.1), which is less than one-fourth the size of a standard postage stamp. Their affordability and small size enable computer chips to be installed in watches, cellphones, GPS systems, cameras, home appliances, automobiles, and, of course, computers. Today, a common sight in offices and homes is a personal computer, which can cost less than $500 and sit on a desk (Fig. 1.2a) and yet has as much computational power as one that 40 years ago cost more than $100,000 and filled a 9-by-12-foot room. Even smaller computers can fit inside a briefcase or purse (Fig. 1.2b, c) or your hand (Fig. 1.2d). Modern computers are categorized according to their size and performance. Personal computers, shown in Fig. 1.2, are used by a single person at a time. Large real-time transaction processing systems, such as ATMs and other banking networks, and corporate reservations systems for motels, airlines, and rental cars use mainframes, very powerful and reliable computers. The largest capacity and fastest computers are called supercomputers and are used by research laboratories and in computationally intensive applications such as weather forecasting.
