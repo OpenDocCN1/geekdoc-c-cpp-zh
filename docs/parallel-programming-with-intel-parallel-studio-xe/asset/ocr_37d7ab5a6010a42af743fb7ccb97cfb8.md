@@ -1,0 +1,17 @@
+two clues by a call to `addClues()`, with the number of successfully generated puzzles being returned. The `omp_log` variable points to a file that is used to store each new “thirty-niner” that is generated.
+
+At line 2, the OpenMP run time creates a pool of threads (as explained in Chapter 7). By default, the number of threads is the same number as the number of hardware threads the environment can support, although the programmer can override this.
+
+The code between lines 4 and 13 will run on just one thread. The enclosed loop is responsible for creating a number of tasks that will be run in parallel, with each thread running one task at a time. At line 8, an OpenMP task is created on each iteration of the loop. The tasks are free to start execution straight away. Variables outside the parallel region, which is defined by the first pair of braces, are visible to all threads by default. To make a thread have a private instance of such a variable, you use the `private` or `firstprivate` keyword. In line 2, the `shared` keyword is redundant, because the default behavior of OpenMP is that all data is shared. The `shared` keyword is added here as a reminder to the programmer that the variables `omp_log` and `node` can be accessed by all the threads.
+
+Adding `firstprivate` at line 8 causes the OpenMP run time to create private copies of the variables `omp_log` and `node` for each created task. A `firstprivate` variable differs from a `private` variable in that a `firstprivate` variable is automatically initialized with the values from the shared variable, whereas a `private` variable is uninitialized.
+
+There is an implicit barrier at line 13: the end of the `omp single` thread. To allow the single thread to be made available to execute some of the newly created OpenMP tasks, the `nowait` keyword has been added at line 4. Without this knowledge, once the single thread had completed creating the OpenMP tasks, it would simply sit at line 13 until all the other threads have completed their execution. By adding `nowait`, the efficiency of the threaded execution is improved by making the single thread available for joining in executing the tasks.
+
+# The Results
+
+Once the parallel code was added to the project, it was rewarding to see that on a quad-cored machine running hyper-threading, which can support 12 hardware threads, all 12 hardware threads were kept busy. Figure 13-7 shows that with the parallelism implemented in the code, each hardware thread ran at 100 percent. However, it should be emphasized here that the goal is to reduce overall time, not just to increase CPU utilization.
+
+One of the most difficult aspects of adding OpenMP was grasping how variables were treated. Much of the time taken was used in reworking the code so that there was less need to share data between the different running tasks. Some effort was also spent on reducing the number of dependencies between loops so that they could be easily parallelized. Adding the parallelism took about two weeks of work, which felt like a lot of effort at the time, but in relation to the length of the project, the time was fairly short.
+
+As a result of the work done, three new “thirty-niners” were discovered, as shown in Figure 13-8.
