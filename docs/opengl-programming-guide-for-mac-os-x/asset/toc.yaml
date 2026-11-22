@@ -1,0 +1,62 @@
+level_changes:
+- line: 352
+  before: 2
+  after: 1
+- line: 354
+  before: 3
+  after: 2
+- line: 640
+  before: 2
+  after: 1
+- line: 1256
+  before: 2
+  after: 1
+- line: 1705
+  before: 2
+  after: 1
+- line: 2062
+  before: 2
+  after: 1
+- line: 2063
+  before: 3
+  after: 2
+- line: 2464
+  before: 2
+  after: 1
+- line: 3103
+  before: 2
+  after: 1
+- line: 3638
+  before: 2
+  after: 1
+- line: 3639
+  before: 3
+  after: 2
+text_changes:
+- line: 59
+  before: 性能调制可让您的应用程序提供卓越的用户体验
+  after: 性能调优可让您的应用程序提供卓越的用户体验
+- line: 1773
+  before: 仅在数据更改时更新OpenGL内容
+  after: 仅在数据更改时更新 OpenGL 内容
+- line: 1782
+  before: 清单8-1 设置Core Video显示链接
+  after: 清单 8-1 设置Core Video显示链接
+- line: 1849
+  before: 清单8-2 设置同步
+  after: 清单 8-2 设置同步
+- line: 1868
+  before: 有效使用glFlush
+  after: 有效使用 glFlush
+- line: 1877
+  before: 避免查询OpenGL状态
+  after: 避免查询 OpenGL 状态
+- line: 2361
+  before: 列表 9-5 将顶点数组范围扩展与动态数据一起使用
+  after: 清单 9-5 将顶点数组范围扩展与动态数据一起使用
+- line: 2386
+  before: 列表 9-6 将顶点数组范围扩展与静态数据一起使用
+  after: 清单 9-6 将顶点数组范围扩展与静态数据一起使用
+- line: 3103
+  before: 第11章 使用着色器自定义OpenGL管线
+  after: 第 11 章 使用着色器自定义 OpenGL 管线

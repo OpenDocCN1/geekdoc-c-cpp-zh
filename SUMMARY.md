@@ -1711,6 +1711,7 @@
 +   [天与地：教皇方济各论21世纪信仰、家庭与教会](docs/on-heaven-and-earth---pope-francis-on-faith-family-and-the-c/README.md)
 +   [论天地：方朗济教皇谈21世纪的信仰、家庭与教会](docs/on-heaven-and-earth-pope-francis-on-faith-family-and-the-chu/README.md)
 +   [C++ 面向对象编程实战](docs/oops-with-c-programming/README.md)
++   [Mac OS X 的 OpenGL 编程指南](docs/opengl-programming-guide-for-mac-os-x/README.md)
 +   [操作系统：三个部分](docs/operating-systems-three-easy-pieces/README.md)
 +   [优化 C++：提升性能的实证技术](docs/optimized-c-proven-techniques-for-heightened-performance/README.md)
 +   [C++ 软件优化](docs/optimizing-software-in-c/README.md)

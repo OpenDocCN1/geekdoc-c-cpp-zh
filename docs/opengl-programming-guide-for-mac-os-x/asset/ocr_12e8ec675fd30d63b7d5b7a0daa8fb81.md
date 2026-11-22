@@ -1,0 +1,1 @@
+> **Important:** Your application may not use any of the deprecated attributes in conjunction with a profile other than the legacy profile; if you do, pixel format creation fails.
