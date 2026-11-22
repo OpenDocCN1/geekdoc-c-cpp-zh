@@ -1,0 +1,279 @@
+
+## • B •
+
+- Back button, Xcode Text Editor navigation bar, 53
+- base class abstract, 241 defined, 238 initializing instance variables, 280–281 initializing objects, 276–277 invoking init method, 278–280 multiple inheritance, 240 self statement and, 281–287 specifying, 149 Transaction, 242–245
+- Behaviors pane, Xcode Preferences window, 51–52
+- binary arithmetic, 92 bits, 17, 92
+- bitwise operators & operator, 93 ^ operator, 93 | operator, 93 ~ operator, 93 << operator, 93 >> operator, 93 overview, 92
+- Boolean values, 99–103 break statement, 218, 230
+- Breakpoint navigator, Xcode Navigator area, 36
+- breakpoints Debugged and, 204–207 default, 45
+- Breakpoints button, Xcode toolbar, 38, 45 Build Settings tab, Xcode Project editor, 40–41
+- building applications main.m file and, 47–50 overview, 45–47 bytes, 17, 75
+
+## • C •
+
+- C arrays expanding to multidimensional arrays, 191–192 main function, 192 overview, 190–191
+- .c file extension, 44 C structures, storing pointers in Objective-C objects in, 298 call stacks, 36, 201–202 calling functions, 127–128 case sensitivity debugging, 422 identifiers, 79 readability and, 78
+- cast (()) operator, 97
+- categories defined, 358 defining informal protocols, 371 naming, 172 overview, 366–370 using, 371
+- central processing unit (CPU), 16 char data type, 76 child class, 240 class definition, 147 class diagram, 238–239 class interface @end compiler directive, 155 @class compiler directive, 150–151 @class statement, 244
+- classes accessing instance variables from, 314–316 adding methods to, 367 adopting protocols, 364–366 building and running applications, 164 child, 240 coding functionality in main function declaring local variables, 160 instantiating object, 160–162 overview, 160 sending messages to objects, 162–163 designated initializer, 287 extending program, 164–165 id built-in type, 173
+  - implementation adding implementation compiler directive, 156–157 defining createBudget: method, 157–158 defining rest of methods, 158–159 overview, 156
+  - interface
+    - declaring class interface, 149–155
+    - overview, 148–149
+    - scoping instance variables, 155–156
+  - naming conventions, 172–173
+  - nil built-in type, 173
+  - building, 145–146
+  - overview, 145
+  - subclasses
+    - adding files for, 245–246
+    - defined, 238
+    - implementing new, 246–247
+  - superclasses
+    - abstract, 241
+    - defined, 238
+    - initializing instance variables, 280–281
+    - initializing objects, 276–277
+    - invoking init method, 278–280
+    - multiple inheritance, 240
+    - self statement and, 281–287
+    - specifying, 149
+    - Transaction, 242–245
+  - using multiple files, 165–172
+- closing brace (}), 130, 152–153
+- Cocoa framework
+  - class template, 168
+  - container classes, 182–184
+  - dealloc message, 292
+  - designated initializer, 287–288
+  - dictionaries, 326
+  - informational protocols, 371
+  - MVC design pattern, 113, 255–257
+  - overview, 9–10
+  - plists, 325–326
+  - prefixes, 110
+  - reference counting, 292
+  - replace message, 293
+  - replacing numbers with objects, 176–178
+  - saving objects as objects, 356
+- code folding, Xcode Text Editor, 53
+- Code Sense, Xcode Text Editor, 53
+- colon (:), 153
+- Colors window, Attributes Inspector, 382–383
+- comma (,) operator, 96–97, 223
+- Command Line Tool, Xcode application, 28–29
+- commenting code, 91
+- Company Identifier, 375
+- compiled applications, 44
+- compiler
+  - customizing warnings, 59
+  - declaring data structures, 117
+  - defined, 12, 14
+  - informing about ownership when using Core Foundation-type objects, 299
+  - warnings, 90
+- compiler directives
+  - @end, 155
+  - @implementation, 156–157, 166
+  - @interface, 150–151, 166
+  - preprocessor, 74
+  - @private, 155–156
+  - @protected, 155–156
+  - @public, 155–156
+  - scoping instance variables, 155
+  - statements and, 74
+  - @synthesize, 393
+- composition technique, 257
+- compound assignment operators
+  - &= operator, 93
+  - *= operator, 93
+  - /= operator, 93
+  - ^= operator, 93
+  - |= operator, 93
+  - += operator, 93
+  - <<= operator, 93
+  - -= operator, 93
+  - >>= operator, 93
+  - exactness, using, 94–95
+- exception programming
+  - programming
+    - Objective-C
+      - overview, 17–18
+      - reserved keywords, 109–110
+      - running program in runtime environment, 19
+      - storing pointers in, 298
+      - suite of development tools, 20
+      - understanding programming languages, 18–19
+      - using frameworks and libraries, 19–20
+      - Version 2.0, 20
+      - Xcode 4.4, 20
+    - object-oriented language
+      - creating program, 14–15
+      - overview, 14
+      - running program, 15–17
+      - overview, 9–10
+      - recipe comparison, 10–14
+- conditional (?) operator, 104
+- conditions, 223
+- configurations, Xcode, 33
+- Console Pane scope bar, Xcode Debug area, 37
+- const variables, 107
+- constants
+  - declared, 108–109
+  - defined, 108–109
+  - overview, 106–107
+- container classes, 182–184
+- containers, plists, 325
+- content editors, Xcode Editor area, 36
+- content engine, 113, 256
+- content-based help, Xcode, 40–41
+- Continue option, Debugger area, 206
+- continue statement, 230
+- control statements
+  - journal statements, 230
+  - overview, 74
+  - switch statements, 216–220, 231–232
+  - transaction objects and
+    - adding Transaction class, 213–216
+    - managing, 213
+    - overview, 212
+- controller objects, MVC, 256–257
+- copy message, 292
+- Core Data model editor, Xcode, 36
+- Core Foundation-type objects, 299
+- count array method, 184, 327
+- counter, 223
+- counting, reference
+  - ARC
+    - autorelease message, 297–298
+    - converting non-ARC code to, 300–305
+    - informing compiler about ownership when using Core Foundation-type objects, 299
+    - memory management and, 426–427
+    - naming conventions, 299–300
+    - overview, 296–297
+    - release message, 297–298
+    - retain message, 297–298
+    - storing pointers in Objective-C objects in C structures, 298
+    - using @autoreleasepool keyword, 299
+  - overview, 292–296
+- Cox, Brad, 66
+- .cpp file extension, 44
+- CPU (central processing unit), 16
+- createBudget: method, implementation, 157–158
+- customizing
+  - compiler warnings, 59
+  - user-interface objects, 321
+  - Xcode, 50–52
+
+## • D •
+
+- data
+  - accessing with pointers, 105–106
+  - application-based
+    - overview, 323–324
+    - plists, 324–326
+  - declared properties
+    - accessing instance variables from within class, 314–316
+    - adding, 311–312
+    - implementing, 312–314
+    - overview, 311
+  - dictionaries
+    - creating, 327–329
+    - keys and values, 326–327
+    - overview, 326
+  - dictionaries of dictionaries
+    - creating complex plists, 337–342
+    - managing, 343–345
+    - overview, 337
+  - getting from objects
+    - overview, 309–310
+    - using accessors, 316–320
+  - overview, 323
+  - plists
+    - adding new entry, 345–347
+    - creating, initializing, and using symbol string, 336–337
+    - creating mutable dictionary, 335–336
+    - overview, 326–332
+    - updating dictionary, 347–352
+    - view, 332–335
+  - properly using properties, 320–322
+  - saving in separate file, 352–355
+  - saving objects, 356
+- data structures
+  - defined data types, 119–122
+  - defining and declaring, 116–119
+  - extensibility and enhanceability, 142–143
+- data types
+  - char, 76
+  - creating with enumerations, 133–134
+  - defined, 119–122
+  - double, 76
+  - float, 76
+  - int, 76
+  - long int, 77
+  - long long int, 77
+  - short int, 77
+  - signed, 77–78
+  - typedef
+    - defining, 119–120
+    - updating code to use, 120–122
+  - unsigned, 77–78
+  - variables, 76–78
+- dealloc message, 292
+- Debug area button, Xcode View selector, 34
+- Debug area, Xcode Workspace window, 37
+- Debug navigator, Xcode Navigator area, 36
+- Debugging
+  - breakpoints, 204–207
+  - features, 422–423
+  - Fix-it feature, 196–197
+  - Live Issues feature, 196–197
+  - logic errors, 198–200
+  - overview, 193, 200–203
+  - runtime errors, 197–198
+  - Static Analyzer, 207–209
+  - syntax errors, 194–196
+  - using when building and running program, 49–50
+- debugging
+  - case sensitivity, 422
+  - compiler warnings, 422
+  - dialing wrong number, 423
+  - errors following syntax error, 422
+  - handling logic errors, 424
+  - in development, 424
+  - making use of debugger features, 422–423
+  - messages to nil object, 423
+  - NSLog, 423
+  - overview, 421
+  - semicolons, 421
+- declarations, 74, 80
+- declared constants (const), 107
+- declared properties
+  - accessing instance variables from within class, 314–316
+  - adding, 311–312
+  - implementing, 312–314
+  - overview, 311
+- declaring
+  - class interface
+    - @end compiler directive, 155
+    - instance variables, 152
+    - @interface compiler directive, 150–151
+    - methods, 152–155
+    - overview, 149–150
+  - data structures, 116–119
+  - local variables, 160
+  - protocols, 359–360
+  - prototypes, function, 134–136
+  - variables, 75
+- decrement (--) operator, 95–96, 105
+- defined constants (#define), 108–109
+- defined data types, 119–122
+- defining
+  - createBudget: method, implementation, 157–158
+  - data structures, 116–119
+  - implementation methods, 158–159
+  - informal protocols, 371
+  - typedef data type, 119–120
