@@ -1687,6 +1687,7 @@
 +   [Objective-C](docs/objective-c/README.md)
 +   [Objective-C 与 iOS 编程：Apple iPhone 和 iPad 应用开发简易方法](docs/objective-c-and-ios-programming-a-simplified-approach-to-dev/README.md)
 +   [Objective C 高级指南](docs/objective-c-big-need-ranch-guides/README.md)
++   [Objective-C 基于印刷版本记录的描述 - 包含索引](docs/objective-c-description-based-on-print-version-record---incl/README.md)
 +   [Objective-C 开发者参考 (Developer Reference #29)](docs/objective-c-developer-reference-29/README.md)
 +   [Objective-C 入门指南](docs/objective-c-for-absolute-beginners/README.md)
 +   [iPhone 开发者者的 Objective-C 入门指南](docs/objective-c-for-iphone-developers-a-beginners-guide/README.md)
