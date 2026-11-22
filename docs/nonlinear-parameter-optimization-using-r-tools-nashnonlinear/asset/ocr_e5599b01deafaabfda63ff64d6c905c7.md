@@ -1,0 +1,11 @@
+# John C. Nash
+
+# NONLINEAR
+
+# PARAMETER
+
+# OPTIMIZATION
+
+# USING R TOOLS
+
+# WILEY

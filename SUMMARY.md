@@ -1643,6 +1643,7 @@
 +   [非线性微分方程与动力系统（科学与技术的数学与物理）](docs/non-linear-differential-equations-and-dynamical-systems-math/README.md)
 +   [非线性微分方程与动力学系统：轨迹与振荡轨迹的常微分方程](docs/non-linear-differential-equations-and-dynamical-systems-ordi/README.md)
 +   [使用 R 工具的非线性参数优化](docs/nonlinear-parameter-optimization-using-r-tools/README.md)
++   [R 工具非线性参数优化使用指南](docs/nonlinear-parameter-optimization-using-r-tools-nashnonlinear/README.md)
 +   [非线性规划：理论与算法 [解答手册] 非线性规划：理论与算法 解答手册](docs/nonlinear-programming-theory-and-algorithms-solutions-manual/README.md)
 +   [R 非线性时间序列分析](docs/nonlinear-time-series-analysis-with-r/README.md)
 +   [非线性波动方程：解析与计算技术：AMS 专题会议 非线性波与可积系统 2013年4月13-14日 ... Boulder, CO (当代数学)](docs/nonlinear-wave-equations-analytic-and-computational-techniqu/README.md)
