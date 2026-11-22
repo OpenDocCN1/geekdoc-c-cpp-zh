@@ -1715,6 +1715,7 @@
 +   [操作系统：三个部分](docs/operating-systems-three-easy-pieces/README.md)
 +   [牙科光学相干断层扫描：从科学发展到临床应用](docs/optical-coherence-tomography-in-dentistry-scientific-develop/README.md)
 +   [优化 C++：提升性能的实证技术](docs/optimized-c-proven-techniques-for-heightened-performance/README.md)
++   [C++ 优化指南](docs/optimizing-c-plus-plus/README.md)
 +   [C++ 软件优化](docs/optimizing-software-in-c/README.md)
 +   [Oracle 嵌入式编程与应用开发](docs/oracle-embedded-programming-and-application-development/README.md)
 +   [Oracle SQL Developer Data Modeler 数据库设计精通 (Oracle Press)](docs/oracle-sql-developer-data-modeler-for-database-design-master/README.md)
