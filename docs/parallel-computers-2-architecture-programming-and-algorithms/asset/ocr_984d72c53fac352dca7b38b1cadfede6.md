@@ -1,0 +1,9 @@
+![](bbox=[0.3, 0.11, 0.75, 0.34])
+
+FIGURE 3.26 Storage scheme using a prime number of memory banks (five), which gives conflict-free access to all linear subarrays (rows, columns etc) of the 4 x 4 matrix, provided that successive elements are not separated by five.
+
+that were current at that time, when logic was relatively very fast and expensive, and storage was relatively slow and inexpensive. These constraints resulted in the word-organised processor – memory structure (the so called von Neumann architecture), which kept the expensive parts busy (i.e. the processors built from vacuum tubes).
+
+In modern computer design, both memory and logic are now cheap and the critical component has become the wire or interconnect. Many hundreds of thousands of transistors are routinely designed into custom vlsi circuits and will probably be pushing into the millions in the near future. Certainly circuits with in excess of one million transistors have already been fabricated (see Chapter 6). Because memory and logic can now be made using the same technology, the speed and costs are comparable; indeed it is very desirable to integrate memory and logic onto the same chip. These new technological factors require architectures with an equal balance between processing and memory and, moreover, require the components separated in the von Neumann architecture to be much more closely integrated.
+
+The processor array, and to some extent the multiprocessor system, has taken an alternative evolutionary path to the conventional von Neumann processor in that many processors cooperate on a single problem, each accessing data from its own memory. It should be noted that with a full permutation switch between processors and memories, the notion of ownership may take on a very temporary nature! The grid-connected simd computer

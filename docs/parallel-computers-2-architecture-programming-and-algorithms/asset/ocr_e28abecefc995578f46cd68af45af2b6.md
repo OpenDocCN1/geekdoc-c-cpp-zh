@@ -1,0 +1,9 @@
+host and microcontroller. Each call to a microroutine, called micro-instruction by Hillis (1985), may require a few or many thousands of clock cycles, depending on the data to be processed. When branching on array-supplied data in the host, the FIFO buffers must of course be flushed.
+
+Each processor cell in the CM-1 typical of many bit-serial array designs and is illustrated in figure 3.56. The basic operation of the cell is a five-address operation with two sources and the destination bits coming from and going to external memory. These are addressed by two 12-bit fields, with the destination sharing an address with one of the source operands. Three further four-bit addresses provide a source and destination flag register for input and output from the ALU; these addresses are provided to the PE chip. A final four-bit address specifies which of the flag registers should be used as a conditional or activity flag. Three clock cycles are required for the sequence comprising this operation. Two eight-bit global control fields completely specify one of the 256 boolean functions possible, with three boolean inputs for each of the outputs. Local on/off control can be provided by any of the 16 processor flags and a sum tree provides a logical OR of a signal from each processor in the array.
+
+One of the major shortcomings of the connection machine design is the under-exploitation of the mass of wire which comprises the hypercube network. It can be argued that wiring is the most costly component in modern VLSI-based systems. The router on the connection machine routes data in cycles, where each cycle proceeds to send a message in each of the dimensions in sequence. This means only 1/12 of the wire is ever being used. It is obvious
+
+![](bbox=[0.33, 0.6, 0.68, 0.83])
+
+FIGURE 3.56 The connection machine processing element. The ALU can yield two outputs, each of which can be one of the 256 three-input boolean functions.

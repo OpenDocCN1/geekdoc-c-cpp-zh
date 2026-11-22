@@ -1,0 +1,15 @@
+complexity, but for an effective system there must be a balance of load between communication and processing and, as indicated above, this load balancing is biased against communication as the degree of replication increases.
+
+Generally the most efficient replicated systems either communicate data or programs between processors, whichever requires the least bandwidth. For example, if two processors need to enter into a sustained communication with each other, it may well be appropriate for the code of each processor to gravitate to each other, rather than for data to be passed between them. In simd machines of course it is only necessary to pass data.
+
+# (iii) Control flow
+
+Considering just control flow architectures, there is still a wide choice in the implementation of control strategy in a replicated system. For example, if we use a single central controller for all processors, then we have a simd machine. The 'alternative' is to make each processor obey its own instruction stream by giving it an autonomous controller. If this is the case, then we have the mimd machine in Flynn's categorisation. However, between these two extremes lies a whole range of control strategies.
+
+Consider the following example: at one level of a given architecture we may find an array of processors under mimd control, but each 'processor' may also contain an array of processors under simd control. This structure has been proposed by a number of designers (Pease 1977, Jeshop 1986a, b, c, Lea 1986).
+
+Alternatively, consider the case where we have a single central controller which provides most of each control word for a simd array, but where each of the processors may also provide local control information, depending on local conditions. Most simd computers provide at least a rudimentary amount of control at the processor level, although this is usually restricted to an on/off switch. In other arrays more control fields have been devolved to the processors, while maintaining overall synchronisation and sequencing centrally. If such an array has a significant amount of local control it is said to be adaptive. An example of an adaptive array is considered in §3.5.4.
+
+The control of an array may also have a number of levels; indeed this technique is often used to combat complexity in control unit design. It is possible that at one level the array may be synchronised, under the control of a single instruction stream, but that at lower levels (microcode for example) different instruction sequences may be obeyed. Thus, depending on local state, the local microcontroller may take autonomous action, albeit in response to an identical broadcast instruction. Such a system was proposed by Pease (1977) and implemented in Baba (1987).
+
+In reality these decisions related to control and illustrated by the examples above are merely engineering decisions based on the implementation

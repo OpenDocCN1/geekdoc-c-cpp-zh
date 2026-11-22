@@ -1,0 +1,7 @@
+![](bbox=[0.16, 0.1, 0.86, 0.46])
+
+FIGURE 2.27 cont. (b) General view of the ETA10 installation at Florida State University, Tallahassee, which was installed in January 1987. Each of the two low cabinets at the front holds four CPUs, each with 4 Mword of local memory. The large shared memory of up to 256 Mword and the I/O units are contained in the taller cabinet behind.
+
+each ETA10 CPU on triadic operations is 800 Mflop/s in 64-bit working and 1600 Mflop/s in 32-bit working, which corresponds to a clock period of 5 ns. This is a four-fold increase in performance over the CYBER 205 with its 20 ns clock. The peak performance of the complete eight-CPU system is, therefore, 12.8 Gflop/s in 32-bit mode, thus reaching the company's goal. The first machines will, however, have a clock period of 7 ns.
+
+Each CPU is connected to the shared memory by a separate high-speed cpu port with a bandwidth of one 64-bit word per clock period (200 Mword/s or 12.8 Mbit/s). This is 1/6 of the data rate required to drive the two arithmetic pipelines of the cpu directly from the shared memory, hence it is assumed that substantial calculations are performed within a cpu using its local memory, before results are returned to shared memory. The Communication Buffer is a high-speed, one million word memory used to communicate, coordinate and synchronise the multiprocessor activity. Input and output are performed via 18 slower I/O ports with a bandwidth of 400 Mbit/s. Each I/O port contains up to eight functional units, each

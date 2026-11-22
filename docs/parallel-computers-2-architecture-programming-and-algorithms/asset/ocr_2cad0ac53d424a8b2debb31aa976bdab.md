@@ -1,0 +1,15 @@
+Some particular cases of interest are:
+
++   \(\alpha = 2, t = 3, b = 8, \text{bits} = 9, n = 16, n^{-1} = 2^8 + 1 - 2^4,\) (5.111a)
++   \(\alpha = 2, t = 4, b = 16, \text{bits} = 17, n = 32, n^{-1} = 2^{16} + 1 - 2^{11},\) (5.111b)
++   \(\alpha = 2, t = 5, b = 32, \text{bits} = 33, n = 64, n^{-1} = 2^{32} + 1 - 2^{26},\) (5.111c)
++   \(\alpha = 2, t = 6, b = 64, \text{bits} = 65, n = 128, n^{-1} = 2^{64} + 1 - 2^{57}.\) (5.111d)
+
+The number theoretic transform can be performed on real variables if they are first scaled to the allowed integer range, and then discretised to the nearest integer value. In this case the discretisation error is about \(2^{-b}\), and for higher accuracy one must use larger \(b\). If the length of the transform is then too long, it may be halved by squaring \(\alpha\); then \(\alpha = 4, n = b\) and \(n^{-1} = F_t - 2^{b-t}\). For example,
+
+\(\alpha = 4, t = 6, b = 64, \text{bits} = 65, n = 64, n^{-1} = 2^{64} + 1 - 2^{58},\) (5.111a)
+
+and by repeating the process
+\(\alpha = 16, t = 6, b = 64, \text{bits} = 65, n = 32, n^{-1} = 2^{64} + 1 - 2^{59}.\) (5.111b)
+
+In this way it should be possible to choose a precision \(b\), transform length \(n\) and root of unity \(\alpha\), suitable for most circumstances. The usefulness of the Fermat number transform depends critically on the efficiency with which the necessary arithmetic modulo \(F_t\) can be performed. Many computers perform two's complement arithmetic which in \(b\) bits is arithmetic modulo \(2^b = F_t - 1\). To convert this to arithmetic modulo \(F_t\), we must subtract one from the sum of two numbers whenever a carry is detected from the highest-order bit, except in the case when bits 0 to \(b-1\) are all zero. This latter case is a valid result and represents \(2^b\) or \(-1 \mod F_t\). If the computer only has \(b\) bits in its integer number representation some other method, such as an auxiliary logical variable associated with each number, must be used to represent this number. Similarly we must add one to the two's complement negative of a number, or to the difference of two numbers if the result is negative. Multiplication by an arbitrary number modulo \(F_t\) is performed by subtracting the high-order \(b\) bits of the \(2b\)-bit product from the lower-order \(b\) bits. Note that \(F_t = 2^b + 1\) contains only two bits, a one in the least-significant-bit position of the low-order \(b\) bits and a one in the least-significant-bit position of the high-order \(b\) bits. Thus the above operation is the same as normalising the product to the allowed integer range by subtracting \(F_t\) until the high-order bits are all zero. Again a special case must be made for the occurrence of \(2^b\) and for multiplying by \(2^b\). Multiplying by powers of \(\alpha\) is performed by shifting followed by normalisation as described above.
