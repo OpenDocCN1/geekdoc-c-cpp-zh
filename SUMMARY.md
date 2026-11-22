@@ -1673,6 +1673,7 @@
 +   [C 面对象编程使用指南](docs/object-oriented-programming-using-c--2/README.md)
 +   [C++ 和 Java 面向对象编程使用指南](docs/object-oriented-programming-using-c-and-java/README.md)
 +   [C++ 面向对象编程](docs/object-oriented-programming-with-c/README.md)
++   [C+ 2 面向对象编程](docs/object-oriented-programming-with-c-2/README.md)
 +   [C++ 面向对象编程](docs/object-oriented-programming-with-c-2140705-darshan-all-unit/README.md)
 +   [C++ 面向对象编程 2/e](docs/object-oriented-programming-with-c-2e/README.md)
 +   [C++ 面向对象编程 8th 版](docs/object-oriented-programming-with-c-8th-edition/README.md)
