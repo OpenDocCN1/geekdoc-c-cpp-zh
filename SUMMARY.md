@@ -1706,6 +1706,7 @@
 +   [Objective-C：快速启动指南](docs/objective-c-visual-quickstart-guide-visual-quickstart-guides/README.md)
 +   [Objective-C Pocket手册：[针对 Mac OS X 10.7 和 iOS 5 的新版本并支持 ARC 机制已更新]](docs/objective-c-карманный-справочник-обновлено-с-учетом-новой-ве/README.md)
 +   [Octa Marathon题库：C++认证专业程序员：最后时刻指南](docs/octa-marathon-dump-c-certified-professional-programmer-last-/README.md)
++   [ODS 技巧：SAS 输出增强指南](docs/ods-techniques-tips-for-enhancing-your-sas-output/README.md)
 +   [论天地：方朗济教皇谈21世纪的信仰、家庭与教会](docs/on-heaven-and-earth-pope-francis-on-faith-family-and-the-chu/README.md)
 +   [C++ 面向对象编程实战](docs/oops-with-c-programming/README.md)
 +   [操作系统：三个部分](docs/operating-systems-three-easy-pieces/README.md)

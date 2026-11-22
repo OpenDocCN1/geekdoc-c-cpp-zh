@@ -1,0 +1,194 @@
+level_changes:
+- line: 85
+  before: 3
+  after: 2
+- line: 108
+  before: 2
+  after: 1
+- line: 116
+  before: 2
+  after: 1
+- line: 140
+  before: 3
+  after: 2
+- line: 144
+  before: 3
+  after: 2
+- line: 223
+  before: 3
+  after: 2
+- line: 229
+  before: 3
+  after: 2
+- line: 1184
+  before: 2
+  after: 1
+- line: 1739
+  before: 2
+  after: 1
+- line: 1765
+  before: 3
+  after: 2
+- line: 1769
+  before: 3
+  after: 2
+- line: 1843
+  before: 3
+  after: 2
+- line: 1916
+  before: 3
+  after: 2
+- line: 2717
+  before: 2
+  after: 1
+- line: 2745
+  before: 3
+  after: 2
+- line: 2751
+  before: 3
+  after: 2
+- line: 2758
+  before: 3
+  after: 2
+- line: 2764
+  before: 3
+  after: 2
+- line: 2775
+  before: 3
+  after: 2
+- line: 2779
+  before: 3
+  after: 2
+- line: 2843
+  before: 3
+  after: 2
+- line: 3125
+  before: 1
+  after: 2
+- line: 3186
+  before: 1
+  after: 2
+- line: 3236
+  before: 1
+  after: 2
+- line: 3483
+  before: 2
+  after: 1
+- line: 3500
+  before: 3
+  after: 2
+- line: 3538
+  before: 3
+  after: 2
+- line: 3542
+  before: 3
+  after: 2
+- line: 3608
+  before: 3
+  after: 2
+- line: 3701
+  before: 3
+  after: 2
+- line: 3705
+  before: 3
+  after: 2
+- line: 4035
+  before: 2
+  after: 1
+- line: 4056
+  before: 3
+  after: 2
+- line: 4060
+  before: 3
+  after: 2
+- line: 4064
+  before: 3
+  after: 2
+- line: 4068
+  before: 3
+  after: 2
+- line: 4072
+  before: 3
+  after: 2
+- line: 4076
+  before: 3
+  after: 2
+- line: 4095
+  before: 3
+  after: 2
+- line: 4390
+  before: 3
+  after: 2
+- line: 4414
+  before: 3
+  after: 2
+- line: 4432
+  before: 3
+  after: 2
+- line: 4438
+  before: 2
+  after: 1
+- line: 4456
+  before: 3
+  after: 2
+- line: 4460
+  before: 3
+  after: 2
+- line: 4507
+  before: 3
+  after: 2
+- line: 5151
+  before: 2
+  after: 1
+- line: 5153
+  before: 3
+  after: 2
+- line: 5157
+  before: 3
+  after: 2
+- line: 5173
+  before: 3
+  after: 2
+- line: 5199
+  before: 3
+  after: 2
+- line: 5278
+  before: 3
+  after: 2
+text_changes:
+- line: 1482
+  before: 图3.9：使用Base.Template.Table创建交替行颜色
+  after: 图 3.9：使用Base.Template.Table创建交替行颜色
+- line: 1585
+  before: 图3.10：使用报告编写接口生成的输出
+  after: 图 3.10：使用报告编写接口生成的输出
+- line: 1612
+  before: 图3.11：PROC ODSLIST输出
+  after: 图 3.11：PROC ODSLIST输出
+- line: 1629
+  before: 图3.12：使用SAS表达式的PROC ODSLIST输出
+  after: 图 3.12：使用SAS表达式的PROC ODSLIST输出
+- line: 1668
+  before: 图3.13：来自PROC ODSLIST的嵌套列表
+  after: 图 3.13：来自PROC ODSLIST的嵌套列表
+- line: 3119
+  before: 图5.5：使用Web字体的ODS HTML输出
+  after: 图 5.5：使用Web字体的ODS HTML输出
+- line: 3180
+  before: 图5.6：为您的ODS HTML添加JavaScript效果
+  after: 图 5.6：为您的ODS HTML添加JavaScript效果
+- line: 4003
+  before: 图6.11：PDFPAGEVIEW设置为ACTUAL的ODS PDF
+  after: 图 6.11：PDFPAGEVIEW设置为ACTUAL的ODS PDF
+- line: 4009
+  before: 图6.12：PDFPAGEVIEW设置为FITPAGE的ODS PDF
+  after: 图 6.12：PDFPAGEVIEW设置为FITPAGE的ODS PDF
+- line: 4124
+  before: 图7.1：在TAGSETS.EXCELXP中使用本机Excel格式
+  after: 图 7.1：在TAGSETS.EXCELXP中使用本机Excel格式
+- line: 4147
+  before: 图7.2：在TAGSETS.MSOFFICE2K中使用本机Excel格式
+  after: 图 7.2：在TAGSETS.MSOFFICE2K中使用本机Excel格式
+- line: 4035
+  before: 第7章：Excel技巧
+  after: 第 7 章：Excel 技巧
