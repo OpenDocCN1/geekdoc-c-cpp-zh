@@ -1660,6 +1660,7 @@
 +   [C++ 面向对象编程简化](docs/object---oriented-programming-c-simplified/README.md)
 +   [Scala 面对象、抽象与数据结构指南（第二版）](docs/object-orientation-abstraction-and-data-structures-using-sca/README.md)
 +   [对象与经典软件工程](docs/object-oriented-and-classical-software-engineering/README.md)
++   [面向对象与经典软件工程 第8版](docs/object-oriented-and-classical-software-engineering-8th-editi/README.md)
 +   [面向对象与函数式编程：C# 与 Python 示例](docs/object-oriented-and-functional-programming-examples-in-c-and/README.md)
 +   [C++ 面向对象编程](docs/object-oriented-programming-in-c/README.md)
 +   [C# 面向对象编程实战](docs/object-oriented-programming-in-c-succinctly/README.md)
