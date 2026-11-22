@@ -1659,6 +1659,7 @@
 +   [编程世界：软件开发职业指南](docs/o-universo-da-programação-um-guia-de-carreira-em-desenvolvim/README.md)
 +   [早产青少年肥胖与高血压、高血管紧张素II水平及低血管紧张素(1-7)水平相关](docs/obesity-is-associated-with-higher-blood-pressure-and-higher-/README.md)
 +   [C++ 面向对象编程简化](docs/object---oriented-programming-c-simplified/README.md)
++   [C++ 面向对象编程简化指南](docs/object--oriented-programming-c-simplified/README.md)
 +   [Scala 面对象、抽象与数据结构指南（第二版）](docs/object-orientation-abstraction-and-data-structures-using-sca/README.md)
 +   [对象与经典软件工程](docs/object-oriented-and-classical-software-engineering/README.md)
 +   [面向对象与经典软件工程 第8版](docs/object-oriented-and-classical-software-engineering-8th-editi/README.md)
