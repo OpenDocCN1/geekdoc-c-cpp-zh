@@ -1693,6 +1693,7 @@
 +   [Objective-C® 专业人士指南](docs/objective-c-notes-for-professionals-book/README.md)
 +   [Objective-C 短语手册，第二版](docs/objective-c-phrase-book-second-edition/README.md)
 +   [Objective C 常用语手册](docs/objective-c-phrasebook/README.md)
++   [Objective-C 短语手册（第2版）（开发者文库）](docs/objective-c-phrasebook-2nd-edition-developers-library/README.md)
 +   [Objective-C 常用句手册 (开发者库)](docs/objective-c-phrasebook-developers-library/README.md)
 +   [Objective-C 编程：Big Nerd Ranch 指南](docs/objective-c-programming-the-big-nerd-ranch-guide/README.md)
 +   [Objective-C 编程：Big Nerd Ranch 指南，第 2 版](docs/objective-c-programming-the-big-nerd-ranch-guide-2e-big-nerd/README.md)
