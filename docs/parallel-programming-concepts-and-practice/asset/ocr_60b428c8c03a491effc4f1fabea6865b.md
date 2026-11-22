@@ -1,0 +1,11 @@
+![](bbox=[0.35, 0.11, 0.68, 0.36])
+
+**FIGURE 7.15** An example series for the DAG representation of the optimization problem for the DTW distance measure between two time series of length four. The nodes are connected by horizontal, vertical and diagonal edges of step size one (continuity). Each edge increments at least one index (monotony). Due to the bounding property of DTW the optimal warping path (bold path) starts in the upper left and ends in the lower right cell.
+
+values for matches and negative/small values for mismatches or insertion and deletions. Thus DTW aims to minimize while NW and SW maximize weights. Concluding, the objective of DTW is to find the optimal warping path \(\hat{p}\) out of all valid paths \(\Gamma\) that minimizes the accumulated weights along the matched nodes.
+
+**Definition 3** (DTW). Let \(\Gamma\) be the set of all monotone, continuous, and bounded warping paths. The optimal warping path \(\hat{p}\) and its associated measure \(\hat{d}\) with respect to a given weighting function \(w : \mathcal{J} \times \mathcal{J}' \rightarrow \mathbb{R}_0^+\) are defined as:
+
+\(\hat{p} := \arg\min_{\gamma \in \Gamma} \sum_{(j,j') \in \gamma} w(j, j') \text{ and } \hat{d} := \min_{\gamma \in \Gamma} \sum_{(j,j') \in \gamma} w(j, j') . \quad (7.22)\)
+
+Fig. 7.15 depicts a sketch of the described graph representation. This optimization problem is equivalent to the calculation of a shortest path within the aforementioned DAG. Each cell \((j, j')\) is represented by a node and has maximal three incoming edges with associated weights \(w(j, j')\). The **Single-Source Shortest Path** problem on DAGs can be solved in linear time \(\mathcal{O}(|V| + |E|)\) by the relaxation of nodes in topological order [2]. Fortunately, we do not need to compute a topological sorting beforehand since it is implicitly given by enumerating the cells in lexicographic order. We can consecutively relax the cells in row-major order without violating node dependencies (see Fig. 7.15). In practice the computation is achieved by **dynamic programming** using a matrix of size \((|\mathcal{Q}| + 1) \times (|S^{(i)}| + 1) = (n + 1) \times (n + 1)\). The corresponding relaxation scheme can be written
