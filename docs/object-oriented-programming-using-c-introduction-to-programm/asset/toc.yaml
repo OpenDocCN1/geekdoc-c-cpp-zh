@@ -1,0 +1,113 @@
+level_changes:
+- line: 608
+  before: 2
+  after: 1
+- line: 1730
+  before: 2
+  after: 1
+- line: 2706
+  before: 2
+  after: 1
+- line: 3430
+  before: 2
+  after: 1
+- line: 4112
+  before: 2
+  after: 1
+- line: 4147
+  before: 2
+  after: 1
+- line: 5372
+  before: 2
+  after: 1
+- line: 6520
+  before: 2
+  after: 1
+- line: 7188
+  before: 2
+  after: 1
+- line: 8088
+  before: 2
+  after: 1
+- line: 9048
+  before: 2
+  after: 1
+- line: 9077
+  before: 2
+  after: 1
+- line: 10570
+  before: 2
+  after: 1
+- line: 11836
+  before: 2
+  after: 1
+- line: 12168
+  before: 2
+  after: 1
+- line: 12204
+  before: 2
+  after: 1
+- line: 14151
+  before: 2
+  after: 1
+- line: 15762
+  before: 2
+  after: 1
+- line: 17659
+  before: 2
+  after: 1
+- line: 19419
+  before: 2
+  after: 1
+- line: 19421
+  before: 2
+  after: 1
+- line: 21221
+  before: 2
+  after: 1
+- line: 23100
+  before: 2
+  after: 1
+- line: 23778
+  before: 2
+  after: 1
+- line: 24613
+  before: 2
+  after: 1
+- line: 14011
+  before: 3
+  after: 2
+- line: 14155
+  before: 3
+  after: 2
+- line: 17663
+  before: 3
+  after: 2
+text_changes:
+- line: 3108
+  before: T T L »两真一假：避免 if 语句中的常见陷阱
+  after: 两真一假：避免 if 语句中的常见陷阱
+- line: 6394
+  before: T T F
+  after: ''
+- line: 11581
+  before: 3 两真一假：改进类
+  after: 两真一假：改进类
+- line: 12318
+  before: 2 两真一假：如何将函数声明为友元
+  after: 两真一假：如何将函数声明为友元
+- line: 14852
+  before: '»TWO TRUTHS AND A LIE: OVERRIDING AND OVERLOADING PARENT CLASS FUNCTIONS'
+  after: 'TWO TRUTHS AND A LIE: OVERRIDING AND OVERLOADING PARENT CLASS FUNCTIONS'
+- line: 15008
+  before: T T F
+  after: ''
+- line: 16263
+  before: T T F
+  after: ''
+- line: 18074
+  before: T T F 两真一假：使用默认异常处理程序
+  after: 两真一假：使用默认异常处理程序
+- line: 22376
+  before: 我的两个真相和一个谎言：理解递归
+  after: 两个真相和一个谎言：理解递归

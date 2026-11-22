@@ -1,0 +1,19 @@
+> The shaded statement in Figure 6-6 is a function declaration, or a function prototype; its purpose is to notify the compiler that the definition (details) of the named function will come later. Without the function declaration, the compiler assumes that any function you call in a program is defined elsewhere in the program. If the compiler doesn't know what to do, in other words, without the function declaration, the main() function would 'never have heard of' formLetter() and would be at a loss as to how to proceed. In Figure 6-4, the formLetter() function was defined above main(), so the function declaration was not necessary (although it would have been allowed). If Figure 6-5, the function declaration is necessary because the function call comes before the actual function implementation.
+
+> The implementation (in other words, the function itself) is the function definition. The prototype declaration is the function declaration.
+
+> If you omit the function declaration in the program in Figure 6-6, you receive an error message similar to 'formLetter: identifier not found. When you call a function that has not been defined, the compiler is unable to use it, even if it appears later in the file.
+
+> Some programmers prefer to declare or prototype functions at the top of the program file, above the main() function. Use this format as the standards of your organization or instructor recommend. Whether the prototype appears before main() or within main(), it must appear before the function is used.
+
+The highlighted function declaration in Figure 6-6 contains the same parts as the corresponding function header--a return type (void) and an identifier (formLetter ()). This function declaration contains empty parentheses, as does the header of the corresponding function. Later you will learn that if a function requires data between the parentheses in the header, then the function declaration requires corresponding information.
+
+> The header of the formLetter function could also be written using void between the parentheses, as follows: void formLetter(void)
+
+> This format has the same meaning as leaving the parentheses empty. However, you cannot leave the return type void off the function header; doing so changes the meaning of the header. With some compilers, the function will not compile without an explicitly named return type; with others, the return type defaults to int.
+
+The major difference between the formLetter() function header and its declaration is that the declaration ends with a semicolon; it is a complete C++ statement and, like all C++ statements, ends with a semicolon. When you declare a variable, for example int x;, you use a data type, an identifier, and a semicolon; the same parts are required when you declare a function.
+
+It is possible to avoid creating function declarations by always placing subfunctions prior to any other functions that use them. However, as a C++ programmer, you will encounter function declarations in many programs, so you should recognize and understand them. Additionally, many C++ style guides (you can find many if you search the Web) recommend placing the main() function first in a file because it shows the major activities of a program, providing an overview of what the application will accomplish. Anyone reading the program is notified of what the function requires of and what the function returns when it is used later in the program.
+
+Another advantage to including a function's prototype within a program that uses the function is that when you compile the program, the compiler checks to ensure that you are calling the function correctly. If you are not calling the function correctly, you receive an error message.

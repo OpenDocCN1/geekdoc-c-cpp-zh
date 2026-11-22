@@ -1,0 +1,17 @@
+Like other functions, function templates can use variables of multiple types. In addition to containing a parameterized variable, function templates also can contain multiple arguments and internal variables that are not generic.
+
+To create a function template that employs multiple generic types, you simply use a unique type identifier for each type.
+
+When you call a template function, the arguments to the function dictate the types to be used. To override a deduced type, when you call a template function you can explicitly code a type name within angle brackets immediately following the function name in the function call.
+
+You can use multiple explicit types when you call a template function. When you use a template function with multiple types, you can stand for the same type, or they can stand for different types. Additionally, you can exercise the option to explicitly name one or both types.
+
+If you need to create several similar classes, you might consider developing a template class, a class in which at least one type is generic or parameterized. The template class provides the outline for a family of similar classes. To create a template class, you begin with the template definition, just as you do with a function template. Then you write the class definition using the generic type or types in each instance for which a substitution should take place.
+
+The code identifying the parameterized class must appear immediately before the class definition and every function implementation.
+
+A container class is a template class that has been written to perform common class tasks; the purpose of container classes is to manage groups of other classes. You can write your own container classes, but many come packaged in C++ compiler libraries. For example, a common programming task that is used in a variety of applications is the construction of a linked list. A linked list is a chain of objects, each of which consists of at least two parts—the usual components of the object itself and a pointer to another object. A generic class that holds an object and a link, and holds all linked list functions that handle the list’s chores, is a useful tool when working with lists, no matter what data types are linked. Different compilers include different built-in container classes.
+
+Class templates offer the perfect way to create generic functions that accomplish similar tasks. Although container classes can handle diverse types, you most often use the template class with one type per application. The beauty of having the container class at your disposal is that you don’t have to re-create similar code every time you want to work with a different type of object. Creating useful container class templates takes time, but the subsequent program development process goes more smoothly and is less error-prone.
+
+The Standard Template Library (STL) defines template-based, reusable components that implement many common data structures and algorithms to process those structures. The STL provides containers, iterators, and algorithms. For example, the vector container provides methods to manipulate lists, and the sort( ) algorithm provides a standard means of sorting lists of any data type.

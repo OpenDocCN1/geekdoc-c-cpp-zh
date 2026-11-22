@@ -1,0 +1,15 @@
++   b. Modify the `Fraction` class so that the insertion and extraction operators write and read the three parts of a `Fraction` (whole number, numerator, and denominator) separated by spaces. Use these operators when writing to and reading from a file. Make sure the `Fraction` class also contains data entry and display functions that allow user-friendly display on the screen (for example, with a slash between numerator and denominator) and data entry from the keyboard (with appropriate prompts). As a `Fraction` drill, write a program that prompts a student user to enter five `Fraction` objects for which each `Fraction` value is less than 1/2. Create a disk file that contains the `Fraction`s the student creates. Save the file as `FractionFile.cpp`.
+
++   c. Write a program a teacher can use to review a student's progress. The program reads the `Fraction` objects previously created by the student and saved to disk. The program compares each `Fraction` to 1/2 and displays the `Fraction` answers that are incorrect (1/2 or more). At the end of the file, display a percent-correct score for the five student answers. Save the file as `FractionGrader.cpp`.
+
++   d. Teachers using the `FractionFile` and `FractionGrader` programs have discovered that students are "cheating" by learning one `Fraction` value that is less than 1/2, for example 1/3, and typing it for all five entries in the `FractionFile` program. Modify the program so that no duplicates are accepted and that five unique values are written to the data file. Save the file as `FractionFileNoRepeats.cpp`.
+
+# CASE PROJECT 2
+
+You have been developing a `BankAccount` class for Parkville Bank that contains several fields and functions, including overloaded operators. You have also created child classes derived from the `BankAccount` class: `CheckingAccount`, `SavingsAccount`, and `CheckingWithInterest`. Complete these tasks:
+
++   a. Create a manipulator that displays with the words "Account number" and a pound sign (#) before any `BankAccount` account number. Create another manipulator that displays every interest rate to two decimal places. Write a `main()` function that instantiates an array of at least 10 `CheckingWithInterest` objects, prompts the user for their values, and displays their values using the manipulators. Save the file as `AccountManipulators.cpp`.
+
++   b. Modify the `CheckingInterest` classes so that the insertion and extraction operators write and read the parts of a `CheckingWithInterest` separated by spaces. Use these operators when writing to and reading from a file. Make sure the class also contains data entry and display functions that allow user-friendly display on the screen and data entry from the keyboard (with appropriate prompts). Write a program that asks a user to enter ten `CheckingWithInterest` objects. Create a disk file that contains the `CheckingWithInterest` objects the user creates. Save the file as `AccountFile.cpp`.
+
++   c. Write a program that reads the `CheckingWithInterest` objects previously created by the user and saved to disk. Display each on the screen. Save the file as `ReadAccountFile.cpp`.
