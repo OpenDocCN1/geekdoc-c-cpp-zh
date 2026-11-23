@@ -1809,6 +1809,7 @@
 +   [C++ 问题解决及 MyLab Programming 包含 Pearson eText 访问卡包](docs/problem-solving-with-c-plus-mylab-programming-with-pearson-e/README.md)
 +   [C++ 问题解决 第十版](docs/problem-solving-with-c-tenth-edition/README.md)
 +   [C++ 问题解决 第10版全球版](docs/problem-solving-with-c-tenth-edition-global-edition/README.md)
++   [C 问题求解 访问代码 Myprogramminglab](docs/problem-solving-with-c-with-access-code-myprogramminglab/README.md)
 +   [SAS PROC DOCUMENT 示例](docs/proc-document-by-example-using-sas/README.md)
 +   [Proc Sql：超越基础 Sas 使用指南](docs/proc-sql-beyond-the-basics-using-sas-beyond-the-basics-using/README.md)
 +   [PROC SQL：超越 SAS 使用基础，第二版](docs/proc-sql-beyond-the-basics-using-sas-second-edition/README.md)
