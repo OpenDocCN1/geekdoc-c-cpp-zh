@@ -1802,6 +1802,7 @@
 +   [C 语言问题求解与程序设计 全球版](docs/problem-solving-and-program-design-in-c-global-edition/README.md)
 +   [C 语言 问题求解与程序设计 MyProgrammingLab & eText 访问代码 第8版](docs/problem-solving-and-program-design-in-c-with-myprogrammingla/README.md)
 +   [C 和 Python 中的问题解决：编程练习与解决方案，第一部分](docs/problem-solving-in-c-and-python-programming-exercises-and-so/README.md)
++   [数据结构与算法问题求解 C# 使用指南：编程面试指南](docs/problem-solving-in-data-structures-algorithms-using-c-progra/README.md)
 +   [计算机与 C 语言编程解决问题指南](docs/problem-solving-using-computers-and-c-programming/README.md)
 +   [C++ 问题解决，第10版](docs/problem-solving-with-c-10e/README.md)
 +   [C++ 问题解决第 10 版](docs/problem-solving-with-c-10th-edition/README.md)

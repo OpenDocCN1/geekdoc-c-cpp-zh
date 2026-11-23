@@ -1,0 +1,9 @@
+some database access happened then the same cache is updated by all the web servers. This approach has a drawback that whenever a data is updated in cache same cache update is fired to all the N web servers. Another disadvantage is that all the cache stores the same data so we are wasting precious cache space.
+
+# Approach 3:
+
+In this approach, we will divide our cache such that each web server holds a different part of the cache. When a query reach to some web server it knows which webserver actually holds the cache for this query or at least knows which server is supposed to keep a cache of the particular query. To do this we need a hash-based approach. We find the server, which serves the query, by just finding the hash (query) percentage N.
+
+When a query request come to some web server, it will find the webserver corresponding to this query by applying the formula. It will ask the QuerySearch() function to that particular server. That server will in turn will query the database if required or provide the result from its own cache. Now, regarding the cache expiration and old cache removal. We are keeping the TTL corresponding to each query so there can be a thread running which looks for the expired data and remove it from the cache. In addition, combination of linked list and Hash-Table is used to keep the cache to get rid of less accessed data when the cache is almost full.
+
+As a further improvement, we can think of some sort of Geo location aware webserver selection and cache policy so that query related to India is more supposed to be done in India and query related to china is supposed to come more from china.
