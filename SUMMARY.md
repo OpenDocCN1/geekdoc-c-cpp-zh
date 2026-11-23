@@ -1862,6 +1862,7 @@
 +   [Ubuntu Mobile 开发 高级指南](docs/professional-ubuntu-mobile-development-wrox-programmer-to-pr/README.md)
 +   [Visual Basic 2010 and .NET 4 高级指南](docs/professional-visual-basic-2010-and-net-4/README.md)
 +   [Visual Basic 2010 and .NET 4 高级指南](docs/professional-visual-basic-2010-and-net-4-visual-basic-2010-a/README.md)
++   [Visual Basic 2010 和 .NET 4 高级指南 (Wrox Programmer to Programmer)](docs/professional-visual-basic-2010-and-net-4-wrox-programmer-to-/README.md)
 +   [Visual Basic 2012 和 .NET 4.5 编程高级指南：使用 VB 构建 Windows 应用](docs/professional-visual-basic-2012-and-net-45-programming-build-/README.md)
 +   [Visual Basic 2012 和 .NET 4.5 编程高级指南](docs/professional-visual-basic-2012-and-net-45-programming-electr/README.md)
 +   [Visual Studio 2017 高级指南](docs/professional-visual-studio-2017/README.md)
