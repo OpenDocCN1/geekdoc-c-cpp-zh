@@ -1,0 +1,50 @@
+level_changes:
+- line: 203
+  before: 2
+  after: 1
+- line: 212
+  before: 3
+  after: 2
+- line: 3969
+  before: 2
+  after: 1
+- line: 24555
+  before: 2
+  after: 1
+- line: 32408
+  before: 2
+  after: 1
+text_changes:
+- line: 3342
+  before: 本章内容？
+  after: 本章内容
+- line: 13486
+  before: 本章内容？
+  after: 本章内容
+- line: 27481
+  before: 本章内容？
+  after: 本章内容
+- line: 2598
+  before: '3'
+  after: ''
+- line: 2600
+  before: 面向对象设计
+  after: 3 面向对象设计
+- line: 14101
+  before: '12'
+  after: ''
+- line: 14103
+  before: 理解容器和迭代器
+  after: 12 理解容器和迭代器
+- line: 19136
+  before: '14'
+  after: ''
+- line: 19138
+  before: Using Strings and Regular Expressions
+  after: 14 Using Strings and Regular Expressions
+- line: 21485
+  before: '16'
+  after: ''
+- line: 21487
+  before: C++11 其他库实用工具
+  after: 16 C++11 其他库实用工具

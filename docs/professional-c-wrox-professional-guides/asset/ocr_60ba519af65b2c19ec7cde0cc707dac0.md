@@ -1,0 +1,15 @@
+The preceding example uses a few C++11 features. One of the constructors for the `AccessList` class uses an `initializer_list` as parameter so that you can use the C++11 uniform initialization syntax, as demonstrated in the test program for initializing the variable `filex`. The example also uses the C++11 range-based `for` loop and the `auto` keyword.
+
+# multiset
+
+The `multiset` is to the `set` what the `multimap` is to the `map`. The `multiset` supports all the operations of the `set`, but it allows multiple elements that are equal to each other to be stored in the container simultaneously. We don't show an example of the `multiset` because it's so similar to `set` and `multimap`.
+
+# C++11 UNORDERED ASSOCIATIVE CONTAINERS/ HASH TABLES
+
+C++11 adds new kind of containers to the STL, called _unordered associative containers_ or _hash tables_. There are four of them: `unordered_map`, `unordered_multimap`, `unordered_set`, and `unordered_multiset`. The `map`, `multimap`, `set`, and `multiset` containers discussed earlier sort their elements while these new unordered variants do not sort their elements. If you don't need ordering, use the new unordered associative containers because on average they have faster insertion, deletion, and lookup.
+
+As mentioned in the container overview in Chapter 11, better names would have been `hash_map`, `hash_set`, and so on. Unfortunately, hash tables were not part of the C++ standard library before C++11, which means a lot of third-party libraries implemented hash tables themselves using names with a prefix `hash` like `hash_map`. Because of this, the C++ standard committee decided to use the prefix _unordered_ instead of _hash_ to avoid name clashes.
+
+# Hash Functions
+
+The new containers are also called _hash tables_. That is because the implementation of these new containers makes use of so called _hash functions_. The implementation will usually consist of some kind of array where each element in the array is called a _bucket_. Each bucket has a specific numerical index like 0, 1, 2 up until the last bucket. A hash function transforms a key into a bucket index. The value associated with that key is then stored in that bucket. The result of a hash function is not always unique. The situation in which two or more keys hash to the same bucket index is called a _collision_. There are many approaches to handling collisions, for example quadratic re-hashing, linear chaining, etc. Those who are interested may consult one of the references in the Algorithms and Data Structures section in Appendix B. The STL standard does not specify which collision handling algorithm is required, but most current implementations have chosen to resolve collisions by linear chaining. With linear chaining, buckets do not directly contain the data values associated with the keys, but contain a pointer to a linked list. This linked list contains all the data values for that specific bucket. Figure 12-1 shows how this works.

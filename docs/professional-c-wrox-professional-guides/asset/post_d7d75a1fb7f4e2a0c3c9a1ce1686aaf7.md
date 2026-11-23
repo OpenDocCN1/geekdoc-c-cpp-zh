@@ -1,0 +1,474 @@
+
+- classes (continued)
+  - exceptions, 337–339
+  - reusable code and, 101
+  - implementation, 597–600
+  - insert_iterator, 599
+  - instantiation, 365–405
+  - interface, 207
+  - iterator, 604–605
+  - lexicographical, 817–819
+  - Matrix, 350–351
+  - members, 135
+  - methods, 135
+  - mix-in, 92, 979–981
+  - mixin, 92
+  - nested, 192–194
+  - nested_exception mix-in class, 342
+  - opcode, 99
+  - operator, 588
+  - pair, 428–429
+  - parent_classes, 212
+  - reverse_iterator, 596–598
+  - nonstatic, 784–790
+  - Spreadsheet, 134 (see Spreadsheet class)
+  - Spreadsheet::Cell, 134
+  - static, 350–357
+  - static library, 36
+  - static data members, 181
+  - std::pair, 590–594
+  - string, 366, 513–516
+  - StringSpreadsheet::Cell, 233
+  - stringstream, 567
+  - subclassing, 969–970
+  - Subclassing, 353–354
+  - templates
+    - subclassing
+    - writing, 972–973
+  - time_point, 580–581
+  - user-defined vectors, 396
+  - valarray, 368
+  - WeatherPrediction, 219
+  - WebHost, 668–669
+  - write, 968–969
+
+- clear() method, 639
+- clients, inheritance, and extending classes, 213–214
+- clocks, 578–580
+- code
+  - compiling, 5
+  - decompiling, 22
+  - reusable
+    - advantages, 59
+    - design, 98–110
+    - ease of use, 109–110
+    - generality, 109–110
+    - writing, 56
+  - reusing
+    - C standard library, 67–68
+    - capabilities, 60–61
+    - caching of available code, 57
+    - disadvantages, 59–60
+    - frameworks, 58
+    - libraries, 58
+    - reuse, 64
+    - limitations, 60–61
+    - open source libraries, 66–67
+    - performance, 61–64
+    - platform limitations, 64
+    - polymorphism and, 86
+    - prototype, 65
+    - stand-alone functions/classes, 57
+    - strategies, 60–65
+    - support, 64
+    - third-party application, 63–66
+- code points, 519
+- Code::Blocks debugger, 963–964
+- coding, templates, 362–366
+- coding without, 685–687
+- coding variables, 10
+- comments, 4
+  - C-style, 4
+  - code reuse design, 108
+  - reasons for concurrent code, 114–115
+  - code explanation, 114–115
+  - metainformation, 115–116
+  - convention, 112–114
+  - style
+    - ad hoc, 119
+    - every line, 116–117
+    - fixed-format, 118–119
+    - formatting comments, 117–118
+    - self-commenting, 119–120
+- pointer algorithms, 380, 486–488
+- comparison function objects, 471–472
+- comparison operators, overloading, 204–206
+- comparison vectors, 398–399
+- compile-time debug mode, 931–934
+- compiler, 369
+- compiler template processing, 693
+- compiler-generated constructors, 160
+- compiler-generated default constructors, 438–449
+- compiler bugs, 887
+- language extensions, 887
+
+- compiling code, 5
+- components, 79
+- condition variables, 823–825
+- conditional operators, 17–18
+- conditional
+  - conditional operators, 17–18
+  - if/else statements, 16
+  - switch statements, 17
+  - this, 177
+- condition_variable, 223
+- condition_variable class, 823
+- configuration management workflow, 846
+- const
+  - const characters, string literals and, 512
+  - const data members, 181, 183–184
+  - const iterator, 625
+  - const keyword, 31–32, 187, 282–283
+  - const member functions, 286
+  - parameters, 32, 282–286
+  - pointers, 283–285, 771
+  - references, 285–286
+  - return values, 285
+  - const methods, 186–188
+  - const reference data members, 181, 185
+  - const reference parameters, 32–33
+  - const reference parameters, arrays
+- constants, 125
+  - const keyword, 32
+  - namespace, 124
+- const_cast, 296
+- constexpr, 286–288
+- constructor, 247–251
+- constructor initializers. See ctor-initializers
+- constructors, 34
+  - chaining, 224
+  - compiler-generated, 160
+  - copy calling, 154–157
+  - copy explicitly, 155
+  - copy, 258–259
+  - subclasses, 258–259
+  - default, 146–151
+    - compiler-generated, 148–149
+    - explicitly deleted, 150
+    - explicit, 150–151
+  - delegating, 146
+  - explicit, 150–151
+  - delegating constructors, 159
+  - DoubleBracketCell, 233
+  - error handling, 330–352
+  - function-try-blocks, 352–354
+  - hashmap class, 610–611, 634
+  - on heap, 145
+  - include directives, constructors, 157–158
+  - move constructors, 278–279
+  - multiple, 145–146
+  - parent constructors, 223–224
+  - on stack, 144
+  - vectors, 396–397
+  - writing, 143–144
+  - zero-initialization, 396
+- containers, 386–387
+  - adapters, 386
+  - queue, 381–424
+  - associative, 386, 428
+  - map, 430–438
+  - multimap, 438–441
+  - multiset, 444
+  - set, 441–444
+  - bitwise operators, 452
+  - bitwise, 453
+  - example, 453–456
+  - C++11 changes, 391–392
+  - C++ standard library, 361
+  - forward_list, 401
+  - iterators, 458
+  - hash tables, 386
+  - header files, 1048
+  - initializer lists, 449
+  - methods, 617–619
+  - reversible, 628
+  - sequential, 386
+  - array, 418–418
+  - deque, 413
+  - forward_list, 418–421
+  - list, 421–441
+  - hash_map, 413–417, 419–420
+  - vector, 393–412
+  - standard C-style arrays, 450
+  - STL (standard template library), 369–376
+    - adapters, 371
+    - bitset, 373–374
+    - deque, 371
+    - forward_list, 371–373
+    - hash tables, 374
+    - list container, 370–371
+    - map, 373
+    - multimap, 373
+    - multiset, 372–373
+    - priority_queue, 372
+    - set, 372–373
+    - stack, 372
+    - table listing, 375–376
+    - uninitialized, 375–376
+    - containers, 374
+    - vector, 370
+  - streams, 451–452
+  - string, 451–452
+  - typedefs, 416
+  - vector, 276
+  - writing, hashmap, 605–615
+- continue keyword, 19
+
+- conversion
+  - implicit, 199–200
+  - numeric, 515–516
+  - user-defined, C++11
+- conversion operators, 671–672
+  - bool(), 321
+  - Boolean conversions, 672–674
+- byte order, 697–698
+- copy() function, 493–495
+- copy constructors, 154–157
+  - assignment comparison, 165–166
+  - calculating, 155
+  - ctor-initializers, 154
+  - helper routines, 179–180
+  - object members and, 166
+  - Special member, declaration, 177
+  - subclasses, 258–259
+- copy_backward() function, 493–494
+- copy_if
+  - bitwise, 172
+  - shallow, 172
+- copyString() function, 510–511
+- core process workloads, 846
+- counting bugs, 928
+- counters
+  - naming conventions, 123
+  - standard data members, 181
+- count_if algorithm, 468, 570
+- cout stream, 548
+- covariant return types, 243
+- cppunit, 914–916
+- CPUs, 798
+  - thread compiling, 884
+- cross-language development, 888–889
+  - asymmetric code, 902–903
+  - C and C++, 994–995
+  - JNI (Java Native Interface), 896–898
+  - linking with C-code, 892–894
+  - parameters, 898–899
+  - Perl, 899–902
+  - shell scripts, 899
+- cross-platform development
+  - architecture
+    - address sizes, 885
+    - binary compatibility, 884–885
+    - byte order, 885–886
+    - implementation, 886
+  - compiler and, 887
+  - library considerations, 887
+  - platform-specific features, 888
+- cruft, 121
+- c_str() method, 891
+
+## D
+
+- ctor-initializers, 133, 151–152
+- copy constructors, 154
+- data member initialization, 153
+- curly braces, alignment and, 126–127
+- d-char-sequence, 516
+- dangling pointers, 174, 367, 794
+- data members, 33
+  - access, 137–138
+  - ambiguity, 241–243
+  - const, 181, 185–184
+  - const reference data members, 185
+  - reference members, 181
+  - mutable data members, 184–185
+  - reference members, 181
+  - reference operators, 181
+  - static, 278
+  - accessing, 181–183
+  - methods, 181–182
+- deadlocks, 800–801
+- deadlock() method, 596
+- deadlocks operators, 675–682
+- debug mode
+  - compile-time, 931–934
+  - ring buffers, 937–943
+  - start-time, 936–937
+- debugging, 944–946
+  - article citation example, 953–966
+  - C++ threads, 963–964
+  - debugging traces, debug mode, 930–937
+  - Fundamental Law of Debugging, 927
+  - debugging, 927
+  - Linux, GDB debugger, 960–963
+  - memory
+    - class-related errors, 952
+    - error categories, 948–951
+    - general errors, 952
+    - object errors, 952
+    - memory-related programs, 952–953
+  - reproducing bugs, 945–946
+  - debugging nonreproducible, 947–948
+  - deadlocks reproduced, 946–947
+  - symbolic debugger, 947
+  - Visual C++ 2010 debugger, 965–966
+- decltype keyword, 739
+- declarations, 5
+  - abstract operators, 163
+  - classes, 33–35
+  - forward declaration, 184
+  - functions, 23
+  - methods, order, 136–137
+  - pointers, 25
+- declaration statement, 8–9
+- decltype keyword, templates, 739–742
+- decltype variable, 10
+- decomposing classes, 22
+- decomposing structs, 120
+  - modular, 121
+  - refactoring, 121
+- decorator design pattern, 109, 1008–1009
+- decrement operator, 622–623
+- decrement operator (--), 11
+- decrement operators, overloading, 653–656
+- decrement operators, 730–731
+- default constructors, 146–151
+  - compiler-generated, 148–149
+  - explicitly defaulted, 150
+  - explicitly deleted, 150–151
+- default hash, 190–191
+- DefaultHash class, 607
+- #define directive, 5
+- definitions, 5
+  - class, 34–137
+- delegating constructors, 146, 159
+- delete-expression, 675
+- delete keyword, 761
+- delete() method, 38
+- demote() method, 846
+- deque container, 846
+- deque container, 371, 413
+- dereferencing operators, 666–669
+- dereferencing classes, 27, 770
+- derived classes, 112
+- design. See also C++ design; programming design; software design
+  - abstraction, 54–55
+  - program and, 54–55
+  - reuse code, 98–99
+  - abstraction, 99–100
+  - aggregation, 102
+  - checks and safeguards, 104
+  - classes, 101
+  - comments, 108
+  - documentation, 108
+  - interfaces, 104–109
+  - separation concerns, 100–102
+  - structs, 100–101
+  - templates, 102–104
+  - user interface dependencies, 102
+  - threading, 834–835
+- design-level efficiency, 860
+  - caching, 866–867
+  - object pools, 867–871
+- design patterns, 68, 985–986
+  - chapter 6, 1002–1004
+  - chain of responsibility pattern, 1007–1009
+  - decorator pattern, 109, 1004–1007
+  - factory pattern, 995–1000
+  - iterator pattern, 986–987
+  - observer pattern, 1009–1012
+  - proxy pattern, 1000–1004
+  - singleton pattern, 987–994
+- design techniques, 68, 967–968
+  - classes
+    - subclassing, 969–970
+    - template, writing, 972–973
+    - writing, 968–969
+  - double dispatch, 973–978
+  - files
+    - reading from, 971
+    - writing to, 971
+  - mix-in classes, 979–981
+  - throwing/catching exceptions, 970
+- destroying ranges, 490–491
+- destructors, 160–162
+  - error handling and, 354–355
+  - freeing memory, 172
+  - ifstream, 562
+  - ofstream, 562
+  - vectors, 396–397
+  - virtual, 225
+  - method templates, 698
+- diamond-shaped hierarchies, 342
+- directives
+  - preprocessor, 5–6
+  - using, 8
+- distributing random numbers, 587–590
+- div() operator (/), 11
+- DLL (Dynamic Link Libraries), 294
+- do/while loop, 19
+- docFunction() method, 893
+- documents
+  - code reuse design, 108
+  - comments
+    - reasons for, 112–116
+    - styles, 116–120
+- double-checked locking algorithm, 822–823
+- double deletion, 794–795
+  - smart pointers, 785
+- double-dispatch, 973–978
+- double-precision decimal deque container, 67
+- double-freeing, 367
+- double precision numbers, 10
+- double variable, 10
+
+- doubleDelete() function, 785–786
+- DoubleSpreadsheetCell class, 233
+- DoubleSpreadsheetCell constructor, 235
+- DoubleSpreadsheetCell() method, 186
+- doubly linked list structures, 370–371
+- downloading, 229
+- doWorkInThread() function, 814
+- dump pointers, 82
+- dynamic memory allocation results, 78, 574–578
+- dynamic arrays versus dynamically allocated arrays, 764
+- dynamic-length vectors, 395–396
+- dynamic memory allocations, 760
+  - allocation, 169–180
+  - delete keyword, 761
+  - failure, 762–763
+  - free store, 761
+  - new keyword, 761
+  - arrays, 25–27
+  - deleting, 765–766
+  - multidimensional arrays, 766–769
+  - types, 763–764
+  - freeing, 172–174
+  - mental model, 760–761
+  - pointers, 24–28
+- dynamic_cast operator, 510–512
+  - raw string literals, 516–517
+  - string class, 513–516
+  - string literals, 512
+- dynamically allocated arrays, 764
+- dynamic_cast, 298–299
+
+## E
+
+- ease of use, 109–110
+- ECMAScript, 524–525
+  - algorithms, 525
+  - arrays, 525
+  - back references, 529
+  - character sets, matches, 526–528
+  - grouping, 526
+  - parentheses, 526
+  - raw string literals, 529
+  - regular expressions, 529
+  - repetition, 525
+  - wildcards, 525
+  - word boundaries, 528
+- efficiency, 859–860
+  - design-level, 860, 866–867
+  - caching, 866–867
+  - object pools, 867–871

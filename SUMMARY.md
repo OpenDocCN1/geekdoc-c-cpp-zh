@@ -1837,6 +1837,7 @@
 +   [C# 7 和 .NET Core 2.0 高级指南](docs/professional-c-7-and-net-core-2-0/README.md)
 +   [C++ 高级指南（第二版）](docs/professional-c-second-edition/README.md)
 +   [C++ 高级指南，第三版](docs/professional-c-third-edition/README.md)
++   [C++ 高级指南 (Wrox 专业指南系列)](docs/professional-c-wrox-professional-guides/README.md)
 +   [CUDA C 编程高级指南](docs/professional-cuda-c-programming/README.md)
 +   [F Sharp 2.0 高级指南](docs/professional-f-sharp-20/README.md)
 +   [iPhone 编程高级指南：MonoTouch 和 .NET C#](docs/professional-iphone-programming-with-monotouch-and-net-c/README.md)

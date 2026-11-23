@@ -1,0 +1,469 @@
+
+## H
+
+- handles, 99
+- has-a relationship, 83-84
+- is a relationship comparison, 86-89
+- hash( ) function, implementation, 607-608
+- hash class definition, 444-445, 605
+  - DefaultHash class, 607
+- hash class definition, 606-607
+- hash tables, 374, 386, 444-449, 605
+  - See also unordered associative containers
+- unordered_map, 445-447
+- HashIterator class, 620-621
+  - methods, 621-625
+- hash_map, interface, 608-610
+- hash_map class
+  - accessor operations, 640
+  - as associative container, 628-641
+  - clear(), 639
+  - constructor, 610-611, 634
+  - emplace operations, 637-638
+  - erase operations, 638-639
+  - implementation, 610
+  - initializer list argument, 635
+  - operator, 635
+  - initializer list constructor, 634-635
+  - insertion operations, 635-637
+  - sequence containers, 641
+  - as STL container, 616-627
+  - template definition, 615
+  - typedefs, 408-409
+  - types, 609
+- header files, 310-312
+  - algorithms, 1048
+  - allocators, 1048
+  - containers, 1048
+  - exceptions, 1049
+  - general utilities, 1048-1049
+  - I/O streams, 1050
+  - iterators, 1048
+  - manipulators, 1049
+  - template definitions, 694
+  - threading library, 1051
+- heap, 24, 25
+  - constructors on, 145
+  - operators, 141-142
+  - vector allocation, 397
+- heap arrays, multi-dimensional, 767-769
+- Hello, World, 20-21
+  - arrays, 20-21
+  - std::array, 21-22
+  - comments, 4
+- conditionals
+  - conditional operators, 10-11
+  - if/else statements, 16
+  - switch statements, 17
+  - ternary operator, 17
+- functions, 22-23
+- I/O streams, 6-7
+- loop
+  - do/while, 19
+  - for loop, 19-20
+  - while loop, 19
+- main() function, 5-6
+- namespace, 7-8
+- operators, 11-13
+- preprocessor directives, 5-6
+- types
+  - enumerated, 13-14
+  - structs, 15-16
+  - variables, 8-11
+- helper methods, 138
+- helper routines
+  - copy constructor operator, 179-180
+  - copy constructors, 179-180
+- hierarchies, 90-91
+  - classes, 71-72
+  - exception handling, 337-339
+    - disallowed, 342
+    - exceptions, 336-337
+  - parallel, 243
+  - reusable code and, 101
+- high-order bytes, 866
+- home directories, 369
+- Hungarian Notation, 124-125
+
+## I
+
+- I/O
+  - bidirectional, 566-567
+  - overview, 545-546
+  - streams, 6-7, 566
+  - header files, 1050
+  - manipulators, 1049
+- if/else statements, 16
+  - cascading if statement, 16
+- #if directive, 5
+- #ifdef directive, 5
+- #ifndef directive, 5
+- iostream object, 562
+- ifstream object, bool (), conversion operator, 321
+- implementation platform development
+  - cross-platform compilers, and, 886
+  - compiler, and, 887
+  - library implementations, 887
+- implementation class, 207
+- implementation workflow, 846
+- versus interface, 937
+- implementation inheritance, 199-200
+- In-band member initializers, 158-159
+- in-memory streams, 560-561
+- #include directive, 5
+- includes, preprocessor directives, 6
+- include( ) function, 301
+- increment ( ) function, 278
+- increment( ) method, 622-623
+- increment operator (++), 11
+  - overflowing, 655-656
+- indirection operator, 104
+- inheritance, 84, 211-214
+  - bug fixes and, 212
+  - client classes and extending classes, 213-214
+  - constructors, 247-251
+  - derived classes, 212
+  - functionality
+    - adding, 85
+    - overriding, 85
+  - multiple, 91-92, 239-240
+    - uses, 242-243
+  - non-public, 264
+  - parent classes, 212
+  - polymorphism, 214
+  - polymorphism, spreadsheet, 229-230
+  - preventing, 215
+  - properties, 85
+  - reuse
+    - reusing, 220-222
+    - specialization class, 219
+    - specialization comparison, 708
+  - subclasses, 214-215
+  - superclasses, 212
+  - template classes, 103-104
+- initialization
+  - constructors, 151-153 (See also ctor-initializers)
+  - lists (C++11), 306
+  - in-class member initializers, 158-159
+  - nonlocal variables, 292
+  - references, 268
+  - uniform in C++, 302-303, 397
+  - zero, 273-274
+  - types, 723-724
+- initializer-list constructors, 157-158
+  - constructors, 635
+  - has_many class, 643-645
+- initializer_list, 397
+- inline keyword, 191-192
+- inline methods, 191-192
+- input
+  - error handling, 557-558
+  - local namespaces, 539
+  - manipulators, 558-559
+  - objects, 559-566
+  - streams, 552-553
+    - get() method, 554-555
+    - getline(), 557
+    - peek(), 556-557
+    - putback(), 556
+    - readName() function, 554
+    - unget(), 555-556
+- input stream objects, 599
+- inRange() method, 171
+- insert() method, map associative container, 431-432
+- insert iterators, 599-600
+- insertion operators, overloading, 657-659
+- insert_iterator class, 599-600
+- instantiation, 363
+  - class, 603
+- int variable, 9
+- integer non-type parameters, 697-698
+- integers, 9
+- integration tests, 921-923
+  - methods, 922-923
+- interface, 206
+  - defined, 370
+  - API (Application Programming Interface), 94
+  - containers, 370
+  - export, 93-95
+    - abstract considerations, 93
+    - subsystem interface, 94
+    - utility classes versus libraries, 94
+  - implementation, 93
+- interface inheritance, 207
+- interface class, 207
+- interface class, 208-109
+- interface inheritance, 288
+- Interop services, 894
+- interviews, 1013-1034
+- intVector, 398
+- invalid_argument exception, 322
+- invariants, 406
+- ios_base::out, 562
+- iostream subclass, 566-567
+- is-a relationship, 84-86
+- less-than relationship comparison, 86-89
+- polymorphism, 86
+- iterator adapters (STL)
+  - Insert iterators, 599-600
+  - move iterators, 600-602
+  - reverse iterators, 596-598
+- iterator adapters, 598-599
+- iterator category, 386-387
+- iterators, 377, 388-389
+  - arguments, 458-459
+  - categories, 389
+  - const, 621
+  - generate algorithm, 468-469
+  - header files, 1048
+  - indexing and, 404
+  - input stream objects, 599
+  - invalid_argument, 406
+  - list containers, 414
+  - map associative container, 433-439
+  - methods, 390-391
+  - operators, 403-404
+  - output stream iterator, 598
+  - regular expressions, 530
+  - safety, 402-403
+  - stream iterators, 482
+  - traits, 604-605
+  - typedefs, 390-391, 625-626
+  - types, 481
+  - vector, 389-401
+  - writing, 419-420
+- iterator_traits class, 604-605
+
+## J-K
+
+- JNI (Java Native Interface), 896-898
+- keywords
+  - asm, 402, 570, 710, 738-742
+  - break, 19
+  - const, 31-32, 282-283
+    - methods, 286
+    - parameters, 32, 282-286
+    - pointers, 283-285, 771
+    - references, 283-286
+    - variables, 282-286
+  - constructors, 196-198
+  - const, 19
+  - decltype, 739-742
+  - delete, 761
+  - exceptions, 290-291
+  - final, 210
+  - friend, 196
+  - inline, 191-192
+  - new, 761
+  - noexcept, 331
+  - override, 246
+  - static functions, 291
+  - variables, 291
+  - throw, 322
+  - typename, 613
+  - using, 246
+  - virtual, 216
+
+## L
+
+- lambda expressions
+  - capture block, 465
+  - as parameters, 467
+  - return types, 465-466
+  - syntax, 463-464
+  - templates, 460
+- language extensions, 887
+- language-level efficiency, 860, 861-862
+  - caching exceptions by catching, 864
+  - move semantics, 864
+  - pass-by-reference, 862-863
+  - return by reference, 863-864
+  - return by value, 864
+- lexicographical_compare() function, 486-488
+- libraries
+  - atomic operations, 802-806
+  - C standard library, 67-68
+  - C++ standard library (See C++ standard library)
+  - Chrono
+    - Clock, 578-580
+    - duration, 574-578
+    - time_point class, 580-581
+  - code reuse, 58
+  - implementation, 887
+  - library handlers, 294
+  - network library, 990
+  - open source, 666-667
+  - function objects, 66-67
+  - procedural, object-oriented wrapper, 889-890
+  - Ratio, 371-574
+  - regex, 338-381
+  - regex_iterator(), 536-537
+  - regex_match(), 531-534
+  - regex_replace(), 540-543
+  - regex_search(), 540-543
+  - regex_iterator(), 534-536
+  - regex_token_iterator(), 537-539
+  - regular expressions library, 509
+  - standard library, 35
+    - classes, 36
+- life cycles of objects, 142
+  - assigning to objects, 162-163
+  - creation, 143-160
+  - destruction, 160-162
+- LIFO (last-in, first-out), 372
+- linear congruential engine, 583
+- linkage
+  - doubly linked list structures, 370-371
+  - external, 273, 288
+  - internal, 288
+  - static, 723
+  - static keyword, 288-290
+- linking
+  - object files, 5
+  - streams, 565-566
+- Linux, GDB debugger, 960-963
+- list container, 370-371, 413-414
+  - elements
+    - accessing, 414
+    - adding/removing, 414
+    - erasure, 416-417
+    - forward_list, 419-420
+    - iterators, 414
+    - merge() method, 416
+    - remove() method, 416
+    - remove_if() method, 416
+    - reverse() method, 416
+    - size, 414
+    - sort() method, 416
+    - special operations, 414-417
+    - unique() method, 416
+- literals
+  - literal pooling, 512
+  - string literals, 512
+  - raw string literals, 516-517, 529
+  - user-defined, C++11, 308-310
+- localization, 367, 517-518
+- localization, 518
+  - classic, 522
+  - input and, 539
+  - Windows, 522
+  - string literals, 518
+- locks
+  - double-checked locking
+    - algorithm, 822
+    - multithreading, 817-819
+- log() method, 931-934
+- log level, 930
+- Logger::log(), 931-934
+- logging, 393-394
+- local objects, 472-473
+- long double variable, 10
+- long long variable, 9
+- long variable, 9
+- longjmp(), 319
+- loops
+  - do/while loop, 19
+  - for loop, 19
+  - infinite, 19
+  - loop unrolling, 747-749
+  - while loop, 19
+- low-level files, platform and, 888
+- low-order bytes, 886
+- lower_bound() function, 484
+
+## M
+
+- macros, preprocessor macros, 314-315
+- main() function, 6
+- make_move_iterator() function, 601
+- make_pair() template, 429
+- make_shared() method, 782
+- malloc() function, 762
+- malloc_int() function, 783
+- map associative container, 430-431
+  - elements
+    - insert() method, 431
+    - lower_bound() method, 433-435
+    - removing, 435
+    - example, 436-438
+    - iterators, 433-434
+    - operations, 432-433
+    - types, 430
+    - unordered_map comparison, 446-447
+- map container, 373
+- mark and sweep garbage collection, 775
+- mathematical utilities, 368
+  - header files, 1049
+  - math class, 350-351
+  - max() function, 482
+- member functions, 477-478
+  - threads, 811
+- memcpy(), 133
+- mem_fn() function, 778-779
+- memory function, 477-478
+- memory
+  - aliasing, 780
+  - allocating contiguous pieces, 763
+  - dangling pointers, 782
+  - failure behavior, 348-350
+  - null pointers, 348
+  - vectors, 408-409
+  - allocation, 375-379
+  - class-related errors, 952
+  - double deletion, 794-795
+  - dynamic, 759
+  - advantages, 760
+  - allocation, 169-180, 761-763, 766
+  - arrays, 760-761
+  - multi-dimensional arrays, 766-767
+  - pointers, 724-728
+  - errors, aggregate, 948-951
+  - freeing, destructors and, 172
+  - function pointers, 776-778
+  - garbage collection, 775-776
+  - garbage collector, 952
+  - heap, 24, 25
+  - object errors, 952
+  - object pools, 776
+  - orphaned, 176
+  - out-of-bounds access, 795
+  - pointer arithmetic, 774-775
+  - pointers, 769
+  - smart pointers, 779-790
+  - stack, 24
+  - stack unwinding, 790-791
+- memory access errors, 930-951
+- memory freeing, 948-949
+- memory leaks, 367, 791-794
+- memory leaks, 793-794
+  - Valgrind, 793-794
+  - Windows, 792-793
+- memory management, custom, 775
+- merge() method, 416
+- Mersenne twister, 583
+- metaprogramming. See Template metaprogramming
+- methods
+  - template, 1068-1071
+  - method template
+    - non-type parameters, 701-703
+  - methods, 135
+  - overloading, 197-198
+  - add(), 596
+  - assign(), 398
+  - associative containers, 629-633
+  - at(), 363
+  - bad(), 530
+  - begin(), 451
+  - bind2nd(), 475-476
+  - calling from methods, 138-139
+  - cbegin(), 625-626
+  - cend(), 626
+  - clear(), 639
+  - const, 186-188
+  - const keyword, 286
+  - constructors, 34
+  - copy constructor, 617-619
+  - c_str(), 891
+  - deallocate(), 396
+  - declarations, ordering, 136-137
+  - decrement(), 622-623

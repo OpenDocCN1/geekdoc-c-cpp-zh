@@ -1,0 +1,434 @@
+
+## INDEX
+
+- Symbols
+- 16-bit characters, 10
+- 32-bit characters, 10
+- ! operator, 11
+- != operator, 12
+- & operator, 12
+- && operator, 12
+- &= operator, 12
+- * operator, 12
+- ** operator, 12
+- *= operator, 12
+- ++ operator, 12
+- += operator, 12
+- -- operator, 12
+- -= operator, 12
+- -> operator, 12
+- ->* operator, 12
+- . operator, 12
+- . * operator, 12
+- | operator, 12
+- |= operator, 12
+- / operator, 12
+- /= operator, 12
+- < operator, 12
+- << operator, 12
+- <<= operator, 12
+- <= operator, 12
+- = operator, 12
+- == operator, 12
+- > operator, 12
+- >> operator, 12
+- >>= operator, 12
+- >= operator, 12
+- || operator, 12
+- ~ operator, 12
+- + addition operator, 11
+- - decrement operator, 11
+- - in expressions, 172
+- # in directives, 5
+- / division operator, 11
+- ++ increment operator, 11
+- # mod operator, 11
+- + unary operator, 11
+- - subtraction operator, 11
+- " (quotation mark), 7
+- \ (backslash character), 7
+- \ (escape character), 6-7
+- \ (line continuation), 7
+- \ (tab), 7
+
+### A
+
+- abstract base classes, 232-233
+- abstract superclasses, 85
+- abstraction
+  - benefit, 92, 206-207
+  - classes, 100
+  - behaviors, 100
+  - design and, 54-55
+  - design success, 95
+  - interface
+    - exposed, 93-95
+  - versus implementation, 93
+  - reusable code, 99-100
+- access specifiers, 135-136
+  - private, 136
+  - protected, 136
+  - public, 136
+- access patterns, 989-991
+- accumulate(), 336
+- accumulate() function, 461-462, 486
+- ad hoc comments, 119
+- adapter design pattern, 1002-1004
+- adapters
+- containers
+  - priority_queue, 424
+    - example, 425-427
+  - queues, 421
+    - example, 421
+  - queue, 422-424
+    - examples, 422
+  - stack
+    - example, 427-428
+    - examples, 427
+- function objects
+  - bind2nd(), 475-476
+  - std::bind(), 473-475
+- add() member, overloading, 197-198
+- addition operator (+), 11
+- addone() function, 30
+- addresses, 883
+- aggregation, 83-84
+  - reusable code, 102
+- Agile Methodology, 847
+- algorithms
+  - See also functions
+  - binary_search(), 484
+  - C++ standard library, 361
+  - callbacks, 457
+  - comparison algorithms, 468
+  - copy(), 484
+  - copy_if(), 468
+  - equal_range(), 484
+  - examples, voter registration
+    - audits, 503-507
+  - extending STL, 602-605
+  - for_each(), 469
+  - generate(), 468-469
+  - hash_map, 494-498
+  - interface, 370
+  - iterator invalidation and, 406
+  - iterators, 481
+  - lower_bound(), 484
+  - manipulators and algorithms, 490-491
+    - copy(), 493-495
+    - erase(), 497
+    - iota(), 497
+    - merge(), 496-497
+    - replace(), 497
+    - reverse(), 499
+    - transform(), 491-493
+    - unique(), 499
+  - move semantics, 462
+  - non-modifying search algorithms, 483-486
+  - numerical processing, 486
+  - operator overloading, 488-490
+  - overview, 457-458
+  - set algorithms, 501-503
+  - sorting algorithms, 499-501
+  - STL (Standard Template Library), 376-378
+    - collection, 380
+    - modifying, 381-382
+    - nonmodifying, 378-381
+    - numerical processing, 380
+    - operational, 381
+    - search algorithms, 378-379
+    - set algorithms, 382-383
+    - utility algorithms, 378
+  - upper_bound(), 484
+  - utility, 482-483
+- aliases, 780
+  - template aliases, 708-709
+  - type aliases, 295-296
+- alignment, curly braces, 126-127
+- allocate() method, 596
+- allocation operators, 675-682
+- allocator parameter, 393
+- Allocator, spec, 596
+- allocators, 627
+  - header files, 1048
+- all_true() function, 472
+- alternation (ECMAScript), 525
+- alternation syntax, 709-710, 739
+- ambiguity in naming, 240-241
+  - base classes, 242
+- analysis and dataflow, 846
+- anchors (ECMAScript), 525
+- angle brackets, C++11, 305-306
+- anonymous namespaces, 290
+- API (application programming interface), 88
+- applications, interface, 94
+  - description, 898-899
+  - platform and, 888
+- architectures
+  - address sizes, 885
+  - binary compatibility, 884-885
+  - byte order, 885-886
+- arguments
+  - iterable template arguments, 482
+  - iterators, 458
+  - superclass method, 255-256
+  - type-safe variable-length argument lists, 743-745
+  - types, operator overloading, 648
+  - variable-length argument lists, 312-314
+- arithmetic function objects, 470-471
+- arithmetic operators
+  - increment/decrement, 655-656
+  - overloading, 202-203
+  - shorthand operators, 203-204
+  - unary minus and unary plus operators, 204
+- array class, 418
+- array container, 371
+- arrays, 20-21
+  - associative arrays, 663-664
+  - constant expressions, 20
+  - deleting, 26
+  - dynamic memory, 25-27
+    - deleting, 765-766
+    - types, 763-764
+    - dynamic_cast, 764
+    - heap, multi-dimensional, 767-769
+  - of objects, 764-765
+  - pointers, 772-773
+  - stack, multi-dimensional, 767
+  - standard C++ arrays, 430
+  - std::array, 21-22
+  - vector container and, 370
+- ASCII (American Standard Code for Information Interchange), 517-518
+- assignment code, 902-903
+- assert macro, 943-944
+  - static_assert, 944-945
+- assign() method, 398
+- assigning value to objects, 162-165
+- assignment
+  - bitwise, 172
+  - copying, 180
+  - self-assignment, 178
+  - shallow, 172
+- assignment compared to copying, 163-166
+- assignment operator, 162
+  - declaring, 163
+  - definition, 164
+  - helper routines, 179-180
+  - initializer lists, 635
+  - move assignment operator, 278-279
+  - Spreadsheet class, 177-179
+- associative arrays, 663-664
+- associative containers, 366, 428
+  - hashmaps as, 625-644
+  - map
+    - constructing, 430-431
+    - element removal, 430-435
+    - element types, 435
+    - example, 436-438
+    - insert() method, 431-433
+    - iterators, 433-434
+    - operator [], 432-433
+    - types, 430
+  - method requirements, 629-633
+  - multimap
+    - element lookup, 438
+    - example, 439-441
+  - multiset, 444
+  - set, 441-444
+  - typedefs, 628-629
+  - unordered_map, 444-449
+  - unordered_map, 445-449
+  - unordered_multimap, 449
+  - unordered_multiset, 449-450
+  - unordered_set, 449-450
+- at() method, 363
+- atomic operations, 805-806
+  - library, 802
+- atomic types, 803-804
+- attribute, C-11, 308
+- attributive, 308
+- auto() function, 504-505
+- auto keyword, 402, 570, 710, 738-739
+- auto_ptr, 739-742
+- auto variable, 10
+- auto_ptr, 780
+- classes, 78-79
+  - abstraction, 100
+  - access specifiers, 135-136
+  - recursion, 418
+  - back_insert_iterator, 599-600
+  - base classes
+    - abstract, 232-233
+    - virtual, 242
+  - built-in types, 396
+  - character classes, 527
+  - condition_variable, 823
+  - data members, 33
+  - declaration, 138
+  - declaring, 33-35
+  - DefaultHash, 607
+  - definitions, 134-137
+  - derived, 212
+  - DynamicBitsetCell, 233
+  - duration, 574-578
+  - enumerated types, 194-195
+  - exception, 339-342
+  - exceptions, 212-215
+  - friends, 195-197
+  - fstream, 566-567
+  - generic template class, 364
+  - hash class definition, 606-607
+  - Hash, 602-621
+  - hierarchies, 71-72
+    - diamond-shaped, 242
+- class templates, 684
+  - friendship and templates, 713-714
+  - grid classes, 687-691
+  - partial specialization, 722-729
+  - wrapper classes, 685-692
+
+### B
+
+- back references, 526, 529
+- back_insert_iterator class, 999
+- bad(), 590
+- bad_alloc exception, 347-348
+- base classes
+  - abstract, 232-233
+  - ambiguity, 242
+  - source code, 233
+  - virtual base, 242
+  - virtual base classes, 265
+- begin() method, 451
+- behavior, 80
+  - overriding, 85
+- bibliography, 1035-1044
+- bidirectional I/O, 566-567
+- bidirectional order, 666-667
+- big-O notation, 61-62
+- binary compatibility, 884-885
+- binary logical operators, overloading, 636-637
+- binary_search() function, 484
+- bind2nd() method, 475-476
+- bitset, 452
+- bitwise operators, 433
+- bitset container, 373-374
+- bitwise copying, 172
+- bitwise function objects, 473
+- bitwise operators, 453
+  - overloading, 656-657
+- black box testing, 905
+- bool, vector and, 412-413
+- bool() constructor, 321
+- bool type, 10
+- Boolean expressions, conversion operators, 672-674
+- bounded repeats, 525
+- braces for delimiter arrays, 26
+- break statement, 119
+- buffer overflow errors, 795
+- buffered streams, 546, 549
+- buffers, packet buffers, 422-424
+- bugs
+  - avoiding, 928-929
+  - catastrophic bugs, 928
+  - cosmetic bugs, 928
+  - debug traces, 930-943
+  - error logging, 929-930
+  - inheritance, 212
+  - nonlocal gotos, 929
+  - planning for, 929-945
+  - reporting, 906-907
+  - reproducing, 945-946
+    - demangling, 947-948
+    - debugging reproduced, 946-947
+  - root cause, 928
+  - tracking, 928
+- Bugzilla, 907-908
+- built-in classes, vectors, 396
+- business modeling workflow, 846
+- byte addressability, 886
+- byte order, 883-886
+
+### C
+
+- C
+  - linking with, 892-894
+  - porting to C++, 889
+- C#, 894-895
+- C++
+  - as object-oriented language, 33-35
+  - Stroustrup, Bjarne, 3
+- C++11, 301
+  - abstract brackets, 305-306
+  - attributes, 308
+  - containers, changes, 391-392
+  - conversion operators, 306-308
+  - emplace operators, 392
+  - function objects, 304
+  - initialization, uniform, 302-303
+  - initializer lists, 306
+  - literals, user-defined, 308-310
+  - null pointers, 304-305
+- C++ design, 54-55
+  - abstraction, 54-55
+  - differences, 52-53
+  - reuse, 55-57
+  - Standard Library, 67-68
+- C++ Standard Library, 361
+  - compile-time rational arithmetic, 369
+  - exceptions, 367
+  - header files, 1045-1047
+  - algorithms, 1048
+  - allocators, 1048
+  - containers, 1047-1048
+  - exceptions, 1049
+  - general utilities, 1048-1049
+  - I/O streams, 1050
+  - iterators, 1048
+  - mathematical utilities, 1049
+  - threading library, 1051
+  - I/O streams, 367
+  - localization utilities, 367
+  - mathematical utilities, 368
+  - random numbers, 368
+  - regular expressions, 369
+  - smart pointers, 367
+  - STL (standard template library), 367
+    - containers, 369-376
+    - strings, 366
+    - tuple utilities, 368
+    - type utilities, 469
+- C-style arrays, 450
+- C-style comments, 4
+- C-style strings, 28, 510-512
+- cache invalidation, 867
+- cache-friendly level efficiency, 866-867
+- caches, 457
+  - predicate function callbacks, 460
+- callback constructors, explicitly, 155
+- calling methods, from methods, 138-139
+- call_once(), 819
+- capturing lambdas, naming, 124
+- capture blocks, lambda expressions, 463, 465
+- capture groups, 526
+- capturing, 465
+- capturing this statement, 16
+- casting
+  - downcasting, 229
+  - pointers, 770-771
+  - upcasting, 229
+- casting variables, 10
+- casts
+  - const_cast, 296
+  - dynamic_cast, 298-299
+  - reinterpret_cast, 298
+  - situations for use, 300
+  - static_cast, 296-297
+- catastrophic bugs, 928
+- catch statements, 338, 354
+- catching exceptions, 308, 318, 321-324, 970
+  - multiple, 326-326
+  - stack unwinding and, 346-347
+- cbegin(), 625-626
+- cend(), 625-626
+- chain of responsibility pattern, 1007-1009
