@@ -1,0 +1,146 @@
+level_changes:
+- line: 9655
+  before: 1
+  after: 2
+- line: 9659
+  before: 2
+  after: 3
+- line: 9711
+  before: 3
+  after: 4
+- line: 9754
+  before: 3
+  after: 4
+- line: 9777
+  before: 3
+  after: 4
+- line: 9789
+  before: 3
+  after: 4
+- line: 9825
+  before: 3
+  after: 4
+- line: 9855
+  before: 2
+  after: 3
+- line: 9863
+  before: 3
+  after: 4
+- line: 9891
+  before: 3
+  after: 4
+- line: 9901
+  before: 3
+  after: 4
+- line: 9944
+  before: 2
+  after: 3
+- line: 9948
+  before: 3
+  after: 4
+- line: 9977
+  before: 2
+  after: 3
+- line: 10013
+  before: 2
+  after: 3
+- line: 10063
+  before: 2
+  after: 3
+- line: 10090
+  before: 2
+  after: 3
+- line: 10139
+  before: 2
+  after: 3
+- line: 10158
+  before: 2
+  after: 3
+- line: 10166
+  before: 3
+  after: 4
+- line: 10196
+  before: 2
+  after: 3
+- line: 10200
+  before: 2
+  after: 3
+- line: 10208
+  before: 3
+  after: 4
+- line: 10243
+  before: 2
+  after: 3
+- line: 10259
+  before: 2
+  after: 3
+- line: 10318
+  before: 2
+  after: 3
+- line: 10366
+  before: 2
+  after: 3
+- line: 10370
+  before: 2
+  after: 3
+- line: 10374
+  before: 2
+  after: 3
+- line: 10419
+  before: 2
+  after: 3
+- line: 10451
+  before: 2
+  after: 3
+- line: 10497
+  before: 2
+  after: 3
+- line: 10505
+  before: 2
+  after: 3
+- line: 10571
+  before: 2
+  after: 3
+- line: 10621
+  before: 2
+  after: 3
+- line: 10678
+  before: 2
+  after: 3
+- line: 10697
+  before: 3
+  after: 4
+- line: 10768
+  before: 2
+  after: 3
+- line: 10805
+  before: 3
+  after: 4
+- line: 10849
+  before: 3
+  after: 4
+- line: 10892
+  before: 2
+  after: 3
+text_changes:
+- line: 15457
+  before: 11. 创建图形输出
+  after: 11 创建图形输出
+- line: 7881
+  before: 6.3.8.2 Using a SqlCeDataAdapter Object to Update a Database
+  after: 6.3.8.2 使用 SqlCeDataAdapter 对象更新数据库
+- line: 8058
+  before: 6.3.9 Querying Schema Information
+  after: 6.3.9 查询架构信息
+- line: 11550
+  before: 表 8.3：出版设计的影响（续）
+  after: 表 8.3：发布设计的影响（续）
+- line: 18059
+  before: .NET 程序的匈牙利命名法
+  after: A .NET 程序中的匈牙利命名法
+- line: 18426
+  before: Windows API 分配和清理函数
+  after: B Windows API 分配和清理函数
+- line: 18494
+  before: 索引
+  after: 索引 669

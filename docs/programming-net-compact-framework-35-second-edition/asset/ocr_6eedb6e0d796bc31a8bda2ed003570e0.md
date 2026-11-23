@@ -1,0 +1,13 @@
+underlying tiny operating system is available for developers who want to build embedded systems with an even smaller footprint than that targeted by Windows Embedded CE.
+
+The XNA Framework is a managed-code API for game development. XNA was derived from an earlier version of the .NET Compact Framework. As of this writing, Microsoft has shipped Version 3.0 of XNA along with an updated version of the XNA Game Studio (Visual Studio with XNA plug-ins). While XNA is not yet able to target Windows Mobile, the list of devices that can be targeted from a common code base includes Windows XP, Windows Vista, the Xbox 360, and the Microsoft Zune media player.
+
+We include two old and obsolete technologies: MFC applications written in C++ and eMbedded Visual Basic applications. Microsoft is not planning any new investments for either tool, which makes them poor candidates for new projects. They are worth mentioning because they were supported in earlier versions of Windows Mobile and you may encounter them in discussion groups or read about them in older blog postings.
+
+For some readers, you may have inherited Windows Mobile projects that use one of these older APIs. While we discourage their use for new projects, we also do not suggest that you automatically get rid of code written with these APIs. Since there is always a cost to developing—or even porting—code, you want to consider all of your options when considering how to support any such code that you may be responsible for. For our thoughts on this subject, see the sidebar, To Rewrite or Not to Rewrite.
+
+# To Rewrite or Not to Rewrite
+
+When should you rewrite older code? This issue is especially pertinent when older code was written with older, “obsolete” tools. Should you rewrite old code or should you leave it alone? Our default answer is that you should avoid rewriting existing code because of the cost to write, debug, test, and deploy code. If you have code that works, why replace it?
+
+The work of everyone in a business—from the president to everyone in the engineering department—should be focused on keeping the end-user happy. We are fond of quoting Jeff Bezos, founder of Amazon, when he says the end-user experience matters the most. You have to ask yourself whether rewriting code is more important than doing something else that will materially impact your end-users. Maybe the two are one in the same, which increases your ability to justify a rewrite.

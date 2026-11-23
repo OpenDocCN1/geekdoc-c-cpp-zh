@@ -1,0 +1,11 @@
+While these details are hidden below the programming interface, be aware that the file system uses a 512-byte sector. To help optimize the speed of storage operations, it is prudent to read and write data in larger rather than smaller chunks. Specifically, read and write in chunks of 512 bytes or a multiple of 512 bytes to minimize file system overhead.
+
+In spite of these differences in the physical media, there are many common features at a higher level of abstraction. Both device and desktop storage support a hierarchical file system. And both device and desktop storage support a hierarchical registry.
+
+The Windows Mobile storage model provides for three basic kinds of storage: (1) files in the file system, (2) registry values, and (3) property databases. This chapter covers two of these three types. We cover the use of .NET Compact Framework classes to access the file system and the system registry. We do not cover Windows CE property databases aside from the description in the related sidebar.
+
+# Windows CE Property Databases
+
+Most Windows CE features are ported from desktop Windows. However, certain features were created to serve a need not met by existing desktop technologies. Windows CE property databases are one of those technologies. Property databases provide a simple, low-overhead mechanism for storing record-based data. A property database provides, in essence, a very flexible flat-file manager. A fairly simple set of C-callable functions are provided to create records. The names of the functions reflect the Windows CE-centric nature of these functions; each has a prefix of Ce. Included among the property database functions are CeCreateDatabaseEx to create a new database, CeOpenDatabaseEx to open an existing database, CeSeekDatabaseEx to search for a record, CeReadRecordPropsEx to read a record, and CeWriteRecordProps to write a record.
+
+The .NET Compact Framework does not support accessing CE property databases, except through P/Invoke wrappers for these functions. We do not cover that topic in this book. If you need to access CE property databases from a .NET Compact Framework program, you have two choices. One is to first write a set of Win32 functions that do all the main database work and then write a set of custom wrapper functions to pass your database records up to your managed code.
