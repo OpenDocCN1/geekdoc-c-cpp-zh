@@ -1,0 +1,19 @@
+It was clear that something had to change. Microsoft could not go on forever extending the same development tools and languages, always making them more and more complex to satisfy the conflicting demands of keeping up with the newest hardware and maintaining backward compatibility with what was around when Windows first became popular in the early 1990s. There comes a point in which you must start with a clean slate if you want a simple yet sophisticated set of languages, environments, and developer tools, which makes it easy for developers to write state-of-the-art software.
+
+This fresh start is what C# and .NET were all about in the first incarnation. Roughly speaking, .NET is a framework—an API—for programming on the Windows platform. Along with the .NET Framework, C# is a language that has been designed from scratch to work with .NET, as well as to take advantage of all the progress in developer environments and in your understanding of object-oriented programming principles that have taken place over the past 25 years.
+
+Before continuing, you must understand that backward compatibility has not been lost in the process. Existing programs continue to work, and .NET was designed with the capability to work with existing software. Presently, communication between software components on Windows takes place almost entirely using COM. Taking this into account, the .NET Framework does have the capability to provide wrappers around existing COM components so that .NET components can talk to them.
+
+It is true that you don't need to learn C# to write code for .NET. Microsoft has extended C++ and made substantial changes to Visual Basic to turn it into a more powerful language to enable code written in either of these languages to target the .NET environment. These other languages, however, are hampered by the legacy of having evolved over the years rather than having been written from the start with today's technology in mind.
+
+This book can equip you to program in C#, while at the same time provides the necessary background in how the .NET architecture works. You not only cover the fundamentals of the C# language, but also see examples of applications that use a variety of related technologies, including database access, dynamic web pages, advanced graphics, and directory access.
+
+While the Windows API just evolved and was extended since the early days of Windows NT in 1993, and the .NET Framework offered a major change on how programs are written since the year 2002, now in the year 2012 are the days of the next big change. So such changes happen every 10 years? Windows 8 now offers a new API: the Windows Runtime (WinRT) for Windows Store apps. This runtime is a native API (like the Windows API) that is not build with the .NET runtime as its core, but offers great new features that are based on ideas of .NET. Windows 8 includes the first release of this API available for modern-style apps. While this is not based on .NET, you still can use a subset of .NET with Windows Store apps, and write the apps with C#. This new runtime will evolve in the next years to come with upcoming releases of Windows. This book will also give you a start in writing Windows Store apps with C# and WinRT.
+
+# ADVANTAGES OF .NET
+
+So far, you've read in general terms about how great .NET is, but it can help to make your life as a developer easier. This section briefly identifies some of the features of .NET.
+
++   - Object-oriented programming — Both the .NET Framework and C# are entirely based on object-oriented principles from the start.
++   - Good design — A base class library, which is designed from the ground up in a highly intuitive way.
++   - Language independence — With .NET, all the languages—Visual Basic, C#, and managed C++—compile to a common Intermediate Language. This means that languages are interoperable in a way that has not been seen before.

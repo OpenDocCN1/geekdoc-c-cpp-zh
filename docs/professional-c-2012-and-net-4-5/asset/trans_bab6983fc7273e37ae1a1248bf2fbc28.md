@@ -1,0 +1,407 @@
+
+- BindingFlags, 384
+- BindingOperations, 337
+- <bindingRedirect>, 513
+- BindingRequest, 329, 331
+- 位数组, 263–268
+- 位移运算符, 152
+- BitArray, 263–265
+- BitmapDecoder, 1201, 1203
+- BitmapImage, 899, 1202, 1202, 1207
+- BitmapTransform, 1201
+- BitVector32, 266–268
+- 位标志, 678
+- 可复制数据类型, 633
+- Block, 1158–1159
+- 块作用域, 348
+- 块语句, 923–924
+- BlockCommitUntilComplete, 717
+- BlockingCollection<T>, 269, 272–273
+- BlockingCollection, 1158
+- Body, 1410
+- 书签, WF, 1413–1414
+- bool, 32, 34–35, 237, 430
+- Boolean, 42, 237, 243
+  - if, 38
+  - null, 156
+  - Type, 383
+- Boolean, 850
+- BooleanSwitch, 528
+- BooleanToVisibility, 813
+- bool?, 1061, 1065–1066
+- Both, 954
+- BounceException, 1090
+- BoundField, 1261
+- 装箱, 108–109, 161–162
+  - 强制转换, 177–178
+- break, 43, 198, 399
+- 断点, 441–442
+- Broadcast, 755, 768
+- BroadcastBlock, 598
+- Brush, 849
+- 画笔, WPF, 1058–1061
+- BrushConverter, 849
+- BSTR, 630, 647
+- \bth, 221
+- btnResume, 756
+- Bubble, 856
+- BubbleSorter, 191–192
+- 冒泡事件, XAML, 854–856
+- BufferBlock, 596
+- BufferedStream, 678
+- BuildApplication, 1415
+- BulletDecorator, 1065–1066
+- 业务应用程序, 参见 Windows Presentation Foundation
+- Button, 328, 495, 747, 849, 1125
+  - ASP.NET Web Forms, 1224
+  - FindResource, 833
+  - ListBox, 854
+  - 同步控件, 846
+- button_Click, 1073
+- buttonBack, 748
+- ButtonCheckBox, 1062
+- ButtonChrome, 1065–1066
+- ButtonClick, 609, 854
+- buttonForward, 748
+- buttonRefresh, 748
+- ButtonRepeat, 1062
+- ButtonStop, 748
+- ButtonType, 1062
+- Byte, 630
+- byte, 33, 158, 362–363, 762
+- C++
+  - 抽象函数, 94
+  - 特性, 13
+  - 强制转换, 173
+  - 编译器, 437
+  - 组件, 6
+  - 装饰器, 354
+  - GC, 11
+  - IDL, 628
+  - Java, 91
+  - 多重继承, 90
+  - .NET Framework, 6
+  - 运算符重载, 163
+  - 指针成员访问运算符, 365
+  - 模板, 108
+  - using namespace, 25
+  - Windows 8, 841
+- <>, 52
+- 缓存
+  - 应用程序, ClickOnce, 475
+  - GAC, 15, 488
+  - ClickOnce, 472
+  - 共享程序集, 502–503, 509
+- Cache, 1229–1230
+- CacheDependency, 1230
+- CacheItemRemovedCallback, 1230
+- CacheMetadata, 1406
+- CacheImport, 888
+- CalculationCompleted, 654
+- CalculationInProgress, 589
+- Calculator, 866–868
+- CalculatorView, 869
+  - Program
+    - WPF, 882
+- CalculatorContract, 866
+- CalculatorExtension, 859, 863
+- CalculatorImport, 864, 888
+- CalculatorManager, 451
+- CalculatorUtils, 876
+- CalendarViewModel, 882
+- Calendar, 1062
+- CalendarTypeToCalendar, 813
+- 回调
+  - ASP.NET Session, 1230
+  - CreateBookmark, 1414
+  - 依赖属性, 853–854
+- CallbackContract, 1354, 1370
+- CallbackHandler, 1365
+- CallerFilePath, 411
+- CallerLineNumber, 411
+- CallerMemberNameAttribute, 411
+- 调用基版本, 93
+- CallingConvention, 657
+- CallSite, 318
+- CallSiteBinder, 318
+- CallStack, 530
+- CallTax, 320
+- 驼峰命名法, 59–60, 899
+- 摄像头, 1098
+- CameraCaptureUI, 912
+- CameraCaptureUIMode, Photo, 912
+- CancelAfter, 345
+- Canceled, 564
+- 取消
+  - 异步编程, 344–346
+  - Parallel.For, 562–563
+  - PLINQ, 306–307
+  - 任务, 562–565
+- CancellationToken, 306–307, 345, 563
+- CancellationTokenSource, 307, 344–345, 563, 564
+- CanChangeLiveGrouping, 1147
+- CanCreateInstance, 1418
+- CanExecute, 1107
+- CanGoBack, 1191, 1192
+- CanGoBackChanged, 750
+- CanGoForward, 1191
+- CanHandleMultipleChanged, 750
+- CanHandlePowerEvent, 782
+- CanHandleSessionChange 事件, 782
+- CanPauseAndContinue, 782, 793
+- CanShutdown, 782, 793
+- CanStop, 782, 793
+- Canvas, 1067
+- Capacity, 212, 214
+- Caption, 938
+- 捕获正则表达式, 226–228
+- CascadeCollection, 227
+- Cascade, 945
+- 层叠样式表 (CSS), 1213–1214, 1267
+- case, 38–40
+- 命名法
+  - 驼峰, 59–60, 899
+  - Pascal, 59, 899
+- Cast, 304
+- 强制转换, 172–181
+  - 基类, 176–177
+  - 装箱, 177–178
+  - C++, 173
+  - 类, 176
+  - 派生类, 176–177
+  - interop, 630
+  - 多重, 178–181
+  - 运算符, 132
+  - 指针, 361–362
+  - 语法, 173
+  - 未检查, 777–178
+- 目录, MEF, 890–891
+- cat., 396, 399, 400
+- Categories, 1393
+- Category, 1381
+- CategoryName, 547
+- CategoryResourceFile, 543
+- CCW. 参见 COM 可调用包装器
+- CData, 1005
+- 证书, 625–626
+- 证书管理器, 626
+- ChangeLiveFiltering, 1147
+- ChangePassword, 1248
+- ChangeRejectedExceedance, 867
+- Changes, 381
+- ChangeToken, 570, 573
+- Chaos, 726
+- Chaos, 35, 159
+- Chars bar, 910, 1176
+- CharSet, 657
+- CheckBox, 1385
+- CheckCollectionContract, 526
+- checked, 152, 154–155, 362
+- CheckForUpdateAsync, 476
+- CheckForUpdateCompleted EventArgs, 476
+- ChildDocumentExtensions, 1301
+- ChildrenAsSignifiers, 1277, 1278
+- childFile, 687
+- 声明, 605–606
+- ClaimsPrincipal, 602, 605
+- class, 26
+- 类
+  - 抽象, 实现继承, 94
+  - 抽象, 103
+  - 匿名类型, 79–80
+  - 数组, 134–139
+  - 特性, 377
+  - 基类, 176–177
+  - 标准实现, 90
+  - .NET Framework, 662
+  - BCL
+    - AJAX, 1270
+    - .NET Framework, 16, 675
+  - 强制转换, 176
+  - 耦合和, 455
+  - 创建和使用, 65–66
+  - 数据成员, 67
+  - 数据, ADO.NET, 919–920
+  - 派生, 90, 95–99, 176–177
+  - 实体, 事务, 708–709
+  - 事件日志, 538–539
+  - 异常, 394–395
+    - 用户定义, 404–413
+  - 扩展方法, 87–88
+  - 函数成员, 67–78
+  - 泛型库类, 184
+  - 泛型, 107, 110–114
+  - 全局应用程序类, ASP.NET, 1222
+  - 层次结构
+    - 泛型, 114
+    - WPF, 1051–1053
+  - 继承, 90
+  - 实例, 相等性, 162–163
+  - 成员, 66–79
+  - 指针, 365–366
+  - 命名空间, 25, 45
+  - 嵌入分部类, 84
+  - .NET Framework, 16–17
+    - 文件, 663–665
+    - 注册表, 697–699
+  - new, 68–69
+  - objref, 85–87
+  - 分部, 83–85
+  - 性能, 544
+  - 可移植类库, 516–517
+  - readonly, 78–79
+  - 引用类型, 108
+  - 密封, 94–95
+  - 共享, ADO.NET, 919
+  - static, 85
+  - 结构, 66, 80–85
+  - System.Drawing, 90
+  - System.Xml, 997–998
+  - 实用程序, 753–756
+  - 变量, 27
+  - virtual, 103
+  - 弱引用, 82–83
+  - Windows 服务, 774–775
+  - WinRT, 899
+  - XPath 命名空间, 类 ID, 1011–1013
+- CLSID, 631
+- 类视图窗口, Visual Studio, 435–437
+- ClassRoot, 697
+- ClassInterface, 649
+- ClassKey, 830
+- 类级变量, 30
+- Clear(), 539
+- ClearAllErrors, 1133
+- ClearErrors, 1133
+- Click, 496, 779, 1385
+- OnCalculate, 876
+- OnOutButtonClick, 854
+- OnShowEntities, 1396
+- ClickOnce
+  - 程序集, 488
+  - 部署, 468, 471–477
+  - 客户端
+    - 应用程序, 606–610
+    - COM, 651–653
+    - Socket, 764–765
+    - 库, WCF 数据服务, 1391–1398
+    - .NET Framework, COM 组件, 634–645
+    - P2P, 1428
+    - WCF, 1348–1349, 1368–1370
+  - 客户端\WPF, 469–470, 472
+- Close(), 136, 1011
+- Close(), 396, 528, 1106
+- Close(), 629, 1370
+- Closed, 1376, 1379
+- ClosedExtension, 889
+- ClosePrompt, 1404
+- Close, 1370
+- 闭包, 199–201
+- 云, 1428, 1430–1431
+- Cloud.AllInkLocal, 1432
+- Cloud.Available, 1432
+- Cloud.Global, 1432
+- CLR. 参见 公共语言运行库
+- /clr
+- clr-namespace System, 833
+- CLS. 参见 公共语言规范
+- CLSID. 参见 类 ID
+- CNG. 参见 加密下一代
+- Cng, 611
+- CngKey, 613
+- coclass, 648
+- CoCreateInstance, 631, 652
+- CoTaskMem, 52
+- 代码分析, Visual Studio, 454–455
+- 基于代码的安全性, 11
+- 代码协议缩写, 525–526
+  - 访问器, 524
+  - 诊断, 520–526
+  - 接口, 524–525
+  - 不变式, 523
+  - 旧版代码, 526
+  - 后置条件, 522–523
+  - 前置条件, 521–522
+  - Pure, 524
+- 编码器, 424
+- 代码优先, Visual Studio, 432–433
+- 代码优先, 990–994
+- 代码度量, Visual Studio, 455
+- CodeAccessPermission, 1434
+- CodeAccessSecurityAttribute, 1434
+- CodeActivity, 1401, 1402, 1405, 1406
+- CodeActivityContext, 1402
+- CodeActivityMetadata, 1406
+- CodeActivity<TResult>, 1402
+- codeBase, 509
+- codeBase, 510
+- 代码隐藏, 240
+- 代码隐藏, 1110, 1142, 1144, 1246, 1390
+- CodeDriver, 495, 499, 500
+- CodeDriverInAppDomain, 499, 500
+- 强制转换, 852–853
+- CoInitialize, 652
+- ColdCallFileException, 409, 410
+- ColdCallFileReader, 406, 409
+- 折叠, 404–405
+- Collapsed, 1185
+- 集合, 229–278
+  - 位数组, 263–268
+  - 并发, 268–276
+  - 字典, 253–260
+  - 泛型, 230
+  - 初始化, 233
+  - 接口, 230–231
+  - 迭代, 143–145
+  - 链表, 247–251
+  - 列表, 231–251
+  - 查找, 251–253
+  - MEF 导入, 863–885
+  - .NET Framework, 230
+  - 可观察, 262–263
+  - 性能, 276–277
+  - 队列, 241–245
+  - 只读, 241
+  - Reverse, 240
+  - 搜索, 237–239
+  - 集, 260–262
+  - 排序
+    - 区域性, 816
+    - 列表, 251–253
+    - 栈, 245–247
+    - 类型转换, 241
+    - WPF, 900
+    - XML, 830
+- CollectionViewSource, 1144, 1151
+- Color, 275
+- ColorAnimationUsingKeyFrames, 1092
+- Column, 1068
+- ColumnDefinition, 1068
+- ColumnMapping, 938
+- ColumnName, 938
+- Columns, 1143–1144
+- ColumnSpan, 1068
+- COM. 参见 组件对象模型
+- COM+, 6
+- COM 可调用包装器 (CCW), 645–646
+- COM 客户端, 645–655
+- 组合子, 340
+- ComboBox, 1065, 1163, 1391, 1395
+- COMClient_cpp, 651
+- _com_error, 652
+- command, 1107
+- 命令绑定, 1107
+- 命令绑定, 1105, 1106–1107
+- 命令目标, 1105
+- CommandBinding, 1105
+- CommandField, 1259
+- 命令, WPF 业务应用程序, 1105–1107
+- 命令行工具
+  - .NET Framework, 25
+  - WPF, 428
+- CommandParameter, 1107
+- CommandTarget, 1107
+- 注释, 25, 27, 52–54, 1038–1039
+- Commit, 718, 727, 728, 730
+- CommittableTransaction, 713–715, 718
+- 提交事务阶段, 707

@@ -1,0 +1,7 @@
+# ABOUT THE TECHNICAL EDITORS
+
+**DAVID FRANSON** has been a professional in the field of networking, programming, and 2D and 3D computer graphics since 1990. He is the author of 2D Artwork and 3D Modeling for Game Artists, The Dark Side of Game Texturing, and Game Character Design Complete.
+
+**DON REAMEY** is an architect/principal engineer for TIBCO Software working on TIBCO Sportfire business intelligence analytics software. Prior to TIBCO Don spent 12 years with Microsoft as a software development engineer working on SharePoint, SharePoint Online and InfoPath Forms Service. Don has also spent 10 years writing software in the financial service industry for capital markets.
+
+**MITCHEL SELLERS** specializes in software development using Microsoft technologies. As the CEO of IowaComputerGurus Inc., he works with small and large companies worldwide. He is a Microsoft C# MVP, a Microsoft Certified Professional, and the author of Professional DotNetNuke Module Programming (Wrox Press, 2009). Mitchel frequently writes technical articles for online and print publications including SQL Server magazine, and he regularly speaks to user groups and conferences. He is also a DotNetNuke Core Team member as well as an active participant in the .NET and DotNetNuke development communities. Additional information on Mitchel's professional experience, certifications, and publications can be found at http://mitchelsellers.com/ .

@@ -1829,6 +1829,7 @@
 +   [C# 和 VB 专业 ASP.NET 4.5 高级指南](docs/professional-aspnet-45-in-c-and-vb/README.md)
 +   [C++ 高级指南](docs/professional-c/README.md)
 +   [C++ 高级指南](docs/professional-c---marc-gregoire/README.md)
++   [C# 2012 和 .NET 4.5 高级指南](docs/professional-c-2012-and-net-4-5/README.md)
 +   [C++ 高级指南，第2版](docs/professional-c-2nd-edition/README.md)
 +   [C++ 高级指南，第 3 版](docs/professional-c-3rd-edition/README.md)
 +   [C# 5.0 和 .NET 4.5.1 高级指南](docs/professional-c-5-0-and-net-4-5-1/README.md)

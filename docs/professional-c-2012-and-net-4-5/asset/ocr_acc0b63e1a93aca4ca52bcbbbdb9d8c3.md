@@ -1,0 +1,15 @@
+# # Creating an App Package
+
+A Windows 8 app package is a file with the .appx file extension, which is really just a zip file. This file contains all the XAML files, binaries, pictures, and configurations. You can create a package with either Visual Studio or the command-line utility MakeAppx.exe.
+
+A simple Windows 8 app that already contains some core functionality can be created with the Visual Studio application template Split App (XAML) that is in the Windows Store category. This template includes two pages that can be navigated. The sample app has the name WinSplitApp.
+
+What's important for the packaging are images in the Assets folder. The files Logo, SmallLogo, and StoreLogo represent logos of the application that should be replaced by custom application logos. The file Package.appxmanifest is XML file that contains all the definitions needed for the app package. Opening this file invokes the Package Editor, which contains four tabs: Application UI, Capabilities, Declarations, and Packaging. The Packaging dialog is shown in Figure 18-11. Here you can configure the package name, the logo for the store, the version number and the certificate. By default, only just a certificate for testing purposes is created. Before deploying the application, the certificate must be replaced with a certificate from a certificate authority that is trusted by Windows.
+
+![](bbox=[0.09, 0.36, 0.7, 0.67])
+
+FIGURE 18-11
+
+The Application UI tab enables configuration of the application name, a description of the application, and small and wide logos. Configurable capabilities vary according to the system features and devices the application is using, e.g., the Music Library, or the webcam, etc. The user is informed about which capabilities the application is using. If the application does not specify the capabilities it needs, during runtime the application is not allowed to use it. With the Declarations tab, the application can register more features, e.g., to use it as a share target, or to specify whether some functionality should run in the background.
+
+Using Visual Studio, you can create a package by clicking the project in Solution Explorer, and selecting the Store -> Create App Package context menu. The first selection with this Create App Package wizard is to specify whether the application should be uploaded to the Windows Store. If that's not the case, sideloading can be used to deploy the package, as discussed later. In case you didn't register your account with the Windows Store yet, select the sideloading option. In the second dialog of the wizard, select Release instead of Debug Code for the package: you can also select the platforms for which the package should be generated: x86, x64, and ARM CPUs. This is all that's needed to build the package. To view what's in the package you can rename the .appx file to a .zip file extension, and find all the images, metadata, and binaries.

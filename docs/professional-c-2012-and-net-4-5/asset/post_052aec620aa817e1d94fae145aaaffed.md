@@ -1,0 +1,409 @@
+
+- versions
+- assemblies, 511–515
+- binding, 512–513
+- dependencies, 488
+- runtime, 514–515
+- calling base, 93
+- number, strong names, 501
+- WCF contracts, 1535
+- WPF, 1414–1420
+- View, 1290, 1299
+- views, ASP.NET MVC, 1290–1298, 1309–1311
+- login, 1315
+- view engine, 1285
+- ViewBag, 1291
+- ViewBox, 1065–1066
+- ViewData, 1291
+- ViewDataDictionary, 1290–1291
+- ViewModel, 1421
+- ViewModelItem, 1289
+- ViewStart, 1285
+
+### virtual
+- abstract functions, 94
+- classes, 103
+- cloud state, 1431
+- implementation inheritance, 91–92
+- modifiers, 100
+- overriding, 92
+- virtual addressing, 348
+- virtual memory, 12, 348
+- virtual methods, 91–92
+- virtual table (vtable), 629, 630
+- VirtualPath, 1253
+- Visibility, 812, 1192, 1195
+- visibility modifiers, 99–100
+- Visible, 1185
+- Visual, 1052, 1061
+
+### Visual Basic
+- attributes, 13
+- IDL, 628
+- .NET Framework, 5–7
+- casting, 60
+- program debugging, 438–440
+- sink object, 654
+- VARIANT, 630
+- visual states,
+- VisualStateManager, 1094–1095
+
+### Visual Studio
+- Activity Designer Library, 1407
+- Add Service Reference, 1368
+- analyzing applications, 450–455
+- architecture, 448–450
+- arranging windows, 437
+- ASP.NET, 417
+- asynchronous programming, 326
+- Autos window, 444
+- breakpoints, 441–442
+- Class View window, 435–436
+- ClickOnce, 472
+- client application services, 609
+- Code Analysis, 454–455
+- code editor, 432–433
+- code snippets, 433
+- IntelliSense, 433
+- code refactoring, 455
+- CodeBehind, 1240
+- Concurrency Visualizer, 453–454
+- Console.ReadLine, 427
+- creating projects, 421–426
+- deadlocks, 574
+- Debug, 439
+- debugger visualizers, 442–443
+- debugging, 419
+- data tips, 443–443
+- dependency graph, 448–449
+- design view editor, 418
+- Design View window, 434
+- Development Server, 1214
+- Document Outline, 437
+- editions, 420
+- exceptions, 444–445
+- exploring and coding projects, 426–437
+- finding, 422–433
+- IDE, 8, 417, 423
+- IntelliSense, 1214
+- language independence, 429
+- Launch Performance Wizard, 451
+- layer diagram, 449–450
+- LINQ to SQL, 1322
+- Locals window, 444
+- MessageQueueInstaller, 1470
+- Multilingual App Toolkit, 840, 842
+- multithreading, 445–448
+- .NET Framework, 5, 417, 422–423
+- Object Browser window, 436
+- profiler, 451–453
+- project, building, 437–441
+- compiling, 437–438
+- configuration, 440–441
+- debugging, 441–446
+- files, 420
+- making, 437–438
+- performance, 438–439
+- variables, 444
+- Properties window, 434–435
+- refactoring, 446–448
+- Release, 419
+- selecting project type, 423–426
+- sequence diagram, 451
+- Server Explorer, 436, 792
+- settings, 421
+- Settings, 780
+- Solution Explorer, 426–431
+- Start Page, 421–422
+- supporting windows, 418
+- text editor, 435
+- unit tests, 446–462
+- code coverage, 458–459
+- creating, 456
+- ExpectedException, 458
+- external dependencies, 459–461
+- Fakes Framework, 461–462
+- running, 456–458
+- Watch window, 444
+- WCF, 417, 463–464
+- WF, 464, 1400–1401
+- Windows, 48, 464–466
+- Windows Forms, 417
+- localization, 821–828
+- Windows Services, 792
+- WPF, 419
+- XAML, 419, 421
+
+- VisualBrush, 1060–1061, 1098
+- VisualStateManager, 1093–1096
+- void, 26, 354, 362, 566
+- VolumeSeparatorChar, 666
+- vtable. See virtual table
+
+### W
+- W3C. See World Wide Web Consortium
+- Wait, 585
+- WaitCallback, 565
+- WaitForAccept, 1404
+- WaitForReject, 1404
+- WaitForStatus, 799
+- WaitHandle, 582–583
+- WaitingForChildrenToComplete, 562
+- WaitingReadCount, 590
+- WaitingUpgradeableReadCount, 590
+- WaitingWriteCount, 590
+- WaitSleepJoin, 570
+- Warning, 528
+- #warning, 56
+- WAS. See Windows Activation Services
+- Watch window, Visual Studio, 444
+- Watt, Andrew, 222
+- WCF. See Windows Communication Foundation
+- weak events, 404–405
+- weak references, 82–83
+- WeakEventManager, 205–208
+- WeakReference, 83
+- Web API. See ASP.NET
+
+### web applications
+- ASP.NET, 1213–1214
+- Dynamic Data, 1322–1326
+- .NET Framework, 1211–1212
+- configuration files, 477–478
+- deployment, 477–479
+- packages, 478–479
+- IIS, 1214, 1216
+- xcopy, 471
+- Web Deploy, 477
+
+### Web Forms
+- ASP.NET, 18, 1212, 1224, 1239–1281
+- ADO.NET Entity Framework, 1257
+- master pages, ASP.NET, 1252–1253
+- web application deployment, 477
+
+- Web Pages, ASP.NET, 1212
+- Web permissions, 425
+- web server controls, ASP.NET, 18
+- Web Service Enhancements (WSE), 1338
+- web services, 1276
+- Web Services Description Language (WSDL), 1339–1340
+- Web Site Administration Tool, ASP.NET, 1216
+
+### WebBrowser
+- COM, 744
+- DocumentText, 752
+- IE, 746–751
+- iframe, 744
+- LinkLabel, 745–746
+- .NET Framework, 744
+- printing, 751
+- TextBox, 744, 752
+- Windows Forms, 737
+
+- webcam, 912–913
+
+### WebClient, 334, 738–740
+- OpenRead, 740
+
+- web.config, 718
+- web.config, 1215, 1216, 1266
+- Web.Debug.config, 478
+- WebException.Status, 741
+- WebGet, 1368
+- WebHttpBinding, 1361
+- WebInvoke, 1367
+- WebPermission, 621
+- WebProxy, 742–743
+
+### WebRequest, 740–743, 753
+- proxies, 742–743
+
+- WebResponse, 743, 753
+- WebSettings, 765–768, 1363–1366
+- WebSocketContext, 768
+- WebSocketReceiveResult, 768
+- WebViewPage, 1301
+- well connected, P2P, 1428
+- WF. See Windows Workflow Foundation
+- WhatsNewAttributes, 380–382, 388–391
+- WhenAll, 340, 343
+- WHERE, 1259
+- where, 289, 306, 308, 982
+- where, 117
+- where T: class, 116
+- where T: Foo, 116
+- where T: IFoo, 116
+- where T: new(), 116
+- where T: struct, 116
+- where T1: T2, 116
+
+### while, 43, 399
+- Boolean, 42
+- Console.ReadLine, 399
+- Count, 246
+- foreach, 201
+- local variables, 29
+- MoveToContent, 1000
+
+- Window, 1063
+- WindowBase, 946
+- WindowsAzureStorage Extensions, 901
+
+### Windows Store
+- app bar, 1176, 1189–1190
+- applications, 1175–1210
+- contracts, 1204–1208
+- data, 1180–1184
+- deployment, 468, 479–484
+- directories, 1179
+- files, 1179
+- HTML, 1204–1206
+- launching, 1190–1192
+- layout, 1193–1196
+- localization, 840–842
+- navigation, 1190–1192
+- .NET Framework, 20
+- .NET Framework streams, 1199
+- pages, 1184–1189
+- pickers, 1203–1204
+- Sharing Target, 1206–1208
+- SplashScreen, 1204–1296
+- SmartScreen, 475
+- storage, 1196–1203
+- tiles, 1209–1210
+- Visual Studio, 465–466
+- WinRT, 903–912
+
+### Windows 8 (continued)
+- XAML, 845
+- C++, 841
+- content, 1176–1177
+- deployment, application packages, 480
+- fast and fluid, 1177–1178
+- HTML, 841
+- JavaScript, 841
+- readability, 1178
+- security, 841
+- XAML, 841
+
+- Windows Activation Services (WAS), 1346, 1366, 1367
+- Windows App Certification Kit, 481
+- Windows Authentication, 921
+
+### Windows Communication Foundation (WCF), 1337–1377
+- ASP.NET runtime, 1338
+- assemblies, 509
+- binding, 1360–1366
+- client, 1348–1349, 1368–1370
+- CLR, 1355
+- client, 1355–1356, 606
+- contracts, 1351–1356
+- Message Queuing, 1466
+- versioning, 1353
+- data access, 1343–1344
+- data contract, 1353
+- Data Services, 1379–1398
+- ADO.NET Entity Framework, 1379
+- LINQ, 1390, 1398
+- ASP.NET Web API, 1380
+- client library, 1391–1398
+- CLR, 1380–1385
+- entities, 1396–1397
+- hosting, 1383–1384
+- HTTP, 1380
+- HTTP, 1380
+- HTTP client application, 1385–1388
+- JSON, 1380
+- LINQ, 1393–1394
+- odata, 1396
+- URI, 1395–1396
+- URL, 1388–1390
+- diagnostics, 1349–1351
+- duplex communication, 1370–1372
+- extensibility, 1338
+- fault contract, 1355–1356
+- filters, 1377
+- hosting, 1366–1368
+- HTTP, 463, 1340, 1363–1365
+- IIS, 1346
+- JSON, 1340
+- memory-mapped files, 688
+- Message Queuing, 1464–1470
+- MessageContract, 1355
+- message encoding, 1368–1369
+- .NET Framework, 20, 1338
+- networking, 738
+- OperationContract, 1354–1355
+- P2P, 1428
+- PNRP, 1429
+- project templates, 426
+- REST, 463, 1340
+- routes, 1372–1377
+- protocols, 1376–1377
+- Routing service, 1374–1375
+- security, 1338
+- service, 1345
+- Service Host, 1345–1346
+- Service Library, 1345
+- ServiceBehavior, 1356–1360
+- ServiceContract, 1354–1355
+- SOAP, 463, 1339
+- TCP, 463
+- Test Client, 1345–1346
+- Visual Studio, 417, 463–464
+- WAS, 1366, 1367
+- WebSocket, 1363–1366
+- Windows Forms, 1346
+- workflows, hosting, 1416–1419
+- WPF, 1346
+- WSDL, 1339–1340
+- XML, 1335
+
+### Windows Forms
+- MessageQueueInstaller, 1470
+- Visual Studio, 417
+- localization, 821–828
+- WCF, 1346
+- WebBrowser, 737
+
+- Windows Installer, 468, 471
+
+### Windows Presentation Foundation (WPF), 417, 1049–1100
+- animations, 1087–1093
+- keystone, 1092–1093
+- nonlinear, 1090
+- asynchronous pattern, 326–327
+- brushes, 1058–1061
+- business applications, 1101–1157
+- commanding, 1105–1107
+- data binding, 1107–1137
+- DataGrid, 1141–1151
+- Menu, 1102–1105
+- MenuItem, 1102–1105
+- Ribbon, 1102–1105
+- TreeView, 1137–1141
+- Calculator, 882
+- Canvas, 1067
+- class hierarchies, 1051–1053
+- Click, 496
+- client application services, 609
+- CLR, 1108
+- command-line tools, 428
+- CommandControl, 1053, 1063
+- controls, 1061–1066
+- simple controls, 1061–1062
+- ControlTemplate, 1079–1082
+- cultures, 809
+- data binding, 1468
+- change notification, 1113–1114
+- CLR, 1113
+- DataTemplateSelector, 1127–1128
+- error handling, 1130–1137
+- lists, 1118–1120, 1125
+- master/detail relationship, 1120
+- MultiBinding, 1120–1122
+- ObjectDataProvider, 1116–1117
+- PriorityBinding, 1122–1123
+- tab items, adding dynamically, 1126–1127
+- validation, 1130–1137
