@@ -1,0 +1,13 @@
+everything that relies on it for life – like us.
+
+For many decades now, the powers that be have known about the toxicity of these and many other industrial chemicals. Yet, we the people, are just beginning to understand exactly how they affect the human brain and body. Those that affect the brain tend to mimic Alzheimer's and dementia, causing memory loss, brain fog, fatigue, insomnia, irritability, headaches, reduced fertility in men and women, and permanent damage on the cellular level. They disrupt our body's immune system from functioning correctly, resulting in autoimmune disorders, which have been rising to levels never seen before in human history. Still others cause cancer, organ failure, and general maladies like depression, chronic anxiety, insomnia, pain, inflammation and more. Most of the disease-like symptoms are actually forms of brain damage and cellular dysfunction at the DNA level.
+
+The massive amount of toxins now found in our drinking water and in bodies of water that we rely on for food, drink, and even recreation are burning out the human brain and shutting it down like a light-dimming switch.
+
+At the very least, these toxins weaken the brain and the immune system, which if healthy, would fight off true diseases naturally. But as it is the elixir of life is being destroyed with glutinous abandon. And by this act, the human population is not only being pacified and preoccupied with illnesses, but being slowly poisoned to death through the divine waters that we need in order to survive. But it doesn't have to be like that
+
+Those who have had the cosmic fortune of having a true spiritual experience or revelation, fully understands that consciousness exists on many planes. If you believe in a Higher Power, then you also believe that everything is One and One is Nothing without Everything.
+
+Indeed, researchers have begun to move from the idea of fission, which is the separation of principles to generate energy, to fusion, the bringing together of principles to generate energy. Only recently have researchers discovered that this simple understanding of reality will allow mankind to tap into a source of waste-free open-source energy that can free humanity from our current bondage to wasteful and polluting sources of energy and help us tap into less toxic ways to make and package products.
+
+One of my she-roes, Vandana Shiva, speaks eloquently about violence and the homogenization of culture in Satish Kumar's deeply-moving book, You Are, Therefore, I Am. In it she says, “Rural people knew how to use the

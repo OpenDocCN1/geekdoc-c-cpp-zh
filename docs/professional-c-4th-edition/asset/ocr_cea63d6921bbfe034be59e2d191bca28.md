@@ -1,0 +1,12 @@
+is part of the Illuminati's long-range goal of eugenics and population control.
+It only gets worse from here.
+
+So many of those working in the traditional allopathic fields of health do not realize the harm that’s been done to them and through them by official educators, politicians, government agencies, corporate drug pushers, and Illuminati liars of all stripes.
+
+Much like the fluoride scam, there are countless ways to deceive and manipulate trusting people who believe so deeply in what they have been taught that they either do not even know that there are more effective and less toxic alternatives to treating disease than what the mainstream medical industry advocates. But they are all bought and paid for by so many medical-industry lobbies that it boggles the mind. It doesn’t take a rocket scientist to see that the Illuminati Death Industry mantra now reads, “Illness is business and business is good... Really, really good.”
+
+The Big Pharma approach to healing the sick involves getting filthy rich while people suffer. Part of this is evidenced by laughably lax FDA regulations on pharmaceuticals with ridiculously biased, if any, peer-reviewed studies, a woeful lack of affordable generic drugs for common illnesses and infections, and multi-billion-dollar fear-based advertising campaigns aimed directly at consumers, which are not allowed in most other developed nations. Tack on huge industry perks and cash “incentives” from corporate drug pushers to medical practitioners, and lists of side effects that read like a horror novel.
+
+Couple that with incredibly expensive health care available only to the wealthy. Those who can’t afford it or are under-compensated by their insurance providers (or completely denied) are driven into life-long poverty. All the while the Medical Mafia “healthcare system” is being slowly consolidated and run by fewer and fewer “mega care providers” catering to the upper classes.
+
+In 2018, the incidence of cancer and Alzheimer’s is at epidemic levels, while the number of known and newly discovered viral diseases caused by ticks and mosquitoes occurring outside of their natural boundaries are on the rise. There was also a disturbing trend of relatively new autoimmune diseases cropping up in the general population, for which there are no known cures. Yet, the most disturbing and devastating medical apocalypse of our time has got to be the huge spike in autism, likely caused by an increase in required childhood vaccinations.

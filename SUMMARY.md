@@ -1832,6 +1832,7 @@
 +   [C# 2012 和 .NET 4.5 高级指南](docs/professional-c-2012-and-net-4-5/README.md)
 +   [C++ 高级指南，第2版](docs/professional-c-2nd-edition/README.md)
 +   [C++ 高级指南，第 3 版](docs/professional-c-3rd-edition/README.md)
++   [C++ 高级指南 第4版](docs/professional-c-4th-edition/README.md)
 +   [C# 5.0 和 .NET 4.5.1 高级指南](docs/professional-c-5-0-and-net-4-5-1/README.md)
 +   [C# 5.0 和 .NET 4.5.1 高级指南](docs/professional-c-50-and-net-451/README.md)
 +   [C# 6 与 .NET Core 1.0 高级指南](docs/professional-c-6-and-net-core-1-0/README.md)

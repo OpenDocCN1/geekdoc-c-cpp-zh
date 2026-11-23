@@ -1,0 +1,347 @@
+
+- Spiral Model life cycle model, 863
+- spiral-like models, life cycle, 863–866
+- spreadsheet application, 200
+- sqrt() function, 511
+- srand() function, 512, 702
+- SRP (Single Responsibility Principle), 146–147, 158
+- stack, 29
+  - constructors on, 210
+  - objects, 207
+- stack container, 517, 521
+- stack frame, 29
+- stack unwinding, 456–457
+- smart pointers, 457–458
+- stakeholders, design and, 96
+- Standard Library, 46, 114
+  - algorithms, 507, 521
+    - accumulate, 611–612
+    - binary search, 529
+    - comparison, 524–525
+    - counting, 525
+    - find(), 608–611
+    - find_all(), 735–736
+    - find_if(), 608–611
+    - heap, 529–530
+    - iterators, 521, 737
+    - lambda expressions, 619–620
+    - minimum-maximum, 530
+    - modifying sequence, 525–526
+    - move semantics, 612
+    - non-modifying, 523–524
+    - numerical processing, 530–531
+    - operational, 527
+    - partition, 527–528
+    - permutation, 532
+    - search, 524
+    - set, 529
+    - sorting, 528
+    - swap and exchange, 527
+    - writing, 735–737
+  - any class, 513
+  - C, 5
+  - containers, 507, 514
+    - adapters, 569–576
+    - allocators, 760
+    - array, 516, 520
+    - associative, 536, 760–773
+    - bitset, 519, 521, 600–604
+    - container adapters, 536
+    - deque, 516, 520
+    - element requirements, 537–538
+    - error checking, 539
+    - forward_list, 515, 520
+    - hash maps, 738–760
+    - hash tables, 536, 591–598
+    - iterators, 539–541
+    - list, 515, 520
+    - map, 518
+    - map, multimap, 521
+    - multimap, 518
+    - multiset, 517–518
+    - ordered associative containers, 576–590
+    - priority_queue, 516–517, 520
+    - queue, 516, 520
+    - reversible, 760
+    - sequential, 536, 542–569, 737
+    - set, 517–518
+    - set, multiset, 521
+    - stack, 517, 521
+    - standard C-style arrays, 598–599
+    - strings, 599–600
+    - unordered associative containers, 536, 591–598
+    - unordered_map, 521
+    - unordered_multimap, 521
+    - unordered_multiset, 521
+    - unordered_set, 521
+    - vector, 514–515, 519
+    - writing, 737–773
+  - exceptions, 510
+  - extending, 735
+  - extensibility, 532
+  - filesystem support library, 513
+  - function objects, 513
+  - hash tables, 518–519
+  - header files, 1075–1077
+    - algorithms, 1078–1079
+    - allocators, 1078–1079
+    - containers, 1077–1078
+    - exceptions, 1081
+    - general utilities, 1079–1080
+    - I/O streams, 1081–1082
+    - iterators, 1078–1079
+    - mathematical utilities, 1081
+    - threading support library, 1082
+- heterogeneous elements, 512
+- homogeneous elements, 512
+- initializer lists, 512
+- integer types, standard, 514
+- interviews, 1039–1040, 1055–1056
+- I/O streams, 510
+- mathematical utilities, 511
+  - abs() function, 511
+  - atan2() function, 511
+  - Bessel functions, 511
+  - beta functions, 511
+  - ceil() function, 511
+  - complex numbers, 511
+  - cylindrical Neumann functions, 511
+  - elliptic integrals, 511
+  - erf() function, 511
+  - exp() function, 511
+  - floor() function, 511
+  - fma() function, 511
+  - Legendre polynomials, 511
+  - log() function, 511
+  - numeric limits and, 511
+  - pow() function, 511
+  - ratio class, 511
+  - remainder() function, 511
+  - sinc() function, 511
+  - sinh() function, 511
+  - sqrt() function, 511
+  - tgamma() function, 511
+  - taylor class, 511
+- missing functionality, 532
+- modifying sequence algorithms, 525–526
+- multithreading, 513
+- operator overloading, 509
+- optional class, 512–513
+- orthogonality, 521
+- pair template, 512
+- random number library
+  - rand() function, 512
+  - srand() function, 512
+- regular expressions, 510
+- resources, 1066
+- smart pointers, 510
+- stream iterators
+  - istream_iterator class, 730
+  - ostream_iterator class, 729
+- streams, 510
+- strings, 509
+- templates, 508–509
+- time utilities, <chrono> header file, 512
+- <tuple> header file, 512
+- type aliases, 353
+- type traits, 513
+- unordered associative containers, 518–519
+- <utility> header, 512
+- variant class, 513
+- standard user-defined literals, 367
+- state, 128
+- statements
+  - conditional
+    - if/else, 17–18
+    - operator, 20
+    - switch, 18–19
+  - switch, [[fallthrough]] attribute, 364
+- static assertions, 947–948
+- static binding, 287
+- static casts, pointers and, 176
+- static data members, 258
+  - access, 259–260
+  - const, 260–261
+  - inline variables, 259
+- static keyword
+  - data members, 347
+  - linkage, 347
+    - external, 348
+    - internal, 348
+    - static, 348
+  - methods, 347
+- static methods, 251
+- static variables, 350
+- static_cast(), 358–359, 361
+- std::array container, 25
+- std::as_const() method, 358
+- std::atomic_type, 827
+- std::back_inserter, 732
+- std::bad_cast exception, 360–361
+- std::condition_variable, 840
+- std::condition_variable_any, 840
+- std::function, 612–614
+- std::make_from_tuple(), 719
+- std::make_move_iterator(), 734
+- std::make_pair(), 342
+- std::ostringstream class, 425
+- std::pair class, 714–716
+- std::pair utility class, 342
+- std::reverse_iterator, 730–731
+- std::shared_future, 847–848
+- std::string class, 62–64
+  - literals, 64
+  - numeric conversions
+    - high level, 64–65
+    - low level, 65–67
+- std::string_view class, 67–69
+- std::throw_with_nested(), 453
+- std::tie, 717–718
+- std::unique_ptr pointer, 182–183
+- std::vector, 352–353
+- std::vector array container, 25–26
+- STL (Standard Template Library), 507
+- str() method, 425
+- streams, 410, 600
+  - bidirectional, 431–432
+  - buffered, 410, 413
+  - cerr, 410
+  - cin, 410
+  - clog, 410
+  - cout, 410
+  - current position, 411, 426
+  - destinations, 411
+  - file streams, 426–427
+  - fgets() function and, 411
+  - <fstream> header file, 426–427
+  - fprintf() function and, 411
+  - fputs() function and, 411
+  - fread() function and, 411
+  - fscanf() function and, 411
+  - fwrite() function and, 411
+  - ios_base::app constant, 427
+  - ios_base::ate constant, 427
+  - ios_base::binary constant, 427
+  - ios_base::in constant, 427
+  - ios_base::out constant, 427
+  - ios_base::trunc constant, 427
+  - flushes, 413
+  - flush-on-access, 430–431
+  - input
+    - >> operator, 417–418
+    - error handling, 418–419
+    - manipulators, 423
+    - iterators
+      - istream_iterator class, 730
+      - ostream_iterator class, 729
+  - linking, 430–431
+  - output, 411–412
+    - << operator, 412
+    - cout, 412
+    - error handling, 414–415
+    - manipulators, 415–417
+  - seek() method, 428–430
+  - sources, 411
+  - Standard Library, 510
+  - string
+    - in-memory stream, 425
+  - sprintf() function, 411
+  - sprintf_s() function, 411
+  - sscanf() function, 411
+  - tell() method, 428–430
+  - tic() method, 430–431
+  - unbuffered, 410
+- string class, 509
+- <string> header, 509
+- string literals, localizing, 664
+- string streams
+  - in-memory stream, 425
+  - sprintf() function, 411
+  - sprintf_s() function, 411
+  - sscanf() function, 411
+- strings, 29, 598–599
+- dynamic, 58
+- C-style, 58–59
+- nonstandard strings, 69
+- std::string class, 62–67
+- std::string_view class, 67–69
+- string literals, 60–62
+- interviews, 1040–1041
+- time_point conversion, 699
+- string_view class, 509
+- structured bindings, 26
+- structures, pointers to, 31
+- subscripting operator, overloading, 486–489
+  - non-integral array indices, 490
+  - operator [], 489–490
+- subsystems, interface and, 140
+- superclasses, 130, 278
+- swap() algorithm, 647
+- swap() method, 247–248, 546
+- swap and exchange algorithms, 646–647
+- switch statements, 18–19
+  - [[fallthrough]] attribute, 364
+- symbol servers, 946–947
+- system tests, 929
+- system_clock class, 698
+
+## T
+
+- tearing, multithreaded programming and, 817
+- tell() method, 428–430
+- template classes, writing, 977–979
+- templates, 102, 374, 514
+  - class templates
+    - <> (angle brackets), 383
+    - alias templates, 399
+    - compiler and, 383–384
+    - definitions, 384–386
+    - driving from, 397–398
+    - inheritance, 397–398
+    - instantiation, 378, 382
+    - parameters, 386–391
+    - writing, 375–383
+  - function templates, 400–401
+    - class templates and, 403–404
+  - overloading, 402–403
+  - return types, 405–406
+  - specialization, 401–402
+  - generic programming and, 508
+  - interviews, 1052–1053
+  - metaprogramming, 797–798
+    - factorial at compile time, 798–799
+    - loops, unrolling, 799–800
+    - tuples, printing, 800–803
+    - type traits, 803–812
+  - parameterization
+    - parameter deduction, 404–405
+    - types, 374
+    - values, 374
+  - parameters, non-type, 780–782
+  - recursion, 787
+  - N-Dimensional grid, 788–792
+  - resources, 1067
+  - reusable code, 148
+    - benefits, 149
+    - versus inheritance, 150
+    - problems, 149
+    - std::vector class, 148
+  - specialization, 395–397
+    - full class, 782–785
+    - partial class, 782–785
+  - Standard Library, 508–509
+  - template parameters, 778–780
+  - type parameters, 776–778
+  - variable templates, 407
+  - variadic
+    - folding expressions, 796–797
+    - mixin classes, 795–796
+    - type-safe variable-length argument lists, 792–794
+- temporary objects, object handling and, 886–887
+- terminate() function, 444
+- ternary operators, 13
+- testing
+  - black-box, 909
+  - bugs, 910–913
+  - granularity, 916
+  - integration, 929
