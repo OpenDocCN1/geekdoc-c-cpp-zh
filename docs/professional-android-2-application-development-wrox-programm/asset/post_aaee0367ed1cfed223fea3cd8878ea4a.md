@@ -1,0 +1,405 @@
+
+## S
+
+- Shared Preferences, 187, 188–189
+- Preference Activity, 208, 211
+- SharedPreferences, 188, 294, 416
+- SharedPreferences.Editor, 188
+- short messaging service (SMS), 5, 398–422
+  - ADB, 401
+  - Incoming Receivers, 404, 414
+  - EmergencyResponder, 406–422
+  - Emulator, 405
+  - Location Manager, 412
+  - manifest, 402–403
+  - security, 37, 399
+  - startActivity, 399
+  - uses-permission, 404
+- showAsAction, 348
+- showDialog, 146
+- showDialog, 175–176
+- SimpleAdapter, 581
+- SIM, 394–395
+- Simple Cursor Adapter, 169–170
+- SimpleCursorAdapter, 163, 169–170
+- SimpleCursorTreeAdapter, 149
+- size, 276
+- skins, testing, 121–122
+- sleep(), 274
+- smallScreens, 54
+- smartphones, 9–10, 36
+- SMS. See short messaging service
+- SmsManager, 400
+- SmsManager.RESULT_ERROR_GENERIC_FAILURE, 401
+- SmsManager.RESULT_ERROR_NO_SERVICE, 401
+- SmsManager.RESULT_ERROR_RADIO_OFF, 401
+- SmsMessage, 404
+- software stack, 13–14
+- <solid>, 112
+- SortCursor, 5, 117
+- sound, 317
+- sp, 67, 317
+- speed, 377
+- Spinner, 32–33
+- Spinner, 88, 415
+- SQLite, 4, 7, 44, 209–214
+- SQLiteDatabase, 231
+  - delete, 218
+  - insert, 217
+  - update, 218
+- SQLiteOpenHelper, 214–215, 231
+- SSID, 453, 455
+- SSID, 455
+- SSL, 13
+- startActivityForResult, 374
+- Media Recorder, 374
+- playback, 370
+- startActivity, 139, 140, 200
+- startActivityForResult, 146
+- MMS, 399
+- SMS, 399
+- startActivityForResult, 139, 140, 195
+- Camera, 375
+- startAnimation, 492
+- startAutoResponder, 409
+- startColor, 113
+- startDiscovery, 436
+- started service processes, 59
+- START_FLAG_REDELIVERY, 289
+- START_FLAG_RETRY, 289
+- startForeground, 299
+- startManagingCursor, 211, 222
+- startNextMatchingActivity, 387
+- startService, 287, 289
+- START_NOT_STICKY, 288
+- startOffset, 64, 65
+- startRecording, 384
+- startService, 287, 288, 288
+- startService, 287, 290
+- START_STICKY, 288
+- State List Drawables, 116
+- State List Drawables, 397
+- STATE_ENABLED, 397
+- STATE_FOCUSED, 397
+- STATE_LIST_ENABLED, 397
+- StateListDrawable, 276
+- STATE_OFF, 423, 63
+- STATE_ON, 423
+- STATE_ON, 427
+- STATE_OUT_OF_SERVICE, 397
+- STATE_POWER_OFF, 397
+- STATE_RINGING_OFF, 428
+- STATE_TURNING_ON, 427
+- static files, 207–208
+- static modifier, 310
+- status bar, 310
+- stop, 367, 374
+- stopForeground, 300
+- stopped state, 211
+- stopped state, 79
+- stopPlayback, 367
+- stopSelf, 287, 289, 289
+- stopService, 287, 290
+- StreetView, 266
+- String, 108, 484
+- <string>, 41
+- String, 61
+- strings, 61
+  - Linkify, 156–157
+  - R.string, 61
+- <stroke>, 112
+- STROKE_AND_FILL, 502
+- <style>, 62–63
+- <superscript>, 112
+- themes, 70
+- sub-activities, 140–143
+- sub-activities, 4, 128
+- SUBMIT_TEXT_FLAG, 507
+- SUGGEST_COLUMN, 354
+- SUGGEST_COLUMN_TEXT_1, 354
+- SUGGEST_COLUMN_TEXT_2, 354
+- SUPPLICANT_CONNECTION_CHANGE_ACTION, 452
+- supports-screens, 53
+- <supports-screens>, 119
+- Skia
+  - Live Wallpaper, 359
+  - video playback, 367–369
+  - Video View, 367
+- Surface
+  - Surface Holder, 367–368
+  - Surface View, 517–520
+  - Surface Holder, 367–368
+  - 3D, 519–520
+  - Media Player, 368–369
+  - surfaceCreated, 368
+  - SurfaceHolder, 367, 517
+  - SurfaceHolder.Callback, 374, 517
+  - SurfaceHolder.Callback2, 517–520
+  - OpenGL, 519–520
+- sweep, 113
+- SwipeRefreshLayout, 503
+- switchUi(), 442, 444–445
+- BluetoothSocketListener, 447
+
+## T
+
+- TabActivity, 84
+- Table Layout, 89
+- TableLayout, 89
+- TabHost, 89
+- tag, 382
+- TAG_...
+- takePicture, 381
+- Talk, Google, 5
+- targetSdkVersion, 52
+- tel:, 391
+- telephony, 390–398
+- Telephony Manager, 392
+- TelephonyManager, 392
+- TelephonyManager.CALL_STATE_IDLE, 396
+- TelephonyManager.CALL_STATE_OFFHOOK, 396
+- TelephonyManager.CALL_STATE_RINGING, 396
+- telephony.permission, 49, 461
+- testing
+  - resolution, 123–123
+  - state, 122–123
+  - skins, 121–122
+  - text messages, 400–401
+- Text To Speech (TTS), 481–483
+- TextView, 298, 52–53, 110
+  - android:id, 250, 480
+  - animations, 493
+  - Button, 92
+  - CheckBox, 150
+  - Linkify, 155–156
+  - MapView, 279
+  - TextView, 150
+  - Widgets, 330
+- themes, 62–63
+- styles, 70
+- Theme.Dialog, 112
+- thicknessRatio, 112
+- Thread, 286
+- Threads, Handler, 300, 320
+- TickerView, 513–520
+- 3G, 6
+- thumbnails, 376
+- TileMode, 504–505
+- TimePicker, 174
+- Timers, Handler, 320
+- timestamp, 460
+- T-Mobile, 8–9
+- Toast, 177
+- Toasts, 286, 306–309
+  - CompassView, 307
+  - TextView, 307
+  - Wi-Fi, 433
+  - worker threads, 308
+- toDegrees, 114
+- toRadians, 267
+- toString, 163, 177
+- touch screens, 520–523
+- touchscreens, 73
+- Trackball, 72
+- Traceview, 44
+- Type, 526
+- trackballs, 526
+- Transform Filters, 157
+- translateAnimation, 114–115
+- TransformFilter, 157
+- translate(), 157
+- translate, 64–65
+- translateAnimation, 463
+- TTS. See Text To Speech
+- tweened animations, 64–66, 489–492
+- Type, 399
+- TYPE_ALERT_WINDOW, 461
+- TYPE_PHONE_STATE, 461
+- TYPE_TOAST, 461
+- TYPE_VIEW_CURSOR, 461
+- TYPE_VIEW_FOCUSED, 461
+- TYPE_VIEW_NOT_TOUCHABLE, 461
+- TYPE_VIEW_WINDOW, 461
+- TYPE_WINDOW, 461
+
+## U
+
+- UI. See user interfaces
+- UI Navigation Type, 72
+- UIQ, 3
+- universally unique identifier (UUID), 434
+- unregisterReceiver, 160
+- UNSPECIFIED, 103
+- update
+  - Content Providers, 225
+  - Content Resolvers, 229–230
+  - SQLiteDatabase, 218
+  - updateAppWidget, 334
+  - updateFrom, 222
+  - updateLayoutChildren, 195, 196
+  - onCreate, 197
+  - updateNetwork, 453
+  - updatePeriodMillis, 472, 473
+  - updatePeriodMinutes, 331
+  - updates, 33
+  - updateUIFromPreferences, 193, 417
+  - updateWidgets, 251
+    - getLastKnownLocation, 251
+    - LocationListener, 254
+    - Manifest, 254
+  - UriMatcher, 234, 354
+  - UriMatcher, 223, 354
+  - Location Manager, 249
+  - Media Recorder, 372
+- user experience (UX), 86
+- user interface (UI), 104–105
+- user interfaces (UI), 85–136, 489–526
+  - animations, 489–516
+  - Remote Views, 335
+  - screen, 387
+  - Widgets, 329
+- userDictionary, 238
+- user-configuration, 52
+- uses-feature, 52
+- <uses-features>, 56
+- user-library, 262
+- user-permission, 55, 152, 179
+- uses-permission, 179
+- <uses-feature> application, 265
+- INTERNET, 262
+- SMS, 404
+- uses-feature, 404
+- uses-sdk, 52
+- <uses-sdk>, 56
+- UX. See user experience
+
+## V
+
+- value, 352
+- values, 27, 60-62, 460
+- versionName, 51
+- VIBRATE, 474
+- vibrate, 35
+  - Emulator, 318
+  - Notification, 317-318
+- vibrate permission, 317
+  - controlling, 474-475
+  - Notification, 317-318
+- Vibrator, 475
+- video, 357
+  - Intent, 371-372
+  - inbox, 371-372
+  - playback, 366-370
+  - previewing, 374-375
+  - recording, 374-375
+- Video View, 366-367
+- VideoView, 367
+- Views, 15, 494-495
+  - custom, 494-495
+  - layouts, 99-110
+  - Map View, 278-279
+- View Groups, 77, 83, 86
+- ViewFlipper, 88
+- ViewPager, 88
+- scheduleAboutAnimation, 499
+- views, 86-89
+- virtual machine (VM), 13-15
+  - Java Virtual Machine Manager, 26
+- virtual lifetimes, 83
+- visible processes, 59
+- voice over IP (VoIP), 391
+- VOIP. See voice over IP
+
+## W
+
+- Wake Locks, 370, 480-481
+  - example, 480-481
+- <wallpaper>, 359
+- Wallpaper Search Engine, 360-361
+- Wallpaper Service, 359-360
+- WallpaperService, 359-360
+- WallpaperService.Engine, 360
+- Web Services, Amazon, 489
+- WebKit, 4
+- WEB_DB, 185
+- WIDGETS, 378
+- Widgets, 6, 8, 11, 29, 30, 51, 86, 88-89, 328-346
+  - Activities, 340-341
+  - Alarms, 339-340
+  - check boxes, 338-339
+  - Intent Filter, 332, 338-339
+  - Intent Receiver, 332, 338-339
+  - interactivity, 335-337
+  - layouts, 331
+  - NinePatch, 330
+  - PNG, 330
+  - resources, 337-340
+  - settings, 331
+  - UI, 329
+- wifidirect, 6
+- Wi-Fi, 6, 170-195, 102
+- Wi-Fi, 6, 170-195, 451-455
+  - hotspots, 453
+  - Toasts, 453
+- Wi-Fi Manager Service, 451-455
+- Wi-Fi Manager, 451-455
+- uses-permission, 451
+- WifiConfiguration, 454-455
+- WIFI_STATE_CHANGED, 455
+- WIFI_STATE_CHANGED_ACTION, 452
+- Window Manager, 36
+- Windows, 18
+- Worker thread, 3
+- WQVGA432, 308
+  - skins, 122
+- wrap_content, 90, 120
+  - different screens, 245
+- writePermission, 479
+- WVGA, 32, 117
+  - skins, 122
+
+## X
+
+- Xfermode, 507
+- XML App Widget, 330-331
+  - Drawables, 110-111
+  - layouts, 89-90
+  - Eclipse, 156
+  - Live Wallpaper, 359
+  - menus, 130-131
+- .xml, 66
+- android.xml, 51
+- XMLPullParser, 171, 179
+- Xperia X10, 117
+
+## Y
+
+- Yahoo Pipes, 489
+- YouTube, 5
+
+## Z
+
+- zoom, MapView, 264-265
+- zoomIn, 265
+- zoomOut, 265
+
+![](img/5eb9f29342b60beb1c2227e9ed685767_577_0.png)
+
+## Take your library wherever you go.
+
+Now you can access complete Wrox books online, wherever you happen to be! Every diagram, description, screen capture, and code sample is available with your subscription to the Wrox Reference Library. For answers when and where you need them, go to wrox.books24x7.com and subscribe today!
+
+- ASP.NET
+- C#/C++
+- Database
+- Java
+- Mac
+- Microsoft Office
+- .NET
+- Open Source
+- PHP/MySQL
+- SQL Server
+- Visual Basic
+- VBA
+- Web
+- XML
