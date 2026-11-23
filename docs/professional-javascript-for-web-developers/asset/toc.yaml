@@ -1,0 +1,32 @@
+level_changes:
+- line: 10976
+  before: 1
+  after: 2
+- line: 18194
+  before: 1
+  after: 2
+- line: 18270
+  before: 1
+  after: 2
+- line: 18284
+  before: 1
+  after: 2
+text_changes:
+- line: 8590
+  before: 本章内容：
+  after: 本章内容
+- line: 9526
+  before: 本章内容？
+  after: 本章内容
+- line: 21194
+  before: 本章内容？
+  after: 本章内容
+- line: 21683
+  before: 本章内容？
+  after: 本章内容
+- line: 27538
+  before: 本章内容？
+  after: 本章内容
+- line: 29007
+  before: 本章内容？
+  after: 本章内容
