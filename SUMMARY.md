@@ -1848,6 +1848,7 @@
 +   [F Sharp 2.0 高级指南](docs/professional-f-sharp-20/README.md)
 +   [C# 函数式编程 高级指南：现代项目的经典编程技术](docs/professional-functional-programming-in-c-classic-programming/README.md)
 +   [iPhone 编程高级指南：MonoTouch 和 .NET C#](docs/professional-iphone-programming-with-monotouch-and-net-c/README.md)
++   [MonoTouch 和 .NET／C# iPhone 编程高级指南](docs/professional-iphone-programming-with-monotouch-and-netc-wrox/README.md)
 +   [Web 开发人员 JavaScript 高级指南 第2版](docs/professional-javascript-for-web-developers-2nd-edition/README.md)
 +   [JavaScript 高级指南：Web 开发人员 · 第 3 版](docs/professional-javascript-for-web-developers-3rd-edition/README.md)
 +   [Web 开发人员 JavaScript 高级指南，第三版](docs/professional-javascript-for-web-developers-third-edition/README.md)
