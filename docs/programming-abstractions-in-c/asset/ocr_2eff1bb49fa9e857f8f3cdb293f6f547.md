@@ -1,0 +1,11 @@
+# Pointers to functions
+
+In the earliest days of computing, programs were represented in a form that made them entirely separate from data. Typically, instructions were punched on paper tape and then fed into the machine, which would then execute the instructions in sequence. If you wanted to change the program, you had to punch a new tape. One of the most important characteristics of modern computers is that the same memory words used to store data values are also used to store the machine-language instructions executed by the hardware. This technique of storing instructions in the memory addresses used for data values is called the **von Neumann architecture**, after the mathematician John von Neumann. Although computing historians now believe that von Neumann is unlikely to have originated the idea, he seems to have been the first to publish it, and the concept continues to bear his name.
+
+One of the important implications of the von Neumann architecture is that every machine-language instruction in a program has an address in memory. That fact makes it possible to create a **pointer to a function**, which is simply the address of its first instruction. Most modern object-oriented languages use pointers to functions internally but hide the details from the programmer. By contrast, C++ makes it possible for programmers to declare pointers to functions and then use those functions as data values in an application.
+
+# A simple plotting application
+
+Before looking at the details of how C++ incorporates pointers to functions into its syntax, it helps to consider an example that shows how this technique is used in practice. One of the most convincing examples is an application that plots the value of a client-specified function. Suppose, for example, that you want to write a program that plots the value of a function _f_(_x_) for values of _x_ in a specified range. For example, if _f_ is the trigonometric sine function, you would like your program to produce a sample run that like something like this:
+
+![](bbox=[0.21, 0.63, 0.62, 0.83])

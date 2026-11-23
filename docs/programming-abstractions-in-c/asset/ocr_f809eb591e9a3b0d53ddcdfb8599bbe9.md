@@ -1,0 +1,15 @@
+Redefining the operators *, +, and - inevitably leads clients to assume that they can use the shorthand assignment operators +=, *=, and -= as well. The extended `set.h` interface therefore includes these operators as well. These operators, moreover, take either a set or a single element as their right hand side, which makes it possible, for example, to add the value `v` to a set `s` by writing
+
+```
+s += v;
+```
+
+# Specifying a comparison function
+
+One of the defining characteristics of a set is that any particular value can appear only once. If a client tries to add a value to a set that already contains that value, the implementation must somehow ensure that the value does not appear twice in the underlying representation. To do so, the implementation must at a minimum be able to compare two values to determine whether they are the same. Moreover, if part of the definition of the `Set` class is that `foreach` steps through the elements in order, the implementation must be able to determine whether one element comes before or another in the ordering appropriate to that base type.
+
+As long as the elements of a set are primitive values or strings, comparing elements is easy because those types support the relational operators. If you instead create a set whose elements are a client-defined type, that comparison is no longer automatic. For these types, you need to supply a comparison function, as described on page 511. It would, however, be inconvenient to force all clients to specify a comparison function, given that most types can rely on the relational operators for that purpose. The `Set` class solves this problem by allowing the client to specify a comparison function in the constructor call, while providing a default comparison function that uses the standard operators provided by the base type. That function is called `operatorCmp` and appears in the definition of `cmpfn.h` in Figure 18-3.
+
+# Overloading the insertion operator
+
+In the earlier chapters, classes have overloaded the << insertion operator to simplify the process of displaying the value of an object. That same capability is useful in the collection classes like `Set` as well. The only subtlety in implementing this strategy is that `Set` is a template class, which means that the value type is not known until the client provides a specific instantiation of the `Set` template. That problem, however, disappears if the << operator is allowed to call itself recursively to display each element. As long as the value type implements <<, the recursive coding of the insertion operator for `Set` will work just fine. If you try to display the value of a `Set` where the value type does not support this operator, the compiler will report an error in the instantiation of the template, which is presumably the appropriate behavior.

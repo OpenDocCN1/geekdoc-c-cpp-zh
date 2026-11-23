@@ -1,0 +1,3 @@
++   6. Use the techniques from the **Vector** implementation in section 12.4 to implement the **Grid** class, with the exception of bracket selection, which is much trickier to code for a two-dimensional structure.
+
++   7. The collection classes implemented in this chapter all define private versions of the assignment operator and the copy constructor, thereby making it illegal to copy these structures. The actual library implementations define public versions of these methods that use the techniques introduced in section 12.4 to make deep copies of the underlying representation.

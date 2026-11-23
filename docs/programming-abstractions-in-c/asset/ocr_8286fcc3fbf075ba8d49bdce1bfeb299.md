@@ -1,0 +1,9 @@
++   4. Rewrite the editor application given in Figure 13-2 so that the F, B, and D commands take a repetition count specified by a string of digits before the command letter. Thus, the command 17F would move the cursor forward 17 character positions.
++   
++   5. Extend the numeric argument facility from exercise 4 so that the numeric argument can be preceded with a negative sign. For the F and B commands, this facility is not particularly useful because the -4F command is the same as 4B. For the D command, however, this extension allows you to delete characters backward using a command like -3D, which deletes the three characters before the current cursor position. What changes, if any, do you need to make to the EditorBuffer class interface to implement this operation?
++   
++   6. Extend the editor application so that the F, B, and D commands can be preceded with the letter W to indicate word motion. Thus, the command WF should move forward to the end of the next word, WB should move backward to the beginning of the preceding word, and WD should delete characters through the end of the next word. For the purposes of this exercise, a word consists of a consecutive sequence of alphanumeric characters (i.e., letters or digits) and includes any adjacent nonalphanumeric characters between the cursor and the word. This interpretation is easiest to see in the context of the following example:
+
+![](bbox=[0.37, 0.51, 0.82, 0.74])
+
+To complete this exercise, you will have to extend the EditorBuffer class interface in some way. As you design that extension, try to keep in mind the principles of good interface design that were introduced in Chapter 2. After

@@ -1874,6 +1874,7 @@
 +   [可编程微控制器与应用：基于 CCS 和 Grace 的 MSP430 LaunchPad](docs/programmable-microcontrollers-with-applications-msp430-launc/README.md)
 +   [C 语言编程 16 位 PIC 微控制器：学习上手 PIC 24](docs/programming-16-bit-pic-microcontrollers-in-c-learning-to-fly/README.md)
 +   [编程：5本合1：快速学习 Python、JavaScript、C++、C# 和 SQL](docs/programming-5-books-in-1-learn-python-javascript-c-c-and-sql/README.md)
++   [C++ 编程抽象](docs/programming-abstractions-in-c/README.md)
 +   [PIC 微控制器的编程与定制指南](docs/programming-and-customizing-the-pic-microcontroller-tab-elec/README.md)
 +   [人类生物计算机中的编程与元编程：理论与实验](docs/programming-and-metaprogramming-in-the-human-biocomputer-the/README.md)
 +   [C++ 编程与问题解决](docs/programming-and-problem-solving-with-c/README.md)

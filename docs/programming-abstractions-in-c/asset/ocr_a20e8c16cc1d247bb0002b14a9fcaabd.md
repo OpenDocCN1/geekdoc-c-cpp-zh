@@ -1,0 +1,30 @@
+# # Appendix A Library Interfaces
+
++   cmpfn.h 846
++   console.h 847
++   direction.h 848
++   error.h 850
++   filelib.h 851
++   foreach.h 857
++   gevents.h 858
++   graph.h 872
++   graphics.h 877
++   grid.h 885
++   gtypes.h 888
++   gwindow.h 893
++   hashmap.h 902
++   hashset.h 905
++   lexicon.h 911
++   map.h 914
++   point.h 917
++   pqueue.h 919
++   queue.h 922
++   random.h 925
++   set.h 926
++   simpio.h 931
++   sound.h 932
++   stack.h 934
++   strlib.h 936
++   thread.h 939
++   tokenscanner.h 943
++   vector.h 949

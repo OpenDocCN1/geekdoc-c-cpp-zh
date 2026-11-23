@@ -1,0 +1,13 @@
+# 19.4 Graph traversals
+
+As you saw in the preceding example, it is easy to cycle through the nodes in a graph, as long as you are content to process the nodes in the order imposed by the set abstraction. Many graph algorithms, however, require you to process the nodes in an order that takes the connections into account. Such algorithms typically start at some node and then advance from node to node by moving along the arcs, performing some operation on each node. The precise nature of the operation depends on the algorithm, but the process of performing that operation—whatever it is—is called **visiting** the node. The process of visiting each node in a graph by moving along its arcs is called **traversing** the graph.
+
+In Chapter 16, you learned that several traversal strategies exist for trees, of which the most important are preorder, postorder, and inorder traversals. Like trees, graphs also support more than one traversal strategy. For graphs, the two fundamental traversal algorithms are **depth-first search** and **breadth-first search**, which are described in the next two sections.
+
+To make the mechanics of the algorithms easier to understand, the implementations of depth- and breadth-first search assume that the client has supplied a function called **visit** that takes care of whatever processing is required for each individual node. The goal of a traversal is therefore to call **visit** once—and only once—on every node in an order determined by the connections. Because graphs often have many different paths that lead to the same node, ensuring that the traversal algorithm does not visit the same node many times requires additional bookkeeping to keep track of which nodes have already been visited. To do so, the implementations in the next two sections define a set of nodes called **visited** to keep track of the nodes that have already been processed.
+
+# Depth-first search
+
+The depth-first strategy for traversing a graph is similar to the preorder traversal of trees and has the same recursive structure. The only additional complication is that graphs can contain cycles. As a result, it is essential to keep track of the nodes that have already been visited. The code that implements depth-first search starting at a particular node appears in Figure 19-5.
+
+In this implementation, **depthFirstSearch** is a wrapper function whose only purpose is to introduce the **visited** set used to keep track of nodes that have already been processed. The function **visitUsingDFS** visits the current node and then calls itself recursively for each node directly accessible from the current one.

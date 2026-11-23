@@ -1,0 +1,1 @@
+6. As noted at the beginning of this chapter, the implementations of the map abstraction have been simplified by eliminating deep copying and selection using square brackets. Rewrite both the array-based version of `Map` and the `HashMap` class so that they support these operations.
