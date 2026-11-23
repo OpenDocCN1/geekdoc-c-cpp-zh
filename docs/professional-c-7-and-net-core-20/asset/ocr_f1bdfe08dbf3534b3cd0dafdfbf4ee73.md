@@ -1,0 +1,16 @@
+# STANDARD QUERY OPERATORS
+
+Where, OrderByDescending, and Select are only a few of the query operators defined by LINQ. The LINQ query defines a declarative syntax for the most common operators. There are many more query operators available with the Enumerable class.
+
+The following table lists the standard query operators defined by the Enumerable class.
+
+| STANDARD QUERY OPERATORS | DESCRIPTION |
+| :--- | :--- |
+| Where OfType<TResult> | Filtering operators define a restriction to the elements returned. With the Where query operator you can use a predicate, for example, a Lambda expression that returns a bool. OfType<TResult> filters the elements based on the type and returns only the elements of the type TResult. |
+| Select SelectMany | Projection operators are used to transform an object into a new object of a different type. Select and SelectMany define a projection to select values of the result based on a selector function. |
+| OrderBy ThenBy OrderByDescending ThenByDescending Reverse | Sorting operators change the order of elements returned. OrderBy sorts values in ascending order, OrderByDescending sorts values in descending order. ThenBy and ThenByDescending operators are used for a secondary sort if the first sort gives similar results. Reverse reverses the elements in the collection. |
+| Join GroupJoin | Join operators are used to combine collections that might not be directly related to each other. With the Join operator a join of two collections based on key selector functions can be done. This is like the JOIN you know from SQL. The GroupJoin operator joins two collections and groups the results. |
+| GroupBy ToLookup | Grouping operators put the data into groups. The GroupBy operator groups elements with a common key. ToLookup groups the elements by creating a one-to-many dictionary. |
+| Any All Contains | Quantifier operators return a Boolean value if elements of the sequence satisfy a specific condition. Any, All, and Contains are quantifier operators. Any determines whether any element in the collection satisfies a predicate function; All determines whether all elements in the collection satisfy a predicate. Contains checks whether a specific element is in the collection. |
+| Take Skip TakeWhile SkipWhile | Partitioning operators return a subset of the collection. Take, Skip, TakeWhile, and SkipWhile are partitioning operators. With these, you get a partial result. With Take, you have to specify the number of elements to take from the collection; Skip ignores the specified number of elements and takes the rest. TakeWhile takes the elements as long as a condition is true. SkipWhile skips the elements if the condition is true. |
+| Distinct Union Intersect Except Zip | Set operators return a collection set. Distinct removes duplicates from a collection. With the exception of Distinct, the other set operators require two collections. Union returns unique elements that appear in either of the two collections. Intersect returns elements that appear in both collections. Except returns elements that appear in just one collection. Zip combines two collections into one. |

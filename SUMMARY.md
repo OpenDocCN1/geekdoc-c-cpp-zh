@@ -1835,6 +1835,7 @@
 +   [C# 5.0 和 .NET 4.5.1 高级指南](docs/professional-c-50-and-net-451/README.md)
 +   [C# 6 与 .NET Core 1.0 高级指南](docs/professional-c-6-and-net-core-1-0/README.md)
 +   [C# 7 和 .NET Core 2.0 高级指南](docs/professional-c-7-and-net-core-2-0/README.md)
++   [C# 7 and .NET Core 2.0 高级指南](docs/professional-c-7-and-net-core-20/README.md)
 +   [C++ 高级指南（第二版）](docs/professional-c-second-edition/README.md)
 +   [C++ 高级指南，第三版](docs/professional-c-third-edition/README.md)
 +   [C++ 高级指南 (Wrox 专业指南系列)](docs/professional-c-wrox-professional-guides/README.md)

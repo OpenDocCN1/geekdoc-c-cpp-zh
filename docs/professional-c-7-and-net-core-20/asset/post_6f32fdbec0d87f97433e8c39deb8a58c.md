@@ -1,0 +1,168 @@
+
+public async Task<BookChapter> RemoveAsync(Guid id)
+{
+    BookChapter chapter = await _booksContext.Chapters
+        .SingleOrDefaultAsync(c => c.Id == id);
+    if (chapter == null) return null;
+
+    _booksContext.Chapters.Remove(chapter);
+    await _booksContext.SaveChangesAsync();
+    return chapter;
+}
+
+public async Task UpdateAsync(BookChapter chapter)
+{
+    _booksContext.Chapters.Update(chapter);
+    await _booksContext.SaveChangesAsync();
+}
+
+If you are wondering about the use of the context, read Chapter 26, which covers more information about the EF Core.
+
+To use this service, you have to remove the BookChaptersService from the registration in the container (or comment it out), and add the DBookChaptersService to let the DI container create an instance of this class when asked for the interface IBookChaptersService (code file Async/BookServiceSampleHost/Startup.cs):
+
+public void ConfigureServices(IServiceCollection services)
+{
+    services.AddMvc().AddXmlSerializerFormatters();
+    // services.AddScoped<IBookChaptersService, BookChaptersService>();
+    services.AddScoped<IBookChaptersService, DBookChaptersService>();
+    services.AddScoped<SampleChapters>();
+    services.AddDbContext<BooksContext>(options =>
+    options.UseSqlServer(
+    Configuration.GetConnectionString("BooksConnection")));
+    //...
+}
+
+Now—without changing the controller or the client—you can run the service and client again. Depending on the data you enter initially in the database, you see results for the GET/POST/PUT/DELETE requests.
+
+## CREATING METADATA WITH THE OPENAPI OR SWAGGER
+
+Creating metadata for a service allows getting a description on the service, and also allows you to create the client by using this metadata. With web services using SOAP, metadata have been around since the early days of SOAP—with the Web Services Description Language (WSDL). Nowadays, metadata for REST services is here as well. Currently it’s not a standard as with WSDL, but the most popular framework for describing APIs is Swagger (http://www.swagger.io). As of January 2016, the Swagger specification has been renamed to OpenAPI, and the standard is already available in version 3.0 as of this writing (http://www.openapis.org). The specification is available as a GitHub repository at https://github.com/OAI/OpenAPI-Specification/blob/OpenAPI.next/versions/3.0.0.md.
+
+To add Swagger or OpenAPI to an ASP.NET Web API service, you can use Swashbuckle. The NuGet package Swashbuckle.AspNetCore is the library for ASP.NET Core.
+
+After you add the NuGet package, you need to add Swagger to the DI container. AddSwaggerGen is an extension method to add swagger services to the collection. To configure Swagger, you invoke the method SwaggerDoc. Passing an Info object, you can define title, description, contact information, and more (code file Async/BooksServiceSampleHost/Startup.cs):
+
+public void ConfigureServices(IServiceCollection services)
+{
+    services.AddMvc().AddXmlSerializerFormatters();
+    // services.AddScoped<IBookChaptersService, BookChaptersService>();
+    services.AddScoped<IBookChaptersService, DBookChaptersService>();
+    services.AddScoped<SampleChapters>();
+
+    services.AddDbContext<BooksContext>(options =>
+        options.UseSqlServer(
+            Configuration.GetConnectionString("BooksConnection")));
+
+    services.AddSwaggerGen(options =>
+    {
+        options.SwaggerDoc("v2", new Info
+        {
+            Title = "Books Service API",
+            Version = "v2",
+            Description = "Simple service for Professional C# 7.",
+            Contact = new Contact { Name = "Christian Nagel",
+                Url = "https://csharp.christiannagel.com" },
+            License = new License { Name = "MIT License" }
+        });
+    });
+}
+
+What's left is the Swagger configuration in the Configure method of the Startup class. The extension method UseSwagger adds Swagger middleware and specifies that a JSON schema file should be generated.
+
+The default URL that you can configure with UseSwagger is /swagger/{version}/swagger.json. With the document configured in the previous code snippet, the URL is /swagger/v1/swagger.json. The method UseSwaggerUI enables the graphical user interface for Swagger and defines the URL (code file Async/BooksServiceSampleHost/Startup.cs):
+
+public async void Configure(IApplicationBuilder app, IHostingEnvironment env,
+    SampleChapters sampleChapters, BooksContext booksContext)
+{
+    if (env.IsDevelopment())
+    {
+        app.UseDeveloperExceptionPage();
+    }
+
+    app.UseMvc();
+
+    app.UseSwagger();
+    app.UseSwaggerUI(options =>
+        options.SwaggerEndpoint("/swagger/v2/swagger.json",
+            "Book Chapters Services"));
+    //... 
+}
+
+When you run the application with Swagger configured, you can see nice information about the APIs offered by the service. Figure 32-2 shows the APIs offered by the BooksServiceSample, the template generated by the Values service. You can also see the title and description as configured with the Swagger document.
+
+![](img/f39ef1cbdb002552be11a83e02969baf_1133_0.png)
+
+## FIGURE 32-2
+
+Figure 32-3 shows some details of the GET request of the BookChapters service with the UI to test the API call. You can see details of every API including the model.
+
+Swagger allows for easy customization of the output by using .NET features. Adding annotations to the model types, such as Required and defaultValue, makes it into the JSON metadata definition, and is shown in the help pages (code file Async/BooksServiceSample/Models/BookChapter.cs):
+
+public class BookChapter
+{
+    public Guid id { get; set; }
+    [Required]
+    public int Number { get; set; }
+    [Required]
+    [MaxLength(40)]
+    public string Title { get; set; }
+    [DefaultValue(0)]
+    public int Pages { get; set; }
+}
+
+![](img/f39ef1cbdb002552be11a83e02969baf_1134_0.png)
+
+## FIGURE 32-3
+
+With the action methods of the controllers, you can specify the different options for the response types, and the model information that is returned in specific cases with the ProducesResponseType attribute (code file Async/BookServiceSample/Controllers/BookChaptersController.cs):
+
+[HttpPost]
+[ProducesResponseType(typeof(BookChapter), 201)]
+[ProducesResponseType(400)]
+public async Task<ActionResult> PostBookChapterAsync(
+[FromBody]BookChapter chapter)
+{
+//...
+
+You can also write XML comments to the action methods of the controllers, and this will show up with the help pages. Of special interest is the response element that is used by Swagger to give more information about the possible outcome of the method (code file Async/BooksServiceSample/Controllers/BookChaptersController.cs):
+
+/// <summary>
+/// Creates a BookChapter
+/// </summary>
+/// <remarks>
+/// Sample request:
+/// POST api/bookchapters
+/// {
+/// Number: 42,
+/// Title: "Sample Title*",
+/// Pages: 98
+/// }
+/// </remarks>
+/// <param name="chapter"></param>
+/// <returns>newly created book chapter</returns>
+/// <response code="201">Returns the newly created book chapter</response>
+/// <response code="400">if the chapter is null</response>
+[HttpPost]
+[ProducesResponseType(typeof(BookChapter), 201)]
+[ProducesResponseType(400)]
+public async Task<IActionResult> PostBookChapterAsync(
+[FromBody]BookChapter chapter)
+{
+//...
+
+To generate XML documentation from the XML comments, you need to enable the Build configuration of the Project Settings and select the XML Documentation File check box as shown in Figure 32-4. This setting specifies the DocumentationFile setting in the project configuration file (project file Async/BooksServiceSample/BooksServiceSample.csproj):
+
+<PropertyGroup>
+<DocumentationFile>..\docs\BooksServiceSample.xml</DocumentationFile>
+</PropertyGroup>
+
+Swagger now also needs to be configured to use this generated XML documentation file when invoking the AddSwaggerGen method (code file Async/BooksServiceSampleHost/Startup.cs):
+
+services.AddSwaggerGen(options =>
+{
+options.IncludeXmlComments("../docs/BooksServiceSample.xml");
+options.SwaggerDoc("v2", new Info
+{
+Title = "Books Service API",
+Version = "v2",
+Description = "Sample service for Professional C# 7",

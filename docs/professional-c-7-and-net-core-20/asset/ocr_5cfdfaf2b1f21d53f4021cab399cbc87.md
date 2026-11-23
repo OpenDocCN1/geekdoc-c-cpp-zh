@@ -1,0 +1,7 @@
+Before Windows 10 build 16299, you had to manually construct user interfaces with the SplitView, a hamburger button, and a menu list that shows up within the pane. You can get a sample for this in the code download from the previous edition of the book, Professional C# 6 and .NET Core 1.0, which is necessary to do in case you need to support editions of Windows 10 previous to build 16299. With build 16299, the NavigationView control is available. The NavigationView integrates all this behavior into one control. Figure 33-31 shows the pane of the NavigationView opened. Clicking on the hamburger button or making the app smaller changes the pane to the compact mode as shown in Figure 33-32. Reducing the size of the app even more reduces the left part of the NavigationView to a hamburger button, as shown with Figure 33-33.
+
+![](bbox=[0.09, 0.24, 0.88, 0.65])
+
+FIGURE 33-31
+
+Let's get into the features of the NavigationView. Figure 33-34 highlights the different parts of the NavigationView. The first part defined in the NavigationView is the list of MenuItems. This list contains NavigationViewItem objects. Each of these items contains an Icon, Content, and a Tag. The Tag can be used programmatically to use this information for navigation. With some of these items, a predefined icon is used. The NavigationViewItem tagged with home makes use of a FontIcon with the Unicode number E10F. To separate menu items, you can use the NavigationViewSeparator. With the NavigationViewItemHeader, you can specify a header content for a group of items. Pay attention not to
