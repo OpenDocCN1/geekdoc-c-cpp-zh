@@ -1806,6 +1806,7 @@
 +   [C++ 问题解决，第10版](docs/problem-solving-with-c-10e/README.md)
 +   [C++ 问题解决第 10 版](docs/problem-solving-with-c-10th-edition/README.md)
 +   [C++ 问题解决 (第9版)](docs/problem-solving-with-c-9th-edition/README.md)
++   [c++ 问题求解 全球版](docs/problem-solving-with-c-global-edition/README.md)
 +   [C++ 问题解决及 MyLab Programming 包含 Pearson eText 访问卡包](docs/problem-solving-with-c-plus-mylab-programming-with-pearson-e/README.md)
 +   [C++ 问题解决 第十版](docs/problem-solving-with-c-tenth-edition/README.md)
 +   [C++ 问题解决 第10版全球版](docs/problem-solving-with-c-tenth-edition-global-edition/README.md)
