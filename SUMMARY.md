@@ -1853,6 +1853,7 @@
 +   [JavaScript 高级指南：Web 开发人员 · 第 3 版](docs/professional-javascript-for-web-developers-3rd-edition/README.md)
 +   [Web 开发人员 JavaScript 高级指南，第三版](docs/professional-javascript-for-web-developers-third-edition/README.md)
 +   [Professional K2 [blackpearl] 高级指南](docs/professional-k2-blackpearl/README.md)
++   [移动应用开发高级指南](docs/professional-mobile-application-development/README.md)
 +   [MS SQL Server 2014 Integration Services 高级指南](docs/professional-ms-sql-server-2014-integration-services/README.md)
 +   [NoSQL 高级指南](docs/professional-nosql/README.md)
 +   [C 和 C++ 的专业编程工具](docs/professional-programming-tools-for-c-and-c/README.md)

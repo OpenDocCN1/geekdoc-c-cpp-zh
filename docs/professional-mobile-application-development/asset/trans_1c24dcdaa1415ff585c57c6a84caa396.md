@@ -1,0 +1,293 @@
+
+
+## A
+
+- 始终联网，iPhone 核心理念，184
+- Amazon App Store (Android)，32–33
+- Amazon Kindle Fire，152
+- Amazon Nook Color，152
+- Android 设备
+  - 硬件返回按钮，174
+  - 离线存储，176–177
+- Android 模拟器，356, 357
+- android 文件夹，Titanium 项目结构，291
+- Android 清单
+  - 应用配置，161
+  - 权限请求，162–163, 173–174
+  - XML 编辑器，163
+- Android 市场。另请参阅 Google Play
+  - 类别，19–20
+  - 可发现性，26, 27
+  - 精选栏目，28
+  - 退款宽限期，2
+  - 应用销售跟踪，30–31
+- Android 移动浏览器，14–16
+- Android 平板应用，345
+- Android 平台，151–182。另请参阅 Amazon App Store；Google Play 商店；Mono for Android
+  - 应用开发，158–174
+  - 已安装应用（平均数量），20
+  - Archos，32, 152
+  - AVD，170, 357
+  - 最佳实践，172–174
+  - 与 BlackBerry 平台相比，8
+  - 自我竞争，152–153
+  - 调试，170–171
+  - Dell，152
+  - 开发者帐户，5, 172
+  - 开发环境
+    - 其他 Android OS 包，157–158
+    - Android SDK，154
+    - Eclipse，153–154
+    - Eclipse ADT 插件，155–156
+    - JDK，153
+  - 开发目标，8, 152
+  - 文档，5
+  - 功能，与 HTML5 相比，35
+  - Flash 支持，31–32
+  - Google Play
+  - HTTP 连接，172
+  - HTC，52
+  - 与 iOS 相比，8
+  - Kindle Fire，152
+  - 布局，166–170
+    - FrameLayout，166–167
+    - LinearLayout，167–168
+    - RelativeLayout，169–170
+    - TableLayout，168–169
+  - LG，152
+  - Linux，8, 151
+  - Mono for Android，10
+  - Motorola，152
+  - 多任务，233
+  - Nook Color，152
+  - 开放性，152
+  - Android 版 PhoneGap，10, 314–317
+  - 像素密度，7
+  - 使用原因，8, 152
+  - 分辨率，6–7
+  - Samsung，152
+  - 屏幕尺寸，7
+  - 共享偏好设置，176, 375
+  - 软件要求，4
+  - 支持的设备，152
+  - 触摸屏，152
+  - 应用销售跟踪，30–31
+  - UI 设计，110
+  - UI 元素，164–166
+  - 更新问题，152
+  - 小部件，164–166
+- Android 项目
+  - 组件，172–173
+  - 创建，158–160
+  - Derby 应用，174–182
+  - 结构，160–163
+- Android SDK
+  - 其他组件，157–158
+  - ADT 插件，155–156
+  - 设备要求，4
+  - 下载，安装，154
+  - Java KeyTool 程序，295
+  - 最低版本，159–160
+  - SDK 管理器，157–158
+  - 版本，153
+- Android 平板电脑，152
+- Android 虚拟设备。另请参阅 AVD
+- Android 位置，376
+- android:minSdkVersion，164
+- 动画小部件，207
+- 动画广告，107
+- 指示灯面板，97
+- Apache，38, 77, 78, 83, 134, 135, 147。另请参阅 LAMP 堆栈
+- API，平台，5
+- 应用。另请参阅 移动应用
+- App Hub，Microsoft，234, 244–245
+- App ID，189, 284, 289, 295
+- 应用市场。另请参阅 移动应用市场
+- App Store (iOS)
+  - 类别，34
+  - 模板化应用，2
+  - 可发现性，26
+  - 应用数量，184
+  - Titanium 构建分发，295
+- App World (BlackBerry)，26, 256, 257, 260, 280
+- Appcelerator Titanium。另请参阅 Titanium
+- AppDelegate.cs，MonoTouch 应用文件，358
+- AppDelegate.m，194
+- appendAllLocationDataOnScreen，332
+- appendRosterDataOnScreen，275
+- app.js，291, 304, 342
+- Apple。另请参阅 iOS；iPads；iPhones；iPod Touch
+  - 审批流程，18, 36
+  - 注意事项，MonoTouch/Mono for Android，348
+  - 开发，187
+  - 基于 Intel 的 Mac 电脑，3, 187
+  - MacBook Pro，3, 6
+  - 移动热潮，11, 184, 185, 186, 227
+- apple-mobile-web-app-capable，150
+- apple-mobile-web-app-status-bar-style，150
+- apple-touch-icon，150
+- apple-touch-startup-image，150
+- 应用栏，230–232
+- 应用输出窗口，MonoDevelop，355
+- 应用设置，MonoTouch 应用，360
+- Application_BeginRequest，64
+- Application_Icon.png，240
+- Application_Start，53
+- 审批流程，Apple，18, 36
+- App.xaml，231, 240, 246
+- Aptana，283, 287
+- Archos，32, 152
+- ARM CPU 架构，345
+- 数组，animals，207
+- <article>，143
+- <aside>，143
+- 程序集，121
+- ASP.NET 开发服务器，50, 52, 64, 76
+- ASP.NET MVC
+  - 定义，66
+  - iOS 应用，194
+  - MonoDevelop，351
+  - 目的，77
+- ASP.NET MVC 演练，66–77
+  - Fiddler，76
+  - LINQ to SQL，68
+  - MVCderbyService 项目，66–67
+  - 软件要求，66
+- ASP.NET 路由，52, 53, 54
+- 程序集，MonoTouch/Mono for Android，346–347
+- 资源目录，Mono for Android 应用，361
+- assets/www 文件夹，315, 317
+- 辅助 GPS，BlackBerry Java 位置服务，279
+- AsyncTask，180
+- Atom 格式，62
+- AtomPub 格式，62
+- Attachmate，10
+- 自动引用计数，210
+- AVD (Android 虚拟设备)，170, 357
+- AVD 管理器，170, 357
+- Azure 市场，252
+
+## B
+
+- 返回栈，174, 215, 298–299
+- background: linear-gradient，140
+- 带宽，受限，89, 121, 134
+- Base64 编码，42
+- 二进制数据，42, 78
+- BlackBerry App World，26, 256, 257, 260, 280
+- BlackBerry 桌面管理器，280
+- BlackBerry 桌面软件程序，255
+- BlackBerry 开发者网站，259–260, 261
+- BlackBerry 开发者区，259, 260
+- BlackBerry 设备，254–259
+  - BlackBerry 830，254
+  - BlackBerry 9930 模拟器，262
+  - BlackBerry Bold 9900，4
+  - BlackBerry OS 版本，255–258
+  - BlackBerry Storm 9530，255
+    - 屏幕分辨率，257
+- BlackBerry 企业服务器，254, 280
+- BlackBerry Java，260–270
+  - 应用
+    - 结构，261
+    - Derby 应用，265–269
+    - Hello World，262–265
+    - UI，263, 265
+  - 位置服务，279–280
+  - 离线存储，277–278
+  - Eclipse 插件，261, 269–270
+- BlackBerry 移动浏览器，14–16
+- BlackBerry OS。另请参阅 BlackBerry 设备
+  - BlackBerry OS 5，256
+  - BlackBerry OS 10，259
+    - 版本，255–258
+- BlackBerry 合作伙伴级别，260
+- BlackBerry 平台，253–281。另请参阅 App World
+  - 与 Android 平台相比，8
+  - 已安装应用（平均数量），20
+  - 代码签名密钥，260, 270, 276
+  - 开发者帐户，5
+  - 开发目标，8
+  - 难度，253
+  - 文档，5
+  - 功能，与 HTML 5 相比，35
+  - Flurry 服务，31–32
+  - 历史，254
+  - 许可证，5
+  - 概述，253
+  - PhoneGap，10
+  - 软件要求，4
+  - Titanium 支持，284
+  - 工具，259
+  - UI 设计，111–112
+- BlackBerry PlayBook，259
+- BlackBerry 模拟器，261–262, 264, 271
+- BlackBerry WebWorks，270–276
+  - 应用
+    - 结构，270–271
+    - Derby 应用，273–276
+  - BlackBerry OS 10，259
+  - 位置服务，278
+  - 离线存储，277
+  - Ripple，271–273
+  - SDK，270
+- BlackBerry_App_Descriptor.xml，261
+- 繁荣
+  - 互联网泡沫，11, 254
+  - 移动热潮，11, 184, 185, 186, 227
+- BootCamp，3
+- border-radius，140
+- 带边框的移动浏览行为，16
+- box-shadow，140
+- 括号，Objective-C，206
+- 盲文，121
+- 跳出移动样式，136–138
+- breakout_js，136
+- 断点
+  - 间距，170, 202, 354
+  - MonoDevelop，354
+  - xCode，202
+- Brightcove，284
+- 广播接收器 (Android 组件)，173
+- btnChangeText_click，213
+- 生成选项，MonoTouch 应用，359
+- 生成阶段选项卡，224, 225
+- 包标识符，Hello World 类型 iOS 应用，209
+- 商业世界，移动应用开发，6
+- 按钮，164
+- 按钮，Titanium UI 元素，292
+- 按钮栏，294
+
+## C
+
+- C# 编译器，344
+- C 语言，Objective-C，205
+- CACHE_MANIFEST，146–147
+- 调用堆栈窗口
+  - MonoDevelop，355
+  - xCode 调试，203
+- 回调，Web 服务，85, 86
+- 调用方法，Objective-C，206
+- Canvas API，148
+- 类别
+  - Android 市场，19–20
+  - App Store，34
+  - 移动应用，19–20
+  - 移动 Web 应用，34
+- 小区站点方法，BlackBerry Java 位置服务，279
+- cellForRowAtIndexPath，219
+- 证书，iOS 预配门户，188
+- 复选框，165
+- 检查器，mobileOK，142
+- 父子关系，信息层次结构，105, 107
+- Chrome 开发者工具，51, 52, 54
+- CLI (命令行中间语言)，344
+- 类 公共中间语言，344
+- CLI (公共语言基础结构)，344
+- 类字段，206
+- 类前缀字段，Hello World 类型 iOS 应用，209
+- 类，Objective-C，205–206
+- CLLocationManager，226, 376
+- 闭包原则，91
+- CMS (内容管理系统)，118–119
+
