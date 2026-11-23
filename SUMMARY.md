@@ -1855,6 +1855,7 @@
 +   [Professional K2 [blackpearl] 高级指南](docs/professional-k2-blackpearl/README.md)
 +   [MS SQL Server 2014 Integration Services 高级指南](docs/professional-ms-sql-server-2014-integration-services/README.md)
 +   [NoSQL 高级指南](docs/professional-nosql/README.md)
++   [C 和 C++ 的专业编程工具](docs/professional-programming-tools-for-c-and-c/README.md)
 +   [Professional Team Foundation Server 2012 高级指南](docs/professional-team-foundation-server-2012/README.md)
 +   [C# 专业测试驱动开发高级指南：使用 TDD 开发现实应用 - 包含索引](docs/professional-test-driven-development-with-c-developing-real-/README.md)
 +   [Ubuntu Mobile 开发 高级指南](docs/professional-ubuntu-mobile-development-wrox-programmer-to-pr/README.md)
