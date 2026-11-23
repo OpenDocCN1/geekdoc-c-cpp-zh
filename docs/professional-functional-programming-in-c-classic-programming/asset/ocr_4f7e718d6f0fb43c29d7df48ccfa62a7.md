@@ -1,0 +1,3 @@
+# SUMMARY
+
+You have seen how C# interprets functions and methods, named and unnamed, how they can be created, stored, referred to, and passed around. Type safety coupled with the need for ease of use makes for interesting discussions in C#, with its type inference support useful only in some situations. Programming for function purity and referential transparency is a discipline in C# that doesn't enjoy specific support from the compiler, but that enables you to utilize many functional approaches described in the following chapters.
