@@ -1,0 +1,370 @@
+
+- for BSP''(A) 104
+- for (BSP* + PR)(A) 106
+- for BSPinit(A) 308
+- for BSPinit''(A) 314
+- for BSPrec(A) 122
+- for BSP_r(A) 257
+- for (BSP* \square O)(A) 275
+- for (BSP* + ABS)(A) 269, 275
+- for (BSP_r + DH)(A) 271, 275
+- for (BSP* + PR)(A) 271, 275
+- for BSPq(A, <<) 377
+- for (MPT + PR)(A) 102
+- for MPT_rec(A) 123
+- for MTCP(A, γ) 218
+- for T2 19
+- for TCP(A, γ) 227, 234
+- for (TCP + GC)(A, γ) 345
+- for TCPinit''(A, γ) 322
+- for TCP_r(A, γ) 276, 280
+- for TSP(A) 172, 182
+- for (TSP + IT)(A) 180
+- for (TSP + PR)(A) 177, 178
+- for (TSP + RN)(A) 193
+- for (TSP_|| + RSE)(A) 353
+- for TSP''(A) 179
+- for TSP_rec(A) 182
+- of choice quantifiers 372
+- of projection operators 94
+- of signals 350
+- of silent actions 274
+- of state operators 365
+- embedding 308, 334
+- encapsulation 189-194, 201, 205, 270, 276, 319, 337, 378
+- of silent steps 270
+- environment 146, 200, 236, 240, 273, 382
+- equation 116
+  - conditional 368
+  - defining 368
+  - fixed point 110
+  - parameterized 369
+  - recursive, see recursive equation 13, 20, 69
+- equational logic 4
+- equational reasoning 4
+- equational theory 12, 17, 32, 33, 48, 52
+  - of groups 2
+  - of regular expressions 181
+  - of traces 395
+- equivalence 24, 370
+  - 2-nested simulation 407
+  - bisimulation, see bisimilarity
+  - completed-simulation 403, 404-406
+  - completed-trace 396-398, 401, 404-406
+  - failure-trace 402, 404-407
+  - failures 272, 398, 401, 404, 406
+  - language, see language equivalence 7
+  - observational
+  - possible-futures 406, 407
+  - possible-worlds 407
+  - readiness 398, 404, 406, 407
+  - ready-simulation 404, 406, 407
+  - ready-trace 402, 404, 406, 407
+  - semantic 2, 43, 71, 247, 250, 253, 281, 393, 404
+  - simulation 403, 404-407
+  - singleton-failures 401
+  - split-bisimulation 409
+  - ST-bisimulation 409
+  - step-bisimulation 408
+  - strong 7, 65
+  - trace 394, 398, 404, 406
+  - with guarded commands 340
+- equivalence class 25
+  - representative of
+- error handling 375, 379, 381
+
+## Index of Subjects
+
+- execution
+  - bounded-depth 98
+  - complete 38
+  - unbounded 98
+- exit 292, 293
+- expansion 6, 7, 382
+  - CCS 280
+- expansion theorem 211–213, 243, 277, 280, 408
+  - for free merge 213, 278, 280
+  - for handshaking comm. 214, 237, 278, 280
+- expressiveness 82, 109, 118, 148, 150, 186
+  - model-dependent 151
+  - of BCP(A, γ) 206, 225
+  - of BCPrec(A, γ) 225
+  - of BSP(A) 83, 86
+  - of (BSP + PR)(A) 94
+  - of BSP*(A) 158
+  - of BSPgfrec(A) 181, 186
+  - of BSPrec(A) 151, 186
+  - of communication 231
+  - of guarded finite recursion 181
+  - of handshaking 232
+  - of iteration 181
+  - of MPT(A) 83, 86
+  - of parallel composition 225
+  - of TCP(A, !) 231
+  - of TCP(A, γ) 231
+  - of TCPrec(A, !) 231
+  - of TCPrec(A, γ) 231
+  - of TCPi(A, !, γ) 276
+  - of TSP(A) 172, 225
+  - of (TSP + IT)(A) 181
+  - of TSP* 181
+  - of TSPgfrec(A) 186
+  - of TSPrec(A) 186, 225
+- extension 17, 24, 34, 58, 61, 81, 82, 92, 317
+  - conservative 65
+  - conservative ground-, see conservative ground-extension
+  - conservative timed 318
+  - conservative, see conservative extension
+  - for convenience 94
+  - for ease of specification 93
+  - ground- 18, 34, 317
+  - of a deduction system 58, 61
+  - of an equational theory 61
+  - timed 318
+
+## F
+
+- factorial 373
+- failure 403
+- failure pair 7, 398
+  - singleton- 401
+- failure rate 382
+- failure set 398, 400
+- failure trace 403
+- failure-trace set 403
+- Failures Axiom 399
+- Fair-Iteration Axiom 212, 213, 220, 234, 278
+- fairness 288, 299
+- Fibonacci sequence 374
+- FINTREE 107
+- Fischer's protocol 327, 334
+- fixed point 114
+  - least 125, 168
+- flow graph 6
+- formula 51
+  - Boolean 367
+  - closed 52
+  - propositional logic 336, 367
+- frame 236
+- free merge 212, 215, 222, 231, 234
+
+- Free-Merge Axiom 212, 213, 220, 234, 278
+- function 11, 22
+  - renaming 189
+
+## G
+
+- game 41
+- game theory 47
+- Gödel's incompleteness theorem 33
+- grammar 157, 187
+  - left-linear 157, 168, 188
+  - right-linear 157, 188
+- ground-completeness 27, 28, 34, 58, 59, 63, 77, 78
+  - of BCP(A, γ) 217
+  - of BCP_rec(A, γ) 219
+  - of BSP(A) 87-89, 393
+  - of (BSP + CS1,2)(A) 405
+  - of (BSP + CT1,2)(A) 405
+  - of (BSP + CQ)(A) 372
+  - of (BSP + GC)(A) 342
+  - of (BSP + PR)(A) 100, 101
+  - of (BSP + PR + RS)(A) 406
+  - of (BSP + PR + RT)(A) 405
+  - of (BSP + PR + RT + FT)(A) 405
+  - of (BSP + RN)(A) 189
+  - of (BSP + S)(A) 405
+  - of (BSP + SO)(A) 363
+  - of (BSP++GC)(A) 347
+  - of (BSP++RSE)(A) 351
+  - of BSP*(A) 106
+  - of (BSP* + PR)(A) 106
+  - of BSP^dt(A) 310, 311
+  - of BSP^dt+(A) 315, 316
+  - of BSP^fb(A) 399
+  - of BSP^rc(A) 399
+  - of BSP_r(A) 261, 266
+  - of (BSP_r \square)(A) 275
+  - of (BSP_r + ABS)(A) 270, 275
+  - of (BSP_r + DH)(A) 271, 275
+  - of (BSP_r + PR)(A) 272, 275
+  - of BSP_r(A) 395
+  - of BSP0(A, <) 376
+  - of BSPprb(A) 386
+  - of failures theory 399
+  - of MPT(A) 78-80
+  - of (MPT + PR)(A) 102
+  - of MPT_rec(A) 123
+  - of MTCP(A, γ) 218
+  - of readiness theory 399
+  - of T1 55-58
+  - of T2 63
+  - of TCP(A, γ) 228, 234
+  - of (TCP + GC)(A, γ) 345
+  - of TCP^dt >> (A, γ) 325
+  - of TCP_r(A, γ) 279, 280
+  - of the initial algebra 27
+  - of trace theory 395
+  - of TSP(A) 172, 176
+  - of (TSP + IT)(A) 181
+  - of (TSP + PR)(A) 177
+  - of (TSP + RN)(A) 193
+  - of (TSP_|| + RSE)(A) 352
+  - of TSP*(A) 179
+  - of TSP_rec(A) 182
+- group I
+- guard 284, 338
+  - in a timed theory 328
+- guarded command 336-338, 341, 343, 371, 374, see also conditional
+- guarded recursive specification 127, 128, 129, 132, 133, 142, 143, 145, 152
+  - defining a process 151
+  - finite 152, 154, 155
+
+- guardedness 126, 127, 129, 131, 133, 151, 158, 159, 168, 186, 219, 284, 285
+  - in a timed theory 328
+  - in TCP_r.rec(A, \gamma) 285, 294
+  - with skip operators 193
+- guardedness anomaly 127
+
+## H
+
+- handshaking 198, 200, 213, 220, 242
+  - expressiveness of 232
+- Handshaking Axiom 213, 214, 220, 238, 243, 278
+- head normal form 140
+- hiding 245, 268
+  - signal, see signal hiding
+- history pointer 409, 410
+- HNF property 140, 141, 144, 168, 169, 183, 219
+
+## I
+
+- idempotency 68
+  - of alternative composition 382, 383
+  - of prefix iteration 102
+- identity 68
+  - syntactical 12, 14, 52, 72
+- inaction 68, 107, 172
+  - delayable 313, 319
+  - undelayable 319
+- induction
+  - natural, see natural induction
+  - structural, see structural induction
+- induction 407
+- infinity
+- initial algebra 24, 26, 27, 82, 159, 161
+  - of MPT(A) 80
+- interaction 2, 35, 38, 198, 242
+- interleaving 7, 195, 196, 201, 321, 408
+- interpretation 22, 23, 114
+  - into ready sets 400
+  - standard 77, 121, 123, 149, 151, 153
+- interrupt 375, 379, 381
+- isomorphism of algebras 29
+  - of transition systems 47, 81, 262
+- iteration 108, 179, 181
+  - fair 281, 299
+  - general 179
+  - operator 179
+  - prefix, see prefix iteration
+  - proper 107, 159
+  - time 312, 313
+  - unary 108
+
+## K
+
+- Koomen's Fair Abstraction Rules 289, 299
+
+## L
+
+- label 35
+- lady 38, 69
+- lamp 366
+- language 35
+  - regular 44, 188
+- language equivalence 2, 38, 39, 40, 89, 157, 181, 393
+- language theory 35, 64
+- lattice 401
+- law 11
+  - of CSP 234
+- left merge 202, 321, 390
+- lifting 26
+- Limit Rule 167, 169
+- location 200
+
+- lock-step 390
+- logic xii
+  - Hennessy-Milner 7
+  - propositional, see propositional logic
+- loop 262, 281
+  - τ -
+- while- 373
+- LOTOS 334
+  - timed
+
+## M
+
+- machine 362
+- maximal progress 375
+- mCRL2 xii, 374
+- MEIJE 9
+- menu 397, 400, 403, 404
+- merge 195, 196, 201, see also
+  - parallel composition 205
+  - associativity of
+  - communication see communication merge 205
+  - commutativity of see free merge 205
+  - free see free merge 205
+  - generalized 210
+  - identity element of 205
+  - left see left merge
+- message passing 5, 7
+- metric space 8
+- Minimal Process Theory 68, 107
+- mobility 387, 389, 391
+- model 2, 23, 24, 52, 118
+  - failures 401
+  - of BSP(A) 83, 89, 91, 395, 396, 399
+  - of (BSP + E)(A) 117
+  - of (BSP + PR)(A) 160
+  - of BSPpa(A) 401
+  - of BSPrec(A) 400, 401
+  - of BSPrec(A) 125
+  - of BSPpa(A) 282-284
+  - of (BSPpa + CH)(A) 283, 284
+  - of (BSPpa + FI)(A) 281, 283
+  - of MPT(A) 72
+  - of ready sets 400, 401
+  - of T1 24, 30, 54
+  - of T2 30, 62
+  - of TCPdt(A, γ) 323
+  - of TCPrec(A, γ) 290
+  - one-point 89, 125, 161
+  - projective limit see projective limit model 391
+  - strictly alternating 395, 397
+  - T(A) see term model
+  - mutual exclusion 3
+  - mutual exclusion 327
+
+## N
+
+- natural induction 15, 20, 174
+- natural numbers 21, 335, 366
+- neutral element 68
+- non-determinism 5, 40, 375, 401
+  - bounded 169
+  - external 8
+  - in CSP 272
+  - initial silent 273
+  - internal 8
+  - silent 272
+- normal form 32
+  - conjunctive 33
+  - transition-system 262
+  - unique 32
+
+## O
+
+- observation 1, 196
+  - of action execution 195, 302
+- observer 195, 245, 246, 288

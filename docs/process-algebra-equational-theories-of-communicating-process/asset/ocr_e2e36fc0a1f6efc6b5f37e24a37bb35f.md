@@ -1,0 +1,13 @@
+# 5.5 Recursion principles
+
+from the definition of R that (u', v') ∈ R, which completes this case of the proof.
+
++   Suppose that u ↓ u' for some action a ∈ A and closed term u' ∈ C((BSP + PR)rec(A)). It has to be proven that there exists a v' ∈ C((BSP + PR)rec(A)) such that v ↓ v' and (u', v') ∈ R. Define, similar to the previous case, for any natural number m ∈ N, Tm = {v* ∈ C((BSP + PR)rec(A)) | v ↓ v* and πm(u') ⇔Tm πm(v*)}.
+
+Observe that the sequence (Ti)i∈N is decreasing and that all Ti are non-empty. For each i ∈ N, pick a term vi ∈ Ti. Then, v ↓ vi by definition. By the previous item, there are ui such that u ↓ ui and (ui, vi) ∈ R for all i ∈ N. As before, since u can be closely guarded, it follows that only a finite number of terms can be reached from u. Therefore, the sequence (ui)i∈N must contain at least one element infinitely often. Let u* be a term that occurs infinitely often in (ui)i∈N and k a natural number such that u* = uk. It is claimed that (u*, vk) ∈ R, thus finishing the proof. To see that this claim indeed holds, one needs to prove that πn(u') ⇔Tn πn(vk) for all n ∈ N. Let n be an arbitrary natural number. Let I be a natural number such that l ≥ n and u* ≡ uI. Then πn(u') ⇔Tn πn(vI) follows from the facts that vI ∈ TI and TI ⊆ Tn. Furthermore (u*, vi) ∈ R and (u*, vk) ∈ R are obtained from (ui, vi) ∈ R and u* ≡ ui and (uk, vk) ∈ R and u* ≡ uk. Therefore, πn(u') ⇔Tn πn(vI) ⇔Tn πn(vk) ⇔Tn πn(vk). Thus, πn(u') ⇔Tn πn(vk) for all n ∈ N and thus (u', vk) ∈ R.
+
++   Suppose that u↓. From the term deduction rules for projection operators, see Table 4.6, it follows that πn(u)↓ for all n ∈ N. Since πn(u) ⇔Tn πn(v), it follows that πn(v)↓ for all n ∈ N. Suppose that v↓. Then, by the term deduction rules in Table 4.6, πn(v)↓ for all n ∈ N. This results in a contradiction and therefore v↓.
+
++   Suppose that v↓. Using a reasoning similar to the previous case, it can be shown that u↓, completing the proof.
+
+At this point, five recursion principles have been discussed: RDP, RSP, RDP-, AIP, and AIP-. It is interesting to consider the relations between these principles. Obviously, by their definitions, RDP implies RDP- and AIP implies AIP-. The most interesting relation is the one already hinted at earlier, namely that validity of AIP- implies validity of RSP. The latter is only true under the assumption that the equational theory under consideration has the

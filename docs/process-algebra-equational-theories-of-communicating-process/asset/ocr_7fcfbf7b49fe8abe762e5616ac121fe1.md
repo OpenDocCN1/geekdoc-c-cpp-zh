@@ -1,0 +1,13 @@
+turned into a transition-system space. In the remainder, a term algebra such as P(MPT(A)) is also referred to as an algebra of transition systems. This implicitly assumes that the term algebra is accompanied by a term deduction system defining a transition-system space. It is always clear from the context which term deduction system is meant.
+
+A consequence of the fact that term algebra P(MPT(A)) has been turned into a transition-system space is that bisimilarity is inherited as an equivalence relation on closed terms. It has already been suggested a number of times that derivability in MPT(A) captures the same notion of equivalence as bisimilarity. At this point, it is possible to be more precise. It can be shown that two closed terms are derivably equal if and only if the induced transition systems are bisimilar. Let us examine the relation between bisimilarity and derivability in some more detail.
+
+Recall the context rule from Definition 2.2.8 (Derivability). This rule plays a crucial role in equational derivations. It implies that terms can be replaced by derivably equal terms in arbitrary contexts. If bisimilarity and derivability are supposed to be the "same" notion of equivalence, the context rule from equational logic must in some sense also be valid for bisimilarity. It turns out that the notion of a congruence relation, as defined in Definition 2.3.16, is the desired equivalent of the context rule.
+
+# **Theorem 4.3.3 (Congruence).** Bisimilarity is a congruence on the algebra of transition systems P(MPT(A)).
+
+Proof Using Theorem 3.2.7 (Congruence theorem), the proof is trivial because it is easy to see that the deduction system of Table 4.2 is in path format, as defined in Definition 3.2.5.
+
+Unfortunately, deduction systems are not always in path format, which means that it sometimes may be necessary to prove a congruence result directly from the definition of a congruence relation, namely Definition 2.3.16. To illustrate such a proof, it is given here as well. Definition 2.3.16 states two requirements on a relation, bisimilarity in this case. The first requirement is that bisimilarity is an equivalence. From Theorem 3.1.13, it is already known that bisimilarity is an equivalence. Thus, in order to prove that bisimilarity is a congruence on P(MPT(A)), it suffices to show that for each n-ary (n >= 1) function f of P(MPT(A)) and for all p1, ..., pn, q1, ..., qn \in C(MPT(A)), p1 <=> q1, ..., pn <=> qn implies that f(p1, ..., pn) <=> f(q1, ..., qn).
+
+Consider the binary function +. Assume that p1 <=> q1 and p2 <=> q2, with p1, p2, q1, q2 \in C(MPT(A)). By definition, this means that there exist bisimulation relations R1 and R2 such that (p1, q1) \in R1 and (p2, q2) \in R2. Define
