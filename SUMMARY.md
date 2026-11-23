@@ -1844,6 +1844,7 @@
 +   [C++ 高级指南，第三版](docs/professional-c-third-edition/README.md)
 +   [C++ 高级指南 (Wrox 专业指南系列)](docs/professional-c-wrox-professional-guides/README.md)
 +   [CUDA C 编程高级指南](docs/professional-cuda-c-programming/README.md)
++   [F# 2.0 高级指南](docs/professional-f-2-0/README.md)
 +   [F Sharp 2.0 高级指南](docs/professional-f-sharp-20/README.md)
 +   [C# 函数式编程 高级指南：现代项目的经典编程技术](docs/professional-functional-programming-in-c-classic-programming/README.md)
 +   [iPhone 编程高级指南：MonoTouch 和 .NET C#](docs/professional-iphone-programming-with-monotouch-and-net-c/README.md)
