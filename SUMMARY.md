@@ -1867,6 +1867,7 @@
 +   [Visual Studio 2017 高级指南](docs/professional-visual-studio-2017/README.md)
 +   [Visual Studio 2017 高级指南](docs/professional-visual-studio-2017-website-associated-with-book/README.md)
 +   [Windows 8 编程高级指南：使用 C# 和 XAML 进行应用开发](docs/professional-windows-8-programming-application-development-w/README.md)
++   [WordPress 插件开发 高级指南](docs/professional-wordpress-plugin-development-wrox-programmer-to/README.md)
 +   [可编程微控制器与应用：基于 CCS 和 Grace 的 MSP430 LaunchPad](docs/programmable-microcontrollers-with-applications-msp430-launc/README.md)
 +   [C 语言编程 16 位 PIC 微控制器：学习上手 PIC 24](docs/programming-16-bit-pic-microcontrollers-in-c-learning-to-fly/README.md)
 +   [编程：5本合1：快速学习 Python、JavaScript、C++、C# 和 SQL](docs/programming-5-books-in-1-learn-python-javascript-c-c-and-sql/README.md)
