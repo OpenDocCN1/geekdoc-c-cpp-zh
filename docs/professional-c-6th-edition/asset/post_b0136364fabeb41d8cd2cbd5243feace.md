@@ -1,0 +1,327 @@
+
+### N
+
+- interviews, 1256–1257
+- latches, 1021–1023
+- logger class example, 1030–1035
+- race conditions, 988–989
+- resources, 1274
+- semaphores, 1024–1025
+- thread, 989
+- thread pools, 1035–1036
+- <thread> header, 627
+- threading design, 1038–1039
+- mutable data members, 322–323
+- mutable iterators, 655
+- mutex classes
+- about, 1008–1011
+- deadlock-checked locking, 1017–1019
+- locks
+- lock_guard, 1011
+- multiple, 1012–1013
+- scoped_lock, 1013–1014
+- shared_lock, 1012
+- unique_lock, 1011–1012
+- non-timed mutexes
+- exclusive ownership, 1009
+- lock() method, 1009
+- read locks, 1009
+- readers-writers lock, 1009
+- shared lock ownership, 1009
+- shared ownership, 1009
+- shared_mutex class, 1009
+- try_lock() method, 1009
+- try_lock() method, 1009
+- std::call_once, 1014–1015
+- thread writing, safe streams, 1015–1017
+- timed, 1010–1011
+- timed locks, 1017
+- mutual exclusion, 988
+- mutual exclusion, mutex classes
+- about, 1008
+- non-timed, 1009–1010
+- timed, 1010–1011
+- MVC (Model-View-Controller) paradigm, 167
+- myCopy() method, 664–665
+
+- named comparison functions, 30
+- named return value optimization (NRVO), 68
+- namespaces
+- about, 9–11
+- aliases, 11
+- anonymous, 48
+- naming conventions
+- capitalization, 134
+- counters, 133
+- getStatus(), 134
+- getters, 134
+- Hungarian Notation, 134
+- namespaces constants, 134–135
+- precedence, 133
+- prefixes, 132–133
+- setStatus(), 134
+- setters, 134
+- negative tests, 1106
+- nested, 11
+- nested classes, 338–339
+- nested exceptions, 553–555
+- nested format specifiers, 114
+- nested namespaces, 11
+- nesting containers, 491
+- new [], 1, 228
+- new handler callback function, 566–567
+- new keyword, 223–224
+- new operators, 609–615
+- next_permutation() algorithm, 648
+- noboolalpha input manipulator, 516
+- noboolalpha output manipulator, 508
+- node classes, 736
+- node-based data structures, 736
+- nodes
+- deleting, 920–921
+- inserting, 919–920
+- searching, 918–919
+- [nodiscard] attribute, 33, 136
+- none_of() algorithm, 546–547
+- none_of() algorithm, 642, 802–803
+- non-local variables
+- destruction, 446
+- initialization order, 446
+- non-mandatory elision of copy/move operations, 68
+- non-modifying algorithms, 640–642
+- non-modifying sequence algorithms
+- about, 800–802
+- counting algorithms, 802–803
+- search algorithms, 798–799
+- specialized searchers, 799–800
+- non-timed mutex classes
+- exclusive ownership, 1009
+- lock() method, 1009
+- read locks, 1009
+- readers-writers lock, 1009
+- shared lock ownership, 1009
+- shared ownership, 1009
+- shared_mutex class, 1009
+- try_lock() method, 1009
+- unlock() method, 1009
+- non-type parameters, templates
+- about, 464–466
+- method templates, 468–474
+- [noreturn] attribute, 34, 999
+- noshowpoint output manipulator, 508
+- noskipws input manipulator, 517
+- not (!) negator adaptor, 774
+- not2() negator adaptor, 774
+- not-equal number (NaN), 16
+- not1() negator adaptor, 774
+- NRVO (named return value optimization), 317–318
+- nth_element() algorithm, 645
+- null pointers, 55–56
+- <numerics> header, 1076
+- numerical limits, 15
+
+![](img/1e3dba313b3eae12647163eeefc3f762_1364_0.png)
+
+- object files, 6
+- object handling
+- catch exceptions, 1070
+- move semantics, 1070
+- return-by-reference, 1070
+- temporary objects, 1070–1071
+- object-oriented programming (OOP)
+- about, 44, 177
+- aggregation, 184
+- behaviors, 180
+- classes
+- about, 178–179
+- base classes, 185
+- instances, 179
+- collections, 180
+- components, 179
+- composition, 184
+- deriving, 184
+- extending, 184
+- frameworks, 1175–1176
+- general, 182–183
+- hierarchies, 191–192
+- inheritance
+- about, 184–186
+- base classes, 185
+- functionality, 185–186
+- multiple, 192–193
+- parent classes, 185
+- properties, 186
+- subclasses, 185
+- instantiation, 179
+- MVC (Model-View-Controller), 1176–1177
+- objects, general, 182–183
+- polymorphism, 186
+- properties, 179–180
+- relationships
+- functional, 190–191
+- has-a, 183–184, 186–190
+- is-a, 186–190
+- is-a relationship, 184–186
+- mixin classes, 193
+- shares-with, 193
+- SOLID principles, 216–217
+- subclassing, 184
+- objects
+- assignment operators
+- declaring, 288–289
+- defining, 289–290
+- explicitly defaulted, 290–291
+- explicitly deleted, 290–291
+- block ends, 287
+- casting, 379–380
+- constructors
+- about, 269–270
+- copy-constructor-generated, 285–286
+- converting, 284–285
+- copy, 279–281
+- default, 272–276
+- delegating, 271–272, 283–284
+- on the free store, 271
+- initializer-list constructors, 281–283
+- initializing, 276–277
+- multiple, 271–279
+- overloading, 271–272
+- on the stack, 271
+- writing, 270
+- creating, 269–286
+- data members, 313
+- declarators, 266–268
+- explicit object parameter, 268–269
+- on the free store, 266–267
+- function, 627
+- functions, 600
+- input, 517–519
+- interviews, 1245–1248
+- out of scope, 287
+- output, 517–519
+- parameter passing, 280–281
+- as return values, 291–292
+- on the stack, 266
+- observer pattern, 1197–1200
+- OCP (Open/Closed Principle), 216
+- oct input manipulator, 517
+- oct output manipulator, 208
+- oct() function, 22–23
+- One-Definition Rule (ODR), 441–442
+- one-dimensional arrays, 37
+- OOP (object-oriented programming)
+- about, 44, 177
+- aggregation, 184
+- behaviors, 180
+- classes
+- about, 178–179
+- base classes, 185
+- instances, 179
+- collections, 180
+- components, 179
+- composition, 184
+- deriving, 184
+- extending, 184
+- frameworks, 1175–1176
+- functions, 182–183
+- generics, 191–192
+- inheritance
+- about, 184–186
+- base classes, 185
+- functionality, 185–186
+- multiple, 192–193
+- parent classes, 185
+- restricting, 186
+- superclasses, 185
+- instances, 179
+- MVC (Model-View-Controller), 1176–1177
+- objects, general, 182–183
+- polymorphism, 186
+- properties, 179–180
+- relationships
+- functional, 190–191
+- has-a, 183–184, 186–190
+- is-a, 186–190
+- is-a relationship, 184–186
+- mixin classes, 193
+- shares-with, 193
+- SOLID principles, 216–217
+- subclasses, 184
+- opaque classes, 200
+- Open/Closed Principle (OCP), 216
+- open-source libraries
+- BSD (Berkeley Software Distribution), 164
+- CC (Creative Commons) license, 164
+- GPL (GNU Public License), 164
+- locating, 164–165
+- nonprofit organizations
+- operating systems, resources, 1274
+- operating algorithms, 813–814
+- operations
+- monadic, 900–901
+- on strings, 95
+- operator, 902
+- operator [], 902
+- operator() method, 732–733
+- operators
+- add() method, 340–341
+- argument types, 580–581
+- arithmetic operators
+- about, 343–345
+- decrement, 590–591
+- increment, 590–591
+- unary minus, 589–590
+- unary plus, 589–590
+- associativity, 587–588
+- behavior, 581
+- binary logical operators, 591
+- bitwise operators, 591
+- comparison, 345–350
+- conversions, implicit, 342
+- decrement operators
+- about, 602–605
+- operator *, 603–604
+- operator --, 604
+- operator -= *, 604–605
+- extraction operators, 591–593
+- function call operator, 590–602
+- global functions, 579–600
+- insertion operators, 591–593
+- interviews, 1252–1253
+- limitations, 567–569
+- memory allocation operators
+- about, 609–615
+- delete expression, 609–610
+- delete operators, 609–615
+- new expression, 609–610
+- new operators, 609–615
+- methods, 579–580
+- move assignment operators, 586–587
+- operator *, 341–343
+- operators not for overload, 581–582
+- overloadable operators, 582–586
+- precedence, 587–588
+- reasons, 596–598
+- relations, 578
+- relational operators, 588–589
+- return types, 581
+- rvalue references, 586–587
+- Standard Library, 621
+- subscripting operator
+- about, 595–600
+- multidimensional subscripting operator, 598–599
+- non-integral array indices, 599
+- operator [], 596–598
+- static subscripting operator, 599–600
+- type building and, 350
+- operators
+- alternative notation, 589
+- arity, 579
+- assignment operators
+- about, 303–306
+- copy, 290
+- declaring, 288–289
+- defaulted, explicit, 290–291
+- deleted, explicit, 290–291
+- move, 307
+- associativity, 579
