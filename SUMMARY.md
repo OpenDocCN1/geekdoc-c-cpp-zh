@@ -1822,6 +1822,7 @@
 +   [碳管理网络规划的过程集成方法](docs/process-integration-approaches-to-planning-carbon-management/README.md)
 +   [Processing 编程入门指南](docs/processing-an-introduction-to-programming/README.md)
 +   [Android 2 应用开发 高级指南](docs/professional-android-2-application-development-wrox-programm/README.md)
++   [Android 传感器编程 高级指南](docs/professional-android-sensor-programming/README.md)
 +   [ASP.NET 3.5 SP1 专业版高级指南：C# 与 VB (Wrox 程序员程序员程序员)](docs/professional-aspnet-35-sp1-edition-in-c-and-vb-wrox-programm/README.md)
 +   [ASP.NET 4 C# 与 VB 高级指南](docs/professional-aspnet-4-in-c-and-vb-wrox-programmer-to-program/README.md)
 +   [C# 和 VB 专业 ASP.NET 4.5 高级指南](docs/professional-aspnet-45-in-c-and-vb/README.md)
