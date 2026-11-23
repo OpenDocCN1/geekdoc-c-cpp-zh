@@ -1,0 +1,7 @@
+# # Document Notes
+
+The enhancements and the ability to annotate shown so far in this chapter revolve around output objects. There is another way to customize your output by adding discussion of the output. These are called notes, as contrasted with object-notes, which have been the discussion so far. Object notes are part of the output object. They do not need to be managed separately. Notes, on the other hand, are objects in their own right (but they are not considered output objects).
+
+A note is simply a line of text. When you replay the document, the note appears. There are two ways to add document notes to your document. The first method uses the ODS TEXT statement and can be done at the time of the original analysis. The second method uses the DOCUMENT procedure's NOTE statement and can also be done at any time. Document notes can be moved or copied, so you have flexibility about where they are displayed.
+
+You have likely already seen such notes. SAS uses them to update the user on how a calculation is evolving. Examples include Estimates may be subject to bias or Clustering terminated because no cluster met the conditions for further splitting. However, you are free to add your own.

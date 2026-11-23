@@ -1,0 +1,310 @@
+
+- LISTING destination
+  - about 19
+  - checking document assembly 42–43
+  - ODS TRACE statement and 25
+  - LISTING option, ODS TRACE statement 25
+- logical operators 9
+- logs
+  - adding documentation to 217–218
+  - capturing 216–217
+  - creating 215–216
+
+### M
+- MAKE statement, DOCUMENT procedure
+  - about 13, 107–109
+  - FIRST option 107–108
+  - GUI support 143
+- managing folders
+  - about 104
+  - for ODS documents 104–106, 143
+  - usage examples 136–142
+  - WHERE= clause in 106
+  - with COPY TO statement 115–124
+  - with DELETE statement 129–132
+  - with DIR statement 110–111
+  - with DOC statement 126–127
+  - with HIDE statement 132–136
+  - with MAKE statement 107–109
+  - with MOVE TO statement 124–126
+  - with RENAME TO statement 112–115
+- managing output 10–12
+- _MAX_ special document variable 68, 90
+- _MDATE_ special document variable 68
+- _MDATETIME_ special document variable 68
+- _MIN_ special document variable 68, 90
+- MOVE TO statement, DOCUMENT procedure
+  - about 5
+  - changing ORDER= option and 63
+  - customizing order of output 109
+  - LEVEL= option 123–124
+  - managing folders with 124–126
+  - positioning argument 105
+  - WHERE= clause and 67, 106
+- _MTIME_ special document variable 68
+
+### N
+- NAME= option
+  - DOC statement (DOCUMENT) 128–129
+  - DOCUMENT procedure 5–7, 48–49
+  - ODS DOCUMENT statement 4, 32–36
+- _NAME_ special document variable 68
+- naming ODS output 24
+- nested folders 35
+- NEWFILE= option, ODS HTML statement 84
+- NEWPAGE= option, DEFINE TABLE statement (TEMPLATE) 246
+- NOBYLINE system option 164
+- NOOBS system option 214
+- NOT logical operator 9
+- NOTE object 62, 147
+- NOTE statement, DOCUMENT procedure 143, 170–173
+- notes
+  - See document notes
+
+### O
+- OBANOTE statement, DOCUMENT procedure
+  - about 148, 165–167
+  - document notes compared with 173
+  - SHOW option 165
+- OBBNOTE statement, DOCUMENT procedure
+  - about 148, 165–167
+  - SHOW option 165
+- OBFOOTN statement, DOCUMENT procedure 12, 148, 161
+- OBPAGE statement, DOCUMENT procedure
+  - about 151–154
+  - AFTER option 152
+  - DELETE option 152
+  - document context 148
+  - ignoring 155
+- _OBS_ special document variable 68, 90, 245
+- observations, excluding 8–9, 245
+- OBSFOOTN statement, DOCUMENT procedure 161
+- OBSTITLE statement, DOCUMENT procedure 148, 161–165
+- OBTEMPL statement, DOCUMENT procedure 242, 250–254
+- OBTITLE statement, DOCUMENT procedure
+  - about 12–13, 156–161
+  - document context 148
+  - SHOW option 156, 159–160
+- ODS (Output Delivery System)
+  - about 1
+  - with DOCUMENT destination 21–24
+  - without Document Facility 19–21
+- ODS _ALL_ CLOSE; statement 85
+- ODS destination
+  - about 4, 18–19
+  - checking document assembly 42–43
+  - sending output to 20–21, 24
+- ODS DOCUMENT destination
+  - See DOCUMENT destination
+- ODS Document Facility
+  - See Document Facility
+- ODS DOCUMENT statement
+  - about 31–32
+  - access modes 15, 40–42
+  - access options in 40–42
+  - CATALOG= option 40
+  - CLOSE action 4
+  - DIR= option 36–40, 109
+  - DOC statement and 104, 126
+  - LABEL option 37, 39–40
+  - NAME= option 4, 32–36
+  - PATH= option 39
+- ODS documents
+  - about 1–2
+  - adding output to 33–34
+  - assigning custom templates to objects in 258–261
+  - backing up 115–116
+  - browsing collections of 126–129
+  - checking assembly of 42–43
+  - combining data sets from 186–191
+  - conditionally viewing 67–68
+  - context example 148
+  - converting to data sets 177–178, 192–197
+  - current document 15, 48, 120
+  - deleting 15, 41–42
+  - importing data to 211–218
+  - labeling 76–77
+  - links and 224–228
+  - listing all 140–141
+  - listing available 126–128
+  - listing contents 192–194
+  - managing folders for 104–106, 143
+  - managing via GUI 143
+  - opening 128–129
+  - output objects in 146–147
+  - overwriting 15, 51
+  - preformatted data and 82
+  - reasons to use 24
+  - relabeling 50
+  - renaming 112
+  - reordering BY-grouped output 96
+  - replaying output to all open destinations 84–86
+  - SAS libraries and 211–212
+  - saving output to 4–5
+  - sequence numbers 27, 53–56
+  - special document variables and 67–68, 74
+  - templates and 249–256
+  - updating 40–42
+  - viewing as libraries 201–202
+  - WHERE= clause and 117–123
+  - writing 40–42
+- ODS EXCLUDE statement 25, 29–30, 73–74
+- ODS HTML statement
+  - CSSSTYLE= option 2
+  - ID= option 89
+  - NEWFILE= option 84
+  - STYLE= option 84–85
+  - template example 251
+- ODS name (object) 11, 73
+- ODS NOPROCTITLE statement 161
+- ODS output
+  - See output
+- ODS OUTPUT statement
+  - about 179
+  - CLOSE action 192
+  - converting documents to data sets 192–197
+  - SASEDOC engine and 204
+  - usage example 183–185
+- ODS PATH statement 238–239, 247
+- ODS paths
+  - about 24, 38–40
+  - absolute pathname 47
+  - current path 107–108, 120–121
+  - determining paths to replay 92
+  - ODS TRACE statement comparison 36
+  - sequence numbers and 55
+- ODS PROCTITLE statement 161
+- ODS SELECT statement 29–30, 73–74
+- ODS SHOW command 29
+- ODS styles 25
+- ODS TEXT statement 167–170
+- ODS TRACE statement
+  - about 24–27
+  - determining names of templates 241, 254
+  - determining where output is stored 27
+  - EXCLUDED option 25
+  - identifying path 251
+  - LABEL option 25
+  - LISTING option 25
+  - ODS path comparison 36
+  - ON option 36
+  - ON option, ODS TRACE statement 36
+  - opening documents 128–129
+  - operating systems 28
+- OR logical operator 9
+- ORDER= option, LIST statement (DOCUMENT) 52, 62–63
+- orphaned links 223–224
+- outbound style of copying folders 115–116
+- output
+  - See also customizing output
+  - See also replaying output
+  - accessing with SASEDOC engine 198–200
+  - adding to documents 33–34
+  - BYGROUPS option and 66–67
+  - determining where stored 27
+  - managing 10–12
+  - reordering BY-grouped 95–96
+  - saving to ODS documents 4–5
+  - sending to DOCUMENT destination 21–24
+  - sending to ODS destination 20–21, 24
+  - sequence numbers in 27
+  - storing at top level 32–35
+  - storing in subfolders 118
+  - subsetting 8–10
+  - two-level hierarchy of 139–140
+- Output Delivery System
+  - See ODS (Output Delivery System)
+- Output Delivery System (ODS)
+  - with DOCUMENT destination 21–24
+  - without Document Facility 19–21
+- OUTPUT destination
+  - about 19, 179
+  - combining data sets from documents 186
+  - converting LIST statement output 192–197
+  - DOCUMENT destination and 183–185, 191
+  - Document Facility and 178–179
+  - listing all documents in system 140–141
+  - replaying to multiple destinations 87
+  - sending output to data sets 179–182
+- output objects
+  - about 11–12, 24, 62, 64
+  - at top-level 138–139
+  - BYGROUPS option and 64–65
+  - copying 121
+  - hard links to 229
+  - in ODS documents 146–147
+  - LEVELS= option and 147
+  - page breaks and 151–154
+  - renaming 114–115
+  - replaying rows of 91–95
+  - replaying subsets of 90–95
+  - restricting attention to 147
+  - templates and 241
+  - troubleshooting 66–67
+  - WHERE= clause and 106
+- OVERALL list 29–30
+- overwrite mode 51
+- overwriting document contents 15, 51
+
+### P
+- page breaks
+  - output objects and 151–154
+  - removing automatic 244–246
+- PATH= option, ODS DOCUMENT statement 39
+- _PATH_ special document variable 68, 74
+- PDF destination
+  - about 19
+  - building custom subtitles 163
+  - managing documents with links 224
+  - modifying bookmarks using links 227–228
+  - replaying output to 6–7, 87
+- period (.) 241
+- permanent formats 98–100
+- positioning arguments
+  - about 105–106
+  - importing data sets 213
+  - sequence numbers and 106
+- preformatted data 82
+- PRINT procedure 199
+- PRINTTO procedure 215
+
+### Q
+- quick-start guide
+  - changing titles and footnotes 12–13
+  - creating folders 13–15
+  - deleting and overwriting document contents 15
+  - file location 3–4
+  - managing output 10–12
+  - replaying output 5–7
+  - setting up data 4
+  - subsetting output 8–10
+- QUIT statement, DOCUMENT procedure 5
+
+### R
+- re-rendering graphs 203–204
+- Read access mode
+  - DOCUMENT procedure 51
+  - for templates 237
+- relabeling documents 50
+- relative pathnames 76, 105
+- RENAME TO statement, DOCUMENT procedure 112–115, 143, 233
+- renaming
+  - documents 112
+  - folders 112–114
+  - output objects 114–115
+- reordering
+  - BY-grouped output 95–96
+  - objects in directories 124–126
+- REPLAY statement, DOCUMENT procedure
+  - See also ACTIVETITLE option, REPLAY statement (DOCUMENT)
+  - about 7, 81–83
+  - ACTIVEFOOTN option 83, 89, 161
+  - building graphs from reshaped data 188
+  - CATALOG= option, ODS DOCUMENT statement and 40
+  - combining data sets 178
+  - DEST= option 83, 86–88, 184–185
+  - extended example folder 150–151
+  - GUI support 143
+  - LEVELS= option 83, 88, 123–124, 136–140
+  - reordering BY-grouped output 95–96
+  - replaying output to all open destinations 84–86

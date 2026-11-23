@@ -1,0 +1,7 @@
+# Implementation Details of the Item Store
+
+Besides storing SAS output in a directory structure based on the pathname, SAS stores additional information about your output. For example, SAS must store information about any formats needed to display output, as well as a table template, if applicable. It is not necessary to know anything about table templates in order to understand the DOCUMENT destination; you need to know only that ODS must store some formatting information as part of saving SAS procedure output to the item store.
+
+The ODS document is not portable because the underlying item store file format is operating system dependent. The term operating system is also stricter than you might think. For example, 64-bit Windows is considered to be a different operating system from 32-bit Windows. Thus, teammates who are running the same operating system can read from each other’s documents only if they are running precisely the same operating system. However, documents are portable upward between versions. Thus, a document that was created in SAS 9.2 will still be readable in SAS 9.3.
+
+There is one more ODS topic that does not fit easily in the other chapters, but that pertains to which data is stored in the document. If you do not want the document to store all of your SAS procedure output, the next section will be of interest.

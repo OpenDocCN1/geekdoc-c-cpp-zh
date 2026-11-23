@@ -1,0 +1,3 @@
+# Assigning a Custom Template to an Object in a Document
+
+This section is a little more advanced, because it assumes knowledge of ODS in the DATA step, but this knowledge was not assumed for this book. However, if you know enough to write your own templates, you probably already know how to use ODS in the DATA step. This section shows how to import a table to a document along with a custom template, written from scratch.
