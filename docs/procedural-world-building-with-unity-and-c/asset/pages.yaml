@@ -1,0 +1,1632 @@
+- pgno: 0
+  md: '# Procedural World Building with Unity and C#
+
+
+    Learn Practical Techniques to Create Procedurally Generated 3D Game Worlds from
+    Scratch using Unity and C#
+
+
+    Patrick Felicia'
+  merge: -1
+  img_proc: true
+- pgno: 1
+  md: '# Procedural World Building with Unity and C #: Learn Practical Techniques
+    to Create Procedurally Generated 3D Game Worlds
+
+
+    Copyright © 2024 Patrick Felicia
+
+
+    All rights reserved. No part of this book may be reproduced, stored in retrieval
+    systems, or transmitted in any form or by any means, without the prior written
+    permission of the publisher (Patrick Felicia), except in the case of brief quotations
+    embedded in critical articles or reviews.
+
+
+    Every effort has been made in the preparation of this book to ensure the accuracy
+    of the information presented. However, the information contained in this book
+    is sold without warranty, either expressed or implied. Neither the author and
+    its dealers and distributors will be held liable for any damages caused or alleged
+    to be caused directly or indirectly by this book.
+
+
+    First published: November 2024
+
+
+    Published by Patrick Felicia'
+  merge: -1
+  img_proc: true
+- pgno: 2
+  md: '# Credits
+
+
+    Author: Patrick Felicia'
+  merge: -1
+  img_proc: true
+- pgno: 3
+  md: '# About the Author
+
+
+    Patrick Felicia is an author and developer with a deep expertise in game engines
+    like Unity, Godot, and Unreal Engine. Holding a PhD in Computer Science, he has
+    dedicated his career to making game development accessible, with a focus on practical
+    guides that empower learners to build real-world skills in 2D and 3D game creation.
+    Through his books, Patrick shares his hands-on experience, offering clear and
+    comprehensive insights into programming, procedural generation, and game mechanics,
+    making him a trusted resource for both beginners and seasoned developers.'
+  merge: -1
+  img_proc: true
+- pgno: 4
+  md: '# Support and Resources for this Book
+
+
+    You can download the resource pack for this book; it includes solutions scripts
+    for some of the sections in this book, as well as some of the files needed to
+    complete some of the activities presented in this book.
+
+
+    To download these resources, please do the following.
+
+
+    If you are already a member of my list, you can just go to the member area using
+    the usual password and you will gain access to all the resources for this book.
+
+
+    If you are not yet on my list, you can do the following:
+
+
+    Open the following link: http://learntocreategames.com/books/
+
+    Select this book World Building With Unity And C
+
+    On the new page, click on the link labelled or scroll down to the bottom of
+
+    the page.
+
+    In the section called your Free Resource enter your email address and
+
+    your first name, and click on the button labeled I want to receive my
+
+    bonus
+
+    After a few seconds, you should receive a link to your free start-up pack.
+
+    When you receive the link, you can download all the resources to your
+
+    computer.'
+  merge: -1
+  img_proc: true
+- pgno: 5
+  md: This book is dedicated to Mathis
+  merge: -1
+  img_proc: true
+- pgno: 6
+  md: '# Table of Contents
+
+
+    # Contents
+
+
+    +   Credits
+
+
+    +   About the Author
+
+
+    +   Support and Resources for this Book
+
+
+    +   Table of Contents
+
+
+    +   Preface
+
+
+    +   What you Need to Use this Book
+
+
+    +   Who this Book is for
+
+
+    +   Who this Book is not for
+
+
+    +   How you will Learn from this Book
+
+
+    +   Format of each Chapter and Writing Conventions
+
+
+    # Special Notes
+
+
+    +   How Can You Learn Best from this Book?
+
+
+    +   Feedback
+
+
+    +   Improving the Book
+
+
+    +   Supporting the Author
+
+
+    +   1 Reading Files and Creating Scenes Procedurally.
+
+
+    +   Building your environment from an array.
+
+
+    +   Creating an environment from a text file
+
+
+    +   Creating an environment from an image file
+
+
+    +   Using xml files for content creation
+
+
+    +   Creating a virtual solar system based on an XML file
+
+
+    +   Summary.'
+  merge: -1
+  img_proc: true
+- pgno: 7
+  md: '# Quiz: Test Your Knowledge
+
+
+    +   Challenge 1
+
+
+    +   Challenge 2
+
+
+    +   Challenge 3
+
+
+    # 2 Procedural 3D Terrain Generation
+
+
+    +   The benefits of Procedural Terrains
+
+
+    +   Setting Up the Script and Scene
+
+
+    +   Generating the Heightmap
+
+
+    +   Generating the Meshes
+
+
+    +   Adding Colors
+
+
+    +   Creating a Custom shader
+
+
+    +   Adding Trees
+
+
+    +   Generating Terrain Features: Hills, Valleys, and Plains
+
+
+    +   Implementing Dynamic Terrain Changes
+
+
+    +   Navigating through the Terrain with a Player Controller
+
+
+    +   Applying Different Types of Terrains
+
+
+    +   Creating an environment like Minecraft procedurally.
+
+
+    +   Summary of Techniques Used in This Chapter
+
+
+    +   Quiz: Testing Your Knowledge
+
+
+    +   Challenge: Expanding the Procedural Terrain
+
+
+    # 3 Procedural City Generation
+
+
+    +   Introduction to Procedural City Generation
+
+
+    +   Creating a Road Generation System
+
+
+    +   Randomly Placing Buildings
+
+
+    +   Adding Greens and Open Spaces
+
+
+    +   Adding Textures to Buildings and Open Spaces'
+  merge: -1
+  img_proc: true
+- pgno: 8
+  md: '+   Implementing traffic systems
+
+    +   Summary.
+
+    +   Quiz: Testing Your Knowledge
+
+    +   Challenge: Expand Your Procedural City Simulation
+
+
+    # 4 Cellular Automata for Cave Generation Cave Generation
+
+
+    +   Introduction to Cellular Automata for Cave Generation
+
+    +   Setting up the environment
+
+    +   Initializing the Map
+
+
+    +   Smoothing the Map
+
+    +   Ensuring Cave Connectivity.
+
+    +   Adding the outside walls
+
+    +   Populating the Cave with Enemies and Loot
+
+    +   Maximizing the position of loots and NPCs for improved gameplay and challenges
+
+    +   Summary.
+
+    +   Quiz: Testing Your Knowledge
+
+    +   Challenge: Add New Features to Your Caves
+
+
+    # 5 Creating Procedural Mazes
+
+
+    +   Introduction to Maze generation
+
+    +   About the Binary Tree
+
+    +   Creating the walls
+
+    +   Generating the Grid
+
+    +   Applying the Binary Tree Algorithm
+
+    +   Adding the Player at a random Position
+
+    +   Navigating the Maze
+
+    +   Summary.'
+  merge: -1
+  img_proc: true
+- pgno: 9
+  md: '# Quiz: Testing Your Knowledge
+
+
+    # Challenge: Enhance the Binary Tree Maze
+
+
+    # 6 Frequently Asked Questions
+
+
+    # 7 Solutions to Quizzes
+
+
+    # Chapter 1
+
+
+    # Chapter 2
+
+
+    # Chapter 3
+
+
+    # Chapter 4
+
+
+    # Chapter 5
+
+
+    # 8 Thank you
+
+
+    # Your Review Matters!'
+  merge: -1
+  img_proc: true
+- pgno: 10
+  md: '# Preface
+
+
+    After teaching Unity and Game Programming for over 10 years, I''ve often thought
+    it would be ideal to have a book that could help students not only learn key programming
+    concepts but also apply these concepts in exciting and practical ways, especially
+    within the context of game development.
+
+
+    Many resources I encountered were either too brief, glossing over the underlying
+    reasons behind specific techniques, or overly theoretical, focusing more on concepts
+    than practical application. I also realized that while game development may initially
+    appeal to those with a programming background, people with an arts or design background
+    were often eager to dive into game creation but faced the extra hurdle of learning
+    to code.
+
+
+    This book, Procedural World Building With Unity And was written to address these
+    gaps and provide a straightforward yet thorough guide to procedural generation
+    in games. My goal is to make key procedural techniques and algorithms accessible
+    to everyone, regardless of their programming experience. This book covers core
+    concepts in procedural generation, from terrain and city generation to maze creation
+    and cellular automata, and provides clear, practical examples that can be applied
+    to a wide range of projects.
+
+
+    This book is designed to:
+
+
+    Be approachable, even for readers with little to no programming background.
+
+
+    Keep readers motivated by focusing on engaging projects and real-world applications.'
+  merge: -1
+  img_proc: true
+- pgno: 11
+  md: 'Thoroughly cover essential programming and procedural generation concepts in
+    an accessible format.
+
+    Offer detailed explanations and answers to common questions,
+
+    empowering readers to apply these concepts seamlessly to their own games.
+
+
+    Whether you''re a beginner looking to get started in game development, or
+
+    an experienced developer wanting to deepen your understanding of
+
+    procedural generation, I hope this book provides you with a valuable
+
+    resource that you can return to as you create your own dynamic game
+
+    worlds.'
+  merge: -1
+  img_proc: true
+- pgno: 12
+  md: '# What you Need to Use this Book
+
+
+    To complete the project in this book, you''ll need the latest version of Unity
+    and a computer that meets Unity''s current system requirements. Unity is available
+    for download from the official website (https://unity.com/download). Before installing,
+    be sure to check the latest system requirements here: https://unity.com/unity/system-requirements.
+
+
+    As of the most recent update, Unity supports the following operating systems for
+    development:
+
+    Windows 10 (64-bit) or higher
+
+    macOS 10.15 (Catalina) or higher (64-bit)
+
+    Ubuntu 20.04, Ubuntu 18.04, and CentOS 7
+
+
+    Unity now recommends a DirectX 11 or OpenGL 4.1 compatible graphics card. Most
+    graphics cards manufactured after 2012 should meet this requirement, but for optimal
+    performance with complex scenes, a newer or higher-performance GPU is recommended.
+
+
+    In terms of computer skills, this book assumes no prior experience with programming
+    or Unity. All essential concepts will be introduced with step-by-step guidance.
+    You only need to be able to perform basic tasks, such as downloading files, opening
+    and saving projects, using drag-and-drop functionality, and typing. A general
+    comfort with navigating Unity''s interface will also be helpful, and the book
+    provides support on this where needed.'
+  merge: -1
+  img_proc: true
+- pgno: 13
+  md: '# Who this Book is for
+
+
+    If you can answer “yes” to any of these questions, then this book is for you:
+
+
+    Would you like to learn how to code in C# to create dynamic, evolving game worlds?
+
+
+    Are you interested in using procedural generation to design unique terrains, cities,
+    mazes, and environments in Unity?
+
+
+    Do you want to explore C# features and algorithms that bring depth and complexity
+    to your games through procedural content?
+
+
+    Whether you’re new to coding or have some experience, are you ready to dive deeper
+    into C# and Object-Oriented Programming to create varied, replayable game worlds
+    with procedural techniques?
+
+
+    If so, this book will guide you through essential procedural generation techniques,
+    helping you bring your game environments to life with the power of Unity and C#!'
+  merge: -1
+  img_proc: true
+- pgno: 14
+  md: '# Who this Book is not for
+
+
+    If you can answer "yes" to any of these questions, then this book may not be the
+    best fit for you:
+
+
+    +   - Can you already create procedurally generated game worlds in Unity using
+    C#?
+
+    +   - Are you looking for a comprehensive reference book on C# rather than a practical
+    guide to procedural generation?
+
+    +   - Are you a professional C# developer seeking advanced, specialized techniques
+    beyond foundational procedural generation?
+
+
+    If these statements resonate, you may want to explore other advanced resources
+    or books in this series, available on the official website'
+  merge: -1
+  img_proc: true
+- pgno: 15
+  md: '# How you will Learn from this Book
+
+
+    Because all students learn differently and have different expectations of a course,
+    this book is designed to ensure that all readers find a learning mode that suits
+    them. Therefore, it includes the following:
+
+
+    A list of the learning objectives at the start of each chapter so that readers
+    have a snapshot of the skills that will be covered.
+
+
+    Each section includes an overview of the activities covered.
+
+
+    Many of the activities are step-by-step, and learners are also given the opportunity
+    to engage in deeper learning and problem-solving skills through the challenges
+    offered at the end of each chapter.
+
+
+    Each chapter ends-up with a quiz and challenges through which you can put your
+    skills (and knowledge acquired) to the test. Challenges consist in coding, debugging,
+    or creating new features based on the knowledge that you have acquired in the
+    chapter.
+
+
+    The book focuses on the core skills that you need. While some sections go into
+    more detail, once concepts have been explained, links are provided to additional
+    resources, where necessary.
+
+
+    The code is introduced progressively and it is also explained in detail.
+
+
+    You also gain access to several videos that help you along the way, especially
+    for the most challenging topics.'
+  merge: -1
+  img_proc: true
+- pgno: 16
+  md: '# Format of each Chapter and Writing Conventions
+
+
+    Throughout this book, and to make reading and learning easier, text formatting
+    and icons will be used to highlight parts of the information provided and to make
+    the book easy to read.
+
+
+    # Special Notes
+
+
+    Each chapter includes resource sections, so that you can further your understanding
+    and mastery of Unity; these include:
+
+
+    A quiz for each chapter: these quizzes usually include 10 questions that test
+    your knowledge of the topics covered throughout the chapter. The solutions are
+    provided on the companion website.
+
+
+    Challenges: each chapter includes a challenge section where you are asked to combine
+    your skills to solve a particular problem.
+
+
+    Author''s notes appear as described below:
+
+
+    Author''s suggestions appear in this box.
+
+
+    Code appears as described below:'
+  merge: -1
+  img_proc: true
+- pgno: 17
+  md: '```
+
+    public int score;
+
+    ```
+
+
+    ```
+
+    public string playersName = "Sam";
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 18
+  md: '# How Can You Learn Best from this Book?
+
+
+    Talk to your friends about what you are doing.
+
+
+    We often think that we understand a topic until we have to explain it to friends
+    and answer their questions. By explaining your different projects, what you just
+    learned will become clearer to you.
+
+
+    Do the exercises.
+
+
+    All chapters include exercises that will help you to learn by doing. In other
+    words, by completing these exercises, you will be able to better understand the
+    topics and gain practical skills (i.e., rather than just reading).
+
+
+    Don''t be afraid of making mistakes.
+
+
+    I usually tell my students that making mistakes is part of the learning process;
+    the more mistakes you make and the more opportunities you have for learning. At
+    the start, you may find the errors disconcerting, or you may find that Unity does
+    not work as expected until you understand what went wrong.
+
+
+    Challenge yourself.
+
+
+    All chapters include a challenge section where you can decide to take on a particular
+    challenge to improve your game or skills. These challenges are'
+  merge: -1
+  img_proc: true
+- pgno: 19
+  md: 'there for you to think creatively and to apply the knowledge that you have
+    acquired in each chapter using a problem-based approach.
+
+
+    # Learn in chunks.
+
+
+    It may be disconcerting to go through five or six chapters straight, as it may
+    lower your motivation. Instead, give yourself enough time to learn, go at your
+    own pace, and learn in small units (e.g., between 15 and 20 minutes per day).
+    This will do at least two things for you: it will give your brain the time to
+    “digest” the information that you have just learned, so that you can start fresh
+    the following day. It will also make sure that you don’t “burn-out” and that you
+    keep your motivation levels high.'
+  merge: -1
+  img_proc: true
+- pgno: 20
+  md: '# Feedback
+
+
+    While I have done everything possible to produce a book of high quality and value,
+    I always appreciate feedback from readers so that the book can be improved accordingly.
+    If you would like to give feedback on this book, you can email me at'
+  merge: -1
+  img_proc: true
+- pgno: 21
+  md: '# Improving the Book
+
+
+    Although great care was taken in checking the content of this book, I am human,
+    and some errors could remain in the book. As a result, it would be great if you
+    could let me know of any issue or error you may have come across in this book,
+    so that it can be solved and so that the book can be updated accordingly. To report
+    an error, you can email me with the following information:
+
+
+    +   - Name of the book.
+
+    +   - The page or section where the error was detected.
+
+    +   - Describe the error and what you think the correction should be.
+
+
+    Once your email is received, the error will be checked, and, in the case of a
+    valid error, it will be corrected, and the book will be updated to reflect the
+    changes accordingly.'
+  merge: -1
+  img_proc: true
+- pgno: 22
+  md: '# Supporting the Author
+
+
+    A lot of work has gone into this book, and it is the fruit of long hours of preparation,
+    brainstorming, and finally writing. As a result, I would ask that you do not distribute
+    any illegal copies of this book.
+
+
+    This means that if a friend wants a copy of this book, s/he will have to buy it
+    through the official channels (i.e., through Amazon or the book''s official website:
+
+
+    If some of your friends are interested in the book, you can refer them to the
+    book''s official website where they can either buy the book, or join the mailing
+    list to be notified of future promotional offers or enter a monthly draw and be
+    in for a chance to receive a free copy of the book.
+
+
+    As an independent author, I pour my heart and soul into creating content that
+    is both informative and engaging. Your feedback is not only a testament to the
+    work I''ve done but also an essential component in helping others discover the
+    book.
+
+
+    Reviews play a crucial role in the success of self-published authors. They offer
+    potential readers a glimpse into the experiences of others and help them make
+    informed decisions. A few words about what you enjoyed, what you learned, or how
+    the book has helped you can go a long way. Positive reviews can boost the book''s
+    visibility on platforms like Amazon, making it more accessible to other aspiring
+    game developers who can benefit from this resource.'
+  merge: -1
+  img_proc: true
+- pgno: 23
+  md: 'So, if you find this book helpful, I kindly ask you to take a moment to leave
+    a review on Amazon or your preferred online bookstore.
+
+
+    Writing a review doesn’t have to be lengthy or complex. A few sentences about
+    your favorite parts, the most valuable lessons you learned, or the projects you
+    enjoyed the most can make a significant difference. Your review can inspire and
+    encourage others to embark on their own game development journey with the confidence
+    that this book will be a worthwhile companion.
+
+
+    Thank you for your support.'
+  merge: -1
+  img_proc: true
+- pgno: 24
+  md: '# Reading Files and Creating Scenes Procedurally
+
+
+    In this section, we will learn how to create your game levels from scripts and
+    external files rather than by adding all objects manually to each scene. This
+    will have the advantage of saving you a lot of time creating your levels; it will
+    also make it easier to modify your levels relatively quickly too. Creating your
+    environment from a script or “procedurally” can be achieved using a wide range
+    of techniques from simple arrays to XML files, or prefabs. So, after completing
+    this chapter, you will be able to:
+
+
+    +   - Instantiate objects based on an array or a text file.
+
+    +   - Create a level from an array.
+
+    +   - Create multiple levels using simple text files.
+
+    +   - Create more complex scenes by reading and implementing the content of an
+    XML file.
+
+
+    Some of the skills you will also learn along the way include:
+
+
+    +   - Creating and accessing a Resources folder in your project where you can
+    store and access resources for your game (e.g., images or text files).
+
+    +   - Reading text files from your game.
+
+    +   - Reading and parsing an XML document.
+
+
+    # Building your environment from an array'
+  merge: -1
+  img_proc: true
+- pgno: 25
+  md: 'The first and simplest way to create a game environment procedurally is by
+    using a simple array, so to setup our first procedural environment, we will generate
+    an indoor level using a combination of C# scripting and arrays.
+
+
+    We will proceed as follows:
+
+
+    +   - Create an array that represents the environment.
+
+    +   - Read the array.
+
+    +   - Instantiate objects based on the numbers read in the array.
+
+
+    So, let''s get started:
+
+
+    Launch Unity.
+
+
+    Please create a new scene | New and rename it gameLevelAuto (or any other name
+    of your choice).
+
+
+    Create a new cube Object | 3D Object | and rename it
+
+
+    Make sure that the scale property for this object is (100, 1, 100) and that its
+    position is (0, 0,
+
+
+    You can also create a material for (and apply it to) the ground object if you
+    wish. To do so, you can either import a texture and apply it to the object, or
+    create a new color material through the Project window (i.e., Create |
+
+
+    Next, we will create an object that will be used to instantiate the walls.
+
+
+    Please create a new cube Object | 3D Object |
+
+
+    Rename it
+
+
+    Set its scale property to (10, 2,
+
+
+    You can also create and apply a blue Material to this object or use any other
+    texture of your choice.'
+  merge: -1
+  img_proc: true
+- pgno: 26
+  md: '![](img/cfa686b6af737f294245d66309e7ed31_26_0.png)
+
+
+    Figure 1: Creating a wall
+
+
+    Once this is done, you can create a prefab from this object, and rename this prefab
+
+
+    To create the prefab, you can either drag and drop the object wall to the Project
+    window or create a new prefab from the Project window | and then drag and drop
+    the object wall from the Hierarchy to this prefab.'
+  merge: -1
+  img_proc: true
+- pgno: 27
+  md: '![](img/cfa686b6af737f294245d66309e7ed31_27_0.png)
+
+
+    Figure 2: Creating a new wall prefab
+
+
+    Once this is done, you can deactivate the object wall located in the Hierarchy
+    window, using the
+
+
+    ![](img/cfa686b6af737f294245d66309e7ed31_27_1.png)
+
+
+    Figure 3: Deactivating the wall from the Hierarchy window
+
+
+    Next, we will create a script that will generate our maze.
+
+
+    Please create a new C# script (i.e., from the project window select: Create |
+    C# and rename it
+
+
+    Open this script and add the following code at the beginning of the class (i.e.,
+    just before the Start method).'
+  merge: -1
+  img_proc: true
+- pgno: 28
+  md: '```
+
+    public GameObject wall;
+
+
+    private int [,] worldMap = new int [,]
+
+    {
+
+    {1,1,1,1,1,1,1,1,1,1},
+
+    {1,0,1,0,0,0,0,0,0,1},
+
+    {1,0,1,0,1,0,1,0,0,1},
+
+    {1,0,1,0,0,0,0,0,0,1},
+
+    {1,0,1,1,1,1,0,0,0,1},
+
+    {1,0,0,0,0,0,0,0,0,1},
+
+    {1,0,1,0,1,0,1,1,1,1},
+
+    {1,0,0,1,0,0,0,0,0,1},
+
+    {1,0,1,0,0,0,0,0,0,1},
+
+    {1,1,1,1,1,1,1,1,1,1},
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 29
+  md: '```
+
+    };
+
+    ```
+
+
+    In the previous code:
+
+
+    We declare a public GameObject variable that will be used a placeholder in the
+    Inspector window to set the object to instantiate with the corresponding prefab.
+
+    We then declare a multi-dimensional array (i.e., a two-dimensional array) of integers.
+    The structure of this array mirrors the structure of the maze that we would like
+    to create; for example, the top row could be the north wall, and the bottom row
+    could represent the south wall, etc. So, each 1 represents a wall, and each 0
+    represents an empty space.
+
+    Each row of the array is defined using opening and closing brackets with values
+    separated by commas.
+
+
+    Please add the following code to the Start method:
+
+
+    ```
+
+    int i,j;
+
+    for (i = 0; i < 10; i++)
+
+    {
+
+    (j = 0; j < 10; j++)
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 30
+  md: '```
+
+    t;
+
+
+    (worldMap [i,j] == 1) t = (GameObject)(Instantiate (wall, new Vector3 (50-
+
+    i*10, 1.5f, 50-j*10), Quaternion.identity));
+
+
+    }
+
+    ```
+
+
+    In the previous code:
+
+
+    We declare two integers i and these will refer to specific rows and columns in
+    our array. For example, if i is 1 and j is we will be looking at row 1 and column
+    Because each array starts at 0, these will effectively be the second row and the
+    second column in our array.
+
+
+    We then create two loops; these loops will go through each row of the array that
+    we have created.
+
+
+    We then check the value of each element present in the array.
+
+
+    If the value is we instantiate a wall prefab accordingly.
+
+
+    Now, we just need to finish our setup:
+
+
+    +   Please save your script.
+
+    +   Check that it is error-free in the Console window.
+
+    +   Create an empty object and rename it
+
+    +   Drag and drop the script GenerateMaze to the object
+
+    +   Once this is done, select the object
+
+    +   Make sure that the Inspector window is active.'
+  merge: -1
+  img_proc: true
+- pgno: 31
+  md: 'In the Inspector window, identify the parameter called wall for the script
+    GenerateMaze attached to this object, and drag and drop the prefab wall from the
+    Project window to this variable.
+
+
+    ![](img/cfa686b6af737f294245d66309e7ed31_31_0.png)
+
+
+    Figure 4: Using the wall prefab for the variable wall
+
+
+    So that we can see the layout in the Game view, you can change the camera position
+    to (0, 90, 0) and its rotation to (90, 0,
+
+    Once this is done, you can play the scene and check the layout either from the
+    Scene view or the Game view.'
+  merge: -1
+  img_proc: true
+- pgno: 32
+  md: '![](img/cfa686b6af737f294245d66309e7ed31_32_0.png)
+
+
+    Figure 5: The new scene viewed from the main camera
+
+
+    # Creating an environment from a text file
+
+
+    Now, this works well, and we could take it a notch further by creating a file
+    that includes all the information about the maze.'
+  merge: -1
+  img_proc: true
+- pgno: 33
+  md: 'You see, using arrays is great; however, it may be more convenient to use a
+    specific file for each level. This will do at least two things for you: (1) it
+    will make it possible to modify the structure of the level without having to modify
+    the code, and (2) it will make it possible to create (and load) individual files
+    for each level.
+
+
+    So, you could virtually create a text file for every level and then load it accordingly.
+    For this purpose, we will be using a new method called This method makes it possible
+    to load resources (e.g., textures or text) from your Unity project. So first,
+    we will create a text file and then access it through our script.
+
+
+    Please create a new folder called Resources within the folder called Assets in
+    your project (from the Project window, select: Create |
+
+
+    ![](img/cfa686b6af737f294245d66309e7ed31_33_0.png)
+
+
+    # Figure 6: Adding a new Resources folder
+
+
+    Create a new text file using the editor of your choice.
+
+
+    Add the following text to it.'
+  merge: -1
+  img_proc: true
+- pgno: 34
+  md: '```
+
+    111111111
+
+    1010000001
+
+    1010101001
+
+    1010000001
+
+    1011110001
+
+    1000000001
+
+    1010101111
+
+    1001000001
+
+    1010000001
+
+    111111111
+
+    ```
+
+
+    Save it as, for example, maze.txt within your Resources folder.'
+  merge: -1
+  img_proc: true
+- pgno: 35
+  md: '![](img/cfa686b6af737f294245d66309e7ed31_35_0.png)
+
+
+    # Figure 7: Saving the file maze.txt in the Resources folder
+
+
+    If you don''t know where your Resources folder is on your file system, you can
+    locate it by right-clicking on it in Unity and selecting the option Reveal in
+    Finder (for Mac OS) or Show in Explorer for Windows computers. You can also save
+    your file on your computer system and then drag and drop it into the Resources
+    folder.
+
+
+    ![](img/cfa686b6af737f294245d66309e7ed31_35_1.png)
+
+
+    # Figure 8: Locating the Resources folder in your file system'
+  merge: -1
+  img_proc: true
+- pgno: 36
+  md: 'Once this is done, we can modify our C# script so that it reads information
+    from the text file rather than the array.
+
+
+    Please open the script
+
+    Comment (or remove) all the code already present in the Start method.
+
+    Please add the following code to the Start function instead.
+
+
+    ```
+
+    void Start ()
+
+    {
+
+    t1 = (TextAsset)Resources.Load("maze", typeof(TextAsset));
+
+    s = t1.text;
+
+    i;
+
+    = s.Replace("\n","");
+
+    (i = 0; i < s.Length; i++)
+
+    (s [i] == ''1'')
+
+    column, row;
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 37
+  md: '```
+
+    = i%10;
+
+
+    = i / 10;
+
+
+    t;
+
+
+    = (GameObject)(Instantiate (wall, new Vector3 (50 - column * 10, 1.5f, 50 - row
+    * 10), Quaternion.identity));
+
+
+    }
+
+    ```
+
+
+    In the previous code we do the following:
+
+
+    We declare a variable of type TextAsset that will be used to store the content
+
+    of the file we have created as a resource.
+
+
+    We then access its content and save it to a string variable.
+
+
+    When this is done, we replace all the of characters (i.e., by empty strings;
+
+    these (the end of line characters) were initially present in our text file for
+
+    convenience and to better tell each row apart; however, we don''t need this
+
+    information anymore.
+
+
+    We then loop through the content of the string gathered from the text file, and
+
+    we instantiate an object whenever the number 1 is read. Columns and rows
+
+    for our maze are also identified by either dividing the counter (i.e., by 10 or
+
+    by using the modulo operator (i.e.,'
+  merge: -1
+  img_proc: true
+- pgno: 38
+  md: 'The modulo operator provides the remainder of a division.
+
+
+    We then do as previously to locate and rotate the object that has been instantiated.
+
+
+    Once you have added this code, please save your script and run the scene; you
+    should see that the scene has been generated as previously, but with the difference
+    that the content is now read from a text file that is saved within your project.
+
+
+    ![](img/cfa686b6af737f294245d66309e7ed31_38_0.png)
+
+
+    Following this principle, you could have several files that correspond to each
+    level, each with a different name, and you could then load these depending on
+    the level to be displayed.'
+  merge: -1
+  img_proc: true
+- pgno: 39
+  md: '# Creating an environment from an image file
+
+
+    While the previous techniques are quite interesting and useful, there is another
+    way to create your level, using a more artistic approach; that is: by drawing
+    the outline of your levels as an image, and then by reading this file and instantiating
+    objects, based on the color of each pixel present in the image.
+
+
+    Let’s see how this can be done:
+
+
+    Please create a simple jpeg image, using an image editor of your choice, for example
+    Adobe Photoshop, Microsoft paint or Gimp.
+
+
+    As you create your image, you can use the brush tool and ensure that its size
+    is 1 so that you can draw pixel by pixel.
+
+
+    For this particular application, we will leave empty spaces white, and any other
+    pixel painted using the color of your choice.'
+  merge: -1
+  img_proc: true
+- pgno: 40
+  md: '![](img/cfa686b6af737f294245d66309e7ed31_40_0.png)
+
+
+    Figure 9: Creating the outline of the level.
+
+
+    The previous figure is my outline; again, it is very simple for the time being
+    and it uses white pixels for empty areas and colored pixels for walls. This image
+    is 500 by 500 pixels, simulating an area that is 500 meters wide and'
+  merge: -1
+  img_proc: true
+- pgno: 41
+  md: '500 meters long. If you wish, you can find and use this outline from the resource
+    pack (i.e.,
+
+    You can save this image to any format of your choice; in my case, I have
+
+    saved it to .png
+
+
+    Once this is done, we will need to import this texture into Unity and make
+
+    sure that it can be read from our code.
+
+
+    Please import the texture into Unity (i.e., drag and drop the image to the
+
+    Project window or use the option Assets | Import New
+
+    The asset can be saved in the Assets folder and does not need to be saved in
+
+    the Resources folder.
+
+
+    ![](img/cfa686b6af737f294245d66309e7ed31_41_0.png)
+
+
+    Figure 10: Importing the outline
+
+
+    Select the texture that you have imported in the Project window.
+
+
+    Using the Inspector window, set its Texture Type attribute to Advanced, as
+
+    described in the next figure.'
+  merge: -1
+  img_proc: true
+- pgno: 42
+  md: '![](img/cfa686b6af737f294245d66309e7ed31_42_0.png)
+
+
+    Figure 11: Setting the Texture Type attribute
+
+
+    Then select the option Read/Write Enabled to true (i.e., check the corresponding
+    box).
+
+
+    ![](img/cfa686b6af737f294245d66309e7ed31_42_1.png)
+
+
+    Figure 12: Making the image readable (from the code)
+
+
+    Press the button Apply that is located at the bottom right corner of the Inspector
+    window.'
+  merge: -1
+  img_proc: true
+- pgno: 43
+  md: '![](img/cfa686b6af737f294245d66309e7ed31_43_0.png)
+
+
+    Figure 13: Applying the changes to the texture
+
+
+    At this stage, we have an image that is ready to be used and read; so, all we
+    need to do is to write the code that will create the environment based on this
+    image.
+
+
+    Please create a new C# script and call it GenerateFromImage (or any other name
+    of your choice) Please add the following code at the start of the class.
+
+
+    ```
+
+    Color[,] colorOfPixel;
+
+
+    public GameObject wall;
+
+
+    public Texture2D outlineImage;
+
+    ```
+
+
+    In the previous code:'
+  merge: -1
+  img_proc: true
+- pgno: 44
+  md: 'We declare an array of colors; this array will store the color of each pixel
+    present in the image, so that it can be used for the outline of our maze.
+
+    The object called wall will be used as a placeholder (in the Inspector window)
+
+    to drag and drop the wall prefab from the Project window.
+
+    The Texture2D outlineImage will be used as a placeholder (in the to drag and
+
+    drop the outline image from the Project window (i.e., the image that we have
+
+    imported).
+
+    Please modify the Start function as follows:
+
+
+    ```
+
+    void Start()
+
+    {
+
+
+    = new Color[outlineImage.width, outlineImage.height];
+
+
+    (int x = 0; x < outlineImage.width; x++)
+
+
+    (int y = 0; y < outlineImage.height; y++)
+
+
+    y] = outlineImage.GetPixel(x, y);//check transparency
+
+
+    (colorOfPixel[x, y] != Color.white)
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 45
+  md: '```
+
+    t = (GameObject)(Instantiate (wall, new Vector3 ((outlineImage.width/2 * 10)
+
+    - x*10, 1.5f, (outlineImage.height/2 * 10)-y*10), Quaternion.identity));
+
+    }
+
+    ```
+
+
+    In the previous code:
+
+
+    We initialize the array it is a multidimensional array; its size corresponds to
+
+    the size of the image imported (i.e., width and height).
+
+    We then read the image, one pixel at a time, using two loops.
+
+    For each pixel present in the image and determined by its x and y coordinates,
+
+    we save its color using the method GetPixel to the array that we have defined
+
+    earlier.
+
+
+    If the color of this pixel is not white, then an object is created accordingly,
+    as
+
+    we have done in the previous sections.
+
+
+    Once the code has been saved, please check that it is error-free; you can then
+
+    do the following:
+
+
+    Deactivate the script GenerateMaze that is currently attached to the empty
+
+    object
+
+    Attach the script that we have just created (i.e., to this empty object.'
+  merge: -1
+  img_proc: true
+- pgno: 46
+  md: '![](img/cfa686b6af737f294245d66309e7ed31_46_0.png)
+
+
+    Figure 14: Adding a new script to the object generateMaze
+
+
+    Once this is done, you may notice that the fields wall and outlineImage from the
+    script are empty; so, we can set them by dragging and dropping the prefab wall
+    to the variable and the outline texture to the variable'
+  merge: -1
+  img_proc: true
+- pgno: 47
+  md: '![](img/cfa686b6af737f294245d66309e7ed31_47_0.png)
+
+
+    Figure 15: Adding the wall prefab and the outline texture (part 1)'
+  merge: -1
+  img_proc: true
+- pgno: 48
+  md: '![](img/cfa686b6af737f294245d66309e7ed31_48_0.png)
+
+
+    Figure 16: Adding the wall prefab and the outline texture (part 2)
+
+
+    Last but not least; since our image is 500 pixels by 500 pixels, the ground will
+    need to be adjusted; if your image is a different size, you can adjust the dimension
+    of the ground accordingly.
+
+
+    Please change the scale property of the ground to (700, 1, You may also adjust
+    the position of the object Main Camera to (0, 610, Once this is done, you can
+    play the scene and look at it from the Scene view.'
+  merge: -1
+  img_proc: true
+- pgno: 49
+  md: '![](img/cfa686b6af737f294245d66309e7ed31_49_0.png)
+
+
+    Figure 17: Displaying the maze generated from the image
+
+
+    So, this seems to work :-)
+
+
+    For this technique and all the other procedural generation techniques covered
+    in this chapter, you can, of course, navigate the scene by adding a First-Person
+    Controller or Third-Person
+
+
+    # Using xml files for content creation
+
+
+    Now, using text files to generate an environment at run time is great; however,
+    this could be limited if we wanted to have more control over the properties of
+    the objects to be instantiated; for example, we could use numbers in our file,
+    and employ 3 for a tree and 2 for a wall; but what if we would like to instantiate
+    different types of walls with each a different texture, size, or rotation. You
+    can see here that a text file, while useful, may be limited; instead, we could
+    use something a bit more advanced such as XML'
+  merge: -1
+  img_proc: true
+- pgno: 50
+  md: 'files; an XML file will make it possible to provide more information about
+
+    the object (or nodes) that we want to create in our game. The nice thing about
+
+    this feature is that it can also be used for complex visualization techniques
+    to
+
+    visualize data that is stored in the XML format, including data on weather,
+
+    financial transactions, scientific measurements, or news information. Many of
+
+    these XML files are freely available and can be accessed and processed. So,
+
+    for example, you could create a 3D environment that simulates scientific data
+
+    such as temperatures, or streams in oceans, and so forth; and since these files
+
+    are usually updated on a regular basis, you could provide a 3D application
+
+    that simulates real life phenomena.
+
+
+    Now, before you can move to these complex applications, we will just create
+
+    a simple application that reads data from an XML file and that uses it to
+
+    configure the game; we will then create another simple file to add objects to
+
+    be included to the levels, along with settings their properties, all of this from
+
+    an XML file.
+
+
+    So first, what is an XML file?
+
+    XML stands for It was originally designed to store data in a way that could be
+
+    read by both humans and computers. As you will see in the next code
+
+    examples, these files use the extension .xml and have a common structure that
+
+    makes them easy to read.
+
+    Let''s look at an XML file that we could create to describe a scene; it could
+
+    look like the following.
+
+
+    Please note that, given that you follow simple XML rules, you can create and
+
+    set a structure of your choice for your XML file, which makes them very
+
+    versatile.'
+  merge: -1
+  img_proc: true
+- pgno: 51
+  md: '```
+
+    version="1.0" encoding="UTF-8"?>
+
+    ```
+
+
+    ```
+
+    number ="1">
+
+    ```
+
+
+    ```
+
+    name = "wall1" color = "red" location = "0,0,0" rotation = "0,0,0" scale = "1,2,1">
+
+    ```
+
+
+    ```
+
+    number ="2">
+
+    ```
+
+
+    So, an XML file includes a succession of nested elements delimited by their tags.
+    For example, in the previous code, the game elements start with and ends with
+    Each element also includes attributes. For example, in the previous example, we
+    have levels nested within each game element; for each of these levels, a number
+    is defined. Similarly, for each object within a level, attributes such as location
+    or scale are defined also.
+
+
+    The first line of the XML file is optional, but its good practice to add it. It
+    basically mentions that the version 1.0 of XML is used and that the encoding used
+    is UTF8 (i.e., this is the default encoding for XML).
+
+
+    When creating XML documents, there are other rules that must be followed, including:'
+  merge: -1
+  img_proc: true
+- pgno: 52
+  md: 'Each element is delimited by and includes an opening and a closing tag. As
+    you can see, there is a tag along with a tag. The back slash “/” marks a closing
+    tag for an element.
+
+
+    These tags are case-sensitive; so using followed by is incorrect; but using followed
+    by is proper.
+
+    All elements need to be nested properly. For example, the following nesting is
+    correct (e.g., the first tag open is the last tag closed):
+
+
+    While the next nesting is not correct:
+
+
+    Elements can have attributes, and these must be defined using quotes.
+
+
+    The beauty of this file format is that you can create your own XML files using
+    a structure of your choice to best reflect and serve the requirements of your
+    game or application; you could save information about each scene, about the NPCs
+    (e.g., what paths they can use), or the weapons. So yes, you could virtually save
+    any type of information with these files, using an easy-to-read format.
+
+
+    Now that the XML format is clearer, let’s see how we can read an XML file to create
+    a simple scene.'
+  merge: -1
+  img_proc: true
+- pgno: 53
+  md: 'In the next section we will do this as follows:
+
+
+    +   Load an XML file.
+
+    +   Open this document.
+
+    +   Navigate through each level node or element.
+
+    +   For each of these nodes, create the corresponding game objects defined for
+    this scene.
+
+
+    First let''s look at the XML file that we will be using:
+
+
+    ```
+
+    version="1.0" encoding="UTF-8"?>
+
+    ```
+
+
+    ```
+
+    number ="1">
+
+    ```
+
+
+    ```
+
+    name = "wall1" color = "red" location = "10,0,10" rotation = "0,0,0" scale = "1,2,1">
+
+    ```
+
+
+    ```
+
+    number ="2">
+
+    ```'
+  merge: -1
+  img_proc: true
