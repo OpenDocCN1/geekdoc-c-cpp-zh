@@ -1,0 +1,11 @@
+variety of languages. The range of support goes from syntax colorization (that is, keywords and operators in a language appear in a different color) to understanding syntax and context sufficiently to support Navigate To functionality. As of this writing, the following languages (aside from the “mainstream” .NET languages) are supported for only syntax colorization and autocomplete: Bat, Clojure, CoffeeScript, CSS, Docker, INI, Jade, Javadoc, JSON, LESS, LUA, Make, Markdown, ++, Objective-C, PowerShell, Python, Rust, ShaderLab, SQL, and YAML. If you don’t recognize all of those languages, take solace that you’re not alone.
+
+The next level of IntelliSense support includes the ability to create code snippets (as described in Chapter 8, “Code Snippets and Refactoring”). Languages that are supported (again, as of this writing) are: CMake, Go, Groovy, HTML, Java, Javadoc, JavaScript, Lua, Perl, PHP, R, Ruby, Shellscript, Swift, and XML. Keep in mind that support for Code Snippets also includes support for syntax colorization and autocomplete.
+
+The list of languages supported for Navigate To functionality is much smaller: C++, C#, Go, Java, JavaScript, PHP, TypeScript, and Visual Basic.
+
+You can also add your own IntelliSense schemas, normally useful for XML and HTML editing, by creating a correctly formatted XML file and installing it into the `Common7\Packages\schemas\xml` subfolder inside your Visual Studio installation directory. (The default location is `C:\Program Files\Microsoft Visual Studio 15.0`.) An example of this would be extending IntelliSense support for the XML editor to include your own schema definitions. The creation of such a schema file is beyond the scope of this book, but you can find schema files on the Internet by searching for IntelliSense Schema in Visual Studio.
+
+# BOOKMARKS AND THE BOOKMARK WINDOW
+
+Bookmarks in Visual Studio 2017 enable you to mark places in your code modules so that you can easily return to them later. They are represented by indicators in the left margin of the code, as shown in Figure 7-21.

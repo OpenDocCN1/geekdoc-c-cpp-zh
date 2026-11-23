@@ -1,0 +1,30 @@
++   FIGURE 6-23
++   FIGURE 6-24
++   FIGURE 6-25
++   FIGURE 6-26
++   FIGURE 6-27
++   FIGURE 6-28
++   FIGURE 6-29
++   FIGURE 6-30
+
+# Chapter 7
+
++   FIGURE 7-1
++   FIGURE 7-2
++   FIGURE 7-3
++   FIGURE 7-4
++   FIGURE 7-5
++   FIGURE 7-6
++   FIGURE 7-7
++   FIGURE 7-8
++   FIGURE 7-9
++   FIGURE 7-10
++   FIGURE 7-11
++   FIGURE 7-12
++   FIGURE 7-13
++   FIGURE 7-14
++   FIGURE 7-15
++   FIGURE 7-16
++   FIGURE 7-17
++   FIGURE 7-18
++   FIGURE 7-19

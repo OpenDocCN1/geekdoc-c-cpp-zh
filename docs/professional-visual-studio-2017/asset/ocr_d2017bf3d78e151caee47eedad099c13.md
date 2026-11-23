@@ -1,0 +1,9 @@
+contained in your solution, rather than adding the compiled binary components. The advantage to this model is that it's easier to debug into the referenced component and helps ensure you are running the latest version of all components, but for large solutions this may become unwieldy.
+
+> NOTE
+> 
+> When you have a solution with a large number of projects (large can be relative to your computer but typically anything more than 20), you may want to consider having multiple solutions that reference subsets of the projects. Loads and builds are actually done in parallel, which helps with their speed. Still, keeping the number of projects in your solution to a minimum ensures a nice debugging experience throughout the entire application. But be warned. The segregation of projects into different solutions is not nearly as clear-cut as you might initially imagine. Not because it's difficult to do (it's actually easy), but because you'll find there are a number of different approaches that might be the “best,” depending on your goals. For example, you may want to create different solutions to support build configurations (see Chapter 33, “Build Customization”) that subbuild a subset of the projects.
+
+# Adding Service References
+
+The other type of reference that the Solution Explorer caters to is service references. These references were once referred to as Web references, but since the advent of the WCF there is a more general Add Service Reference menu item. This invokes the Add Service Reference dialog, which you can see in Figure 2-12. In this example the drop-down feature of the Discover button has been used to look for Services in Solution.

@@ -1,0 +1,4 @@
+from scratch, and either mapping it manually to a given database or letting the Entity Framework create a database based on your model. However, you can create an entity model from the AdventureWorks2014 database, so for the purpose of this example use the EF Designer from Database option, and get the wizard to help you create the entity model from the database.
+Moving to the next step, you now need to create a connection to the database (as shown in Figure 27-3). You can find the most recent database connection you've created in the drop-down list, but if it's not there (for example, if this is the first time you've created a connection to this database) you need to create a new connection. To do so, click the New Connection button, and go through the standard procedure to select the SQL Server instance, authentication credentials, and finally, the database.
+
+![](bbox=[0.19, 0.405, 0.81, 0.875])

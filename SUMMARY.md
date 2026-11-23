@@ -1864,6 +1864,7 @@
 +   [Visual Basic 2010 and .NET 4 高级指南](docs/professional-visual-basic-2010-and-net-4-visual-basic-2010-a/README.md)
 +   [Visual Basic 2012 和 .NET 4.5 编程高级指南：使用 VB 构建 Windows 应用](docs/professional-visual-basic-2012-and-net-45-programming-build-/README.md)
 +   [Visual Basic 2012 和 .NET 4.5 编程高级指南](docs/professional-visual-basic-2012-and-net-45-programming-electr/README.md)
++   [Visual Studio 2017 高级指南](docs/professional-visual-studio-2017/README.md)
 +   [Visual Studio 2017 高级指南](docs/professional-visual-studio-2017-website-associated-with-book/README.md)
 +   [Windows 8 编程高级指南：使用 C# 和 XAML 进行应用开发](docs/professional-windows-8-programming-application-development-w/README.md)
 +   [可编程微控制器与应用：基于 CCS 和 Grace 的 MSP430 LaunchPad](docs/programmable-microcontrollers-with-applications-msp430-launc/README.md)

@@ -1,0 +1,5 @@
+![](bbox=[0.12, 0.09, 0.88, 0.51])
+
+# FIGURE 26-6
+
+To help you write and debug your stored procedures and functions, there are snippets available to be placed in your SQL statements. The right-click context menu includes an Insert Snippet option that has snippets for creating a stored procedure, a view, a user-defined type, and a wide variety of other SQL artifacts. The context menu also includes options to execute the entire stored procedure or function. A word of warning about executing the SQL for existing artifacts: When you double-click to look at the definition, the SQL that is displayed is the SQL that would be used to create the artifact. That is to say that double-clicking on a view will display the CREATE VIEW SQL statement. If you execute that statement, you will attempt to create a view that already exists, resulting in a number of error statements. If you're attempting to modify the artifact, you need to change the statement to the ALTER version.

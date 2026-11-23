@@ -1,0 +1,7 @@
+manager, and opening files. Figure 2-7 shows how the context menu varies depending on which item is selected in the Solution Explorer.
+
+![](bbox=[0.12, 0.145, 0.885, 0.455])
+
+# FIGURE 2-7
+
+The first items in the left and center menus relate to building either the entire solution or the selected project. In most cases, selecting Build is the most efficient option, because it only builds projects where one or more of the contained files have changed. However, in some cases you may need to force a Rebuild, which builds all dependent projects regardless of their states. If you just want to remove all the additional files that are created during the build process, you can invoke Clean. This option can be useful if you want to package your solution to email it to someone — you wouldn’t want to include all the temporary or output files that are created by the build. For most items in the Solution Explorer, the first section of the context menu is similar to the right menu in Figure 2-7. The default Open and Open With items allow you to determine how the item will be opened. This is of particular use when you work with files that have a custom editor. A common example is a RESX file. By default, Visual Studio 2017 opens this file type using the built-in resource editor, but this prevents you from making certain changes and doesn’t support all data types you might want to include. (Chapter 56, “Resource Files,” in
