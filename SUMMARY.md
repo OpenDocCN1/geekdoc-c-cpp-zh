@@ -1820,6 +1820,7 @@
 +   [第11届亚洲逻辑会议论文集：纪念张志达教授60华诞：新加坡国立大学，新加坡，2009年6月22-27日](docs/proceedings-of-the-11th-asian-logic-conference-in-honor-of-p/README.md)
 +   [进程代数：通信进程的等式理论](docs/process-algebra-equational-theories-of-communicating-process/README.md)
 +   [碳管理网络规划的过程集成方法](docs/process-integration-approaches-to-planning-carbon-management/README.md)
++   [Processing 编程入门指南](docs/processing-an-introduction-to-programming/README.md)
 +   [ASP.NET 3.5 SP1 专业版高级指南：C# 与 VB (Wrox 程序员程序员程序员)](docs/professional-aspnet-35-sp1-edition-in-c-and-vb-wrox-programm/README.md)
 +   [ASP.NET 4 C# 与 VB 高级指南](docs/professional-aspnet-4-in-c-and-vb-wrox-programmer-to-program/README.md)
 +   [C# 和 VB 专业 ASP.NET 4.5 高级指南](docs/professional-aspnet-45-in-c-and-vb/README.md)
