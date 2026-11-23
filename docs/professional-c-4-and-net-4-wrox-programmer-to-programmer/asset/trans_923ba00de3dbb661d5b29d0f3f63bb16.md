@@ -1,0 +1,319 @@
+
+- RightToLeft, 220
+- Rijndael, 554
+- 基于角色的安全性, 547–548, 568
+  - ASP.NET 和, 547
+  - 代码访问安全性 vs., 11
+  - 声明性, 547–548
+  - RoleBasedSecurityProgram.cs, 548
+- Rollback(), 611, 627, 679, 680
+- Room 表, 841
+- RoomReservation 服务 (WCF), 1282–1290
+  - 客户端, 1282–1287
+  - 字典, 1289–1290
+  - 实现, 1284, 1294
+  - 服务协定, 1283–1284
+  - WCF 客户端, 1288–1289
+  - WCF 服务主机, 1284–1286
+  - WcfTest Client, 1284–1286
+- 根元素 (XDocument), 1286
+- 根元素 (XDocument), 774
+- RotateTransform, 990
+- 旋转, 990
+- 旋转 (3-D with WPF), 1032
+- 轮询调度原则, 498, 499
+- 路由, 1248, 1247
+- 路由顺序, 1248–1249
+- 路由参数, 1249–1250
+- RouteData 值, 1249
+- 路由 (ASP.NET), 1244–1251
+  - 配置, 1238–1239
+  - 默认, 1247–1248
+  - 定义路由, 1246–1249
+  - 参数约束, 1248
+  - PCSRoutingDemo, 1245–1250
+  - 查询字符串参数, 1245–1246
+  - UrlRoutingModule, 1246–1247
+- RowDeleted, 1026
+- RSA 算法, 554
+- RSA CryptoServiceProvider, 554
+- RSS (Really Simple Syndication), 1387, 1389, 1390, 1393, 1394
+  - 另请参见
+    - Atom, 1387, 1388
+    - Atom 和, 1387, 1388
+  - 动态 XML 文档和, 949–950
+  - 徽标, 1388
+  - Rss20FeedFormatter, 1388
+  - Rs20ItemFormatter, 1388
+  - Rss20FeedFormatter, 1388
+- 规则枚举, 843–844
+- Run(), 238
+- RunPostBuildEvent, 414
+- 可调用运行时包装器, 另请参见 RCW
+- 运行时架构生成, 839
+- 运行时序列化, 1291, 1668
+
+### S
+
+- SACL (系统访问控制列表), 559
+- 安全 (安全级别), 956
+- SAFEARRAY, 701
+- 安全关键代码, 561
+- SafeHandle 类, 632, 726
+- SalesSpyFoundException, 363, 366, 367, 368
+- Sample/Person.cs, 131
+- 沙盒应用程序, 132, 133, 134, 135, 136
+- SampleRoleProvider, 550
+- Sandbox API, 561, 562, 565–566
+- 附属程序集, 434, 579, 581, 588, 590, 594, 597, 598, 603
+- SaveChanges(), 873, 882, 900, 901, 1103
+- SaveChanges(), 797
+- SaveEntity(), 103, 104
+- SaveSettings(), 811
+- SAX, 903, 904, 906, 另请参见 XmlReader, XmlWriter
+- 方案, 33
+- 脚手架, 1251, 1252–1253
+  - 编码, 1255–1257
+  - 定义, 1251
+- 标量, 165, 167, 168, 170
+- ScaleTransform, 990
+- 缩放, 990
+- sc.exe 实用工具, 683, 684
+- 调度程序, 数据表, 835
+  - 生成, 839–840
+  - 手写代码, 839–840
+  - XML, 844–850
+- 科学格式 ({E}), 52, 213
+- SCM, 另请参见 服务控制管理器
+- 作用域
+  - 局部变量, 29–31
+  - 事务作用域, 824–825
+- ScopeBad.cs, 30
+- Scope.cs, 29, 824
+- Scope.cs(29)
+- ScopeTest2.cs, 30
+- ScriptEngine, 300, 301, 302
+- ScriptManager, 1222, 1228–1229
+- ScriptReference (DLR), 300–302
+- Scripts 集合, 302
+- Scripts.cs, 301, 302
+- ScriptSource, 301, 302
+- ScrollBar 控件, 995
+- ScrollViewer, 995
+- sealed (关键字修饰符), 94, 100
+- sealed 类, 94
+- 搜索路径, 94
+- SearchPath, 415
+- 安全传输, 密钥交换和, 556–558
+- SecureTransfer/Program.cs, 556
+- 安全性, 545–568. 另请参见 ACLs; 身份验证/授权; 代码访问安全性
+  - ASP.NET 和, 1201–1206
+  - ClickOnce 应用程序, 421–422
+  - 密码学, 552–568
+  - 文件和, 771, 802, 814
+  - 在 PCS/Demo 中, 1204–1206
+  - 进程和, 12
+  - SQL 编程和, 396
+- 安全设置向导, 1201–1203
+- 安全透明度级别 2, 561, 562
+- 安全透明代码, 561
+- SecurityException, 548, 564, 565
+- SecurityPermission, 563
+- 另请参见, 54
+- 安全性, 54
+- 种子服务器, 1344
+- SELECT, 819, 828, 833, 850, 860
+- SELECT(), 273, 275, 277, 279, 281, 289, 290, 291, 879, 918, 920, 1172, 1391
+- SelectAncestors(), 918
+- SelectChildren(), 918
+- SelectChildren(), 918, 920
+- SelectedItemTemplate, 1177
+- SelectMany(), 275, 278, 279
+- SelectSingleNode(), 915, 918, 974
+- SelectValue(), 879
+- 自承载示例, 811, 812, 813, 814
+- Semaphore, 524–525
+- SemaphoreOpen.cs, 524
+- SemaphoreSlim, 524–525
+- 分号 (:)
+  - C# 和, 25
+  - 行延续和, 198
+  - 预处理器指令和, 56
+- 发送活动, 1327
+- 发送消息, 1366–1368
+- SeparatorTemplate, 1177
+- Serial.cs (代码片段), 935, 937, 938, 939, 940, 941
+- 序列化 (隔离级别), 623, 825
+- 序列化
+  - 定义, 771, 934
+  - 运行时, 1291, 1368
+  - XML 和, 934–942
+- Serialized(), 934, 935, 942
+- 服务器类 (Socket 类), 662–663
+- 服务器控件事件预订示例, 1164–1169
+  - 更新, 1169–1175
+- 服务器控件. 另请参见 ASP.NET 服务器控件
+- 服务器资源管理器, 476, 484, 486, 683, 684
+- 服务器资源管理器窗口, 393–394, 1170
+- 服务器扩展, 18
+- 服务器行为, 1294–1295
+- 服务配置程序, 668, 670
+- 服务协定, 1291, 1292–1293
+- 服务控制管理器 (SCM), 669
+- ServiceBase 类和, 676
+- 服务控制程序, 668, 670
+- 服务实现 (WCF), 1294–1299
+- 服务代理, 668–669
+- 服务跟踪查看器, 674, 1290
+- ServiceBase 类, 670, 676
+- ServiceBehavior 属性, 1294–1295
+- ServiceCommandCallback(), 676
+- ServiceContract 特性, 886, 1292–1293
+- ServiceControllerApp 清单, 691
+- ServiceController 类, 670, 693
+  - 自定义服务控制器和, 684–692
+  - 方法, 690
+  - 属性, 685
+- ServiceControllerPermission, 685, 687, 688, 688, 689, 690
+- ServiceControllerPermissionAttribute, 686
+- ServiceControllerPermissionInfo.cs, 686
+- ServiceControl/ServiceControl/Window.xml.cs, 688, 689, 691
+- ServiceHost, 889, 895, 1287, 1301, 1303, 1328, 1381
+- ServiceHost 类, 670, 679, 680, 682, 693
+  - 进程和, 682
+- ServiceInstallerDialog, 682
+- 服务主函数, 669
+- ServiceMainCallback(), 676, 677
+- ServiceModel 元数据实用工具, 1304, 1305, 1321
+- ServiceName, 675, 682, 685
+- ServiceProcessInstaller 类, 670, 679, 680, 681, 682, 693
+- 服务. 另请参见 Windows 服务
+- 服务 MMC 管理单元, 616, 669, 683
+- ServiceStart 类型, 682, 683
+- Services.exe, 677
+- ServiceToRun, 676, 677
+- ServiceType, 685
+- 会话, 1181
+- Set(), 258, 259
+- set 访问器 (属性), 733
+- 集合运算符 (查询运算符类别), 276, 283–284
+- 设置服务登录对话框, 682
+- SetAccessControl(), 560, 805, 810
+- SetAll(), 258, 259
+- SetValue(), 224
+- set(), 255–256
+- SetSampleProject.cs, 255
+- 安装项目, 412
+- 安装向导, 412
+- SetupValue(), 1344
+- SHA 算法, 1352, 628, 629, 733, 739, 809, 810, 953
+- SHA1 哈希值, 354
+- 浅比较, 作为 XML 文件, 943
+- 浅比较, 170
+- Shape 类, 986
+- ShapeDisplay 类, 121
+- 形状 (WPF), 986–987. 另请参见 特定形状
+- ShapesDemo/MainWindow.xaml, 987
+- 共享程序集, 15, 434, 445-454
+  - 绑定到, 453-454
+  - 缓存, 445
+  - GAC, 445, 446-487
+  - 安装, 448
+  - 发布者策略文件和, 457-458
+  - 引用, 450-451
+  - 移除, 451
+  - 强命名, 15, 445-448
+  - 强命名, 448-449
+  - 版本控制, 445-458
+- 共享类 (ADO.NET), 818-819
+- SharedDemo/ShapesDemo.cs, 447
+- 盾牌图标, 405-406
+- 购物车应用程序 (折扣应用程序), 200-302
+- short, 33
+- ShowFonts/ShowFontsWindow.xaml, 1076
+- 对程序集签名, 567
+  - 程序集延迟签名, 449-450
+  - ECDSA 算法和, 554-556
+- SignIn(), 1352
+- 登录/注销 注销 (PNM), 1332-1333
+- SigningDemo/Program.cs, 555
+- SignOut(), 1352
+- Silverlight, 1095-1115
+  - 浏览器集成, 1110-1113
+    - 调用 JavaScript, 1111
+    - JavaScript 调用 Silverlight, 1112-1113
+  - DLR 和, 295
+  - 面向 Silverlight 的 .NET Framework, 1095, 1096
+  - 网络, 1102
+    - 程序集, 1102-1110
+    - ADO.NET 实体数据模型, 1102
+    - 调用 WCF 服务, 1104-1107
+    - System.Net 和, 1109-1110
+    - 使用 WCF 数据服务, 1107-1109
+  - 面向 Silverlight 客户端的 WCF 服务, 1103-1104
+  - 浏览器外应用程序, 1113-1115
+    - 创建, 1097
+    - 在页面之间导航, 1097-1101
+  - 沙盒化和, 561
+  - WPF 与, 1095-1097
+  - XAML 和, 727, 728, 745
+- Silverlight 应用程序 (项目类型), 380
+- Silverlight 类库, 380
+- Silverlight 导航应用程序, 380, 1097. 另请参见 EventRegistration, 1097
+- Silverlight 示例, 1097
+- SilverlightDemos.Web, 1097
+- SilverlightDemos.Web/EventRegistrationDataService.svc.cs, 1108
+- SilverlightDemos.Web/RegistrationService.cs, 1103
+- SilverlightDemos.Web/JavaScriptInteropTestPage.html, 1111, 1112
+- SilverlightDemos.Web/RegistrationService.svc.cs, 1104
+- SilverlightDemos.Web/SilverlightDemosTestPage, 1097
+- SilverlightDemos.Web.config, 1104
+- 简单数组, 129-132
+- 简单控件 (WPF), 994-995
+- 简单对象访问协议. 另请参见 SOAP
+- 简单属性更改通知 (SDPD), 1345
+- 简单 TCP/IP 服务, 668, 671
+- SimpleCalculator, 749, 755, 759, 768
+- SimpleCalculator/Calculator.cs, 750, 760, 761, 762
+- SimpleCalculator/Operation.cs, 750
+- SimpleContract/Calculator.cs, 749
+- SimpleContract/ICalculator.cs, 749
+- SimpleCurrencyConverter/Operations.cs, 781
+- SimpleCurrencyConverter.cs, 173-174
+- SimpleDelegate/MathOperations.cs, 188
+- SimpleDelegate/Program.cs, 189
+- SimpleExceptions.cs, 356-357
+- SimpleHost/Program.cs, 776
+- SimpleHost.csproj, 776
+- 单引号 (转义序列为), 35
+- SingleLine, 220
+- 单行注释, 25, 53
+- SingleOrDefault, 276
+- SingleOrDefault<T> 扩展. 另请参见 STAs
+- 单线程, 701, 720, 721-722
+- 站点本地云, 1345
+- 站点地图 XML 文件 (sitemap), 1199-1200
+- 站点导航 (ASP.NET), 1198-1201
+- sitemap. 另请参见 站点地图 XML 文件
+- SiteMapPath 控件, 1162
+- SiteMapPath, 1199
+- sizeto 运算符, 152, 155-156, 323
+- 倾斜, 990
+- SketchFlow, 990
+- Skip(), 276, 285, 879, 1068, 1071
+- SkipTakeWindow (权限集), 563
+- SkipWhile(), 276, 286
+- Sleep(), 492, 499, 1050
+- Slider 控件, 995
+- 智能客户端应用程序, 21, 380, 407, 409, 985, 1117, 1385
+- SmartCab Cab 项目, 412
+- "智能指针" 类, 718, 719
+- SMTP, 652, 653, 656, 657, 658
+- SmtpClient 类, 656, 657-658
+- sn -k mykey.snk, 447, 449
+- SoapFormatter 类, 625
+- SOAP (简单对象访问协议), 1281
+- Socket 类, 656-661, 665-666
+  - 客户端控制台应用程序和, 663-664
+  - 服务器控制台应用程序和, 662-663
+  - Socket 服务器 (用于 Quote 服务), 670, 671, 677

@@ -1,0 +1,116 @@
+virtual table (vtable), 697, 698
+VirtualDirectory, 419
+visibility modifiers, 66, 99
+Visual Basic, 6, 5, 8, 16, 18, 19
+COM Basic, 18
+MTA and apartment creation and, 702
+MTAas, 700
+Visual Basic 2010
+CLS-compliant code and, 9
+.NET Framework, and, 3
+Visual Basic.NET, 5, 61, 62, 100
+Visual C#, 986
+Visual C# 2008, .NET Framework and, 5–6
+Visual InterDev, 18
+Visual Studio Manager, 1026–1029
+Visual Studio 2010, 373–406
+Add Service Reference, 1304, 1305
+refactoring, 467
+Aggregate template, 966
+Build Deploy Project menu, 963
+Class View window, 392–393
+code contracts and, 462
+command prompt, 24
+compiling
+from within environment, 374–375
+unsafe code, 319
+Conversion Wizard, 376
+debugging in, 375, 398–401
+deploying and, 397–398. See also deployment
+deployment and, 374, 388
+Design View window, 388–391
+document window, 376, 398, 402, 405
+editors, 422–427
+features, 373–375
+folding editor, 386–388
+IntelliSense, types, 408, 412
+IntelliSense, 44, 60, 115, 374, 375, 388, 709, 1128,
+1155, 1157, 1189, 1234, 1239
+language inheritance, 385
+localization and, 384–391
+MSBuild documentation and, 375
+multi-targeting .NET Framework 4 with, 375,
+403–404
+Object Browser window, 393
+projects
+building, 394–398
+coding, 386–394
+creating, 378–386
+deployment, 408, 412
+dialog boxes for, 424
+files in, 382–383
+setup, 412
+types, 383–386
+exceptions, 379–381
+Properties window, 391–392
+refactoring with, 401–403
+Server Explorer, 476, 484, 486, 683, 684
+
+Server Explorer window, 393–394, 1170
+supporting windows, 374
+text editor, 373–374
+Update Wizard, 376
+Visual Studio 2010, 374, 375
+WF applications in, 405–406
+WPF applications in, 404–405
+VisualBrush, 993–994
+visuals, printing, 1092–1093
+VisualStateManager/MainWindow.xaml, 1029
+VisualStateModel, 1027, 1028, 1029
+void pointers, 321
+voltage levels, 657
+VolumeSeparatorChar, 775
+vtable (virtual table), 697, 698
+
+# W
+
+W3C (World Wide Web Consortium)
+DOM Level 1, DOM Level 2, 904, 913
+XML 1.0 namespace recommendations, 906, 912
+XML standards support (in .NET), 904
+XmiDocument, 905
+XQuery and, 977
+W3SVC service, 705
+WCF
+syndication, 495–494, 495, 522–523
+WaitAny, 522, 527, 1314
+WaitHandle class, 515, 522, 526, 527, 1314
+warning, 57
+WAS (Windows Activation Services), 1287, 1302, 1303,
+1304
+watch windows, 375, 399–400
+WCF (Windows Communication Foundation),
+20, 1279–1308. See also Message Queuing;
+syndication; WCF Data Services; Workflow 4
+binding, and, 1300–1302
+client applications, 1304–1305
+contracts in, 1280
+contracts and, 1291–1294
+Course Order application and, 1378–1384
+custom service hosts, 1287
+encryption, 545
+features of, 1280
+IIS and, 1302–1304
+IIS and, 1302, 1303
+JSON and, 1282
+mapped-memory files and. See mapped-memory files
+markup extensions with, 744
+Message Queuing and, 1378–1385
+metadata and, 637
+overview, 1279–1282
+REST and, 1281, 1282
+service implementation, 1294–1299
+simple Windows client (RoomReservation service),
+1282–1291
+SOAP and, 1281
+StateService sample, 1295–1299

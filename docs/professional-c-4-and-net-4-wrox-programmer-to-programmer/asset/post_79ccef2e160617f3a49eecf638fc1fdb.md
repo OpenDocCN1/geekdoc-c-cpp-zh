@@ -1,0 +1,327 @@
+
+- "DLL Hell," 21, 459
+- DllImport, 100, 317, 633, 723, 724
+- extern modifier, 100
+- memory buffers, 724
+- DLR (Dynamic Language Runtime), 295, 305
+  - CLR and, 295
+  - open-source version of, 295
+  - ScriptRuntime, 300–302
+  - Silverlight and, 295
+- Doc class, 652
+- DocType property
+  - DNS lookup example, 655–656
+  - DnsLookupResolver, 655
+  - DnsPermission, 562
+- DockPanel, 1001
+- Document Object Model. See DOM
+- documentation (Visual Studio), 376, 398, 402, 405
+- DocumentManager class, 238
+- DocumentManager/Document.cs, 115
+- DocumentManager/DocumentManager.cs, 114, 115
+- DocumentManager/Program.cs, 116
+- DocumentManager.csproj, 114, 115, 116
+- documenting
+  - WPF, 1072–1074
+  - anchor to blocks, 1083–1084
+  - Block elements, 1080–1081
+  - fixed documents, 1075, 1086–1089
+  - flow documents, 1075, 1085
+  - fonts, 1075–1077
+  - images, 1077–1080
+  - lists, 1081–1082
+  - printing, 1091–1093
+  - tables, 1082–1083
+  - text elements, 1075–1084
+  - TextEffect, 1077–1078
+  - XPS documents, 1089–1091
+- DocumentViewer, 1086, 1091
+- DoEvents, 1119
+- DoLongTask(), 540, 541
+- DOM (Document Object Model), 903, 1219. See also
+  - XML DOM
+  - Ajax and, 1219
+  - Level 1/Level 2, W3C and, 904, 913
+  - .NET Framework and, 913–917
+  - XmlNode and, 905, 906, 913, 915, 917, 928, 974
+  - XmlNodeList and, 903, 913, 915
+  - XmlReader and, 904, 943
+- DotnetClient/Program.cs, 708, 712
+- DotnetServer/DotnetServer.cs, 714, 717, 720
+- double, 34
+- double quotation marks (")
+  - escape sequence for, 35
+  - regular expressions and, 37
+- DoubleMain.cs, 48–49
+- do...while loops, 42
+- DownloadData(), 639, 642
+- DownloadFile(), 638
+- downloading files (with WebClient class), 638–639
+- DrawingBrush, 992–993
+- drive information, 800–802
+- DriveInfo class, 777, 800, 801
+- DriveType enumeration, 801
+- DropDownList, 1160
+- DRT (Distributed Routing Table), 1345–1346
+- DSA algorithm, 554
+- DTC (Distributed Transaction Coordinator), 611, 616
+- dual interfaces, 697–698
+- duplex communication, 1301, 1306–1308
+- durability (ACID), 607. See also ACID
+- Duration (Timeline property), 1022
+- DOWords, 320
+- dynamic (ASP.NET), 1243, 1251–1259, 1274.
+  - See also ASP.NET MVC; routing
+  - ASP.NET MVC and, 1243
+  - controls, 1162, 1163
+  - templates, 1251, 1257
+  - directories, 1257
+- Dynamic Data Entities Web Site, 380, 1251
+- Dynamic Data Web Site, 380, 1251
+- dynamic language runtime. See DLR
+  - creation, 1251–1255
+  - adding data source, 1252
+  - choosing data access model, 1251–1252
+  - creating tables, 1252–1253
+  - CSS and, 1254, 1255
+  - customizing, 1255–1259
+  - DynamicValidator and, 1164
+  - LINQ to SQL and, 1251, 1252, 1256, 1260, 1261,
+    1262, 1274
+- Dynamic HTML (DHTML), 18, 1220, 1221
+- dynamic language
+  - COM binder and, 709
+  - Foo property and, 755
+  - reflection and, 754
+- dynamic language extensions, 295–305
+  - COM interop with, 709
+  - DLR Scripting Runtime and, 300–302
+- Dynamic Language Runtime. See DLR
+- dynamic programming, 295, 305
+- dynamic resources (WPF), 1005–1006
+- dynamic type, 296–300, 305
+  - HelloWorld example, 297–300
+  - IL and, 297–299
+  - limitations of, 297
+- DynamicAssembly/CodeDriver.cs, 438–440, 444
+- DynamicAssembly/CodeDriverInAppDomain.cs, 444
+- DynamicAssembly/DynamicAssemblyWindow.xaml.cs, 440, 444
+- Dynamic.cs, 297, 298
+- DynamicDotNetClient/Program.cs, 709
+- DynamicHyperLink, 1160
+- DynamicObject, 302–304
+- DynamicPartitionerForArray.TSource, 290
+- Dynamic/Program.cs, 296, 303
+- DynamicResource, 1006, 1007
+- DynamicValidator, 1164, 1257
+
+### E
+
+- eager loading (of relationships), 876
+- early binding, 21, 698
+- ease functions, 1023, 1025, 1099, 1100
+- EaseOfUse property, 1026
+- Easy Config, 1346
+- ECDiffieHellman, 554, 556, 557, 558
+- ECDiffieHellmanCng, 554, 557, 558
+- ECDSA algorithm, 554–555
+- echo service, 661
+- EDM (Entity Data Interchange), 19
+- Edit(), 1262, 1273–1274
+- EditItemTemplate, 1177
+- editor application (WPF example), 1398–1403
+- EditorDemo/App.xaml.cs, 1400
+- EditorDemo/CurrentFile.cs, 1399
+- EditorDemo/Window.xaml.cs, 1401
+- EditorDemo.csproj, 1399
+- editors, Visual Studio 2010, 422–427
+- EditorZone, 1211
+- EDM (Entity Data Model), 862, 866, 885, 975, 1102,
+  1164, 1262, 1282, 1390
+  - ADO.NET Entity Data Model, 862
+  - Designer, 864
+  - Silverlight networking example, 1102
+- E/e (scientific / exponential) format, 52, 213
+- F# programming language, 461
+- Electronic Data Interchange (EDI), 19
+- element name (query operator category), 276
+- ElementAt, 276
+- ElementAtOrDefault, 276
+- Elements(), 293
+- elf, 56–57
+- Ellipse class, 987
+- Ellipsis, 988
+- #if, 56–57
+- else if statements, 38
+- else statements, 37, 38. See also if statements
+- ElseIf.cs, 38
+- e-mail. See application-to-application communication,
+  1358. See also Message Queuing
+- EmissiveMaterial, 1030
+- Empty(), 276, 288, 289
+- EmptyDataTemplate, 1178
+- EmptyItemTemplate, 1178
+- EnableViewState property, 1178
+- Encapsulation class, 461
+- encryption, 522–558, 568
+  - CLR classes and, 969, 980
+  - signature and, 554–556
+  - System.Security.Cryptography classes, 553, 554, 555,
+    556
+  - Wcf, 554, 555
+- EndEdit, 837, 838, 839
+- EndExecute(), 1109
+- EndGetResponse(), 642
+- #endif, 56–57
+- EndInvoke(), 494
+- EndOfStreamException, 353
+- EnsureCreated, 574
+- EntityConstraint, 387, 1120
+- EnforceConstraints property, 844, 856
+- enrich methods (Transaction class), 611
+- EnlistDurable(), 611, 626
+- EnlistPromotableSinglePhase(), 611
+- EnlistVolatile(), 611, 626
+- Entity, 236, 237, 238, 262, 263, 265
+- EntityClient, 464, 465
+- Ensures(), 464, 465
+- EnsuresOnThrow<TException>, 464
+- Enterprise Manager (SQL Server), 858
+- Enterprise Services (online Chapter 51), 609, 610–611
+  - Auto-generated attribute and, 610, 1294
+  - automatic transactions, 610, 611, 636, 1279
+  - WCF and, 1303, 1308
+- entity classes (ADO.NET Entity Framework), 868–871
+  - attaching/detaching, 872–873
+  - change tracking, 880–881
+  - LINQ to Entities, 883–884
+  - relationships, 873–876
+  - storing changes, 882–883
+- Entity Client, 866–867
+- Entity Data Model. See ADM
+- Entity Data Model. See ADO.NET Entity Framework
+- Entity SQL, 862, 867–868
+- EntityCommand, 862, 866
+- EntityConnection, 862, 866, 871
+- EntityDataReader, 862, 866, 867
+- EntityDataSource, 1162
+- EntityException, 870, 871, 875, 881
+- EntityParameter, 866
+- Entries property, 477
+- EntryPoint, 724
+- Enumerable class, 272, 273, 275, 288, 289, 291, 294.
+  - See also extension methods; query operators
+- EnumerationExpressionParser.cs, 277, 278, 281,
+  283, 287
+- enumerations, 44–45, 140–146. See also specific enumerations
+  - foreach statement and, 140, 141
+  - naming conventions, 60–63
+  - underlying type and return and, 145–146
+- Enum.Parse(), 45
+- EnvironmentPermission, 562
+- equality
+  - comparing reference types for equality, 162–163
+  - comparing value types for equality, 163
+  - Equals(), 84–85. See also comparison operators
+  - ReferenceEquals() and, 84, 162, 163
+  - static, 162
+  - virtual, 162
+- #error, 57
+- Error Reporting. See Windows Error Reporting
+- ErrorProvider component, 1135–1136
+- errors, 531. See also exceptions
+  - COM, 700
+  - StateServer, 700
+  - static service sample and, 1298–1299
+- escape sequences, 35, 218, 221
+- Eve/Bob(Alice (encryption example), 553
+- event bubbling. See events
+- event keyword, 470
+- event keyword, 202–203
+- Event Log service, 668
+- event logging, 461, 475–483, 692–693
+  - architecture, 476–477
+  - classes, 477–478
+  - message resource files, 479–483
+  - viewing event entries, 479
+- event manager classes, 204
+- event publisher, 200–201
+- event source, 478–479
+- event triggers, 1020, 1023–1025
+- Event Viewer, 461, 475, 476, 477, 478, 482, 483
+- event-based asynchronous component, 539–543
+- event-based asynchronous pattern, 534–543, 1106, 1109, 1293
+- event-booking example (ASP.NET server control), 1164–1169
+  - updating, 1169–1175
+- EventHandler<T>, 201, 202
+- event-handling architecture (COM), 701
+- EventLog class, 475, 477–479, 482
+  - members, 477–478
+- EventLogDemo/EventLogDemoMessages.mc, 481
+- EventLogDemo/EventLogDemo.cs, 478, 479, 483
+- EventLogEntry, 477
+- EventLogInstaller, 475
+- EventLogPermission, 562
+- EventLogTraceListener, 470, 475, 477
+- EventManager, 738
+- EventNavigator (Silverlight Navigation Application), 1097
+  - creation, 1097
+  - navigation, 1097–1101
+  - tables, 1102
+- EventRegistrationDataService, 1107, 1108
+- EventRegistrationDataService.xaml.cs, 1109, 1110
+- events, 67, 184, 200–205. See also delegates; Lambda expressions
+  - bubbling, 201, 736–739
+  - delegates and, 183, 184, 200
+  - .NET Framework and, 701
+  - synchronizing and, 526–529
+  - tunneling, 201, 736–739
+  - weak, 203–205
+- EventSample/Calculator.cs, 528
+- EventSample/Program.cs, 526, 527, 529
+- EventSourceCreationData, 478–479
+- EventsSample/CarDealers.cs, 200
+- EventsSample/Customer.cs, 202
+- EventsSample/MainForm.cs, 202
+- EventTypeFilter, 472
+- Everything (permission set), 564
+- Except(), 276, 283, 878
+- exception, 55
+- exceptions, 352–353
+  - user-defined, 362–369
+- exception handling, 351
+- exceptions, 13, 351–369
+  - C++ and, 351
+  - catching, 353–359
+  - class library code for, 352, 353
+  - debugging and, 400–401
+  - exceptional circumstances for, 355, 356, 359
+  - nested try blocks and, 360–362
+  - .NET Framework and, 700
+  - One() and, 195
+  - parameters and, 351
+  - throwing, 354
+  - unhandled, 360
+  - user-defined, throwing, 364–367
+- ExecutablePath, 1118
+- ExecutionPath, 1312
+- ExecuteCommand(), 690
+- ExecuteNonQuery(), 690
+- ExecuteNonQuery(), 826–827, 830, 832
+- ExecutePermissions(), 418
+- ExecuteReader(), 826, 827, 822, 833
+- ExecuteScalar(), 826, 827, 827, 828, 829
+- ExecuteXmlReader(), 826, 828–829, 860
+- Execution (permission set), 563
+- execution process (.NET Framework), 21–22
+- Exists(), 469
+- existential property, 773
+- Exit(), 419
+- ExitThread(), 1119
+- Expander control, 997
+- ExpandDemo/MainWindow.xaml, 997
+- ExpandoObject, 304, 741
+- explicit casting, 139–161, 172–173. See also explicit conversion, 139–161
+- ExplicitCapture, 220
+- exponential format ({E}, 52, 213
+- Export attribute, 748, 750, 754, 757, 759, 762

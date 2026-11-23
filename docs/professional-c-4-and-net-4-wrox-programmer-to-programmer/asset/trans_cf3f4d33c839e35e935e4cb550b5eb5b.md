@@ -1,0 +1,323 @@
+
+- SocketPermission, 563
+- SolicitColdCall, 362, 363, 365, 367, 369
+- SolicitColdCall.cs, 365, 367
+- SolidColorBrush, 991
+- 解决方案资源管理器, 384, 385, 386
+- 解决方案属性页对话框, 413
+- 解决方案
+  - 定义, 383
+  - 项目, v, 383–386
+
+- Sort(), 361–362
+- sort(), 136, 190, 191, 234, 235, 271
+- 排序字典, 254
+- 排序列表, 246–247
+- SortedDictionary<TKey, TValue>, 254, 265, 266
+- SortedListSample/Program.cs, 247
+- SortedList<TKey, TValue>, 246, 247, 254, 265, 266
+- SortedSets, 262
+- 排序, 1, 253, 265, 266
+  - 数组元素, 136–139
+  - 区域性和, 578–579
+  - 元素 (在列表中), 234–235
+  - FindIndex 示例, 378
+  - 排序运算符 (查询运算符类别), 275, 279–280
+
+- SortingDemo/Program.cs, 578
+- SortingSample/Person.cs, 137, 138
+- SortingSample/Program.cs, 136, 137, 138, 139
+- 源代码, 1362
+- Source 属性, 378
+- EventLog 类, 478
+- System.Exception, 359
+- SourceFiles(), 478
+- Source 属性, 972
+- sp_prefix, 859
+- 特殊文件夹, 1407
+- SpecialFolder 枚举, 1407
+- Specialization/Program.cs, 127
+- 特化
+  - 特殊区域性方法和, 126–128
+- 特殊区域性, 571
+- SpecularMaterial, 1030
+- SpeedExport, 761, 762
+- SpeedExportAttribute, 761
+- SpeedRatio, 1022
+- SpinLock 结构体, 522
+- 自旋锁, 装箱, 424
+- Split(), 208
+- SplitContainer 控件, 1139
+- SQL Server, 955–980. 另请参阅 T-SQL
+  - AdventureWorks 数据库也, 955, 965, 967, 970
+  - CLR 和, 955–980
+  - 连接管理器, 669
+  - 数据类型, 818
+  - 企业管理器, 858
+  - 与...的密钥生成, 857–858
+  - 作为 .NET 运行时宿主, 956–957
+  - 专业 Microsoft SQL Server 2008 编程, 955
+  - 提供程序, 832, 834, 860
+  - 提供程序类, 858
+  - 查询分析器, 851, 857
+  - 安全性和, 956
+  - 存储过程, 967–969
+  - System.Data.Sql, 818, 822
+  - System.Data.SqlClient, 818, 822, 866, 957, 968, 969
+  - System.Data.SqlTypes, 818
+  - 与...的 UDTs, 963
+  - 用户定义函数和, 969–970
+  - XML 数据类型和, 977–980
+- SqlClientPermissionAttribute, 852
+- SqlCommand, 495, 599, 819, 852, 963, 967, 968
+- SqlCommandBuilder, 819
+- SqlConnection, 819
+- SqlContext, 957, 968, 971
+- SqlCoordinate, 958–964
+- SqlDataAdapter, 819, 849
+- SqlDataReader, 819
+- SqlDataRecord, 957, 971
+- SqlDataSource, 1162
+- SqlFunctionAttribute, 957
+- SqlParameter, 819
+- SqlPipe, 957, 967, 968
+- SqlTriggerAttribute, 957
+- SqlSamplesUsingAdventureWorks/CalcHash.cs, 969
+- SqlSamplesUsingAdventureWorks/GetCustomerOrdersCLR.cs, 968
+- SqlSamplesUsingAdventureWorks/InsertContact.cs, 971
+- SqlSamplesUsingAdventureWorks/SampleSum.cs, 966
+- SqlTransaction, 819
+- SqlTrigger, 970
+- SqlTriggerAttribute, 957
+- SqlTypes 命名空间, 957, 971
+- SqlTypes.SqlCoordinate.cs, 960
+- SqlUserDefinedAttribute, 957
+- SqlUserDefinedType, 960
+- 方括号
+  - 转义序列和, 221
+  - 模式序列, 230
+- SSDL (存储架构定义语言), 861, 863, 864, 865, 867, 884
+- SSDP (简单服务发现协议), 1345
+- 堆栈指针, 308, 309, 310, 320
+- stackalloc 命令, 329–330
+- 基于堆栈的数组, 329–331
+- Stack 类, 239–240, 352, 353
+- StackPanel, 999–1000
+- 堆栈, 240–241
+  - 作为 LIFO 容器, 240
+  - 在其上的内存分配, 308–311
+  - 值类型和, 8, 32, 308–309
+- StackSample/Program.cs, 241
+- Stack<T>, 240, 265
+- StackTrace, 395
+- Start(), 16, 184, 238, 329
+- 启动任务, 501–502
+- StartType 属性 (ServiceInstaller 类), 682
+- StartupPath, 1119
+- STA (单线程单元), 699, 710, 718, 719
+- 在 ASP.NET 中启动线程, 1131
+- StateService 类, 1296
+- StateService 示例 (WCF), 1295–1299
+  - 客户端应用程序和, 1297–1298
+  - 错误处理, 1298–1299
+- static (修饰符关键字), 84, 100
+- 静态类, 84
+- 静态构造函数, 75–77
+- static Equals(), 162
+- 泛型类的静态成员, 117–118
+- StaticClass, 297, 298
+- StaticDemo<T>, 117, 118
+- StaticDemo1<T>, 118
+- StaticPartitioner 类, 744
+- StaticPartitionerForArrayTypeSource, 290
+- StaticResource, 1006, 1007
+- StaticResourceExtension, 741, 742
+- Status (ServiceController 类), 685
+- StatusBarItem, 995
+- stderr 流, 784
+- stdin 流, 784
+- Stop(), 649
+- 存储架构定义语言。另请参阅 SSDL
+- 存储过程
+  - 调用, 829–832
+  - 返回输出参数, 831–832
+  - CLR, 967–969
+  - 作为命令, 825
+  - 在数据适配器中, 851
+  - 返回, 859–860
+  - sp_prep 和, 859
+  - SQL Server 和, 967–969
+  - 触发器作为, 970–972
+  - T-SQL, 956, 967–969
+- StoredProcedure, 826
+- StoredProc.cs 文件, 831
+- storedProc.sql, 830, 831, 851, 857, 858
+- 存储实体更改, 882–883
+- Stream 类, 787
+- StreamReader 类, 365, 366, 639, 660, 662
+  - 构造函数和, 794–795
+  - 在流相关类层次结构中, 788
+  - ReadToEnd 示例, 794
+  - ReadWriteText 示例, 797–799
+- 流, 353, 774, 787–788
+  - 缓冲, 788–789
+  - EndOfStreamException 和, 353
+  - 从中读取, 787
+  - 流相关类 (层次结构), 787–788
+- StreamWriter, 787
+  - 构造, 796–797
+  - 在流相关类层次结构中, 788
+  - ReadWriteText 示例, 797–799
+- String 类 (System.String), 35, 208–209
+  - 方法 (列表), 208
+- 字符串连接运算符 (+), 151
+- 字符串类型 (引用类型), 35, 36–37
+- StringBuilder (System.Text.StringBuilder), 207, 210–212
+  - 方法, 210
+  - 方法, 211–212
+- StringCollection, 230, 211
+- StringCollection, 230, 797
+- StringEncoder.cs, 209
+- StringExample.cs, 36
+- String.Format, 86
+- StringInfo, 57
+- 字符串
+  - 生成, 207–212
+  - 生成, 207, 209–212
+  - 格式, 52, 212–217
+  - 格式化过程 (图示), 215
+  - 作为不可变类型, 36, 70, 209
+  - 正则表达式和, 218. 另请参阅 正则表达式
+  - Unicode 字符和, 37
+- 强类型数据, 8–13
+  - C# 和, 157
+  - II, 8–13, 157
+  - 不可变性和, 8–9, 157
+  - XML 数据类型, 979–980
+- 强名称工具, 447
+- 强名称, 15, 445–448
+  - 创建, 447–448
+  - 区域性和, 448
+  - 延迟签名, 446
+- 强类型 XML, 979–980. 另请参阅 强类型数据
+- StronglyTypedResourceBuilder, 583, 584
+- StructLayoutAttributes, 334
+- 结构体, 80–82
+  - 类, 65–66, 81–82, 90
+  - 构造函数, 82
+  - 字段和, 81
+  - 继承和, 82, 90
+  - 托管堆和, 80, 87
+  - new 关键字和, 66
+  - 传递给, 323–324
+  - 作为值类型, 81–82
+- StructuralComparison/Person.cs, 147–148
+- StructuralComparison/Program.cs, 148, 149
+- StructuralObject, 870, 881
+- 结构作用域, 308
+- Students 表, 607
+- Style 类, 1008
+- 样式 (WPF ItemsControl), 1003–1004. 另请参阅 资源
+  - ButtonTemplate 和, 1003–1004
+  - 资源, 和, 1004
+- StylesAndResources/App.xml, 1003, 1005, 1008
+- StylesAndResources/MainWindow.xaml, 1003, 1005
+- StylesAndResources/ResourceDemo.xaml, 1006, 1008
+- Styles.xaml, 1008
+- StyleSheetTheme, 1206
+- Subject (项目属性), 415
+- SubKeyCount, 810
+- Subset(), 144
+- Substring(), 144 控件, 1162
+- Subtypes[,], 208, 222
+- 减去指针, 323
+- SUM, 964, 965
+- Sum(), 276, 286
+- 摘要, 54
+- SupportAssemblies, 140
+- 支持合同 (Visual Studio 2010), 374
+- SupportPhone, 415
+- SupportsWhatsNewAttribute, 338, 339, 345
+- SupportURL, 415
+- svcutil.exe, 1290
+- svcutil /t:metadata, 1304, 1305, 1329
+- Swap<T>(,), 124
+- switch 语句, 39–40
+  - default 关键字和, 114
+- 开关 (跟踪开关), 467, 469
+- 对称密钥算法, 554
+- 对称密钥, 552–554
+- SynchronizationSamples.cs, 515, 519
+- SynchronizationSamples/lock.cs, 515, 519
+- SynchronizationSamples/Program.cs, 516, 521
+- SynchronizationSamples/SharedState.cs, 515, 518, 519, 520
+- 同步编程
+  - 与异步编程相比, 1357
+  - 与消息队列相比, 1357–1358, 1362
+- 内容聚合, 1387–1395
+  - API, 1389, 1390, 1394
+  - Atom 格式, 866, 1387, 1388, 1390, 1394
+  - RSS 2.0 格式, 1387, 1388, 1390, 1393, 1394, 1390
+  - System.ServiceModel.Syndication, 1387–1388, 1391, 1394
+  - WCF 和, 1387
+  - Syndication Feed (示例), 1388–1390
+  - Syndication Feed (示例), 1390–1394
+  - Syndication 服务库模板, 1390
+  - SyndicationCategory, 1388
+  - SyndicationContent, 1388
+  - SyndicationElementExtension, 1388
+  - SyndicationFeed, 1388
+  - SyndicationFeedFormatter, 1388
+  - SyndicationItem, 1388
+  - SyndicationLink, 1388
+  - SyndicationLink, 1388, 1388
+  - SyndicationPerson, 1388
+  - SyndicationReader/SyndicationReader.xml, 1390
+  - SyndicationReader/SyndicationReader.xml.cs, 1389
+  - SyndicationService1/Feed1.cs, 1391, 1393
+- 语法
+  - 数组, 指针和, 331
+  - base::MethodName(), 93
+  - C#, 25–26
+  - Java, 25, 49
+  - 属性, 419–420
+  - XAML, 728–732
+- sysglob, 601, 602
+- Sys.Services.AuthenticationService, 1241
+- Sys.Services.ProfileService, 1241
+- Sys.Services.RoleService, 1241
+- 系统访问控制列表 (SACL), 559
+- 系统帐户, 1363
+- System.Activities, 734, 1316
+- System.Activities.Core.Presentation.dll, 1312
+- System.Activities.Debugger, 744
+- System.Activities.dll, 1312
+- System.Activities.DurableInstancing, 1327
+- System.Activities.Presentation.Hosting, 1312
+- System.Activities.Presentation.View, 1319
+- System.Activities.Statements, 728
+- System.ApplicationException, 353
+- System.Attribute, 334
+- System.Byte, 35
+- System.Byte, 35
+- System.Char, 35
+- System.Collections, 108
+- System.Collections.ArrayList, 108
+- System.Collections.Generic, 225, 262, 290
+- System.Collections.Generic, 108, 109, 578
+- System.Collections.Specialized, 797
+- System.Colors, 1005
+- System.ComponentModel, 536, 586, 731, 870
+- System.ComponentModel.Composition, 747, 750, 765
+- System.ComponentModel.Design.Installer, 680
+- System.Converter, 176, 357
+- System.Core, 253, 273, 294
+- System.Data 命名空间, 818, 842, 860, 862
+  - 其中的共享类, 818
+- System.Data.Common, 818, 819, 862, 1129
+- System.Data.Common.DbTrees, 862
+- System.Data.DataCommon, 832
+- System.Data.EntityClient, 818, 862
+- System.Data.Entity.Design, 862
+- System.Data.Linq.SqlClient, 818
+- System.Data.Objects, 862, 870
