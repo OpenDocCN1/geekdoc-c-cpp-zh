@@ -1810,6 +1810,7 @@
 +   [C++ 问题解决 第十版](docs/problem-solving-with-c-tenth-edition/README.md)
 +   [C++ 问题解决 第10版全球版](docs/problem-solving-with-c-tenth-edition-global-edition/README.md)
 +   [SAS PROC DOCUMENT 示例](docs/proc-document-by-example-using-sas/README.md)
++   [Proc Sql：超越基础 Sas 使用指南](docs/proc-sql-beyond-the-basics-using-sas-beyond-the-basics-using/README.md)
 +   [PROC SQL：超越 SAS 使用基础，第二版](docs/proc-sql-beyond-the-basics-using-sas-second-edition/README.md)
 +   [PROC TEMPLATE 简明指南：SAS 用户指南](docs/proc-template-made-easy-a-guide-for-sas-users/README.md)
 +   [Unity and C# 程序化世界构建](docs/procedural-world-building-with-unity-and-c/README.md)
