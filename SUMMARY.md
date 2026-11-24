@@ -2015,6 +2015,7 @@
 +   [Python 入学者指南：1周学会 Python 速成指南（编码、编程、Web 编程、程序员）](docs/python-for-beginners-a-crash-course-guide-to-learn-python-in/README.md)
 +   [人人学 Python](docs/python-for-everyone/README.md)
 +   [针对孩子的 Python 入门指南](docs/python-for-kids-for-dummies/README.md)
++   [科学计算与人工智能的 Python](docs/python-for-scientific-computing-and-artificial-intelligence/README.md)
 +   [软件设计的 Python：如何像计算机科学家一样思考](docs/python-for-software-design-how-to-think-like-a-computer-scie/README.md)
 +   [Python 取证：数字取证技术发明与共享的工作台](docs/python-forensics-a-workbench-for-inventing-and-sharing-digit/README.md)
 +   [Python 入门指南](docs/python-from-the-very-beginning/README.md)
