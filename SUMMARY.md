@@ -1988,6 +1988,7 @@
 +   [C 与 Cpp 编程 (C++)](docs/programming-with-c-and-cpp-c/README.md)
 +   [C 编程与数据结构入门指南](docs/programming-with-c-and-introduction-to-data-structures/README.md)
 +   [C++20 编程：概念、协程、范围及更多](docs/programming-with-c20---concepts-coroutines-ranges-and-more/README.md)
++   [C++20 编程：概念、协程、范围及更多](docs/programming-with-c20-conceptes-coroutines-ranges-and-more/README.md)
 +   [C++20 编程：概念、协程、区间及更多（2024 更新版）](docs/programming-with-c20-concepts-coroutines-ranges-and-more-upd/README.md)
 +   [Haiku 编程](docs/programming-with-haiku/README.md)
 +   [STM32 编程：Nucleo 开发板与 C/C++ 入门指南](docs/programming-with-stm32-getting-started-with-the-nucleo-board/README.md)
