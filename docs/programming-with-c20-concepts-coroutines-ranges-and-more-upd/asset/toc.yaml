@@ -1,0 +1,326 @@
+level_changes:
+- line: 144
+  before: 2
+  after: 1
+- line: 157
+  before: 3
+  after: 2
+- line: 241
+  before: 3
+  after: 2
+- line: 260
+  before: 3
+  after: 2
+- line: 401
+  before: 2
+  after: 3
+- line: 794
+  before: 2
+  after: 3
+- line: 798
+  before: 2
+  after: 3
+- line: 836
+  before: 2
+  after: 3
+- line: 1300
+  before: 2
+  after: 1
+- line: 1302
+  before: 2
+  after: 1
+- line: 1306
+  before: 3
+  after: 2
+- line: 1350
+  before: 3
+  after: 2
+- line: 1538
+  before: 2
+  after: 3
+- line: 1602
+  before: 2
+  after: 3
+- line: 1739
+  before: 2
+  after: 3
+- line: 1745
+  before: 2
+  after: 3
+- line: 1827
+  before: 2
+  after: 3
+- line: 1941
+  before: 3
+  after: 2
+- line: 2127
+  before: 1
+  after: 2
+- line: 2358
+  before: 2
+  after: 1
+- line: 2365
+  before: 3
+  after: 2
+- line: 2802
+  before: 2
+  after: 3
+- line: 2853
+  before: 2
+  after: 3
+- line: 2894
+  before: 2
+  after: 3
+- line: 2919
+  before: 2
+  after: 3
+- line: 2942
+  before: 3
+  after: 2
+- line: 2950
+  before: 2
+  after: 1
+- line: 2952
+  before: 2
+  after: 1
+- line: 2956
+  before: 3
+  after: 2
+- line: 2960
+  before: 4
+  after: 3
+- line: 3010
+  before: 3
+  after: 2
+- line: 3023
+  before: 4
+  after: 3
+- line: 3035
+  before: 4
+  after: 3
+- line: 3259
+  before: 1
+  after: 3
+- line: 3261
+  before: 1
+  after: 3
+- line: 3273
+  before: 2
+  after: 1
+- line: 3275
+  before: 2
+  after: 1
+- line: 3277
+  before: 3
+  after: 2
+- line: 3283
+  before: 3
+  after: 2
+- line: 3442
+  before: 2
+  after: 3
+- line: 3462
+  before: 2
+  after: 3
+- line: 3468
+  before: 2
+  after: 3
+- line: 4102
+  before: 2
+  after: 3
+- line: 4129
+  before: 2
+  after: 1
+- line: 4131
+  before: 3
+  after: 1
+- line: 4147
+  before: 3
+  after: 2
+- line: 4432
+  before: 2
+  after: 3
+- line: 4491
+  before: 2
+  after: 3
+- line: 4499
+  before: 2
+  after: 3
+- line: 4592
+  before: 2
+  after: 3
+- line: 4599
+  before: 2
+  after: 3
+- line: 4795
+  before: 2
+  after: 1
+- line: 4797
+  before: 2
+  after: 1
+- line: 4801
+  before: 3
+  after: 2
+- line: 4840
+  before: 2
+  after: 3
+- line: 5030
+  before: 2
+  after: 3
+- line: 5108
+  before: 2
+  after: 3
+- line: 5143
+  before: 2
+  after: 3
+- line: 5279
+  before: 2
+  after: 3
+- line: 5305
+  before: 2
+  after: 1
+- line: 5307
+  before: 3
+  after: 1
+- line: 5311
+  before: 3
+  after: 2
+- line: 5345
+  before: 3
+  after: 2
+- line: 5502
+  before: 2
+  after: 3
+- line: 5630
+  before: 3
+  after: 2
+- line: 5749
+  before: 2
+  after: 3
+- line: 5798
+  before: 2
+  after: 3
+- line: 5952
+  before: 2
+  after: 1
+- line: 5954
+  before: 3
+  after: 1
+- line: 5958
+  before: 3
+  after: 2
+- line: 6300
+  before: 2
+  after: 3
+- line: 6344
+  before: 2
+  after: 1
+- line: 6346
+  before: 2
+  after: 1
+- line: 6350
+  before: 3
+  after: 2
+- line: 6409
+  before: 3
+  after: 2
+- line: 6833
+  before: 2
+  after: 1
+- line: 6835
+  before: 2
+  after: 1
+- line: 6839
+  before: 3
+  after: 2
+- line: 6941
+  before: 3
+  after: 2
+- line: 6945
+  before: 4
+  after: 3
+- line: 6979
+  before: 2
+  after: 3
+- line: 7162
+  before: 3
+  after: 2
+- line: 7167
+  before: 2
+  after: 1
+- line: 7169
+  before: 3
+  after: 1
+- line: 7177
+  before: 3
+  after: 2
+- line: 7285
+  before: 3
+  after: 2
+- line: 7635
+  before: 2
+  after: 3
+- line: 7684
+  before: 2
+  after: 3
+- line: 7725
+  before: 2
+  after: 3
+- line: 7733
+  before: 2
+  after: 3
+- line: 7805
+  before: 2
+  after: 3
+text_changes:
+- line: 188
+  before: 1.1 C++14：变量模板
+  after: 1.1.1 C++14：变量模板
+- line: 223
+  before: 1.2 C++17：折叠表达式
+  after: 1.1.2 C++17：折叠表达式
+- line: 695
+  before: '1.3 C++17: constexpr if'
+  after: '1.12.3 C++17: constexpr if'
+- line: 794
+  before: '1.4 C++17: std::optional'
+  after: '1.12.6 C++17: std::optional'
+- line: 798
+  before: 1.12.3 条件析构函数
+  after: 1.12.4 条件析构函数
+- line: 836
+  before: 1.12.4 条件方法
+  after: 1.12.5 条件方法
+- line: 1039
+  before: 1.1.3.2 还有一件事，永远不要说“不”
+  after: 1.13.2 还有一件事，永远不要说“不”
+- line: 3361
+  before: 5.1 C++14：数字分隔符
+  after: 5.1.1 C++14：数字分隔符
+- line: 3370
+  before: 5.1.1 使用 iostreams 格式化股票指数
+  after: 5.1.2 使用 iostreams 格式化股票指数
+- line: 3468
+  before: 5.1.2 使用 printf 格式化股票指数
+  after: 5.1.3 使用 printf 格式化股票指数
+- line: 5030
+  before: '7.1 C++14: 泛型 lambda'
+  after: '7.4.1 C++14: 泛型 lambda'
+- line: 5034
+  before: 7.4.1 带模板头的 lambda
+  after: 7.4.2 带模板头的 lambda
+- line: 5051
+  before: 7.4.2 可变参数 lambda
+  after: 7.4.3 可变参数 lambda
+- line: 5108
+  before: 7.4.3 转发可变参数 lambda 参数
+  after: 7.4.4 转发可变参数 lambda 参数
+- line: 5143
+  before: '7.2 C++14: Lambda 初始化捕获'
+  after: '7.5.1 C++14: Lambda 初始化捕获'
+- line: 5798
+  before: 8.2 C++17：类模板参数推导
+  after: 8.4.1 C++17：类模板参数推导
+- line: 5892
+  before: 8.3 C++17：类模板参数推导指南
+  after: 8.4.2 C++17：类模板参数推导指南
