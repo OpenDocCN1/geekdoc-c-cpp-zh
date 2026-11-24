@@ -1909,6 +1909,7 @@
 +   [ANSI C 编程 第4版](docs/programming-in-ansi-c-4th-edition-4th-4th/README.md)
 +   [Ansi C 编程指南，第 8 版](docs/programming-in-ansi-c-8th-edition/README.md)
 +   [C 语言编程，第 8 版](docs/programming-in-ansic-8e/README.md)
++   [C 语言程序设计](docs/programming-in-c/README.md)
 +   [C 语言编程入门指南 (第2版)](docs/programming-in-c-2e-oxford-higher-education/README.md)
 +   [C语言编程入门指南，第3版](docs/programming-in-c-3e-3rd-edition/README.md)
 +   [C 语言程序设计（第4版）](docs/programming-in-c-4th-edition-developers-library/README.md)
