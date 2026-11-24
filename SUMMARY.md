@@ -1993,6 +1993,7 @@
 +   [C++20 编程：概念、协程、范围及更多](docs/programming-with-c20-concepts-coroutines-ranges-and-more/README.md)
 +   [C++20 编程：概念、协程、区间及更多（2024 更新版）](docs/programming-with-c20-concepts-coroutines-ranges-and-more-upd/README.md)
 +   [Haiku 编程](docs/programming-with-haiku/README.md)
++   [Miranda 编程](docs/programming-with-miranda/README.md)
 +   [STM32 编程：Nucleo 开发板与 C/C++ 入门指南](docs/programming-with-stm32-getting-started-with-the-nucleo-board/README.md)
 +   [Kinect for Windows 软件开发工具包 编程：为您的应用程序添加手势和姿态识别（开发者参考）](docs/programming-with-the-kinect-for-windows-software-development/README.md)
 +   [项目代码：Scratch 创建动画](docs/project-code-create-an-animation-with-scratch/README.md)
