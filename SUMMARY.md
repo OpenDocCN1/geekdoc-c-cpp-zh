@@ -1917,6 +1917,7 @@
 +   [C 语言编程分步指南](docs/programming-in-c-a-step-by-step-guide-to-programming-in-c/README.md)
 +   [C 语言编程：C 语言编程循序渐进指南 掌握基础 解锁编程潜能](docs/programming-in-c-a-step-by-step-guide-to-programming-in-c-ma/README.md)
 +   [C 语言编程](docs/programming-in-c-cover-title---includes-index/README.md)
++   [C 编程 EST-102 1](docs/programming-in-c-est-102-1/README.md)
 +   [工程与科学的 C++ 编程](docs/programming-in-c-for-engineering-and-science/README.md)
 +   [C++ 编程：面向对象特性：5（信息与计算机工程）](docs/programming-in-c-object-oriented-features-5-information-and-/README.md)
 +   [C++ 编程：面向对象特性（信息与计算机工程系列 5）](docs/programming-in-c-object-oriented-features-information-and-co/README.md)
