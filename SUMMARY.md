@@ -1946,6 +1946,7 @@
 +   [Java 与 JavaScript 编程初学者指南 – 一天学会 · 第2版](docs/programming-java-javascript-coding-for-beginners-learn-in-a-/README.md)
 +   [C 语言编程：初学者一周快速学会指南](docs/programming-language-c-a-step-by-step-guide-for-beginners-to/README.md)
 +   [编程语言探索指南](docs/programming-language-explorations/README.md)
++   [编程语言语用学](docs/programming-language-pragmatics/README.md)
 +   [C 语言编程](docs/programming-languages---c/README.md)
 +   [编程语言：原理与实践](docs/programming-languages-principles-and-practices/README.md)
 +   [编程语言：原理与实践（高级主题）](docs/programming-languages-principles-and-practices-advanced-topi/README.md)
