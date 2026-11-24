@@ -1,0 +1,7 @@
+on the Internet usually has a suggestion or comment—often within a few minutes. Parallax also offers many add-on devices, such as accelerometers, ultrasonic range sensors, GPS receivers, and an image sensor, that help bring projects and designs to fruition rapidly.
+
+Over the years I have worked with many types of processors, from early eight-bit devices to new ARM-based chips. But none of the chip suppliers has offered such a wide variety of practical educational information as Parallax offers for its processors. Anyone interested in the Propeller will find many articles, application notes, lab experiments, and manuals on the company's Web site to ensure they get off to a good start and maintain their interest and momentum as they learn more. I like the Parallax Propeller chip and have enjoyed working with it, although my coding skills are still somewhat basic. You'll like the Propeller, too, even if you only have a basic curiosity about how computer chips can easily control things in the real world. As you learn how to measure things such as voltage, temperature, sound, and so on, you'll get hooked. The Propeller chip is not only powerful and capable—it's easy and fun to work with.
+
+JON TITUS
+Friend of Parallax Inc. and microcomputer inventor
+Herriman, Utah

@@ -1,0 +1,11 @@
+**Tip:** The reason the Time method requires the address of a result variable instead of just returning its value is to make simultaneous measurements in other cogs possible with the same method call that works for sequential decay measurements.
+
+The potentiometer example in the on/off sensors section only returned a 1 or a 0. In this example, the potentiometer's analog range of motion is digitized into approximately 6000 different values, from 0 to just over 6000. A 0 measurement indicates that the dial is turned all the way counterclockwise, and 6000+ indicates all the way clockwise. The Parallax Serial Terminal in Fig. 4-17 indicates that the knob has been turned about 4000/6000, or two-thirds of the way clockwise. This digitized measurement represents the decay time in terms of 12.5 ns clock ticks. The RC Time object utilizes one of the cog's counter modules to take the measurement. Code in the object configures the counter module to count the number of clock ticks during which it detects a high signal (above 1.65V) applied to the I/O pin by the RC circuit. While the counter module counts clock ticks, the cog waits until it detects the RC circuit's transition from high to low. Then it copies the accumulated clock ticks from the counter module to the memory address that the parent object passed to the Time method. For example, the variable address was @Decay in Test Simple RCTIME.spin.
+
++   ✓ Try replacing the potentiometer with the photoresistor. Simply remove the potentiometer and plug the photoresistor into rows 28 and 29 in Fig. 4-16. When you run the test application, the Parallax Serial Terminal will display smaller values corresponding to brighter light or larger values corresponding to dimmer light.
+
+Since the decay time is Δt = 0.693 · C · R, a capacitor that's 10 times the size will result in decay times (and measurements) that are 10 times as large. Likewise, with a capacitor that's one-tenth the size, the measurements take one-tenth the time.
+
+![](bbox=[0.16, 0.635, 0.66, 0.885])
+
+**Figure 4-17** RC decay measurements in the Parallax Serial Terminal.

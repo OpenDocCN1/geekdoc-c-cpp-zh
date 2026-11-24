@@ -1,0 +1,9 @@
+second (10 Hz). What is worse is when both sensors send their payload at exactly the same time, requiring the microcontroller to capture and act upon the data arriving at its input pins simultaneously.
+
+Since microprocessors and microcontrollers have historically been single-core (meaning a single CPU contained inside that acts upon a sequential set of instructions), this problem has been solved by adding peripheral hardware for many of the standard interfaces. These hardware peripherals capture and buffer data into separate memory buffers without CPU intervention. For example, a typical Universal Asynchronous Receiver/Transmitter (UART) that is capable of receiving serial data will contain a shift register that clocks in each bit of data into an 8- or 16-bit register. Once enough data bits have been clocked in, the serial data is then copied to another register and a flag is set in the CPU to indicate that serial data has been received. The CPU must react to this flag by interrupting its current flow of program execution and then copy the received serial data from the saved buffer into main memory. If it does not act in a timely fashion, the received serial data could be lost. See Fig. 9-2 for an overview of this process.
+
+Now the previous example is grossly simplified; hardware peripherals may contain multiple levels of First-In-First-Out (FIFO) buffers so that the CPU does not get interrupted as often. The peripheral may also contain Direct Memory Access (DMA) hardware capability so that it may directly transfer received data into the larger main memory without any CPU intervention. Regardless of the process, a single CPU microcontroller almost always becomes interrupted when new sensor data is required to be
+
+![](bbox=[0.153, 0.526, 0.683, 0.903])
+
+Figure 9-2 Serial UART hardware peripheral.
