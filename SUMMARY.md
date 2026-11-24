@@ -1922,6 +1922,7 @@
 +   [C 语言编程第二部分：高级数据类型 2023](docs/programming-in-c-part-two-advanced-data-types-2023/README.md)
 +   [C 语言编程：卷 2：复合数据结构与模块化 (de Gruyter 教科)](docs/programming-in-c-volume-2-composite-data-structures-and-modu/README.md)
 +   [C++ 编程：第一卷：C++ 基础](docs/programming-in-c-volume-i-the-foundation-of-c/README.md)
++   [Visual Stdio 2010 C 编程实验手册](docs/programming-in-c-with-visual-stdio-2010-lab-manual/README.md)
 +   [Haskell 编程指南](docs/programming-in-haskell/README.md)
 +   [Java 编程指南（符合拉贾斯坦技术大学教学大纲）](docs/programming-in-java-as-per-syllabus-of-rajasthan-technical-u/README.md)
 +   [Objective-C 编程入门指南](docs/programming-in-objective-c/README.md)
