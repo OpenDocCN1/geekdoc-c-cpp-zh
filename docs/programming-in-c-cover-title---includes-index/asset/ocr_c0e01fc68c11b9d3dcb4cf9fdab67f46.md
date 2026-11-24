@@ -1,0 +1,5 @@
+| | | | | DX=clusters on disk DS:BX=Segment offset of media descriptor to 0xF8-Hard disk 0xFC- 5.25 inch single sided, 9 sector 0xFD- 5.25 inch double sided, 9 sector 0xFE- 5.25 inch single sided, 8 sector 0xFF- 5.25 inch double sided, 8 sector |
+|---|---|---|---|---|---|
+| xvii. | Get allocation table information for specified drive | 1C | AH=0x1C CL=drive number (0=default, 1=A:, 26-Z:) | AL=sectors per cluster CX=bytes per sector DX=clusters on disk DS:BX=Segment offset of media descriptor (Refer service AH=0x1B) | Retrieves information on capacity and format of default drive DS:BX can be used to determine if drive is RAMDISK or removable |
+| xviii. | Get disk free space | 36 | AH=0x36 DL=drive number (0=default, 1=A:, 26-Z:) | AX=sectors per cluster-FFFF if drive is invalid BX=number of available clusters CX=number of bytes per sector DX=number of clusters per drive | Used to determine available space on specified disk |
+| xiv. | Create directory | 39 | AH=0x39 DS:DX= segment: offset address of directory name | If successful: carry flag is clear If unsuccessful: carry flag is set AX=error | |
