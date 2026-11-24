@@ -1,0 +1,13 @@
+14. Write the function definitions of the two constructors for the **Money** class as specified in Exercise 13.
+
+15. What would be the file name for the file containing the specification of the **Money** class in Exercise 13?
+
+16. Write the **include** directive that would appear near the beginning of the **Money** class implementation file to include the specification file for the **Money** class as described in Exercise 13.
+
+17. Write the function definitions for the observer in the **Money** class of Exercise 13 that returns the values as a float.
+
+# Programming Problems
+
+1. Imagine you are working for an in-house software team for a company that wants to monitor network access points in a building. Each building has a specified number of floors, a certain number of rooms per floor, and some number of network access points in a room. Each network access point is labeled with its state as being **on** or **off** and if it is **on** it has the month it was turned on. Design, implement, and test classes that represent buildings, floors, and network access points. Your classes should provide suitable observer methods that allow you to determine how many floors are in a building, how many rooms are on a floor, how many access points are in a room, and if an access point is on or off and which month it was turned on. You should also provide mutator methods that allow you to turn a network access point on or off and to set the month if it is turned on. You should use **composition** as a key strategy in designing these classes—thus, a building should contain floors, floors should contain rooms, and rooms should contain network access points.
+
+2. A software company that develops games has just hired you! Before working on the next version of **Medieval Menace** they have given you the task of implementing the tic-tac-toe game in C++. Tic-tac-toe consists of a 3 x 3 game board of squares where each square is either empty, has an X marker, or has a O marker. Two players represented by an X or an O play the game. The objective is for one player to get three Xs or three Os in a row first. Design, implement, and test classes that represent a tic-tac-toe game board and X and O markers. Your classes should provide suitable observer and mutator methods for modifying the game board and displaying the state of the game. Use your classes to create a game that prompts for player X and

@@ -1881,6 +1881,7 @@
 +   [C++ 编程与问题解决](docs/programming-and-problem-solving-with-c/README.md)
 +   [C++ 编程与问题解决，第 7 版](docs/programming-and-problem-solving-with-c-7th-edition/README.md)
 +   [C++ 编程与问题求解 简版](docs/programming-and-problem-solving-with-c-brief-edition/README.md)
++   [C++ 程序设计与问题求解 全面版](docs/programming-and-problem-solving-with-c-comprehensive-compreh/README.md)
 +   [C++ 编程与问题求解 全面版](docs/programming-and-problem-solving-with-c-comprehensive-paperba/README.md)
 +   [Arduino 编程：Sketch 入门指南](docs/programming-arduino-getting-started-with-sketches/README.md)
 +   [Arduino 编程：Sketch 入门指南，第二版 (Tab)](docs/programming-arduino-getting-started-with-sketches-second-edi/README.md)

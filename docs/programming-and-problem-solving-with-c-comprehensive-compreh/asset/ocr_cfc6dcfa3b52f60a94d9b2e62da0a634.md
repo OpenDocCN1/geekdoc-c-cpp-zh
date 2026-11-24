@@ -1,0 +1,9 @@
+![](bbox=[0.226, 0.086, 0.783, 0.363])
+
+# FIGURE 17.2 A Linked Implementation of a Sparsely Filled Array Conserves Space
+
+Something else to keep in mind is that any implementation of a data structure is representing a corresponding ADT. For example, a list class has an interface that represents a list ADT. Because of this, when we look at a library of implementations such as the STL, it is tempting to automatically use the provided linked list type to implement the abstract list in a problem. But what if the problem requirements specify that the list is built from file data at the start of the run, with few subsequent deletions and additions? That argues for an array-based implementation.
+
+The problem-solving strategy we use with data structures is as follows. In the problem-solving phase, we design the structure and interface that most naturally solves the problem. In the implementation phase, we consider how the structure will be used and which kind of structure actually provides the most efficient solution. Next we define a class that wraps the implementation structure with an interface for the abstract type. Lastly, we go to the library to see if it provides a suitable data structure implementation that can be used within that class.
+
+Having just spelled out this strategy, we need to note that many of the goals of this chapter involve demonstrating the use of the STL. It's much easier to see how an STL type works without wrapping it in an interface for a different type. So be forewarned that our examples aren't necessarily meant to illustrate this approach: This is definitely a case of “Do as we say, not as we do!”

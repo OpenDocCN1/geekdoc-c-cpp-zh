@@ -1,0 +1,3 @@
+the template class declarations and member function definitions in the same file, **glist.h**. Another technique is to retain two distinct files, **glist.h** and **glist.cpp**, but place the directive `#include "glist.cpp"` at the end of the file **glist.h**. Either way, the compiler has all the source code—both for the client code and for the class—available to it at once.
+
+In the following code for the **GList** template, we use the first technique—namely, appending the implementation to the specification in a single file.

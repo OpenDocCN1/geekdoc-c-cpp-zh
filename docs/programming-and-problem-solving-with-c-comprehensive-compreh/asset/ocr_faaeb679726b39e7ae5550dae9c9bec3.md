@@ -1,0 +1,1 @@
+if the list becomes full (IsFull). Another reason to use the IsFull operation in this loop can be found by looking at the function specifications in file list.h— namely, we must guarantee Insert's precondition that the list is not full.

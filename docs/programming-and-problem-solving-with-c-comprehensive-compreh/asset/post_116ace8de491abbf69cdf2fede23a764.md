@@ -1,0 +1,343 @@
+
+- expressions and
+- incoming
+- overview of
+- reference
+- scope rules for
+- user-defined functions and
+- value
+- writing function documentation
+- Pascal, Blaise.
+- pass by reference. See also reference parameters
+- pass by value. See also value parameters
+- passing as arguments
+- one-dimensional arrays
+- two-dimensional arrays
+- passive error detection
+- peripheral devices, computers
+- physical hiding, of functions
+- implementation
+- physical order, of functions
+- physical order of statements
+- flow of control vs. If statements and
+- piracy, software
+- pointer variables
+- pointers
+  - dynamic data and. See dynamic data
+  - expressions of
+  - linked lists and. See linked lists
+  - overview of
+  - reference types vs.
+  - testing and debugging
+  - types of
+  - variables of
+- polymorphic operations
+- polymorphism. See dynamic binding
+- polynomial expressions
+- pop operations
+  - in deques
+  - in priority queues
+  - in **priority_queue** templates
+  - in queues
+  - in stacks
+- portable (machine-independent) code
+- positional matching
+- postconditions
+- assertions as function documentation
+- developing test plan with
+- problem-solving phase and
+- testing functions
+- writing function documentation
+- postfix operators
+- post-order traversals
+- posttest loop
+- precedence rules
+  - arithmetic expressions
+  - operators
+- preconditions
+  - developing test plan with
+  - testing functions
+  - testing problem-solving phase by determining
+  - writing assertions as function documentation
+  - writing function documentation
+- prefix notation, cast operation
+- prefix operators
+- pre-order traversals
+- preprocessor
+- preprocessor directive
+  - defined
+  - file I/O and
+  - stream I/O and
+- pretest loops
+- priming read
+- printing
+  - echo. See echo printing
+  - two-dimensional arrays
+- priority queues
+- **priority_queue** template
+- privacy of data
+- **private**, declaring private class member
+- problem-solving case studies
+  - adding to **Date** class
+  - appointment calendar creation
+- appointment calendar using STL **list**. See appointment calendar using STL **list** (case study)
+- BMI calculator
+- chessboard program
+- deck of cards creation
+- displaying name in multiple formats **Entry objects**
+- exam statistics
+- health profile program
+- Hello Universe!
+- lawn care company billing
+- leap year program. See leap year program (case study)
+- mortgage payment calculator
+- Quicksort algorithm
+- recording studio design
+- refactoring program
+- **RichUncle program**
+- rock group
+- software maintenance. See software maintenance (case study)
+- starship weight and balance. See starship weight and balance (case study)
+- stylistic analysis of text
+- **TimeOfDay objects**
+- problem-solving phase
+  - analysis and design in
+  - computer programming
+  - testing in
+- problem-solving techniques
+  - algorithms
+  - analogies
+  - building-block approach
+  - divide and conquer
+  - fear of starting
+  - looking for familiar things
+  - means-end analysis
+  - merging solutions
+  - questions
+  - procedural programming
+- processing arrays
+- program code organization
+- programming languages
+  - assembly languages
+  - control structures and
+  - high-level languages
+  - metalanguages
+  - OOP and
+  - overview of
+  - selection (branching) control structure and
+- programs/programming. See also problem-solving techniques algorithms
+- binary representations of data and computer components
+- computer programs. See computer programs
+- constructing programs
+  - definition of
+  - developing programs. See development process
+  - entering programs
+  - ethics and responsibilities of
+  - executing programs
+  - linking multifile programs
+  - programming languages and
+  - running and compiling programs
+  - stages in writing
+  - structure of programs
+- project files, in integrated environment
+- promotion (widening)
+- prompts, input
+- Provincial Letters (Pascal)
+- pseudocode
+- ptr (pointer)
+  - in copying dynamic linked lists
+  - in printing dynamic linked lists in reverse order
+- public, declaring public class member
+- push operations
+  - in deques
+  - in priority queues
+  - in priority_queue templates
+  - in queues
+  - in stacks
+
+## Q
+
+- quadratic expressions
+- qualified names, namespaces
+- questions
+  - asking as assertions in C++
+  - programming and
+- **queue** template
+- queues
+- Quicksort algorithm (case study)
+
+## R
+
+- raising exceptions
+- RAM (memory unit)
+  - affecting computer speed
+  - defined
+- range of values, numeric data types
+- reading
+  - character data with **get** function marker and newline character
+  - **string** data
+- recording studio design (case study)
+- records (structs)
+  - accessing individual components
+  - aggregate operations on
+  - of arrays
+  - binding like items
+  - declarations
+  - defined
+  - hierarchical
+  - overview of
+- recursion
+  - defined
+  - dynamic linked lists, copying
+  - dynamic linked lists, printing in reverse order
+  - iteration vs.
+  - overview of
+  - pointer variables in
+  - recursive algorithms with simple variables
+  - recursive algorithms with structured variables
+  - testing and debugging
+  - in Towers of Hanoi game
+- recursive algorithms
+  - defined
+  - with simple variables
+  - with structured variables
+  - recursive calls
+  - recursive definitions
+- refactoring program (case study)
+- reference parameters
+  - avoiding side effects in value-returning module
+  - coding outgoing and incoming/outgoing data as
+    - const
+      - defined
+      - overview of
+    - pass by address mechanism
+    - testing and debugging tips
+    - usage
+  - reference types
+- relational expressions
+- relational operators
+  - common mistake
+  - with floating point types
+- If statements
+  - overview of
+  - precedence rules for
+- While statements
+- relative matching
+- reliable, software unit
+- reserved words
+  - defined
+  - **public and private**
+- resetting dynamic linked lists
+- resources, ethics and responsibilities
+  - algorithms for assigning to classes
+  - defined
+  - in public methods of objects
+  - responsibility algorithms
+- rethrowing exceptions
+- retrieving items
+- Return statement
+  - value-returning functions
+  - void functions
+- reuse, class design and
+- reverse iterators
+- ReverseNumbers program
+- right children
+- right subtrees
+- Ritchie, Dennis
+- rock group (case study)
+- row processing
+- rowsFilled
+- run time
+- running pointers
+- run-time binding. See dynamic binding
+- input of file names
+- lifetime as issue of
+
+## S
+
+- sales array
+- scenario explorations
+  - defined
+  - in object-oriented design
+- scientific notation
+- scope, class
+- scope, identifier
+- namespaces
+  - overview of
+- scope rules
+  - variable declarations and definitions
+  - scope resolution operator (::)
+  - scope rules
+    - names of user-defined types obeying
+    - overview of
+- searching
+  - binary search trees in
+  - dynamic linked lists
+  - sorted lists
+- selection (branching) control structure
+  - overview of
+  - programming languages and
+  - Switch statement as
+  - testing
+- self-documenting code
+- semantics (meaning)
+  - assignment operators and
+  - overview of
+- semantic (logic) errors
+- semihierarchical implementation
+- sentinel (trailer) value
+- sentinel-controlled loops
+  - designing flow of control
+  - end-of-file-controlled loops vs.
+  - overview of
+- sequence, as control structure
+- sequence containers
+- sequential searches
+- sequential structures
+- set template
+- setprecision manipulator
+  - ofstream data type
+  - output formatting using
+- setw manipulator
+  - ofstream data type
+  - output formatting using
+- shallow copy operations
+- Schickard, Wilhelm
+- short data type
+- short-circuit (conditional) evaluation
+- showpoint manipulator
+- siblings
+- side effects
+  - avoiding using in expressions
+  - functions and
+  - interface design and
+  - testing and debugging
+- simple (atomic) data types
+  - built-in
+  - defined
+  - enumerating. See enumeration data types
+  - vs. structured data types
+  - user-defined
+- simple arithmetic expressions
+- size of arrays
+- sizeof operator
+  - defined
+  - measuring in multiples of char
+  - overview of
+- slicing issues
+- Smalltalk programming language
+- software
+  - affecting computer speed
+  - defined
+  - maintenance
+  - piracy
+  - waterfall model of developing
+- software design methodologies
+  - documentation
+  - functional decomposition
+  - object-oriented design
+  - testing and debugging
+- software engineering
+  - conceptual vs. physical hiding of functions documentation
+  - English statements converted to logical expressions
+  - named constants vs. literals
