@@ -1,0 +1,401 @@
+
+- jQuery library (continued)
+- Microsoft support, 931
+- naming convention, 904
+- query capabilities, 908
+- ready function, 906-907
+- not object, 904-905
+- selectors, 903-904
+- Templates plug-in, 931
+- UI, 18, 877
+- wrapped sets, 905, 908-919
+- .js file, 903
+- .js suffix, 893
+- JScript, 900
+- JSON, 892-893
+- JsonContract attribute, 891-892
+- format, 890
+- getting, 927-928
+- vs. XML, 892-893
+- JSON format, 20
+- JSON object, 890
+- JSON with Padding, 108
+- JSON with Padding (JSONP), 929-931
+- json2.js file, 980
+
+## K
+- kernel caching, 58-59, 761-762, 766
+- enabling, 79
+- key, cached item, 725
+- key containers, 115
+- keywords attribute, 349
+- keywords meta tag, 349
+- Kuhn, Thomas, 15
+
+## L
+- Label control, accessibility feature, 260
+- LABjs, 313
+- language, changing on the fly, 310-312
+- language attribute, 654
+- large file transmission, 669
+- Law of Demeter, 377
+- layers, 593
+- UI layer logic, 596-605
+- data access layer, 605-614
+- page and database coupling and, 762
+- service layer, 602-603
+- SoC and, 593
+- in three-tiered architecture, 593
+- layouts, 320. See also master pages
+- flow layouts, 485-487
+- multicolumn layouts, 485
+- table layouts, 485-485
+- tiled layouts, 487-491
+- LayoutTemplate property, 472
+- legacyCosModel attribute, 103
+- length property, 909
+- lengthy tasks, asynchronous operation for, 201-209
+- lifetime managers, 590-592
+- LinkButton control, 213
+- LINQ, 414-415
+- LINQ-to-SQL, 458, 610-611
+- linking to design patterns with, 599
+- Liskov's substitution principle, 576-578
+- list controls, 411, 421-427
+- BulletedList control, 426-427
+- CheckBoxList control, 422-424
+- DataTextField property, 418
+- DataValueField property, 419
+- DropDownList control, 421-422
+- Items property, 423
+- vs. iterative controls, 427-428
+- ListBox control, 425
+- RadioButtonList control, 424-425, 427
+- receiving data, 545
+- SelectedIndexChanged event, 425
+- ListBox control, 425
+- HTML server control for, 245
+- ListItemCollection class, 590-591
+- lists, 101
+- ListItemCollection class, 423
+- ListView control, 433-434, 471-512
+- alternate item rendering, 483-484
+- binding to data, 496-511
+- CSS styles, 480, 482, 494-497
+- data-based operations, 496
+- data binding, 471, 477-479
+- data-binding properties, 474
+- data-related properties, 492-493
+- editing in-place, 496-499
+- events of, 474-476, 498-499
+- ItemTemplate control, 472
+- vs. GridView control, 482-483
+- ItemTemplate property, 472
+- layout template, 479
+- LayoutTemplate property, 472
+- list layout, 479-480
+- new data items, adding, 501-505
+- object model, 472-479
+- vs. other view controls, 476-477
+- paging capabilities, 507-512
+- populating data dynamically, 491-493
+- Predictable algorithm implementation, 225
+- properties of, 472-474
+- rendering capabilities, 471
+- selecting items, 505-507
+- sorting items, 511
+- style properties, 494
+- styling the list, 493-496
+- tabular layout, 480-485
+- template properties, 473, 480
+- tiled layout, 487-493
+- updates, conducting, 499-501
+- user-interface properties, 474
+- literals, 252
+- ListView control, 252
+- live binding, 919
+- live function, 919
+- Load events, 211
+- load function, 907, 928
+- LoadComplete event, 213
+- LoadControl method, 197
+- LoadFromCache method, 719
+- loadFromCache function, 925
+- loadFromSource function, 925
+- LoadPageStateFromPersistenceMedium method, 215
+- LoadPostData method, 211
+- LoadTemplate method, 197
+- LoadViewState method, 540
+- localization, 539
+- overview, 539
+- Local Security Authority (LSA), 88
+- local storage, 923
+- local themes, 339
+- local users, error pages for, 273-274
+- localization, 303-312
+- culture, changing, 310-312
+- culture setting in .NET, 308-309
+- culture, setting in Web Forms, 309
+- global resources, 307
+- localized text, 306-307
+- local resources, 304-305, 308
+- of navigation controls, 360
+- resources, localizable, 304-308
+- of script files, 314-315
+- of site map information, 359-361
+
+## M
+- <location> section
+- allowLocation attribute, 71
+- allowOverride attribute, 70-71
+- Path attribute, 69-70
+- Locator attribute, 50
+- locking mechanisms on Cache
+- logging, 736
+- of HTTP requests, 651
+- of request results, 33
+- logging exceptions, 277
+- log of pages, testing, 361
+- logical forms, 568. See also input forms
+- login capabilities of input forms, 368-369
+- Login control, 826-828
+- appearance of, 827
+- customizing, 827
+- events of 828
+- membership provider and, 826
+- loginName, 792-793
+- for AJAX-enabled pages, 887-888
+- credentials, collecting through, 794
+- in external applications, 803
+- layout of, 826
+- LoginName control, 821
+- LoginName control, 828-829
+- LoginStatus control, 829-830
+- properties of, 830
+- LoginView control, 830-832
+- properties of, 830
+- LogRequest event, 33, 651
+- low coupling, interface-based programming, 572
+- machine scope, 119
+- machine.config file
+- for configuration, 63
+- configuring, 65
+- default modules list, 647
+- location element, 68, 69
+- location of, 64
+- <processModel> section, 92
+- machine.config comments file, 64
+- machine.config default file, 64
+- <machineKey> section, 87-88
+- machine-level configuration settings, 70, 111
+- MachineKeySection class, 882-833
+- maintainability, 565
+- importance of, 569
+- maintenance, 565
+- Managed Extensibility Framework (MEF), 548-587
+- managed HTTP modules, defined, 37
+- MapPageRoute method, 161
+- MapRouteURL attribute, 104
+- mappings
+- between fake URLs and real endpoints, 104
+- between HTTP handlers and Web server resources, 123
+- between properties and section attributes, 117
+- between property levels and policy files, 9
+- RequestHandler event, 32
+- RequestHandler event, 32, 650
+- markup
+- ASPX templates, 217
+- CSS-friendly, 232-234
+- generating, 194-195, 215
+- graphical aspects, configuring, 422
+- server-side programming, 839
+- style-ignorant, 255
+- writing, 520-521
+- writing to HTML text writer object, 527-528
+- master pages (ASPX), compilation of, 52
+- markup mix, 3
+- Martin, Robert, 573
+- Master attribute, 327
+- @Master directive, 180, 320-323
+- attributes of, 322
+- master page properties, 333
+- regions, 333
+- invoking, 334-335
+- master pages, 180, 319-324
+- ASPX markup for, 222, 225
+- binding content pages to, 326
+- changing, 209
+- compiling, 329
+- ContentPlaceholder controls, 320-322
+- default content, defining, 323-324
+- device-specific, 327-329
+- dynamic changes to, 336-337
+- @Master directive, 320-323
+- nested, 370-370, 370-371
+- processing, 329-334
+- programming, 333-336
+- sample page, 321
+- UpdatePanel controls in, 864-865
+- Master property, 333, 336
+- MasterPage class, 321, 329
+- MasterPageFile attribute, 326, 327, 336-337
+- @MasterType directive, 335-336
+- maxAge HTTP header, 756
+- maxAllowedContentFileSize attribute, 169
+- maxBatchSize attribute, 169
+- maxPageStateFieldLength attribute, 90
+- maxRequestLength attribute, 251
+- MEF, 548-587
+- membership API, 806-821
+- data stores, integrating with, 812
+- login controls and, 826
+- membership class, 807-812
+- Membership provider, 812-817
+- Membership class, 806-812
+- advanced functionality of, 808
+- membership, 808-809
+- properties of, 807-808
+- membership providers, 300, 812-817
+- choosing, 809
+- configuration settings, 88-89
+- configuring, 816-817
+- creating, 815-816
+- extending, 815
+- key issues of, 816
+- list of, 808
+- MembershipProvider base class, 813-814
+- ProviderBase class, 813
+- <membership> section, 88-89
+- MembershipProvider class, 813-814
+- MembershipUser object, 811-812
+- Memcached, 614, 753-754
+- memory usage, polling for, 79
+- MergeWith method, 255
+- meta tags, 349
+- <MethodName> property, 775
+- methods
+- of Control class, 228-229
+- page methods, transforming into, 895-896
+- testing, 641
+- of Web controls, 255-256
+- Meyer, Dennis, 575
+- Microsoft Dynamics CRM, 613-614
+- Microsoft Internet Explorer. See Internet Explorer
+- Microsoft Internet Information Services. See IIS
+- Microsoft.NET Framework. See .NET Framework
+- Microsoft Silverlight. See Silverlight
+- Microsoft SQL Express, 284
+- Microsoft SQL Server. See SQL Server
+- Microsoft Visual Basic, 3
+- Microsoft Visual Studio. See Visual Studio
+- Microsoft.Practices.Unity assembly, 587
+- Microsoft.Practices.Unity.Configuration element, 590
+- Microsoft.Web.Administration assembly, 112
+- Microsoft.XmlHttp object, 843
+- MigrateAnonymous event, 299-300
+- minifiers, 314
+- MobileCapabilities class, 77
+- mobile controls, 640
+- mode attribute, 74-75
+- Mode attribute, 81
+- model defined, 616
+- role in MVC, 617
+- role in MVP, 620
+- Model-View-Controller, 616-618
+- model binder, 620
+- Model-View-ViewModel, 615, 621-623
+- mod_mono module, 27
+- modular code, 571-572
+- Module Pattern, 849
+- modules, 646-647
+- MonoDevelop, 154, 646
+- Moq, 640
+- .msi files, 43
+- MSUnit, 638
+- multicolumn layouts, 485
+- multifile data submissions, 249-251
+- multiserver environments
+- <machineKey> settings, 88
+- multitiered architecture, 594-595. See also three-tiered architecture
+- MultiView control, 266-268, 373-374
+- MVC vs. MVP pattern, 616-618
+- vs. MVP pattern, 620
+- MVP pattern, 14, 619-621
+- implementing, 623-636
+- interface, 625
+- vs. MVC pattern, 620
+
+## N
+- navigation implementing, 632-636
+- nonlinear, 397
+- through wizards, 405-409
+- navigation system, 351-357
+- localizing, 360
+- SiteMap class, 355-357
+- site map configuration, 357-360
+- siteMapPath controls, 352-353
+- SiteMapProvider class, 355-356
+- site map providers, 354-355
+- navigation workflow, defining, 633-634
+- nesting forms, 370-371
+- master pages, 330-333
+- .NET Framework
+- ASP.NET modules, 646-647
+- Code Contracts API, 578
+- configuration scheme, 63
+- culture, setting, 308-309
+- Dynamic Language Runtime component, 335
+- exception handling, 270-272
+- garbage collection, 137
+- Membership API, 187
+- Framework, 584-587
+- predefined server controls, 236
+- .NET Framework root folder, 786
+- NetFrameworkConfigurationKey container, 115
+- Netscape, 900
+- NETWORK SERVICE account, 38, 783
+- privileges of, 785-786
+- NHibernate, 612
+- None authentication, 789
+- NorthScale Memcached Server, 755
+- NoSQL solutions, 614, 745
+- Nothing permission, set, 103
+- NotifyDefaultChanged event, 738, 741
+- null identities, 32
+- null reference exceptions, 270
+- numRecompilesBeforeAppRestart attribute, 56
+
+## O
+- object caching, 463
+- object model. See also DOM defined, 600
+- updatable, 842
+- <object> tags, server-side, 654-655
+- Object type, 846
+- ObjectCreating event, 463
+- ObjectDataSource control, 458, 459-469
+- caching support, 463
+- data retrieval, 460-461
+- deleting data, 465-468
+- existing business and data layers, and, 463
+- paging, setting, 464-465
+- parameters, 459-460
+- updating data, 465-468
+- ObjectDisposing event, 464
+- object-oriented event, 599
+- object-oriented programming. See OOP
+- object-relational mapper, 610-613
+- OCP, 575-576
+- omitVaryStar attribute, 79
+- OnClientClick property, 258
+- OnCompletionCallback method, 147
+- one-click attacks, 780
+- security against, 193
+- odd-even sort, 906
+- OOP, 4, 569
+- in JavaScript, 846-847
+- subscription principle and, 576
+- Open Authorization (OAuth), 20
+- Open Data (OData), 20
+- Open/Closed Principle (OCP), 575-576
+- OpenFile, 76
+- OpenMachineConfiguration method, 112

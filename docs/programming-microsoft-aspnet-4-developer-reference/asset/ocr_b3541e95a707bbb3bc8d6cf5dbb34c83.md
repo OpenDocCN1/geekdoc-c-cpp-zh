@@ -1,0 +1,11 @@
+# Summary
+
+ASP.NET data binding has three faces: classic source-based binding, data source controls, and data-binding expressions. Data-binding expressions serve a different purpose than the other two binding techniques. Expressions are used declaratively and within templated controls. They represent calculated values bindable to any property.
+
+The old data-binding model (the same one introduced with ASP.NET 1.x) is maintained intact with enumerable collections of data binding to controls through the DataSource property and a few others that are related. In addition, a new family of controls has made its debut over the years—data source controls. By virtue of being implemented as a control, a data source component can be declaratively persisted into a Web page without any further effort in code. In addition, data source controls can benefit from other parts of the page infrastructure, such as the view state and ASP.NET cache. Data source controls accept parameters, prepare and execute a command, and return results (if any). Commands include the typical data operations: select, insert, update, delete, and total count.
+
+The most interesting consequence of data source controls is the tight integration with some new data-bound controls. These smarter data-bound controls (GridView, FormView, DetailsView) contain logic to automatically bind at appropriate times on behalf of the page developer, and they interact with the underlying data source intelligently, requiring you to write much less code. Existing data-bound controls have been extended to support data source controls, but only for select operations.
+
+Data source controls make declarative, codeless programming easier and likely to happen in reality. Data source controls, though, are just tools and not necessarily the right tool for the job you need to do. Use your own judgment on a per-case basis.
+
+In the next chapter, we take a look at the ListView control—probably the only data-bound control you would have in ASP.NET if ASP.NET were to be rewritten from scratch today.

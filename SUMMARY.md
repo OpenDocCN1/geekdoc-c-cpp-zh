@@ -1956,6 +1956,7 @@
 +   [Linux 编程：反逆向工程技术](docs/programming-linux-anti-reversing-techniques/README.md)
 +   [编程逻辑与设计：综合版](docs/programming-logic-and-design-comprehensive-version/README.md)
 +   [大规模并行处理器编程：实用指南，第二版](docs/programming-massively-parallel-processors-a-hands-on-approac/README.md)
++   [Microsoft ASP.NET 4 编程 开发者参考](docs/programming-microsoft-aspnet-4-developer-reference/README.md)
 +   [.NET Compact Framework 3.5 编程 第2版](docs/programming-net-compact-framework-35-2nd-edition/README.md)
 +   [.NET Compact Framework 3.5 编程指南 第2版](docs/programming-net-compact-framework-35-second-edition/README.md)
 +   [C# Encoq 2 神经网络编程](docs/programming-neural-networks-with-encoq-2-in-c/README.md)

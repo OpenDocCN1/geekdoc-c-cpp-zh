@@ -1,0 +1,15 @@
+The allowLocation attribute determines whether the section can be used within the `<location>` section. The `<location>` section in a `machine.config` file allows you to apply the specified machine-wide settings only to the resources below a given path. (I'll say more about the `<location>` section shortly.)
+
+Many sections in the configuration files support three special elements, named `<add>`, `<remove>`, and `<clear>`. The `<add>` element adds a new setting to the specified section, while `<remove>` removes the specified one. The `<clear>` element clears all the settings that have previously been defined in the section. The `<remove>` and `<clear>` elements are particularly useful in ASP.NET configuration files in which a hierarchy of files can be created. For example, you can use the `<remove>` element in a child `web.config` file to remove settings that were defined at a higher level in the configuration file hierarchy.
+
+The `<remove>` and `<clear>` elements don't affect the actual data stored in the configuration file. Removing a section doesn't erase the related data from the file, it simply removes the data from the in-memory tree of settings that ASP.NET builds and maintains for an application.
+
+> **Note** Sections are a necessary syntax element in configuration files. However, you don't need to declare sections in all application-specific `web.config` files. When processing a `web.config` file, in fact, ASP.NET builds a configuration tree starting from the root `machine.config` file. Because all standard sections are already declared in the `machine.config` file that ships with the .NET Framework, your application needs to declare only custom sections you plan to use. Finally, bear in mind that an exception is thrown if a configuration section lacks a corresponding entry in the `<configSections>` section and when the layout of the data does not match the declaration.
+
+Let's start our tour of the configuration schema with a closer look at the `<location>` section.
+
+# The `<location>` Section
+
+The `<location>` section serves one main purpose in two distinct scenarios. The section provides an alternative technique to apply different settings to various parts of an application. You typically employ the `<location>` section to apply different settings to subdirectories of the same application and to configure distinct applications installed on the same machine.
+
+When defined inside an application's root `web.config` file, it allows you to apply different settings to different subdirectories. Instead of defining child `web.config` files, you can create a single `web.config` file in the root folder and specify settings on a per-directory basis. Basically, the `<location>` element lets you create embedded configuration sections associated with a particular directory. From a functional point of view, this is equivalent to having a `web.config` file in each directory.

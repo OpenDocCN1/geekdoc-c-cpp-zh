@@ -1,0 +1,286 @@
+
+- WAPs (continued)
+- user profiles, building, 286
+- web.config transformations, 49
+- warm-up. See application
+- WaitIn, 362–364
+- WCF services, 882
+- in AJAX pages, 881–885
+- ASP.NET compatibility mode, 887, 889
+- DataContract attribute, 891–892
+- method execution request, 897
+- WDT, 44–45
+- building, 45–47
+- capabilities of, 45
+- contents of, 47
+- installing, 44
+- Web application folders, configuring, 43
+- Web Deployment Projects. See WAPs
+- Web applications. See also applications
+- autostarting, 38–39
+- grouping, 29
+- IIS settings, specifying, 48
+- initialization tasks, 38
+- initialization, 39
+- machinewide settings, 69, 70
+- per-directory settings, 68
+- presentation layer, 269. See also pages
+- publishing in Visual Studio, 46–47
+- root web.config file, 69
+- Web attacks
+- common types of, 779–780
+- fending off, 779. See also security
+- Web browsers
+- cache, 755–756
+- Web cache, 217, 253–268. See also controls
+- AdRotator controls, 262–263
+- AJAX and, 267–268
+- base class, 253
+- button controls, 257–258
+- Calendar controls, 263–264
+- check box controls, 259–260
+- controls, 256–257
+- correct rendering of, 195
+- file upload control, 261–262
+- hidden field control, 261–262
+- hyperlink controls, 258–259
+- image button controls, 259
+- image controls, 259
+- methods of, 255–256
+- PlaceHolder control, 265–266
+- properties of, 253–254
+- radio button controls, 259–260
+- range validator control for, 253
+- styling, 254–255
+- text controls, 260–261
+- user interface, 527
+- view controls, 266–267
+- Xml control, 264–265
+- Web deployment, 40. See also application deployment
+- Web Deployment Tool or Web Deploy (WDT), 44–47
+- Web development
+- ASP.NET MVC for, 4
+- tools for, 19
+- Web farms/gardens, session state and, 703
+- Web Forms
+- controls in, 5–14
+- alternatives to, 21–26
+- base class, 36
+- code testability, 636–642
+- vs. Data-for-Data model, 17
+- effectiveness of, 11, 14
+- HTTP handlers, determining, 35
+- methods from, 515–519
+- MVC pattern and, 618
+- MVP pattern and, 621
+- MVVM pattern and, 622
+- navigation in, 634–636
+- opting out of built-in features, 25
+- Page Controller pattern, 11–14, 618
+- page postbacks, 4–5
+- page weights, 10
+- postback events, 5
+- presentation layer patterns, 615–623
+- abstraction layer, 14
+- runtime environment, 27
+- run-time stack, 23
+- Selective Updates model, 20
+- server controls, 4–5
+- strengths of, 4–8
+- testability of, 10
+- UI focus, 26
+- usability of, 11
+- validation of, 4–5
+- weaknesses of, 8–10
+- Web frameworks, 18–19
+- AJAX built into, 19–20
+- Web methods, defining, 896
+- Web pages. See also ASP.NET pages
+- image references, 133
+- markup mix, 3
+- Web Platform Installer, 44
+- Web server, 27. See also IIS
+- extensions of, 120
+- functions of, 27
+- redirecting to, 29
+- uploading files to, 249–251
+- Web Setup Projects
+- creating, 42–43
+- Web application folders, 43
+- Web Site Administration Tool for (WSA), 292–293, 809
+- Web role management, 818
+- Web role (WSE), 40
+- Copy Web Site function, 40–41
+- data model definition, 286–287
+- personalization data in, 295–296
+- user profiles, defining, 285
+- Web site root folder, 786
+- Web sites
+- deployment skill set for, 3
+- environment testing, 49
+- interface elements, 319
+- JSON-enabled, 930
+- navigation system, 351–357
+- page composition, 319–345
+- rich client sites, 839
+- rich internet applications, 361
+- testing for usability, 361–364
+- usability, 344–364
+- visual idea for, 319
+- Web user controls, use of, 557
+- web.config file. See also individual section names
+- additional files, 64
+- assemblies, editing, 186
+- centralized files, 69
+- for classic and integrated IIS 7 working modes, 109
+- for configuration, 63
+- current environment settings in, 49
+- custom build configurations, 51
+- debug, release, and test versions, 49–51
+- editing, 50, 116–117, 170
+- global settings, replicating in, 70
+- <identity> section, encrypting, 87
+- <authorization> section,
+- <customErrors> section, 68
+- numRecompilesBeforeAppRestart attribute, 56
+- <outputCacheProfiles> section, 774
+- processing of, 64–65
+
+## WebConfigurationManager class
+
+- web.config file (continued)
+- remote session state, enabling in, 698
+- root file, 64
+- sections in, declaring, 68
+- writing to, 65
+- WebConfigurationManager class, 110, 111
+- WebControl class, 253, 514
+- vs. Control class, 519
+- deriving controls from, 513
+- <webControls>: section, 104–105
+- web.debug.config file, 49–50
+- WebGet attribute, 882
+- @WebHandler directive, 141–142
+- web.config attribute, 883
+- WebHttpBinding class, 883
+- WebMatrix IDE, 25
+- WebMethod attribute, 886, 895
+- web.release.config file, 49–50, 51
+- WebRequest class, 102
+- WebResource.axd handler, 859
+- web.sitemap file, 552
+- WIF
+- claims and, 822
+- downloading, 824
+- Windows authentication, 76, 782, 790–791
+- limitations of, 791
+- Windows CardSpace, 791
+- Windows Communication Foundation (WCF), 603
+- Windows Communication Logging exceptions in, 277
+- Windows Identity Foundation (WIF), 76, 822, 824
+- Windows Server AppFabric, 747–753
+- Windows service always running, 38
+- Windows System folder, 786
+- WindowsTokenRoleProvider, 821
+- Wizard control, 266, 374, 397–402
+- events of, 401
+- methods, 400
+- style properties, 399–400
+- suffixes, 400–401
+- templates for, 400
+- WizardNavigationEventArgs structure, 406, 407
+- WizardNavigationEventHandler delegate, 406
+- wizards, 397–409
+- adding steps, 402–405
+- navigation events, 407–408
+- finalizing, 408–409
+- headers, 398
+- input steps, 403–404
+- input validation, 404
+- jumping to steps, 401
+- navigating through, 405–409
+- navigation bar, 398
+- progress bar, 405
+- server-side validation, 405
+- sidebar, 398, 404–405
+- steps, types of, 402–403
+- structure of, 397–399
+- style of, 399–400
+- templates, 400
+- view, 398
+- WizardStep class, 402
+- WizardStepType enumeration, 402
+- workarounds, 568–569
+- workers
+- processes, 402–403
+- ASP.NET standalone, 28–29
+- identity of, 781, 783
+- identity of, changing, 784–786
+- IIS native, 29
+- incoming requests, fielding, 149
+- recycling, 55, 59
+- worker properties, of Page class, 191–193
+- worker threads, number of, 94–95
+- World Wide Web Consortium (W3C), 339
+- proxy server standard, 842
+- updated DOM standard, 842
+- wrapped sets, 905, 908–914
+- CSS classes, working with, 917
+- enumerating content, 908–909
+- operating on, 908–909, 915–919
+- for custom operators, 915–917
+- WriteFile method, 777
+- WriteSubstitution method, 776
+- WSPs, 40–41, 286–287, 295–296
+- w3wp.exe, 29
+- WWW publishing service, 29
+
+## X
+
+- XCopy, 40–43
+- Visual Studio capabilities, 40–41
+- xd elements, 50
+- XHTML, ASP.NET support for, 3
+- XHTML rendering mode, designating, 105
+- <xhtmlConformance> section, 105
+- XML
+- advertisement files, 262–263
+- data cache dependency for, 739–742
+- vs. JSON, 892–893
+- as serialization format, 890
+- Xml controls, 264
+- XML documents, embedding in pages, 264–265
+- XML encryption, 107
+- for <identity> section, 87
+- XmlDataDocument class, 739–740
+- XmlDataSource control, 740–741
+- implementing, 740–741
+- XmlException class, 16, 840–843
+- Same Origin Policy, 85
+- using, 844–845
+- XmlSiteMapProvider class, 352, 358
+- XslTransform class, 264, 265
+
+## Y
+
+- Yooder, Joseph, 566
+- YSlow, 317
+- YSOD (yellow screen of death), 272
+
+## About the Author
+
+![](img/d5885b58b7e505fdf2c39c12f41dce6f_987_0.png)
+
+Dino Esposito is a software architect and trainer living near Rome and working all around the world. Having started as a C/C++ developer, Dino has embraced the ASP.NET world since its beginning and has contributed many books and articles on the subject, helping a generation of developers and architects to grow and thrive.
+
+More recently, Dino shifted his main focus to principles and patterns of software design as the typical level of complexity of applications—most of which were, are, and will be Web applications—increased beyond a critical threshold. Developers and architects won't go far today without creating rock-solid designs and architectures that span from the browser presentation all the way down to the data store, through layers and tiers of services and workflows. Another area of growing interest for Dino is mobile software, specifically cross-platform mobile software that can accommodate Android and iPhone, as well as Microsoft Windows Phone 7.
+
+Every month, at least five different magazines and Web sites in one part of the world or another publish Dino's articles, which cover topics ranging from Web development to data access and from software best practices to Android, Ajax, Silverlight, and JavaScript. A prolific author, Dino writes the monthly “Cutting Edge” column for MSDN Magazine, the “CoreCoder” columns for DevConnectionsPro Magazine, and the Windows newsletter for Dr.Dobb’s Journal. He also regularly contributes to popular Web sites such as DotNetSlackers—http://www.dotnetslackers.com.
+
+Dino has written an array of books, most of which are considered state-of-the-art in their respective areas. His most recent books are Programming ASP.NET MVC 3 (Microsoft Press, 2011) and Microsoft .NET: Architecting Applications for the Enterprise (Microsoft Press, 2008), which is slated for an update in 2011.
+
+Dino regularly speaks at industry conferences worldwide (such as Microsoft TechEd, Microsoft DevDays, DevConnections, DevWeek, and Basta) and local technical conferences and meetings in Europe and the United States.
+
+In his spare time (so to speak), Dino manages software development and training activities at Crionet and is the brains behind some software applications for live scores and sporting clubs.
+
+If you would like to get in touch with Dino for whatever reason (for example, you're running a user group, company, community, portal, or play tennis), you can tweet him at @despos or reach him via Facebook.

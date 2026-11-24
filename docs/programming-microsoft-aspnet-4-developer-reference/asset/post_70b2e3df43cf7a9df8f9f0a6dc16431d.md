@@ -1,0 +1,401 @@
+
+### Cache object (continued)
+
+- data expiration, 731–732
+- dependencies, 728
+- dependencies, broken, 740
+- for globally shared information, 769
+- inserting new items, 725–727
+- limitations of, 744
+- memory pressure statistics, 732
+- priority of items, 730–731
+- removal callbacks, 729–730
+- removing items from, 727
+- scavenging, 731
+- session state expiration policy, 694
+
+- cache settings, 78–80
+- Cache-Control header, 757, 761
+- CacheControl property, 665
+- cached pages, returning, 32
+- CacheDependency class, 728, 737
+  - constructors, 737
+  - dependencies, 737
+  - member of, 737
+- CacheDependency object, 725, 728
+  - aggregate dependencies, 738–739
+  - change notifications, 738
+  - for SQL Server, 737–739
+  - for SQL Server, 743–745
+  - testing, 742
+  - for XML data, 739–742
+- caching, 463–464, 721–744
+  - of application data, 721–744
+  - cacheability of pages, 758–762
+  - Cache class, 722–725
+    - custom cache dependency, designing, 737–739
+    - DAL, relation to, 734–735
+    - database dependency, creating, 743–745
+    - dependencies, 722, 738–739
+    - see also cache dependencies
+    - disabling caching, 744–755
+    - vs. fetching, 733
+    - hashtable, 724–725
+    - internal structure of, 724
+    - isolating caching layer, 734–735
+    - of multiple versions of pages, 765–768
+    - of page output, 721, 755–777
+    - pages, 665–666
+    - removal callbacks, 733
+    - per request, 737
+    - of portions of pages, 768–774
+    - removal callbacks, 726
+    - sliding expiration, 723, 726, 731–732
+    - update callbacks, 726
+  - Web cache, 755
+  - Windows SharePoint Services, 747–753
+  - XML data, cache dependency for, 739–742
+- caching profiles, 774–775
+- <caching> section, 73, 78–80
+- caching services
+  - AppFabric, 747–753
+    - architecture of, 748–751
+    - client-side configuration, 751–752
+    - programming, 752–753
+- CacheItemPriority enumeration, 730
+- CacheItemRemovedReason enumeration, 727
+- CacheMultiple class, 724
+- CacheProfile attribute, 774
+- CacheSingle class, 724
+- Calendar control, 263–264, 267
+- Cancel buttons, 876
+- CAS, 101
+- CAS policies, 103
+- cascading style sheets. See CSS
+- Cascading, 614
+- case, 48
+- <webServer> section and, 109
+- catalogs, 585–586
+- catch blocks, 270–271
+- CausalityValidation property, 248, 249
+- CDNs, 313–314
+- CGI, 120
+- ChangePassword control, 833–834
+- ChangePassword method, 812, 834
+- CheckBox anti-pattern, 604
+- check box fields, 448
+- check boxes, 259–260
+- CheckBoxList control, 422–424
+- child controls
+  - hierarchy of, 544–545
+  - initialization, 210
+  - managing, methods for, 159–197
+  - populating, detecting from, 866–868
+  - for rendering, 528–532
+  - state of, persisting, 6–7
+  - storage of, 229
+  - unique names for, 190
+- child filters, 912
+- child requests, free threads for, 86
+- ChildActivationTriggers, 867–869
+- Chirpy, 314
+- claims, 822, 823–824
+- claims-based identity, 821–825
+  - using, 824–825
+  - workflow, 822–823
+- claims-based Windows Identity Foundation (WIF), 76
+- class names, resolving, 188
+- class adapters, 605
+- code-behind classes, 575–576
+- code-behind classes, 12. See also code-behind classes
+  - dynamically generated, 170
+  - hierarchy of, 170
+  - important, 189, 585
+  - partial classes, 12–13
+  - partial classes, 173
+  - precompilation, 578
+  - responsibilities of, 573–574
+  - splitting, 574
+  - system classes, 12
+- coupling, 570–571
+- classic ASP
+- classic ASP.NET 4, see also Web Forms
+  - moving away from, 15–19
+- cleanup code in exception handling, 272
+- client-throughs, 515
+- client authentication controlling, 213
+- client behavior, 748–753
+- client certificates, 782
+- client data, processing, 211
+- client IDs of controls, 220
+- client script files, storage of, 104–105
+- client state manager, reference to, 159
+- client-side, 839. See also AJAX
+  - events for user feedback, 872–874
+  - JSON representations on, 890
+  - powering, 899–905
+- client Web programming, 3
+- clientIDMode attribute, 91
+- clientID property, 223
+- ClientScript property, 224
+  - Predictable, 224–225
+  - Static option, 224
+- ClientID property, 211, 220
+- ClientIDRowSuffix property, 226
+- ClientScript object, 856
+- ClientScript property, methods exploited by, 198
+- ClientScriptManager class GetWebResourceUrl method, 195
+- clientScriptLocation attribute, 104
+- client-side behavior, testing, 361–363
+- client-side message boxes, 501
+- client-side validation, 393–394
+- closures in JavaScript, 847–848
+- cloud databases, 613
+- CLR exceptions, 270. See also error handling
+- CLR security, 786
+- CMS, 157
+- code sandboxing, 789
+  - testability, 636–642
+  - for Web pages, 3
+- code access security (CAS), 101, 103
+- code blocks in server-side <head> sections, 243
+- Code Contracts API, 578
+- code declaration blocks, 654
+- code-behind classes, 217
+  - defining, 12
+  - hierarchy of, 13
+  - removing, 627–628
+  - server control references, 173
+  - testing, 361
+  - WebMethod attribute, 895–896
+- cohesion, 569–571
+- collections binding data to, 412–413
+  - in profiles, 289
+- COM, 843
+- command buttons, 247, 259, 498–499
+  - custom, 499
+- command names, 498
+- Common Gateway Interface (CGI), 120
+- common language runtime (CLR), 270, 786
+- CompareValidator control, 380, 382–383, 386
+- compiled pages, 170
+  - master pages, 329
+- Component Object Model (COM), 843
+- composable parts, 585
+- composite controls, 521. See also controls; server controls
+  - child controls, hierarchy of, 544–545
+  - collections of items, 547
+  - defined, 519
+- complete data-bound controls. See also data controls; server controls
+  - adding bound data, 551–553
+  - building, 543–561
+  - data item object and collection support, 547
+  - hierarchy and data separation, 546–547
+  - rendering data, 545
+  - template support, 556–561
+- CompositeControl class, 514
+  - as base class, 519
+- CompositeDataBoundControl class, 514
+  - deriving from, 544
+- deferred responses, 79
+- concurrent calls of, 571–572
+- concurrent calls, 877–878
+- conditional refreshes, 866–870
+- CONFIG directory, 64
+- <configProtectedData> section, 107
+- <configuration> element, 67
+- configuration, declarative, 589–590
+- <configuration> element, 50, 66
+  - main children of, 66
+- configuration errors, 269
+- configuration files, 64–68. See also individual section names
+  - accessing, 63
+  - editing and clear elements, 68
+  - <anonymousIdentification> section, 73–74
+  - application-level settings, 111
+  - <appSettings> section, 67, 105–106
+  - <authentication> section, 74–76
+  - <authorization> section, 76–77
+  - <browserCaps> section, 77–78, 347
+  - <caching> section, 78–80
+  - changes to, 63
+  - <configProtectedData> section, 107
+  - <configSections> element, 67
+  - <configuration> element, 66
+  - <connectionStrings> section, 106
+  - creation of, 63
+  - <customErrors> section, 80–81, 278–279
+  - custom sections, creating, 116–117
+  - custom sections, registering, 117
+  - <deployment> section, 81–82
+  - <EncryptedData> section, 114
+  - encrypting, 107, 113–116
+  - <globalization> section, 82, 309
+  - handler factories, registering, 145
+  - <handlers> section, 125
+  - <httpModules> section, 83
+  - <hostingEnvironment> section, 84
+  - <httpCookies> section, 84–85
+  - <httpHandlers> section, 82, 123
+  - HTTP modules, registering with, 153
+  - <httpModules> section, 82, 153
+  - <httpRuntime> section, 85–87
+  - <identity> section, 87
+  - <location> section, 68–71
+  - <machineKey> section, 87–88
+  - machine-level settings, 111
+  - machinewide settings, 70
+  - managing, 110–117
+  - <membership> section, 88–89
+  - opening, 111
+  - <pages> section, 89–92
+  - <processModel> section, 92–95
+  - <profile> section, 96–97, 286–287
+  - <properties> section, 96–97
+  - <property> element, 64
+  - <providers> section, 301
+  - <roleManager> section, 97
+  - <section> element, 67
+  - <sectionGroup> element, 67–68
+  - sections, declaring, 67
+  - <securityPolicy> section, 97–98
+  - <sessionState> section, 98–100
+  - <siteMap> section, 100
+  - <system.webServer> section, 67
+  - <system.web.extensions> section, 107–108
+  - <system.web> section, 71–73
+  - <system.webServer> section, 108–110
+  - <trace> section, 100–101
+  - tree of, 64–65
+  - <trust> section, 101–104
+  - unmodifiable settings, 70–71
+  - <urlMapping> section, 104
+### configuration files (continued)
+
+- user names and passwords in, 87
+- <webControls> section, 104–105
+- <xhtmlConformance> section, 105
+- configuration management API, 110–113
+- configuration section handlers, 116
+- ConfigurationManager class, 111
+  - OpenMachineConfiguration method, 112
+- ConfigurationProperty attribute, 117
+- connectionString attribute, 106
+- connection strings
+  - configuration settings, 106
+  - encrypting, 114
+  - for process session state, 700
+  - from profile providers to database engine, 301
+- connectionStringName attribute, 80
+- ConnectionStrings collection, <accessing>, 111–112
+- <connectionStrings> section, 106
+- constructors, overloaded, 583
+- container controls, 239–240
+- Container keyword, 560
+- content. See also data
+  - default content, 323–324
+  - downloading cross-domain, 229–330
+  - inline content, 316–317
+  - Content controls, 324–326
+  - content delivery networks (CDNs), 313–314
+  - content filters, 912
+  - Content Management Systems (CMS), friendly URLs and, 157
+    - binding definitions, 327
+    - binding to master pages, 326
+  - Content controls, 324–326
+  - content placeholders, 320–321, 323
+    - default, 320
+    - @MasterType directive, 335–336
+    - processing, 329–334
+    - serving to user, 329–330
+    - source code of, 325
+    - title of, 326
+    - writing, 323–328
+- ContentPlaceHolder controls, 320–323
+- ContentTemplate property, 863
+- contract attribute, 884
+- contracts, MEF, 585
+- controls, 220–230
+  - wiring up, 230–231
+- Control class, 190, 218, 514
+  - See also controls; server controls
+  - ClientIDMode property, 223
+  - deriving controls from, 513
+  - events of, 229–230
+  - extending, 515
+  - ControlAdapter interface, 218
+  - IDisposable interface, 218
+  - interfaces of, 218
+  - methods of, 228–229
+  - properties of, 218–228
+  - RenderingCompatibility property, 233
+  - vs. WebControl class, 519
+- @Control directive, 180
+- control IDs matching to posted names, 211
+- retrieving, 915
+- control properties persistence modes, 558
+- view-state output caching by, 770–772
+- control skins, 235
+- control state, 214, 718
+  - programming, 718–719
+- ControlAdapter class, 230
+- controls in ASP.NET MVC, 21–22
+  - defined, 616–617
+  - role of 618
+- ControlParameter class, 462
+- controlRenderingCompatibilityVersion attribute, 232
+- controls:
+  - data-bound controls, 421–434
+    - See also data-bound controls
+  - dynamically created, handling, 211–212
+  - and input tags, correspondence between, 212
+  - naming container for, 190
+  - Page class methods related to, 159–197
+  - programming stage, 214
+  - request stages, detecting, 212–213
+  - unloading, 215
+  - validating groups of, 394–395
+  - validation, support of, 382
+  - view-state tracking, 210
+- Controls collection, 229
+  - adding controls to, 521
+  - dynamically added controls, 266
+- <controls> section, 91
+- CookieStyle property, 254, 255
+- CookieToValidate property, 381
+- cookieless attribute, 74, 800–801
+- cookieless sessions, 688–691
+  - CreateUninitialized method, 706
+  - issues with, 689–690
+  - Search-Engine Optimization and, 691
+  - security, and, 690–691
+- cookies, 675, 687–688
+  - configuration settings, 84–85
+  - cookieless sessions, 688–691
+  - customizing, 804–806
+  - FormsAuthentication through, 799–800
+  - for HTTP facade, 887–888
+  - for role information, 97
+  - sharing between applications, 801–802
+  - usage of, 74
+- Copy Web Site function (Visual Studio), 40–42
+- CopyFrom method, 255
+- CouchDB, 614
+- coupling, 569–571
+  - between modules, 575
+  - between presentation and business layers, 603
+- C++ programming, 3
+- CPU bound operations, 208
+- CreateChildControls method binding and nonbinding modes, 545
+  - overloaded version, 545–547
+  - overriding, 521, 544
+  - pseudocode, 544
+- CreateUserWizard method, 706
+- CreateUserWizard control, 811
+- CreateUserWizard control, 834–835
+- credentials collecting, 794
+  - getting, 822
+- cross-origin rendering, 344–348
+- cross-domain calls in AJAX, 850–851
+  - jQuery and, 929–932
+- Cross-Origin Resource Sharing (CORS), 929

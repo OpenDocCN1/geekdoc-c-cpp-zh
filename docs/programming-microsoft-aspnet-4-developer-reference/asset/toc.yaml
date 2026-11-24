@@ -1,0 +1,170 @@
+level_changes:
+- line: 12
+  before: 3
+  after: 1
+- line: 68
+  before: 2
+  after: 1
+- line: 513
+  before: 2
+  after: 1
+- line: 515
+  before: 3
+  after: 2
+- line: 532
+  before: 3
+  after: 2
+- line: 538
+  before: 3
+  after: 2
+- line: 544
+  before: 3
+  after: 2
+- line: 554
+  before: 3
+  after: 2
+- line: 1217
+  before: 2
+  after: 1
+- line: 2794
+  before: 2
+  after: 1
+- line: 4194
+  before: 2
+  after: 1
+- line: 4195
+  before: 3
+  after: 2
+- line: 4207
+  before: 2
+  after: 1
+- line: 4209
+  before: 3
+  after: 2
+- line: 4222
+  before: 3
+  after: 2
+- line: 4230
+  before: 3
+  after: 2
+- line: 4240
+  before: 3
+  after: 2
+- line: 4262
+  before: 3
+  after: 2
+- line: 5301
+  before: 2
+  after: 1
+- line: 6848
+  before: 2
+  after: 1
+- line: 6860
+  before: 3
+  after: 2
+- line: 6870
+  before: 3
+  after: 2
+- line: 6880
+  before: 3
+  after: 2
+- line: 6926
+  before: 3
+  after: 2
+- line: 6948
+  before: 3
+  after: 2
+- line: 9638
+  before: 2
+  after: 1
+- line: 10940
+  before: 2
+  after: 1
+- line: 10942
+  before: 3
+  after: 2
+- line: 15763
+  before: 2
+  after: 1
+- line: 15772
+  before: 2
+  after: 1
+- line: 15774
+  before: 3
+  after: 2
+- line: 16604
+  before: 2
+  after: 1
+- line: 17803
+  before: 2
+  after: 1
+- line: 18631
+  before: 2
+  after: 1
+- line: 19698
+  before: 2
+  after: 1
+- line: 19700
+  before: 3
+  after: 2
+- line: 21278
+  before: 2
+  after: 1
+- line: 22775
+  before: 2
+  after: 1
+- line: 22777
+  before: 3
+  after: 2
+- line: 22784
+  before: 2
+  after: 1
+- line: 22786
+  before: 3
+  after: 2
+text_changes:
+- line: 12
+  before: 3 ASP.NET 配置 ... 63
+  after: 第 3章 ASP.NET 配置
+- line: 1405
+  before: TABLE 8-1 Attributes of the @Master Directive
+  after: 表 8-1 @Master 指令的属性
+- line: 16289
+  before: 表13-1 一些流行的IoC框架
+  after: 表 13-1 一些流行的IoC框架
+- line: 18252
+  before: TABLE 16-8 服务器对象的方法
+  after: 表 16-8 服务器对象的方法
+- line: 18277
+  before: TABLE 16-9 Execute 方法的重载
+  after: 表 16-9 Execute 方法的重载
+- line: 18341
+  before: TABLE 16-10 HttpResponse 属性
+  after: 表 16-10 HttpResponse 属性
+- line: 18536
+  before: '**表 16-13 描述客户端数据的属性**'
+  after: 表 16-13 描述客户端数据的属性
+- line: 18667
+  before: TABLE 17-2 HttpApplicationState 属性
+  after: 表 17-2 HttpApplicationState 属性
+- line: 18683
+  before: TABLE 17-3 HttpApplicationState 方法
+  after: 表 17-3 HttpApplicationState 方法
+- line: 25038
+  before: 表 21-6. 可见性效果
+  after: 表 21-6 可见性效果
+- line: 25063
+  before: 表 21-7. 使用 CSS 类
+  after: 表 21-7 使用 CSS 类
+- line: 11341
+  before: 图 10-3 水平布局的 CheckBoxList 控件示例。
+  after: 图 10-3 水平布局的 CheckBoxList 控件示例
+- line: 11424
+  before: 图 10-4 预览 BulletedList 控件样式的示例页面。
+  after: 图 10-4 预览 BulletedList 控件样式的示例页面
+- line: 12297
+  before: TABLE 10-16 Hierarchical Data Source Controls
+  after: 表 10-16 分层数据源控件
+- line: 12310
+  before: TABLE 10-17 Properties of the DataSourceView Class
+  after: 表 10-17 DataSourceView 类的属性
