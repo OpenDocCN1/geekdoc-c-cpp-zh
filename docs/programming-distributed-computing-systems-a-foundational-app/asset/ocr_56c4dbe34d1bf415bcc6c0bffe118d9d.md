@@ -1,0 +1,9 @@
+Name Service (DNS). A _theater_ run-time system is a Java virtual machine with support for remote actor creation, actor migration, remote message sending, and access to local _environment_ actors. Actor migration is easy to implement: in response to a _migrate_ message, we serialize the actor's internal state and its mailbox of pending messages, and restart its execution in the new theater. The naming service is then informed of the actor's new location.
+
+Other actor programming languages have extended a functional sequential core, among them Erlang and Scala. However, Erlang does not support actor mobility, and Scala does not support actor distribution or mobility. Other actor languages that lack support for distribution or mobility include E and Kilim.
+
+JoCaml is an extension of the Objective Caml programming language to support the join calculus and the distributed join calculus. The distributed join calculus extends the join calculus described in chapter 5 with additional primitives for distribution, mobility, and failure detection. Communication is location-independent. The JoCaml run-time system adds the notions of a _name server_ and _sites_ to support distribution.<sup>1</sup> Locations are organized in JoCaml hierarchically and move with all its contained locations and processes, which resembles mobile ambients. JoCaml's notion of _location_ also uses subjective mobility, like mobile ambients (see section 6.2). Locations can fail (failing all its nested locations) and a failure detection primitive allows us to detect when a location or any of its parent locations has failed.
+
+# Note
+
++   1. The last known release of JoCaml (v3.11) does not yet support mobility; however, earlier versions (such as the beta release of January 2001) did.

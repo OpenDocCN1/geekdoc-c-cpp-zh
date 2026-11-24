@@ -1890,6 +1890,7 @@
 +   [人工耳蜗编程（听力学核心临床概念）](docs/programming-cochlear-implants-core-clinical-concepts-in-audi/README.md)
 +   [编程：初学者计算机编程：学习 HTML5、JavaScript 和 CSS 基础知识（第二版）（编码、C 编程、Java 编程、Web 设计、JavaScript、Python、HTML 和 CSS）](docs/programming-computer-programming-for-beginners-learn-the-bas/README.md)
 +   [C++ 编程概念指南](docs/programming-concepts-in-c/README.md)
++   [分布式计算系统编程：基础方法](docs/programming-distributed-computing-systems-a-foundational-app/README.md)
 +   [Programming Elixir 1.3：函数式 ｜＞ 并发 ｜＞ 实用 ｜＞ 有趣](docs/programming-elixir-13-functional-concurrent-pragmatic-fun/README.md)
 +   [Elixir 编程：函数式 ｜＞ 并发 ｜＞ 实用 ｜＞ 有趣](docs/programming-elixir-functional-concurrent-pragmatic-fun/README.md)
 +   [初学者编程合集 - 学习 HTML, HTML5 & CSS3, Java, PHP & MySQL, C# 初学者终极指南（8 小时内掌握编程入门！）](docs/programming-for-beginners-box-set---learn-html-html5-css3-ja/README.md)

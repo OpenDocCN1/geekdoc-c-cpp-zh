@@ -1,0 +1,11 @@
+# 10 Programming with Join Patterns
+
+Programming with *join patterns* as coordination abstractions can be accomplished in the JoCaml programming language (Fessant, 1998; Conchon and Fessant, 1999; Mandel and Maranget, 2008). Join patterns can also be used as abstractions in other high-level programming languages; for example, Cω is an extension of C# with join definitions. JoCaml is an extension of the Objective Caml language (Leroy et al., 2008), itself an object-oriented dialect of the ML functional programming language. JoCaml was developed to program concurrent and distributed systems using join calculus abstractions.
+
+The most significant semantic differences between JoCaml and the join calculus presented in chapter 5 are the following:
+
++   * *Synchronous and asynchronous channels* While the join calculus exclusively models synchronous join pattern matching and asynchronous output of molecules, JoCaml supports the notion of *synchronous channels*, which are modeled as asynchronous communication channels with an implicit *continuation*, in the *continuation-passing style* of functional programming. A special `reply` primitive in joins definitions and semicolon `(;)` in otherwise asynchronous message sending processes are used to create an implicit continuation and to send a value over it.
+
++   * *Pattern matching* The join calculus admits only a limited form of patterns, where *formal arguments* on join definitions get matched by *actual arguments* in molecule solutions using simple substitutions of names to names. JoCaml, being an extension of Objective Caml, inherits its extensive pattern matching capabilities. Join patterns however can use arbitrarily complex Objective Caml patterns in its definitions. However, join patterns remain nondeterministic, while Objective Caml patterns are deterministic.
+
++   * *Distribution and mobility* JoCaml follows the distribution and mobility model of the distributed join calculus (Fournet et al., 1996). This includes the notion of a tree of locations with creation, migration, termination, and failure detection capabilities.
