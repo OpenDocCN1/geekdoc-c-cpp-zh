@@ -1905,6 +1905,7 @@
 +   [Visual C# 游戏编程：进阶分步教程](docs/programming-games-with-visual-c-an-intermediate-step-by-step/README.md)
 +   [R 图形用户界面编程 (Chapman & Hall／CRC The R Series)](docs/programming-graphical-user-interfaces-in-r-chapman-hallcrc-t/README.md)
 +   [ANSI C 编程入门指南](docs/programming-in-ansi-c/README.md)
++   [ANSI C 编程 第4版](docs/programming-in-ansi-c-4th-edition-4th-4th/README.md)
 +   [Ansi C 编程指南，第 8 版](docs/programming-in-ansi-c-8th-edition/README.md)
 +   [C 语言编程，第 8 版](docs/programming-in-ansic-8e/README.md)
 +   [C 语言编程入门指南 (第2版)](docs/programming-in-c-2e-oxford-higher-education/README.md)
