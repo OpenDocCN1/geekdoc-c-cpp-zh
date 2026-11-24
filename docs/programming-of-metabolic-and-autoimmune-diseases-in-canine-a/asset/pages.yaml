@@ -1,0 +1,1093 @@
+- pgno: 0
+  md: '# Programming of metabolic and autoimmune diseases in canine and feline: linkage
+    to the gut microbiome
+
+
+    Yun Ji*, Ying Yang, Zhenlong Wu
+
+
+    State Key Laboratory of Animal Nutrition and Feeding, China Agricultural University,
+    Beijing, 100193, China
+
+
+    +   Dog
+
+    +   Cat
+
+    +   Pet
+
+    +   Gut microbiota
+
+    +   Metabolism
+
+    +   Autoimmune
+
+
+    Metabolic- and autoimmune disorders have long represented challenging health problems
+    because of their growing prevalence in companion animals. The gut microbiome,
+    made up of trillions of microorganisms, is implicated in multiple physiological
+    and pathological processes. Similar to human beings, the complicated microbiota
+    harbored in the gut of canines and felines emerges as a key factor determining
+    a wide range of normal and disease conditions. Evidence accumulated from recent
+    findings on canine and feline research uncovered that the gut microbiota is actively
+    involved in host metabolism and immunity. Notably, the composition, abundance,
+    activity, and metabolites of the gut microbiome are all elements that shape clinical
+    outcomes concerning metabolism and immune function. This review highlights the
+    implications of the gut microbiome for metabolic disorders (obesity, diabetes,
+    and hepatic lipidosis) and autoimmune diseases (inflammatory bowel disease, enteropathies,
+    asthma, and myasthenia gravis) in canine and feline animals, providing novel strategies
+    and therapeutic targets for the prevention and treatment of pet diseases.
+
+
+    # 1. Introduction
+
+
+    Trillions of microbiota residing in the gut of all animals, including dogs and
+    cats is known as the gut microbiome. The gut microbiome aids in metabolic functions
+    and the immune system and influences most physiological and pathophysiological
+    conditions of the host [1]. Due to the crucial role of the gut microbiota in metabolic
+    regulation, considerable attention has been given to the correlation between certain
+    metabolic disorders and the gut microbiota, such as obesity. Obesity not only
+    has a detrimental impact on the life expectancy of pet animals, but it also imposes
+    a significant economic burden on their owners. Obesity-related metabolic diseases
+    affect a substantial proportion of dogs and cats, resulting in hepatic lipidosis
+    and an increase in the risk of developing diabetes [2–4]. Hence, it is imperative
+    to promptly identify these ailments in their initial phases and implement suitable
+    interventions to effectively address the issue of obesity and its associated health
+    problems in pet dogs and cats. The gut microbiome is anticipated to serve as a
+    target for the prevention and treatment of metabolic diseases, as evidenced by
+    the close association between gut microbiome diversity and diversity of the gut
+    microbiome and metabolic diseases, thus emerging as crucial determinants in regulating
+    host metabolism [5]. In addition to its role in metabolism, the gut microbiota
+    exerts influence on the
+
+
+    immune system. Similar to humans and other animals, the immune system is critical
+    in protecting canine and feline animals from potential infections and harmful
+    substances. The maintenance of health in pets is heavily reliant on the balance
+    of their immune systems. Autoimmune diseases develop from an imbalance between
+    genetic and environmental perturbations (e.g., infections, toxins), and immune
+    cells [6]. In this context, the immune system mistakes healthy tissue for harmful
+    invaders and launches an attack. The immune system emerges imbalanced in pets
+    suffering autoimmune diseases, accompanied by the destruction of cells and tissues
+    and the emergence of inflammatory disorders [7]. The dysbiosis of the gut microbiome
+    has been extensively recognized as a vital factor contributing to the initiation
+    and severity of autoimmune diseases [8]. By establishing a reciprocal relationship
+    with the host, the symbiotic microbiome interacts with intestinal innate and adaptive
+    immunity, thereby preserving a defensive response to invading pathogenic bacteria
+    and maintaining the intestinal homeostasis [9]. However, the immune system can
+    be misled by an unbalanced gut microbiome, leading to diseases such as inflammatory
+    bowel disease, osteoarthritis, and asthma [10–12]. Targeting the gut microbiome
+    has emerged as a pivotal approach for preventing and ameliorating metabolic and
+    immune disorders. Advances in sequencing and omics have led to progress not only
+    in the'
+  merge: -1
+  img_proc: true
+- pgno: 1
+  md: 'study of the human gut microbiome but also in the field of pet health and diseases.
+    The depth of research regarding microbial inhabitants in dogs and cats has largely
+    improved with advanced sequencing technology (e.g., 16S rRNA sequencing and shotgun
+    metagenomic sequencing) [13]. Recent evidence indicates a high similarity in the
+    composition of the gut microbiome between canines and humans, providing comparative
+    research value for further exploration of gut microbiota-related health and diseases
+    [14]. The significance of gut microbiome composition, abundance, activity, and
+    metabolites in relation to host metabolic and immune pathways has been extensively
+    proposed [15–17]. Current knowledge indicates that intestinal bacterial components
+    and their metabolites are involved in gut health and disease processes [18]. Disruption
+    of the normal microbiome in the gut is manifested as the expansion of pathogenic
+    bacteria and an increase in pro-inflammatory components (e.g., lipopolysaccharides
+    and peptidoglycan), as well as a decrease in beneficial metabolites (e.g., short-chain
+    fatty acids (SCFAs)), ultimately leading to metabolic imbalance and an acceleration
+    in disease progression (Fig. 1) [19]. Basic research has revealed the mechanisms
+    for metabolic and immune dysregulation in dogs and cats. Emerging evidence suggests
+    a link between the gut microbiome and metabolic diseases such as obesity [20,21],
+    diabetes [22,23], and hepatic lipidosis [24,25].
+
+
+    as well as autoimmune disorders including inflammatory bowel disease [26,27],
+    enterotrichitis [28,29], asthma [30–32], and mammary gland tumors [33,34]. This
+    review focuses on the involvement of the gut microbiome in metabolic and autoimmune
+    disorders in dogs and cats, providing a mechanical foundation for calculating
+    the underlying mechanisms of metabolic and autoimmune disorders in dogs and cats
+    and for identifying new targets for the prevention and treatment of these conditions.
+
+
+    # 2. Gut microbiome and metabolic diseases
+
+
+    Experimental evidence has emerged to show a causal role for gut bacteria in metabolic
+    diseases. Alterations to the composition of the microbiome in the gut have been
+    linked to metabolic disorders such as obesity, diabetes, and hepatic lipidosis
+    (Fig. 2). However, the majority of attention is primarily directed towards correlational
+    studies, particularly in relation to canines and felines. Studies on gut microbiota
+    transplantation have demonstrated that the composition of the gut microbiome can
+    be transferred from obese hosts to lean mice by metabolic pathways and metabolism-related
+    genes (see review by Koh and Backhed [35]). In addition to showing an effect of
+    the gut microbiome on metabolism in rodent models, certain evidence also displays
+    remarkable connections in pet research. Here, we outline recent
+
+
+    ![](img/ddaa14a6a45b48e56209dbb09a2ac6d4_1_0.png)
+
+
+    Fig. 1. Principles of the impact of dysbiosis on metabolic and immunological diseases.
+    It has been known that microbial dysbiosis can cause intestinal permeability and
+    altered levels of bacterial metabolites. Due to a compromised physical barrier,
+    pathogenic bacteria and bacterial components (such as lipopolysaccharide (LPS)
+    and peptidoglycan (PGN)) are able to cross into the bloodstream. The combination
+    of these alterations and variations in the levels of metabolites derived from
+    the gut microbiota results in metabolic and immune imbalances, which in turn lead
+    to metabolic and immunological diseases. SCFAs, short-chain fatty acids.'
+  merge: -1
+  img_proc: true
+- pgno: 2
+  md: '![](img/ddaa14a6a45b48e56209dbb09a2ac6d4_2_0.png)
+
+
+    Fig. 2. Linkage between gut microbiome and metabolic diseases in dogs and cats.
+    Multiple metabolic diseases, including obesity, diabetes, and hepatic lipidosis,
+    have been associated with gut microbiome dysbiosis in canine and feline animals.
+
+
+    breakthroughs in the study of the gut microbiome that have facilitated the association
+    with metabolic illnesses in dogs and cats.
+
+
+    # 2.1. Obesity
+
+
+    Obesity has become one of the most severe health and welfare issues confronting
+    dogs and cats around the world, due largely to long-term overfeeding or an energy
+    imbalance between calorie intake and expenditure, with an incidence of up to 50
+    % [36]. Mounting evidence reveals that the gut microbiome plays a crucial role
+    in obesity pathogenesis. For example, transplanting gut microbiota from obese
+    individuals to lean mice leads to an increase in body weight and impaired glucose
+    tolerance, implying that the gut microbiome indeed functions as a mediator in
+    obesity [37,38]. The gut microbiota of obese and lean dogs or cats differs significantly,
+    as has been delineated in human and rodent studies. An early study discovered
+    that the average abundance of *Firmicutes* in fecal samples of privately owned
+    dogs accounted for more than 90 % of the entire microbiome, with the remaining
+    10 % dominated by *Actinobacteria*, *Fusobacteria*, *Proteobacteria*, and *Bacteroidetes*
+    [59]. Actinobacteria abundance was substantially higher in fecal samples collected
+    from obese dogs than in lean dogs. Results from Park et al. [60] found Beagle
+    dogs fed a high-fat diet had significantly different microbial populations in
+    the lean dogs. By contrast, *Proteobacteria* predominated in the microbial communities
+    of obese dogs. Further, the most abundant genera of proteobacterial phylum in
+    the obese group were the *Genera Psychrobacter* and *Pseudomonas*; dissimilarly,
+    the most prominent *Proteobacteria* genera in the lean group were *Sutterella*,
+    *Achromobacter*, and other unclassified bacteria. Interestingly, dogs subjected
+    to a weight loss program showed a negative correlation between weight loss rate
+    and the abundance of *Megamonas* [41]. Besides, dogs showing a
+
+
+    faster weight loss rate presented a low fecal abundance of *Ruminococcaceae* [41].
+    These results indirectly suggest a correlation between obesity and specific gut
+    strains in dogs. Recently, a study examined the distinctions between canines of
+    normal weight and those classified as obese, focusing on metabolism and function
+    of the gut microbiome [42]. The study revealed a significant reduction in the
+    abundance of short-chain fatty-acid-producing bacteria (*Bacteroides*, *Megamonas*,
+    and *Prevotella* 9), accompanied by low levels of SCFAs in obese Beagle dogs compared
+    to those with normal weight. In addition, the prediction of microbial function
+    unveiled a link between the gut microbiome function and canine obesity and lipedema,
+    as well as endurance exercise [42]. The aforementioned findings collectively offer
+    valuable insights for the intervention of canine obesity at the level of specific
+    bacterial strains and their corresponding metabolites. Dietary patterns have been
+    observed to exert an impact on the gut microbiome composition among individuals
+    with obesity. Evidence has shown that a diet high in protein leads to an unfavorable
+    composition of the fecal microbiome along with a decreased abundance of bacteria
+    producing butyrate (*Roseburia* and *Eubacterium rectale*) and butyrate concentration
+    in obese human feces [43]. However, Beagle dogs, especially obese ones, exposed
+    to a high-protein diet showed increased abundance and activity of butyrate-producing
+    bacteria [44]. This may be due to the fact that dogs are carnivores with a specific
+    intestinal flora composition that is well-adapted to high protein levels. It is
+    worth mentioning that protein-rich diets may promote the proliferation of harmful
+    bacteria, disturbing the gut microbiome composition. Interestingly, again, for
+    example, obesity was prevented by administering *Lactobacillus rhamnosus* GG to
+    mice [45] or *Akkermansia muciniphila* to humans [46]. Available evidence also
+    suggests that Akkermansia muciniphila has the potential to intervene in obesity
+    in Beagle dogs [47], offering a novel'
+  merge: -1
+  img_proc: true
+- pgno: 3
+  md: 'approach for the treatment of metabolic disorders associated with obesity in
+    canines. It has been identified that the predominant genera in cat feces include
+    Bacteroides, Blautia, Clostridium, Catenibacterium, Megasphaera, Prevotella, Oscillipira,
+    Ruminococcus, and Sarcina [48]. The gut microbes of overweight or obese cats differ
+    significantly from those of lean cats, as has been previously noted [49]. Supporting
+    this notion, a prominent finding revealed that fecal samples from lean cats display
+    a higher proportion of Firmicutes and a lower percentage of Bacteroidetes than
+    those from obese cats, which is associated with the increased proportion of Peptostreptococcaceae
+    and the reduced abundance of Prevotellaceae [48]. Compared with lean cats, a significant
+    increase in Acidaminococcus, Bulleidia, and Phascolarctobacterium was observed
+    in the obese group. Interestingly, a short duration of energy restriction significantly
+    induced an increase in Staphylcoccus and a reduction in Acidaminococcus in the
+    feces of obese cats [48]. However, results provided by Moran et al. showed that
+    the fecal microbiome from obese cats was only slightly affected by a weight loss
+    program of calorie restriction [50]. Hence, additional studies are required to
+    determine whether calorie restriction relieves obesity by manipulating the gut
+    microbiome, despite the substantial changes in the composition of the gut microbiota
+    in obese cats.
+
+
+    # 2.2. Diabetes
+
+
+    Diabetes is a chronic metabolic disorder that is not only common in humans but
+    also in dogs and cats. Diabetes is characterized by a decrease in insulin synthesis
+    or a reduction in insulin sensitivity in target tissues or cells, resulting in
+    abnormal carbohydrate metabolism and elevated glucose levels in the blood and
+    urine [51]. Interestingly, dogs and cats display different types of diabetes.
+    Dogs typically suffer from insulin-dependent diabetes based on organ-specific
+    autoimmune or heritable variation-induced destruction of pancreatic β-cells [52].
+    However, the most frequent diseases that occurs in cats is type 2 diabetes, which
+    is managed by dietary and glycemic control and insulin therapy [53]. Additionally,
+    dogs and cats with pancreatitis, similar to human beings, may present a distinct
+    type of diabetes classified as type 3c [54]. Gene mutation-induced neonatal diabetes
+    in dogs has been established by gene editing technology using the BE3 system [55].
+    However, the effects of point mutations on the composition, diversity, and abundance
+    of the gut microbiome in dogs remain unknown. Changes in the gut microbiome have
+    been proposed as a factor implicated in the progression of diabetes. Growing evidence
+    points to a connection between gut microbiota dysbiosis and diabetes mellitus
+    in humans. For example, individuals who suffer from type 1 diabetes exhibit a
+    reduction in the abundance of bacteria producing SCFAs and lactatate (e.g., Lactobacillus
+    and Bifidobacterium) [56,57]. As summarized by Gurg et al. [58], the proportion
+    of Blautia, Fusobacterium, and Ruminococcus was positively related to type 2 diabetes,
+    whereas Akkermansia, Bacteroides, Bifidobacterium, Faecalibacterium, and Roseburia
+    were negatively linked with type 2 diabetes. A recent study indicates that dogs
+    with spontaneous insulin-dependent diabetes present a higher proportion of Enterobacteriaceae
+    class and a lower abundance of Mogibacteriaceae and Anaeroplasmataceae families
+    compared with healthy dogs. Besides, a strong association was observed between
+    the proportions of Lactobacillales and Bacteroidetes phyla and the likelihood
+    to develop diabetes [59]. A high abundance of obesity in cats leads to an increase
+    in type 2 diabetes owing to overfeeding by pet owners or excess calories induced
+    by energy imbalance. It has been characterized that the diversity of gut microbiota
+    in diabetic cats is lower than in healthy lean or obese cats [60]. The study revealed
+    that the abundance of Anaerotruncus, Dialister, and Ruminococcaceae, which are
+    known as butyrate-producing bacteria, in diabetic cats is less than that in lean
+    cats.
+
+
+    # 2.3. Hepatic lipidosis
+
+
+    Hepatic lipidosis, also known as fatty liver, is commonly known to be associated
+    with overweight or obesity; however, it is noteworthy that in feline species,
+    the condition can also be induced by prolonged anorexia or prolonged catabolism
+    [61]. In response to starvation or malnutrition, body fat enters the liver and
+    is transformed into ketone bodies for energy [62]. However, the conversion and
+    processing ability of fat in liver cells from feline animals is relatively lower
+    than that from humans and dogs, leading to extensive fat deposition in the liver.
+    Moreover, an earlier study by Brown et al. discovered high levels of non-esterification
+    fatty acids in cats with hepatic lipid deposition and proposed that the pathogenesis
+    of hepatic lipid deposition may involve hormone-sensitive lipase regulation [63].
+    In canines, hepatic lipidosis is most prevalent in young, small-breed animals.
+    For example, Yorkshire terriers appear to be especially susceptible to suffering
+    from hepatic lipidosis induced by overfeeding or excess calories [64]. Even though
+    intestinal microbiome dysbiosis has been associated with progression of non-alcoholic
+    fatty liver disease extensively reported in humans [65], no relevant studies yet
+    exist on cats or dogs. Gut microbiota removal showed a lowered amount of bacteria
+    linked to aberrant metabolism and inflammation, according to a study in a mouse
+    model of diet-induced non-alcoholic fatty liver [66]. In addition, mice with diet-induced
+    obesity given gut microbiota from normal mice showed improved gut microbiota by
+    increasing the abundances of Lactobacillus and Christensenellaceae and a reduction
+    in steatopepatitis [67]. These findings provide credence to the notion that the
+    gut microbiota contributes to the progression of hepatic steatosis and that modifying
+    the gut microbiota serves as a therapeutic or preventive approach to dealing with
+    hepatic steatosis.
+
+
+    # 3. Gut microbiome and autoimmune disorders
+
+
+    The gut microbiota is an intricate ecological system that plays a pivotal role
+    in the preservation of immune function [9,68]. Disruption of the gut microbiota
+    has the potential to disrupt immune homeostasis, thereby playing a contributory
+    role in the pathogenesis and advancement of autoimmune disorders [69]. Pets diagnosed
+    with autoimmune diseases demonstrate alterations in the composition of their gut
+    microbiota in comparison to individuals that remain in a healthy state. These
+    alterations may encompass a reduction in beneficial microbes and a rise in pro-inflammatory
+    bacteria, which can intensify the immune reaction and facilitate the development
+    of autoimmune conditions (Fig. 3). The composition of the gut microbiota plays
+    a pivotal role in immune responses and is of great importance in the development
+    of precise interventions and therapies aimed at restoring immune equilibrium and
+    alleviating symptoms associated with autoimmune diseases. This section provides
+    a comprehensive review and discussion of the changes in gut microbiota in response
+    to common autoimmune diseases in dogs and cats, including inflammatory bowel disease,
+    osteoarthritis, asthma, and myasthenia gravis.
+
+
+    # 3.1. Inflammatory bowel disease
+
+
+    Consistent or intermittent gastrointestinal (GI) symptoms in cats and dogs are
+    mostly attributable to chronic enteropathies (CE), including inflammatory bowel
+    disease (IBD), food-responsive enteropathy (FRE), and small cell lymphoma [70,71].
+    IBD, a frequent ailment in both dogs and cats, refers to the inflammatory response
+    and wall thickening in the gut elicited by multiple factors, including the breed’s
+    vulnerability, food allergies, infections, and etc. [72]. Diarrhea, vomiting,
+    a loss of appetite, and a reduction in weight are known as the clinical hallmarks
+    of this disease. Of particular note, similar to humans, previous studies on canine
+    and feline animals have shown that the occurrence and progression of IBD are also
+    relevant to gut microbiota dysbiosis [73,74]. Comparing the feces of healthy cats
+    to those of cats with IBD revealed'
+  merge: -1
+  img_proc: true
+- pgno: 4
+  md: '![](img/ddaa14a6a45b48e56209dbb09a2ac6d4_4_0.png)
+
+
+    Fig. 3. The potential interplay of gut microbiome dysbiosis and autoimmune diseases
+    in dogs and cats. Current evidence has provided a linkage between dysbiosis in
+    the gut and autoimmune disorders including inflammatory bowel disease, osteoarthritis,
+    asthma, and myasthenia gravis in canines and felines.
+
+
+    notable variations in the microbial communities. For example, in contrast to healthy
+    cats, a recent 16 S rRNA sequencing-based study highlights a higher abundance
+    of Enterobacteriaceae and Streptococcaceae and a lower abundance of Firmicutes,
+    Bacteroidetes, and Actinobacteria in cats with IBD [75]. Another study revealed
+    that cats suffering from IBD experience a reduction in the richness of bacteria
+    belonging to the family Burkholderiales order, the Enterobacteriaceae family,
+    and the Streptococcus and Collinsella genera. However, healthy cats showed higher
+    levels of bacteria pertaining to the order Campylobacterales, the family Bacteroidaceae,
+    and the genera Megamonas, Helicobacter, and Roseburia [76]. The presence of comparable
+    evidence has been detected in canines. A higher prevalence of the bacterial family
+    Paraprevotellaceae and the genus Porphyromonas was observed in dogs with IBD compared
+    to healthy dogs [77]. Comparatively, it was observed that Paraprevotellaceae showed
+    a significant decrease in human beings diagnosed with IBD [78], whereas Porphyromonas
+    displayed a notable rise in abundance among IBD patients [79]. Other studies have
+    demonstrated a higher abundance of Bacteroidetes and a decline in the number of
+    Escherichia coli, Enterococcus, and Shigella spp. in the mucosa of dogs with IBD
+    compared to healthy ones [80,81]. In contrast, Bacteroides reached substantial
+    abundance in the colon after therapy in IBD dogs [82]. In line with this finding,
+    a correlation has been observed between reduced levels of Bacteroidetes and the
+    incidence of IBD in humans [83]. Results from Galler et al. showed that the proportions
+    of Fusobacterium was markedly reduced in dogs suffering IBD [84]. Intriguingly,
+    transplantation of fecal microbiota derived from healthy canines to dogs with
+    IBD resulted in a significant augmentation in the abundance of Fusobacteria [85],
+    suggesting a potential beneficial effect of Fusobacteria on IBD dogs. However,
+    growing evidence in humans has demonstrated contradictory findings, revealing
+    that Fusobacterium is implicated in the promotion of IBD development [86,87].
+    Nevertheless, it should be noted that Fusobacterium foresees to produce butyrate
+    and can exert anti-inflammatory effects for serving as a probiotic. As such, by
+    Sokolowska-Sotys et al. [88], Fusobacterium exhibits a dual action, potentially
+    contributing to both health promotion and disease development. Hence,
+
+
+    further research is warranted to substantiate the potential advantageous effects
+    of Fusobacterium on canines.
+
+
+    # 3.2. Osteoarthritis
+
+
+    Osteoarthritis is the most frequent type of arthritis in canines and felines.
+    Degenerative joint disease causes the gradual breakdown of the protective cartilage
+    that lines and cushions the joints. The prevalence of osteoarthritis in canines
+    and felines is estimated to range from 20 to 70% throughout their lifespan. The
+    hip, elbow, coxofemoral, and stifle joints, as well as the cranial cruciate ligament,
+    are the ones most commonly affected by osteoarthritis in cats, and the prevalence
+    of the disease soars with increasing age [89]. Obese dogs and cats, as well as
+    those with illnesses including diabetes, prolonged steroid medication, and hyperlaxity,
+    may be at a higher risk of developing osteoarthritis [90]. Besides, infections
+    and immune system dysfunctions are also possible triggers for osteoarthritis.
+    Dogs with osteoarthritis exhibited increased proportions of Proteobacteria, Megamonas
+    yet lower abundances of the family Pasteurellaceae and genera Collinsella and
+    Mogibacterium than their healthy peers [91]. The genus Megamonas is also known
+    to enrich in patients with non-alcoholic fatty liver disease (typically presents
+    low-grade inflammation) [92] and ulcerative colitis [93]. These evidence supports
+    the role of Megamonas in inflammatory diseases. It should be mentioned that high
+    levels of systemic or local lipopolysaccharide, a vital part of the outer membrane
+    of gram-negative bacteria, have been associated with more severe occurrences of
+    osteoarthritis in humans [94]. Consistently, obese mice with systemic inflammation
+    driven by diet-induced gut dysbiosis displayed profound joint degeneration [95].
+    The severity of post-traumatic osteoarthritis was dramatically reduced in germ-free
+    mice [96], which provides crucial evidence for the involvement of the gut microbiota
+    in determining the occurrence and progression of osteoarthritis.'
+  merge: -1
+  img_proc: true
+- pgno: 5
+  md: '# 3.3. Asthma
+
+
+    The pathophysiology of asthma in cats and dogs is similar to that observed in
+    humans, where an allergic reaction to an irritant triggers a common inflammatory
+    disease affecting the lower airways. In comparison to dogs, cats exhibit a higher
+    susceptibility to experiencing severe asthma episodes, characterized by inflammation
+    of the lower airways [97]. Inflammation and immune system malfunction have been
+    related to asthma. The premise of this theory is that asthma and airway inflammation
+    are caused by an exaggerated immune response to a stimulus that typically does
+    not elicit such a reaction. Asthma is characterized by three key features: inflammation
+    of the airways, increased reactivity of the airways, and airflow restriction [98].
+    In recent years, the importance of a diverse bacterial population in maintaining
+    immunity in balance has been widely acknowledged. The gut microbiota and its metabolites
+    are engaged in metabolism and immunological modulation, hence influencing the
+    onset and progression of asthma. Recent evidence from human studies has shown
+    that variations in the richness of observed amplicon sequence variants in healthy
+    cats [99]. Bacteria belonging to the family Atopobiaceae were found in greater
+    abundance in the rectum of cats with acute asthma compared to healthy cats. Likewise,
+    a recent study on murine models of acute allergic asthma induced by ovalbumin
+    revealed that intestinal Atopobiaceae can be considered promising indicators for
+    asthma diagnosis and prospective targets for asthma treatment [100]. Increased
+    Prophyromonadaceae, Class Clostridiales-Family XI, and Pasteurellaceae were found
+    in cats with chronic asthma, while Helicobacteraceae, Veillonellaceae, Erysipelotrichaceae,
+    and Acitlatinococcaceae were detected in lower abundance [99]. Pasteurellaceae
+    are known as representative respiratory pathogens in severe asthma patients [101].
+    Mycoplasma salivae, a member of the Pasteurellaceae family of opportunistic pathogens,
+    has been shown to exacerbate asthma exacerbation [102]. Notably, histamine secretion
+    potentially has been identified in strains within the family Pasteurellaceae [103].
+    An increase in airway sensitivity to histamine was postulated as a physiological
+    hallmark of asthma [104]. Given these facts, it is indeed reasonable to conclude
+    that Pasteurellaceae have a substantial role in shaping chronic asthma in cats.
+    A variety of bacterial species in the family Erysipelotrichaceae have been identified
+    to produce butyrate [105]. The study by Li et al. provided evidence for a connection
+    between the abundance of Erysipelotrichaceae and SCFAs levels [106]. Asthma is
+    an inflammatory disease with a complicated etiology that involves a variety of
+    types of immune cells. It has been noted the involvement of butyrate in the immune
+    response in people who suffer from asthma [107]. The mechanism by which butyrate
+    modulates cellular activities is via epigenetic changes in cell destiny and function
+    [108]. As a result of a decrease in the Erysipelotrichaceae, cats with chronic
+    asthma may present lower amounts of SCFAs or butyrate, leading to a disruption
+    in the normal control of their pulmonary immune function. Together, the above
+    lines of evidence point to gut microbiota homeostasis as a major determinant of
+    asthma susceptibility. It should be noted that microbial dysbiosis inherent to
+    the pulmonary airways plays an essential part in the illness process of asthmatic
+    cats, and these microbiota communities are engaged in the control of innate or
+    adaptive immune responses, either directly or through their components or metabolites
+    indirectly [109]. A relevant study pointed out that within the phylum Proteobacteria,
+    the relative abundance of the family Xanthomonadaceae was increased in the lower
+    airway from chronic feline asthma while that of the families Pasteurellaceae and
+    Moraxellaceae decreased, compared with healthy individuals [99].
+
+
+    # 3.4. Myasthenia gravis
+
+
+    As a neuromuscular disorder, myasthenia gravis incites weakness and fatigue in
+    the canines by interfering with the transmission of regular communications between
+    nerves and muscles. In spite of the fact that the cats can also be affected by
+    myasthenia gravis, the severe form of the
+
+
+    condition is more likely to appear in dogs [110]. Myasthenia gravis is believed
+    to be an autoimmune disorder, although its etiology remains a mystery. Specifically,
+    autoimmune degradation of acetylcholine receptors in the neuromuscular junction
+    is the cause of acquired myasthenia gravis [111]. Results from humane have shown
+    a significant difference in the abundance of Deltaproteobacteria and Faecalibacterium
+    [112]. Besides, six genera were enriched in the feces of pediatric patients with
+    myasthenia gravis, including Prevotella, Megamonas, Ralstonia, Sutterella, Providencia,
+    and Vibrio, whereas five genera were enriched in the healthy control, including
+    Peptostreptococcaceae, noname, Methyloversatilis, Bilophila, Helicobacter, and
+    Pyramidobacter [113]. These evidence supports the notion that the gut microbiota
+    performs a role in the pathogenesis of myasthenia gravis. As of yet, however,
+    the composition and diversity of the gut microbiota in dogs and cats with myasthenia
+    gravis remain uncertain. Gut microbiota-derived metabolites (SCFAs) have been
+    identified as potential microbial markers for myasthenia gravis [114]. Patients
+    with myasthenia gravis exhibited lower serum levels of butyrate and acetate. Also,
+    the presence of butyrate was found to be relatively low in dogs. Lactobacillus
+    sanfranciscensis and Prevotella nanecensis and serum butyrate, as well as the
+    proportion of Bacteroides dorei, Erysipelotrichaceae bacterium 3_1_53, and Eubacteriaceae
+    bacterium ACC19A and serum isobutyric acid [113]. Overall, it is indeed evident
+    that a comprehensive knowledge of the link between the gut microbiota and myasthenia
+    gravis can shed light on the pathophysiology and therapeutic strategies for myasthenia
+    gravis in dogs and cats. Metabolites produced by bacteria in the gut have the
+    potential to serve as indicators for the diagnosis of myasthenia gravis and also
+    as therapeutic aids during myasthenia gravis treatment.
+
+
+    # 4. Conclusion
+
+
+    The most frequent disorders affecting dogs and cats currently are metabolic and
+    autoimmune diseases. The gut microbiome has risen to prominence as a key player
+    in the pathomechanisms of metabolism and immunological illnesses (Fig. 4), alongside
+    genetics, nutrition, and infection. In the disease state, the gut microbiota typically
+    displays a disruption of balance, and it conveys abnormal signals to systemic
+    target organs in the form of its components or metabolites, regulating the development
+    and progression of disease via the “gut microbiome-target organ” axis. Fewer studies
+    have been conducted on the modulation of the gut microbiome and its connection
+    to diseases regarding metabolism and immunity in dogs and cats than there have
+    been in humans and rodents. Despite the apparent parallels between the canine
+    and human gut microbiomes, there are obvious species-specific distinctions mainly
+    when it comes to microbial composition alterations that occur response to diseases.
+    It is interesting to note that identical strains of distinct animals experiencing
+    the same clinical condition undergo remarkably similar alterations. These strains
+    are imperative since they can dictate the trajectory of multiple metabolic and
+    autoimmune diseases. Importantly, outlining the role of the gut microbiome in
+    the therapy of metabolic and autoimmune diseases will pave the way for the emergence
+    of new therapies targeting microbes.
+
+
+    # Funding
+
+
+    This work was supported by the National Key R&D Program of China (Nos. 2022YFF100104
+    and 2022YFF1100102), the National Natural Science Foundation of China (Nos. 32202701,
+    32172749), the 2115 Talent Development Program of China Agricultural University
+    (No. 01090916).
+
+
+    # CRediT authorship contribution statement
+
+
+    Yun Ji: Writing – review & editing. Writing – original draft, Funding acquisition,
+    Conceptualization. Ying Yang: Writing – review & editing. Zhenlong Wu: Writing
+    – review & editing, Funding acquisition.'
+  merge: -1
+  img_proc: true
+- pgno: 6
+  md: '![](img/ddaa14a6a45b48e56209dbb09a2ac6d4_6_0.png)
+
+
+    Fig. 4. Changes in the gut microbiotas in dogs or cats with metabolic or autoimmune
+    diseases. Available findings indicate that canine and feline animals with metabolic
+    (obesity, diabetic) or autoimmune diseases (inflammatory bowel disease [IBD],
+    osteoarthritis, and asthma) hold a dramatically changed gut microbiota. The upward
+    arrow represents an increase in the quantity of gut microbiota, whereas the downward
+    arrow denotes a decline in the abundance of a particular microbial species.
+
+
+    # Declaration of competing interest
+
+
+    The authors declare that they have no known competing financial interests or personal
+    relationships that could have appeared to influence the work reported in this
+    paper.
+
+
+    # References
+
+
+    +   [1] K. Hou, Z.X. Wu, X.Y. Chen, J.Q. Wang, D. Zhang, C. Xiao, et al., Microbiota
+    in health and diseases, Signal Transduct. Target. Ther. 7 (2022) 135.
+
+    +   [2] F. Bäckhed, H. Ding, T. Wang, L.V. Hooper, G.Y. Koh, A. Nagy, et al.,
+    The gut microbiota as an environmental factor that regulates fat storage, Proc.
+    Natl. Acad. Sci. Unit. States Am. 101 (2004) 15718–15723.
+
+    +   [3] S.U. Rahimian, Y. Huang, L. Xing, Z. Xu, C.S.A. Jamieson, Y. Zhang, et
+    al., Tenapanor minimally absorbed NHE3 inhibitor, reduces body weight and body
+    fat and down-regulating COX-2 and iNOS expression in high fat-fed dogs, BMC Vet.
+    Res. 16 (2020) 234.
+
+    +   [4] C.L. Roomp, L. Lindey, Feline diabetes mellitus in cats and dogs, Acta
+    Vet. Scand. 57 (2015) 44.
+
+    +   [5] C.L. Bouldin, A.L. Neves, J. Chillous, J.K. Nicholson, M.E. Dumas, Impact
+    of the gut microbiota on inflammation, obesity, and metabolic disease, Genome
+    Med. 8 (2016) 42.
+
+    +   [6] D.S. Piekny, Pathogenesis of autoimmune disease, Nat. Rev. Nephrol. 19
+    (2023) 509–524.
+
+    +   [7] M. Alharthi, Molecular and cellular basis of autoimmune diseases, Cells
+    10 (2021) 474.
+
+    +   [8] M.H. McLean, D. Dlugosz Jr., L.M. Miller, H.A. Young, Does the microbiota
+    play a role in the pathogenesis of autoimmune diseases?, Gut (2015) 332–341.
+
+    +   [9] D. Zhang, T. Liivink, E. Ellison, Interaction between gut microbiota and
+    immunity in health and disease, Cell Res. 30 (2020) 492–506.
+
+    +   [10] L. Zhang, X.L. Wen, Gut microbiota and inflammatory bowel disease: the
+    current status and perspectives, World J. Gastroenterol. 27 (2021) 251–263.
+
+
+    +   [11] X. Hou, X. Shang, J. Liu, R. Chi, J. Zhang, T. Xu, The gut microbiota
+    in osteoarthritis: where do we stand and what can we do? Arthritis Res. Ther.
+    23 (2021) 42.
+
+    +   [12] X. Zhao, M. He, H.Zhou, Y. Yang, S. Shen, Y. You, et al., The role of
+    gut microbiota in the complex relationship between respiratory tract infection
+    and immune response in the gut-lung axis, Front. Immunol. 13 (2022) 1010000.
+
+    +   [13] F. Duzzi, C. Sala, G. Castellani, G. Manfredini, D. Rondanini, A. De
+    Cesare, Comparison between 16S rRNA and shotgun sequencing data for the taxonomic
+    characterization of the gut microbiota in dogs, J. Anim. Sci. 99 (2021).
+
+    +   [14] L.P. Goelho, J. Korbel, P. Bork, C. Forslund, Y. Pan, G. Cammarota-Maia,
+    et al., Similarity of the dog and human gut microbiomes in gene content and response
+    to diet, Microbiome 6 (2018) 72.
+
+    +   [15] E. Holscher, H.D. Kuehn, M. Kuehn, M. Kuehn, Gut microbiota composition
+    and activity in relation to host metabolic phenotype and disease risk, Cell Metab.
+    16 (2012) 559–564.
+
+    +   [16] M.J. Gophna, R. Leahy, K.P. Scott, P. Louis, Links between diet, gut
+    microbiota composition and gut metabolism, Proc. Nutr. Soc. 74 (2015) 13–22.
+
+    +   [17] W.M. de Vos, H. Tilg, M. Van Hul, P.D. Cani, Gut microbiome and health,
+    Mol. Cell. 74 (2022) 1049–1060.
+
+    +   [18] S.M. Werneck, J. Redowicz, M.L. Jackson, E. Ephraim, D.V. Badri, J. MacLean,
+    et al., The effects of nutrition on the gastrointestinal microbiome of cats and
+    dogs: impact on health and disease, Front. Microbiol. 11 (2020) 1266.
+
+    +   [19] S. M. Werneck, J. Redowicz, M.L. Jackson, E. Ephraim, D.V. Badri, J.
+    MacLean, et al., The effects of nutrition on the gastrointestinal microbiome of
+    cats and dogs: impact on health and disease, Front. Microbiol. 11 (2020) 1266.
+
+    +   [20] W. Wang, Y. Yan, F. Wu, W. Zhang, S. Role, or oral and gut microbiota
+    in inflammatory bowel disease, Front. Cell. Infect. Microbiol. 11 (2021).
+
+    +   [21] Q. Zhang, Y. Bai, W. Wang, J. Li, Z. Zhang, Y. Tang, et al., Role of
+    herbal medicine and gut microbiota in the prevention and treatment of obesity,
+    J. Ethnopharmacol. 305 (2023) 116055.
+
+    +   [22] J. Tang, T. Bao, Q. Zhang, Q. H. Yu, H. Huang, B. Zhang, et al., Clinical
+    potential and mechanistic insights of mulberry (Morus alba L.) leaves in managing
+    type 2 diabetes mellitus: focusing on gut microbiota, inflammation, and metabolism,
+    J. Ethnopharmacol. 306 (2023), 116143.'
+  merge: -1
+  img_proc: true
+- pgno: 7
+  md: '[23] D. Ye, J. Huang, J. Wu, K. Xia, X. Gao, K. Yan, et al., Integrative metagenomic
+    and metabolomic analyses reveal gut microbiota-derived multiple hits connected
+    to development of gestational diabetes mellitus in humans, Gut Microb. 15 (2023),
+    2154552.
+
+
+    [24] Z. Xu, L. Su, Y. Xu, H. Tao, Y. Jiang, Z. Ni, et al., Inulin intervention
+    attenuates hepatic steatosis in rats via modulating gut microbiota and maintaining
+    intestinal barrier function, Food Res. Int. 163 (2023), 112904.
+
+
+    [25] X. Li, X. Wang, Y. Wang, Y. Wang, Y. Wang, Y. Wang, et al., Polysaccharide-rich
+    fractions from Enteromorpha prolifera improve hepatic steatosis and gut barrier
+    integrity in high-fat diet-induced obese mice linking to modulation of gut microbiota,
+    Biomed. Pharmacother. 157 (2023), 114093.
+
+
+    [26] Y. Matiaha, S. Al-Ghazzewi, F. Tester, In vitro and in vivo: E. Weinstrock,
+    Y. Matiaha, et al., Targeted suppression of human IBD-associated microbiota communities
+    by phage consortia for treatment of intestinal inflammation, Cell 185 (2022),
+    4544–4559.
+
+
+    [27] S. Yu, Y. Sun, X. Zhao, Z. You, Y. Xu, K. Xue, et al., Leaky gut in IBD:
+    intestinal barrier-gut microbiota interaction, J. Microbiol. Biotechnol. 32 (2022)
+    825–834.
+
+
+    [28] W. Guo, B. Ji, J. Zhang, H. Xiang, Association of low-grade inflammation,
+    increased gut permeability and disturbed gut microbiota with obesity: a review,
+    Vet. Sci. 9 (2022), 386290.
+
+
+    [29] O.S. I. Anbazhagan, A. Natarajan, G. Singh, K. Ms, S.J. Green, M. Sigal,
+    et al., Functional metagenomics reveals oral streptococcus-associated pain, cartilage
+    disintegration and gut microbiota dysbiosis in an experimental murine OA model,
+    BioMedicines 10 (2022) 1298.
+
+
+    [30] J. Cao, J. Cao, J. Cao, J. Cao, J. Cao, J. Cao, et al., Integrated network
+    proteomics and gut microbiota analysis to explore the mechanism of sijunzi decoction
+    involved in alleviating airway inflammation in a mouse model of asthma, J. Ethnopharmacol.
+    298 (2023), 115089.
+
+
+    [31] W. Liu, W. Liu, Y. Liu, L. Li, J. Long, Y. Mao, et al., Astragaloside IV
+    protects flower extract suppresses OVA-induced allergic asthma in BALB/c mice
+    by reducing airway inflammation and modulating gut microbiota, Biomed. Pharmacother.
+    (2022).
+
+
+    [32] E. Alharthi, A. Mohammed, H. Algahtani, J. Zhou, M. Nagarajati, P. Nagarajati,
+    The ability of reveratrol to attenuate ovalbumin-mediated allergic asthma is associated
+    with its antioxidant activity involving regulation of Nrf2, Keap1, enhanced barrier
+    function and decreased inflammation in the lung, Front. Immunol. 13 (2022), 805770.
+
+
+    [33] Y. Kang, L. Li, J.X. Kang, Y. Zhao, Y. Cai, Gut microbiota and metabolites
+    in intestinal inflammation: do they only damage patients with class I or II inflammatory
+    bowel disease?, J. Inflamm. Res. 16 (2023), 109173.
+
+
+    [34] Y. Chen, Y. Lin, C. Shan, Z. Li, B. Xiao, R. He, et al., Effect of fangji
+    huangqi granule on intestinal mucosal immune function in patients with class I
+    or II inflammatory bowel disease, Front. Neurol. 13 (2022), 785040.
+
+
+    [35] A. Koh, F. Buckland, From scarcity to causality: the role of the gut microbiota
+    in obesity and cardiovascular disease, J. R. Coll. Physicians Edinb. 48 (2020)
+    364–366.
+
+
+    [36] M. Wall, N.J. Cava, E. Valles, Owner and caretaker-related risk factors for
+    feline overweight or obesity, Front. Vet. Sci. 6 (2019) 266.
+
+
+    [37] V.K. Ridura, J.J. Fathi, F.E. Rey, J. Cheng, A.E. Duncan, A.L. Kau, et al.,
+    Gut microbiota from twins discordant for obesity modulate metabolism in mice,
+    Science 341 (2013) 1241214.
+
+
+    [38] S.R.J. Tlhillah, D.M. Lee, K.E. Eaton, S.D. Wierg, A.R. Vazquez, N.S. Litman,
+    et al., Dysbiosis of the gut microbiota is associated with intestinal stunting
+    and environmental dysfunction and growth delay, Gut Microbes 13 (2021) 1940791.
+
+
+    [39] S. Hand, N.J. German, S.L. Holden, S.E. Dowd, J.M. Steiner, R.M. Heilmann,
+    et al., Effects of microbiota in lean and obese dogs, FEMS Microbiol. Ecol. 84
+    (2013) 332–343.
+
+
+    [40] H.J. Park, S.E. Lee, H.B. Kim, R.E. Isaacson, K.W. Son, K.H. Song, Association
+    of obesity with serum leptin, adiponectin, and serotonin and gut microbiota in
+    dogs, J. Vet. Sci. 15 (2014) 171–177.
+
+
+    [41] L.N. Kjøller, S. Shmarin Kanal, A.D. Vigier, D.S. Nielsen, C. Lauridsen,
+    C. Bjerrvad, Gut microbiota composition may relate to weight loss rate in obese
+    dogs during weight loss, PLoS One 10 (2015) e0131101.
+
+
+    [42] K. Yang, X. Lin, S. Jian, J. Wen, X. Jian, S. He, et al., Changes in gut
+    microbiota and short-chain fatty acids are involved in the process of canine obesity
+    after weight regain, J. Anim. Sci. (2023) 101.
+
+
+    [43] W.R. Brown, A.W. Alexander, S.C. Holtrop, G. Holtrop, J. Ince, L. Scobbie,
+    et al., High-protein, reduced-carbohydrate weight-loss diets promote metabolic
+    profiles likely to be detrimental to colonic health, Am. J. Clin. Nutr. 93 (2011)
+    927.
+
+
+    [44] J. Xu, A. Verbrugge, M. Lourenco, A. Cooks, D.J.X. Liu, T. Van de Wiele,
+    et al., The response of canine fecal microbiota to increased dietary protein is
+    dependent on dietary fermentable carbohydrate level, PLoS One 15 (2020) e0232557.
+
+
+    [45] Y. Cheng, J.R. Liu, Effect of Lactobacillus rhamnosus GG on energy metabolism,
+    leptin resistance, and gut microbiota in mice with diet-induced obesity, Nutrients
+    14 (2022) 2557.
+
+
+    [46] L. Duca, A. Bovard, C. Brunt, H. Plovier, M. Van Hul, S. Vieira-Silva, et
+    al., Supplementation with Akkermansia muciniphila in overweight and obese human
+    volunteers: a proof-of-concept exploratory study, Nat. Med. 25 (2019) 1096–1103.
+
+
+    [47] X.Q. Lin, W. Chen, K. Ma, Z. Liu, Y. Gao, J.Z. Zhang, et al., Akkermansia
+    muciniphila suppresses high-fat-diet-induced obesity and related metabolic disorders
+    in mice, Sci. Rep. 3 (2013) 2516.
+
+
+    [48] M.M. Fischer, A.M. Kessler, D.A. Keifer, T.A. Knotts, K. Kim, A. Wei, et
+    al., Effects of obesity, energy restriction and neutering on the faecal microbiota
+    of cats, Br. J. Nutr. 118 (2017) 513–524.
+
+
+    [49] I.N. Kiefer, L. Madhani, L.L. Hansen, M.L. Hermann-Bank, C.R. Bjornvad, Overweight
+    and the feline gut microbiome: a pilot study, J. Anim. Physiol. Anim. Nutr. 100
+    (2016) 478–484.
+
+
+    [50] M. Tall, J.S. Weese, D.G. Comeau, M. Hesta, J.M. Steiner, A. Verbrugghe,
+    Bacterial microbiota of obese and lean cats affected by a standardized weight
+    loss plan in obese cats, BMC Vet. Res. 16 (2020) 112.
+
+
+    [51] M.Z. Banday, A.S. Sameer, S. Nissar, Pathophysiology of diabetes: an overview,
+    Adv. Pharmacol. Sci. 2020 (2020) 1.
+
+
+    [52] A.L. O’Connell, K. Wasserfall, B. Campbell, L.J. Davison, R. Hess, J.A. Kuskner,
+    et al., Comparative pathogenesis of autoimmune diabetes in humans, NOD mice, and
+    canines: is a valid spontaneous model of type 1 diabetes been overlooked?, Front.
+    Immunol. 9 (2018) 1445.
+
+
+    [53] K. Niu, F. Moghadam, K. Khan, F.H. Hassan, S. Momtaz, M. Abdollahi, Comparative
+    occurrence of diabetes in canine, feline, and wild animals and their therapeutic
+    approach, Vet. World 11 (2018) 410–422.
+
+
+    [54] C.S. Mansfield, B.R. Jones, Review of feline pancreatitis part two: clinical
+    signs, diagnosis and treatment, J. Feline Med. Surg. 13 (2011) 215–226.
+
+
+    [55] X.M. Wang, Y.H. Liang, J.P. Zhao, Y. Liu, S.X. Guo, M. Zhang, et al., Generation
+    of permanent neonatal diabetes mellitus dogs with glucokinase point mutations
+    through base editing, Cell Death 7 (2021).
+
+
+    [56] A. Ochoa, J.M. Repa, A. Ochoa-Reparaz, J. Myszka, M. Wysocka-Mincewicz, Bifidobacterium
+    lactis Bb12 on beta-cell function in children with newly diagnosed type 1 diabetes:
+    a randomised controlled trial, BMJ Open Diabetes Res Care 9 (2021) e001523.
+
+
+    [57] C.T. Brown, A.G. Davis-Richardson, A. Giongo, K.A. Gano, D.B. Dragan, N.
+    Muharregui, et al., Gut microbiome metagenomics analysis suggests a functional
+    model for the development of autoimmunity for type 1 diabetes, PLoS One 6 (2011)
+    e25792.
+
+
+    [58] M. Guring, Z. Li, H. You, R. Rodriguez, D.J. Bunch, M. Morgan, J. R. Lakin,
+    A. Gut microbiota in canine diabetes mellitus: a comparison of lean and obese
+    dogs, J. Vet. Intern. Med. 33 (2019) 125506.
+
+
+    [59] A.E. Jergens, B.C. Guard, A. Redfern, R. Giossi, J.P. Morley, M. Pilla, et
+    al., Gut microbiota-related changes in uncomplexed feline bile acids are associated
+    with clinical worsening, insulin-dependent diabetes mellitus in dogs, Front. Vet.
+    Sci. 6 (2019) 199.
+
+
+    [60] L.N. Kjøller, M. Otto, L. Hogenboom, L. Puetz, M.T.P. Gilbert, T. Hansen,
+    et al., Diabetic cats have decreased gut microbiota diversity and a lack of butyrate
+    producing bacteria, PLoS One 14 (2019) e0214462.
+
+
+    [61] C. Valtolina, P.A. Favier, Feline hepatic lipidosis, Vet Clin North Am Small
+    Anim Pract 47 (2017) 883–702.
+
+
+    [62] P. Acton, L. Lappin, D. Vega, L. Strazzabosco, J. Clement, P. Giovannini,
+    et al., The evolution of ketotic potential impact on clinical conditions, Nutrients
+    14 (2022) 3613.
+
+
+    [63] B. Brown, G.E. Mauldin, J. Armstrong, S.D. Moroff, G.N. Mauldin, Metabolic
+    and blood gas alterations in cats with hepatic lipidosis, J. Vet. Intern. Med.
+    14 (2000) 20–26.
+
+
+    [64] A.J. Van Toor, J.S. van der Linde-Sipman, T.S. van den Ingh, T. Wensing,
+    J.A. Mol, Canine and feline exocrine pancreatic insufficiency: fatty liver syndrome
+    in three Yorkshire terrier pups, Vet. Q. 13 (1991) 16–23.
+
+
+    [65] Y. Ji, Y. Yu, Z. Li, W. Zhang, Gut microbiota-derived components and metabolites
+    (2019) 1712.
+
+
+    [66] H. Han, M. Wang, R. Zhong, B. Yi, M. Schroyen, H. Zhang, Depletion of gut
+    microbiota reduces non-alcoholic fatty liver disease in high-fat-diet-fed rats,
+    Int. J. Mol. Sci. 23 (2022) 3950.
+
+
+    [67] D. Zhou, Q. Pan, F. Shen, H.X. Cao, W.J. Ding, Y.W. Chen, et al., Total fecal
+    microbiota transplantation alleviates high-fat diet-induced steatohepatitis in
+    mice via regulating gut microbiota and serum metabolites (2021) 120.
+
+
+    [68] Z. Ling, H. Xiao, W. Cui, Gut microbiome: the cornerstone of life and health,
+    Adv. Gut & Microb. Res. 2022 (2022) 994812.
+
+
+    [69] R.S. Dandrieux, C. Microb. 3 (2012) 4–14.
+
+
+    [70] J.S. Dandrieux, C.S. Mansfield, Chronic enteropathy in canine inflammatory
+    bowel disease: a review, J. Vet. Med. 10 (2017) 1–14.
+
+
+    [71] A.E. Jergens, J.M. Crandell, R. Evason, B. Guptill, K.G. Meurs, C. Wang,
+    A clinical index for disease activity in cats with chronic enteropathy, J. Vet.
+    Intern. Med. 24 (2010) 1027–1033.
+
+
+    [72] Front. Biosci. 4 (2012) 1404–1419.
+
+
+    [73] S. Janeczko, D. Awatram, E. Bogel, A. Grutter-Walle, A. Gerold, B. Baumgart,
+    et al., Association of canine inflammatory bowel disease with dysbiosis-associated
+    mucosa-associated bacteria and disease activity in cats with inflammatory bowel
+    disease, Vet. Microbiol. 128 (2008) 178–193.
+
+
+    [74] J.S. Suchodolski, M.E. Rupert, J.G. Garcia-Martinez, S. Unterer, R.M. Heilmann,
+    et al., Idiopathic inflammatory bowel disease in dogs with acute diarrhea, J.
+    Vet. Intern. Med. 25 (2011) 81907.
+
+
+    [75] S. Marsilio, R. Pilla, B. Saravichich, B. Chow, S.H. Li, M.R. Ackerman, et
+    al., Duodenal mucosal-associated bacteria in dogs with inflammatory bowel disease
+    or alimentary small cell lymphoma, Sci. Rep. 9 (2019) 12086.
+
+
+    [76] J.S. Suchodolski, M.L. Foster, M.U. Suchodolski, J. Steiner, E. Queen, J.
+    Burk, et al., The fecal microbiome in cats with diarrhea, PLoS One 10 (2015) e0127736.
+
+
+    [77] M. Omori, S. Mada, H. Igarashi, K. Ohno, S. Takai, Y. Tsujimoto, et al.,
+    Fecal microbiome in dogs with inflammatory bowel disease and intestinal lymphoma,
+    J. Vet. Med. Sci. 79 (2017) 1840–1847.'
+  merge: -1
+  img_proc: true
+- pgno: 8
+  md: '[78] H. Al-Ahmad, O.I. Al-Saudh, M. Moini, V. Annes, A.H.Hindi, S. Edris, et
+    al., Composition of the gut microbiota in patients with inflammatory bowel disease
+    in Saudi Arabia: a pilot study, Saudi J. Gastroenterol. 29 (2023) 102–110.
+
+
+    [79] Y.C. Lee, C.Y. Liu, C.L. Lee, R.H. Jiang, C.J. Huang, T.L. Yen, The gut microbiome
+    response and exacerbates inflammatory bowel disease, Pathogens 11 (2022) 84.
+
+
+    [80] R.J. Barrett, K.E. White, T. Aherby, C. Wang, Y. Sun, S. Kheda, et al., Alterations
+    of the ileal and colonic mucosal microbiome in canine chronic enteropathies, PLoS
+    One 11 (2016), e0147321.
+
+
+    [81] P.R. Girard, J.S. Suchodolski, A.E. Jergens, J.M. Steiner, J.A. Lidbury,
+    A. Fecteau, Comparison of the microbiome of the colon in dogs with chronic inflammatory
+    enteropathy, Vet. Pathol. 57 (2020) 258–265.
+
+
+    [82] K. Kalakayi, A. Iatani, R.M. Heilmann, J.S. Suchodolski, L.A. Burgener, Comparison
+    of the fecal microbiota in dogs with idiopathic inflammatory bowel disease, healthy
+    dogs and dogs with food-responsive diarrhea before and after treatment, FEMS Microbiol.
+    Ecol. 94 (2018) fiy173.
+
+
+    [83] Y. Zhou, F. Zhi, Lower level of bacteroidetes in the gut microbiota is associated
+    with type 2 diabetes, World J. Gastroenterol. 22 (2016) 1008–1016.
+
+
+    [84] A.L. Galler, J.S. Suchodolski, J.M. Steiner, C. Sang, K.M. Hittner, R. Richter,
+    et al., Fecal microbiota in dogs with chronic enteropathies treated with tylosin
+    or metronidazole, Vet. Rec. 122 (2022), 12977.
+
+
+    [85] A. Rinnà, N. Kibe, R. Suzuki, Y. Yachi, T. Hoshina, H. Matsumoto, et al.,
+    Fecal microbiota transplantation ameliorates clinical symptoms in a murine model
+    of inflammatory bowel disease, Biosci. Microbiota Food Health 40 (2021) 98–104.
+
+
+    [86] Y.J. Wang, H.Y. Gan, X. Li, Y. Huang, Z.C. Li, H.M. Deng, et al., Correlation
+    of gut microbiota and serum metabolites in inflammatory bowel disease, J. Dig.
+    Dis. 20 (2019) 447–459.
+
+
+    [87] W. Su, Y. Chen, P. Gao, Y. Chen, Q. Guo, S. Wang, et al., Faecalibacterium
+    nucleatum promotes the development of colorectal cancer by inducing the autophagic
+    cell death via the PI3K/AKT/mTOR pathway, Cell Death Dis. 11 (2020) 545.
+
+
+    [88] K. Stoka-Solty, K. Wojciech, K. Jagiello, Fusobacterium nucleatum - friend
+    or foe? J. Inorg. Biochem., 224 (2021), 111686.
+
+
+    [89] M. van''t Hoog, F. Vervoort, M. de Goffau, M. Harmsen, S. Raes, C. Harmsen,
+    et al., Prevalence of radiographic signs of degenerative joint disease in a hospital
+    population of cats, Vet. Rec. 157 (2005) 795–799.
+
+
+    [90] K.A. Johnson, A.H. Lee, K.S. Swanson, Nutrition and mutraceticals in the
+    management of osteoarthritis, Vet. Clin. North Am. Small Anim. Pract. 50 (2020)
+    1335–1341.
+
+
+    [91] M. Gentile, C. Scancella, S. Goriot, S. Mandri, B. Stefanon, Gut microbiome
+    of osteoarthritic dogs: a pilot study, Res. Vet. Sci. 130 (2020) 2200–2207.
+
+
+    [92] J. Zhou, Q. Zhang, Y. Zhao, Y. Zou, M. Chen, S. Zhou, et al., The relationship
+    of Megamonas species with nonalcoholic fatty liver disease in children and adults,
+    Front. Cell. Infect. Microbiol. 12 (2022), 220001.
+
+
+    [93] L. Dai, Y. Tang, W. Zhou, Y. Dang, Q. Sun, Z. Tang, et al., Gut microbiota
+    and related metabolites were disturbed in ulcerative colitis and partly restored
+    after fecal microbiota transplantation, Front. Cell. Infect. Microbiol. 12 (2022),
+    804794.
+
+
+    [94] Z.Y. Huang, T. Stadler, F.X. Pei, V.B. Kraus, Both systemic and local lipopolysaccharide
+    (LPS) burden are associated with knee OA severity and synovial inflammation, Osteoarthr.
+    Cartil. 28 (2020) S197.
+
+
+    [95] E.M. Scholt, C.W. Farmworth, A. Gruber, J.A. Lillis, S. Soniwal, G.H. Dadorian,
+    et al., Targeting the gut microbiome to treat the osteoarthritis of obesity, JCI
+    Insight 3 (2018), e95997.
+
+
+    [96] V. Ulivi, K. Kelley, M.A. Ascanio-Perri, R.J. Cleveland, R.B. Sorter, T.
+    A. Schwartz, et al., Osteoarthritis induced by destabilization of the medial meniscus
+    is reduced in germ-free mice, Osteoarthritis Cartilage 26 (2018) B198–B1105.
+
+
+    [97] B. Rinninella, C.M. Puchten-Hatzen, T. Olvier, C. Prost, H. Jackson, F. Banovic,
+    et al., Feline allergic diseases: introduction and proposed nomenclature, Vet.
+    Dermatol. 32 (2021), 8-e2.
+
+
+    [98] A. Vlaminck, F. Vlaminck, Metagenomic and treatment update, Vet Clin North
+    Am Small Anim Pract 50 (2020) 575–591.
+
+
+    [99] A.I. Vientos-Plotts, A.C. Ericson, Z.L. McAdams, H. Rind, C.B. Reiner, Temporal
+    changes of the respiratory microbiota as cats transition from health to spontaneous
+    allergic and chronic allergic asthma, Front. Vet. Sci. 9 (2022). 988375.
+
+
+    [100] R. Deng, P. Ma, B. Li, Y. Wu, X. Yang, Development of allergic asthma and
+    airway remodeling in mice exposed to high fat diet and carbon black nanoparticles,
+    Toxicol. Environ. Saf. 241 (2022), 113786.
+
+
+    [101] Y.J. Huang, S. Nariya, J.M. Harris, S.V. Lynch, D.F. Choy, J.G. Arron, et
+    al., The airways microbiome and disease severity in asthma, J. Allergy Clin. Immunol.
+    136 (2015) 874–884.
+
+
+    [102] F. Payette, A. Charlebois, J.H. Fairbrother, G. Beauchaum, M. Leclerc, Nicolella
+    semolina in the airways of healthy horses and horses with severe asthma, J. Vet.
+    Intern. Med. 33 (2019) 2302–2310.
+
+
+    [103] Z. Mou, Y. Yang, A.B. Hall, X. Jiang, The taxonomic distribution of histamine-secreting
+    bacteria in the human gut microbiome, BMC Genom. 22 (2021) 695, https://doi.org/10.1186/s12864-021-07914-5.
+
+
+    [104] R. Kumar and the chemical efficacy of probiotics in the pathogenesis of
+    asthma, Int. J. Mol. Sci. 20 (2019) 1733.
+
+
+    [105] P. Lodos, J.H. Pilinc, Microbial 19 (2017) 29–41.
+
+
+    [106] L.L. Li, Y.T. Wang, L.Z. Mu, Z.Y. Liu, C.Y. Qe, S. Qin, Insulin with different
+    degrees of polymerization protects against diet-induced endotoxemia and metabolic
+    alterations in association with gut microbiota regulations in mice, Sci. Rep.
+    10 (2020) 978.
+
+
+    [107] A. Theiler, T. Barhanauer, W. Plattner, G. Richichi, M. Peinhaupt, S. Rittner,
+    et al., Differential effects of pre- and postbiotic treatment on food allergy,
+    J. Clin. Immunol. 114 (2019) 764–776.
+
+
+    [108] W. Pi, M.R. Hughes, Y. Li, A. Cai, M. Hirst, W. Wonh, et al., Butyrate shapes
+    colonic epithelial fate and function in allergic asthma, Front. Immunol. 12 (2021),
+    788453.
+
+
+    [109] A.I. Vientos-Plotts, A.C. Ericson, Z.L. McAdams, H. Rind, C.B. Reiner, Respiratory
+    dysbiosis in cats with spontaneous allergic asthma, Front. Vet. Sci. 9 (2022)
+    948453.
+
+
+    [110] R. Khorshid, M. Whelan, A. Sisson, G.D. Shelton, Myasthenia gravis in dogs
+    with an emphasis on treatment and critical care management, J. Vet. Emerg. Crit.
+    Care 29 (2019) 2186–2194.
+
+
+    [111] M.L. Pas, F.J. Barrones, Autoimmune attack of the neuromuscular junction
+    in myasthenia gravis nicotinic acetylcholine receptors and other targets, ACS
+    Chem. Neurosci. 10 (2019) 2186–2194.
+
+
+    [112] Neurocu. 10 (2019) 2186–2194.
+
+
+    [113] study, Ther. Adv. Neurol. Disord. 14 (2021), 17562864211035667.
+
+
+    [114] D. Qi, X. Zha, X. Jian, J. Deng, L. Zhang, J. Li, Altered gut microbiota
+    in myasthenia gravis, Front. Microbiol. 9 (2018) 2027.'
+  merge: -1
+  img_proc: true
