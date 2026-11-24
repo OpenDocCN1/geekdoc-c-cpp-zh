@@ -1,0 +1,333 @@
+
+
+- format() 函数, 87
+- 格式字符串 (f-strings)
+  - 在数据字典中, 192
+  - 用于日期, 111
+  - 表达式部分, 91
+  - 格式化百分数, 93-94
+  - 文本部分, 91
+  - 制作多行, 95
+  - 显示美元金额, 92-93
+  - 宽度和对齐, 格式化, 96-97
+- 格式化数字
+  - 使用 f-strings, 91-92
+  - 制作多行格式字符串, 95
+  - 百分数, 93-94
+  - 显示美元金额, 92-93
+  - 宽度和对齐, 96-97
+- 福塔, 本, 459
+- 化石燃料, 机器人技术和, 569
+- FPGA (现场可编程逻辑门阵列), 422
+- URL 片段, 324
+- from . 命令, 347
+- from 语句, 348
+- fromkeys() 方法, 181, 188-190
+- f-strings (格式字符串)
+  - 在数据字典中, 192
+  - 用于日期, 111
+  - 表达式部分, 91
+  - 格式化百分数, 93-94
+  - 文本部分, 91
+  - 制作多行, 95
+  - 显示美元金额, 92-93
+  - 宽度和对齐, 格式化, 96-97
+- full_name 变量, 290
+- 函数
+  - abs(), 86, 87
+  - 激活, 369, 400
+  - allLEDsOff(), 601
+  - alphabetize(), 202
+  - 匿名, 206-212
+  - backwardPropagate(), 376-377
+  - bin(), 87, 98
+  - 内置, 208, 343
+  - descrip 函数, 444
+  - Math 模块, 89-90
+  - 用于数字, 87
+  - 使用计算数字, 86-90
+  - centerAllServos(), 606
+  - chr(), 142
+  - 分类器, 643
+  - color(), 600
+  - Color(), 601
+  - colorWipe(), 600
+  - 添加注释, 195
+  - complex(), 100
+  - 创建, 194-195
+  - 定义, 193
+  - descrip, 444
+  - 方法与函数的区别, 226
+  - dir(), 340-341, 343, 346, 347
+  - enumerate(), 280
+  - extend(), 153, 163
+  - feedForward(), 376-377
+  - fetchUltraDistance(), 602
+  - float(), 87
+  - format(), 87
+  - headTiltDown(), 604
+  - headTiltMiddle(), 604
+  - headTiltPercent(), 605
+  - headTiltUp(), 604
+  - headTurnLeft(), 603
+  - headTurnMiddle(), 603
+  - headTurnPercent(), 604
+  - headTurnRight(), 603
+  - help(), 243, 341-343, 346, 347
+  - hex(), 87, 98
+  - int(), 87, 144, 291
+  - lambdas. 参见匿名函数
+  - len(), 102, 150
+    - 用于数据字典, 174
+    - 与 transform 配合, 207
+  - 损失, 369-370, 387, 401
+  - math 模块, 88-90
+
+### 函数（续）
+
+- math.acos(), 89
+- math.atan(), 89
+- math.atan2(), 89
+- math.ceil(), 89
+- math.cos(), 89
+- math.degrees(), 89
+- math.e, 89
+- math.exp(), 90
+- math.factorial(), 90
+- math.floor(), 90
+- math.isnan(), 90
+- math.log(), 90
+- math.log10(), 90
+- math.pi, 90
+- math.pow(), 90
+- math.radians(), 90
+- math.sin(), 90
+- math.sqrt(), 89, 90
+- math.tan(), 90
+- math.tau, 90
+- max(), 87
+- mean_squared_error, 387
+- min(), 87
+- model.evaluate(), 401
+- model.predict(), 389
+- motorBackward(), 602
+- MotorDirectionSet, 547
+- motorForward(), 596, 602
+- MotorSpeedSetAB, 547
+- 神经元激活, 630
+- newline="", 308
+- newline='', 337
+- oct(), 87, 98
+- ord(), 104
+- 向...传递信息, 196-205
+  - 参数, 204-205
+  - 多个值, 199-200
+  - 列表中的多个值, 202-203
+  - 带默认值的可选参数, 198
+  - 使用关键字参数 (kwargs), 200-201
+- print(), 274
+  - 在...中添加空格, 197
+  - 用于数据字典, 172
+- rainbowCycle(), 600
+- range(), 在 for 循环中, 134-136
+- 从...返回值, 205-206
+- round(), 86-87, 388
+- set_Front_LED_Off(), 599-600
+- set_Front_LED_On(), 598-599
+- setPixelColor(), 601
+- sigmoid, 369, 377
+- sleep(), 597
+- softmax, 400
+- 稀疏分类交叉熵, 401
+- stopMotor(), 602-603
+- str(), 87, 158
+- theaterChaseRainbow(), 600-601
+- type(), 87, 340
+- ultra.checkdisk(), 585
+- wheelsLeft(), 596, 605
+- wheelsMiddle(), 596, 598, 605
+- wheelsPercent, 596-597
+- wheelsPercent(), 606
+- wheelsRight(), 605
+
+### G
+
+- Gartner 分析公司, 430
+- 齿轮组, 578
+- 通用输入输出 (GPIO), 477, 482, 486, 540, 548, 555, 562-563, 578
+- get() 方法, 175, 176, 181, 334
+- gettz(), 121
+- Git, 18
+- git clone 命令, 512, 545
+- GitHub 网站, 363, 513
+- GMT (格林威治标准时间), 119
+- GND 连接器, 498
+- GND 信号线, 493, 495
+- Google Brain 小组, 363
+- Google Chrome 扩展程序, 325, 326
+- Google Cloud Platform, 421
+  - BigQuery, 452-467
+  - 云计算机安全, 453-454
+  - Medicare 数据库, 454-466
+  - OpenQA 数据库, 466-467
+  - 注册, 454
+- Google Edge TPU 加速器, 419
+- Google FireBase 实时数据库
+  - 数据, 305
+  - 导出为键值 JSON 文件, 306
+- Google 趋势搜索, 9
+- google.cloud 库
+  - 导入, 460
+  - 安装, 459
+- GPIO (通用输入输出), 477, 482, 486, 540, 548, 555, 562-563, 578
+- GPIO 连接器, 473
+- GPIO 函数, 551
+- GPIO 线路
+  - 由...控制的 LED, 581
+  - PiCar-B 机器人上的, 580
+- GPIO Python 库, 477
+- gpiozero 库, 477
+- GPU (图形处理器), 360, 415, 423-424
+- 图形用户界面 (GUI), 392, 396, 476
+- 显卡, 423-424
+- 图形处理器 (GPU), 360, 415, 423-424
+- 图形处理器, 417
+- 图表
+  - 条形图, 447, 466
+  - 动态图表, 440
+  - 使用 MatPlotLib, 440
+- 绿色错误, 81-82
+- 格林威治标准时间 (GMT), 119
+- Griffin 蓝牙烤面包机, 571-572
+- 接地, 491
+- Grove I2C, 497-498
+- Grove 模拟, 494-495
+- Grove 蓝色 LED, 478, 482
+- Grove 电缆, 479. 另见电缆
+  - 5 厘米长, 492
+  - 适配器电缆, 499, 502
+  - 母对母跳线, 556, 557
+  - 公对公跳线, 548
+  - 公针到 Grove 连接器跳线, 549
+  - 跳线, 499-501
+  - 插入 Grove 蓝色 LED 板, 481
+- Grove 连接器, 487-503. 另见连接器
+  - 使用 Grove 电缆连接, 499-503
+  - Adafruit 终极 GPS, 501-503
+  - Grove 跳线, 499-501
+  - D4/5 Grove 连接器, 552
+  - 定义, 488-489
+  - 选择基础单元, 489-492
+    - Arduinos, 489-490
+    - Pi2Grover, 490-491
+  - 信号, 493-498
+    - Grove I2C, 497-498
+    - Grove 模拟, 494-495
+    - Grove 数字, 493-494
+    - Grove UART, 495-496
+  - 类型, 492
+- Grove 数字, 493-494
+- Grove 母对母跳线, 556, 557
+- Grove 母对母跳线, 558, 559
+- Grove 四通道 16 位 ADC, 519
+- Grove 气体传感器 (O2), 519
+- Grove 硬件, 478
+- Grove I2C 电机驱动, 541, 542-545
+- Grove 公对公跳线, 548
+- Grove 公针到 Grove 连接器跳线, 549
+- Grove 氧传感器, 518, 519-520
+- Grove 跳线, 499-501
+- Grove UART, 495-496
+- Grove 连接器转母针, 556, 557
+- Grove 连接器转公头针脚, 499
+- Grove 转针脚转换器, 488
+- GUI (图形用户界面), 392, 396, 476
+
+### H
+
+- h5py 库, 632
+- happy_pickle_copy.png, 286
+- happy_pickle.jpg, 273
+- 硬件
+  - 组装, 478-482
+  - 用于 "Hello World", 478
+  - 主要模块, 473
+- 硬件接口, 505
+- HDC1000 兼容温湿度传感器, 509
+- HDC1080 传感器板, 514
+- HDC1080 温湿度传感器, 508-509, 525-526
+- HDMI 输出, 473
+- 头部转向, 620
+- 标头, 287
+- headTiltDown() 函数, 604
+- headTiltMiddle() 函数, 604
+- headTiltPercent() 函数, 605
+- headTiltUp() 函数, 604
+- headTurnLeft() 函数, 603
+- headTurnMiddle() 函数, 603
+- headTurnPercent() 函数, 604
+- headTurnRight() 函数, 603
+- 热图
+  - 相关性热图, 450
+  - pandas 库, 448-450
+- "Hello World" 物理计算项目, 474, 478-482
+- hello.py 文件, 76
+  - 注释, 64
+  - 在 VS Code 中编辑, 62
+- 帮助
+  - 在线搜索主题, 33-34
+  - 在交互模式中使用, 31-33
+- help 注释, 31
+- help() 函数, 243, 341-343, 346, 347
+- hex() 函数, 87, 98
+- 十六进制数, 98-99
+- history 变量, 387-388, 409
+- hits 对象, 311
+- 连接, 471
+- hospital_referral_region_description, inpatient_charges_2015 数据集, 458
+- 热插拔, 509
+- HTML, 8, 453
+- html5lib, 332
+- HTTP (超文本传输协议), 324
+- HTTP 标头, 325-327
+- HTTPResponse 对象, 328
+- 哈勃太空望远镜, 371
+- 湿度
+  - HDC1080, 525-526
+  - 从 I2C 设备读取, 511-514
+  - 传感器, 508-509
+- 超文本传输协议 (HTTP), 324
+- 连字符, 包含数字, 65
+
+### I
+
+- I2C 总线, 498
+- I2C 罗盘和加速度计, 536
+- I2C 控制器板, 540-541, 578
+- I2C 电机驱动, 541, 542
+- I2CTemperature 字典, 511
+- IAM (身份和访问管理), 453
+- IBM 云, 422
+- ICD 代码, 462
+- IDE (集成开发环境), 476
+- 身份和访问管理 (IAM), 453
+- if 语句
+  - 使用...检查列表内容中的项目, 150
+  - 与...的操作, 126-134
+    - 添加 else 到, 130-131
+    - elif, 131-133
+    - 三元运算, 133-134
+    - 证明为假的示例, 127
+    - 证明为真的示例, 127
+- 图像, 二进制文件, 268
+- 虚数, 99
+- import 命令, 346
+- import modulename 语法, 58
+- import random, 56
+- import 语句, 400
+- 导入
+  - BigQuery, 460
+  - CSV 文件
+    - 到字典, 299-302
+    - 到对象, 296-299
+
