@@ -1924,6 +1924,7 @@
 +   [C 语言编程 第一部分：C 入门指南](docs/programming-in-c-part-one-introduction-to-c/README.md)
 +   [C 语言编程进阶：高级数据类型](docs/programming-in-c-part-two-advanced-data-types/README.md)
 +   [C 语言编程第二部分：高级数据类型 2023](docs/programming-in-c-part-two-advanced-data-types-2023/README.md)
++   [C 编程：第 1 卷：基本数据结构和程序语句（de Gruyter 教材）](docs/programming-in-c-volume-1-basic-data-structures-and-program-/README.md)
 +   [C 语言编程：卷 2：复合数据结构与模块化 (de Gruyter 教科)](docs/programming-in-c-volume-2-composite-data-structures-and-modu/README.md)
 +   [C++ 编程：第一卷：C++ 基础](docs/programming-in-c-volume-i-the-foundation-of-c/README.md)
 +   [Microsoft® Visual Studio® 2010 C# 编程 学生手册 第2卷](docs/programming-in-c-with-microsoft-visual-studio-2010-student-m/README.md)
