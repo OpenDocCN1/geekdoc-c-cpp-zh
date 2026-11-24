@@ -1,0 +1,1 @@
+Runtime XAML files. These are the data types x:Boolean, x:Double, x:Int32, x:String, as well as the x:Class, x:Name, and x:Key attributes and the x:Null markup extension. The only one I haven't mentioned is x:Uid, which must be set to application-wide unique strings that reference resources for internationalization purposes. That's for a later chapter.

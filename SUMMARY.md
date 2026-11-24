@@ -1976,6 +1976,7 @@
 +   [使用汇编和 C 语言的 8 位 PIC 有限状态机编程](docs/programming-the-finite-state-machine-with-8-bit-pics-in-asse/README.md)
 +   [人体生物计算机编程](docs/programming-the-human-biocomputer/README.md)
 +   [C 语言编程 Raspberry Pi Pico](docs/programming-the-raspberry-pi-pico-in-c/README.md)
++   [Windows 编程 第6版](docs/programming-windows-6th-edition/README.md)
 +   [Windows 编程 消费者预览版 第6版](docs/programming-windows-consumer-preview-6-edition/README.md)
 +   [Windows Phone 7 编程 - XNA Framework 版](docs/programming-windows-phone-7---xna-framework-edn/README.md)
 +   [Windows 编程 第六版（消费者预览版电子书）](docs/programming-windows-sixth-edition-consumer-preview-ebook/README.md)
