@@ -1,0 +1,7 @@
+We need to keep track of the first possible place to look (first) and the last possible place to look (last). At any one time, we are looking only in data[first] through data[last]. When the function begins, first is set to 0 and last is set to length-1 to encompass the entire list.
+
+Our three previous search algorithms have been Boolean observer operations. They answer a simple question: Is this item in the list? Let's code the binary search as a void function that not only asks whether the item is in the list, but also asks which one it is (if the item is there). To do so, we need to add two parameters to the parameter list: a Boolean flag found (to tell us whether the item is in the list) and an integer variable position (to tell us which item it is). If found is false, position is undefined.
+
+![](bbox=[0.06, 0.27, 0.82, 0.74])
+
+Should BinarySearch be a public member of the SortedList class? No. The function returns the index of the array element where the item was found. An array index is useless to a client of SortedList. The array containing the list items is encapsulated within the private part of the class and is inaccessible to clients. If you review the SortedList class declaration, you'll see that function BinarySearch is a private (not public), class member. We intend to use it as a helper function when we implement the public operations IsThere and Delete. The documentation reflects that it is a helper function: The function declaration has no documentation, and the function definition states what algorithm is used.

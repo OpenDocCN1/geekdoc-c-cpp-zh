@@ -1880,6 +1880,7 @@
 +   [人类生物计算机中的编程与元编程：理论与实验](docs/programming-and-metaprogramming-in-the-human-biocomputer-the/README.md)
 +   [C++ 编程与问题解决](docs/programming-and-problem-solving-with-c/README.md)
 +   [C++ 编程与问题解决，第 7 版](docs/programming-and-problem-solving-with-c-7th-edition/README.md)
++   [C++ 编程与问题求解 全面版](docs/programming-and-problem-solving-with-c-comprehensive-paperba/README.md)
 +   [Arduino 编程：Sketch 入门指南](docs/programming-arduino-getting-started-with-sketches/README.md)
 +   [Arduino 编程：Sketch 入门指南，第二版 (Tab)](docs/programming-arduino-getting-started-with-sketches-second-edi/README.md)
 +   [C# 基础编程：C# 编程入门指南](docs/programming-basics-with-c-comprehensive-introduction-to-prog/README.md)

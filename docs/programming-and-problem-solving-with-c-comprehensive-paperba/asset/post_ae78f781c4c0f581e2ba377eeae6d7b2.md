@@ -1,0 +1,266 @@
+
+- program construction using, 65
+- #include statement, adding titles to names, 71
+- incoming parameters, 834–835
+- incomplete declarations, 728
+- incorrect output (case study), 200–203
+- Increment function, class member functions, 604–605
+- increment operators (++)
+  - enumeration types and, 470
+  - incrementing variables using, 247–248
+  - overview of, 325–326
+  - specialized, 323
+  - unary operators, 99–100
+- increment variable, loop control, 247
+- index values, 517
+- index
+  - as constants, variables, and complex expressions, 520–521
+  - defined, 517
+  - out-of-bounds array, 521–523
+  - with semantic content, 548
+- indirect addressing, 491, 505
+- indirect operators, 491
+- infinite loop
+  - Break statement with, 321–323
+  - defined, 5, 248
+  - testing and debugging, 291–292
+- infinite recursion, 963–965
+- information hiding, 610–619
+  - information hiding, compiling and linking multifile programs, 618–619
+  - implementation file and, 612, 615–618
+  - overview of, 610–611
+  - specification file and, 612–615
+  - user-written header files and, 611–612
+- inheritance
+  - constructor execution order in, 784
+  - deriving classes from other classes, 777–778
+  - in ExpandedEntry class, 779–784
+  - object-oriented design and, 775–777
+  - overview of, 771–774
+  - TimeOfDay, extending with time zone support, 785–790
+- initialization
+  - in declarations, 411–412
+  - loop control variable, 247
+  - of one-dimensional arrays, 523
+  - of two-dimensional arrays, 558–560
+- initialized, defined, 412
+- InitStatement. For statement, 314–318
+- in-order traversals, 926–927
+- input
+  - compilation and execution of, 12
+  - error handling, 504
+  - failure, 162–163
+  - file I/O, 154–159
+  - If-Then-Else for checking validity of, 193–194
+  - input devices for, 13, 19–21, 138
+  - interactive I/O, 149–151
+  - manipulators for, 111
+  - noninteractive I/O, 152
+  - operating system carrying out, 22–23
+  - source program as, 11–12
+  - storing in auxiliary storage device, 21
+  - testing and debugging, 175–177
+- input, into programs
+  - input streams and extraction operator, 139–142
+  - reading character data with get function, 143–146
+  - reading marker and newline character, 142–143
+  - reading string data, 147–149
+  - skipping characters with ignore function, 146–147
+- input prompts, 149–151
+- input streams, 139–142
+- input values, of enumerated types, 471–473
+- input/output. See I/O (input/output)
+- inserting
+  - into dynamic linked lists, 734, 736–737
+  - into sorted lists, 683–685
+- insertion operator (<<)
+  - extraction operator compared with, 139–140
+  - ofstream data type, 154
+  - output statements and, 60
+- insertion sorts, 685
+- instances
+  - constructing, 635
+  - object, 604
+- instantiation, object, 607
+- int array, 531
+- int data type
+  - constructing complex arithmetic expressions, 97–98
+  - defined, 45–46, 50
+  - domain of, 462
+  - input failure from, 162
+  - as integral type, 92–93
+  - syntax template for main function, 48–49
+- integers
+  - converting to strings, 643
+  - output formatting, 111–113
+  - testing and debugging, 504
+- integral data types
+  - division and, 97
+  - overview of, 92–93
+- integrated development environments (IDEs), 841
+- integrated environment, C++, 619
+- interactive I/O
+  - defined, 177
+  - overview of, 149–151
+- interactive systems, 22
+- interface design, 416–421
+  - global constants, 419–420
+  - modules, 347–348
+  - overview of, 416–417
+  - side effects, 417–419
+  - value-returning functions and, 431–432
+- interfaces
+  - defined, 348
+  - encapsulation and, 623–625
+  - user/computer, 22
+- internal representation, characters, 464–465
+- International Standards Organization (ISO), 32
+- Internet, 23
+- interpretation, compilation vs., 12
+- invalid data
+  - coping with input errors, 504–505
+  - as source of input failure, 162, 176
+- An Investigation of the Laws of Thought ... (Boole), 212
+- invocation. See function calls (invocation)
+- I/O (input/output)
+  - devices, 20–22
+  - file I/O. See file input/output (I/O)
+  - program I/O, 609
+- iostream header file, 153, 156
+- ISO (International Standards Organization), 32
+- Isthere
+  - in binary searches, 690
+  - in searching and sorting, 693
+- istream data type
+  - extraction operator. See extraction operator (>>)
+  - get function, 143–146
+  - ignore function, 146–147
+  - managing program I/O with, 609
+  - testing state of I/O stream, 215–216
+- iteration
+  - in ADT operations, 598
+  - defined, 246
+  - recursion vs., 983–984
+- iteration counter, 256
+- iterators
+  - in array-based lists, 676–677
+  - in Standard Template Library, 896–898
+
+### J
+
+- Java
+  - compiler and interpreter, 12
+  - Unicode and, 8
+  - JVM (Java Virtual Machine), 12
+
+### K
+
+- keyboard
+  - as input device, 20, 138–142
+  - input failure, 162
+  - reading data from files vs., 152, 156
+- keys, 664–665
+- keyword cast, 327
+- knowledge responsibilities, public methods of objects, 620
+
+### L
+
+- LAN (local area network), 23
+- last in, first out (LIFO), 889
+- lawn care application (case study), 377–386
+- leaf nodes, 924–927
+- leap year program (case study)
+  - follow-up, 41–42
+  - overview of, 33–36
+  - reserved words in, 49–50
+- left children, 924–927
+- left subtrees, 924–927
+- length of lists, 664
+- library functions, 107–110
+- life cycle, program, 7
+- lifetime, variable, 410–412
+- LIFO (last in, first out), 889
+- linear relationships, 664
+- linear searches. See sequential searches
+- linear structures, 886–889
+- linear-time complexity, of algorithm, 275
+- linked lists
+  - bidirectional, 893–894
+  - defined, 725
+  - dynamic. See dynamic linked lists
+  - overview of, 718–725
+  - pointers and. See pointers
+  - sequential structures vs., 725–726
+  - sorted. See sorted linked lists
+- linking multifile programs, 618–619
+- list class
+  - class templates for, 830–832
+  - sorts, enhancing with, 677–680
+- list template, 904–906
+- lists
+  - abstract form vs. implementation of, 886–888
+  - argument. See argument lists
+  - array-based. See array-based lists
+  - bidirectional, 893–894
+  - dynamic. See dynamic linked lists
+  - length of, 664
+  - linked. See linked lists
+  - parameter. See parameter lists
+  - sorted. See sorted lists
+  - unsorted, 664
+- literal strings
+  - concatenation working with, 59
+  - output formatting, 111–113
+  - output statements printing, 61
+- literal values
+  - defined, 55
+  - enumeration types and, 467–468
+- literals, named constants instead of, 95–96
+- local area network (LAN), 23
+- local constants, access rules for, 402
+- local scope
+  - defined, 403, 410
+  - rules for, 404–407
+- local variables
+  - access rules for, 402
+  - scope rules for, 405–407
+- static reserved word for declaring, 410
+- void functions and, 359–360
+- writing function documentation, 375
+- logarithmic order, 693
+- logic errors, handling, 77
+- logical (Boolean) expressions
+  - Boolean variables and constants, 188
+  - conditions in While statement as, 245
+  - English statements converted to, 214
+  - If statements. See If statements
+  - relational operators, 188–191
+  - string comparison, 191–192
+  - testing and debugging, 231
+- logical (Boolean) operators, 207–215
+  - overview of, 207–211
+  - precedence rules for, 213
+  - short-circuit evaluation, 211–212
+- logical order, 186
+- long data type, 92–93
+- long double data type, 92, 94
+- loop control pointers, 741, 756
+- loop control variables, 247
+- loop implementation (case study), 318–320, 484–486
+- loop termination condition
+  - defined, 246
+  - designing flow of control, 263–265
+  - loop exit and, 266–267
+  - nested logic, 267
+  - testing and debugging hints, 292
+- loop test, 246
+- loops/looping
+  - analysis of algorithms, 274–277
+  - Break statements, 321–322
+  - Continue statements, 321–322
+  - as control structure of programming language, 13–14
+  - count-controlled, 247–249
+  - count-controlled loops. See count-controlled loops
+  - counting and, 256
+  - Do-While statements, 310–314
+  - entry, 246
