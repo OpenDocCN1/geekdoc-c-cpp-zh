@@ -1,0 +1,68 @@
+level_changes:
+- line: 114
+  before: 2
+  after: 3
+- line: 116
+  before: 2
+  after: 3
+- line: 321
+  before: 2
+  after: 3
+- line: 717
+  before: 2
+  after: 3
+- line: 897
+  before: 2
+  after: 3
+- line: 1492
+  before: 2
+  after: 3
+- line: 2889
+  before: 2
+  after: 3
+- line: 2891
+  before: 2
+  after: 3
+- line: 3755
+  before: 2
+  after: 3
+- line: 14351
+  before: 2
+  after: 3
+- line: 14576
+  before: 2
+  after: 3
+- line: 15222
+  before: 2
+  after: 3
+- line: 15997
+  before: 2
+  after: 3
+- line: 16518
+  before: 2
+  after: 3
+- line: 17535
+  before: 2
+  after: 3
+text_changes:
+- line: 983
+  before: 表4-1 良好和不良Python数字示例
+  after: 表 4-1 良好和不良Python数字示例
+- line: 2706
+  before: 表1-10 Olson数据库中的示例时区
+  after: 表 1-10 Olson数据库中的示例时区
+- line: 5447
+  before: 表4-2 产品表
+  after: 表 4-2 产品表
+- line: 15656
+  before: 表4-2 正向步进步进电机
+  after: 表 4-2 正向步进步进电机
+- line: 15665
+  before: 表4-3 反向步进步进电机
+  after: 表 4-3 反向步进步进电机
+- line: 15715
+  before: 表4-4 第一根Grove母线缆到ULN2003驱动板
+  after: 表 4-4 第一根Grove母线缆到ULN2003驱动板
+- line: 15732
+  before: 表4-5 第二根Grove母线缆到ULN2003驱动板
+  after: 表 4-5 第二根Grove母线缆到ULN2003驱动板

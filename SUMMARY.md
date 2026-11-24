@@ -2001,6 +2001,7 @@
 +   [财产法：权力、治理与公共利益（美国案例教程系列）](docs/property-law-power-governance-and-the-common-good-american-c/README.md)
 +   [iOS 5 编程极限：Apple iPhone、iPad 和 iPod Touch 高级应用开发指南](docs/pushing-the-limits-with-ios-5-programming-advanced-applicati/README.md)
 +   [Python 3 MCQ 多选题测试与测验答案 - Python Python 学生与教师：Python 3 编程工作问答（Python 3 初学者指南）（第 2 ）](docs/python-3-mcq---multiple-choice-questions-n-answers-for-tests/README.md)
++   [Python 全集 傻瓜版](docs/python-all-in-one-for-dummies/README.md)
 +   [Python 初学者指南 2版](docs/python-all-in-one-for-dummies-2ed/README.md)
 +   [Python 初学者指南（第2版）](docs/python-all-in-one-for-dummies-2nd-edition/README.md)
 +   [Python 初学者指南，第3版](docs/python-all-in-one-for-dummies-3rd-edition/README.md)

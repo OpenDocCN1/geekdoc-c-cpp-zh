@@ -1,0 +1,9 @@
+Exporting data from Excel is just one way to create a JSON file. You can also create a keyed JSON file, in which each chunk of data has a single key that uniquely identifies it. (No other dictionary in the same file can have the same key.) The key can be a number or text; it doesn’t really matter which, as long as it’s unique to each item. When you’re downloading JSON files created by someone else, it’s not unusual for the file to be keyed. For example, on Alan’s personal website, he uses the Free Google Firebase Realtime Database to count hits per page and other information about each page. The Realtime Database stores the data as shown in Figure 2-3. Those weird things like –LAOqXq6kmP2jhmjQXS are all keys that the Firebase generates automatically for each item of data to guarantee uniqueness. The + sign next to each key allows you to expand and collapse the information under each key.
+
+![](bbox=[0.25, 0.33, 0.78, 0.55])
+
+FIGURE 2-3: Some data in a Google Firebase Realtime Database.
+
+As you can see in the figure, Firebase also has an Export JSON option that downloads the data to a JSON file on your computer. Figure 2-4 shows the data in the downloaded file. You can tell that one is a keyed JSON file because each chunk of data is preceded by a unique key, such as –LAOqAyxvHrpW6p6XBMZ, followed by a colon. You can work with both keyed and unkeyed JSON files in Python.
+
+Some readers may have noticed that the lastvisit field in the JSON file doesn’t look like a normal mm/dd/yyyy date. The lastvisit field from the Firebase database is a datetime, even though it doesn’t look like a date or time. But don’t worry about that. You’ll learn how to convert odd-looking serial dates (as they’re called) to human-readable format later in this chapter.
