@@ -1948,6 +1948,7 @@
 +   [编程语言探索指南](docs/programming-language-explorations/README.md)
 +   [C 语言编程](docs/programming-languages---c/README.md)
 +   [编程语言：原理与实践](docs/programming-languages-principles-and-practices/README.md)
++   [编程语言：原理与实践（高级主题）](docs/programming-languages-principles-and-practices-advanced-topi/README.md)
 +   [编程语言：原理与实践 国际版](docs/programming-languages-principles-and-practices-international/README.md)
 +   [编程：学习计算机编程语言基础 (Swift, C++, C#, Java, 代码, Python, 黑客, 编程教程)](docs/programming-learn-the-fundamentals-of-computer-programming-l/README.md)
 +   [Linux 编程：反逆向工程技术](docs/programming-linux-anti-reversing-techniques/README.md)
