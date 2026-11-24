@@ -1,0 +1,67 @@
+# 7 Working with Functions
+
++   Defining a Function
+
++   Arguments and Local Variables
+
++   Function Prototype Declaration
+
++   Automatic Local Variables
+
++   Returning Function Results
+
++   Functions Calling Functions Calling...
+
++   Declaring Return Types and Argument Types
+
++   Checking Function Arguments
+
++   Top-Down Programming
+
++   Functions and Arrays
+
++   Assignment Operators
+
++   Sorting Arrays
+
++   Multidimensional Arrays
+
++   Global Variables
+
++   Automatic and Static Variables
+
++   Recursive Functions
+
++   Exercises
+
+# 8 Working with Structures
+
++   The Basics of Structures
+
++   A Structure for Storing the Date
+
++   Using Structures in Expressions
+
++   Functions and Structures
+
++   A Structure for Storing the Time
+
++   Initializing Structures
+
++   Compound Literals
+
++   Arrays of Structures
+
++   Structures Containing Structures
+
++   Structures Containing Arrays
+
++   Structure Variants
+
++   Exercises
+
+# 9 Character Strings
+
++   Revisiting the Basics of Strings
+
++   Arrays of Characters

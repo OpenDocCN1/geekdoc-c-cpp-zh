@@ -1,0 +1,3 @@
+Enter a single character:
+&
+It's a special character.

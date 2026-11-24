@@ -1911,6 +1911,7 @@
 +   [C 语言编程，第 8 版](docs/programming-in-ansic-8e/README.md)
 +   [C 语言编程入门指南 (第2版)](docs/programming-in-c-2e-oxford-higher-education/README.md)
 +   [C语言编程入门指南，第3版](docs/programming-in-c-3e-3rd-edition/README.md)
++   [C 语言程序设计（第4版）](docs/programming-in-c-4th-edition-developers-library/README.md)
 +   [C♯ 编程入门](docs/programming-in-c-a-primer/README.md)
 +   [C 语言编程分步指南](docs/programming-in-c-a-step-by-step-guide-to-programming-in-c/README.md)
 +   [工程与科学的 C++ 编程](docs/programming-in-c-for-engineering-and-science/README.md)

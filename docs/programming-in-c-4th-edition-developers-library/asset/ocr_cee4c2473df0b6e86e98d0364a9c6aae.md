@@ -1,0 +1,39 @@
+rename() function, 370-371
+renaming files, rename() function, 370-371
+restrict keyword, 442
+restrict qualifier, 379-380
+results, functions, returning, 126-130
+return statement, 462-463
+return types, functions, declaring, 133-135
+returning function results, 126-130
+right shift operator, 286-288
+Ritchie, Dennis M., 505
+rotate() function, 288-291, 314-315
+rotating bits, 288-291
+running programs, 11-13
+
+S
+
+scanf() function, 59, 119, 177, 204-206, 358, 392
+    conversion characters, 353
+    conversion modifiers, 353
+    formatting data, 353-358
+sed command (Unix), 343-344
+shift functions, 286-288
+short int data type, 27-28, 433
+single-character input, character strings, 206-211
+single-dimensional arrays, 435
+size_t fread (buffer, size, n, filePtr) function, 479
+size_t fwrite (buffer, size, n, filePtr) function, 480
+size_t strcspn (s1, s2) function, 474
+size_t strlen (s) function, 474
+size_t strspn (s1, s2) function, 475
+size_t strxfrm (s1, s2, n) function, 475
+sizeof operator, 450-451
+sort() function, 143
+sorting arrays, 143
+source file display, gdb (GNU Debugger), 401
+source files, compiling multiple from command line, 332-334
+specifiers, data types, 26-28
+sprintf() function, 482-483
+square roots, calculating, 130-133

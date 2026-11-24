@@ -1,0 +1,4 @@
+```
+#define kMaxElements 1000
+struct dataEntry dataArray [kMaxElements];
+```

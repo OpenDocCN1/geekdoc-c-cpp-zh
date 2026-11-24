@@ -1,0 +1,2 @@
+Enter today's date (mm dd yyyy): 2 28 2016
+Tomorrow's date is 2/29/16.

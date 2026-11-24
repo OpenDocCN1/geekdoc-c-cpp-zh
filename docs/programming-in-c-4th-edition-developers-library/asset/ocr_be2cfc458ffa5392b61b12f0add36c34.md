@@ -1,0 +1,9 @@
+```
+#include <stdlib.h>
+#include <stdio.h>
+
+if ( (in = fopen ("data", "r")) == NULL ) {
+    perror ("data file read");
+    exit (EXIT_FAILURE);
+}
+```

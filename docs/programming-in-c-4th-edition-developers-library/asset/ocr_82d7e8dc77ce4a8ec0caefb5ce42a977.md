@@ -1,0 +1,13 @@
+```
+#include <stdlib.h>
+#include <stdio.h>
+...
+int *intPtr;
+...
+intptr = (int *) calloc (sizeof (int), 1000);
+if ( intPtr == NULL )
+{
+    fprintf (stderr, "calloc failed\n");
+    exit (EXIT_FAILURE);
+}
+```

@@ -1,0 +1,3 @@
+```
+std::cout << "The value of the fraction is " << numerator << '/' << denominator << '\n';
+```

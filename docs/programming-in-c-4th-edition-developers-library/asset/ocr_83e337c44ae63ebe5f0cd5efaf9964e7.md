@@ -1,0 +1,11 @@
+```
+switch (operator)
+{
+    ...
+    case '*':
+    case 'x':
+        printf ("%.2f\n", value1 * value2);
+        break;
+    ...
+}
+```
