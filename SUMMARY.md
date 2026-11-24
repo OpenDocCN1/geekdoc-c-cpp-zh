@@ -1994,6 +1994,7 @@
 +   [STM32 编程：Nucleo 开发板与 C/C++ 入门指南](docs/programming-with-stm32-getting-started-with-the-nucleo-board/README.md)
 +   [Kinect for Windows 软件开发工具包 编程：为您的应用程序添加手势和姿态识别（开发者参考）](docs/programming-with-the-kinect-for-windows-software-development/README.md)
 +   [项目代码：Scratch 创建动画](docs/project-code-create-an-animation-with-scratch/README.md)
++   [项目代码：Scratch 创建你自己的故事](docs/project-code-create-your-own-story-with-scratch/README.md)
 +   [财产法：权力、治理与公共利益（美国案例教程系列）](docs/property-law-power-governance-and-the-common-good-american-c/README.md)
 +   [iOS 5 编程极限：Apple iPhone、iPad 和 iPod Touch 高级应用开发指南](docs/pushing-the-limits-with-ios-5-programming-advanced-applicati/README.md)
 +   [Python 3 MCQ 多选题测试与测验答案 - Python Python 学生与教师：Python 3 编程工作问答（Python 3 初学者指南）（第 2 ）](docs/python-3-mcq---multiple-choice-questions-n-answers-for-tests/README.md)
