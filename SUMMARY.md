@@ -1940,6 +1940,7 @@
 +   [Objective-C 编程，第四版 (Gal Zentner's Library)](docs/programming-in-objective-c-fourth-edition-gal-zentners-libra/README.md)
 +   [Objective-C 编程，第三版 (PATRICIA BLAIR's Library)](docs/programming-in-objective-c-third-edition-patricia-blairs-lib/README.md)
 +   [Objective-C 编程：针对 iOS 5 和自动引用计数 (Arc) 的更新 (开发者库)](docs/programming-in-objective-c-updated-for-ios-5-and-automatic-r/README.md)
++   [Objective-C 编程（Xcode 4.5 和 iOS 6 更新版）](docs/programming-in-objective-c-updated-for-xcode-45-and-ios-6/README.md)
 +   [Visual Basic 2010 编程入门指南](docs/programming-in-visual-basic-2010/README.md)
 +   [Visual C# 2008 编程指南](docs/programming-in-visual-c-2008/README.md)
 +   [Java 与 JavaScript 编程初学者指南 – 一天学会 · 第2版](docs/programming-java-javascript-coding-for-beginners-learn-in-a-/README.md)
