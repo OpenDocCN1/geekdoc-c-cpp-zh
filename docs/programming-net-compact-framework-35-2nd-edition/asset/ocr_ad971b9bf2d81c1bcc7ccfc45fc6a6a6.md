@@ -1,0 +1,13 @@
+The HTC Kaiser is rated at 360 hours of standby time, which translates into power consumption of 14 mW given its battery configuration. All of our measurements show lower power consumption, and therefore a higher number of hours of usage. Don't be concerned by this fact, however, since some scenarios—such as keeping all radios (including the phone) turned off—are not realistic.
+
+A more realistic scenario, in fact, would be to have the radio on, plus Bluetooth (for a mobile phone headset, say). If you take the phone-only number (10.4 mW) and add in a value for discovereable Bluetooth (7.3 – 4.3 = 3.0 mW) you get a value of 13.4, which is not far from the 14 mW value for the 360 hours of standby time. One unknown factor involves the distance to the cell tower, which would make a difference in the amount of power needed to keep in touch with the tower. All in all, our numbers are at least in the same ballpark as the published numbers for this phone.
+
+What is noteworthy about both the mobile phone radio and the Bluetooth radio is that both stayed active when the phone went into standby. We verified this for both radios. For example, we know the mobile phone radio was active because incoming calls caused the phone to wake up and start to ring. In addition, the blinking blue LED showed us that the phone's Bluetooth support was still active.
+
+We cannot say the same for the other two wireless devices—the infrared device and the WiFi radio. Table 2.2 shows how neither of these caused any additional power to be used, even when they were on. The reason is that both of these radios were shut off when the system went into standby mode. In addition, the device dropped its connection to the WiFi access point. When the system was returned to normal, the WiFi network connection had to be reestablished.
+
+# 2.3.2 Backlight Power Usage
+
+Our power study addresses the HTC Kaiser shown in Figure 2.3. We measured a variety of hardware peripherals, and we summarize the results here. We used the hardware approach to measuring power consumption for most of our tests, but we did use the software power meter just to see how close the two approaches would be. We first measured how much power was consumed at different screen backlight settings. We had suspected that the display backlight consumed a lot of power, and were eager to test this assertion. Our results appear in Tables 2.3 and 2.4.
+
+The HTC Kaiser has ten backlight levels, which we numbered from 1 to 10 (lowest to highest). The value reported in the “Hardware Measure”

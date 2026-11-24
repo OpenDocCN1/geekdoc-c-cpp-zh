@@ -1,0 +1,304 @@
+
+- for strings, 113
+- for structure size, 86
+- structures tuned by, 105–108
+- Marshal.AllocHGlobal function, 104
+- Marshal.SizeOf method, 484
+- matching binding, 245–248
+- Matrix class, 558
+- MeasureString method, 559, 633–634
+- MeasureString sample program, 634–635
+- memory
+  - allocation of, 104
+  - automatic cleanup of, 63
+  - bitmaps in, 552, 589
+  - DMA high-speed channel for, 528
+  - NAND flash, 179
+  - native, copying to, 102–104
+  - Win32 API allocation functions for, 513
+- memory leaks, 13–14, 22, 22–23
+- memory management for mobile phones, 19–37
+  - desktop versus, 3
+  - garbage collection for, 22–27
+  - JITTed code pool for, 20–22
+  - manual, 36–37
+  - metadata maps for, 19–20
+  - special handling of managed data for, 27–36
+- memory-resident database classes, 223, 227, 236
+- MemoryStatus, P/Invoke declaration for, 84–90
+- menu handler, synchronization, 441
+- Merge Replication, 225–226, 409–424
+  - benefits and weaknesses of, 389
+  - configuring, 415–416
+  - Data Synchronization Services versus, 448
+  - design for, 410–415
+  - modifying data at device in, 421–424
+  - process of, 420–421
+  - Remote Data Access (RDA) versus, 424
+  - SqlCeReplication class for, 416–418
+  - subscribing to publication in, 419–420
+  - for synchronization, 255
+- "message pump" function, 505
+- message queues, 62, 111
+- message text parameter, 68–69
+- MessageBox function, 15
+  - calling native, 103–104
+  - as P/Invoke declaration, 66–68
+- MessageWindow class, 108
+- metadata maps, 19–20
+- metafiles, to store pictures, 553, 563
+- method tables, 20–21
+- methods. See also PMEs (properties, methods, events)
+  - AddSubscription, 419
+  - ApplyChanges, 425
+  - CancelCurrentEdit, 251
+  - Clear, 560
+  - ClearColorKey, 593
+  - Close, 30, 541
+  - Control.Invoke, 466
+  - CreateGraphics, 30, 563, 565
+  - Dispose, 29–30, 33, 563, 583
+  - DisposeBitmap, 589
+  - DrawEllipse, 561
+  - DrawIcon, 560
+  - DrawImage, 560
+  - DrawPolygon, 561
+  - DrawRectangle, 561, 603
+  - DrawString, 559, 623–624
+  - EndCurrentEdit, 251
+  - Execute, 263–264
+  - Fill, 276–277, 308, 349, 603
+  - FillEllipse, 561
+  - FillPolygon, 561
+  - FillRectangle, 561, 577
+  - FillRegion, 560
+  - Finalize, 29–36
+  - FromImage, 563–564
+  - GC.Collect, 28
+  - GetChanges, 425
+  - GetChildRows, 240
+  - GetParentRows, 240
+  - GetSchema, 425
+  - GetServiceInfo, 425
+- methods (Continued)
+  - inherited from DataGrid control, 133-134
+  - instance, 20
+  - Invalidate, 567-568
+  - Load, 315
+  - LoadBitmapResource, 589
+  - in Marshal class, 100
+  - Marshal.SizeOf, 484
+  - MeasureString, 559, 633-634
+  - MoveToContent, 207
+  - Pull, in RDA, 399-401, 403-404
+  - Push, in RDA, 405-407
+  - Read, 268
+  - ReRegisterForFinalize, 31
+  - Seek, 267-268
+  - SetColorKey, 593
+  - static, 20, 185
+  - SubmitSQL, in RDA, 407-408
+  - SuppressFinalize, 31
+  - Synchronize, 440
+  - ThreadMainStartup, 465
+  - Union, 353-354
+  - WriteXML, 252
+- MEX (metadata exchange) endpoint, 524
+- MFC applications, 6
+- Microsoft Loopback Adapter, 528
+- Microsoft Synchronization Services SP1 (Devices), 428
+- Microsoft Zune media player, 6
+- middle tier objects, 357
+- Millimeter coordinate system, for drawing, 558
+- mobile phone programming APIs for, 4-19
+  - for client/server applications, 5-8
+  - Internet Explorer Mobile Web browser, 17-18
+  - .NET Compact Framework, 14-17
+  - RIAs (rich Internet applications), 18-19
+  - for thick clients, 4-5
+  - Win32, 8-14
+- memory management for, 19-37
+  - garbage collection for, 22-27
+  - JITted code pool for, 20-22
+  - manual, 36-37
+  - metadata maps for, 19-20
+  - special handling of managed data for, 27-36
+- overview, 1-4
+### N
+- MOE (MeshOperatingEnvironment), 5
+- Monsoon Solutions, Inc. (Power Monitor), 49-50, 53
+- mouse events, 146
+- MouseDown event handler, 172, 612
+- MouseMove events, 148-149, 151-153, 160
+- MouseUp event handler, 173
+- MoveToContent method, 207
+- MSDN library, 562
+- MSIL (Microsoft Intermediate Language) instruction set, 9, 20
+- MSMQ (Microsoft Message Queue), 62, 108, 519
+- multi-SELECT stored procedures, 317-318
+- multi-item controls, 244-245
+- multimedia power usage, 57-58
+- multithreaded startup, of Remote API (RAPI), 462-465
+- mutex operating system objects, 111
+- name decorating, 97
+- name mangling, 97
+- named colors, 573-575, 578, 604
+- Named Pipes, Win32, 517, 519
+- namespaces in ADO.NET classes, 232-233
+- drawing, 556
+- .NET, 15
+- WCF client, 538-539
+- NAND flash memory, 179
+- native code, 8. See also Win32 API
+- managed code communication with, 109-112
+- ported to managed code, 64-65
+- SQL Server CE databases accessed from, 255
+- as unsafe code, 61, 64
+- native function details in P/Invoke declarations, 68-71
+- native image cache, 22
+- native memory, copying to, 102-104
+- nested relationships, DataRelation class for, 253
+- .NET Compact Framework APIs (application programming interfaces) of, 5, 14-17
+- file I/O for, 209-210. See also storage
+- graphics in, 555-561
+- Hungarian naming convention for, 85
+- LINQ (Language Integrated Query) in, 341-343
+- MSIL (Microsoft Intermediate Language) instruction set for, 9
+- WCF (Windows Communication Foundation) in, 522-523
+- .NET Micro Framework, 5
+- .NET Remoting, 517
+- network stack, 519
+- NetworkStream object, 190, 210
+- no-network hosts, 527-528
+- normal files, 471
+- NotepadCE element, 191, 196, 206
+- NTFS file system, 179
+- N-tier topology, 523
+- NTLM, 392
+- Object Browser, in Visual Studio, 20
+- object-oriented programming (OOP)
+  - encapsulation in, 202
+  - quotation mark ("") notation in, 338
+  - SOAP formatting for, 319
+  - Win32 versus, 13
+- objects anonymous, 353
+- for API allocation and cleanup, 659-667
+- bitmap, 580-581
+- business, 366-374
+  - for central location of business logic, 355
+  - data binding provided by, 375
+  - in sample application, 364-374
+  - read-only properties of, 369-374
+  - read-write properties of, 366-369
+  - state table in, 364-365
+  - with circular references, 212
+- cleanup of, 25
+- Command, 297, 301, 306
+- CurrencyManager, 248, 248, 251
+- CurrentCell, 161-162, 167
+- data, 115-117, 119
+- data binding, 119-124
+- DataAdapter, 348, 358
+- DataGridTableStyle, 137-139
+- DataReader, 290-295
+- DataRelation, 240-241
+- DataSet, 236-240, 303-307
+- DataTable, 123, 236-240
+- DataView, 236-240
+- FileStream, 189-190, 195
+- Graphics, 562-564, 580-581
+- GridColumnStyle, 147
+- HitTest, 144-146, 150-153
+- ImageAttribute, 594
+- I/O, 183
+- LINQ to, 355-365
+- middle tier, 357
+- NetworkStream, 190
+- proxy, 320
+- Remote API (RAPI)
+  - device APIs access from
+    - finding files in, 474-479
+    - overview, 471-473
+    - speed in, 479-486
+  - device property database access from, 496-499
+  - registry entries access from, 486-496
+- SqlCeCommandBuilder, 282
+- SqlCeDataAdapter, 276-278
+- Stream, 183, 186, 194, 210, 588
+- SynchAgent, 445
+- TableStyles, 147
+- objects (Continued)
+  - UpdateCommand, 306
+  - weak references to, 36
+  - XmlTextWriter, 192
+- ObjectState value, 365
+- Occasionally Connected Applications (OCAs), 386
+- Office Suite, code in, 7
+- off-screen bitmaps, 579
+- OLE (Object Linking and Embedding), 466
+- OpenType fonts, 625
+- operating system extensions, Win32 for, 10, 12
+- optimistic concurrency, 358, 397
+- overloads
+  - in device-side DLL loading, 509
+  - drawing, 557
+  - of function names in C++ programs, 97
+  - in Graphics class, 591
+  - for Invoke method, 466
+  - of SqlCeDataAdapter object, 277
+  - word wrap, 635–636
+- owner-draw support feature, 564
+### P
+- Paint event handler
+  - for game sample application, 606–609, 612
+  - generating, 565–568
+  - for Graphics object access, 563
+  - in RotateText sample application, 629
+- Panel controls, 608
+- parameters
+  - connection, 418
+  - Delegate, 466
+  - floating-point, 557
+  - function, 104
+  - manual passing of, 100–108
+    - copying to native memory, 102–104
+    - Marshal attribute to tune structures in, 105–108
+    - Marshal class for, 101–102
+- MessageBox, 68
+- Platform Invoke (P/Invoke) function, 75–92
+  - arrays passed as, 90–92
+  - passing by value versus reference, 79–82
+  - passing string, 82
+  - simple data types as, 76–79
+  - structures as, 82–88
+  - type of types versus, 88–90
+  - reserved, 510
+  - Win32 versus .NET types of, 481
+- parent-child relationships, in datasets, 236
+- parentheses, placement of, 352
+- parsing, 16, 129–131
+- PASCAL keyword, 98
+- Paul Yao Company, 74
+- PDA applications, 470
+- PeekMessage function, 505
+- peer-to-peer topology, 523
+- pens
+  - for line colors, 570
+  - for vector graphics, 603–605
+- permissions, 288, 396
+- Peters, Tom (In Search of Excellence), 7
+- Petzold, Charles (author), 13
+- photographs, 578. See also graphics
+- PIE (Pocket Internet Explorer), 17
+- P/Invoke Wizard, 73–75, 80, 85. See also Platform Invoke feature
+- P/Invoke wrapper, 59. See also Platform Invoke feature
+- pipes, anonymous, 111
+- Pixel coordinate system, for drawing, 558
+- pixels, arrays of, 554
+- placing text
+  - alignment in, 635–636
+  - MeasureString sample program for, 634–635
+  - text size in, 633–634
+  - TextAlign sample program for, 636–640
+- Platform Builder packages, 182
+- platform independence, 318.

@@ -1,0 +1,12 @@
+The second way to run a program at system startup involves creating an entry for the system's Start menu. Just as on the desktop, you can tie a program to the system shell by creating an entry in the appropriate directory. The entry can be either an executable file or a shortcut (*.lnk) file in the \Windows\Startup directory. In this case, a .NET Compact Framework program can safely be used since the operating system itself is in a stable enough state to support managed code.
+
+Operating system extensions: Extensibility is a key tenet for all Microsoft platforms, and this includes Windows Mobile. The most obvious way to extend a platform is to create a stand-alone application program in an .exe file. In some cases, operating system executables allow third parties to provide a dynamic link library (DLL) that is loaded and run by the OS component. Here is a list of some of those DLLs. All of these must be built as native executables.
+
++   - Application setup: A setup DLL can be deployed inside a deployment cabinet (CAB) file for any application setup steps that require custom code to be executed.
++   - Control Panel applets: DLLs with an extension of *.CPL and that support a specific set of entry points can be used to plug into the system Control Panel.
++   - Custom Software Input Panel (SIP): Windows Mobile devices with touchscreens allow for the creation of custom on-screen keyboards that are enabled with a special DLL.
++   - User interface skin: Windows Embedded CE (but not Windows Mobile) supports customizations to the user interface look and feel through the creation of user-interface skins. Part of this implementation takes the form of native DLLs.
++   - Today screen customization: The look and behavior of the main screen of a Windows Mobile device can be customized using a home screen DLL.
++   - Shell extensions: In addition to the today screen, other aspects of the Windows Mobile user interface, such as the File Explorer, can be customized using a shell extension DLL.
+
+Server-side code: In a world of client/server computing, Windows Mobile—and its underlying Windows Embedded CE operating system—were built for client-side computing. In keeping with the design of its host platforms, the Compact Framework enables the client-side part of the .NET Framework libraries. Anything that looks like a server-side feature in the full

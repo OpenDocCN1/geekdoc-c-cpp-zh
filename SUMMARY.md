@@ -1948,6 +1948,7 @@
 +   [Linux 编程：反逆向工程技术](docs/programming-linux-anti-reversing-techniques/README.md)
 +   [编程逻辑与设计：综合版](docs/programming-logic-and-design-comprehensive-version/README.md)
 +   [大规模并行处理器编程：实用指南，第二版](docs/programming-massively-parallel-processors-a-hands-on-approac/README.md)
++   [.NET Compact Framework 3.5 编程 第2版](docs/programming-net-compact-framework-35-2nd-edition/README.md)
 +   [.NET Compact Framework 3.5 编程指南 第2版](docs/programming-net-compact-framework-35-second-edition/README.md)
 +   [C++编程：原理与实践（第2版，书签）](docs/programming-principles-and-practice-using-c-2nd-edition-book/README.md)
 +   [C++ 编程：原理与实践（第二版）](docs/programming-principles-and-practice-using-c-second-edition/README.md)
