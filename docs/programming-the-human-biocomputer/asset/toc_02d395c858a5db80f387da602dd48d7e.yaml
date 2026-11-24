@@ -1,0 +1,17 @@
+level_changes:
+- line: 1542
+  before: 2
+  after: 3
+- line: 1544
+  before: 2
+  after: 3
+text_changes:
+- line: 1542
+  before: 8. Religious/mystical (supra-human entities)
+  after: 8. 宗教/神秘（超人类实体）
+- line: 1544
+  before: 7. Basic Particles (Non-human Intelligences)
+  after: 7. 基本粒子（非人类智能）
+- line: 1832
+  before: 外部现实元程序
+  after: 1. 外部现实元程序
