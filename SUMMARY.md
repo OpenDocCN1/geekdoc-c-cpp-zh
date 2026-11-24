@@ -1916,6 +1916,7 @@
 +   [工程与科学的 C++ 编程](docs/programming-in-c-for-engineering-and-science/README.md)
 +   [C++ 编程：面向对象特性：5（信息与计算机工程）](docs/programming-in-c-object-oriented-features-5-information-and-/README.md)
 +   [C++ 编程：面向对象特性（信息与计算机工程系列 5）](docs/programming-in-c-object-oriented-features-information-and-co/README.md)
++   [C 语言编程 第一部分：C 入门指南](docs/programming-in-c-part-one-introduction-to-c/README.md)
 +   [C 语言编程进阶：高级数据类型](docs/programming-in-c-part-two-advanced-data-types/README.md)
 +   [C 语言编程第二部分：高级数据类型 2023](docs/programming-in-c-part-two-advanced-data-types-2023/README.md)
 +   [C 语言编程：卷 2：复合数据结构与模块化 (de Gruyter 教科)](docs/programming-in-c-volume-2-composite-data-structures-and-modu/README.md)

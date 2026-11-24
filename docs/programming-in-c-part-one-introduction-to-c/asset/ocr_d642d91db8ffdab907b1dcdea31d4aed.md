@@ -1,0 +1,1 @@
++   • Unions are ideal when you want to represent a single value that can be of different types.
