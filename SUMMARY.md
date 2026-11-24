@@ -1903,6 +1903,7 @@
 +   [编程基础：使用 C++ 的模块化结构化方法](docs/programming-fundamentals-a-modular-structured-approach-using/README.md)
 +   [MATLAB编程基础指南](docs/programming-fundamentals-using-matlab/README.md)
 +   [Visual C# 游戏编程：进阶分步教程](docs/programming-games-with-visual-c-an-intermediate-step-by-step/README.md)
++   [R 图形用户界面编程 (Chapman & Hall／CRC The R Series)](docs/programming-graphical-user-interfaces-in-r-chapman-hallcrc-t/README.md)
 +   [ANSI C 编程入门指南](docs/programming-in-ansi-c/README.md)
 +   [Ansi C 编程指南，第 8 版](docs/programming-in-ansi-c-8th-edition/README.md)
 +   [C 语言编程，第 8 版](docs/programming-in-ansic-8e/README.md)
