@@ -1935,6 +1935,7 @@
 +   [Objective-C 编程（第3版）（开发者库）](docs/programming-in-objective-c-3rd-edition-developers-library/README.md)
 +   [Objective-C 编程指南 (第4版)](docs/programming-in-objective-c-4th-edition/README.md)
 +   [Objective C 编程指南（第6版）](docs/programming-in-objective-c-6th-edition/README.md)
++   [Objective-C 编程（第6版）（开发者文库）](docs/programming-in-objective-c-6th-edition-developers-library/README.md)
 +   [Objective-C 编程入门指南：面向 Mac OS X 和 iPhone 开发的 Objective-C 语言完全指南](docs/programming-in-objective-c-a-complete-introduction-to-the-ob/README.md)
 +   [Objective-C 编程，第四版 (Gal Zentner's Library)](docs/programming-in-objective-c-fourth-edition-gal-zentners-libra/README.md)
 +   [Objective-C 编程，第三版 (PATRICIA BLAIR's Library)](docs/programming-in-objective-c-third-edition-patricia-blairs-lib/README.md)

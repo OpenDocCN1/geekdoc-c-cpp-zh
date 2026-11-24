@@ -1,0 +1,1 @@
+warning: 'ClassB' may not respond to '-inity'

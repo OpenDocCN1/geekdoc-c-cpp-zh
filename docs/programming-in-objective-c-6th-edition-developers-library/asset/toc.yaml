@@ -1,0 +1,116 @@
+level_changes:
+- line: 59
+  before: 2
+  after: 1
+- line: 163
+  before: 2
+  after: 1
+- line: 165
+  before: 2
+  after: 1
+- line: 780
+  before: 2
+  after: 1
+- line: 1663
+  before: 2
+  after: 1
+- line: 2448
+  before: 2
+  after: 1
+- line: 3282
+  before: 2
+  after: 1
+- line: 4786
+  before: 2
+  after: 1
+- line: 5868
+  before: 2
+  after: 1
+- line: 6899
+  before: 2
+  after: 1
+- line: 7579
+  before: 2
+  after: 1
+- line: 8586
+  before: 2
+  after: 1
+- line: 9129
+  before: 2
+  after: 1
+- line: 9711
+  before: 2
+  after: 1
+- line: 12151
+  before: 2
+  after: 1
+- line: 12153
+  before: 2
+  after: 1
+- line: 12191
+  before: 2
+  after: 1
+- line: 14759
+  before: 2
+  after: 1
+- line: 15892
+  before: 2
+  after: 1
+- line: 16292
+  before: 2
+  after: 1
+- line: 16742
+  before: 2
+  after: 1
+- line: 17456
+  before: 2
+  after: 1
+- line: 17458
+  before: 2
+  after: 1
+- line: 17500
+  before: 2
+  after: 1
+- line: 18330
+  before: 2
+  after: 1
+- line: 18987
+  before: 2
+  after: 1
+- line: 9563
+  before: 1
+  after: 3
+- line: 9565
+  before: 1
+  after: 3
+- line: 25181
+  before: 1
+  after: 3
+- line: 25183
+  before: 1
+  after: 3
+- line: 28596
+  before: 1
+  after: 3
+- line: 28750
+  before: 1
+  after: 3
+text_changes:
+- line: 9563
+  before: define KImageFile @"barnHD.png"
+  after: '#define KImageFile @"barnHD.png"'
+- line: 9565
+  before: define KImageFile @"barn.png"
+  after: '#define KImageFile @"barn.png"'
+- line: 25181
+  before: define kImageFile @"barnHD.png"
+  after: '#define kImageFile @"barnHD.png"'
+- line: 25183
+  before: define kImageFile @"barn.png"
+  after: '#define kImageFile @"barn.png"'
+- line: 28596
+  before: ======= 史蒂夫的通讯录内容 =======
+  after: ''
+- line: 28750
+  before: ======= 史蒂夫的通讯录内容 =======
+  after: ''

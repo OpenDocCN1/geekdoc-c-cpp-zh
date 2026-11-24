@@ -1,0 +1,5 @@
+Enter your number to be tested:
+
+1234
+
+The number is even.
