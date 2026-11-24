@@ -1,0 +1,191 @@
+level_changes:
+- line: 6
+  before: 3
+  after: 4
+- line: 8
+  before: 3
+  after: 4
+- line: 10
+  before: 3
+  after: 4
+- line: 12
+  before: 3
+  after: 4
+- line: 14
+  before: 3
+  after: 4
+- line: 16
+  before: 3
+  after: 4
+- line: 183
+  before: 2
+  after: 3
+- line: 210
+  before: 2
+  after: 3
+- line: 224
+  before: 2
+  after: 3
+- line: 242
+  before: 2
+  after: 3
+- line: 257
+  before: 2
+  after: 3
+- line: 304
+  before: 2
+  after: 3
+- line: 332
+  before: 2
+  after: 3
+- line: 338
+  before: 2
+  after: 3
+- line: 400
+  before: 2
+  after: 3
+- line: 404
+  before: 3
+  after: 4
+- line: 420
+  before: 3
+  after: 4
+- line: 496
+  before: 2
+  after: 3
+- line: 527
+  before: 2
+  after: 3
+- line: 535
+  before: 2
+  after: 3
+- line: 541
+  before: 3
+  after: 4
+- line: 572
+  before: 2
+  after: 4
+- line: 604
+  before: 2
+  after: 4
+- line: 622
+  before: 2
+  after: 4
+- line: 668
+  before: 3
+  after: 4
+- line: 684
+  before: 3
+  after: 4
+- line: 829
+  before: 2
+  after: 3
+- line: 839
+  before: 2
+  after: 3
+- line: 929
+  before: 2
+  after: 3
+- line: 959
+  before: 2
+  after: 3
+- line: 1026
+  before: 2
+  after: 3
+- line: 1049
+  before: 2
+  after: 3
+- line: 1208
+  before: 3
+  after: 3
+- line: 1343
+  before: 2
+  after: 3
+- line: 1406
+  before: 2
+  after: 3
+- line: 1528
+  before: 2
+  after: 3
+- line: 1666
+  before: 2
+  after: 3
+- line: 1731
+  before: 2
+  after: 3
+- line: 1815
+  before: 2
+  after: 3
+- line: 1853
+  before: 2
+  after: 3
+- line: 2209
+  before: 2
+  after: 3
+- line: 2266
+  before: 3
+  after: 4
+- line: 2296
+  before: 3
+  after: 4
+- line: 2345
+  before: 2
+  after: 4
+- line: 2384
+  before: 2
+  after: 3
+- line: 2440
+  before: 2
+  after: 4
+- line: 2718
+  before: 2
+  after: 4
+- line: 2888
+  before: 2
+  after: 3
+- line: 3025
+  before: 2
+  after: 3
+- line: 23539
+  before: 4
+  after: 3
+- line: 25615
+  before: 1
+  after: 2
+- line: 31612
+  before: 3
+  after: 3
+- line: 35670
+  before: 3
+  after: 3
+- line: 35773
+  before: 3
+  after: 3
+text_changes:
+- line: 224
+  before: 0.1.2 练习、习题等。
+  after: 0.1.2 练习、习题等
+- line: 11734
+  before: 11.2 输出格式化
+  after: 11.2 输出格式
+- line: 35796
+  before: D.3 Installing FLTK
+  after: D.3 安装 FLTK
+- line: 35810
+  before: D.4 Using FLTK in Visual Studio
+  after: D.4 在 Visual Studio 中使用 FLTK
+- line: 35820
+  before: D.5 Testing if it all worked
+  after: D.5 测试是否一切正常
+- line: 35848
+  before: GUI Implementation
+  after: GUI 实现
+- line: 35863
+  before: E.1 Callback implementation
+  after: E.1 回调实现
+- line: 35917
+  before: E.2 Widget implementation
+  after: E.2 Widget 实现
+- line: 35962
+  before: E.3 Window implementation
+  after: E.3 Window 实现

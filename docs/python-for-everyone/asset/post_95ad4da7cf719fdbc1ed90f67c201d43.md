@@ -1,0 +1,338 @@
+
+- shipping.py program, 115
+- Short-circuit evaluation, 118
+- show method, A-24, A-28
+- Simulation programs
+  - definition, 194
+  - finding approximate solutions, 196–197
+  - Monte Carlo method, 196–197
+  - tossing dice, 195–196
+- sin function, 421, A-21
+- Sines, A-21
+- Single quotation marks ('), string indicator, 12
+- slash (/) division operator, 37
+- Slashes (//), floor division operator, 39
+- sleep function, A-23
+- Sleeping programs, 23
+- Slices of lists, 290
+- Social Security Administration, 363
+- Soda containers, computing volume of, 35–36
+- Software, definition, 2. See also Programs.
+- Software piracy, 200
+- solve function, 577–579
+- sort method, 287, 289, 622, 623, A-14
+- sorted function, 405, 418, A-11
+- Sorting
+  - lexicographic order, 101–102
+  - list elements, 287, 289, A-14
+  - lists, 405
+  - sets, 625
+- Sorting algorithms
+  - insertion sort, 605–606, 623–626
+  - merge sort, 606–611
+  - quicksort, 611–613
+  - selection sort, 598–604
+  - Worked Example, 623–626
+- Source code, translating into byte code, 10–11
+- Spaces
+  - after function names, 44
+  - in expressions, 44
+  - removing, 347, 348–350, A-17, A-18
+  - in variable names, 33
+- Spaghetti code, 113
+- spellchk.py program, 409–410
+- spellit method, 348–350, A-17
+- spellitlines method, 350, A-17
+- sort function, 421, A-21
+- Square brackets ([ ]), denoting optional arguments, 41
+- Square brackets ([ ]), index operator
+  - adding dictionary key values, A-12
+  - getting dictionary key values, A-12
+  - getting position of list elements, A-13
+  - replacing list elements, A-13
+- Square brackets ([ ]), subscript operator
+  - adding dictionary elements, 416
+  - changing dictionary key values, 416
+  - creating lists, 288
+  - getting dictionary key values, 416
+- Square class, 541–544
+- Square roots, A-21
+- Squares, drawing, 541–544
+- Stallman, Richard, 494
+- stamps.py program, 64
+- Standard libraries, definition, 41
+- startswith method, 124, A-17
+- Statement blocks, 95
+- Statements
+  - compound, 94–95
+  - definition, 11
+  - headers, 95
+  - indenting, 13, 96
+- Stealing software, 200
+- Stepwise refinement, 242–246, 254–256. See also Flowcharts
+- Storing programs, 8. See also Files; Folders.
+- Storyboards, 170–173
+- str class, A-15–A-18
+- str function, 50, A-11, A-15
+- String format operator, 56
+- String literals, 49
+- String methods, 52
+- Strings
+  - building, 192–194
+  - case conversion, 52–53, A-16, A-18
+  - comparing. See Relational operators.
+  - concatenating, 49–50, 192–194
+  - converting to floating-point numbers, A-8
+  - converting to integers, A-9
+  - converting to/from numbers, 50
+  - creating, A-15
+  - definition, 48
+  - escape sequences, 54
+  - index of positions, 50–51
+  - iterating over. See for loops.
+  - joining. See Concatenating, strings.
+  - length, getting, 51, A-15
+  - lexicographic order, 101–102
+  - as literals, 54
+  - newlines, stripping, 347, A-17, A-18
+  - positions of individual characters, 50–51
+  - printing in a box, 237–239
+  - printing initials (sample program), 51–52, 55
+  - repeating, 49–50
+  - replacing, 53, A-17
+  - spaces, stripping, 347, A-17, A-18
+- Strings (continued)
+  - splitting into words, A-17
+  - within strings. See Substrings.
+  - subscription notation, 51
+  - tabs, stripping, A-17, A-18
+  - Unicode characters, 50
+  - validating, 191-192
+  - white space in, stripping, 347, A-17, A-18
+- Strings, matches
+  - counting, 190
+  - finding all, 190
+  - finding first or last, 191
+- Strings, testing for
+  - alphabetic values, A-16
+  - alphanumeric values, A-16
+  - digits, A-16
+  - lowercase letters, A-16
+  - uppercase letters, A-16
+  - white space, A-16
+- strip method, 347, A-18
+- Stripping. See also Removing.
+  - characters, 347-348
+  - newlines, A-17, A-18
+  - punctuation marks, 349
+  - spaces, 347, 348-350, A-17, A-18
+  - tabs, A-17, A-18
+  - white space, 347, A-17, A-18
+- Subclass, 248
+- Subclasses
+  - constructors for, 517
+  - definition, 508
+  - definition syntax, 514
+  - implementing, 513-516
+  - instances, 528
+  - vs. superclasses, 516-517
+  - testing for, A-9
+- Sublists, 290
+- Subscription notation, strings, 51
+- Subscript operator ([ ])
+  - adding dictionary elements, 416
+  - changing dictionary key values, 416
+  - creating lists, 288
+  - getting dictionary key values, 416
+- Subsets of sets, 406-407, 409
+- Substrings. See also Strings.
+  - counting, A-16
+  - extracting a middle character, 104-105
+  - finding, A-16, A-17
+  - from lists, 290
+  - searching for, 124-127
+  - testing, 124-127
+  - testing for, A-15
+- substrings.py program, 126-127
+- Subtraction operator (-), 37
+- sum function, 291, 297-300, A-12
+  - overview, 287
+  - syntax, 289
+- Summing values, 173, 260-262, 291
+- super function, 517, 521-524, A-12
+- superclass method, invoking, A-12
+- Superclasses
+  - constructors for, 517-521
+  - definition, 508
+  - object class, 512-513
+  - vs. subclasses, 516-517
+- swapvalues.py program, 312-313
+- Swapping list elements, 294-295
+- Symbols in variable names, 33. See also specific symbols.
+- Syntax diagrams for expressions, 583-584
+- Syntax errors, 14
+- sys module, A-23
+
+## T
+
+- Tab characters, 96
+- Tab key, 96
+- Table elements
+  - accessing, 315
+  - neighboring, finding, 316
+- Tables
+  - column totals, computing, 316-317
+  - creating, 314-315
+  - with functions, 317-319
+  - overview, 314
+  - row length, variable, 321-322
+  - row totals, computing, 316-317
+  - of world population (Worked Example), 319-321
+- Tabs, stripping, A-17, A-18
+- Tally counter, 446-450
+- tan function, 422, A-21
+- Tangents, A-21
+- Taxes, computing
+  - rate schedules, 106–108
+  - sample programs, 107-108
+- taxes.py program, 107-108
+- telephone.py program, 419-420
+- telnet method, A-19
+- term function, 384–387
+- Terminal windows, 7
+- Terminating
+  - algorithms, 18
+  - programs, 23, 130
+- Test cases, coverage, 116-117
+- Tester programs, 461-462
+- Testing
+  - classes, 461-462
+  - functions, 223
+  - interactive, 461-462
+  - substrings, 124–127
+  - type, 530
+  - unit, 461–462
+
+## Testing for. See also in operator; not in operator.
+
+- alphabetic values, A-16
+- alphanumeric values, A-16
+- dictionary key values, 416
+- dictionary keys, 416, 420, A-12
+- digits, A-16
+- immutable objects, A-9
+- instances of objects, A-9
+- list element equality, 287, 289
+- list elements, 285–286, 287, A-13
+- lowercase letters, A-16
+- object equality, 479
+- open graphics window, A-24
+- open image window, A-28
+- set elements, 405, 413, A-14
+- set equality, 407, 409
+- subclasses, A-9
+- subsets, A-15
+- substrings, 124–127, A-15
+- uppercase letters, A-16
+- white space, A-16
+
+## Text
+
+- drawing, A-26
+- in drawings, 71–72
+- in graphical programs, 131
+- justifying, 58
+- translating, 135
+
+- Text editors, 7
+
+## Text files
+
+- vs. binary files, 368
+- closing, 342–343
+- file objects, 342–343
+- opening, 342–343
+- reading, A-19
+
+## Text files, reading
+
+- character by character, 350–351
+- character stripping, 347–348
+- data records, 351–355
+- entire files, 355
+- example, 344–346
+- file operations, 353
+- How to exercise, 360–363
+- iterating over lines, 360–363
+- iteration over lines, 346–348
+- \n (newline character), removing, 346–347
+- overview, 343–344
+- punctuation marks, stripping, 349
+- spaces, removing, 347, 348–350
+- white space, removing, 347
+- word by word, 348–350
+
+## Text files, writing
+
+- example, 344–346
+- How To exercise, 360–363
+- overview, 344
+
+## Text messages, translating (Worked Example), 422–424
+
+- translating, 422–424
+
+- Thrun, Sebastian, 135
+- Tiling a floor, algorithm for, 20–22
+- time function, 600–602, A-23
+- time module, A-23
+- tokenize function, 584–587
+- Tossing dice, 195–196
+- total.py program, 345
+- Towers of Hanoi problem, 580–582
+- towersofhanoi.py program, 580–582
+- Trace messages, 568–569
+- Tracing. See Hand-tracing.
+- translate.py program, 423–424
+- Translating
+  - text and languages, 135
+  - text messages (Worked Example), 422–424
+  - Travel time, calculating (Worked Example), 47–48
+
+## Traversing. See Iterating over.
+
+- Triangle patterns, 258–260, 619–620
+- triangleArea function, 556–559
+- triangleNumbers.py program, 558–559
+- triangle.py program, 259–260
+- Triangles, computing the area of, 556–559
+- trunc function, 421
+- try statement, 378–380, 382–383
+- tuple function, A-12
+
+- Tuples. See also Lists.
+  - assignment, 302
+  - creating, A-12
+  - definition, 301
+  - returning multiple variables, 302–303
+
+- Turing, Alan, 574–575
+- Turing machine, 574–575
+- 24-bit true color, 370
+- Two's complement integers, A-31
+- Type testing, 530
+
+## U
+
+- Ubiquitous computing, 5
+- Unambiguous algorithms, 18
+- Underscore (_)
+  - instance variable names, 447
+  - in variable names, 33
+- Unicode
+  - character encoding, 356
+  - control characters, A-1
+  - international alphabets, 54
+  - Latin (ASCII) subset, A-2
+  - Latin-1 subset, A-3
+  - online listing of, A-1

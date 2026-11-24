@@ -1,0 +1,339 @@
+
+## Numerics (continued)
+
+- random numbers, 877-879
+- real numbers, 855. See also Floating-point.
+- results, plausibility checking, 855
+- rounding errors, 855
+- rows, 859
+- size, 854-858
+- sizeof(), 856
+- smallest integer, finding, 879
+- srand(), seed random number generator, 878
+- standard mathematical functions, 879-880, 1137-1138
+- truncation, 857
+- valarray, 1139
+- whole numbers. See Integers.
+- Nygaard, Kristen, 798-800
+
+## O
+
+- .obj file suffix, 48
+- Object code, 48, 1174. See also Executable code.
+- Object-oriented programming, 1174
+- "from day one," 10
+- vs. generic programming, 660
+- for graphics, benefits of, 504-505
+- history of, 781-783, 798-799
+- Object, 60, 1174
+- aliases. See References.
+- behaving like a function. See Function object.
+- constructing, 182-183
+- copying, 1077-1078, 1081
+- current (this), 312-313
+- Date example, 328-332
+- initializing, 322-325. See also Constructors.
+- layout in memory, 304, 497-499
+- lifetime, 1048-1049
+- named. See Variables.
+- Shape example, 48
+- sizeof(), 576-577
+- state, 301. See also Value.
+- type, 77-78
+- value. See Value.
+- oct manipulator, 378-379, 1130
+- Octal number system, 377-379, 1041-1042
+- Off-by-one error, 147
+- ostream, 345-346
+- Old-style casts, 1006
+- On-time delivery, ideals, 776
+- One-dimensional (1D) matrices, 865-868
+- \ooo octal, character literal, 1043
+- OOP. See Object-oriented programming.
+- Opaque types, 1026
+- open(), 346, 1126
+- Open modes, 385-386
+- Open shapes, 450-451
+- Opening files, 344-346
+- See File I/O.
+- app mode ("append"), 385
+- ate mode ("at end"), 385
+- binary files, 386-389
+- binary mode, 385
+- C-style I/O, 1140-1141
+- failure to open, 385
+- file streams, 344-346
+- in mode ("for reading"), 385
+- nonexistent files, 385-386
+- open modes, 385-386
+- out mode ("for writing"), 385
+- testing after opening, 346
+- trunc mode ("truncate"), 385
+- Open_polyline example, 450-451, 489
+- Operations, 66-69, 301, 1174
+- chaining, 178-179
+- graphics classes, 482-483
+- operator, 1003
+- Operator overloading, 316
+- C++ standard operators, 317-318
+- restrictions, 317
+- user-defined operators, 317
+- uses for, 316-318
+- Operator, 97
+- ! not, 1050
+- != not-equal (inequality), 1052
+- & (unary) address of, 574, 1050
+- & (binary) bitwise and, 917, 1052, 1057
+- && logical and, 1052, 1057
+- &= and and assign, 1053
+- % remainder (modulo), 1051
+- %= remainder (modulo) and assign, 1053
+- * (binary) multiply, 1051
+- * (unary) object contents, pointing to, 1050
+- *= multiply and assign, 1053
+- + (plus), 1051
+- ++ increment, 1050
+- += add and assign, 1053
+- - subtract (minus), 1051
+- -- decrement, 1050
+- -= subtract and assign, 1053
+- -> (arrow) member access, 1050-1051
+- . (dot) member access, 1050, 1051
+- / divide, 1051
+- /= divide and assign, 1053
+- :: scope resolution, 1049
+- < less than, 1052
+- << shift left, 1051. See also ostream.
+- <<= shift left and assign, 1053
+- <= less than or equal, 1052
+- = assign, 1053
+- == equal, 1052
+- > greater than, 1052
+- >= greater than or equal, 1052
+- >> shift right, 1051
+- >> shift right, 1051. See also istream.
+- >>= shift right and assign, 1053
+- ?: conditional expression (arithmetic if), 1053
+- [] subscript, 1050
+- ^ bitwise exclusive or, 1052, 1057
+- ^= xor and assign, 1053
+- | bitwise or, 1057
+- |= bitwise or and assign, 1053
+- || logical or, 1053, 1057
+- ~ complement, 1050
+- additive operators, 1051
+- const_cast, 1050, 1058
+- delete, 1051, 1057-1058
+- delete[], 1051, 1057-1058
+- dereference. See Contents of.
+- dynamic_cast, 1050, 1058
+- expressions, 1049-1059
+- new, 1050, 1051, 1057-1058
+- reinterpret_cast, 1050, 1058
+- sizeof, 1050, 1057
+- static_cast, 1050, 1058
+- throw, 1053
+- typedef, 1050
+- Optimization, laws of, 893
+- or, synonym for ||, 1003, 1004
+- Order of evaluation, 287-288
+- or_eq, synonym for |=, 1003, 1004
+- ostream, 341-343, 1124-1125
+- <<, text output, 815, 819
+- <<, user-defined, 357-359
+- binary I/O, 386-389
+- connecting to output device, 1126
+- file I/O, fstream, 343-348, 1126
+- stringstreams, 390-391
+- using together with stdio, 1016-1017
+- <ostream>, 1096, 1124, 1129
+- ostream_iterator type, 758-761
+- stringstream, 390
+- out mode, 385, 1126
+- Out-of-class member definition, 1074-1075
+- Out-of-range conditions, 581
+- Out_box example, 439, 550-551
+- out_of_range, 147
+- Output, 1174
+- See also Input/output; I/O streams.
+- devices, 340-341
+- to file. See File I/O; writing files.
+- floating-point values, 380-381
+- format specifier %, 1141
+- formatting. See Input/output (formatting.
+- integers, 377-379
+- iterator, 722-723, 1103
+- operations, 1128-1129
+- streams. See I/O stream model.
+- to string. See stringstream.
+- testing, 961
+- Output <<, 47, 67, 1129
+- complex, 881, 1139
+- string, 815
+- text output, 815, 819
+- user-defined, 357–359
+- Overflow, 854–858, 1174
+- Overloading, 1067–1068, 1174
+- alternative to, 516
+- C++ and C, 992
+- on const, 626–627
+- linkage, 138
+- operators. See Operator overloading.
+- and overriding, 500
+- resolution, 1067–1068
+- Override, 500–501, 1174
+
+## P
+
+- Padding, C-style I/O, 1143
+- pair, 1123–1124
+- reading sequence elements, 1112–1113
+- searching, 1117–1118
+- sorting, 1117–1118
+- Palindromes, example, 637–638
+- Paradigm, 781–783, 1174
+- Parameterization, function objects, 736–737
+- Parameterized type, 659–661
+- Parameters, 1174
+- functions, 47, 113
+- list, 113
+- naming, 270–271
+- omitting, 270
+- templates, 656–659, 662–664
+- Parametric polymorphism, 659–661
+- Parsers, 188, 193
+- functions required, 194
+- grammar rules, 192–193
+- Expression example, 187, 195–198, 200–201
+- rules vs. tokens, 192–193
+- Parsing
+- expressions, 188–191
+- grammar, English, 191–192
+- grammar, programming, 188–191
+- tokens, 188–191
+- partial_sort(), 1117
+- partial_sort_copy(), 1117
+- partial_sum(), 739, 1139
+- partition(), 1118
+- Pascal language, 794–796
+- Passing arguments
+- by const reference, 273–276, 279–281
+- copies of, 273
+- modified arguments, 276–279
+- by non-const reference, 279–281
+- by reference, 276–281
+- temporary objects, 280
+- unmodified arguments, 275
+- by value, 273, 279–281
+- Patterns. See Regular expressions.
+- Performance
+- C++ and C, 990
+- ideals, 775–776
+- testing, 979–981
+- timing, 981–983
+- Permutations, 1120
+- Petersen, Lawrence, 15
+- Pictures. See Graphics.
+- Pivoting, 875–876
+- Pixels, 415–416
+- plus(), 1123
+- Point example, 423–441
+- pointer, 1108
+- Pointers, 579–580
+- See also Array; Iterators; Memory;
+- * contents of, 579–580
+- * pointer to (in declarations), 573, 1062
+- -> (arrow) member access, 593, 1050–1051
+- [] (subscripting), 579–580
+- arithmetic, 630–631
+- array. See Pointers and arrays.
+- casting. See Type conversion.
+- to class objects, 591–593
+- conversion. See Type conversion.
+- to current object, this, 603–605
+- debugging, 634–637
+- declaration, C-style strings, 1015–1016
+- decrementing, 630
+- definition, 573–574, 1175
+- deleted, 636
+- explicit type conversion. See Type conversion.
+- to functions, 1000–1002
+- incrementing, 630
+- initializing, 582–583, 635
+- vs. iterators, 1101
+- literal (0), 1044–1045
+- to local variables, 636–637
+- moving around, 630
+- to nonexistent elements, 635–636
+- null, 0, 583–584, 634–635, 1044–1045
+- NULL macro, 1144
+- vs. objects pointed to, 579
+- out-of-range conditions, 581
+- palindromes, example, 640–641
+- ranges, 580–582
+- reading and writing through, 579–582
+- semantics, 619
+- size, getting, 576–577
+- subscribing [ ], 579–580
+- this, 654–655
+- unknown, 593–595
+- void*, 593–595
+- Pointers and arrays
+- converting array names to, 631–633
+- pointers to array elements, 628–631
+- Pointers and inheritance
+- polymorphism, 912–916
+- a problem, 905–909
+- a solution, 909–912
+- user-defined interface class, 909–912
+- vector alternative, 909–912
+- Pointers and references
+- differences, 595–596
+- inheritance, 598
+- list example, 598–607
+- this pointer, 603–605
+- parameters, 596–597
+- polar(), 881, 1138
+- Polar coordinates, 881, 1138
+- Polygon example, 423–424, 453–455, 489
+- vs. Closed_polyline, 453
+- invariants, 455
+- Polyline example
+- closed, 451–453
+- marked, 468–469
+- open, 450–451
+- vs. rectangles, 425–427
+- Polymorphism
+- ad hoc, 659–661
+- embedded systems, 912–916
+- parametric, 659–661
+- run-time, 496
+- templates, 660–661
+- Pools, embedded systems, 902–903
+- Pop-up menus, 559
+- pop_back(), 1110
+- pop_front(), 1110
+- pop_heap(), 1120
+- Portability, 11
+- C++, 1039
+- FLTK, 414, 1158
+- Positioning in files, 389
+- Post-conditions, 163–164, 961–962, 1175. See also Invariants.
+- Post-decrement --, 1050, 1064
+- Post-increment ++, 1050, 1064
+- Postfix expressions, 1050
+- Pre-conditions, 161–163, 961–962, 1175. See also Invariants.
+- Pre-decrement --, 1050, 1064
+- Pre-increment ++, 1050, 1064
+- Precedence, in expressions, 1054
+- Precision, numeric, 382–383, 854–858
+- Predicates, 733
+- on class members, 737–738
+- function objects, 1122–1123
+- passing. See Function objects.
+- searching, 733–734
+- Predictability, 893
+- error handling, 895
+- features to avoid, 894
+- memory allocation, 898, 902
+- Preprocessing, 263
