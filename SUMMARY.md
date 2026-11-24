@@ -1931,6 +1931,7 @@
 +   [Java 编程指南（符合拉贾斯坦技术大学教学大纲）](docs/programming-in-java-as-per-syllabus-of-rajasthan-technical-u/README.md)
 +   [Objective-C 编程入门指南](docs/programming-in-objective-c/README.md)
 +   [Objective-C 编程 2.0](docs/programming-in-objective-c-20/README.md)
++   [Objective-C 编程（第3版）（开发者库）](docs/programming-in-objective-c-3rd-edition-developers-library/README.md)
 +   [Objective-C 编程指南 (第4版)](docs/programming-in-objective-c-4th-edition/README.md)
 +   [Objective C 编程指南（第6版）](docs/programming-in-objective-c-6th-edition/README.md)
 +   [Objective-C 编程入门指南：面向 Mac OS X 和 iPhone 开发的 Objective-C 语言完全指南](docs/programming-in-objective-c-a-complete-introduction-to-the-ob/README.md)

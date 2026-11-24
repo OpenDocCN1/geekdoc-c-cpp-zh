@@ -1,0 +1,367 @@
+
+## C
+
+- binding
+  - dynamic, 54, 179
+  - id type, 182-184
+- bit fields, 271-273
+- bit operators, 211-218
+- blocks
+  - printFoo, 264
+  - Using, sorting, 352-355
+- BOOL data types, 117
+- Boolean variables, 114-118
+- brace pairs, 253
+- break statements, 87, 111, 113
+- buffers, configuring, 374
+- buttons, adding actions, 462
+- bytes, files, 392. See also files
+
+- Caches directory, 385
+- calculateTriangularNumber function, 256
+- calculating
+  - arraySum function, 283
+  - fractions, iPhone applications, 464-477
+  - triangle numbers, 77
+- Calculator class, 64-66, 106, 475-477
+- Calculator.h interface file, 475
+- Calculator.m implementation file, 240
+- calls, functions, 301
+- capitalization, 235
+- Cartesian coordinate systems, 157
+- categories, 219-224
+  - MathOps, 220-221
+- centralizing definitions, 241
+- CGSizeMake function, 270
+- changeCurrentDirectoryPath: method, 438
+- characters
+  - @ sign, 19
+  - analyzing, 104
+  - arrays, 251
+  - pointers, 276
+  - slash (/), 18
+  - strings
+    - immutable, 316
+    - pointers to, 284-286
+  - tildes (~), 370, 383
+  - underscore (_), 33
+  - unichar, 314
+- char data types, 52-54
+- checking
+  - compile time, 184-185
+  - runtime, 184-185
+- child classes, 147. See also classes
+- Circle method, 234
+- C language
+- classes, 27, 187-191
+  - @interface section, 35-37
+  - abstract, 175
+  - adding, 124
+  - AddressBook, 226, 340-342, 433
+  - AddressCard, 332-339
+  - alloc, 203
+  - Calculator, 64-66, 106, 475-477
+  - Complex, 179, 183
+  - copying, 422
+  - declaring, 124
+  - defining, 33, 229
+  - extending, 146, 154
+  - Foundation framework, 309
+  - Fraction, 31, 66, 128, 183, 422, 472-475
+  - GraphicObject, 226
+  - initializing, 197-199
+  - instances, 28. See also instances
+  - local variables, 135-140
+  - members, releasing, 171
+  - methods
+    - multiple arguments to, 130-135
+    - syntax for applying to, 28
+    - without argument names, 133
+  - NSArray, 198, 329, 354
+  - NSBundle, 370, 394-395
+  - NSCountedSet, 362
+  - NSData, applying, 374-375
+  - NSDictionary methods, 359
+  - NSIndexSet, 363-366
+  - NSMutableArray, 329, 355
+  - NSMutableDictionary methods, 359
+  - NSMutableSet methods, 363
+  - NSMutableString, 326, 328
+  - NSObject, 147
+  - NSProcessInfo, copying files, 385
+  - NSSet methods, 363
+  - NSString methods, 326-328
+  - NSURL, 370, 374-394
+  - NSValue, 355-356
+  - objects, owning, 163-167
+  - operations on fractions, 133-135
+  - overview of, 123
+  - polymorphism. See polymorphism
+  - Printer, 200
+  - properties, accessing, 130
+  - Rectangle, 155, 185, 189
+  - root, 147-154
+  - self keyword, 140-141
+  - separate files, 123-128
+  - Square, 155, 189
+    - defining, 229
+    - testing, 157
+  - synthesized accessor methods, 128-130
+  - UIKit, 299
+  - XYPoint, 159, 190
+    - implementation files, 160
+    - interface files, 160
+    - memory, 164
+- class method, 191
+- clauses, else, 110
+  - adding, 101
+  - if statements, 103
+- cleanup, memory, 41
+- clickDigit: method, 472
+- clickEquals method, 472
+- closeFile method, 390
+- Cocoa, 411
+  - framework layers, 445-446
+  - overview of, 445
+- Cocoa Touch, 445-447
+- code, 7. See also programming
+  - interfaces, viewing, 462
+  - iOS, entering, 455-458
+  - looping, 69-70
+  - program section, 38-45
+- collections, 309. See also sets
+- colons (:), 118, 188
+- colors
+  - windows, modifying, 459
+  - Xcode, 13
+- command-line arguments, 298-300
+- commands
+  - gcc, 16
+  - Terminal, 15
+- comma operators, 297
+- commas (,), 268
+- comments, 12
+  - reducing need for, 237
+  - statements, 18
+- common divisors
+  - algorithms, 257
+  - finding, 84
+- compare: method, 313
+- compareNames: method, 351
+- comparing pointer variables, 282-290
+- compilers
+  - enumeration identifiers, 206
+  - errors, 166
+  - static typing, 185
+- compile time, type checking, 184-185
+- compiling
+  - conditional compilation, 241-244
+  - preprocessors, 233. See also preprocessors
+  - programs, 7-17
+- Complex class, 179, 183
+- composite objects, 229-230
+- compound literals, 295
+- compound relational tests, 98-101
+- conditional compilation, 241-244
+- conditional operators, 118-119
+- configuring
+  - buffers, 374
+  - subclasses, 175
+- conformsToProtocol: method, 227
+- connecting outlet variables, 462
+- Console Interfaces, 332
+- constants
+  - assigning, 235
+  - characters, 52
+  - data types and, 51-55
+  - floating-point, 52
+  - hexadecimal floating, 55
+  - metric conversions, 240
+- constructs
+  - else if, 102-111
+  - if-else, 95-98
+- contentsAtPath: method, 371, 375
+- contentsEqualAtPath: method, 371
+- contentsOfDirectoryAtPath: method, 376
+- continue statements, 87-88
+- controllers
+  - defining, 468-472
+  - views, 465
+- conversions
+  - binary notation, 212
+  - data types, 209
+  - floating-point, 61-62
+  - hexadecimal notation, 212
+  - integers, 61-62
+  - metric, 240
+  - objects, 355
+  - rules, 210-211
+  - type cast operators, 62-63
+- convertToString method, 472
+- coordinates, 158
+- copying
+  - deep, 420-422, 443
+  - files, 385-389
+  - getter/setter methods, 425-427
+  - objects, 417, 443-444
+  - shallow, 420-422
+- copyItemAtPath: method, 371
+- copy method, 418-424
+- copyString function, 289
+- CopyWithZone: method, 423
+- Core Data frameworks, 445
+- counting references, 398-409
+  - instance variables, 403-409
+  - strings, 401-403
+- Cox, Brad J., 1
+- C programming language
+  - arrays, 248-254
+  - characters, 251-252
+  - initializing elements, 250-251
+  - multidimensional, 252-254
+  - passing, 260-261
+  - blocks, 261
+  - command-line arguments, 298
+  - comma operators, 297
+  - compound literals, 295
+  - features, 247, 295
+  - functions, 254
+    - arguments/local variables, 255
+    - declaring return/argument types, 258-260
+    - returning results, 257
+  - goto statements, 296
+  - null statements, 296
+  - Objective-C connections (how things work), 300-302
+  - objects, 295
+  - pointers, 274
+    - arrays, 280
+    - functions/methods, 279
+    - memory addresses, 291
+    - operations on, 290
+    - structures, 277
+  - sizeof operator, 297
+  - structures, 265
+    - defining, 271
+    - initializing, 268
+    - OOP (object-oriented programming), 273
+    - within structures, 269
+  - unions, 292
+- createDirectoryAtPath: method, 376
+- createFileAtPath: method, 371, 375
+- curly braces ({ }), 256
+- current directories, 378. See also directories
+- currentDirectory method, 382
+- currentDirectoryPath method, 376
+- customizing
+  - archiving, 440-443
+  - preprocessors, 233. See also preprocessors
+
+## D
+
+- dataArray, 418, 443
+- data encapsulation, 45-48
+- data types, 51, 197
+  - alternative names, assigning, 208
+  - basic, 54-55
+  - BOOL, 117
+  - char, 52-54
+  - constants, 51-55
+  - conversions, 209
+  - enumeration, 205-208
+  - float, 52
+  - id, 54-55, 182-187. See also pointers
+  - int, 22, 51-52
+  - storage, 33
+- date structures, 266
+- dealloc method, 336, 408
+  - overriding, 171-172
+- debugging
+  - Cocoa, 445
+  - conditional compilation, 243
+  - description method, 316
+  - Terminal, 17
+  - Xcode, 13
+- decimal notation conversions, 212
+- decisions, making, 91
+- declaring
+  - classes, 124
+  - functions, 260
+  - immutable string objects, 318
+  - methods, 36
+  - unions, 292
+- decoding methods, 433-440
+- decrement operators (--), 282
+- deep copying, 420-422, 443
+- defaultManager message, 371
+- defining
+  - advanced types, 235
+  - arrays. See arrays
+  - classes, 33, 146, 229
+  - enumerated data types, 206
+  - external variables, 201
+  - fractions, 31
+  - global variables, 202
+  - methods, 35
+  - multiple arguments, 131
+  - new type names, 209
+  - pointers, 274
+  - preprocessor identifiers, 242
+  - protocols, 225, 227
+  - structures, 266
+  - unions, 293
+  - view controllers, 468-472
+- delegates, 449
+- delegation, protocols and, 225-229
+- deleteCharactersInRange: method, 325
+- denominator instance variable, 128
+- description method, 315-316, 362
+- design
+  - iPhone interfaces, 458-464
+  - UIs (user interfaces), 477
+- Developer folder, Xcode, 8
+- dictionaries, 309
+  - copying, 422
+  - enumeration, 357-359
+  - objects, 356-359, 431
+- dictionaryWithObjectsAndKeys: method, 357
+- digits, int data types, 51
+- directives
+  - @ class, 159-163
+  - @interface, 423
+  - @optional, 226
+  - @package, 200
+  - @private, 200
+  - @property, 128
+  - @protected, 200
+  - @protocol, 225
+  - @public, 200
+  - for controlling instances, 200-201
+- directories
+  - applying, 376
+  - Caches, 385
+  - enumeration, 378
+  - files, 369. See also files
+  - iOS, 385
+  - managing, 370
+  - methods, 376
+- dividing
+  - fractions, 30
+  - integers, 268
+- division, if-else constructs, 95-98
+- division-by-zero problem, 110
+- documentation
+  - Foundation framework, 305-308
+  - Xcode, 306
+- do statements, 85-87
+- dot (.) operator, 266
+- properties, accessing, 130
+- double equals sign (==), 98
+- double quotes, 127, 240, 314
+- drain messages, 398
+- Drawing3D protocol, 227
+- Drawing protocol, 226
+- draw method, 184
+- duplication of functionality, 446
+- dynamic binding, 54, 179
+- id data type, 182-184
+- dynamic typing, 179

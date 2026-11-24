@@ -1,0 +1,361 @@
+
+- Interface Builder, 449
+- MainWindow.xib, 458
+- interfaces
+  - addresscard.h interface files, 434
+  - categories, 223
+  - Console Interfaces, 332
+  - design, 477
+  - files, 123, 179
+    - AddressBook.h, 340, 347
+    - AddressCard.h, 333
+    - Calculator.h, 475
+    - extending, 146
+    - Fraction_CalculatorAppDelegate.h, 467
+    - Fraction_CalculatorViewController.h, 468
+    - Fraction.h, 124, 131, 138, 473
+    - Rectangle.h, 161
+    - Square.h, 156
+    - XYPoint class, 160
+  - GUIs (graphical user interfaces), 3, 445
+  - iPhones, designing, 458-464
+    - source code, viewing, 462
+  - intersect: method, 362
+  - INTOBJ macro, 362
+  - intWithName: method, 341
+  - invoking functions
+  - iOS, 411
+  - applications, writing, 449
+  - code, entering, 455-458
+  - directories, 385
+  - Fraction_Calculator project, 465-467
+  - interfaces, formatting, 458-464
+  - iPhone applications
+    - fraction calculators, 464-477
+    - writing, 449-464
+  - SDK (Software Development Kit), 449
+- iPads, Cocoa Touch, 446
+- iPhone_AppDelegate.m implementation file, 457
+- iPhones, 2
+  - applications
+    - templates, 452
+    - writing, 449-464
+  - Cocoa Touch, 446
+  - fraction calculators, 464-477
+  - interfaces, designing, 458-464
+- iPods, 2
+  - Cocoa Touch, 446
+- isEqualToNumber: method, 313
+- isEqualToString: method, 318
+- islower routine, 106
+- isPrime variable, 115
+- isReadableFileAtPath: method, 371
+- isupper routine, 106
+- isWritableFileAtPath: method, 371
+
+## K
+
+- keyboard input, for statements, 76-78
+- keyed archives, 431. See also archiving
+- keying operations, 465
+- key-object pairs, 356
+- keys, dictionaries, 357. See also dictionaries
+- keywords
+  - overriding, 171-172
+  - self, 140-141
+  - static, 137-140
+  - struct, 293
+
+## L
+
+- labels
+  - adding, 460
+  - modifying, 461
+- lastPathComponent method, 282
+- layers, Cocoa, 445-446
+- leaks, memory, 413
+- leap years, 237
+- left shift operator, 216-217
+- length method, 318
+- less than (<) operator, 72
+- less than or equal to (<=) operator, 72
+- letters, lowercase, 239
+- libraries
+  - references, accessing MAC OS X, 308
+  - Standard Library, 291
+- lists
+  - method, 342
+  - protocols, 225. See also protocols
+  - XML propertylists, 429-431
+- literals, compound, 295
+- local static variables, 137
+- local variables, 135-140
+  - automatic, 256
+  - functions, 255
+- locations, folders, 8
+- logical negation operator, 117
+- long qualifiers, 53-54
+- lookupAll: method, 365
+- lookup functions, 291
+- lookup: method, 344-346
+- loops
+  - for, 73, 145
+  - arrays, 330
+  - autorelease pools, 398
+  - list method, 342
+  - nested, 78-80
+  - variants, 80-81
+  - Boolean variables, 115
+  - break statements, 87
+  - continue statements, 87-88
+  - dictionaries, enumerating, 358
+  - do statements, 85-87
+  - events, allocating memory, 411-413
+  - inserting, 78
+  - programs, 69-70
+  - while, 326
+  - while statements, 81-85
+- lowercase letters, 17, 239
+
+## M
+
+- MAC OS X
+  - Cocoa Touch, 446-447
+  - reference library, accessing, 308
+  - support, 445
+- macros, 238
+- INTOBJ, 362
+- MAX, 239
+- SQUARE, 238
+- mainBundle method, 396
+- main function, 254
+- main.m program, 10, 180
+- main routines, 19
+- Main Test Program, FractionTest.m, 127, 132-134, 139
+- MainWindow.xib, 458
+- making decisions, 91
+- management
+  - files, 370-380
+  - memory, 397. See also memory
+  - NSFileManager, 369-380
+  - rules for memory, 410-411
+- MathOps category, 220
+  - programs, 221
+- matrices, 252
+- MAX macro, 239
+- members
+  - releasing, 171
+  - unions, 294. See also unions
+- memberships, 191
+- memory
+  - add: method, 142
+  - addresses, pointers, 291
+  - allocating, 19, 39, 423
+  - event loops, 411-413
+  - inheritance, 157-158
+  - autorelease pools, 311, 397-398. See also autorelease pools
+  - buffers, reading files, 369
+  - cleanup, 41
+  - dataArray, 418
+  - garbage collection, 413-414. See also garbage collection
+  - leaks, 413
+  - management, 397
+  - references, counting, 398-409
+  - rules, 410-411
+  - XYPoint class, 164
+- menus, New File (Xcode), 124
+- messages
+  - alloc, 39
+  - compiler errors, 166
+  - defaultManager, 371
+  - drain, 398
+  - expressions, 40
+  - release, 398, 410
+  - retainCount, 399
+  - skipDescendents, 378
+  - uppercaseString, sending, 319
+- methods, 27
+  - @implementation section, 37-38
+  - @interface section, 35-37
+  - accessor
+    - event loops, 412
+    - synthesized, 128-130
+  - add:, 133, 140-142, 182, 220
+  - addCard:, 340
+  - adding, 219
+  - AddressCard class, synthesized, 337-339
+  - addSubView:, 401
+  - allKeys, 358
+  - alloc, 153, 204
+  - arguments, 36-37, 136-137
+  - arrays, 412
+  - arrayWithObjects:, 330
+  - attributesOfItemAtPath:, 371
+  - autorelease pools, 311
+  - availableData, 389
+  - changeCurrentDirectoryPath:, 438
+  - Circle, 234
+  - classes, 191
+    - multiple arguments to, 130-135
+    - without argument names, 133
+  - clickDigit:, 472
+  - clickEquals:, 472
+  - closeFile:, 390
+  - compare:, 313
+  - compareNames:, 351
+  - conformsToProtocol:, 227
+  - contentsAtPath:, 371
+  - contentsEqualAtPath:, 371
+  - contentsOfDirectoryAtPath:, 376
+  - convertToString:, 472
+  - copy:, 418-424
+  - copyItemAtPath:, 371
+  - copyWithZone:, 423
+  - createDirectoryAtPath:, 376
+  - createFileAtPath:, 371
+  - currentDirectory:, 382
+  - currentDirectoryPath:, 376
+  - dealloc, 171-172, 336, 408
+  - declaring, 36
+  - decoding, 433-440
+  - defining, 35
+  - deleteCharactersInRange:, 325
+  - description, 315-316, 362
+  - dictionaryWithObjectsAndKeys:, 357
+  - directories, 376
+  - draw, 184
+  - dynamic typing, 187
+  - encodeObject:, 435
+  - encodeWithCoder:, 433
+  - encoding, 433-440
+  - enumeratorAtPath:, 376
+  - environment, 386
+  - executing, 182
+  - fileExistsAtPath:, 371
+  - fileHandleForReadingAtPath:, 371
+  - fileHandleForUpdatingAtPath:, 389
+  - fileHandleForWritingAtPath:, 389
+  - forwardInvocation:, 189
+  - Foundation framework, 309
+  - functions, 301
+  - getter, 48, 203
+  - globallyUniqueString, 386
+  - hostName, 386
+  - indexesOfObjectsPassingTest:, 365
+  - inheritance, 151, 154-167
+  - init, 39, 153
+  - initialize, 205
+  - initVar, 150
+  - initWith:, 198
+  - initWithCoder:, 433
+  - instances and, 28-30
+  - intersect:, 362
+  - intWithName:, 341
+  - isEqualToNumber:, 313
+  - isEqualToString:, 318
+  - isReadableFileAtPath:, 371
+  - isWritableFileAtPath: method, 371
+  - lastPathComponent, 382
+  - length, 318
+  - list, 342
+  - lookup:, 344-346
+  - lookupAll:, 365
+  - mainBundle, 386
+  - moveToItemAtPath:, 371
+  - multiply, 66
+  - mutablecopy, 418-420
+  - name, 182
+  - names, 182
+  - newObject, 54
+  - NSArray class, 354
+  - NSDictionary class, 359
+  - NSFileHandle, 389
+  - NSFileManager, 370
+  - NSIndexSet class, 366
+  - NSMutableArray class, 355
+  - NSMutableDictionary class, 359
+  - NSMutableSet class, 363
+  - NSMutableString class, 328
+  - NSProcessInfo class, 386
+  - NSSet class, 363
+  - NSString class, 326-328
+  - numberWithInt:, 313
+  - numberWithInteger:, 313
+  - objectAtIndex:, 330
+  - objects
+    - allocating, 141-146, 413
+    - returning, 141-146
+  - offsetInFile:, 389
+  - operatingSystem, 386
+  - operatingSystemName, 386
+  - operatingSystemVersionString, 386
+  - outline, tests, 227
+  - overriding, 167-172, 224
+  - pathComponents, 382-383
+  - pathExtension, 382-383
+  - pathForResource:, 395
+  - paths, 384-385
+  - pathWithComponents, 383
+  - performSelector:, 188
+  - pointers, 279-280
+  - print, 35, 182, 335
+  - printVar, 170
+  - processDigit:, 472
+  - processIdentifier, 386
+  - processInfo, 386
+  - processName, 386
+  - rangeOfString:, 325
+  - readDataOfLength:, 389-391
+  - readDataToEndOfFile:, 389-391
+  - reduce, 135, 140
+  - release, 171
+  - removeCard:, 346-349
+  - removeItemAtPath:, 374-376
+  - removeObjectAtIndex:, 401
+  - respondsToSelector:, 189
+  - retain, 408
+  - return values, 36, 311
+  - saveFilePath, 384
+  - seekToEndOfFile:, 389
+  - seekToFileOffset:, 389
+  - selecting, 153-154, 169-171
+  - set:, 133
+  - setAttributesOfItemAtPath:, 371
+  - setDenominator, 41
+  - setEmail:, 334
+  - setName:, 334, 425
+  - setNumerator:, 40
+  - setOrigin:, 164, 171
+  - setReal:andImaginary:, 184
+  - setSide:, 156
+  - setStr:, 405, 408
+  - setter, 48, 203
+  - setToOver:, 188
+  - setWidth:, 156
+  - setWithObjects:, 362
+  - sortUsingFunction:, 350
+  - sortUsingSelector:, 350
+  - stringByDeletingLastPathComponent, 383
+  - stringByDeletingPathExtension, 383
+  - stringByExpandingTildeInPath, 383
+  - stringByResolvingSymlinksInPath, 383
+  - stringByStandardizingPath, 383
+  - stringsByAppendingPathComponent, 383
+  - stringsByAppendingPathExtension:, 383
+  - stringWithString:, 324
+  - substringFromIndex:, 321
+  - substringWithRange:, 321
+  - syntax, applying to classes, 28
+  - tests, 204, 423
+  - truncateFileAtOffset:, 390
+  - union:, 362
+  - unwrapper, 355
+  - wrapper, 355
+  - writeData:, 388
+  - writeToFile:, 430
+- metric conversions, 240
+- minus sign (-), 35, 55
+- modifying
+  - labels, 461
+  - order of evaluation, 57
+  - window colors, 459

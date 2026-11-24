@@ -1,0 +1,355 @@
+
+- program section, 43-44
+- readability, 34
+- Rectangle.h interface files, 161
+- Rectangle.m added methods, 160
+- Rectangle.m implementation files, 161
+- references, 399-401
+- restoring data, 442
+- root classes, 149
+- sections, 38-45
+- sets, 360
+- setSrc: method, 405
+- statements, 22
+- static variables, 204
+- strings, 320
+- structures, 279, 287
+- switch statements, 112-113
+- Terminal, 15-17
+- termination, 20, 192
+- testing, 109
+- triangle arrangements, 69, 77
+- values of variables, displaying, 21
+- while statements, 81-84
+- XML propertylists, 429-431
+- XYPoint.h interface files, 160
+- XYPoint.m implementation files, 160
+- projects
+  - classes, adding, 124
+  - Fraction_Calculator, 465-467
+  - options, selecting, 453
+  - starting, 8
+- properties
+  - accessing, 130
+  - UILabel, 455
+- protocols, 219
+  - defining, 227
+  - and delegation, 225-229
+  - Drawing, 226
+  - Drawing3D, 227
+  - informal, 228-229
+  - NSCopying, 225, 422-423
+
+## Q
+- qualifiers, 53-54
+- Quartz, 446
+- question marks (?), 118
+- Quick Help pane, 307
+- QuickTime, 446
+
+## R
+- rangeOfString: method, 325
+- readability, 34
+- readDataOfLength: method, 389-391
+- readDataToEndOfFile: method, 389-391
+- reading XML propertylists, 431
+- Rectangle class, 155, 189
+- Rectangle.h interface file, 161
+- Rectangle.m implementation file, 161
+- rectangles in windows, 157
+- Rectangle variable, 185
+- recursion, directories, 378
+- reduce method, 135, 140
+- references
+  - array objects, 419
+  - counting, 398-409
+  - elements, 284
+  - instance variables, 403-409
+  - libraries, accessing Mac OS X, 308
+  - strings, counting, 401-403
+  - tracking, 399
+- relational operators, 72
+- release messages, 398, 410
+- release method, 171
+- releasing
+  - members, 171
+  - objects, 398, 410. See also autorelease pools
+- removeCard: method, 346-349
+- removeItemAtPath: method, 374-376
+- removeObjectAtIndex: method, 401
+- repetition, 70
+- reserved words, Xcode, 13
+- respondsToSelector: method, 189
+- results, returning functions, 257-258
+- retainCount message, 399
+- retain method, 408
+- returning
+  - objects from methods, 141-146
+  - results from functions, 257-258
+- return statements, 48
+- return types with dynamic typing, 186-187
+- return values, 36-37
+- right shift operators, 217-218
+- root classes, 147-154
+- Rounded Rect Button object, 461
+- routines
+  - islower, 106
+  - isupper, 106
+  - main, 19
+  - NSLog statements, 23
+  - program section, 38
+- rules
+  - conversions, 210-211
+  - external variables, 201
+  - memory management, 410-411
+  - multiple operations, evaluating, 57
+  - names, creating, 33
+  - running programs, 7-17
+- runtime
+  - checking, 184-185
+  - dynamic typing, 187
+  - garbage collection, 413
+  - systems, 41
+
+## S
+- saveFilePath: method, 384
+- saving
+  - folders, 8
+  - objects, 431
+- scanf calls, 108
+- scope
+  - blocks, 261
+  - enumerated identifiers, 208
+  - functions, 260
+  - variables, 200-205
+  - directives for controlling instances, 200-201
+  - external variables, 201-202
+  - static variables, 203-205
+- SDK (Software Development Kit), 2
+  - iOS, 449
+- sections
+  - @implementation, 37-38
+  - @interface, 32-37
+  - interfaces, 224
+  - program, 38-45
+- seekToEndOfFile method, 389
+- seekToFileOffset: method, 389
+- selecting
+  - application types, 8
+  - methods, 153-154, 169-171
+  - names, 33-35
+  - project options, 453
+  - selectors, generating, 188
+- self keyword, 140-141
+- semicolons (;), 19, 236
+- sending
+  - release messages, 410
+  - uppercaseString messages, 319
+- separate files, classes, 123-128
+- sequences
+  - int data types, 51-50
+  - unions, 294. See also unions
+- setAttributesOfItemsAtPath: method, 371
+- setDenominator: method, 41
+- setEmail: method, 334
+- set: method, 133
+- setName: method, 334, 425
+- setNumerator: method, 40
+- setOrigin: method, 164, 171
+- setReal:andImaginary: method, 184
+- sets, 309
+  - copying, 422
+  - objects, 360-366
+- setSide: method, 156
+- setStr: method, 405, 408
+- setter methods, 48, 203
+  - objects, copying, 425-427
+  - structures, 266
+- setTo:over: method, 188
+- setWidth: method, 156
+- setWithObjects: method, 362
+- shallow copying, 420-422
+- shells, UNIX, 17
+- short qualifiers, 53-54
+- sigma notations, 144
+- signed qualifiers, 53-54
+- sign extensions, 211
+- sign functions, implementing, 103
+- simulators, iPhones, 450, 455
+- single characters, char data types, 52-53
+- sizeof operator, 297-298
+- sizing, modifying labels, 461
+- skipDescendants message, 379
+- slash (/), 18, 55
+- Software Development Kit. See SDK
+- sorting
+  - arrays, 350-355
+  - Using blocks, 352-355
+- sortUsingFunction: method, 350
+- sortUsingSelector: method, 350
+- source code, viewing interfaces, 462
+- specifiers, classes, 205
+- Square class, 155, 189
+  - defining, 229
+  - testing, 157
+- Square.h interface file, 156
+- SQUARE macro, 238
+- squareRoot function, 261
+- Standard Library, 291
+- starting
+  - projects, 8
+  - Terminal, 15
+- statements. See also constructs
+  - for, 70-81
+    - executing, 73
+    - keyboard input, 76-78
+    - nested for loops, 78-80
+    - programs, 73
+  - #define, 233-239
+  - #elif, 243-244
+  - #else, 241-243
+  - #endif, 241-243
+  - #if, 243-244
+  - #ifdef, 241-243
+  - #ifndef, 241-243
+  - #import, 234, 240-241
+  - #include, 234
+  - #undef, 244
+  - assignment, 417
+  - break, 87, 111-113
+  - comments, 18
+  - continue, 87-88
+  - debugging, 243
+  - do, 85-87
+  - goto, 296
+  - if, 91-111
+    - compound relational tests, 98-101
+    - else if constructs, 102-111
+    - if-else constructs, 95-98
+    - nested, 101-102
+  - NSLog, 19, 22, 47, 59
+    - for statements, 74
+    - while statements, 84
+  - null, 296
+  - programs, 22
+  - return, 48
+  - switch, 111-114
+  - termination, 19
+  - typedef, 208-209
+  - while, 81-85
+- static functions, 260. See also functions
+- static keyword, 137-140
+- static typing, id data types, 185-187
+- static variables, 203-205
+- storage, 203-205
+  - characters, 293
+  - data types, 33
+  - instance variables, 300-301
+  - objects, id data types, 54-55
+  - projects, writing iPhone applications, 453
+  - temporary areas, files, 374
+- XML property lists, 429
+- stringByDeletingLastPathComponent method, 383
+- stringByDeletingPathExtension method, 383
+- stringByExpandingTildeInPath method, 383
+- stringByResolvingSymlinksInPath method, 383
+- stringByStandardizingPath method, 383
+- strings, 309
+  - characters
+    - immutable, 316
+    - pointers to, 316
+  - indexes, 325
+  - objects, 314-328
+    - description method, 315-316
+    - immutable, 316-322
+    - mutable, 322-326
+    - NSLog function, 314-315
+    - returning, 326-328
+    - saving, 431
+    - references, counting, 401-403
+- stringsByAppendingPathComponent: method, 383
+- stringsByAppendingPathExtension: method, 383
+- stringWithString: method, 324
+- struct keyword, 293
+- structures, 265
+  - arrays of, 268
+  - dates, 268
+  - defining, 268-270, 273
+  - initializing, 268-287
+  - NSRange, 322
+  - object conversions, 355
+  - OOP (object-oriented programming), 273
+  - pointers, 277-279. See also pointers within structures, 269-270
+  - styles, comments, 18
+- subclasses, 147, 229. See also classes
+  - abstract classes, 175
+  - creating, 175
+- subdirectories, 380. See also directories
+- folders, 8. See also folders
+- subscribing to documents (Xcode), 308
+- substitutions, text, 236
+- substringFromIndex: method, 321
+- substrings, 320. See also strings
+- substringWithRange: method, 321
+- subtracting fractions, 30
+- superclasses, 150. See also classes
+- support, 5
+- Mac OS X, 445
+- switch statements, 111-114
+- syntax
+  - do statements, 85
+  - methods, applying to classes, 28
+  - synthesized accessor methods, 128-130
+  - synthesized AddressCard class methods, 337-339
+  - systems, runtime, 41
+- tests
+  - add: method, 142
+  - AddressBook class, 342
+  - AddressCard class, 335
+  - compound relational, 98-101
+  - equality, 236
+  - flags, 116
+  - FractionTest.m, 144
+    - See also FractionTest.m
+  - lookup: method, 344
+  - lowercase letters, 239
+  - main.m program, 180
+  - MathOps category, 221
+  - methods, 204, 423
+  - outline method, 227
+  - Rectangle class, 162
+  - removeCard: method, 348
+  - sort method, 351
+  - Square class, 157
+  - synthesized setter methods, 339
+  - text, substitutions, 236
+  - throwing exceptions, 193
+  - tilde (~), 370, 382
+- tools
+  - NSPathUtilities.h, 380, 389
+  - Terminal, 15-17
+  - Xcode 8. See also Xcode
+
+## T
+- templates, iPhone applications, 452
+- temporary storage areas, files, 374
+- Terminal
+  - debugging, 17
+  - programs, running, 15-17
+  - windows, 3
+- termination
+  - applications, 411
+  - continue statements, 87-88
+  - programs, 20, 192
+  - statements, 19
+- ternary operators, 118
+- tracking references, 399
+- triangle arrangements, 69, 77, 255
+- troubleshooting
+  - files, 374
+  - programs, 109
+  - Xcode, 13
+- TRUE, 233
+- truncateFileToOffset: method, 390
+- two-dimensional arrays, 252
+- two-step allocation approach, 48

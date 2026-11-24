@@ -1,0 +1,359 @@
+
+
+- 参数, 186-187
+- 方法, 187
+- 带返回类型, 186-187
+
+## E
+
+- 编辑文件, 12
+- Xcode, 306
+- 编辑窗口, 10
+- 元素
+  - 数组, 250. 另请参见 数组
+  - 复制, 421
+  - 初始化, 250
+  - 引用, 284
+  - 结构, 265. 另请参见 结构
+- else 子句, 110
+  - 添加, 101
+  - if 语句, 添加, 103
+- else if 构造, 102-111
+- 启用垃圾回收, 414
+- 封装, 数据, 45-48
+- encodeObject: 方法, 435
+- encodeWithCoder: 方法, 433
+- 编码
+  - 方法, 433-440
+  - 对象, 441
+- 输入代码, iOS, 455-458
+- 枚举
+  - 数据类型, 205-208
+  - 字典, 357-359
+  - 目录, 378
+  - 快速, 330, 342-344
+- enumeratorAPIPath: 方法, 376
+- enum 标志, 205
+- environment 方法, 386
+- 相等性测试, 236
+- 等号 (=), 262
+- 等于 (==) 运算符, 72
+- 错误
+  - 编译器, 166
+  - Xcode, 13
+- 欧几里得, 82
+- 求值
+  - 表达式, 210
+  - 多个操作, 57
+- 偶数, if-else 构造, 95-98
+- 事件循环, 分配内存, 411-413
+- 异常, 处理, 191-193
+- 独占或运算符, 214
+- 执行
+  - break 语句, 87
+  - continue 语句, 88
+  - do 语句, 85
+  - 循环, 布尔变量, 115
+  - 方法, 182
+  - 程序, 终止, 192
+- for 语句, 73
+- 表达式, 51
+  - 算术, 55-63
+  - 复合关系, 99
+  - 条件运算符, 118
+  - 求值, 210
+  - 消息, 40
+- 扩展类定义, 146
+- 扩展类, 154
+- 实例变量, 添加, 173-175
+- 可扩展标记语言。另请参见 XML (可扩展标记语言)
+- 扩展
+  - 添加, 220
+  - 文件名, 12
+- 外部变量, 201-202
+
+## F
+
+- FALSE, 233
+- 快速枚举, 330, 342-344
+- 特性, C 编程语言, 247, 295
+- 斐波那契数, 249
+- 字段, 位, 271-273
+- fileExistsAtPath: 方法, 371
+- fileHandleForReadingAtPath: 方法, 371
+- fileHandleForUpdatingAtPath: 方法, 389
+- fileHandleForWritingAtPath: 方法, 389
+- 文件名扩展名, 12
+- 文件, 369
+  - addressbook.h 接口, 434
+  - 备份, 430
+  - 复制, 385-389
+  - 编辑, 12
+  - 格式化, 124
+  - Foundation.h, 18, 309
+  - 术语表, 430
+  - 实现, 123, 180
+    - AddressBook.m, 340
+    - AddressCard.m, 333, 337
+    - Calculator.m, 240
+    - Fraction_CalculatorAppDelegate.m, 467
+    - Fraction_CalculatorViewController.m, 469
+    - Fraction.m, 126, 131, 138, 473
+    - iPhone_AppDelegate.m, 457
+    - Rectangle.m, 154, 161
+    - Square.m, 156
+    - XYPoint 类, 160
+  - 接口, 123, 179
+    - AddressBook.h, 340, 347
+    - AddressCard.h, 333
+    - Calculator.h, 475
+    - 扩展, 146
+    - Fraction_CalculatorAppDelegate.h, 467
+    - Fraction_CalculatorViewController.h, 468
+    - Fraction.h, 124, 131, 138, 473
+    - Rectangle.h, 161
+    - Square.h, 156
+    - XYPoint 类, 160
+  - 管理, 370
+  - NSFileHandle, 389
+  - NSPathUtilities.h, 380
+  - 对象, 保存, 431
+  - 打开, 369
+  - 定位, 392
+  - 分离, 类, 123-128
+  - 临时存储区, 374
+  - 故障排除, 373
+  - Xcode, 306
+  - XML, 430
+- 标志, 115
+  - enum, 205
+  - 测试, 116
+- float 数据类型, 52
+- 浮点
+  - 转换, 61-62
+  - 数字, 175
+- 文件夹
+  - 应用程序, 15
+  - 开发者, Xcode, 8
+  - 命名, 8
+- for 循环, 73, 145
+  - 数组, 330
+  - 自动释放池, 398
+  - 列表方法, 342
+  - 嵌套, 78-80
+  - 变体, 80-81
+- for 语句, 70-81
+  - 执行, 73
+  - 键盘输入, 76-78
+  - 嵌套 for 循环, 78-80
+  - 程序, 73
+- 格式化
+  - @implementation 部分, 37
+  - 地址簿, 332-337
+  - 归档, 自定义, 440-443
+  - 注释, 18
+  - 文件, 124
+  - iPhone 接口, 458-464
+  - dataArray 的可变副本, 419
+  - 路径名, 382
+  - for 语句, 71
+  - 子类, 175
+  - UI (用户界面), 477
+- forwardInvocation: 方法, 189
+- Foundation 框架, 305
+  - 抽象类, 175
+  - 自动释放池, 397-398
+  - copy 方法, 418-420
+  - 文档, 305-308
+  - 文件, 访问, 18, 369
+  - 内存, 397. 另请参见 内存
+  - mutableCopy 方法, 418-420
+  - NSCountedSet 类, 362
+  - 对象, 309
+  - 指针, 291
+  - 协议, 225
+  - 终端窗口, 16
+- Foundation.h 文件, 18, 309
+- Fraction_CalculatorAppDelegate.h 接口文件, 467
+- Fraction_CalculatorAppDelegate.m 实现文件, 467
+- Fraction_Calculator 项目, 465-467
+- Fraction_CalculatorViewController.h 接口文件, 468
+- Fraction_CalculatorViewController.m 实现文件, 469
+- Fraction 类, 31, 66, 128, 183, 422, 472-475
+- Fraction.h 接口文件, 124, 131, 138, 473
+- Fraction.m 实现文件, 126, 131, 138, 473
+- 分数, 30-32
+  - 计算器, 464-477
+  - 乘法, 465
+  - 操作, 133-135
+  - reduce 方法, 135
+- FractionTest.m 文件, 123, 127, 132, 134, 139, 144
+- 框架
+  - Cocoa, 层, 445-446
+  - Cocoa Touch, 447
+  - Core Data, 445
+  - Foundation, 224-225
+- FSF (自由软件基金会), 1
+- 功能, 重复, 446
+- 函数
+  - absoluteValue, 259
+  - 参数, 255
+  - 数组, 传递, 260-261
+  - arraySum, 251
+  - calculateTriangularNumber, 256
+  - 调用, 301
+  - CGSizeMake, 270
+  - copyString, 289
+  - 声明, 260
+  - Foundation 框架, 309
+  - gcd, 302
+  - 调用, 261
+  - 方法, 301
+  - 多维数组, 252
+  - NSFullUserName, 384
+  - NSHomeDirectory, 384
+  - NSHomeDirectoryForUser, 384
+  - NSLog, 314-315
+  - NSSearchPathForDirectoriesInDomains, 384
+  - NSTemporaryDirectory, 382
+  - NSUserName, 384
+  - numberOfDays, 395
+  - 路径, 384
+  - 结果, 返回, 257
+  - 返回, 258
+  - 符号, 实现, 103
+  - squareRoot, 260
+
+## G
+
+- 垃圾回收, 41, 413-414
+- gcc 命令, 16
+- gcd 函数, 302
+- 生成
+  - 对象, 188
+  - 质数, 114
+  - 选择器, 188
+- Getter 方法, 48, 203
+  - 对象, 复制, 425-427
+- globallyUniqueString 方法, 386
+- 全局变量, 定义, 202
+- 术语表文件, 430
+- gMoveNumber, 201
+- GNU 通用公共许可证, 1
+- goto 语句, 296
+- 图形用户界面。另请参见 GUIs
+- GraphicObject 类, 226
+- 大于 (>) 运算符, 72
+- 大于或等于 (>=) 运算符, 72
+- 分组元素, 结构, 265
+  - 另请参见 结构
+- GUI (图形用户界面), 3, 445
+
+## H
+
+- 处理异常, 191-193
+  - 硬编码路径名, 370
+- 头文件
+  - Foundation 框架, 309
+  - NSObjcRuntime.h, 244
+- 十六进制浮点常量, 55
+- 十六进制表示法转换, 212
+- 层次结构
+  - 应用程序, 445
+  - 继承, 191
+- 主目录, 370. 另请参见 目录
+- hostName 方法, 386
+
+## I-J
+
+- id 数据类型, 54-55, 182-187
+  - 另请参见 指针
+- 标识符
+  - 枚举, 206
+  - 预处理器, 定义, 242
+- if-else 构造, 95-98
+- if 语句, 91-111
+  - 复合关系测试, 98-101
+  - else if 构造, 102-111
+  - if-else 构造, 95-98
+  - 嵌套, 101-102
+- 不可变字符串, 316
+- 不可变对象, 316-322
+- 不可变存储区, 374
+- 实现
+  - 类别, 223
+  - 文件, 123, 180
+    - AddressBook.m, 340
+    - AddressCard.m, 333, 337
+    - Calculator.m, 240
+    - Fraction_CalculatorAppDelegate.m, 467
+    - Fraction_CalculatorViewController.m, 469
+    - Fraction.m, 126, 138, 473
+    - iPhone_AppDelegate.m, 457
+    - Rectangle.m, 154, 161
+    - Square.m, 156
+    - XYPoint 类, 160
+- NSCopying 协议, 422
+- 协议, 225
+- 符号函数, 103
+- 导入 Foundation 头文件, 309
+- 包含或运算符, 214
+- 自增 (++) 运算符, 282, 287
+- 索引
+  - 数组, 330
+  - 字符串, 325
+- IndexesOfObjectsPassingTest: 方法, 365
+- 间接 (*) 运算符, 274. 另请参见 指针
+- inDirectory: 参数, 395
+- 非正式协议, 228-229
+- 继承, 149, 417
+  - 抽象类, 175
+  - 层次结构, 191
+  - 实例变量, 添加, 173-175
+  - 内存, 分配, 157-158
+  - 方法
+    - 添加, 154-167
+    - 重写, 167-172
+    - 概述, 149-154
+- 初始化
+  - 数组元素, 250
+  - 类, 197-199
+  - 注释, 18
+  - 不可变字符串对象, 318
+  - 方法, 198
+  - 结构, 268
+  - 二维数组, 252
+  - 两步分配方法, 48
+- Initialize 方法, 205
+- init 方法, 39, 153
+- initVar 方法, 150
+- initWithCoder: 方法, 433
+- initWith: 方法, 198
+- 输入, for 语句, 76-78
+- 插入。另请参见 添加
+  - 注释语句, 18
+  - 循环, 78
+- 实例
+  - @interface 部分, 35-37
+  - 控制指令, 200-201
+  - 方法和, 28-30
+  - 对象, 197
+  - 变量
+    - @interface 部分, 35
+    - 访问, 45-48
+    - 添加, 173-175
+    - 引用计数, 403-409
+    - 继承, 151
+    - 存储, 300
+    - 唯一, 44
+- int 数据类型, 22, 51-52
+- 整数, 51. 另请参见 int 数据类型
+- 抽象类, 175
+- 算术, 58-59
+- 转换, 61-62
+- 除法, 268
+- 欧几里得, 82
+- NSUInteger, 365
+- 指针, 278. 另请参见 指针
+- 变量, 22
+

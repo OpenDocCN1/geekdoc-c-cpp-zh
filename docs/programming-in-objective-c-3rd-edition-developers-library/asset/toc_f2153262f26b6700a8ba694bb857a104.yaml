@@ -1,0 +1,140 @@
+level_changes:
+- line: 41
+  before: 2
+  after: 1
+- line: 143
+  before: 2
+  after: 1
+- line: 149
+  before: 3
+  after: 2
+- line: 165
+  before: 3
+  after: 2
+- line: 173
+  before: 3
+  after: 2
+- line: 721
+  before: 2
+  after: 1
+- line: 2311
+  before: 2
+  after: 1
+- line: 2333
+  before: 3
+  after: 2
+- line: 2354
+  before: 3
+  after: 2
+- line: 2362
+  before: 3
+  after: 2
+- line: 2366
+  before: 3
+  after: 2
+- line: 2390
+  before: 3
+  after: 2
+- line: 3104
+  before: 2
+  after: 1
+- line: 3112
+  before: 3
+  after: 2
+- line: 3313
+  before: 3
+  after: 2
+- line: 4449
+  before: 2
+  after: 1
+- line: 5458
+  before: 2
+  after: 1
+- line: 6599
+  before: 2
+  after: 1
+- line: 7274
+  before: 2
+  after: 1
+- line: 8142
+  before: 2
+  after: 1
+- line: 8618
+  before: 2
+  after: 1
+- line: 9152
+  before: 2
+  after: 1
+- line: 11612
+  before: 2
+  after: 1
+- line: 11656
+  before: 2
+  after: 1
+- line: 14029
+  before: 2
+  after: 1
+- line: 15055
+  before: 2
+  after: 1
+- line: 15753
+  before: 2
+  after: 1
+- line: 16202
+  before: 2
+  after: 1
+- line: 16906
+  before: 2
+  after: 1
+- line: 17817
+  before: 2
+  after: 1
+- line: 17819
+  before: 2
+  after: 1
+- line: 18038
+  before: 2
+  after: 1
+- line: 18295
+  before: 2
+  after: 1
+text_changes:
+- line: 2594
+  before: 程序5.3A输出
+  after: 程序 5.3A 输出
+- line: 2623
+  before: 程序5.4
+  after: 程序 5.4
+- line: 2649
+  before: 程序5.4输出
+  after: 程序 5.4 输出
+- line: 2678
+  before: 程序5.5
+  after: 程序 5.5
+- line: 2701
+  before: 程序5.5输出
+  after: 程序 5.5 输出
+- line: 7335
+  before: 程序10.1
+  after: 程序 10.1
+- line: 7360
+  before: 程序10.1输出
+  after: 程序 10.1 输出
+- line: 9000
+  before: define kImageFile @"barnHD.png"
+  after: '#define kImageFile @"barnHD.png"'
+- line: 9002
+  before: define kImageFile @"barn.png"
+  after: '#define kImageFile @"barn.png"'
+- line: 11674
+  before: 程序15.1
+  after: 程序 15.1
+- line: 11735
+  before: 程序15.1输出
+  after: 程序 15.1 输出
+- line: 11898
+  before: 程序15.2
+  after: 程序 15.2
+- line: 11919
+  before: 程序15.2输出
+  after: 程序 15.2 输出
