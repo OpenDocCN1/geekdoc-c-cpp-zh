@@ -1945,6 +1945,7 @@
 +   [Visual Basic 2010 编程入门指南](docs/programming-in-visual-basic-2010/README.md)
 +   [Visual C# 2008 编程指南](docs/programming-in-visual-c-2008/README.md)
 +   [Java 与 JavaScript 编程初学者指南 – 一天学会 · 第2版](docs/programming-java-javascript-coding-for-beginners-learn-in-a-/README.md)
++   [编程骑士](docs/programming-knights/README.md)
 +   [C 语言编程：初学者一周快速学会指南](docs/programming-language-c-a-step-by-step-guide-for-beginners-to/README.md)
 +   [编程语言探索指南](docs/programming-language-explorations/README.md)
 +   [编程语言语用学](docs/programming-language-pragmatics/README.md)
