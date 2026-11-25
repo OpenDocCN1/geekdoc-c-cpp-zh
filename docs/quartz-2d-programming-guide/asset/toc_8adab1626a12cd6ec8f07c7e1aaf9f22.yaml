@@ -1,0 +1,348 @@
+level_changes:
+- line: 55
+  before: 2
+  after: 1
+- line: 63
+  before: 3
+  after: 2
+- line: 226
+  before: 2
+  after: 1
+- line: 234
+  before: 3
+  after: 2
+- line: 242
+  before: 3
+  after: 2
+- line: 301
+  before: 3
+  after: 2
+- line: 642
+  before: 2
+  after: 1
+- line: 652
+  before: 3
+  after: 2
+- line: 668
+  before: 3
+  after: 2
+- line: 933
+  before: 2
+  after: 3
+- line: 941
+  before: 2
+  after: 3
+- line: 949
+  before: 2
+  after: 3
+- line: 955
+  before: 2
+  after: 3
+- line: 961
+  before: 2
+  after: 3
+- line: 973
+  before: 2
+  after: 3
+- line: 981
+  before: 2
+  after: 3
+- line: 989
+  before: 2
+  after: 3
+- line: 997
+  before: 2
+  after: 3
+- line: 1005
+  before: 2
+  after: 3
+- line: 1013
+  before: 2
+  after: 3
+- line: 1019
+  before: 2
+  after: 3
+- line: 1025
+  before: 2
+  after: 3
+- line: 1033
+  before: 2
+  after: 3
+- line: 1041
+  before: 2
+  after: 3
+- line: 1049
+  before: 2
+  after: 3
+- line: 1092
+  before: 2
+  after: 1
+- line: 1104
+  before: 3
+  after: 2
+- line: 1125
+  before: 3
+  after: 2
+- line: 1149
+  before: 3
+  after: 2
+- line: 1187
+  before: 2
+  after: 3
+- line: 1199
+  before: 2
+  after: 3
+- line: 1247
+  before: 2
+  after: 1
+- line: 1267
+  before: 3
+  after: 2
+- line: 1526
+  before: 2
+  after: 1
+- line: 1534
+  before: 3
+  after: 2
+- line: 1973
+  before: 2
+  after: 1
+- line: 1974
+  before: 3
+  after: 1
+- line: 1976
+  before: 2
+  after: 1
+- line: 1977
+  before: 3
+  after: 1
+- line: 1979
+  before: 2
+  after: 1
+- line: 2093
+  before: 2
+  after: 1
+- line: 2324
+  before: 2
+  after: 3
+- line: 2340
+  before: 2
+  after: 4
+- line: 2408
+  before: 2
+  after: 4
+- line: 2430
+  before: 2
+  after: 4
+- line: 2450
+  before: 2
+  after: 4
+- line: 2458
+  before: 2
+  after: 4
+- line: 2470
+  before: 2
+  after: 4
+- line: 2549
+  before: 2
+  after: 3
+- line: 2567
+  before: 2
+  after: 4
+- line: 2589
+  before: 2
+  after: 4
+- line: 2620
+  before: 2
+  after: 4
+- line: 2630
+  before: 2
+  after: 4
+- line: 2642
+  before: 2
+  after: 4
+- line: 2728
+  before: 2
+  after: 1
+- line: 2803
+  before: 2
+  after: 1
+- line: 2805
+  before: 3
+  after: 1
+- line: 2810
+  before: 2
+  after: 1
+- line: 2832
+  before: 3
+  after: 2
+- line: 2868
+  before: 3
+  after: 2
+- line: 2899
+  before: 3
+  after: 2
+- line: 2907
+  before: 2
+  after: 1
+- line: 2908
+  before: 3
+  after: 1
+- line: 2928
+  before: 3
+  after: 1
+- line: 2934
+  before: 3
+  after: 2
+- line: 2946
+  before: 3
+  after: 2
+- line: 3141
+  before: 2
+  after: 3
+- line: 3170
+  before: 2
+  after: 3
+- line: 3186
+  before: 2
+  after: 3
+- line: 3275
+  before: 2
+  after: 3
+- line: 3388
+  before: 2
+  after: 3
+- line: 3398
+  before: 2
+  after: 3
+- line: 3406
+  before: 2
+  after: 3
+- line: 3418
+  before: 2
+  after: 3
+- line: 3428
+  before: 2
+  after: 3
+- line: 3438
+  before: 2
+  after: 3
+- line: 3448
+  before: 2
+  after: 3
+- line: 3456
+  before: 2
+  after: 3
+- line: 3464
+  before: 2
+  after: 3
+- line: 3472
+  before: 2
+  after: 3
+- line: 3480
+  before: 2
+  after: 1
+- line: 3533
+  before: 2
+  after: 3
+- line: 3543
+  before: 2
+  after: 3
+- line: 3549
+  before: 2
+  after: 3
+- line: 3563
+  before: 2
+  after: 3
+- line: 3731
+  before: 2
+  after: 1
+- line: 3988
+  before: 2
+  after: 1
+- line: 4213
+  before: 2
+  after: 1
+- line: 4298
+  before: 2
+  after: 1
+- line: 4316
+  before: 3
+  after: 2
+- line: 4480
+  before: 2
+  after: 1
+- line: 4485
+  before: 2
+  after: 1
+- line: 4577
+  before: 2
+  after: 1
+text_changes:
+- line: 358
+  before: 列表 2-3 调用 CGPDFContextCreate 创建 PDF 图形上下文
+  after: 清单 2-3 调用 CGPDFContextCreate 创建 PDF 图形上下文
+- line: 405
+  before: 列表 2-4 绘制 PDF 图形上下文
+  after: 清单 2-4 绘制 PDF 图形上下文
+- line: 989
+  before: 颜色深入混合模式
+  after: 颜色加深混合模式
+- line: 993
+  before: 图 3-22 使用颜色深入混合模式绘制的矩形
+  after: 图 3-22 使用颜色加深混合模式绘制的矩形
+- line: 1073
+  before: Listing 3-1 Setting up a circular clip area
+  after: 清单 3-1 设置圆形裁剪区域
+- line: 1082
+  before: Table 3-6 Functions that clip the graphics context
+  after: 表 3-6 裁剪图形上下文的函数
+- line: 1092
+  before: Color and Color Spaces
+  after: 颜色和颜色空间
+- line: 1104
+  before: About Color and Color Spaces
+  after: 关于颜色和颜色空间
+- line: 1119
+  before: Figure 4-1 Applying a BGR and an RGB color profile to the same image
+  after: 图 4-1 将 BGR 和 RGB 颜色配置文件应用于同一图像
+- line: 1125
+  before: The Alpha Value
+  after: Alpha 值
+- line: 1129
+  before: Figure 4-2 A comparison of large rectangles painted using various alpha
+    values
+  after: 图 4-2 使用不同 Alpha 值绘制的大矩形的比较
+- line: 1149
+  before: Creating Color Spaces
+  after: 创建颜色空间
+- line: 1157
+  before: Creating Device-Independent Color Spaces
+  after: 创建设备无关颜色空间
+- line: 1171
+  before: Creating Generic Color Spaces
+  after: 创建通用颜色空间
+- line: 2805
+  before: 透明图层
+  after: 透明度图层
+- line: 2907
+  before: CHAPTER 10
+  after: 第 10 章
+- line: 3969
+  before: Adding Links
+  after: 添加链接
+- line: 3977
+  before: Protecting PDF Content
+  after: 保护 PDF 内容
+- line: 3988
+  before: PDF Document Parsing
+  after: PDF 文档解析
+- line: 3996
+  before: Inspecting PDF Document Structure
+  after: 检查 PDF 文档结构
+- line: 4006
+  before: Figure 14-1 Metadata for two images in a PDF file
+  after: 图 14-1 PDF 文件中两个图像的元数据
+- line: 4030
+  before: Listing 14-1 Getting a thumbnail view of a PDF
+  after: 清单 14-1 获取 PDF 的缩略图视图
