@@ -2025,6 +2025,7 @@
 +   [Python 编程：学习该语言的逐步指南](docs/python-programming-a-step-by-step-guide-to-learning-the-lang/README.md)
 +   [Python 编程：通过实践练习掌握 Python 语言、应用理论及快速学习计算机编程技巧的入门指南](docs/python-programming-the-crash-course-to-learn-how-to-master-p/README.md)
 +   [Qt 学习之路](docs/qt-lrn-way/README.md)
++   [量化金融：C++ 面向对象方法（Chapman and Hall/CRC 金融数学系列）](docs/quantitative-finance-an-object-oriented-approach-in-c-chapma/README.md)
 +   [量子安全密码算法与方法：量子计算对网络安全的影响](docs/quantum-safe-cryptography-algorithms-and-approaches-impacts-/README.md)
 +   [量子安全密码学（量子计算） [Team-IRA]](docs/quantum-safe-cryptography-quantum-computing-team-ira/README.md)
 +   [Quartz 2D 编程指南](docs/quartz-2d-programming-guide/README.md)
