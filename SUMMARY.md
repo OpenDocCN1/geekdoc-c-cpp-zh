@@ -2066,6 +2066,7 @@
 +   [Sams 24 小时学会 ASP.NET Core](docs/sams-teach-yourself-aspnet-core-in-24-hours-1e/README.md)
 +   [Sams 24 小时自学 C# 5.0：初学者完整工具包](docs/sams-teach-yourself-c-50-in-24-hours-complete-starter-kit-sa/README.md)
 +   [Sams 24 小自学 C++，第 5 版](docs/sams-teach-yourself-c-in-24-hours-5th-edition/README.md)
++   [C++ 24小时自学指南 第5版](docs/sams-teach-yourself-c-in-24-hours-5th-edition-sams-teach-you/README.md)
 +   [Sams 24 小时学会 C++ [第6版]](docs/sams-teach-yourself-c-in-24-hours-6th-ed/README.md)
 +   [C++ 每天一小时入门指南](docs/sams-teach-yourself-c-in-one-hour-a-day-2017/README.md)
 +   [Sams 每天一小时学会 C++，第 7 版](docs/sams-teach-yourself-c-in-one-hour-a-day-7th-edition/README.md)
