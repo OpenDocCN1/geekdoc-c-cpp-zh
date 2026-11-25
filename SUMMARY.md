@@ -2041,6 +2041,7 @@
 +   [R Markdown 秘籍（Chapman & Hall/CRC R 系列）](docs/r-markdown-cookbook-chapman-hallcrc-the-r-series/README.md)
 +   [C 和 Vb Asp Net 4 高级指南](docs/rader-professional-asp-net-4-in-c-and-vb/README.md)
 +   [Rails 测试秘籍 (Pragmatic Programmers)](docs/rails-test-prescriptions-pragmatic-programmers/README.md)
++   [Python 快速编程](docs/rapid-python-programming/README.md)
 +   [快速 Python 编程：GUI 创建、Django Web 服务器、游戏编程与股票分析](docs/rapid-python-programming-gui-creation-django-web-server-game/README.md)
 +   [C 语言树莓派 IoT，第 2 版](docs/raspberry-pi-iot-in-c-2nd-edition/README.md)
 +   [RxJS 响应式编程：理解你的异步 JavaScript 代码](docs/reactive-programming-with-rxjs-untangle-your-asynchronous-ja/README.md)
