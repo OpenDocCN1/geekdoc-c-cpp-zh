@@ -2051,6 +2051,7 @@
 +   [休闲活动规划：设计与策划休闲体验](docs/recreation-programming-designing-and-staging-leisure-experie/README.md)
 +   [重构 .NET：为现有系统注入质量、可测试性与架构 (Microsoft Windows 开发系列)](docs/reengineering-net-injecting-quality-testability-and-architec/README.md)
 +   [Ruby 重构实](docs/refactoring-in-ruby/README.md)
++   [从原始支架和订书钉序列列表逆向工程 DNA origami 纳米结构设计](docs/reverse-engineering-dna-origami-nanostructure-designs-from-r/README.md)
 +   [逆向工程初学者指南](docs/reverse-engineering-for-beginners/README.md)
 +   [RISC-V 编程指南：RISC-V 微控制器与 C/C++ 入门指南](docs/risc-v-programming-guide-getting-started-with-the-risc-v-mic/README.md)
 +   [人工智能风险](docs/risks-of-artificial-intelligence/README.md)

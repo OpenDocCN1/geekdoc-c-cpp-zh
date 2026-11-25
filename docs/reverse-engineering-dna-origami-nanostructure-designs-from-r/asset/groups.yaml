@@ -1,0 +1,3636 @@
+- raw:
+  - '[PAGE 0]
+
+
+    # Research article
+
+
+    # Reverse engineering DNA origami nanostructure designs from raw scaffold and
+    staple sequence lists
+
+
+    Ben Shirt-Ediss, Jordan Connolly, Juan Elezgaray, Emanuela Torelli, Silvia Adriana
+    Navarro, Jaume Bacardit, Natali Krasnogor
+
+
+    Interdisciplinary Computing and Complex BioSystems Research Group, School of Computing,
+    Newcastle University, Newcastle-upon-Tyne NE4 5TG, UK; Centre de Recherche Paul
+    Pascal, CNRS, UMR5035, Pessac 33600, France
+
+
+    # ARTICLE INFO
+
+
+    +   Keywords:
+
+    +   DNA origami
+
+    +   DNA nanotechnology
+
+    +   Reverse engineering
+
+    +   Contact map
+
+    +   Scaffold routing
+
+    +   Spring embedder
+
+
+    # ABSTRACT
+
+
+    Designs for scaffolded DNA origami nanostructures are commonly and minimally published
+    as the list of DNA staple and scaffold sequences required. In nearly all cases,
+    high-level editable design files (e.g. caDNAno) which generated the low-level
+    sequences are not made available. This de facto ''raw sequence'' exchange format
+    allows published origami designs to be re-attempted in the laboratory by other
+    groups, but effectively stops designs from being significantly modified or re-purposed
+    for new future applications. To make the raw sequence exchange form more accessible
+    to further design and engineering, in this work we propose the first algorithmic
+    solution to the inverse problem of converting staple/scaffold sequences back to
+    a ''guide schematic'' resembling the original origami schematic. The guide schematic
+    can be used to aid in the manual re-input of an origami into a CAD tool for further
+    design and engineering. The guide schematic is designed to be intuitive and easy
+    to use so that a list of staple strand sequences that a lab technician does not
+    have errors and indeed does assemble into a desired origami nanostructure prior
+    to costly laboratory experimentation. We tested our reverse algorithm on 36 diverse
+    origami designs from the literature and found that 29 origamis (81 %) had a good
+    quality guide schematic recovered from raw sequences. Our software is made available
+    at https://revnano.readthedocs.io.
+
+
+    # 1. Introduction
+
+
+    DNA origami nanostructures [1,2] are finding increasing application in diverse
+    areas of nanobiotechnology, such as in single molecule biosensing [3], targeted
+    drug delivery [4,5], cell gene delivery [6], enzyme cascade engineering [7], nano-patterning
+    [8] and molecular robotics [9]. While recent efforts are attempting to define
+    a universal nano-structure exchange format [10] or to set up a centralised database
+    to store electronic origami design files [11], origami nanostructure databases
+    are traditionally exchanged in their most minimal form: as raw staple and scaffold
+    sequence lists in publication supplementary material. In a few cases, sequence
+    lists are accompanied by a static low-resolution picture of the origami schematic
+    (e.g. caDNAno [12] diagram), often omitting sequence information and base pair
+    details. Only very rarely are editable electronic source schematics made available
+    at publication. This state of affairs means that published origami nanostructures
+    may be attempted in the laboratory again (in an unchanged form) by
+
+
+    third parties, but it is not possible to examine a structure in more detail than
+    is initially provided, and it is difficult to significantly tweak, modify or re-purpose
+    a published design for new future applications. All current computational CAD
+    tools for DNA origami [1,13–16,17] focus on the forwards problem of creating a
+    nanostructure design and then deriving the staple sequences which realise it (Fig.
+    1a). Physical self-assembly under appropriate reaction conditions in the lab then
+    ''mechanically'' solves the inverse problem of assembling the staple and scaffold
+    strands back into the designed origami nanostructure. However, the actual self-assembly
+    reaction is an extremely complicated and ill-understood ''black box'' process
+    [18,19], and raw strand sequences mean little to human origami designers. To tackle
+    these challenges, we propose to view raw sequence lists more accessible to further
+    design and engineering, in this work we propose the first algorithmic solution
+    to the inverse problem of converting sequence lists back to a ''guide schematic''
+    resembling the original origami design (Fig. 1b). The guide schematic is an interactive
+    HTML page in 2D or 3D, showing basic helix connectivity, staple crossovers and'
+  - '[PAGE 1]
+
+
+    sequence positions on the origami. Rather than attempting to simulate the complex
+    physical self-assembly pathway of scaffold and staple strand hybridization, our
+    reverse engineering approach instead reconstructs an origami guide schematic in
+    a direct way using staple-scaffold contact information. This approach allows progressive
+    and graph layout algorithms. These techniques allow us to partially recover information
+    lost in the forward origami design process (marked as stages l1 and l2 in Fig.
+    1a).
+
+
+    Reverse engineering an origami guide schematic from raw published sequences is
+    useful for a number of reasons. Firstly, the guide schematic can be used to aid
+    the manual re-input of the origami nanostructure into an origami CAD design tool
+    of choice, hence recovering an editable electronic schematic which can be modified
+    and extended for future research. During this process, images published of the
+    original schematic can also be used as a complementary information source.
+
+
+    Secondly, the guide schematic allows to see in greater detail origami design features
+    that were not mentioned, or which were described only vaguely in the original
+    publication; for example, whether an origami structure has a loop of excess single
+    strand scaffold and how staples are hybridised within the loop.
+
+
+    Thirdly, the existence of a reverse engineered guide schematic provides validation
+    that a particular set of staple sequences do indeed lead to an intended origami
+    shape, i.e. no strands are missing and no strands are missing.
+
+
+    have sequence errors. This is useful both for authors publishing sequences (to
+    verify that no typos or omissions are made) and for third parties wanting to replicate
+    published designs (to verify listed sequences are correct before going to the
+    expense of fabricating them).
+
+
+    Fortunately, if a topology is not explicit among the origami scaffold sequence
+    used (a surprisingly common occurrence), then the staple sequence set can be reversed
+    against different scaffold sequences until the correct one is found.
+
+
+    Finally, the ease of reverse engineering an origami design from sequences is likely
+    roughly correlated with decreased likelihood of kinetic traps during origami self-assembly,
+    as staple addressability is improved (see Discussion).
+
+
+    Our reverse engineering pipeline first recovers a staple-scaffold contact map
+    of an origami design, detailing which staple and scaffold bases are pairwise hybridised
+    (see Supplementary Note 1). Construction of contact maps from raw sequences mined
+    from publications could also, in its own right, underpin future data science /
+    machine learning approaches to origami design and sequence design.
+
+
+    It should be noted that such continuum models demonstrate that the origami reverse
+    engineering problem is not solvable in the full general case. For example, if
+    an origami design has a pathological scaffold sequence applied, like a single-letter
+    sequence (e.g. polyA) or a repeating sequence (e.g. ATATATAT...), then the complementary
+    staple
+
+
+    ![](img/cb29321322e4407ba344c4a9da29f00c_1_0.png)
+
+
+    Fig. 1. Forward Design and Reverse Engineering of DNA Origami Nanostructures (a)
+    In the traditional forward design process, a DNA origami schematic has a scaffold
+    sequence assigned from which the Watson-Crick complementary strands are derived.
+    The geometric origami schematic implicitly embodies a topological contact mapping
+    how the staple and scaffold bases are pairwise hybridised. The process of going
+    from schematic to raw sequences involves two stages of information loss, l1 and
+    l2. (b) The inverse problem addressed in this work, i.e. going from raw sequences
+    back to a geometric origami schematic, involves the (partial) recovery of l2 and
+    then l1. The REVNANO constraint programming solver first reconstructs an approximate
+    contact map of scaffold-staple base pair connectivity r; the latter is converted
+    into an equivalent graph representation of the origami domain-level connectivity
+    D; finally a spring-embedder algorithm converts the graph into an approximate
+    non-crossing geometric representation in 2D or 3D using spring energy minimisation.'
+  md: '
+
+    ## Research article
+
+
+    ## Reverse engineering DNA origami nanostructure designs from raw scaffold and
+    staple sequence lists
+
+
+    Ben Shirt-Ediss, Jordan Connolly, Juan Elezgaray, Emanuela Torelli, Silvia Adriana
+    Navarro, Jaume Bacardit, Natali Krasnogor
+
+
+    Interdisciplinary Computing and Complex BioSystems Research Group, School of Computing,
+    Newcastle University, Newcastle-upon-Tyne NE4 5TG, UK; Centre de Recherche Paul
+    Pascal, CNRS, UMR5035, Pessac 33600, France
+
+
+    ## ARTICLE INFO
+
+
+    - Keywords:
+
+    - DNA origami
+
+    - DNA nanotechnology
+
+    - Reverse engineering
+
+    - Contact map
+
+    - Scaffold routing
+
+    - Spring embedder
+
+
+    ## ABSTRACT
+
+
+    Designs for scaffolded DNA origami nanostructures are commonly and minimally published
+    as the list of DNA staple and scaffold sequences required. In nearly all cases,
+    high-level editable design files (e.g. caDNAno) which generated the low-level
+    sequences are not made available. This de facto ''raw sequence'' exchange format
+    allows published origami designs to be re-attempted in the laboratory by other
+    groups, but effectively stops designs from being significantly modified or re-purposed
+    for new future applications. To make the raw sequence exchange form more accessible
+    to further design and engineering, in this work we propose the first algorithmic
+    solution to the inverse problem of converting staple/scaffold sequences back to
+    a ''guide schematic'' resembling the original origami schematic. The guide schematic
+    can be used to aid in the manual re-input of an origami into a CAD tool for further
+    design and engineering. The guide schematic is designed to be intuitive and easy
+    to use so that a list of staple strand sequences that a lab technician does not
+    have errors and indeed does assemble into a desired origami nanostructure prior
+    to costly laboratory experimentation. We tested our reverse algorithm on 36 diverse
+    origami designs from the literature and found that 29 origamis (81 %) had a good
+    quality guide schematic recovered from raw sequences. Our software is made available
+    at https://revnano.readthedocs.io.
+
+
+    ## 1. Introduction
+
+
+    DNA origami nanostructures [1,2] are finding increasing application in diverse
+    areas of nanobiotechnology, such as in single molecule biosensing [3], targeted
+    drug delivery [4,5], cell gene delivery [6], enzyme cascade engineering [7], nano-patterning
+    [8] and molecular robotics [9]. While recent efforts are attempting to define
+    a universal nano-structure exchange format [10] or to set up a centralised database
+    to store electronic origami design files [11], origami nanostructure databases
+    are traditionally exchanged in their most minimal form: as raw staple and scaffold
+    sequence lists in publication supplementary material. In a few cases, sequence
+    lists are accompanied by a static low-resolution picture of the origami schematic
+    (e.g. caDNAno [12] diagram), often omitting sequence information and base pair
+    details. Only very rarely are editable electronic source schematics made available
+    at publication. This state of affairs means that published origami nanostructures
+    may be attempted in the laboratory again (in an unchanged form) by third parties,
+    but it is not possible to examine a structure in more detail than is initially
+    provided, and it is difficult to significantly tweak, modify or re-purpose a published
+    design for new future applications. All current computational CAD tools for DNA
+    origami [1,13–16,17] focus on the forwards problem of creating a nanostructure
+    design and then deriving the staple sequences which realise it (Fig. 1a). Physical
+    self-assembly under appropriate reaction conditions in the lab then ''mechanically''
+    solves the inverse problem of assembling the staple and scaffold strands back
+    into the designed origami nanostructure. However, the actual self-assembly reaction
+    is an extremely complicated and ill-understood ''black box'' process [18,19],
+    and raw strand sequences mean little to human origami designers. To tackle these
+    challenges, we propose to view raw sequence lists more accessible to further design
+    and engineering, in this work we propose the first algorithmic solution to the
+    inverse problem of converting sequence lists back to a ''guide schematic'' resembling
+    the original origami design (Fig. 1b). The guide schematic is an interactive HTML
+    page in 2D or 3D, showing basic helix connectivity, staple crossovers and sequence
+    positions on the origami. Rather than attempting to simulate the complex physical
+    self-assembly pathway of scaffold and staple strand hybridization, our reverse
+    engineering approach instead reconstructs an origami guide schematic in a direct
+    way using staple-scaffold contact information. This approach allows progressive
+    and graph layout algorithms. These techniques allow us to partially recover information
+    lost in the forward origami design process (marked as stages l1 and l2 in Fig.
+    1a).
+
+
+    Reverse engineering an origami guide schematic from raw published sequences is
+    useful for a number of reasons. Firstly, the guide schematic can be used to aid
+    the manual re-input of the origami nanostructure into an origami CAD design tool
+    of choice, hence recovering an editable electronic schematic which can be modified
+    and extended for future research. During this process, images published of the
+    original schematic can also be used as a complementary information source.
+
+
+    Secondly, the guide schematic allows to see in greater detail origami design features
+    that were not mentioned, or which were described only vaguely in the original
+    publication; for example, whether an origami structure has a loop of excess single
+    strand scaffold and how staples are hybridised within the loop.
+
+
+    Thirdly, the existence of a reverse engineered guide schematic provides validation
+    that a particular set of staple sequences do indeed lead to an intended origami
+    shape, i.e. no strands are missing and no strands have sequence errors. This is
+    useful both for authors publishing sequences (to verify that no typos or omissions
+    are made) and for third parties wanting to replicate published designs (to verify
+    listed sequences are correct before going to the expense of fabricating them).
+
+
+    Fortunately, if a topology is not explicit among the origami scaffold sequence
+    used (a surprisingly common occurrence), then the staple sequence set can be reversed
+    against different scaffold sequences until the correct one is found.
+
+
+    Finally, the ease of reverse engineering an origami design from sequences is likely
+    roughly correlated with decreased likelihood of kinetic traps during origami self-assembly,
+    as staple addressability is improved (see Discussion).
+
+
+    Our reverse engineering pipeline first recovers a staple-scaffold contact map
+    of an origami design, detailing which staple and scaffold bases are pairwise hybridised
+    (see Supplementary Note 1). Construction of contact maps from raw sequences mined
+    from publications could also, in its own right, underpin future data science /
+    machine learning approaches to origami design and sequence design.
+
+
+    It should be noted that such continuum models demonstrate that the origami reverse
+    engineering problem is not solvable in the full general case. For example, if
+    an origami design has a pathological scaffold sequence applied, like a single-letter
+    sequence (e.g. polyA) or a repeating sequence (e.g. ATATATAT...), then the complementary
+    staple
+
+
+    ![](img/cb29321322e4407ba344c4a9da29f00c_1_0.png)
+
+
+    Fig. 1. Forward Design and Reverse Engineering of DNA Origami Nanostructures (a)
+    In the traditional forward design process, a DNA origami schematic has a scaffold
+    sequence assigned from which the Watson-Crick complementary strands are derived.
+    The geometric origami schematic implicitly embodies a topological contact mapping
+    how the staple and scaffold bases are pairwise hybridised. The process of going
+    from schematic to raw sequences involves two stages of information loss, l1 and
+    l2. (b) The inverse problem addressed in this work, i.e. going from raw sequences
+    back to a geometric origami schematic, involves the (partial) recovery of l2 and
+    then l1. The REVNANO constraint programming solver first reconstructs an approximate
+    contact map of scaffold-staple base pair connectivity r; the latter is converted
+    into an equivalent graph representation of the origami domain-level connectivity
+    D; finally a spring-embedder algorithm converts the graph into an approximate
+    non-crossing geometric representation in 2D or 3D using spring energy minimisation.
+
+    '
+  mdcn: '
+
+
+    ## 研究论文
+
+
+    ## 从原始支架和桩链序列列表反向工程DNA折纸纳米结构设计
+
+
+    Ben Shirt-Ediss, Jordan Connolly, Juan Elezgaray, Emanuela Torelli, Silvia Adriana
+    Navarro, Jaume Bacardit, Natali Krasnogor
+
+
+    Interdisciplinary Computing and Complex BioSystems Research Group, School of Computing,
+    Newcastle University, Newcastle-upon-Tyne NE4 5TG, UK; Centre de Recherche Paul
+    Pascal, CNRS, UMR5035, Pessac 33600, France
+
+
+    ## 文章信息
+
+
+    - 关键词：
+
+    - DNA折纸
+
+    - DNA纳米技术
+
+    - 反向工程
+
+    - 接触图
+
+    - 支架布线
+
+    - 弹簧嵌入器
+
+
+    ## 摘要
+
+
+    支架式DNA折纸纳米结构的设计通常以所需DNA桩链和支架链序列列表的形式最小化地发表。在几乎所有情况下，生成低级序列的高级可编辑设计文件（例如caDNAno）均不公开。这种事实上的“原始序列”交换格式允许其他研究小组在实验室中重新尝试已发表的折纸设计，但有效地阻止了设计被显著修改或重新用于新的未来应用。为了使原始序列交换形式更易于进一步的设计和工程应用，在这项工作中，我们提出了将桩链/支架链序列转换回类似原始折纸示意图的“指南示意图”的逆问题的首个算法解决方案。指南示意图可用于辅助将折纸手动重新输入CAD工具以进行进一步的设计和工程应用。指南示意图的设计旨在直观且易于使用，以便实验室技术人员在昂贵的实验室实验之前，确保一组桩链序列没有错误并且确实能组装成所需的折纸纳米结构。我们在文献中的36种不同折纸设计上测试了我们的反向算法，并发现29种折纸（81%）从原始序列中恢复了高质量的指南示意图。我们的软件可在
+    https://revnano.readthedocs.io 获得。
+
+
+    ## 1. 引言
+
+
+    DNA折纸纳米结构[1,2]在纳米生物技术的多个领域中找到越来越多的应用，例如单分子生物传感[3]、靶向药物递送[4,5]、细胞基因递送[6]、酶级联工程[7]、纳米图案化[8]和分子机器人学[9]。尽管最近的努力试图定义一种通用的纳米结构交换格式[10]或建立一个集中式数据库来存储电子折纸设计文件[11]，但折纸纳米结构数据库传统上以最小形式交换：即作为发表补充材料中的原始桩链和支架链序列列表。在少数情况下，序列列表附带一张折纸示意图的静态低分辨率图片（例如caDNAno
+    [12]图），通常省略序列信息和碱基对细节。只有在极少数情况下，可编辑的电子源示意图会在发表时提供。这种状况意味着第三方可以再次尝试在实验室中（以不变形式）制作已发表的折纸纳米结构，但无法比最初提供的内容更详细地检查结构，并且很难对已发表的设计进行显著的调整、修改或重新用于新的未来应用。所有当前的DNA折纸计算CAD工具[1,13–16,17]都专注于前向问题：即创建纳米结构设计，然后推导出实现它的桩链序列（图1a）。在实验室中，在适当的反应条件下进行的物理自组装随后“机械地”解决了将桩链和支架链重新组装回设计的折纸纳米结构的逆问题。然而，实际的自组装反应是一个极其复杂且理解不足的“黑盒”过程[18,19]，原始链序列对人类折纸设计者来说意义不大。为了应对这些挑战，我们提出将原始序列列表视为更易于进一步设计和工程应用的形式，在这项工作中，我们提出了将序列列表转换回类似原始折纸设计的“指南示意图”的逆问题的首个算法解决方案（图1b）。指南示意图是一个交互式HTML页面，有2D或3D，显示基本螺旋连接性、桩链交叉连接以及折纸上的序列位置。与试图模拟支架和桩链杂交的复杂物理自组装路径不同，我们的反向工程方法相反地使用桩链-支架链接触信息以直接方式重建折纸指南示意图。这种方法允许渐进式和图布局算法。这些技术使我们能够部分恢复在前向折纸设计过程中丢失的信息（在图1a中标记为阶段l1和l2）。
+
+
+    从原始已发表序列反向工程折纸指南示意图之所以有用，有多种原因。首先，指南示意图可用于辅助将折纸纳米结构手动重新输入所选的折纸CAD设计工具，从而恢复可编辑的电子示意图，该示意图可为未来研究进行修改和扩展。在此过程中，原始示意图的已发表图片也可以作为补充信息来源。
+
+
+    其次，指南示意图允许更详细地查看原始出版物中未提及或仅模糊描述的折纸设计特征；例如，折纸结构是否有多余单链支架的环，以及桩链在环内如何杂交。
+
+
+    第三，反向工程指南示意图的存在提供了验证，即特定的一组桩链序列确实会导致预期的折纸形状，即没有链缺失且没有链存在序列错误。这对发表序列的作者（以验证未出现拼写错误或遗漏）和希望复制已发表设计的第三方（在承担制造费用之前验证列出的序列是否正确）都有用。
+
+
+    幸运的是，如果所使用的折纸支架序列中不明显拓扑（这是一种出人意料的常见情况），则可以将桩链序列集与不同的支架序列进行反向，直到找到正确的序列。
+
+
+    最后，从序列反向工程折纸设计的难易程度可能与折纸自组装过程中动力学陷阱的可能性降低大致相关，因为桩链可寻址性得到了改善（参见讨论）。
+
+
+    我们的反向工程流程首先恢复折纸设计的桩链-支架链接触图，详细说明哪些桩链和支架链碱基成对杂交（参见补充说明1）。从出版物中挖掘的原始序列构建接触图本身也可以为未来的数据科学/机器学习方法在折纸设计和序列设计方面奠定基础。
+
+
+    应当注意，此类连续模型表明，折纸反向工程问题在完全一般情况下是不可解的。例如，如果折纸设计应用了病态支架序列，如单字母序列（例如polyA）或重复序列（例如ATATATAT...），则互补桩链
+
+
+    ![](img/cb29321322e4407ba344c4a9da29f00c_1_0.png)
+
+
+    图1. DNA折纸纳米结构的正向设计与反向工程（a）在传统的正向设计过程中，DNA折纸示意图被分配了一个支架序列，从中推导出Watson-Crick互补链。几何折纸示意图隐含地体现了一种拓扑接触映射，说明桩链和支架链碱基如何成对杂交。从示意图到原始序列的过程涉及两个信息丢失阶段，l1和l2。（b）本工作所解决的逆问题，即从原始序列回到几何折纸示意图，涉及（部分）恢复l2然后是l1。REVNANO约束编程求解器首先重建支架-桩链碱基对连接性的近似接触图r；后者转换为折纸域级连接性的等效图表示D；最后，弹簧嵌入器算法使用弹簧能量最小化将图转换为2D或3D中的近似非交叉几何表示。
+
+
+    '
+  merge: -1
+- raw:
+  - '[PAGE 2]
+
+
+    sequences derived will be too homogeneous to contain sufficient information to
+    reconstruct the origami schematic. However, the full general case is not of practical
+    interest as the latter pathological sequences will likely not self-assemble properly.
+    In practice, origami sequences do not cover the whole sequence variety to ascertain
+    the original locations of staples by sequence uniqueness. Hence, in practice,
+    the inverse problem can be attempted.
+
+
+    Also, it should be noted that the reverse engineering problem does not admit a
+    trivial solution. For instance, it may seem that the following algorithm (to be
+    named NAIVE) would be sufficient to reconstruct the staple-scaffold contact map
+    for an origami, from just sequence information: 1) Run a staple strand anti-parallel
+    to the scaffold strand; 2) Record all regions where there is a complementary staple-scaffold
+    sequence match from the 5'' of the staple, over a certain minimum number of base
+    pairs \(n_{min}\); 3) Take the longest of these regions as the route of the staple;
+    4) Truncate the staple to not include the matched regions; 5) Repeat from (1)
+    until all bases of the staple strand are matched (see Fig. 1b).
+
+
+    However, while NAIVE does work with some origamis (see Results) it fails on other
+    designs, such as origamis based on the M13 scaffold with a high number of repeated
+    sequence regions (which can, in some instances, entirely replicate an intended
+    staple binding site).
+
+
+    In physical self-assembly, staples eventually find their correct hybridisation
+    locations on the origami scaffold strand due to cooperative loop formation and
+    cascades of strand displacement reactions that constantly re-arrange binding configurations
+    over a gradual temperature annealing ramp until myriad off-target bindings are
+    statistically cleared away. The view that each staple binds only on one set of
+    designed locations, as assumed by NAIVE, is often too simplistic.
+
+
+    In this work, we develop a two-stage pipeline (Fig. 1b) to robustly solve the
+    staple-scaffold contact map problem. We first introduce origami guide schematic.
+    Described in more detail below, in the first stage of this pipeline we develop
+    a constraint programming solver called REVNANO to recover the (approximate) staple-scaffold
+    contact map from origami sequences. In the second stage of the pipeline, we use
+    graph layout techniques to convert the topological contact map into an approximate
+    geometric origami schematic. In the Results section we describe good reverse engineering
+    performance of our algorithms on a diverse test set of 36 origami nanostructures
+    drawn from the literature, and analyse failure cases in detail. In the Discussion
+    we review current limitations of our approach and highlight future improvements
+    which could be made to our work.
+
+
+    # 2. Reverse engineering procedure
+
+
+    The problem of reverse engineering a DNA origami guide schematic from raw scaffold
+    and staple sequences can be split into two independent sub-problems, each described
+    below.
+
+
+    # 2.1. Recovery of origami contact map from sequences
+
+
+    The first sub-problem is to recover a good approximation of the contact map for
+    the origami design, given just the raw scaffold and staple sequences. The contact
+    map simply states which scaffold and staple bases are hybridised together, and
+    which are left unpaired in the origami design (see Supplementary Note 1). With
+    no notion of spatial positioning, a contact map is a purely topological representation
+    of base pairing constraints within the origami design. During forward design process
+    (Fig. 1a), the contact map for an origami nanostructure is actually embedded implicitly
+    in the geometric schematic. However, in the reverse process, we are required to
+    recover the topological contact map explicitly.
+
+
+    Contact map recovery falls into the class of constraint satisfaction problems[20]
+    (CSP) in Computer Science. In a CSP, a set of decision variables exist where each
+    variable may assume one of a finite set of alternative values. The problem is
+    to find an assignment of values to
+
+
+    decision variables such that a particular set of constraints are satisfied on
+    individual, and/or between groups of decision variables. For the origami case,
+    the decision variables are staples. The set of alternative values for each staple
+    are the set of potential Watson-Crick complementary routes through the scaffold
+    that each respective staple may assume. The problem is to assign one route to
+    each staple such that (1) all staples are routed on the scaffold and (ii) no staple-staple
+    overlaps exist. It will generally be the case that only a single unique solution
+    exists to this problem due to the high staple packing density on a DNA origami
+    (staples cover most or all of the scaffold strand).
+
+
+    We implemented a custom constraint programming solver called REVNANO to solve
+    the CSP leading from raw scaffold/staple sequences to the origami contact map.
+    The solver leverages the unique physical features of origami nanostructures as
+    heuristics to efficiently arrive at a solution. DNA, RNA[21,22] or hybrid scaffolded
+    origami[23,24] are all supported. The core principles of the solver are outlined
+    below, and examples of its usage on various smiley face origami[25] are provided
+    in Fig. 2.
+
+
+    At Stage 0 of the REVNANO solver, each staple route on the scaffold (SRT) is computed
+    for each staple. In a staple routing tree, nodes represent scaffold regions where
+    individual sections of a particular staple hybridise, and edges represent staple
+    crossovers (Fig. 2a). The root node of the SRT represents staple 5'', and tree
+    branches represent different staple routes through the scaffold (toward staple
+    3''). The SRT of each staple is computed independently of the other staples.
+
+
+    Two parameters are important in SRT construction. Parameter \(\mu_{min}\) is the
+    minimum length complementary region between staple and scaffold that is permitted
+    to be a routing tree node. In practice \(\mu_{min} = 5\) bp or 6 bp. Conversely,
+    parameter \(\sigma\) controls the number of alternative competitor sibling nodes
+    allowed in each subtree and makes SRT size computationally tractable. To give
+    an example, if a child node in a particular subtree has \(n=16\) sibling nodes,
+    then \(\sigma=16\) means that all are included, and this is the highest of its
+    siblings in that subtree, then when \(\sigma=5\), other sibling nodes must represent
+    a match of at least \(\mu=16-5=11\) bp in order to also be included in the subtree.
+    In practice, 0 bp \(\le \sigma \le\) 10 bp.
+
+
+    For the smiley face origami in Fig. 2, 34 staples have an SRT with exactly one
+    route (like Staple 25, Fig. 2a) and 209 staples have an SRT with more than 1 route
+    (like Staple 176). The latter multi-route staples have, on average, 60.2 possible
+    scaffold routes per staple and one staple has a staggering 1208 possible scaffold
+    routes.
+
+
+    Each staple routing tree casts a ''footprint'' on the scaffold (red stars in inset
+    boxes, Fig. 2a), which is defined as the set of scaffold bases that all routes
+    in the SRT pass through. In other words, the set of scaffold bases defined by
+    the footprint of a staple SRT always decreases as the number of potential scaffold
+    routes a staple has increases, and reaches a maximum when only 1 viable route
+    exists.
+
+
+    Stage 0 finishes by placing definite one-route staples on the scaffold (Fig. 2b).
+
+
+    In Stage 1 of the REVNANO solver, constraint propagation happens. The full footprint
+    (true route) of each staple gradually ''crystallises'' out over a series of iterations
+    (Fig. 2c). In the first iteration, staples are pooled either in order (deterministic
+    mode, the default used in this paper) or at random (non-deterministic mode, see
+    Supplementary Note 4). Each staple prunes its routing tree in response to the
+    current footprint cast by the other staples. Some branches in the SRT of a pooled
+    staple will no longer be valid because they overlap bases already assigned to
+    other staples. When the SRT of a pooled staple has shrunk, the staple casts an
+    enlarged footprint on the scaffold. After all staples have been pooled once, iteration
+    2 starts and all staples are pooled again. The process iterates until no staple
+    enlarges its footprint (typically 5-10 iterations are required). A third REVNANO
+    parameter is relevant at this stage: parameter \(0 < \beta \le 1\) controls how
+    much overlap of staples is tolerated during staple placement. If a staple wants
+    to claim a certain region of the scaffold that has some portion already claimed
+    by another staple footprint, then that region is unavailable if \(\beta\) fraction
+    (or greater) of its bases are already claimed, otherwise it is available.'
+  md: '
+
+    sequences derived will be too homogeneous to contain sufficient information to
+    reconstruct the origami schematic. However, the full general case is not of practical
+    interest as the latter pathological sequences will likely not self-assemble properly.
+    In practice, origami sequences do not cover the whole sequence variety to ascertain
+    the original locations of staples by sequence uniqueness. Hence, in practice,
+    the inverse problem can be attempted.
+
+
+    Also, it should be noted that the reverse engineering problem does not admit a
+    trivial solution. For instance, it may seem that the following algorithm (to be
+    named NAIVE) would be sufficient to reconstruct the staple-scaffold contact map
+    for an origami, from just sequence information: 1) Run a staple strand anti-parallel
+    to the scaffold strand; 2) Record all regions where there is a complementary staple-scaffold
+    sequence match from the 5'' of the staple, over a certain minimum number of base
+    pairs \(n_{min}\); 3) Take the longest of these regions as the route of the staple;
+    4) Truncate the staple to not include the matched regions; 5) Repeat from (1)
+    until all bases of the staple strand are matched (see Fig. 1b).
+
+
+    However, while NAIVE does work with some origamis (see Results) it fails on other
+    designs, such as origamis based on the M13 scaffold with a high number of repeated
+    sequence regions (which can, in some instances, entirely replicate an intended
+    staple binding site).
+
+
+    In physical self-assembly, staples eventually find their correct hybridisation
+    locations on the origami scaffold strand due to cooperative loop formation and
+    cascades of strand displacement reactions that constantly re-arrange binding configurations
+    over a gradual temperature annealing ramp until myriad off-target bindings are
+    statistically cleared away. The view that each staple binds only on one set of
+    designed locations, as assumed by NAIVE, is often too simplistic.
+
+
+    In this work, we develop a two-stage pipeline (Fig. 1b) to robustly solve the
+    staple-scaffold contact map problem. We first introduce origami guide schematic.
+    Described in more detail below, in the first stage of this pipeline we develop
+    a constraint programming solver called REVNANO to recover the (approximate) staple-scaffold
+    contact map from origami sequences. In the second stage of the pipeline, we use
+    graph layout techniques to convert the topological contact map into an approximate
+    geometric origami schematic. In the Results section we describe good reverse engineering
+    performance of our algorithms on a diverse test set of 36 origami nanostructures
+    drawn from the literature, and analyse failure cases in detail. In the Discussion
+    we review current limitations of our approach and highlight future improvements
+    which could be made to our work.
+
+
+    ## 2. Reverse engineering procedure
+
+
+    The problem of reverse engineering a DNA origami guide schematic from raw scaffold
+    and staple sequences can be split into two independent sub-problems, each described
+    below.
+
+
+    ### 2.1. Recovery of origami contact map from sequences
+
+
+    The first sub-problem is to recover a good approximation of the contact map for
+    the origami design, given just the raw scaffold and staple sequences. The contact
+    map simply states which scaffold and staple bases are hybridised together, and
+    which are left unpaired in the origami design (see Supplementary Note 1). With
+    no notion of spatial positioning, a contact map is a purely topological representation
+    of base pairing constraints within the origami design. During forward design process
+    (Fig. 1a), the contact map for an origami nanostructure is actually embedded implicitly
+    in the geometric schematic. However, in the reverse process, we are required to
+    recover the topological contact map explicitly.
+
+
+    Contact map recovery falls into the class of constraint satisfaction problems[20]
+    (CSP) in Computer Science. In a CSP, a set of decision variables exist where each
+    variable may assume one of a finite set of alternative values. The problem is
+    to find an assignment of values to decision variables such that a particular set
+    of constraints are satisfied on individual, and/or between groups of decision
+    variables. For the origami case, the decision variables are staples. The set of
+    alternative values for each staple are the set of potential Watson-Crick complementary
+    routes through the scaffold that each respective staple may assume. The problem
+    is to assign one route to each staple such that (1) all staples are routed on
+    the scaffold and (2) no staple-staple overlaps exist. It will generally be the
+    case that only a single unique solution exists to this problem due to the high
+    staple packing density on a DNA origami (staples cover most or all of the scaffold
+    strand).
+
+
+    We implemented a custom constraint programming solver called REVNANO to solve
+    the CSP leading from raw scaffold/staple sequences to the origami contact map.
+    The solver leverages the unique physical features of origami nanostructures as
+    heuristics to efficiently arrive at a solution. DNA, RNA[21,22] or hybrid scaffolded
+    origami[23,24] are all supported. The core principles of the solver are outlined
+    below, and examples of its usage on various smiley face origami[25] are provided
+    in Fig. 2.
+
+
+    At Stage 0 of the REVNANO solver, each staple route on the scaffold (SRT) is computed
+    for each staple. In a staple routing tree, nodes represent scaffold regions where
+    individual sections of a particular staple hybridise, and edges represent staple
+    crossovers (Fig. 2a). The root node of the SRT represents staple 5'', and tree
+    branches represent different staple routes through the scaffold (toward staple
+    3''). The SRT of each staple is computed independently of the other staples.
+
+
+    Two parameters are important in SRT construction. Parameter \(\mu_{min}\) is the
+    minimum length complementary region between staple and scaffold that is permitted
+    to be a routing tree node. In practice \(\mu_{min} = 5\) bp or 6 bp. Conversely,
+    parameter \(\sigma\) controls the number of alternative competitor sibling nodes
+    allowed in each subtree and makes SRT size computationally tractable. To give
+    an example, if a child node in a particular subtree has \(n=16\) sibling nodes,
+    then \(\sigma=16\) means that all are included, and this is the highest of its
+    siblings in that subtree, then when \(\sigma=5\), other sibling nodes must represent
+    a match of at least \(\mu=16-5=11\) bp in order to also be included in the subtree.
+    In practice, 0 bp \(\le \sigma \le 10\) bp.
+
+
+    For the smiley face origami in Fig. 2, 34 staples have an SRT with exactly one
+    route (like Staple 25, Fig. 2a) and 209 staples have an SRT with more than 1 route
+    (like Staple 176). The latter multi-route staples have, on average, 60.2 possible
+    scaffold routes per staple and one staple has a staggering 1208 possible scaffold
+    routes.
+
+
+    Each staple routing tree casts a ''footprint'' on the scaffold (red stars in inset
+    boxes, Fig. 2a), which is defined as the set of scaffold bases that all routes
+    in the SRT pass through. In other words, the set of scaffold bases defined by
+    the footprint of a staple SRT always decreases as the number of potential scaffold
+    routes a staple has increases, and reaches a maximum when only 1 viable route
+    exists.
+
+
+    Stage 0 finishes by placing definite one-route staples on the scaffold (Fig. 2b).
+
+
+    In Stage 1 of the REVNANO solver, constraint propagation happens. The full footprint
+    (true route) of each staple gradually ''crystallises'' out over a series of iterations
+    (Fig. 2c). In the first iteration, staples are pooled either in order (deterministic
+    mode, the default used in this paper) or at random (non-deterministic mode, see
+    Supplementary Note 4). Each staple prunes its routing tree in response to the
+    current footprint cast by the other staples. Some branches in the SRT of a pooled
+    staple will no longer be valid because they overlap bases already assigned to
+    other staples. When the SRT of a pooled staple has shrunk, the staple casts an
+    enlarged footprint on the scaffold. After all staples have been pooled once, iteration
+    2 starts and all staples are pooled again. The process iterates until no staple
+    enlarges its footprint (typically 5-10 iterations are required). A third REVNANO
+    parameter is relevant at this stage: parameter \(0 < \beta \le 1\) controls how
+    much overlap of staples is tolerated during staple placement. If a staple wants
+    to claim a certain region of the scaffold that has some portion already claimed
+    by another staple footprint, then that region is unavailable if \(\beta\) fraction
+    (or greater) of its bases are already claimed, otherwise it is available.
+
+    '
+  mdcn: '
+
+    推导出的序列过于同质，不足以包含足够信息来重构折纸示意图。然而，完全的一般情况并无实际意义，因为后者这类病态序列很可能无法正确自组装。在实践中，折纸序列并未覆盖全部序列多样性，无法通过序列唯一性来确定订书链的原始位置。因此，在实践中，可以尝试求解逆问题。
+
+
+    还应注意，逆工程问题并不存在平凡解。例如，看起来以下算法（命名为 NAIVE）似乎足以仅根据序列信息重构折纸的订书链-支架接触图：1) 将订书链反平行于支架链运行；2)
+    记录从订书链 5'' 端开始、互补的订书链-支架序列匹配区域，且匹配碱基对数量超过某个最小值 \(n_{min}\)；3) 将这些区域中最长的一个作为订书链的路由；4)
+    截断订书链，不包含已匹配区域；5) 从 (1) 重复，直到订书链的所有碱基均被匹配（参见图 1b）。
+
+
+    然而，尽管 NAIVE 对某些折纸有效（参见结果部分），但它在其他设计上会失败，例如基于 M13 支架且包含大量重复序列区域的折纸（在某些情况下，这些区域可以完全复制预期的订书链结合位点）。
+
+
+    在物理自组装中，订书链最终会因协作环形成和链置换反应级联而找到其在折纸支架链上的正确杂交位置，这些反应会在缓慢温度退火过程中不断重新排列结合构型，直到大量非靶向结合在统计上被清除。NAIVE
+    所假设的每个订书链仅结合于一组设计位点的观点往往过于简单化。
+
+
+    在本工作中，我们开发了一个两阶段流水线（图 1b）来稳健地求解订书链-支架接触图问题。我们首先介绍折纸引导示意图。如下文详细所述，在该流水线的第一阶段，我们开发了一种名为
+    REVNANO 的约束编程求解器，以从折纸序列中恢复（近似）订书链-支架接触图。在流水线的第二阶段，我们使用图布局技术将拓扑接触图转换为近似的几何折纸示意图。在结果部分，我们描述了我们的算法在从文献中选取的
+    36 个折纸纳米结构多样化测试集上的良好逆工程性能，并详细分析了失败案例。在讨论部分，我们回顾了我们方法的当前局限性，并指出了可对我们的工作进行的未来改进。
+
+
+    ## 2. 逆工程流程
+
+
+    将原始支架和订书链序列逆工程为折纸引导示意图的问题可以拆分为两个独立的子问题，如下所述。
+
+
+    ### 2.1. 从序列中恢复折纸接触图
+
+
+    第一个子问题是：仅给定原始支架和订书链序列，恢复折纸设计的接触图的良好近似。接触图仅说明哪些支架和订书链碱基杂合在一起，哪些在折纸设计中未配对（参见补充注释
+    1）。由于没有空间定位概念，接触图是折纸设计内碱基配对约束的纯拓扑表示。在正向设计过程中（图 1a），折纸纳米结构的接触图实际上隐式地嵌入几何示意图中。然而，在逆过程中，我们需要显式地恢复拓扑接触图。
+
+
+    接触图恢复属于计算机科学中的约束满足问题[20]（CSP）类别。在 CSP 中，存在一组决策变量，每个变量可以取有限备选值集中的一个值。问题在于找到决策变量的值赋值，使得特定约束集在单个决策变量上和/或决策变量组之间得到满足。对于折纸情况，决策变量是订书链。每个订书链的备选值集是该订书链可能假设的穿过支架的潜在
+    Watson-Crick 互补路由集合。问题是为每个订书链分配一条路由，使得 (1) 所有订书链都在支架上路由，且 (2) 不存在订书链之间的重叠。由于 DNA
+    折纸上订书链包装密度高（订书链覆盖支架链的大部分或全部），此问题通常只存在单一唯一解。
+
+
+    我们实现了一个名为 REVNANO 的自定义约束编程求解器，以求解从原始支架/订书链序列到折纸接触图的 CSP。该求解器利用折纸纳米结构的独特物理特征作为启发式，以高效地得出解。DNA、RNA[21,22]
+    或混合支架折纸[23,24] 均受支持。求解器的核心原则如下所述，其在各种微笑面孔折纸[25]上的使用示例见图 2。
+
+
+    在 REVNANO 求解器的 Stage 0 中，为每个订书链计算其在支架上的每条订书链路由（SRT）。在订书链路由树中，节点表示特定订书链各个片段杂合的支架区域，边表示订书链交叉（图
+    2a）。SRT 的根节点表示订书链 5'' 端，树分支表示穿过支架的不同订书链路由（朝向订书链 3'' 端）。每个订书链的 SRT 独立于其他订书链计算。
+
+
+    在 SRT 构建中，有两个重要参数。参数 \(\mu_{min}\) 是允许作为路由树节点的订书链与支架之间的最小互补区域长度。在实践中，\(\mu_{min}
+    = 5\) bp 或 6 bp。相反，参数 \(\sigma\) 控制每个子树中允许的替代竞争兄弟节点的数量，并使 SRT 大小在计算上可处理。例如，如果某个子树中的子节点有
+    \(n=16\) 个兄弟节点，则 \(\sigma=16\) 表示全部包含；而当 \(\sigma=5\) 时，其他兄弟节点必须表示至少 \(\mu=16-5=11\)
+    bp 的匹配，才能也被包含在该子树中。在实践中，0 bp \(\le \sigma \le 10\) bp。
+
+
+    对于图 2 中的微笑面孔折纸，34 个订书链的 SRT 恰好只有一条路由（如图 2a 中的订书链 25），而 209 个订书链的 SRT 有多于 1 条路由（如订书链
+    176）。后者这类多路由订书链平均每个订书链有 60.2 条可能的支架路由，且有一个订书链竟有惊人的 1208 条可能的支架路由。
+
+
+    每个订书链路由树在支架上投射一个“足迹”（图 2a 插框中的红色星号），定义为 SRT 中所有路由经过的支架碱基集合。换句话说，由订书链 SRT 的足迹定义的支架碱基集合，随着订书链可能的支架路由数量增加而始终减少，且在仅存在
+    1 条可行路由时达到最大值。
+
+
+    Stage 0 通过在支架上放置确定的单路由订书链来结束（图 2b）。
+
+
+    在 REVNANO 求解器的 Stage 1 中，发生约束传播。每个订书链的完整足迹（真实路由）在一系列迭代中逐渐“结晶”（图 2c）。在第一次迭代中，订书链按顺序（确定性模式，本文使用的默认模式）或随机（非确定性模式，参见补充注释
+    4）被汇集。每个订书链会响应其他订书链当前投射的足迹来修剪其路由树。汇集订书链的 SRT 中的某些分支将不再有效，因为它们与已分配给其他订书链的碱基重叠。当汇集订书链的
+    SRT 缩小时，该订书链会在支架上投射扩大的足迹。所有订书链汇集一次后，第 2 次迭代开始，所有订书链再次被汇集。该过程迭代，直到没有订书链扩大其足迹（通常需要
+    5-10 次迭代）。此阶段相关的第三个 REVNANO 参数是：参数 \(0 < \beta \le 1\) 控制订书链放置期间容忍的订书链重叠程度。如果某个订书链想要声称支架的某个区域，而该区域部分已被另一个订书链足迹占据，那么如果其碱基中
+    \(\beta\) 比例（或更多）已被占据，该区域不可用，否则可用。
+
+    '
+  merge: 0
+- raw:
+  - "[PAGE 3]\n\n![](img/cb29321322e4407ba344c4a9da29f00c_3_0.png)\n\nFig. 2. REVNANO\
+    \ Constraint Programming Solver: Principles Illustrated with Rothemund Smiley\
+    \ Origami[25]. (a) Stage 0: Staple routing trees (SRTs) are constructed for all\
+    \ staples. Tree node (1236: 8) signifies a staple section that begins at scaffold\
+    \ foot 1236 and runs for 8 bases in total toward scaffold 5'. Staple 176 has 5\
+    \ viable routes across the scaffold. Staple 25 has a single viable route and creates\
+    \ a larger 'footprint' (inset boxes, red starred bases). (b) Definite 1-route\
+    \ staples are identified and placed on the origami at initial hard constraints.\
+    \ (c) Stage 1: SRTs are pruned by the footprint of other SRTs in an iterative\
+    \ lock-step fashion. (d) Stage 2: 'Problem staples' remaining with > 1 route are\
+    \ placed by forcing the shortest path through the current origami mesh to their\
+    \ shortest path. (e) Stage 3: Staple overlaps at locations shown by red dots)\
+    \ are fixed. (f) A few minor defects remain (see Results for discussion). For\
+    \ the REVNANO parameters used in this example ($\\mu_{max} = 6$ bp, $\\sigma =\
+    \ 5$ bp, $\theta = 0.5$), 240 staples are placed approximately correctly. 1 staple\
+    \ is incorrectly and 2 staples are omitted. Note that in all diagrams, staples\
+    \ are superimposed on top of a pre-existing smiley scaffold routing to clearly\
+    \ show how staples have been placed; however, REVNANO does not know this scaffold\
+    \ routing a priori.\n\nParameter $\\beta$ relaxes the requirement that staples\
+    \ should be strictly non-overlapping in the early stages of the solver. Initial\
+    \ fuzzy staple boundaries are often essential to obtain a good final solution\
+    \ in many cases.\n\nConstraint propagation during Stage 1 typically reduces the\
+    \ majority of staples to a single route. However, a small group of staples often\
+    \ resist this purely deductive approach. This 'G1' group of staples remain with\
+    \ multiple potential routes. In the Fig. 2 smiley example, the G1"
+  - '[PAGE 4]
+
+
+    group is 15 % of staples. At this stage, a generic CSP solver may use forward-
+    and back-tracking to solve the remaining decision variables. However, to reach
+    a solution more efficiently, REVNANO leverages the fact that origami nanostructures
+    are highly connected physical objects.
+
+
+    At Stage 2 of the REVNANO solver, a scaffold base graph B is constructed using
+    the already placed staples. In the graph B, two cross bases (nodes) are linked
+    by an edge if a staple crossover exists between them, or if the scaffold backbone
+    connects them. Because the majority of staples are placed at Stage 1, the scaffold
+    base graph is a highly connected mesh and shortest path distances between any
+    two scaffold bases well-approximate true shortest path distances in the hypothetical
+    base graph of the completed origami. REVNANO fails with an error message at Stage
+    2 if less than 65 % of staples are placed in Stage 1 (independent of REVNANO parameter
+    values).
+
+
+    Stage 2 of the REVNANO solver uses the scaffold base graph B with each G1 staple
+    in the following way. It assigns a shortest path value (i.e., the least number
+    of bases traversed through the scaffold base graph, from the scaffold base graph)
+    to each staple’s 5’ to the scaffold base hybridisation site 3’ to hybridise to
+    the G1 staple SRT. The G1 staple with the ‘clearest shortest path’ property is
+    forced to reduce to its shortest path route, enlarging its staple footprint (orange
+    staples Fig. 2d). The staple with ‘clearest shortest path’ property is defined
+    as the staple with the greatest distance between its shortest path route and its
+    next-shortest path route (i.e. the next best shortest path route when the original
+    shortest path route is prohibited). The clearest shortest path staple is the staple
+    most likely to have its shortest path route correct due to the large margin to
+    the next best alternative routing path for the staple. If two or more staples
+    share the clearest shortest path property, the staple with the highest ID number
+    is selected.
+
+
+    Force placement of the clearest shortest path staple generally has a ripple cascade
+    effect whereby subsequent staples will subsequently collapse to a scaffold base
+    graph (see Fig. 2e). Once such cascade effect has died out, the scaffold base
+    graph B is updated with the newly placed staples, and the next iteration begins.
+    The staple with clearest shortest path in the remaining G1 staple set is identified
+    and again force-placed. Iterations continue until either all G1 staples are solved
+    or no G1 staple with a clearest shortest path can be identified or more. Staples
+    with more than 1 possible route after Stage 2 are omitted from the final reverse
+    engineered origami contact map.
+
+
+    The use of (i) a well-connected origami base graph B and (ii) the concept of clearest
+    shortest path, represents a very conservative heuristic to ‘guess’ the correct
+    locations of multi-route staples by using physical distances. This dispenses with
+    the need for forward- and back-tracking at the expense of CSP solver.
+
+
+    Stage 3 of REVNANO CSP corrects any staple-staple overlaps by remedying overlaps
+    of staple sections. The smiley example in Fig. 2e has five such overlap sites.
+
+
+    Note that staples with end dangles and interior loop-out regions that do not hybridise
+    the scaffold (e.g. polyT ssDNA regions) must have these subsequences pre-marked
+    in the sequence input file (see Supplementary Note 6 for a discussion of this
+    important issue). Before executing, the solver splits these staples into a series
+    of smaller ‘virtual’ staples, with each virtual staple being one hybridisation
+    region of the original staple.
+
+
+    Stage 4 of the solver re-assembles these virtual staples into real physical staples
+    once the hybridising parts have been routed. Automatically identifying non-hybridising
+    sections of staples turns out to be a computationally challenging problem.
+
+
+    The REVNANO solver’s sequence matching as constraints on the routing of staples.
+    DNA helix twist may appear to be another type of geometric constraint limiting
+    the positions of staple crossovers. However, helix twist is not leveraged since
+    many origami designs have intentional base insertions and base deletions at selected
+    points in order to minimise nanostructure bending and twisting[26]. Such insertions
+    and deletions mean that helix twist does not stay uniform at 10.5 bps per helix
+    turn (for DNA) on all parts of the origami. Conversely,
+
+
+    staple-scaffold complementary is universally respected across all origami nanostructures,
+    whether or not they have base insertions/deletions and regardless of whether the
+    material is DNA, RNA or hybrid.
+
+
+    When an approximation of the origami contact map has been solved, the quality
+    of the REVNANO solution is quantified by taking the base hamming distance between
+    the ground truth contact map g for the origami shape and the contact map recovered
+    from sequences r. The base hamming distance d(g, r) is simply the number of scaffold
+    bases r in which must be substituted (i.e. have an incorrect hybridisation partner)
+    in order to arrive at the correct solution g. When hamming distance is 0, all
+    staples are placed perfectly. Note that REVNANO does not have access to g when
+    constructing the contact map r. See Supplementary Note 2 for how the ground truth
+    contact map for each origami nanostructure was derived.
+
+
+    To contrast with the REVNANO solver, we also implemented the NAIVE solver described
+    in the introduction (which replaces REVNANO Stage 0.1 and 2). The NAIVE solver
+    can be seen as solving the degenerate case of the GSP problem where each staple
+    only has one single possible base and thus each staple can be solved in isolation
+    of the others. The NAIVE solver has one single free parameter $\mu_{min}$.
+
+
+    # 2.2. Recovery of geometric guide schematic from origami contact map
+
+
+    After an approximate contact map has been solved, the second sub-problem is to
+    turn the base-pair connectivity description of the origami into a geometric layout
+    (guide schematic) which embeds that connectivity into 2D or 3D Cartesian space.
+
+
+    Previous studies have described the reconstruction of the 3D solution shape of
+    DNA origami from design schematics by using finite-element methods to model the
+    ground state mechanical structure iteratively CanDo[27–29], or by using coarse-grain
+    models (e.g. MDNA[30] or oxDNA[31,32]). To do so, these graphs contain detailed
+    mechanical descriptions of ssDNA, dsDNA and different junction types. We note
+    that the aim in the current work is quite different: to recover an interactive
+    representation of helix connectivity in an origami design, which clearly marks
+    out staple/scaffold crossover positions and sequences. While the final geometric
+    layout should approximate the final shape of the origami, mechanical accuracy
+    is not a prime concern.
+
+
+    To approach the problem, we first convert the origami contact map into a domain-level
+    graph D, similar to that proposed in Ref[33]. In D, graph edges have five types:
+    single-stranded scaffold domain, double-stranded scaffold domain (where a staple
+    section is hybridised), scaffold nick, staple crossover (standard crossover, or
+    staple loop-out) and staple loop-out. Each domain-level graph node base positions
+    on a scaffold are based on the above domain-level graph and finish.
+
+
+    The domain-level graph D is next converted to a geometric layout (i.e. a Cartesian
+    coordinate is derived for each graph node) by the Kamada-Kawai spring embedder[34],
+    a generic graph layout algorithm. In essence, the Kamada-Kawai algorithm sets
+    up a graph as a mechanical system where graph nodes are stiff rings connected
+    by springs. The algorithm computes the shortest path between all graph node pairs
+    (computes an all pairs shortest path) and uses these graph-theoretic distances
+    as proxy for the desired Euclidean distance between node pairs. Nodes with the
+    longest graph route separating them are considered furthest away in Cartesian
+    space. The spring system is set up in such a way that minimising the energy of
+    the system corresponds to all node pairs separated by a Euclidean distance equal
+    to their shortest path distance.
+
+
+    In general, Kamada-Kawai tends to produce a good layout for origami schematics,
+    since the direct Euclidean distance between two points on an origami schematic
+    is generally highly correlated with the Manhattan distance through the scaffold
+    and staple crossovers linking the two points. The use of whole scaffold domains
+    as edges in graph D reduces the complexity of the layout task (as opposed to representing'
+  md: '
+
+    ![](img/cb29321322e4407ba344c4a9da29f00c_3_0.png)
+
+
+    Fig. 2. REVNANO Constraint Programming Solver: Principles Illustrated with Rothemund
+    Smiley Origami[25]. (a) Stage 0: Staple routing trees (SRTs) are constructed for
+    all staples. Tree node (1236: 8) signifies a staple section that begins at scaffold
+    foot 1236 and runs for 8 bases in total toward scaffold 5''. Staple 176 has 5
+    viable routes across the scaffold. Staple 25 has a single viable route and creates
+    a larger ''footprint'' (inset boxes, red starred bases). (b) Definite 1-route
+    staples are identified and placed on the origami at initial hard constraints.
+    (c) Stage 1: SRTs are pruned by the footprint of other SRTs in an iterative lock-step
+    fashion. (d) Stage 2: ''Problem staples'' remaining with > 1 route are placed
+    by forcing the shortest path through the current origami mesh to their shortest
+    path. (e) Stage 3: Staple overlaps at locations shown by red dots are fixed. (f)
+    A few minor defects remain (see Results for discussion). For the REVNANO parameters
+    used in this example ($\mu_{max} = 6$ bp, $\sigma = 5$ bp, $\theta = 0.5$), 240
+    staples are placed approximately correctly. 1 staple is incorrectly and 2 staples
+    are omitted. Note that in all diagrams, staples are superimposed on top of a pre-existing
+    smiley scaffold routing to clearly show how staples have been placed; however,
+    REVNANO does not know this scaffold routing a priori.
+
+
+    Parameter $\beta$ relaxes the requirement that staples should be strictly non-overlapping
+    in the early stages of the solver. Initial fuzzy staple boundaries are often essential
+    to obtain a good final solution in many cases.
+
+
+    Constraint propagation during Stage 1 typically reduces the majority of staples
+    to a single route. However, a small group of staples often resist this purely
+    deductive approach. This ''G1'' group of staples remain with multiple potential
+    routes. In the Fig. 2 smiley example, the G1 group is 15 % of staples. At this
+    stage, a generic CSP solver may use forward- and back-tracking to solve the remaining
+    decision variables. However, to reach a solution more efficiently, REVNANO leverages
+    the fact that origami nanostructures are highly connected physical objects.
+
+
+    At Stage 2 of the REVNANO solver, a scaffold base graph B is constructed using
+    the already placed staples. In the graph B, two cross bases (nodes) are linked
+    by an edge if a staple crossover exists between them, or if the scaffold backbone
+    connects them. Because the majority of staples are placed at Stage 1, the scaffold
+    base graph is a highly connected mesh and shortest path distances between any
+    two scaffold bases well-approximate true shortest path distances in the hypothetical
+    base graph of the completed origami. REVNANO fails with an error message at Stage
+    2 if less than 65 % of staples are placed in Stage 1 (independent of REVNANO parameter
+    values).
+
+
+    Stage 2 of the REVNANO solver uses the scaffold base graph B with each G1 staple
+    in the following way. It assigns a shortest path value (i.e., the least number
+    of bases traversed through the scaffold base graph) to each staple’s 5’ to the
+    scaffold base hybridisation site 3’ to hybridise to the G1 staple SRT. The G1
+    staple with the ‘clearest shortest path’ property is forced to reduce to its shortest
+    path route, enlarging its staple footprint (orange staples Fig. 2d). The staple
+    with ‘clearest shortest path’ property is defined as the staple with the greatest
+    distance between its shortest path route and its next-shortest path route (i.e.
+    the next best shortest path route when the original shortest path route is prohibited).
+    The clearest shortest path staple is the staple most likely to have its shortest
+    path route correct due to the large margin to the next best alternative routing
+    path for the staple. If two or more staples share the clearest shortest path property,
+    the staple with the highest ID number is selected.
+
+
+    Force placement of the clearest shortest path staple generally has a ripple cascade
+    effect whereby subsequent staples will subsequently collapse to a scaffold base
+    graph (see Fig. 2e). Once such cascade effect has died out, the scaffold base
+    graph B is updated with the newly placed staples, and the next iteration begins.
+    The staple with clearest shortest path in the remaining G1 staple set is identified
+    and again force-placed. Iterations continue until either all G1 staples are solved
+    or no G1 staple with a clearest shortest path can be identified. Staples with
+    more than 1 possible route after Stage 2 are omitted from the final reverse engineered
+    origami contact map.
+
+
+    The use of (i) a well-connected origami base graph B and (ii) the concept of clearest
+    shortest path, represents a very conservative heuristic to ‘guess’ the correct
+    locations of multi-route staples by using physical distances. This dispenses with
+    the need for forward- and back-tracking at the expense of CSP solver.
+
+
+    Stage 3 of REVNANO CSP corrects any staple-staple overlaps by remedying overlaps
+    of staple sections. The smiley example in Fig. 2e has five such overlap sites.
+
+
+    Note that staples with end dangles and interior loop-out regions that do not hybridise
+    the scaffold (e.g. polyT ssDNA regions) must have these subsequences pre-marked
+    in the sequence input file (see Supplementary Note 6 for a discussion of this
+    important issue). Before executing, the solver splits these staples into a series
+    of smaller ‘virtual’ staples, with each virtual staple being one hybridisation
+    region of the original staple.
+
+
+    Stage 4 of the solver re-assembles these virtual staples into real physical staples
+    once the hybridising parts have been routed. Automatically identifying non-hybridising
+    sections of staples turns out to be a computationally challenging problem.
+
+
+    The REVNANO solver’s sequence matching as constraints on the routing of staples.
+    DNA helix twist may appear to be another type of geometric constraint limiting
+    the positions of staple crossovers. However, helix twist is not leveraged since
+    many origami designs have intentional base insertions and base deletions at selected
+    points in order to minimise nanostructure bending and twisting[26]. Such insertions
+    and deletions mean that helix twist does not stay uniform at 10.5 bps per helix
+    turn (for DNA) on all parts of the origami. Conversely,
+
+
+    staple-scaffold complementarity is universally respected across all origami nanostructures,
+    whether or not they have base insertions/deletions and regardless of whether the
+    material is DNA, RNA or hybrid.
+
+
+    When an approximation of the origami contact map has been solved, the quality
+    of the REVNANO solution is quantified by taking the base hamming distance between
+    the ground truth contact map g for the origami shape and the contact map recovered
+    from sequences r. The base hamming distance d(g, r) is simply the number of scaffold
+    bases r in which must be substituted (i.e. have an incorrect hybridisation partner)
+    in order to arrive at the correct solution g. When hamming distance is 0, all
+    staples are placed perfectly. Note that REVNANO does not have access to g when
+    constructing the contact map r. See Supplementary Note 2 for how the ground truth
+    contact map for each origami nanostructure was derived.
+
+
+    To contrast with the REVNANO solver, we also implemented the NAIVE solver described
+    in the introduction (which replaces REVNANO Stage 0.1 and 2). The NAIVE solver
+    can be seen as solving the degenerate case of the GSP problem where each staple
+    only has one single possible base and thus each staple can be solved in isolation
+    of the others. The NAIVE solver has one single free parameter $\mu_{min}$.
+
+
+    ## 2.2. Recovery of geometric guide schematic from origami contact map
+
+
+    After an approximate contact map has been solved, the second sub-problem is to
+    turn the base-pair connectivity description of the origami into a geometric layout
+    (guide schematic) which embeds that connectivity into 2D or 3D Cartesian space.
+
+
+    Previous studies have described the reconstruction of the 3D solution shape of
+    DNA origami from design schematics by using finite-element methods to model the
+    ground state mechanical structure iteratively CanDo[27–29], or by using coarse-grain
+    models (e.g. MDNA[30] or oxDNA[31,32]). To do so, these graphs contain detailed
+    mechanical descriptions of ssDNA, dsDNA and different junction types. We note
+    that the aim in the current work is quite different: to recover an interactive
+    representation of helix connectivity in an origami design, which clearly marks
+    out staple/scaffold crossover positions and sequences. While the final geometric
+    layout should approximate the final shape of the origami, mechanical accuracy
+    is not a prime concern.
+
+
+    To approach the problem, we first convert the origami contact map into a domain-level
+    graph D, similar to that proposed in Ref[33]. In D, graph edges have five types:
+    single-stranded scaffold domain, double-stranded scaffold domain (where a staple
+    section is hybridised), scaffold nick, staple crossover (standard crossover, or
+    staple loop-out) and staple loop-out. Each domain-level graph node base positions
+    on a scaffold are based on the above domain-level graph and finish.
+
+
+    The domain-level graph D is next converted to a geometric layout (i.e. a Cartesian
+    coordinate is derived for each graph node) by the Kamada-Kawai spring embedder[34],
+    a generic graph layout algorithm. In essence, the Kamada-Kawai algorithm sets
+    up a graph as a mechanical system where graph nodes are stiff rings connected
+    by springs. The algorithm computes the shortest path between all graph node pairs
+    (computes an all pairs shortest path) and uses these graph-theoretic distances
+    as proxy for the desired Euclidean distance between node pairs. Nodes with the
+    longest graph route separating them are considered furthest away in Cartesian
+    space. The spring system is set up in such a way that minimising the energy of
+    the system corresponds to all node pairs separated by a Euclidean distance equal
+    to their shortest path distance.
+
+
+    In general, Kamada-Kawai tends to produce a good layout for origami schematics,
+    since the direct Euclidean distance between two points on an origami schematic
+    is generally highly correlated with the Manhattan distance through the scaffold
+    and staple crossovers linking the two points. The use of whole scaffold domains
+    as edges in graph D reduces the complexity of the layout task (as opposed to representing
+
+    '
+  mdcn: '
+
+
+    ![](img/cb29321322e4407ba344c4a9da29f00c_3_0.png)
+
+
+    图 2. REVNANO 约束规划求解器：以 Rothemund 微笑折纸为例的原理说明[25]。(a) 阶段 0：为所有链接子构建链接子路由树（SRT）。树节点
+    (1236: 8) 表示一个链接子片段，起始于支架脚 1236，总共向支架 5'' 方向运行 8 个碱基。链接子 176 在支架上有 5 条可行路由。链接子
+    25 只有一条可行路由，并创建较大的“足迹”（插框，红色星号碱基）。(b) 确定的单路由链接子被识别并放置在折纸上的初始硬约束处。(c) 阶段 1：SRT
+    以迭代同步方式被其他 SRT 的足迹修剪。(d) 阶段 2：剩余超过 1 条路由的“问题链接子”通过强制当前折纸网格中的最短路径到其最短路径来放置。(e)
+    阶段 3：红点所示位置的链接子重叠被修复。(f) 仍有少量轻微缺陷（参见结果部分讨论）。对于本示例中使用的 REVNANO 参数（$\mu_{max} =
+    6$ bp，$\sigma = 5$ bp，$\theta = 0.5$），约有 240 个链接子被正确放置。1 个链接子放置错误，2 个链接子被遗漏。请注意，在所有图示中，链接子都叠加在预先存在的微笑支架路由之上，以清晰地显示链接子的放置方式；然而，REVNANO
+    事先并不知道此支架路由。
+
+
+    参数 $\beta$ 放宽了求解器早期阶段链接子应严格不重叠的要求。在许多情况下，初始模糊的链接子边界对于获得良好的最终解通常是必不可少的。
+
+
+    阶段 1 期间的约束传播通常将大多数链接子减少到单一路由。然而，一小部分链接子常常抵制这种纯演绎方法。这一“G1”链接子组保留多个潜在路由。在图 2 的微笑示例中，G1
+    组占链接子的 15%。在此阶段，通用 CSP 求解器可能使用前向和回溯来求解剩余决策变量。然而，为了更高效地达到解，REVNANO 利用折纸纳米结构是高度连接的物理对象这一事实。
+
+
+    在 REVNANO 求解器的阶段 2 中，使用已放置的链接子构建支架碱基图 B。在图 B 中，如果两个交叉碱基（节点）之间存在链接子交叉，或者支架主链将它们连接，则它们通过边相连。由于大多数链接子在阶段
+    1 中被放置，支架碱基图是一个高度连接的网格，任何两个支架碱基之间的最短路径距离很好地近似了完成折纸的假设支架碱基图中的真实最短路径距离。如果阶段 1 中放置的链接子少于
+    65%（与 REVNANO 参数值无关），REVNANO 将在阶段 2 出现错误消息并失败。
+
+
+    REVNANO 求解器的阶段 2 以如下方式将支架碱基图 B 与每个 G1 链接子一起使用。它为每个链接子从 5'' 到支架碱基杂交位点 3'' 以杂交到
+    G1 链接子 SRT 分配一个最短路径值（即，通过支架碱基图遍历的最少碱基数）。具有“最清晰最短路径”属性的 G1 链接子被强制减少到其最短路径路由，扩大其链接子足迹（图
+    2d 中的橙色链接子）。具有“最清晰最短路径”属性的链接子被定义为其最短路径路由与次短路径路由之间距离最大的链接子（即，当原始最短路径路由被禁止时的下一个最佳最短路径路由）。最清晰最短路径链接子是最可能具有正确最短路径路由的链接子，因为其到下一个最佳替代路由路径有较大的边距。如果两个或多个链接子共享最清晰最短路径属性，则选择
+    ID 编号最高的链接子。
+
+
+    最清晰最短路径链接子的强制放置通常具有涟漪级联效应，随后的链接子将随之坍塌到支架碱基图（参见图 2e）。一旦此类级联效应消失，支架碱基图 B 将使用新放置的链接子更新，下一次迭代开始。在剩余的
+    G1 链接子集中识别具有最清晰最短路径的链接子，并再次强制放置。迭代继续，直到所有 G1 链接子都被求解，或者无法识别具有最清晰最短路径的 G1 链接子为止。阶段
+    2 后拥有超过 1 条可能路由的链接子将从最终逆向工程折纸接触图中省略。
+
+
+    使用（i）连接良好的折纸支架碱基图 B 和（ii）最清晰最短路径的概念，代表了一种非常保守的启发式方法，通过使用物理距离来“猜测”多路由链接子的正确位置。这以牺牲
+    CSP 求解器为代价，免除了前向和回溯的需求。
+
+
+    REVNANO CSP 的阶段 3 通过修复链接子片段的重叠来纠正任何链接子-链接子重叠。图 2e 中的微笑示例有五个这样的重叠位点。
+
+
+    请注意，带有末端悬垂和内部环出区域且不与支架杂交的链接子（例如 polyT ssDNA 区域）必须在序列输入文件中预先标记这些子序列（有关此重要问题的讨论，请参见补充说明
+    6）。在执行之前，求解器将这些链接子拆分为一系列较小的“虚拟”链接子，每个虚拟链接子是原始链接子的一个杂交区域。
+
+
+    求解器的阶段 4 在杂交部分路由完成后，将这些虚拟链接子重新组装成真实的物理链接子。自动识别链接子的非杂交部分被证明是一个计算上具有挑战性的问题。
+
+
+    REVNANO 求解器的序列匹配作为链接子路由的约束。DNA 双链扭曲似乎是另一种限制链接子交叉位置的几何约束。然而，由于许多折纸设计在选定点有意插入和删除碱基以尽量减少纳米结构弯曲和扭转[26]，因此未利用双链扭曲。此类插入和删除意味着双链扭曲在折纸的所有部分都不保持每双链转
+    10.5 个碱基对（针对 DNA）的均匀性。相反，
+
+
+    链接子-支架互补性在所有折纸纳米结构中都得到普遍尊重，无论它们是否具有碱基插入/删除，以及无论材料是 DNA、RNA 还是杂合物。
+
+
+    当折纸接触图的近似解已求解时，REVNANO 解的质量通过折纸形状的基准真实接触图 g 与从序列恢复的接触图 r 之间的碱基汉明距离来量化。碱基汉明距离 d(g,
+    r) 简单地是必须替换（即具有错误杂交伙伴）的支架碱基 r 的数量，以便达到正确解 g。当汉明距离为 0 时，所有链接子都被完美放置。请注意，REVNANO
+    在构建接触图 r 时无法访问 g。有关每个折纸纳米结构的基准真实接触图是如何推导的，请参见补充说明 2。
+
+
+    为了与 REVNANO 求解器形成对比，我们还实现了引言中描述的 NAIVE 求解器（它替换了 REVNANO 阶段 0.1 和 2）。NAIVE 求解器可以被视为求解
+    GSP 问题的退化情况，其中每个链接子只有一个可能的碱基，因此每个链接子可以独立于其他链接子求解。NAIVE 求解器只有一个自由参数 $\mu_{min}$。
+
+
+    ## 2.2. 从折纸接触图恢复几何指导示意图
+
+
+    在求解近似接触图后，第二个子问题是将折纸的碱基对连接性描述转换为几何布局（指导示意图），该布局将该连接性嵌入到 2D 或 3D 笛卡尔空间中。
+
+
+    以前的研究已描述了使用有限元方法迭代建模地基态机械结构，从设计示意图重建 DNA 折纸的 3D 解形，例如 CanDo[27–29]，或者使用粗粒模型（例如
+    MDNA[30] 或 oxDNA[31,32]）。为此，这些图包含 ssDNA、dsDNA 和不同连接类型的详细机械描述。我们注意到，当前工作的目标相当不同：恢复折纸设计中螺旋连接性的交互式表示，该表示清楚地标记出链接子/支架交叉位置和序列。虽然最终几何布局应近似折纸的最终形状，但机械精度不是首要关注点。
+
+
+    为解决该问题，我们首先将折纸接触图转换为域级图 D，类似于 Ref[33] 中提出的图。在 D 中，图边有五种类型：单链支架域、双链支架域（其中链接子片段被杂交）、支架缺口、链接子交叉（标准交叉或链接子环出）和链接子环出。每个域级图节点在支架上的碱基位置基于上述域级图并完成。
+
+
+    接下来，域级图 D 由 Kamada-Kawai 弹簧嵌入器[34]转换为几何布局（即为每个图节点推导笛卡尔坐标），这是一种通用图布局算法。本质上，Kamada-Kawai
+    算法将图设置为机械系统，其中图节点是由弹簧连接的刚性环。该算法计算所有图节点对之间的最短路径（计算所有对最短路径），并使用这些图论距离作为节点对之间所需欧几里得距离的代理。图路由最长将节点分开的节点被认为在笛卡尔空间中最远。弹簧系统的设置方式使得最小化系统能量对应于所有节点对被分离的欧几里得距离等于其最短路径距离。
+
+
+    一般来说，Kamada-Kawai 倾向于为折纸示意图生成良好的布局，因为折纸示意图中两点之间的直接欧几里得距离通常与通过连接这两点的支架和链接子交叉的曼哈顿距离高度相关。在图
+    D 中使用整个支架域作为边缘减少了布局任务的复杂性（与表示
+
+
+    '
+  merge: 0
+- raw:
+  - '[PAGE 5]
+
+
+    each base individually and representing both strands of each helix) and also ensures
+    that DNA helices are displayed as straight lines in the geometric guide schematic.
+    In particular, we found the Python implementation networkx.drawing.layout.kamada_kawai_layout()
+    to be a good candidate for producing robust geometric layouts in both 2-and 3-dimensions,
+    starting from a circular configuration of graph nodes.
+
+
+    The geometric layout of graph D is then put into a further graph-layout physics
+    engine[35,36] where small repulsive forces are defined between graph nodes. This
+    latter engine helps to resolve any remaining graph edge crossing, and allows interactive
+    translation, rotation and zooming of the graph on an HTML page. It also provides
+    a reactive physics-based response to node dragging which can be used to manually
+    disentangle parts of a design.
+
+
+    Finally, we developed a general algorithm AMBIG which uses the graph D to quantify
+    by how much each Holliday junction or half-crossover junction on the origami can
+    move and still retain sequence complementarity with the scaffold. On the guide
+    schematic, AMBIG explicitly highlights which junctions are ambiguous and may not
+    be properly placed by the solver, and which junctions are non-ambiguous.
+
+
+    immovable and are hence correctly placed. If all junctions are immovable and hence
+    information loss l2 = 0 in Fig. 1a.
+
+
+    # ## 3. Results
+
+
+    # ### 3.1. REVNANO performance
+
+
+    We first evaluated the performance of the REVNANO solver over a heterogeneous
+    test set of 36 origamis, comprising 17 raster origamis made on hexagonal or square
+    grids in cadnano[12] or scadnano[15], and 18 wireframe origamis routed by the
+    ATHENA software[37]. Overall, 25 origami designs were 2-dimensional and 11 designs
+    were 3-dimensional. All origamis tested were DNA origami, except for one hybrid
+    origami with RNA scaffold and DNA staples (Origami 1).
+
+
+    Table 1 shows that, under optimal parameter settings, REVNANO could reverse engineer
+    an approximate contact map for 94 % of origamis tested. Further, for 78 % of origamis
+    all 100 % of staples could be routed, whereas for 91 % of origamis 100 % of staples
+    routed. Worst case performance was observed for Origami 9 (Membrane Nanopore)
+    with 83.7 % of staples routed. As expected, no significant
+
+
+    # ### Table 1 REVNANO Solver Performance on 36 Origami Test Set.
+
+
+    | ID | Raster Origami | Ref | Dim | Staples | \(\mu_{min}\) | d(g, r) | SP% |
+    Walk(s) | \(\mu_{min}\) | \(\sigma\) | \(\beta\) | d(g, r) | SP% | Walk(s) | Vs.
+    |
+
+    |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+
+    | 1 | RNA/DNA Hybrid Triangle | [24] | 2 | 22 | 6 | 16 | 100.00 | < 1 | 6 | 0
+    | 0.10 | 16 | 100.00 | < 1 | = |
+
+    | 2 | Mini Four Finger | [38] | 2 | 24 | 6 | 6 | 100.0 | < 1 | 6 | 0 | 0.05 |
+    6 | 100.0 | < 1 | = |
+
+    | 3 | Honeycomb | [39] | 3 | 45 | 5 | 459 | 77.8 | < 1 | 6 | 1 | 0.30 | 332 |
+    84.4 | < 1 | R |
+
+    | 4 | Mini Triangle | [40] | 2 | 66 | 6 | 308 | 87.9 | < 1 | 6 | 1 | 0.05 | 30
+    | 100.0 | 1 | R |
+
+    | 5 | DeBruijn Sequence Square | [41] | 2 | 70 | 6 | 44 | 100.0 | < 1 | 6 | 0
+    | 0.05 | 44 | 100.0 | 1 | = |
+
+    | 6 | p7560 Rectangle | [31] | 2 | 99 | 6 | 2 | 100.0 | < 1 | 6 | 0 | 0.05 | 2
+    | 100.0 | 1 | = |
+
+    | 7 | Helix Bundle | [39] | 3 | 96 | - | - | - | - | 5 | 2 | 0.45 | 136 | 96.9
+    | 20 | R |
+
+    | 8 | Fivewell Plate | [42] | 2 | 158 | - | - | - | - | 6 | 6 | 0.30 | 100 | 100.0
+    | 272 | R |
+
+    | 9 | Membrane Nanopore | [43] | 3 | 172 | - | 2366 | 66.3 | 5 | 6 | 1 | 0.25
+    | 1275 | 83.7 | 140 | R |
+
+    | 10 | Single Staple Loop | [44] | 2 | 135 | 6 | 2 | 100.0 | 1 | 6 | 0 | 0.05
+    | 2 | 100.0 | 1 | = |
+
+    | 11 | DNA Tetrahedron | [45] | 2 | 222 | - | - | - | - | 6 | 3 | 0.55 | 174 |
+    95.5 | 71 | R |
+
+    | 12 | Rothemund Rectangle | [25] | 2 | 226 | - | - | - | - | 6 | 3 | 0.25 | 126
+    | 100.0 | 65 | R |
+
+    | 13 | Rectangle Variant | [46] | 2 | 226 | - | - | - | - | 6 | 3 | 0.30 | 114
+    | 100.0 | 57 | R |
+
+    | 14 | Small Moon | [47] | 2 | 234 | - | - | - | - | 5 | 2 | 0.10 | 285 | 98.6
+    | 367 | R |
+
+    | 15 | Rectangular Smile | [42] | 2 | 243 | - | - | - | - | 5 | 2 | 0.15 | 172
+    | 99.2 | 139 | R |
+
+    | 16 | Rothemund Star | [25] | 2 | 244 | - | - | - | - | 6 | 4 | 0.45 | 116 |
+    99.6 | 110 | R |
+
+    | 17 | Capsule | [48] | 3 | 264 | - | - | - | - | - | - | - | - | - | - | - |
+
+    | ID | Wireframe Origami | Ref | Dim | Staples | \(\mu_{min}\) | d(g, r) | SP%
+    | Walk(s) | \(\mu_{min}\) | \(\sigma\) | \(\beta\) | d(g, r) | SP% | Walk(s) |
+    Vs. |
+
+    |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+
+    | 18 | Triangle | [37] | 2 | 7 | 6 | 46 | 85.7 | < 1 | 5 | 0 | 0.05 | 8 | 100.0
+    | < 1 | R |
+
+    | 19 | Square | [37] | 2 | 8 | 6 | 6 | 100.0 | < 1 | 6 | 0 | 0.05 | 6 | 100.0
+    | < 1 | = |
+
+    | 20 | Tetrahedron | [37] | 2 | 10 | 6 | 10 | 100.0 | < 1 | 6 | 0 | 0.05 | 6 |
+    100.0 | < 1 | = |
+
+    | 21 | Tetrahedron | [37] | 3 | 13 | 5 | 141 | 76.9 | < 1 | 5 | 0 | 0.05 | 4 |
+    100.0 | < 1 | R |
+
+    | 22 | Triangle Mesh | [37] | 2 | 22 | 5 | 168 | 77.3 | < 1 | 5 | 0 | 0.05 | 35
+    | 95.5 | < 1 | R |
+
+    | 23 | Cube | [37] | 3 | 28 | 5 | 502 | 56.0 | < 1 | 5 | 0 | 0.05 | 66 | 100.0
+    | < 1 | R |
+
+    | 24 | Square Mesh | [37] | 2 | 38 | 6 | 443 | 76.3 | < 1 | 5 | 0 | 0.05 | 6 |
+    97.4 | 1 | R |
+
+    | 25 | Dodecahedron | [37] | 3 | 59 | - | - | - | - | 5 | 0 | 0.10 | 188 | 96.6
+    | 3 | R |
+
+    | 26 | Icosahedron | [37] | 3 | 64 | - | - | - | - | 5 | 2 | 0.15 | 355 | 89.1
+    | 4 | R |
+
+    | 27 | Square Mesh 1 | [37] | 2 | 82 | - | - | - | - | 5 | 4 | 0.05 | 284 | 92.7
+    | 78 | R |
+
+    | 28 | Rectangular Mesh 1 | [37] | 2 | 84 | - | - | - | - | 5 | 2 | 0.05 | 285
+    | 92.9 | 13 | R |
+
+    | 29 | Annulus Mesh 1 | [37] | 2 | 89 | - | - | - | - | 5 | 0 | 0.05 | 91 | 98.9
+    | 7 | R |
+
+    | 30 | Hexagonal Tile | [37] | 2 | 98 | - | - | - | - | 5 | 0 | 0.05 | 169 | 98.0
+    | 12 | R |
+
+    | 31 | Truncated Cube | [37] | 3 | 98 | - | - | - | - | 6 | 2 | 0.05 | 72 | 100.0
+    | 6 | R |
+
+    | 32 | C60 Fullerene | [37] | 3 | 110 | - | - | - | - | 6 | 1 | 0.05 | 179 | 100.0
+    | 18 | R |
+
+    | 33 | Helix Ball | [49] | 3 | 132 | 6 | 115 | 98.5 | 1 | 6 | 0 | 0.20 | 18 |
+    100.0 | 5 | R |
+
+    | 34 | Annulus Mesh 2 | [37] | 2 | 161 | - | - | - | - | 5 | 3 | 0.05 | 106 |
+    100.0 | 131 | R |
+
+    | 35 | Lotus Mesh | [37] | 2 | 180 | - | - | - | - | 5 | 3 | 0.05 | 271 | 97.8
+    | 255 | R |
+
+    | 36 | Enneagonal Trapezohedron | [37] | 3 | 318 | - | - | - | - | - | - | - |
+    - | - | - | - |
+
+
+    Performance of the NAIVE solver is listed for comparison. For each origami, both
+    solvers are used at their optimal parameter settings (listed). Origami 10 is similar
+    to but not exactly the same as - the single scaffold origamis proposed in Ref[41].
+    Wireframe shapes (apart from Origami 33) were generated using default examples
+    in the ATHENA software[37] (with 42 bp edges). Sequences used were those output
+    by the ATHENA software. For the other origamis, the published staple and scaffold
+    sequences were used. NAIVE solver performance is reported as d(g, r) = dmin, where
+    dmin is the minimum distance between the origami shape and the origami shape.
+    SP% = percent staples placed (but not all staples may be routed correctly); Walk(s)
+    = Approx solver running time (seconds) on a modern CPU using the optimal parameter
+    settings listed. Computational time to find optimal parameters is not taken into
+    account. Vs. = Best algorithm for reverse engineering origami shape in terms of
+    minimum d(g, r) achieved: (R)EVNANO, (N)AIVE or = (equal performance). Rows with
+    ''-'' entries signify that the origami could not be reverse engineered by the
+    respective solver.'
+  - '[PAGE 6]
+
+
+    differences existed when reverse engineering contact maps for 2D or 3D designs.
+
+
+    By contrast, Table 1 confirms that the NAIVE solver mentioned in the Introduction
+    is not robust for recovering an origami contact map from raw sequences. A contact
+    map could be reconstructed for only 44 % of staples tested, and in only 22 % of
+    origamis tested were $\ge$ 95 % of staples placed. Moreover, for every origami,
+    REVNANO consistently achieved an equal or lower base hamming distance ($d_{gt},
+    \tau$) to the ground truth contact map .
+
+
+    Note that in the above result statistics, ''percent staples placed'' is a crude
+    metric, as it simply reflects the total fraction of staples that were able to
+    be routed by a solver. Some of these staples may have been routed incorrectly.
+    Hamming distance is the most accurate metric to assess performance, but is less
+    intuitive.
+
+
+    In general, performance of REVNANO is sensitive to all three parameters of the
+    solver: minimum staple size $l_{min}$, competitor routes allowance $\kappa_{max}$,
+    and staple overlap tolerance $\beta$. Fig. 3 exhaustively characterises REVNANO
+    performance for all combinations of smiley face parameter space for $\mu_{min}
+    = 6$ bp. Parameter sensitivity typically varies significantly from origami to
+    origami, with optimal performance wells located at different positions in the
+    ($\alpha, \beta$) parameter space (see Supplementary Note 7 for examples). This
+    is because local sequence configurations are determined by multiple factors, such
+    as the particular origami scaffold and staple routing, as well as by the scaffold
+    sequence itself and its rotation. In general, origamis displaying the highest
+    parameter sensitivity are those with many short hybridising staple sections (e.g.
+    8 bp or less) and/or a scaffold sequence with many repeated sequence regions.
+    Conversely, origamis displaying low or no parameter sensitivity are those with
+    long staple staples (e.g. 16 bp) and/or a scaffold with minimal repeats. Note
+    that parameter $\alpha$ typically has a sweet spot range: when too low, not enough
+    competitor routing routes are considered, and when too high, too many routes from
+    staple routing trees; conversely, when $\alpha$ is too high, staple routing trees
+    contain a plethora of alternate staple routes and become either too large to construct,
+    or constraint propagation at Stage 1 cannot narrow down staple routes effectively.
+
+
+    While in the ideal case a grid search of parameters would be conducted to find
+    the optimal REVNANO parameter regime for a specific origami shape with specific
+    sequences, in practice default ''consensus'' parameters for raster and wireframe
+    shapes can be derived (Supplementary Note 3). These default parameters yield acceptable
+    REVNANO performance in most cases and are listed in Table 2. Moreover, the
+
+
+    # Table 3 REVNANO Consensus Parameters.
+
+
+    | Origami Type | $\mu_{min}$ (bp) | $\alpha$ (bp) | $\beta$ |
+
+    |---|---|---|---|
+
+    | Raster | 6 | 4 | 0.25-0.3 |
+
+    | Wireframe | 5 | 2 | 0.2-0.25 |
+
+
+    consensus parameters represent a good starting point for parameter tweaking.
+
+
+    It is instructive to now examine in detail some cases where REVNANO produces defective
+    solutions, or fails to produce a solution at all, in order to better understand
+    the features and limitations of this solver.
+
+
+    # 3.2. Cause of minor defects
+
+
+    The smiley face reverse engineered in Fig. 2 ends up with five different minor
+    defects (Fig. 2) which become evident when the recovered staple routings are super-imposed
+    on the proper scaffold routing.
+
+
+    The defects are caused by the following reasons:
+
+
+    +   • In defect (1), the teal coloured staple is meant to crossover after 16 bases
+    to pinch a loop of the M13 scaffold closed under the smiley face. However, this
+    staple is actually complementary with the scaffold after the designed crossover
+    point for 1 more base into the loop. Hence, sequence matching the staple (staple
+    5 to 3) with the scaffold causes the staple to split 17-15 instead of 16-16. This
+    is not picked up by Stage 3 overlap detection because the overstap has not caused
+    an overlap.
+
+
+    +   • In defects (2) and (3), an independent ''C'' shaped edge staple should be
+    hybridised at each of these locations. Instead a single staple incorrectly bridges
+    both of the locations. Instead a single staple. This happens because of the following
+    chain of events. The staple meant to be (3), referred to as staple (3) in the
+    final REVNANO solution, does not compete with staple (1) for scaffold binding
+    in its SRT because of sequence matching overhang. The designed crossover point
+    of this 12nt staple is 6-6, but the staple actually remains complementary to the
+    scaffold 2nt after the crossover point. Hence sequence matching splits staple
+    (3) as 8-4 and the second section fails to be placed since 4
+
+
+    ![](img/cb29321322e4407ba344c4a9da29f00c_6_0.png)
+
+
+    ![](img/cb29321322e4407ba344c4a9da29f00c_6_1.png)
+
+
+    Fig. 3. REVNANO Solver Parameter Sensitivity. Heatmap shows regions of the REVNANO
+    parameter space ($\mu_{min} = 6$bp, $\alpha, \beta$) where reverse engineering
+    of the Rothemund Smiley[25] contact map is most effective in terms of total number
+    of staples placed. REVNANO running in deterministic staple placement mode. Smiles
+    1 and 2 (right) show how staple placement differs at ($\alpha = 10$ bp, $\beta
+    = 0.05$) and ($\alpha = 0$ bp, $\beta = 0.6$) parameter points, respectively.
+    White space at the top of the heatmap represents parameter points terminating
+    in a REVNANO error condition. E2 = Not enough staples placed to perform reliable
+    shortest-path calculations; E4 = Unresolvable 3-staple overlap exists. See Supplementary
+    Note 7 for ($\mu_{min} = 5$bp, $\alpha, \beta$) case, and REVNANO run times for
+    each parameter combination.'
+  md: '
+
+
+    each base individually and representing both strands of each helix) and also ensures
+    that DNA helices are displayed as straight lines in the geometric guide schematic.
+    In particular, we found the Python implementation networkx.drawing.layout.kamada_kawai_layout()
+    to be a good candidate for producing robust geometric layouts in both 2- and 3-dimensions,
+    starting from a circular configuration of graph nodes.
+
+
+    The geometric layout of graph D is then put into a further graph-layout physics
+    engine[35,36] where small repulsive forces are defined between graph nodes. This
+    latter engine helps to resolve any remaining graph edge crossing, and allows interactive
+    translation, rotation and zooming of the graph on an HTML page. It also provides
+    a reactive physics-based response to node dragging which can be used to manually
+    disentangle parts of a design.
+
+
+    Finally, we developed a general algorithm AMBIG which uses the graph D to quantify
+    by how much each Holliday junction or half-crossover junction on the origami can
+    move and still retain sequence complementarity with the scaffold. On the guide
+    schematic, AMBIG explicitly highlights which junctions are ambiguous and may not
+    be properly placed by the solver, and which junctions are non-ambiguous.
+
+
+    immovable and are hence correctly placed. If all junctions are immovable and hence
+    information loss l2 = 0 in Fig. 1a.
+
+
+    ## 3. Results
+
+
+    ### 3.1. REVNANO performance
+
+
+    We first evaluated the performance of the REVNANO solver over a heterogeneous
+    test set of 36 origamis, comprising 17 raster origamis made on hexagonal or square
+    grids in cadnano[12] or scadnano[15], and 18 wireframe origamis routed by the
+    ATHENA software[37]. Overall, 25 origami designs were 2-dimensional and 11 designs
+    were 3-dimensional. All origamis tested were DNA origami, except for one hybrid
+    origami with RNA scaffold and DNA staples (Origami 1).
+
+
+    Table 1 shows that, under optimal parameter settings, REVNANO could reverse engineer
+    an approximate contact map for 94 % of origamis tested. Further, for 78 % of origamis
+    all 100 % of staples could be routed, whereas for 91 % of origamis 100 % of staples
+    routed. Worst case performance was observed for Origami 9 (Membrane Nanopore)
+    with 83.7 % of staples routed. As expected, no significant differences existed
+    when reverse engineering contact maps for 2D or 3D designs.
+
+
+    ### Table 1 REVNANO Solver Performance on 36 Origami Test Set.
+
+
+    | ID | Raster Origami | Ref | Dim | Staples | \(\mu_{min}\) | d(g, r) | SP% |
+    Walk(s) | \(\mu_{min}\) | \(\sigma\) | \(\beta\) | d(g, r) | SP% | Walk(s) | Vs.
+    |
+
+    |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+
+    | 1 | RNA/DNA Hybrid Triangle | [24] | 2 | 22 | 6 | 16 | 100.00 | < 1 | 6 | 0
+    | 0.10 | 16 | 100.00 | < 1 | = |
+
+    | 2 | Mini Four Finger | [38] | 2 | 24 | 6 | 6 | 100.0 | < 1 | 6 | 0 | 0.05 |
+    6 | 100.0 | < 1 | = |
+
+    | 3 | Honeycomb | [39] | 3 | 45 | 5 | 459 | 77.8 | < 1 | 6 | 1 | 0.30 | 332 |
+    84.4 | < 1 | R |
+
+    | 4 | Mini Triangle | [40] | 2 | 66 | 6 | 308 | 87.9 | < 1 | 6 | 1 | 0.05 | 30
+    | 100.0 | 1 | R |
+
+    | 5 | DeBruijn Sequence Square | [41] | 2 | 70 | 6 | 44 | 100.0 | < 1 | 6 | 0
+    | 0.05 | 44 | 100.0 | 1 | = |
+
+    | 6 | p7560 Rectangle | [31] | 2 | 99 | 6 | 2 | 100.0 | < 1 | 6 | 0 | 0.05 | 2
+    | 100.0 | 1 | = |
+
+    | 7 | Helix Bundle | [39] | 3 | 96 | - | - | - | - | 5 | 2 | 0.45 | 136 | 96.9
+    | 20 | R |
+
+    | 8 | Fivewell Plate | [42] | 2 | 158 | - | - | - | - | 6 | 6 | 0.30 | 100 | 100.0
+    | 272 | R |
+
+    | 9 | Membrane Nanopore | [43] | 3 | 172 | - | 2366 | 66.3 | 5 | 6 | 1 | 0.25
+    | 1275 | 83.7 | 140 | R |
+
+    | 10 | Single Staple Loop | [44] | 2 | 135 | 6 | 2 | 100.0 | 1 | 6 | 0 | 0.05
+    | 2 | 100.0 | 1 | = |
+
+    | 11 | DNA Tetrahedron | [45] | 2 | 222 | - | - | - | - | 6 | 3 | 0.55 | 174 |
+    95.5 | 71 | R |
+
+    | 12 | Rothemund Rectangle | [25] | 2 | 226 | - | - | - | - | 6 | 3 | 0.25 | 126
+    | 100.0 | 65 | R |
+
+    | 13 | Rectangle Variant | [46] | 2 | 226 | - | - | - | - | 6 | 3 | 0.30 | 114
+    | 100.0 | 57 | R |
+
+    | 14 | Small Moon | [47] | 2 | 234 | - | - | - | - | 5 | 2 | 0.10 | 285 | 98.6
+    | 367 | R |
+
+    | 15 | Rectangular Smile | [42] | 2 | 243 | - | - | - | - | 5 | 2 | 0.15 | 172
+    | 99.2 | 139 | R |
+
+    | 16 | Rothemund Star | [25] | 2 | 244 | - | - | - | - | 6 | 4 | 0.45 | 116 |
+    99.6 | 110 | R |
+
+    | 17 | Capsule | [48] | 3 | 264 | - | - | - | - | - | - | - | - | - | - | - |
+
+    | ID | Wireframe Origami | Ref | Dim | Staples | \(\mu_{min}\) | d(g, r) | SP%
+    | Walk(s) | \(\mu_{min}\) | \(\sigma\) | \(\beta\) | d(g, r) | SP% | Walk(s) |
+    Vs. |
+
+    |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+
+    | 18 | Triangle | [37] | 2 | 7 | 6 | 46 | 85.7 | < 1 | 5 | 0 | 0.05 | 8 | 100.0
+    | < 1 | R |
+
+    | 19 | Square | [37] | 2 | 8 | 6 | 6 | 100.0 | < 1 | 6 | 0 | 0.05 | 6 | 100.0
+    | < 1 | = |
+
+    | 20 | Tetrahedron | [37] | 2 | 10 | 6 | 10 | 100.0 | < 1 | 6 | 0 | 0.05 | 6 |
+    100.0 | < 1 | = |
+
+    | 21 | Tetrahedron | [37] | 3 | 13 | 5 | 141 | 76.9 | < 1 | 5 | 0 | 0.05 | 4 |
+    100.0 | < 1 | R |
+
+    | 22 | Triangle Mesh | [37] | 2 | 22 | 5 | 168 | 77.3 | < 1 | 5 | 0 | 0.05 | 35
+    | 95.5 | < 1 | R |
+
+    | 23 | Cube | [37] | 3 | 28 | 5 | 502 | 56.0 | < 1 | 5 | 0 | 0.05 | 66 | 100.0
+    | < 1 | R |
+
+    | 24 | Square Mesh | [37] | 2 | 38 | 6 | 443 | 76.3 | < 1 | 5 | 0 | 0.05 | 6 |
+    97.4 | 1 | R |
+
+    | 25 | Dodecahedron | [37] | 3 | 59 | - | - | - | - | 5 | 0 | 0.10 | 188 | 96.6
+    | 3 | R |
+
+    | 26 | Icosahedron | [37] | 3 | 64 | - | - | - | - | 5 | 2 | 0.15 | 355 | 89.1
+    | 4 | R |
+
+    | 27 | Square Mesh 1 | [37] | 2 | 82 | - | - | - | - | 5 | 4 | 0.05 | 284 | 92.7
+    | 78 | R |
+
+    | 28 | Rectangular Mesh 1 | [37] | 2 | 84 | - | - | - | - | 5 | 2 | 0.05 | 285
+    | 92.9 | 13 | R |
+
+    | 29 | Annulus Mesh 1 | [37] | 2 | 89 | - | - | - | - | 5 | 0 | 0.05 | 91 | 98.9
+    | 7 | R |
+
+    | 30 | Hexagonal Tile | [37] | 2 | 98 | - | - | - | - | 5 | 0 | 0.05 | 169 | 98.0
+    | 12 | R |
+
+    | 31 | Truncated Cube | [37] | 3 | 98 | - | - | - | - | 6 | 2 | 0.05 | 72 | 100.0
+    | 6 | R |
+
+    | 32 | C60 Fullerene | [37] | 3 | 110 | - | - | - | - | 6 | 1 | 0.05 | 179 | 100.0
+    | 18 | R |
+
+    | 33 | Helix Ball | [49] | 3 | 132 | 6 | 115 | 98.5 | 1 | 6 | 0 | 0.20 | 18 |
+    100.0 | 5 | R |
+
+    | 34 | Annulus Mesh 2 | [37] | 2 | 161 | - | - | - | - | 5 | 3 | 0.05 | 106 |
+    100.0 | 131 | R |
+
+    | 35 | Lotus Mesh | [37] | 2 | 180 | - | - | - | - | 5 | 3 | 0.05 | 271 | 97.8
+    | 255 | R |
+
+    | 36 | Enneagonal Trapezohedron | [37] | 3 | 318 | - | - | - | - | - | - | - |
+    - | - | - | - |
+
+
+    Performance of the NAIVE solver is listed for comparison. For each origami, both
+    solvers are used at their optimal parameter settings (listed). Origami 10 is similar
+    to but not exactly the same as - the single scaffold origamis proposed in Ref[41].
+    Wireframe shapes (apart from Origami 33) were generated using default examples
+    in the ATHENA software[37] (with 42 bp edges). Sequences used were those output
+    by the ATHENA software. For the other origamis, the published staple and scaffold
+    sequences were used. NAIVE solver performance is reported as d(g, r) = dmin, where
+    dmin is the minimum distance between the origami shape and the origami shape.
+    SP% = percent staples placed (but not all staples may be routed correctly); Walk(s)
+    = Approx solver running time (seconds) on a modern CPU using the optimal parameter
+    settings listed. Computational time to find optimal parameters is not taken into
+    account. Vs. = Best algorithm for reverse engineering origami shape in terms of
+    minimum d(g, r) achieved: (R)EVNANO, (N)AIVE or = (equal performance). Rows with
+    ''-'' entries signify that the origami could not be reverse engineered by the
+    respective solver.
+
+
+    By contrast, Table 1 confirms that the NAIVE solver mentioned in the Introduction
+    is not robust for recovering an origami contact map from raw sequences. A contact
+    map could be reconstructed for only 44 % of staples tested, and in only 22 % of
+    origamis tested were $\ge$ 95 % of staples placed. Moreover, for every origami,
+    REVNANO consistently achieved an equal or lower base hamming distance ($d_{gt},
+    \tau$) to the ground truth contact map.
+
+
+    Note that in the above result statistics, ''percent staples placed'' is a crude
+    metric, as it simply reflects the total fraction of staples that were able to
+    be routed by a solver. Some of these staples may have been routed incorrectly.
+    Hamming distance is the most accurate metric to assess performance, but is less
+    intuitive.
+
+
+    In general, performance of REVNANO is sensitive to all three parameters of the
+    solver: minimum staple size $l_{min}$, competitor routes allowance $\kappa_{max}$,
+    and staple overlap tolerance $\beta$. Fig. 3 exhaustively characterises REVNANO
+    performance for all combinations of smiley face parameter space for $\mu_{min}
+    = 6$ bp. Parameter sensitivity typically varies significantly from origami to
+    origami, with optimal performance wells located at different positions in the
+    ($\alpha, \beta$) parameter space (see Supplementary Note 7 for examples). This
+    is because local sequence configurations are determined by multiple factors, such
+    as the particular origami scaffold and staple routing, as well as by the scaffold
+    sequence itself and its rotation. In general, origamis displaying the highest
+    parameter sensitivity are those with many short hybridising staple sections (e.g.
+    8 bp or less) and/or a scaffold sequence with many repeated sequence regions.
+    Conversely, origamis displaying low or no parameter sensitivity are those with
+    long staple staples (e.g. 16 bp) and/or a scaffold with minimal repeats. Note
+    that parameter $\alpha$ typically has a sweet spot range: when too low, not enough
+    competitor routing routes are considered, and when too high, too many routes from
+    staple routing trees; conversely, when $\alpha$ is too high, staple routing trees
+    contain a plethora of alternate staple routes and become either too large to construct,
+    or constraint propagation at Stage 1 cannot narrow down staple routes effectively.
+
+
+    While in the ideal case a grid search of parameters would be conducted to find
+    the optimal REVNANO parameter regime for a specific origami shape with specific
+    sequences, in practice default ''consensus'' parameters for raster and wireframe
+    shapes can be derived (Supplementary Note 3). These default parameters yield acceptable
+    REVNANO performance in most cases and are listed in Table 2. Moreover, the
+
+
+    ### Table 3 REVNANO Consensus Parameters.
+
+
+    | Origami Type | $\mu_{min}$ (bp) | $\alpha$ (bp) | $\beta$ |
+
+    |---|---|---|---|
+
+    | Raster | 6 | 4 | 0.25-0.3 |
+
+    | Wireframe | 5 | 2 | 0.2-0.25 |
+
+
+    consensus parameters represent a good starting point for parameter tweaking.
+
+
+    It is instructive to now examine in detail some cases where REVNANO produces defective
+    solutions, or fails to produce a solution at all, in order to better understand
+    the features and limitations of this solver.
+
+
+    ### 3.2. Cause of minor defects
+
+
+    The smiley face reverse engineered in Fig. 2 ends up with five different minor
+    defects (Fig. 2) which become evident when the recovered staple routings are super-imposed
+    on the proper scaffold routing.
+
+
+    The defects are caused by the following reasons:
+
+
+    - In defect (1), the teal coloured staple is meant to crossover after 16 bases
+    to pinch a loop of the M13 scaffold closed under the smiley face. However, this
+    staple is actually complementary with the scaffold after the designed crossover
+    point for 1 more base into the loop. Hence, sequence matching the staple (staple
+    5 to 3) with the scaffold causes the staple to split 17-15 instead of 16-16. This
+    is not picked up by Stage 3 overlap detection because the overstap has not caused
+    an overlap.
+
+
+    - In defects (2) and (3), an independent ''C'' shaped edge staple should be hybridised
+    at each of these locations. Instead a single staple incorrectly bridges both of
+    the locations. This happens because of the following chain of events. The staple
+    meant to be (3), referred to as staple (3) in the final REVNANO solution, does
+    not compete with staple (1) for scaffold binding in its SRT because of sequence
+    matching overhang. The designed crossover point of this 12nt staple is 6-6, but
+    the staple actually remains complementary to the scaffold 2nt after the crossover
+    point. Hence sequence matching splits staple (3) as 8-4 and the second section
+    fails to be placed since 4
+
+
+    ![](img/cb29321322e4407ba344c4a9da29f00c_6_0.png)
+
+
+    ![](img/cb29321322e4407ba344c4a9da29f00c_6_1.png)
+
+
+    Fig. 3. REVNANO Solver Parameter Sensitivity. Heatmap shows regions of the REVNANO
+    parameter space ($\mu_{min} = 6$ bp, $\alpha, \beta$) where reverse engineering
+    of the Rothemund Smiley[25] contact map is most effective in terms of total number
+    of staples placed. REVNANO running in deterministic staple placement mode. Smiles
+    1 and 2 (right) show how staple placement differs at ($\alpha = 10$ bp, $\beta
+    = 0.05$) and ($\alpha = 0$ bp, $\beta = 0.6$) parameter points, respectively.
+    White space at the top of the heatmap represents parameter points terminating
+    in a REVNANO error condition. E2 = Not enough staples placed to perform reliable
+    shortest-path calculations; E4 = Unresolvable 3-staple overlap exists. See Supplementary
+    Note 7 for ($\mu_{min} = 5$ bp, $\alpha, \beta$) case, and REVNANO run times for
+    each parameter combination.
+
+
+    '
+  mdcn: '
+
+
+    逐个碱基并表示每个螺旋的两条链) 并且还确保 DNA 螺旋在几何指南示意图中显示为直线。特别是，我们发现 Python 实现 networkx.drawing.layout.kamada_kawai_layout()
+    是生成 2 维和 3 维稳健几何布局的良好候选方案，起始于图节点的圆形配置。
+
+
+    然后将图 D 的几何布局放入进一步的图布局物理引擎[35,36]中，在图节点之间定义小的排斥力。后者引擎有助于解决任何剩余的图边缘交叉，并允许在 HTML
+    页面上对图进行交互式平移、旋转和缩放。它还对节点拖拽提供基于物理的响应式反馈，可用于手动解开设计的部分。
+
+
+    最后，我们开发了一个通用算法 AMBIG，它使用图 D 来量化折纸上的每个 Holliday 连接点或半交叉连接点可以移动多少，同时仍保留与支架的序列互补性。在指南示意图中，AMBIG
+    明确突出显示哪些连接点是歧义的且可能无法由求解器正确放置，以及哪些连接点是非歧义的。
+
+
+    不可移动，因此已正确放置。如果所有连接点均不可移动，因此信息损失 l2 = 0，如图 1a 所示。
+
+
+    ## 3. 结果
+
+
+    ### 3.1. REVNANO 性能
+
+
+    我们首先在 36 个折纸的异构测试集上评估了 REVNANO 求解器的性能，其中包括 17 个在 cadnano[12] 或 scadnano[15] 中基于六边形或方形网格制作的栅格折纸，以及
+    18 个由 ATHENA 软件[37] 布线的线框折纸。总体而言，25 个折纸设计为二维，11 个设计为三维。所有测试的折纸均为 DNA 折纸，除了一个带有
+    RNA 支架和 DNA 钻线的混合折纸（折纸 1）。
+
+
+    表 1 显示，在最佳参数设置下，REVNANO 能够为 94% 的测试折纸反向工程近似接触图。此外，对于 78% 的折纸，所有 100% 的钻线均可布线，而对于
+    91% 的折纸，100% 的钻线已布线。最差情况性能出现在折纸 9（膜纳米孔）上，布线了 83.7% 的钻线。如预期，在对 2D 或 3D 设计进行接触图反向工程时，不存在显著差异。
+
+
+    ### 表 1 36 个折纸测试集上的 REVNANO 求解器性能。
+
+
+    | ID | 栅格折纸 | 参考 | 维度 | 钻线 | \(\mu_{min}\) | d(g, r) | SP% | Walk(s) | \(\mu_{min}\)
+    | \(\sigma\) | \(\beta\) | d(g, r) | SP% | Walk(s) | 优劣 |
+
+    |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+
+    | 1 | RNA/DNA 混合三角形 | [24] | 2 | 22 | 6 | 16 | 100.00 | < 1 | 6 | 0 | 0.10 | 16
+    | 100.00 | < 1 | = |
+
+    | 2 | 迷你四指 | [38] | 2 | 24 | 6 | 6 | 100.0 | < 1 | 6 | 0 | 0.05 | 6 | 100.0 |
+    < 1 | = |
+
+    | 3 | 蜂窝 | [39] | 3 | 45 | 5 | 459 | 77.8 | < 1 | 6 | 1 | 0.30 | 332 | 84.4 |
+    < 1 | R |
+
+    | 4 | 迷你三角形 | [40] | 2 | 66 | 6 | 308 | 87.9 | < 1 | 6 | 1 | 0.05 | 30 | 100.0
+    | 1 | R |
+
+    | 5 | DeBruijn 序列正方形 | [41] | 2 | 70 | 6 | 44 | 100.0 | < 1 | 6 | 0 | 0.05 | 44
+    | 100.0 | 1 | = |
+
+    | 6 | p7560 矩形 | [31] | 2 | 99 | 6 | 2 | 100.0 | < 1 | 6 | 0 | 0.05 | 2 | 100.0
+    | 1 | = |
+
+    | 7 | 螺旋束 | [39] | 3 | 96 | - | - | - | - | 5 | 2 | 0.45 | 136 | 96.9 | 20 | R
+    |
+
+    | 8 | 五孔板 | [42] | 2 | 158 | - | - | - | - | 6 | 6 | 0.30 | 100 | 100.0 | 272
+    | R |
+
+    | 9 | 膜纳米孔 | [43] | 3 | 172 | - | 2366 | 66.3 | 5 | 6 | 1 | 0.25 | 1275 | 83.7
+    | 140 | R |
+
+    | 10 | 单钻线环 | [44] | 2 | 135 | 6 | 2 | 100.0 | 1 | 6 | 0 | 0.05 | 2 | 100.0 |
+    1 | = |
+
+    | 11 | DNA 四面体 | [45] | 2 | 222 | - | - | - | - | 6 | 3 | 0.55 | 174 | 95.5 |
+    71 | R |
+
+    | 12 | Rothemund 矩形 | [25] | 2 | 226 | - | - | - | - | 6 | 3 | 0.25 | 126 | 100.0
+    | 65 | R |
+
+    | 13 | 矩形变体 | [46] | 2 | 226 | - | - | - | - | 6 | 3 | 0.30 | 114 | 100.0 | 57
+    | R |
+
+    | 14 | 小月亮 | [47] | 2 | 234 | - | - | - | - | 5 | 2 | 0.10 | 285 | 98.6 | 367
+    | R |
+
+    | 15 | 矩形微笑 | [42] | 2 | 243 | - | - | - | - | 5 | 2 | 0.15 | 172 | 99.2 | 139
+    | R |
+
+    | 16 | Rothemund 星形 | [25] | 2 | 244 | - | - | - | - | 6 | 4 | 0.45 | 116 | 99.6
+    | 110 | R |
+
+    | 17 | 胶囊 | [48] | 3 | 264 | - | - | - | - | - | - | - | - | - | - | - |
+
+    | ID | 线框折纸 | 参考 | 维度 | 钻线 | \(\mu_{min}\) | d(g, r) | SP% | Walk(s) | \(\mu_{min}\)
+    | \(\sigma\) | \(\beta\) | d(g, r) | SP% | Walk(s) | 优劣 |
+
+    |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+
+    | 18 | 三角形 | [37] | 2 | 7 | 6 | 46 | 85.7 | < 1 | 5 | 0 | 0.05 | 8 | 100.0 | <
+    1 | R |
+
+    | 19 | 正方形 | [37] | 2 | 8 | 6 | 6 | 100.0 | < 1 | 6 | 0 | 0.05 | 6 | 100.0 | <
+    1 | = |
+
+    | 20 | 四面体 | [37] | 2 | 10 | 6 | 10 | 100.0 | < 1 | 6 | 0 | 0.05 | 6 | 100.0 |
+    < 1 | = |
+
+    | 21 | 四面体 | [37] | 3 | 13 | 5 | 141 | 76.9 | < 1 | 5 | 0 | 0.05 | 4 | 100.0 |
+    < 1 | R |
+
+    | 22 | 三角形网格 | [37] | 2 | 22 | 5 | 168 | 77.3 | < 1 | 5 | 0 | 0.05 | 35 | 95.5
+    | < 1 | R |
+
+    | 23 | 立方体 | [37] | 3 | 28 | 5 | 502 | 56.0 | < 1 | 5 | 0 | 0.05 | 66 | 100.0
+    | < 1 | R |
+
+    | 24 | 正方形网格 | [37] | 2 | 38 | 6 | 443 | 76.3 | < 1 | 5 | 0 | 0.05 | 6 | 97.4
+    | 1 | R |
+
+    | 25 | 十二面体 | [37] | 3 | 59 | - | - | - | - | 5 | 0 | 0.10 | 188 | 96.6 | 3 |
+    R |
+
+    | 26 | 二十面体 | [37] | 3 | 64 | - | - | - | - | 5 | 2 | 0.15 | 355 | 89.1 | 4 |
+    R |
+
+    | 27 | 正方形网格 1 | [37] | 2 | 82 | - | - | - | - | 5 | 4 | 0.05 | 284 | 92.7 | 78
+    | R |
+
+    | 28 | 矩形网格 1 | [37] | 2 | 84 | - | - | - | - | 5 | 2 | 0.05 | 285 | 92.9 | 13
+    | R |
+
+    | 29 | 环形网格 1 | [37] | 2 | 89 | - | - | - | - | 5 | 0 | 0.05 | 91 | 98.9 | 7 |
+    R |
+
+    | 30 | 六边形瓷砖 | [37] | 2 | 98 | - | - | - | - | 5 | 0 | 0.05 | 169 | 98.0 | 12
+    | R |
+
+    | 31 | 截角立方体 | [37] | 3 | 98 | - | - | - | - | 6 | 2 | 0.05 | 72 | 100.0 | 6 |
+    R |
+
+    | 32 | C60 富勒烯 | [37] | 3 | 110 | - | - | - | - | 6 | 1 | 0.05 | 179 | 100.0 |
+    18 | R |
+
+    | 33 | 螺旋球 | [49] | 3 | 132 | 6 | 115 | 98.5 | 1 | 6 | 0 | 0.20 | 18 | 100.0 |
+    5 | R |
+
+    | 34 | 环形网格 2 | [37] | 2 | 161 | - | - | - | - | 5 | 3 | 0.05 | 106 | 100.0 |
+    131 | R |
+
+    | 35 | 莲花网格 | [37] | 2 | 180 | - | - | - | - | 5 | 3 | 0.05 | 271 | 97.8 | 255
+    | R |
+
+    | 36 | 九边梯形体 | [37] | 3 | 318 | - | - | - | - | - | - | - | - | - | - | - |
+
+
+    为进行比较，列出了 NAIVE 求解器的性能。对于每个折纸，两个求解器均在其最佳参数设置（已列出）下使用。折纸 10 与 Ref[41] 中提出的单支架折纸相似，但不完全相同。线框形状（折纸
+    33 除外）使用 ATHENA 软件[37] 中的默认示例生成（边长为 42 bp）。使用的序列是 ATHENA 软件输出的序列。对于其他折纸，使用了公布的钻线和支架序列。NAIVE
+    求解器性能报告为 d(g, r) = dmin，其中 dmin 是折纸形状与折纸形状之间的最小距离。SP% = 放置的钻线百分比（但并非所有钻线都可能正确布线）；Walk(s)
+    = 在现代 CPU 上使用所列最佳参数设置的近似求解器运行时间（秒）。未计入寻找最佳参数的计算时间。优劣 = 根据达到的最小 d(g, r) 进行折纸形状反向工程的最佳算法：(R)EVNANO、(N)AIVE
+    或 =（性能相等）。带有 ''-'' 条目的行表示相应的求解器无法对折纸进行反向工程。
+
+
+    相比之下，表 1 确认引言中提到的 NAIVE 求解器对于从原始序列恢复折纸接触图并不稳健。仅对 44% 的测试钻线重建了接触图，且仅在 22% 的测试折纸中放置了
+    $\ge$ 95% 的钻线。此外，对于每个折纸，REVNANO 始终实现了与地面真实接触图相等或更低的碱基汉明距离 ($d_{gt}, \tau$)。
+
+
+    请注意，在上述结果统计中，“放置的钻线百分比”是一个粗略的指标，因为它仅反映了求解器能够布线的钻线总比例。其中一些钻线可能布线错误。汉明距离是评估性能最准确的指标，但不够直观。
+
+
+    一般来说，REVNANO 的性能对求解器的所有三个参数都敏感：最小钻线尺寸 $l_{min}$、竞争路由容纳量 $\kappa_{max}$ 和钻线重叠容忍度
+    $\beta$。图 3 详细表征了 $\mu_{min} = 6$ bp 时微笑面参数空间所有组合的 REVNANO 性能。参数敏感性通常因折纸而异，最佳性能谷位于
+    ($\alpha, \beta$) 参数空间的不同位置（示例见补充注释 7）。这是因为局部序列配置由多种因素决定，例如特定的折纸支架和钻线布线，以及支架序列本身及其旋转。一般来说，参数敏感性最高的折纸是那些具有许多短杂交钻线片段（例如
+    8 bp 或更短）和/或具有许多重复序列区域的支架序列的折纸。相反，参数敏感性低或无参数敏感性的折纸是那些具有长钻线（例如 16 bp）和/或重复最少的支架的折纸。请注意，参数
+    $\alpha$ 通常有一个最佳范围：当太低时，考虑的竞争布线路由不足；当太高时，来自钻线布线树的路由过多；相反，当 $\alpha$ 太高时，钻线布线树包含大量替代钻线路由，变得要么太大无法构建，要么第
+    1 阶段的约束传播无法有效缩小钻线路由范围。
+
+
+    在理想情况下，将对参数进行网格搜索，以找到特定序列的特定折纸形状的最佳 REVNANO 参数范围；但在实践中，可以为栅格和线框形状推导默认“共识”参数（补充注释
+    3）。这些默认参数在大多数情况下可产生可接受的 REVNANO 性能，并列于表 2。此外，该
+
+
+    ### 表 3 REVNANO 共识参数。
+
+
+    | 折纸类型 | $\mu_{min}$ (bp) | $\alpha$ (bp) | $\beta$ |
+
+    |---|---|---|---|
+
+    | 栅格 | 6 | 4 | 0.25-0.3 |
+
+    | 线框 | 5 | 2 | 0.2-0.25 |
+
+
+    共识参数是参数调整的良好起点。
+
+
+    现在详细考察一些 REVNANO 产生有缺陷解或根本无法产生解的案例是有益的，以便更好地理解该求解器的特性和局限性。
+
+
+    ### 3.2. 小缺陷原因
+
+
+    图 2 中反向工程的微笑面最终出现五种不同的小缺陷（图 2），当恢复的钻线布线叠加在正确的支架布线上时，这些缺陷变得明显。
+
+
+    缺陷由以下原因引起：
+
+
+    - 在缺陷 (1) 中，青色钻线原本应在 16 个碱基后交叉，以在微笑面下捏合 M13 支架的一个环。然而，该钻线实际上在设计的交叉点之后与支架互补 1 个碱基，延伸至环内。因此，将钻线（钻线
+    5 到 3）与支架进行序列匹配会导致钻线分割为 17-15 而非 16-16。第 3 阶段的重叠检测未捕获此问题，因为过量钻线未导致重叠。
+
+
+    - 在缺陷 (2) 和 (3) 中，每个位置都应杂交一个独立的“C”形边缘钻线。相反，单个钻线错误地连接了这两个位置。这是因为以下一系列事件。原本应为 (3)
+    的钻线（在最终 REVNANO 解中称为钻线 (3)）由于序列匹配过hang，在其 SRT 中不与钻线 (1) 竞争支架结合。该 12nt 钻线的设计交叉点为
+    6-6，但该钻线实际上在交叉点后仍与支架互补 2nt。因此，序列匹配将钻线 (3) 分割为 8-4，第二部分无法放置，因为 4
+
+
+    ![](img/cb29321322e4407ba344c4a9da29f00c_6_0.png)
+
+
+    ![](img/cb29321322e4407ba344c4a9da29f00c_6_1.png)
+
+
+    图 3. REVNANO 求解器参数敏感性。热图显示了 REVNANO 参数空间（$\mu_{min} = 6$ bp, $\alpha, \beta$）中的区域，在该区域中，Rothemund
+    微笑面[25] 接触图的反向工程在放置的钻线总数方面最有效。REVNANO 在确定性钻线放置模式下运行。微笑 1 和 2（右侧）分别显示了在 ($\alpha
+    = 10$ bp, $\beta = 0.05$) 和 ($\alpha = 0$ bp, $\beta = 0.6$) 参数点处钻线放置的差异。热图顶部的空白区域表示以
+    REVNANO 错误条件终止的参数点。E2 = 放置的钻线不足以进行可靠的最短路径计算；E4 = 存在无法解决的 3 钻线重叠。有关 ($\mu_{min}
+    = 5$ bp, $\alpha, \beta$) 情况以及每个参数组合的 REVNANO 运行时间，请参见补充注释 7。
+
+
+    '
+  merge: 1
+- raw:
+  - '[PAGE 7]
+
+
+    < \(\mu_{min}\). However, staple (3) does have the bridge route in Fig. 2f in
+    its SRT. At iteration 1 in Fig. 2d, when the orange staple is forced to its closest
+    shortest path, staple (3) happens to collapse to a single route, which is the
+    latter incorrect bridge route, and it is placed. This staple placement prevents
+    incorrect bridge routes to be at (2) from binding.
+
+
+    +   • In defect (4), a 3-section staple is missing because it fails to have a
+    routing tree made at Stage 0. Meant to be split 8–16-8, this staple is split 9–18-9
+    by sequence matching overshoot and the final section of 5nt is too short to be
+    matched (5 < \(\mu_{min}\)). Obviously, no other alternative routes exist on the
+    scaffold for this particular staple, either.
+
+
+    +   • In defect (5), sequence matching overshoot (marked as red bases) causes
+    the axis of the Holliday junction to be skewed toward the right by 1 base. Skewed
+    Holiday junctions are in fact quite common place in the smiley face reconstruction
+    and they increase the base hamming distance d(g, x) error.
+
+
+    Generally speaking, all defects of this smiley face example can be attributed
+    to by-chance sequence matching overshoot at REVNANO Stage 0. In effect, this oversight
+    causes the constraint satisfaction problem to be improperly specified in the first
+    instance, i.e. some staples do not contain a correct route in their SRT. The final
+    defects are cascade effects from the original problem mis-specification. Sequence
+    matching overshoot is, however, an artefact implicit in and non-separable from
+    the sequence matching approach used by REVNANO. It can be concluded that a main
+    challenge of the REVNANO solver is to first set up a correct description of the
+    CSP problem which contains a final solution, rather than the process of actually
+    solving the problem.
+
+
+    # 3.3. Cause of reverse engineering failure
+
+
+    Table 1 shows two instances in the test set (Origamis 17 and 36) for which a contact
+    map cannot be reverse engineered under any REVNANO parameterisation.
+
+
+    The reason for REVNANO failing on Origami 17 (Capsule) is that this origami contains
+    an unusually high number of staples (87) with very short (i.e. 3 bp or less) hybridising
+    sections. When staple routing trees are built at Stage 0, either these staples
+    cannot be routed at all (since only sequence matches above \(\mu_{min}\) are allowed
+    in the SRT), or they are routed, but incorrectly, which in turn precludes other
+    staples from assuming their correct route. The overall result is that, under any
+    parameter setting, insufficient staples are placed in Stage 1 to allow reliable
+    shortest path calculations to be performed at Stage 2 and a poor result follows.
+    Many staples hybridising to the scaffold in a fashion insufficient to satisfy
+    REVNANO’s hybridising constraints can still not have a contact map derived even
+    when the scaffold sequence is changed for a repeat deficient order 7 DeBruijn
+    sequence[41]. Of the origamis with less than 95 % of staples placed by REVNANO
+    (e.g. Origamis 3, 9, 26, 27, 28), most have a notable proportion of staples with
+    extremely short hybridising sections.
+
+
+    REVNANO fails on Origami 36 (Enneagonal Trapezohedron) because this design features
+    an unusually long 15330nt scaffold (nearly twice as long as most other designs
+    tested) and the scaffold sequence additionally contains many repeated sequence
+    regions. Staples on this origami have fairly long hybridising sections (the majority
+    10 bp or more) and staple routing trees can be reliably constructed. However,
+    the difficulty here is that each staple has a particularly large number of possible
+    routes within the scaffold, because of regions of repeated sequence. Due to the
+    parameter regime (\(\mu_{min} = 6\)bp, \(\sigma = 5\)bp, \(\beta = 0.5\)) for
+    example, 98 % of staples have more than 1 route going into Stage 5, with an average
+    number of 135 routes per staple. On the upper limit, one staple has 7829 possible
+    scaffold routes. Such a high average number of routes per staple means that staple
+    footprints are very small or non-existent, and thus constraint propagation is
+    ineffective at Stage 1. Stage 2 subsequently raises the error that insufficient
+    staples are placed to allow reliable shortest path calculations and REVNANO terminates.
+    Interestingly, eliminating scaff
+
+
+    old repeats (by changing the scaffold sequence to an order 7 DeBruijn sequence
+    with no repeated regions of 7nt or more) does reduce potential staple routes and
+    allows recovery of a contact map for this origami.
+
+
+    Summarising the results so far, it can be rationalised that reduced REVNANO performance
+    or failure is correlated with the following origami features: (i) Origamis with
+    many staples containing very short (below \(\mu_{min}\) threshold) hybridising
+    sections causing staples to be routed incorrectly, or not routed at all; (ii)
+    Scaffold sequences with many repeated regions, leading to false positive staple
+    routes; (iii) Large origami designs (e.g. > 10000nt scaffold) where a longer scaffold
+    increases the total number of staple routes possible; (iv) Origami designs with
+    long ssDNA scaffold sections that permit untested yet incorrect staple routes;
+    (v) The use of sub-optimal REVNANO parameter settings.
+
+
+    Typical REVNANO solve time ranges from a few seconds up to 6 min on a single modern
+    CPU (with no optimisation of the underlying Python code). The main computational
+    burden is the construction of the staple routing trees at Stage 0. When \(\mu_{min}
+    = 5\)bp, staple routing trees are wider than when \(\mu_{min} = 6\)bp and Stage
+    0 time increases accordingly.
+
+
+    # 3.4. Origami guide schematics
+
+
+    Fig. 4 shows eight origamis reverse engineered through the full process of first
+    recovering a contact map and then creating a geometric guide schematic embedding
+    this connectivity. Note that all guide schematics in Fig. 4 are shown as static
+    images, but they are actually dynamic HTML pages where origami shapes can be zoomed,
+    rotated and re-arranged in 2D or 3D, and where mouse tooltip text provides part
+    identification and sequence information while moving over the schematic.
+
+
+    We found that guide schematics were generally intelligible for all reverse engineered
+    2D origamis and for small 3D wireframe origamis which formed compact shapes like
+    cubes and spheres (Fig. 4b and c).
+
+
+    Conversely, we observed that guide schematics for large raster 3D shapes, like
+    the Brick, 6-Helix Bundle, and Membrane Nanopore (Origamis 3, 7, and 9 respectively)
+    were not intelligible. Raster 3D shapes have many dense internal connections which
+    make it hard to discern staple routings, even with an interactive schematic. Also,
+    the layout task for the spring embedder is less constrained in 3-dimensions with
+    there being 2 extra degrees of freedom with respect to 2-dimensions. This extra
+    freedom tends to destroy the form of 3D shapes which are not tightly constrained
+    by their geometry. For the same reason, we found that omitted staples have a stronger
+    negative effect on reconstructed 3D schematics.
+
+
+    Generally, we found the spring embedding algorithm to have a graceful degradation
+    in geometric layout as staples were omitted from an origami design. However, for
+    two cases in 2-dimensions (Square Mesh and Hex Mesh 1) the spring embedder suddenly
+    shifted from a good layout at 100 % staples placed to a poor (locally optimal)
+    crossed layout at 93 % staples placed.
+
+
+    Overall, of 34 guide schematics reconstructed from the origami test set, 29 could
+    be judged of sufficient quality to assist the manual re-input of the origami design
+    into an origami CAD tool (see Supplementary Note 8).
+
+
+    One striking feature of geometry re-constructed by spring-layout is that the reticlinical
+    cells of an origami schematic have an inflated ''chicken wire'' appearance. This
+    is a result of the Kamada-Kawai spring layout algorithm trying to make the Euclidean
+    distance between nodes equal to the shortest path (Manhattan) distance. A similar
+    inflation effect is observed at the multi-arm junctions of the ATHENA wireframe
+    shapes. There likely exist solutions to restore more rectilinearity to the geometry
+    (see Discussion), but the original spring-layout does have the advantage that
+    holes naturally appear in spaces where only helix stacking interactions and not
+    base pair hydrogen bonding hold the structure in place. From a design perspective,
+    these areas can be useful to identify.'
+  md: '
+
+    \(\mu_{min}\). However, staple (3) does have the bridge route in Fig. 2f in its
+    SRT. At iteration 1 in Fig. 2d, when the orange staple is forced to its closest
+    shortest path, staple (3) happens to collapse to a single route, which is the
+    latter incorrect bridge route, and it is placed. This staple placement prevents
+    incorrect bridge routes to be at (2) from binding.
+
+
+    - In defect (4), a 3-section staple is missing because it fails to have a routing
+    tree made at Stage 0. Meant to be split 8–16-8, this staple is split 9–18-9 by
+    sequence matching overshoot and the final section of 5nt is too short to be matched
+    (5 < \(\mu_{min}\)). Obviously, no other alternative routes exist on the scaffold
+    for this particular staple, either.
+
+
+    - In defect (5), sequence matching overshoot (marked as red bases) causes the
+    axis of the Holliday junction to be skewed toward the right by 1 base. Skewed
+    Holliday junctions are in fact quite commonplace in the smiley face reconstruction
+    and they increase the base Hamming distance d(g, x) error.
+
+
+    Generally speaking, all defects of this smiley face example can be attributed
+    to by-chance sequence matching overshoot at REVNANO Stage 0. In effect, this oversight
+    causes the constraint satisfaction problem to be improperly specified in the first
+    instance, i.e. some staples do not contain a correct route in their SRT. The final
+    defects are cascade effects from the original problem mis-specification. Sequence
+    matching overshoot is, however, an artefact implicit in and non-separable from
+    the sequence matching approach used by REVNANO. It can be concluded that a main
+    challenge of the REVNANO solver is to first set up a correct description of the
+    CSP problem which contains a final solution, rather than the process of actually
+    solving the problem.
+
+
+    ## 3.3. Cause of reverse engineering failure
+
+
+    Table 1 shows two instances in the test set (Origamis 17 and 36) for which a contact
+    map cannot be reverse engineered under any REVNANO parameterisation.
+
+
+    The reason for REVNANO failing on Origami 17 (Capsule) is that this origami contains
+    an unusually high number of staples (87) with very short (i.e. 3 bp or less) hybridising
+    sections. When staple routing trees are built at Stage 0, either these staples
+    cannot be routed at all (since only sequence matches above \(\mu_{min}\) are allowed
+    in the SRT), or they are routed, but incorrectly, which in turn precludes other
+    staples from assuming their correct route. The overall result is that, under any
+    parameter setting, insufficient staples are placed in Stage 1 to allow reliable
+    shortest path calculations to be performed at Stage 2 and a poor result follows.
+    Many staples hybridising to the scaffold in a fashion insufficient to satisfy
+    REVNANO’s hybridising constraints can still not have a contact map derived even
+    when the scaffold sequence is changed for a repeat deficient order 7 De Bruijn
+    sequence[41]. Of the origamis with less than 95 % of staples placed by REVNANO
+    (e.g. Origamis 3, 9, 26, 27, 28), most have a notable proportion of staples with
+    extremely short hybridising sections.
+
+
+    REVNANO fails on Origami 36 (Enneagonal Trapezohedron) because this design features
+    an unusually long 15330nt scaffold (nearly twice as long as most other designs
+    tested) and the scaffold sequence additionally contains many repeated sequence
+    regions. Staples on this origami have fairly long hybridising sections (the majority
+    10 bp or more) and staple routing trees can be reliably constructed. However,
+    the difficulty here is that each staple has a particularly large number of possible
+    routes within the scaffold, because of regions of repeated sequence. Due to the
+    parameter regime (\(\mu_{min} = 6\)bp, \(\sigma = 5\)bp, \(\beta = 0.5\)) for
+    example, 98 % of staples have more than 1 route going into Stage 5, with an average
+    number of 135 routes per staple. On the upper limit, one staple has 7829 possible
+    scaffold routes. Such a high average number of routes per staple means that staple
+    footprints are very small or non-existent, and thus constraint propagation is
+    ineffective at Stage 1. Stage 2 subsequently raises the error that insufficient
+    staples are placed to allow reliable shortest path calculations and REVNANO terminates.
+    Interestingly, eliminating scaffold repeats (by changing the scaffold sequence
+    to an order 7 De Bruijn sequence with no repeated regions of 7nt or more) does
+    reduce potential staple routes and allows recovery of a contact map for this origami.
+
+
+    Summarising the results so far, it can be rationalised that reduced REVNANO performance
+    or failure is correlated with the following origami features: (i) Origamis with
+    many staples containing very short (below \(\mu_{min}\) threshold) hybridising
+    sections causing staples to be routed incorrectly, or not routed at all; (ii)
+    Scaffold sequences with many repeated regions, leading to false positive staple
+    routes; (iii) Large origami designs (e.g. > 10000nt scaffold) where a longer scaffold
+    increases the total number of staple routes possible; (iv) Origami designs with
+    long ssDNA scaffold sections that permit untested yet incorrect staple routes;
+    (v) The use of sub-optimal REVNANO parameter settings.
+
+
+    Typical REVNANO solve time ranges from a few seconds up to 6 min on a single modern
+    CPU (with no optimisation of the underlying Python code). The main computational
+    burden is the construction of the staple routing trees at Stage 0. When \(\mu_{min}
+    = 5\)bp, staple routing trees are wider than when \(\mu_{min} = 6\)bp and Stage
+    0 time increases accordingly.
+
+
+    ## 3.4. Origami guide schematics
+
+
+    Fig. 4 shows eight origamis reverse engineered through the full process of first
+    recovering a contact map and then creating a geometric guide schematic embedding
+    this connectivity. Note that all guide schematics in Fig. 4 are shown as static
+    images, but they are actually dynamic HTML pages where origami shapes can be zoomed,
+    rotated and re-arranged in 2D or 3D, and where mouse tooltip text provides part
+    identification and sequence information while moving over the schematic.
+
+
+    We found that guide schematics were generally intelligible for all reverse engineered
+    2D origamis and for small 3D wireframe origamis which formed compact shapes like
+    cubes and spheres (Fig. 4b and c).
+
+
+    Conversely, we observed that guide schematics for large raster 3D shapes, like
+    the Brick, 6-Helix Bundle, and Membrane Nanopore (Origamis 3, 7, and 9 respectively)
+    were not intelligible. Raster 3D shapes have many dense internal connections which
+    make it hard to discern staple routings, even with an interactive schematic. Also,
+    the layout task for the spring embedder is less constrained in 3-dimensions with
+    there being 2 extra degrees of freedom with respect to 2-dimensions. This extra
+    freedom tends to destroy the form of 3D shapes which are not tightly constrained
+    by their geometry. For the same reason, we found that omitted staples have a stronger
+    negative effect on reconstructed 3D schematics.
+
+
+    Generally, we found the spring embedding algorithm to have a graceful degradation
+    in geometric layout as staples were omitted from an origami design. However, for
+    two cases in 2-dimensions (Square Mesh and Hex Mesh 1) the spring embedder suddenly
+    shifted from a good layout at 100 % staples placed to a poor (locally optimal)
+    crossed layout at 93 % staples placed.
+
+
+    Overall, of 34 guide schematics reconstructed from the origami test set, 29 could
+    be judged of sufficient quality to assist the manual re-input of the origami design
+    into an origami CAD tool (see Supplementary Note 8).
+
+
+    One striking feature of geometry reconstructed by spring-layout is that the rectilinear
+    cells of an origami schematic have an inflated ''chicken wire'' appearance. This
+    is a result of the Kamada-Kawai spring layout algorithm trying to make the Euclidean
+    distance between nodes equal to the shortest path (Manhattan) distance. A similar
+    inflation effect is observed at the multi-arm junctions of the ATHENA wireframe
+    shapes. There likely exist solutions to restore more rectilinearity to the geometry
+    (see Discussion), but the original spring-layout does have the advantage that
+    holes naturally appear in spaces where only helix stacking interactions and not
+    base pair hydrogen bonding hold the structure in place. From a design perspective,
+    these areas can be useful to identify.
+
+    '
+  mdcn: '
+
+
+    \(\mu_{min}\)。但是，订书链（3）在其SRT中确实有图2f中的桥接路由。在图2d的迭代1中，当橙色订书链被强制到其最近的最短路径时，订书链（3）碰巧坍塌为单一路由，即后一个错误的桥接路由，并且被放置。这种订书链放置阻止了错误的桥接路由在（2）处结合。
+
+
+    - 在缺陷（4）中，一个3节订书链缺失，因为它在阶段0未能构建路由树。本应分割为8–16-8，但该订书链因序列匹配超调而被分割为9–18-9，且最后一节5nt太短无法匹配（5
+    < \(\mu_{min}\)）。显然，支架上对于这个特定的订书链也不存在其他替代路由。
+
+
+    - 在缺陷（5）中，序列匹配超调（标记为红色碱基）导致Holliday交叉的轴向右偏移1个碱基。偏斜的Holliday交叉在微笑脸重建中实际上非常常见，并且它们会增加碱基汉明距离d(g,
+    x)误差。
+
+
+    一般来说，这个微笑脸示例的所有缺陷都可归因于REVNANO阶段0中偶然发生的序列匹配超调。实际上，这种疏忽导致约束满足问题在最初未被正确指定，即某些订书链的SRT中不包含正确路由。最终缺陷是原始问题误指定的级联效应。然而，序列匹配超调是REVNANO所使用的序列匹配方法中固有且不可分离的工艺品。可以得出结论，REVNANO求解器的主要挑战首先是建立包含最终解的CSP问题的正确描述，而不是实际求解问题的过程。
+
+
+    ## 3.3. 逆向工程失败的原因
+
+
+    表1显示了测试集中的两个实例（折纸17和36），在任何REVNANO参数化下都无法逆向工程出接触图。
+
+
+    REVNANO在折纸17（胶囊）上失败的原因是，该折纸包含异常数量的订书链（87条），具有非常短的（即3 bp或更少）杂交段。在阶段0构建订书链路由树时，这些订书链要么根本无法路由（因为SRT中只允许高于\(\mu_{min}\)的序列匹配），要么被错误路由，进而阻止其他订书链采用其正确路由。总体结果是，在任何参数设置下，阶段1中放置的订书链不足以允许在阶段2进行可靠的最短路径计算，从而导致结果不佳。许多以无法满足REVNANO杂交约束的方式杂交到支架上的订书链，即使将支架序列更改为重复缺失的7阶De
+    Bruijn序列[41]，仍然无法推导出接触图。在REVNANO放置的订书链少于95%的折纸中（例如折纸3、9、26、27、28），大多数都有相当比例的订书链具有极短的杂交段。
+
+
+    REVNANO在折纸36（九边形梯形多面体）上失败，因为该设计具有异常长的15330nt支架（几乎是大多数其他测试设计的两倍长），且支架序列还包含许多重复序列区域。该折纸上的订书链具有相当长的杂交段（大多数为10
+    bp或更多），并且可以可靠地构建订书链路由树。然而，这里的困难在于，由于重复序列区域，每个订书链在支架内都有特别多的可能路由。例如，由于参数制度（\(\mu_{min}
+    = 6\)bp，\(\sigma = 5\)bp，\(\beta = 0.5\)），98%的订书链进入阶段5时拥有超过1条路由，每条订书链平均有135条路由。在上限上，一个订书链有7829条可能的支架路由。如此高的每条订书链平均路由数意味着订书链足迹非常小或不存在，因此阶段1中的约束传播无效。随后阶段2报告错误，指出放置的订书链不足以允许可靠的最短路径计算，REVNANO随即终止。有趣的是，消除支架重复（通过将支架序列更改为没有7nt或更长重复区域的7阶De
+    Bruijn序列）确实减少了潜在的订书链路由，并允许恢复该折纸的接触图。
+
+
+    迄今为止总结结果，可以合理地认为，REVNANO性能下降或失败与以下折纸特征相关：(i) 许多订书链包含非常短的（低于\(\mu_{min}\)阈值）杂交段的折纸，导致订书链被错误路由或根本无法路由；(ii)
+    包含许多重复区域的支架序列，导致错误的正订书链路由；(iii) 大型折纸设计（例如>10000nt支架），较长的支架增加了可能的订书链路由总数；(iv) 具有长单链DNA支架段的折纸设计，允许未经测试但错误的订书链路由；(v)
+    使用非最优的REVNANO参数设置。
+
+
+    典型的REVNANO求解时间在单个现代CPU上从几秒到6分钟不等（未对底层Python代码进行优化）。主要的计算负担是阶段0中订书链路由树的构建。当\(\mu_{min}
+    = 5\)bp时，订书链路由树比\(\mu_{min} = 6\)bp时更宽，阶段0时间相应增加。
+
+
+    ## 3.4. 折纸指导示意图
+
+
+    图4展示了八个折纸，它们经过了完整的逆向工程过程：首先恢复接触图，然后创建嵌入此连接性的几何指导示意图。请注意，图4中所有指导示意图均显示为静态图像，但它们实际上是动态HTML页面，其中折纸形状可以在2D或3D中缩放、旋转和重新排列，并且鼠标提示文本在移动到示意图上方时提供部件标识和序列信息。
+
+
+    我们发现，指导示意图对于所有逆向工程的2D折纸以及形成立方体和球体等紧凑形状的小型3D线框折纸通常都易于理解（图4b和c）。
+
+
+    相反，我们观察到，大型栅格3D形状（如Brick、6-螺旋束和膜纳米孔（分别为折纸3、7和9））的指导示意图不易理解。栅格3D形状有许多密集的内部连接，即使使用交互式示意图也难以辨别订书链路由。此外，弹簧嵌入器在3维中的布局任务约束较少，相对于2维多出2个自由度。这种额外的自由度往往会破坏那些不受其几何形状严格约束的3D形状的形式。出于同样的原因，我们发现遗漏的订书链对重建的3D示意图有更强的负面影响。
+
+
+    总的来说，我们发现弹簧嵌入算法在从折纸设计中省略订书链时，几何布局会优雅地退化。然而，对于两个2维情况（方形网格和六边形网格1），弹簧嵌入器突然从100%订书链放置时的良好布局转变为93%订书链放置时的差劲（局部最优）交叉布局。
+
+
+    总体而言，从折纸测试集中重建的34个指导示意图中，有29个被判定为质量足够好，可以协助将折纸设计手动重新输入到折纸CAD工具中（参见补充注释8）。
+
+
+    弹簧布局重建几何的一个显著特征是，折纸示意图中的直线单元具有膨胀的“鸡网”外观。这是Kamada-Kawai弹簧布局算法试图使节点间的欧几里得距离等于最短路径（曼哈顿）距离的结果。在ATHENA线框形状的多臂交汇处也观察到了类似的膨胀效应。可能存在恢复几何更多直线性的解决方案（参见讨论），但原始弹簧布局确实具有优势，即在仅由螺旋堆积相互作用而非碱基对氢键维持结构的空间中，孔洞会自然出现。从设计角度来看，这些区域可以用于识别。
+
+
+    '
+  merge: 0
+- raw:
+  - '[PAGE 8]
+
+
+    ![](img/cb29321322e4407ba344c4a9da29f00c_8_0.png)
+
+
+    Fig. 4. Example Origami Guide Schematics Reverse Engineered from Raw Scaffold
+    and Staple Sequence Lists. (a) Original origami schematics. Raw sequences derived
+    from these schematics were passed through the reverse engineering pipeline (Fig.
+    1b) using REVNANO with optimal parameter settings, to produce the following reconstructed
+    guide schematics: (b) 3D Ball in slats view, 100 % staples placed; (c) 3D Dodecahedron
+    in scaffold routing view, 96.6 % staples placed (purple arrows highlight regions
+    where staples omitted); (d) 2D Lotus Mesh in slats view, 97.8 % staples placed;
+    (e) 2D Rhombic Star in slats view, 99.6 % staples placed; (f) 2D Hexagonal Tile
+    in slats view, 98 % staples placed; (g) 2D Pentagon in slats view, 100 % staples
+    placed; (h) 2D Annulus Mesh 2 in slats view, 100 % staples placed; (i) 2D Firewall
+    Plate, 100 % staples placed and shown in sequence-ambiguous junctions view computed
+    by the AMBiG algorithm. Images shown in green represent the original raw. When
+    using the Firewall Plate guide schematic to re-enter the design into an origami
+    CAD tool, symmetry can be used to guess the missing positions of the missing staple
+    crossovers by looking at the positions of the unambiguous green crossovers. Guide
+    schematics for all other origamis in the test set of Table 1 are given in Supplementary
+    Note 8.
+
+
+    # 3.5. Effect of input sequence noise
+
+
+    Finally, when noise was added to input staple sequences, as could be the case
+    when sequences are improperly copied from a publication, it was found that REVNANO
+    performance generally decreased (see Supplementary Note 5 for a detailed analysis).
+    Interestingly, however, the solver could still often reconstruct the correct origami
+    contact map when the staple sequence pool was ''contaminated'' by surplus random
+    DNA
+
+
+    staples, particularly when the surplus sequences were added at the end of the
+    correct staple list.
+
+
+    # 4. Discussion
+
+
+    In this work, we developed a two-stage computational pipeline for reverse engineering
+    an origami nanostructure guide schematic from a list of origami staple sequences
+    (plus the scaffold sequence). In the first'
+  - '[PAGE 9]
+
+
+    stage of our pipeline, we demonstrated that the REVNANO solver was robust at recovering
+    a contact map for origamis even with challenging features such as repeated scaffold
+    sequence regions and staples with short (e.g., 7 or 8 bp) binding sections. In
+    the second stage of our pipeline, we also demonstrated that spring-graph layout
+    is an effective procedure for reconstructing origami geometry from topology/connectivity.
+    Overall, from the 36 origamis drawn from the literature, we were able to obtain
+    an intelligible guide schematic for 29 of them, which include all 2D origami shapes
+    and those 3D shapes which were compact wireframe designs. Therefore, overall,
+    we succeeded at converting unstructured origami sequence data back into a meaningful
+    geometric form.
+
+
+    # 4.1. Limitations
+
+
+    The main limitations of our approach, with some ideas for mitigation are as follows.
+    Firstly, the solution accuracy of REVNANO is critically dependent on the ($\omega_{cut}$,
+    $\ell$) parameters of the solver. It is sometimes necessary to conduct a scan
+    of parameter space in order to arrive at optimal performance. However, we did
+    derive a set of consensus parameters for both raster and wireframe origami shapes
+    which can serve as good starting points in this parameter search.
+
+
+    3D raster origamis are typically hard to reverse engineer as the guide schematic
+    ends up with dense internal connectivity which is hard to decipher. Also, some
+    3D shapes are poorly constrained in their reconstructed spring-layout geometry
+    and feature e.g. kinks which are not in the original origami design, for example
+    with the 6 Helix Bundle (Origami 7) shown in Supplementary Note 8. This is an
+    inherent limitation with the spring-layout reconstruction used.
+
+
+    Another limitation is that there are sometimes an un-designed part of the scaffold
+    (e.g. in Smiley example, Fig. 2d). Without knowing a priori the scaffold routing
+    of an origami nano-structure, misplaced staples are hard to visually detect as
+    they only manifest as complicated tangled regions of the final origami guide schematic.
+    One strategy to detect misplaced staples may be to run the REVNANO solver twice,
+    in two opposite sequence matching directions, one matching staples 5'' to 3''
+    (as is implemented) and another matching staples 3'' to 5'' instead. Only those
+    staples placed consistently in each matching direction would be included in the
+    final guide schematic. Another strategy to identify/exclude misplaced staples
+    could be to calculate the distribution of staple crossover lengths for all placed
+    staples and eliminate those staples with larger outlier values. This distribution
+    would be constructed by considering each staple, removing each crossover in turn
+    and calculating the resulting change in total mesh energy by running the sides
+    of the respective staple crossover its absence. However, a risk with this procedure
+    is that false positives like staples closing a flat sheet into a tube could also
+    be eliminated.
+
+
+    A final limitation is that non-hybridising regions of staples like dangles or
+    interior loopout regions need pre-marking in the sequence input file to REVNANO.
+    As discussed in more detail in Supplementary Note 6, the solver cannot automatically
+    detect these regions. Therefore, some meta-markup in the raw staple sequences
+    is required for some origami shapes (notably wireframe origami shapes). Although
+    non-hybridising staple regions tend to be polyT, detecting these regions is not
+    trivial since polyT regions can also legitimately exist in hybridised sections
+    of staples.
+
+
+    # 4.2. Future directions
+
+
+    In the short term, one improvement to our approach could be to force the origami
+    guide schematic to assume a more rectilinear geometry by diagonally bracing cells
+    with invisible links in the origami graph D. This approach would make Manhattan
+    distances between two points on the nanostructure even more closely approximate
+    the actual Euclidean distance and reduce the inflated appearance of individual
+    cells. The challenge, of course, is to develop a robust algorithm able to identify
+
+
+    cells in an origami schematic even when challenging features like complex multi-arm
+    junctions or circular geometry[50] exist. The most obvious extension to our reverse
+    engineering pipeline would be to automatically derive an editable cadNANO (or
+    scadnano) schematic from the guide schematic of the origami. It could be envisioned
+    that e.g. a branch and bound search could be to tile the origami graph D to a
+    compatible square/honeycomb cadNANO lattice representation, perhaps using the
+    orientations of staple crossovers etc. on the geometric guide schematic as search
+    heuristics. However, while an interesting possibility, this transformation from
+    guide schematic to (sc)adNANO turns out to be possible only for a very small subset
+    of origami nano-structures. The transformation essentially requires that information
+    loss $I_1$ in Fig. 1a is close to zero, which requires that an origami design
+    meet a very strict set of conditions, such as (i) the existence of a single large
+    connected component on the design grid with no long-range crossovers connecting
+    non-adjacent parts of the design (ii) no base insertions or base deletions (iii)
+    no single stranded scaffold regions, for example at base helices, helix ends,
+    and scaffold crossovers under tension (iv) junctions rigidly fixed in place by
+    tight scaffold crossovers, and so on.
+
+
+    In the general case, therefore, the best that can be reliably achieved is the
+    automatic creation of an (off-grid) origami guide schematic which is then manually
+    turned into an origami CAD schematic via the general intelligence and stylistic
+    choices of a human. The most promising future extension to our work may be to
+    directly convert the geometric layout of origami graph D into the oxDNA format
+    [31], allowing the guide schematic to be opened in (grid free) tools such as oxView[32]
+    for base editing and for direct coarse-grained dynamics simulation. This would
+    involve the replacement of ssDNA and dsDNA graph edges with random single stranded
+    DNA regions and standard DNA double helices, respectively, to give an initial
+    non-relaxed oxDNA configuration. To do this case, this feature requires an oxDNA
+    coarse specification of the sequence, and lacking such an input, can be relaxed
+    and have its equilibrium properties computed nevertheless.
+
+
+    # 4.3. General comments
+
+
+    To close with some general comments, it is worth mentioning that a topological
+    origami contact map - without a geometric representation - can be useful in its
+    own right. For example, it can be used to generate new complementary staple sequences
+    for an origami given a change of scaffold sequence. In future data science applications,
+    origami contact maps could be compared according to some distance metric to infer
+    the domain-level structure of origami building blocks. Alternatively, the origami-level
+    graph of the origami (equivalent to the contact map) could be used to provide
+    origami connectivity information which could serve as extra input features for
+    future machine learning models predicting e.g. optimal self-assembly protocols.
+    The domain-level graph is also useful for coarse-grain kinetic simulations of
+    origami self-assembly [33] or dis-assembly. Usefully, the contact map for an origami
+    can be unambiguously encoded into the space and scaffold sequences of a nanostructure
+    (i.e. $I_2 = 0$ loss in Fig. 1a) (if) REVNANO places all staples and (ii) no junctions
+    have sequence ambiguity. The latter property can be trivially engineered by ensuring
+    that the scaffold letter following every staple crossover point is always different
+    to the scaffold base letter on the other side of the staple crossover. Finally,
+    we expect a correct ordering of those origami nano-structures with fewer potential
+    kinetic traps. This is because reverse engineering is associated with staples
+    that have unique (or close to unique) scaffold routes. The correlation can only
+    be expected to be crude, however, because (i) a REVNANO staple routing tree contains
+    only a subset of all possible binding possibilities for a staple (partial staple
+    routes are omitted) and (ii) strand displacement and scaffold secondary structure
+    are absent in REVNANO solution construction but are important processes operating
+    in physical origami self-assembly.'
+  md: '
+
+    ![](img/cb29321322e4407ba344c4a9da29f00c_8_0.png)
+
+
+    Fig. 4. Example Origami Guide Schematics Reverse Engineered from Raw Scaffold
+    and Staple Sequence Lists. (a) Original origami schematics. Raw sequences derived
+    from these schematics were passed through the reverse engineering pipeline (Fig.
+    1b) using REVNANO with optimal parameter settings, to produce the following reconstructed
+    guide schematics: (b) 3D Ball in slats view, 100 % staples placed; (c) 3D Dodecahedron
+    in scaffold routing view, 96.6 % staples placed (purple arrows highlight regions
+    where staples omitted); (d) 2D Lotus Mesh in slats view, 97.8 % staples placed;
+    (e) 2D Rhombic Star in slats view, 99.6 % staples placed; (f) 2D Hexagonal Tile
+    in slats view, 98 % staples placed; (g) 2D Pentagon in slats view, 100 % staples
+    placed; (h) 2D Annulus Mesh 2 in slats view, 100 % staples placed; (i) 2D Firewall
+    Plate, 100 % staples placed and shown in sequence-ambiguous junctions view computed
+    by the AMBiG algorithm. Images shown in green represent the original raw. When
+    using the Firewall Plate guide schematic to re-enter the design into an origami
+    CAD tool, symmetry can be used to guess the missing positions of the missing staple
+    crossovers by looking at the positions of the unambiguous green crossovers. Guide
+    schematics for all other origamis in the test set of Table 1 are given in Supplementary
+    Note 8.
+
+
+    ### 3.5. Effect of input sequence noise
+
+
+    Finally, when noise was added to input staple sequences, as could be the case
+    when sequences are improperly copied from a publication, it was found that REVNANO
+    performance generally decreased (see Supplementary Note 5 for a detailed analysis).
+    Interestingly, however, the solver could still often reconstruct the correct origami
+    contact map when the staple sequence pool was ''contaminated'' by surplus random
+    DNA staples, particularly when the surplus sequences were added at the end of
+    the correct staple list.
+
+
+    ## 4. Discussion
+
+
+    In this work, we developed a two-stage computational pipeline for reverse engineering
+    an origami nanostructure guide schematic from a list of origami staple sequences
+    (plus the scaffold sequence). In the first stage of our pipeline, we demonstrated
+    that the REVNANO solver was robust at recovering a contact map for origamis even
+    with challenging features such as repeated scaffold sequence regions and staples
+    with short (e.g., 7 or 8 bp) binding sections. In the second stage of our pipeline,
+    we also demonstrated that spring-graph layout is an effective procedure for reconstructing
+    origami geometry from topology/connectivity. Overall, from the 36 origamis drawn
+    from the literature, we were able to obtain an intelligible guide schematic for
+    29 of them, which include all 2D origami shapes and those 3D shapes which were
+    compact wireframe designs. Therefore, overall, we succeeded at converting unstructured
+    origami sequence data back into a meaningful geometric form.
+
+
+    ### 4.1. Limitations
+
+
+    The main limitations of our approach, with some ideas for mitigation are as follows.
+    Firstly, the solution accuracy of REVNANO is critically dependent on the ($\omega_{cut}$,
+    $\ell$) parameters of the solver. It is sometimes necessary to conduct a scan
+    of parameter space in order to arrive at optimal performance. However, we did
+    derive a set of consensus parameters for both raster and wireframe origami shapes
+    which can serve as good starting points in this parameter search.
+
+
+    3D raster origamis are typically hard to reverse engineer as the guide schematic
+    ends up with dense internal connectivity which is hard to decipher. Also, some
+    3D shapes are poorly constrained in their reconstructed spring-layout geometry
+    and feature e.g. kinks which are not in the original origami design, for example
+    with the 6 Helix Bundle (Origami 7) shown in Supplementary Note 8. This is an
+    inherent limitation with the spring-layout reconstruction used.
+
+
+    Another limitation is that there are sometimes an un-designed part of the scaffold
+    (e.g. in Smiley example, Fig. 2d). Without knowing a priori the scaffold routing
+    of an origami nano-structure, misplaced staples are hard to visually detect as
+    they only manifest as complicated tangled regions of the final origami guide schematic.
+    One strategy to detect misplaced staples may be to run the REVNANO solver twice,
+    in two opposite sequence matching directions, one matching staples 5'' to 3''
+    (as is implemented) and another matching staples 3'' to 5'' instead. Only those
+    staples placed consistently in each matching direction would be included in the
+    final guide schematic. Another strategy to identify/exclude misplaced staples
+    could be to calculate the distribution of staple crossover lengths for all placed
+    staples and eliminate those staples with larger outlier values. This distribution
+    would be constructed by considering each staple, removing each crossover in turn
+    and calculating the resulting change in total mesh energy by running the sides
+    of the respective staple crossover in its absence. However, a risk with this procedure
+    is that false positives like staples closing a flat sheet into a tube could also
+    be eliminated.
+
+
+    A final limitation is that non-hybridising regions of staples like dangles or
+    interior loopout regions need pre-marking in the sequence input file to REVNANO.
+    As discussed in more detail in Supplementary Note 6, the solver cannot automatically
+    detect these regions. Therefore, some meta-markup in the raw staple sequences
+    is required for some origami shapes (notably wireframe origami shapes). Although
+    non-hybridising staple regions tend to be polyT, detecting these regions is not
+    trivial since polyT regions can also legitimately exist in hybridised sections
+    of staples.
+
+
+    ### 4.2. Future directions
+
+
+    In the short term, one improvement to our approach could be to force the origami
+    guide schematic to assume a more rectilinear geometry by diagonally bracing cells
+    with invisible links in the origami graph D. This approach would make Manhattan
+    distances between two points on the nanostructure even more closely approximate
+    the actual Euclidean distance and reduce the inflated appearance of individual
+    cells. The challenge, of course, is to develop a robust algorithm able to identify
+    cells in an origami schematic even when challenging features like complex multi-arm
+    junctions or circular geometry [50] exist. The most obvious extension to our reverse
+    engineering pipeline would be to automatically derive an editable cadNANO (or
+    scadnano) schematic from the guide schematic of the origami. It could be envisioned
+    that e.g. a branch and bound search could be to tile the origami graph D to a
+    compatible square/honeycomb cadNANO lattice representation, perhaps using the
+    orientations of staple crossovers etc. on the geometric guide schematic as search
+    heuristics. However, while an interesting possibility, this transformation from
+    guide schematic to (sc)adNANO turns out to be possible only for a very small subset
+    of origami nano-structures. The transformation essentially requires that information
+    loss $I_1$ in Fig. 1a is close to zero, which requires that an origami design
+    meet a very strict set of conditions, such as (i) the existence of a single large
+    connected component on the design grid with no long-range crossovers connecting
+    non-adjacent parts of the design (ii) no base insertions or base deletions (iii)
+    no single stranded scaffold regions, for example at base helices, helix ends,
+    and scaffold crossovers under tension (iv) junctions rigidly fixed in place by
+    tight scaffold crossovers, and so on.
+
+
+    In the general case, therefore, the best that can be reliably achieved is the
+    automatic creation of an (off-grid) origami guide schematic which is then manually
+    turned into an origami CAD schematic via the general intelligence and stylistic
+    choices of a human. The most promising future extension to our work may be to
+    directly convert the geometric layout of origami graph D into the oxDNA format
+    [31], allowing the guide schematic to be opened in (grid free) tools such as oxView
+    [32] for base editing and for direct coarse-grained dynamics simulation. This
+    would involve the replacement of ssDNA and dsDNA graph edges with random single
+    stranded DNA regions and standard DNA double helices, respectively, to give an
+    initial non-relaxed oxDNA configuration. To do this case, this feature requires
+    an oxDNA coarse specification of the sequence, and lacking such an input, can
+    be relaxed and have its equilibrium properties computed nevertheless.
+
+
+    ### 4.3. General comments
+
+
+    To close with some general comments, it is worth mentioning that a topological
+    origami contact map - without a geometric representation - can be useful in its
+    own right. For example, it can be used to generate new complementary staple sequences
+    for an origami given a change of scaffold sequence. In future data science applications,
+    origami contact maps could be compared according to some distance metric to infer
+    the domain-level structure of origami building blocks. Alternatively, the origami-level
+    graph of the origami (equivalent to the contact map) could be used to provide
+    origami connectivity information which could serve as extra input features for
+    future machine learning models predicting e.g. optimal self-assembly protocols.
+    The domain-level graph is also useful for coarse-grain kinetic simulations of
+    origami self-assembly [33] or dis-assembly. Usefully, the contact map for an origami
+    can be unambiguously encoded into the space and scaffold sequences of a nanostructure
+    (i.e. $I_2 = 0$ loss in Fig. 1a) (i) REVNANO places all staples and (ii) no junctions
+    have sequence ambiguity. The latter property can be trivially engineered by ensuring
+    that the scaffold letter following every staple crossover point is always different
+    to the scaffold base letter on the other side of the staple crossover. Finally,
+    we expect a correct ordering of those origami nano-structures with fewer potential
+    kinetic traps. This is because reverse engineering is associated with staples
+    that have unique (or close to unique) scaffold routes. The correlation can only
+    be expected to be crude, however, because (i) a REVNANO staple routing tree contains
+    only a subset of all possible binding possibilities for a staple (partial staple
+    routes are omitted) and (ii) strand displacement and scaffold secondary structure
+    are absent in REVNANO solution construction but are important processes operating
+    in physical origami self-assembly.
+
+    '
+  mdcn: '
+
+
+    ![](img/cb29321322e4407ba344c4a9da29f00c_8_0.png)
+
+
+    图 4. 从原始支架和链接序列列表反向工程得到的折纸指导示意图示例。(a) 原始折纸示意图。从这些示意图中导出的原始序列通过反向工程管道（图 1b）使用 REVNANO
+    和最优参数设置进行处理，以生成以下重建的指导示意图：(b) 3D 球在条板视图中，100 % 链接已放置；(c) 3D 十二面体在支架路由视图中，96.6
+    % 链接已放置（紫色箭头突出显示省略链接的区域）；(d) 2D 莲花网格在条板视图中，97.8 % 链接已放置；(e) 2D 菱形星在条板视图中，99.6
+    % 链接已放置；(f) 2D 六边形瓷砖在条板视图中，98 % 链接已放置；(g) 2D 五边形在条板视图中，100 % 链接已放置；(h) 2D 环形网格
+    2 在条板视图中，100 % 链接已放置；(i) 2D 防火墙板，100 % 链接已放置，并由 AMBiG 算法计算的序列歧义连接点视图显示。显示为绿色的图像代表原始原始数据。当使用防火墙板指导示意图将设计重新输入折纸
+    CAD 工具时，可以通过查看明确绿色连接点的位置，利用对称性来推测缺失链接交叉点的缺失位置。表 1 测试集中所有其他折纸的指导示意图载于补充说明 8。
+
+
+    ### 3.5. 输入序列噪声的影响
+
+
+    最后，当向输入链接序列添加噪声时，这可能发生在序列从出版物中不当复制的情况下，发现 REVNANO 性能通常会下降（有关详细分析，请参见补充说明 5）。然而，有趣的是，当链接序列池被多余的随机
+    DNA 链接“污染”时，求解器仍然常常能够重建正确的折纸接触图，特别是当多余序列被添加到正确链接列表的末尾时。
+
+
+    ## 4. 讨论
+
+
+    在本工作中，我们开发了一个两阶段计算管道，用于从折纸链接序列列表（加上支架序列）反向工程折纸纳米结构指导示意图。在我们管道的第一阶段，我们证明了 REVNANO
+    求解器在恢复折纸接触图方面具有强健性，即使面对重复的支架序列区域和具有短（例如，7 或 8 bp）结合段的链接等挑战性特征。在我们管道的第二阶段，我们还证明了弹簧图布局是从拓扑/连接性重建折纸几何的有效程序。总体而言，从文献中选取的
+    36 个折纸中，我们能够为其中 29 个获得可理解的指导示意图，其中包括所有 2D 折纸形状以及那些紧凑线框设计的 3D 形状。因此，总体而言，我们成功地将非结构化的折纸序列数据转换回了有意义的几何形式。
+
+
+    ### 4.1. 局限性
+
+
+    我们方法的主要局限性及一些缓解思路如下。首先，REVNANO 的求解精度在很大程度上取决于求解器的 ($\omega_{cut}$, $\ell$) 参数。有时需要扫描参数空间才能达到最佳性能。然而，我们确实为光栅和线框折纸形状推导了一组共识参数，这些参数可以作为此参数搜索的良好起点。
+
+
+    3D 光栅折纸通常很难反向工程，因为指导示意图最终会具有难以解读的密集内部连接。此外，一些 3D 形状在其重建的弹簧布局几何中约束较差，并带有例如原始折纸设计中不存在的折叠，例如补充说明
+    8 中所示的 6 螺旋束（折纸 7）。这是所使用的弹簧布局重建的固有局限性。
+
+
+    另一个局限性是，有时支架中存在未设计的部分（例如，微笑示例，图 2d）。如果不事先知道折纸纳米结构的支架路由，放错位置的链接就难以直观检测，因为它们仅表现为最终折纸指导示意图中复杂的纠缠区域。检测放错位置链接的一种策略可能是运行
+    REVNANO 求解器两次，采用两个相反的序列匹配方向，一个将链接从 5'' 匹配到 3''（如已实现），另一个将链接从 3'' 匹配到 5''。只有在每个匹配方向中始终放置的一致链接才会包含在最终指导示意图中。识别/排除放错位置链接的另一种策略可能是计算所有已放置链接的链接交叉长度分布，并消除具有较大离群值的链接。该分布将通过考虑每个链接，依次移除每个交叉点，并通过在缺少该交叉点的情况下运行相应链接交叉点的两侧来计算总网格能量的变化来构建。然而，此程序的一个风险是，像将平面片闭合成管子的链接这样的假阳性也可能被消除。
+
+
+    最后一个局限性是，链接的非杂交区域（如悬垂端或内部环出区域）需要在 REVNANO 的序列输入文件中预先标记。如补充说明 6 中更详细地讨论，求解器无法自动检测这些区域。因此，对于某些折纸形状（尤其是线框折纸形状），原始链接序列中需要一些元标记。虽然非杂交链接区域通常是
+    polyT，但检测这些区域并非易事，因为 polyT 区域也可能合法地存在于链接的杂交部分中。
+
+
+    ### 4.2. 未来方向
+
+
+    短期内，我们方法的一项改进可能是通过在折纸图 D 中用不可见链接对角加固单元，迫使折纸指导示意图采用更直角的几何形状。这种方法将使纳米结构上两点之间的曼哈顿距离更紧密地近似实际欧几里得距离，并减少单个单元膨胀的外观。当然，挑战在于开发一个强健的算法，即使在存在复杂多臂连接点或圆形几何
+    [50] 等挑战性特征时，也能识别折纸示意图中的单元。我们反向工程管道最明显的扩展将是从折纸的指导示意图自动推导可编辑的 cadNANO（或 scadnano）示意图。可以设想，例如，分支定界搜索可以将折纸图
+    D 铺设为兼容的正方形/蜂窝 cadNANO 晶格表示，也许可以使用几何指导示意图上链接交叉点等的方向作为搜索启发式。然而，虽然这是一个有趣的可能性，但从指导示意图到
+    (sc)adNANO 的这种转换只对极小一部分折纸纳米结构可行。该转换基本上要求图 1a 中的信息损失 $I_1$ 接近于零，这要求折纸设计满足一组非常严格的条件，例如
+    (i) 设计网格上存在单个大连通分量，且没有连接设计非相邻部分的长距离交叉点 (ii) 无碱基插入或碱基缺失 (iii) 无单链支架区域，例如在碱基螺旋、螺旋末端和受张力的支架交叉点处
+    (iv) 由紧密支架交叉点刚性固定的连接点，等等。
+
+
+    因此，在一般情况下，能够可靠实现的最佳结果是自动创建一个（非网格）折纸指导示意图，然后通过人类的一般智能和风格选择将其手动转换为折纸 CAD 示意图。我们工作最有前途的未来扩展可能是直接将折纸图
+    D 的几何布局转换为 oxDNA 格式 [31]，从而允许将指导示意图在 oxView [32] 等（非网格）工具中打开，用于碱基编辑和直接粗粒化动力学模拟。这将涉及将
+    ssDNA 和 dsDNA 图边分别替换为随机单链 DNA 区域和标准 DNA 双螺旋，以给出一个初始非弛豫 oxDNA 配置。为此，此功能需要序列的 oxDNA
+    粗规范，如果没有这样的输入，仍然可以弛豫并计算其平衡属性。
+
+
+    ### 4.3. 一般评论
+
+
+    作为一些一般评论的结尾，值得一提的是，拓扑折纸接触图——没有几何表示——本身也很有用。例如，它可以用于在支架序列发生变化时为折纸生成新的互补链接序列。在未来的数据科学应用中，折纸接触图可以根据某些距离度量进行比较，以推断折纸构建块的域级结构。或者，折纸的折纸级图（等同于接触图）可以用于提供折纸连接信息，这些信息可以作为未来机器学习模型（例如预测最佳自组装协议）的额外输入特征。域级图对于折纸自组装
+    [33] 或解组装的粗粒化动力学模拟也很有用。有用的是，折纸的接触图可以明确地编码为纳米结构的间距和支架序列（即图 1a 中 $I_2 = 0$ 损失） (i)
+    REVNANO 放置所有链接和 (ii) 没有连接点具有序列歧义。后一种属性可以通过确保每个链接交叉点后的支架字母始终不同于链接交叉点另一侧的支架碱基字母来简单地工程化。最后，我们期望对具有较少潜在动力学陷阱的折纸纳米结构进行正确排序。这是因为反向工程与具有独特（或接近独特）支架路由的链接相关。然而，这种相关性只能预期是粗略的，因为
+    (i) REVNANO 链接路由树仅包含链接所有可能结合可能性的子集（省略了部分链接路由）和 (ii) 链位移和支架二级结构在 REVNANO 溶液构建中不存在，但在物理折纸自组装中是重要过程。
+
+
+    '
+  merge: 0
+- raw:
+  - '[PAGE 10]
+
+
+    # 5. Conclusion
+
+
+    In this study, we proposed a first algorithmic solution to the inverse problem
+    of converting raw staple and scaffold sequence lists back to a guide schematic
+    for an origami nanostructure. We demonstrated good performance of our pipeline
+    on a test set of 36 origamis from the literature.
+
+
+    Reverse engineering is not an exact science and success in rebuilding original
+    source data critically depends on how much information is lost in the conversion
+    process to final artefact. In the case of origami nanostructure design, we were
+    able to partially recover two main stages of information loss to an adequate extent
+    as to rebuild an approximate origami guide schematic in most cases. By integrating
+    further information such as ambiguity of functions, symmetries in the global origami
+    design, and other considerations, human general intelligence is then able to make
+    the final bridge back to an editable source schematic in an origami CAD design
+    tool of choice.
+
+
+    In general, our work hopes to make the exchange of origami nanostructure designs
+    more transparent and reliable, if raw sequence lists continue to be the de facto
+    exchange format. Also, from the creation of contact maps from origami sequences
+    mined from publications, our work can contribute to future data-driven approaches
+    in the nucleic acid nanotechnology field.
+
+
+    # Funding
+
+
+    This work was supported by a Royal Society International Exchanges grant IE\\R1\\180080
+    to B.S-E and J.U.E, UKRI grant EP/N031962/1 to N.K, Horizon 2020 project “AI-enabled
+    RNA nanotechnology Delivery SysTem for INflammation transfer into cells” under
+    grant agreement 899849 to N.K.A and J.U, and a Royal Academy of Engineering Chair
+    in Emerging Technologies to N.K.
+
+
+    # CRediT authorship contribution statement
+
+
+    Ben Shirt-Ediss: Conceptualization, Software, Validation, Funding acquisition,
+    Writing - original draft, Writing - review & editing. Jordan Connolly: Validation,
+    Juan Elezgaray: Funding acquisition, Writing - review & editing. Emanuela Torelli:
+    Funding acquisition, Writing - review & editing. Silvia Adriana Navarro: Writing
+    - review & editing. Jaume Bacardit: Resources, Writing - review & editing. Natalia
+    Krasnogor: Supervision, Funding acquisition, Writing - review & editing.
+
+
+    # Declaration of Competing Interest
+
+
+    The authors declare that they have no known competing financial interests or personal
+    relationships that could have appeared to influence the work reported in this
+    paper.
+
+
+    # Data availability
+
+
+    Python source code (MIT licence) and documentation is located at https://renovo.readthedocs.io.
+    The code includes a Python JupyterLab notebook for reverse engineering origami
+    schematics from sequence lists. A permanent snapshot of the source code is located
+    at DOI 10.5281/zenodo.8156299.
+
+
+    # Appendix A. Supporting information
+
+
+    Supplementary data associated with this article can be found in the online version
+    at doi:10.1016/j.csbj.2023.07.011.
+
+
+    # References
+
+
+    +   [1] Sey D, Fan C, Gothelf KV, H. J, Lin C, Liu L, Liu N, Nijmehjs MAD, Saezz
+    B, Simmel FC, Yan H, Zhang P. DNA origami. Nat Rev Methods Primr 2021;1:13.
+
+    +   [2] Hong F, Zhang F, Liu Y, Yan H. DNA origami: scaffolds for creating higher
+    order structures. Chem Rev 2017;117(12):7253–80.
+
+    +   [3] Raveendran M, Lee A, Sharma R, Wahls A, Curtis P. Rational design of DNA
+    nanostructures for single molecule biophysics. Nat Commun 2020;11:4384.
+
+    +   [4] Rothemund PWK. Folding DNA to create nanoscale shapes and patterns. Nature
+    2006;440(7082):297–302.
+
+    +   [5] Biacchesi A, Jacquemet S, Sacca B. Self-assembled artificial DNA nanocarriers
+    and their bioligications. Small 2022;2202253.
+
+    +   [6] Stulz E, Bayley H. DNA nanopores: a new era in chemical V, Vykruta VS,
+    Hamilton JR, Stahl C, Lopez DM, Sandovalspinosa CR, Deyra AE, Lew J, Poirer MG,
+    Marson A, Castro CE, Doudna JA. CRISPR-Cas9-mediated nuclear transport and repair
+    of DNA in human cells. Nat Nanotechnol 2019;14:656–68.
+
+    +   [7] Chandrasekaran AR, Anderson N, Rizer M, Halverson K, Wang Q. Beyond the
+    fold: DNA origami as a modular platform for nanotechnology. Biotechnol Adv 2019;37:107399.
+
+    +   [8] Hung AM, Michel CM, Bozano LD, Osterbur LW, Wallraff GM, Chiu JN. Large
+    area spatially ordered arrays of gold nanoparticles directed by lithographically
+    confined DNA origami. Nat Nanotechnol 2010;5(2):121–6.
+
+    +   [9] Thubagere AJ, Li J, Johnson RF, Chen Z, Doroudi S, Lee YY, Izatt G, Wittman
+    S, Srinivas N, Woods D, Winfree E, Qian L. A cargo-sorting DNA robot. Science
+    2017;357:635.
+
+    +   [10] 367. http://doi.org/10.1126/science.aam6658.
+
+    +   [11] Ke Y, Douglas T, Liu M, Shih W, Wang J. DNA origami: one way to store
+    them all. Molecules 2021;27:63.
+
+    +   [12] Poppleton E, Marshall A, Des S, Joseph J, Sulc P. Nanoscale: a repository
+    for DNA nanodevice designs. Nucleic Acids Res 2022;50:26–32.
+
+    +   [13] Rothemund SM, Marky LA, Kallenbach NR, Seeman NC. An RNA chimera with
+    SHM-Wi. Rapid prototyping of 3D DNA-origami shapes with CaDNAno. Nucleic Acids
+    Res 2009;37:5001–6.
+
+    +   [14] Castro CE, Kilian KA, Cartwright JL, Douglas T, Douglas SM, Gutu KM,
+    Smith DM. The art of designing DNA nanostructures with CAD software. Molecules
+    2021;22:2687.
+
+    +   [15] Keleci T, Barisic I. In silico modelling of DNA nanostructures. Comput
+    Struct Biotechnol J 2023;21:3615–26.
+
+    +   [16] Doty D, Lee, Siebert T. Scadnano: A browser-based, scribable tool for
+    designing DNA nanostructures. In: Geary C, Patitz MJ, eds. 26th International
+    Conference on DNA Computing and Molecular Programming (DNA 26). Leibniz International
+    Proceedings in Informatics (LIPIcs), vol. 174. Dagstuhl, Germany: Schloss Dagstuhl-Leibniz-Zentrum
+    für Informatik; 2020. p. 9:1–9:17.
+
+    +   [17] Levy N, Schalan N, ElNashar A 3D modeling software for DNA nanostructures.
+    In: 2017 IEEE international conference on bioinformatics and biomedicine (BIBM)
+    and Molecular Programming (DNA 27). Leibniz International Proceedings in Informatics
+    (LIPIcs), Vol. 205. Dagstuhl, Germany: Schloss Dagstuhl - Leibniz-Zentrum fuer
+    Informatik; 2021. p. 1–17.
+
+    +   [18] Balabutsa B, Arias DS, Cagan J, Taylor RE. Generating DNA origami nanostructures
+    through shape annealing. Appl Sci 2021;11:21950.
+
+    +   [19] Dunn DE, Rademacher F, Ouldridge TE, Kwiatkowska M, Turrall M, Bath J.
+    Automated design of DNA origami structures using multi-objective optimization.
+    Nat Commun 2017;8:1–11.
+
+    +   [20] Jia H, Liedl T, Linko V, Pojman G. A label-free light-scattering method
+    to resolve assembly and disassembly of DNA nanostructures. Biophys J 2022;121:4890–9.
+
+    +   [21] Rothemund PWK, Papadakis N, Rothemund PWK. Algorithmic self-assembly
+    of DNA rectangles. Eur J Oper Res 1999;119:557–81.
+
+    +   [22] Torelli E, Koyfman J, Shirt-Ediss B, Palatinschi V, Voitkovska K, Krasnogor
+    N. ACS Synth Biol 2020;9:1682–92.
+
+    +   [23] Torelli E, Koyfman JW, Gu JY, Simmel T, Upliana T, Voitkovska K, Krasnogor
+    N. Nothermal folding of a flat-up into bio-orthogonal RNA origami. ACS Synth Biol
+    2022;11:1454–66.
+
+    +   [24] Parsons MF, Alif M, Li J, Shepherd TR, Ratanaraj S, Zhang P, Pullens
+    KM, Choi W, Rovinski S, Bathe M. DNA-roscaffolded wireframe origami. Nat Commun
+    2022;13:749.
+
+    +   [25] Wang H, Hyeon K, So, Tran H, Cao, Mao C. RNA-DNA hybrid origami: folding
+    of a long RNA single strand into complex nanostructures using short DNA helper
+    strands. Angew Chem Int Ed Engl 2014;53:12028–32.
+
+    +   [26] Rothmund PWK. Folding DNA to create nanoscale shapes and patterns. Nature
+    2006;440:297–302.
+
+    +   [27] Woe, Rothemund PWK. Programmable molecular recognition based on the geometry
+    of DNA nanostructures. Nat Chem 2011;3:620–7.
+
+    +   [28] Castro CE, Kilkfner F, Kim D-N, Shiao E, Wauer T, Wortmann P, Bathe M,
+    Dietz H. A primer to scaffolded DNA origami. Nat Methods 2011;8:221–9.
+
+    +   [29] Benson E, Mohammed A, Gardel DJ, Gothelf KV, Shih WM. DNA origami nanotechnology:
+    from self-assembly to structure, dynamics, and applications. Nat Methods 2015;12:671–81.
+
+    +   [30] Pan K, Kim D-N, Zhang F, Aldaye FA, Yin P, Hayes BF, Bathe M. Lattice-free
+    prediction of 3D DNA origami nanostructure design. Nucleic Acids Res 2012;40:12113–25.
+
+    +   [31] Malo A, Aldaye FA, Sleiman HF. A multi-reaction model for predicting
+    the folding kinetics of DNA systems. Nucleic Acids Res 2020;48:8515–26.
+
+    +   [32] Sanger A, Ouldridge TE, Henrich O, Rovigatti U, Sulc P. A primer on the
+    DNA model of DNA: when to use it, how to simulate it and how to interpret the
+    results. Nat Comput Sci 2021;1:83–95.
+
+    +   [33] Poppleton E, Marshall A, Des S, Joseph J, Sulc P. Nanoscale: a repository
+    for DNA nanodevice designs. Nucleic Acids Res 2022;50:26–32.
+
+    +   [34] Zhang Y, Seeman NC. Construction of a DNA-truncated DNA double crossover
+    molecule and analysis of large DNA and RNA nanostructures through interactive
+    visualization, editing and molecular simulation. Nucleic Acids Res 2020;48:672.'
+  md: '
+
+    ## 5. Conclusion
+
+
+    In this study, we proposed a first algorithmic solution to the inverse problem
+    of converting raw staple and scaffold sequence lists back to a guide schematic
+    for an origami nanostructure. We demonstrated good performance of our pipeline
+    on a test set of 36 origamis from the literature.
+
+
+    Reverse engineering is not an exact science and success in rebuilding original
+    source data critically depends on how much information is lost in the conversion
+    process to final artefact. In the case of origami nanostructure design, we were
+    able to partially recover two main stages of information loss to an adequate extent
+    as to rebuild an approximate origami guide schematic in most cases. By integrating
+    further information such as ambiguity of functions, symmetries in the global origami
+    design, and other considerations, human general intelligence is then able to make
+    the final bridge back to an editable source schematic in an origami CAD design
+    tool of choice.
+
+
+    In general, our work hopes to make the exchange of origami nanostructure designs
+    more transparent and reliable, if raw sequence lists continue to be the de facto
+    exchange format. Also, from the creation of contact maps from origami sequences
+    mined from publications, our work can contribute to future data-driven approaches
+    in the nucleic acid nanotechnology field.
+
+
+    ## Funding
+
+
+    This work was supported by a Royal Society International Exchanges grant IE/R1/180080
+    to B.S-E and J.U.E, UKRI grant EP/N031962/1 to N.K, Horizon 2020 project “AI-enabled
+    RNA nanotechnology Delivery System for Inflammation transfer into cells” under
+    grant agreement 899849 to N.K.A and J.U, and a Royal Academy of Engineering Chair
+    in Emerging Technologies to N.K.
+
+
+    ## CRediT authorship contribution statement
+
+
+    Ben Shirt-Ediss: Conceptualization, Software, Validation, Funding acquisition,
+    Writing - original draft, Writing - review & editing. Jordan Connolly: Validation,
+    Juan Elezgaray: Funding acquisition, Writing - review & editing. Emanuela Torelli:
+    Funding acquisition, Writing - review & editing. Silvia Adriana Navarro: Writing
+    - review & editing. Jaume Bacardit: Resources, Writing - review & editing. Natalia
+    Krasnogor: Supervision, Funding acquisition, Writing - review & editing.
+
+
+    ## Declaration of Competing Interest
+
+
+    The authors declare that they have no known competing financial interests or personal
+    relationships that could have appeared to influence the work reported in this
+    paper.
+
+
+    ## Data availability
+
+
+    Python source code (MIT licence) and documentation is located at https://renovo.readthedocs.io.
+    The code includes a Python JupyterLab notebook for reverse engineering origami
+    schematics from sequence lists. A permanent snapshot of the source code is located
+    at DOI 10.5281/zenodo.8156299.
+
+
+    ## Appendix A. Supporting information
+
+
+    Supplementary data associated with this article can be found in the online version
+    at doi:10.1016/j.csbj.2023.07.011.
+
+
+    ## References
+
+
+    - [1] Sey D, Fan C, Gothelf KV, H. J, Lin C, Liu L, Liu N, Nijmehjs MAD, Saezz
+    B, Simmel FC, Yan H, Zhang P. DNA origami. Nat Rev Methods Primers 2021;1:13.
+
+    - [2] Hong F, Zhang F, Liu Y, Yan H. DNA origami: scaffolds for creating higher
+    order structures. Chem Rev 2017;117(12):7253–80.
+
+    - [3] Raveendran M, Lee A, Sharma R, Wahls A, Curtis P. Rational design of DNA
+    nanostructures for single molecule biophysics. Nat Commun 2020;11:4384.
+
+    - [4] Rothemund PWK. Folding DNA to create nanoscale shapes and patterns. Nature
+    2006;440(7082):297–302.
+
+    - [5] Biacchesi A, Jacquemet S, Sacca B. Self-assembled artificial DNA nanocarriers
+    and their bioligications. Small 2022;2202253.
+
+    - [6] Stulz E, Bayley H. DNA nanopores: a new era in chemical V, Vykruta VS, Hamilton
+    JR, Stahl C, Lopez DM, Sandovalspinosa CR, Deyra AE, Lew J, Poirer MG, Marson
+    A, Castro CE, Doudna JA. CRISPR-Cas9-mediated nuclear transport and repair of
+    DNA in human cells. Nat Nanotechnol 2019;14:656–68.
+
+    - [7] Chandrasekaran AR, Anderson N, Rizer M, Halverson K, Wang Q. Beyond the
+    fold: DNA origami as a modular platform for nanotechnology. Biotechnol Adv 2019;37:107399.
+
+    - [8] Hung AM, Michel CM, Bozano LD, Osterbur LW, Wallraff GM, Chiu JN. Large
+    area spatially ordered arrays of gold nanoparticles directed by lithographically
+    confined DNA origami. Nat Nanotechnol 2010;5(2):121–6.
+
+    - [9] Thubagere AJ, Li J, Johnson RF, Chen Z, Doroudi S, Lee YY, Izatt G, Wittman
+    S, Srinivas N, Woods D, Winfree E, Qian L. A cargo-sorting DNA robot. Science
+    2017;357:635.
+
+    - [10] 367. http://doi.org/10.1126/science.aam6658.
+
+    - [11] Ke Y, Douglas T, Liu M, Shih W, Wang J. DNA origami: one way to store them
+    all. Molecules 2021;27:63.
+
+    - [12] Poppleton E, Marshall A, Des S, Joseph J, Sulc P. Nanoscale: a repository
+    for DNA nanodevice designs. Nucleic Acids Res 2022;50:26–32.
+
+    - [13] Rothemund SM, Marky LA, Kallenbach NR, Seeman NC. An RNA chimera with SHM-Wi.
+    Rapid prototyping of 3D DNA-origami shapes with CaDNAno. Nucleic Acids Res 2009;37:5001–6.
+
+    - [14] Castro CE, Kilian KA, Cartwright JL, Douglas T, Douglas SM, Gutu KM, Smith
+    DM. The art of designing DNA nanostructures with CAD software. Molecules 2021;22:2687.
+
+    - [15] Keleci T, Barisic I. In silico modelling of DNA nanostructures. Comput
+    Struct Biotechnol J 2023;21:3615–26.
+
+    - [16] Doty D, Lee, Siebert T. Scadnano: A browser-based, scriptable tool for
+    designing DNA nanostructures. In: Geary C, Patitz MJ, eds. 26th International
+    Conference on DNA Computing and Molecular Programming (DNA 26). Leibniz International
+    Proceedings in Informatics (LIPIcs), vol. 174. Dagstuhl, Germany: Schloss Dagstuhl-Leibniz-Zentrum
+    für Informatik; 2020. p. 9:1–9:17.
+
+    - [17] Levy N, Schalan N, ElNashar A 3D modeling software for DNA nanostructures.
+    In: 2017 IEEE international conference on bioinformatics and biomedicine (BIBM)
+    and Molecular Programming (DNA 27). Leibniz International Proceedings in Informatics
+    (LIPIcs), Vol. 205. Dagstuhl, Germany: Schloss Dagstuhl - Leibniz-Zentrum fuer
+    Informatik; 2021. p. 1–17.
+
+    - [18] Balabutsa B, Arias DS, Cagan J, Taylor RE. Generating DNA origami nanostructures
+    through shape annealing. Appl Sci 2021;11:21950.
+
+    - [19] Dunn DE, Rademacher F, Ouldridge TE, Kwiatkowska M, Turrall M, Bath J.
+    Automated design of DNA origami structures using multi-objective optimization.
+    Nat Commun 2017;8:1–11.
+
+    - [20] Jia H, Liedl T, Linko V, Pojman G. A label-free light-scattering method
+    to resolve assembly and disassembly of DNA nanostructures. Biophys J 2022;121:4890–9.
+
+    - [21] Rothemund PWK, Papadakis N, Rothemund PWK. Algorithmic self-assembly of
+    DNA rectangles. Eur J Oper Res 1999;119:557–81.
+
+    - [22] Torelli E, Koyfman J, Shirt-Ediss B, Palatinschi V, Voitkovska K, Krasnogor
+    N. ACS Synth Biol 2020;9:1682–92.
+
+    - [23] Torelli E, Koyfman JW, Gu JY, Simmel T, Upliana T, Voitkovska K, Krasnogor
+    N. Nothermal folding of a flat-up into bio-orthogonal RNA origami. ACS Synth Biol
+    2022;11:1454–66.
+
+    - [24] Parsons MF, Alif M, Li J, Shepherd TR, Ratanaraj S, Zhang P, Pullens KM,
+    Choi W, Rovinski S, Bathe M. DNA-scaffolded wireframe origami. Nat Commun 2022;13:749.
+
+    - [25] Wang H, Hyeon K, So, Tran H, Cao, Mao C. RNA-DNA hybrid origami: folding
+    of a long RNA single strand into complex nanostructures using short DNA helper
+    strands. Angew Chem Int Ed Engl 2014;53:12028–32.
+
+    - [26] Rothemund PWK. Folding DNA to create nanoscale shapes and patterns. Nature
+    2006;440:297–302.
+
+    - [27] Woe, Rothemund PWK. Programmable molecular recognition based on the geometry
+    of DNA nanostructures. Nat Chem 2011;3:620–7.
+
+    - [28] Castro CE, Kilkfner F, Kim D-N, Shiao E, Wauer T, Wortmann P, Bathe M,
+    Dietz H. A primer to scaffolded DNA origami. Nat Methods 2011;8:221–9.
+
+    - [29] Benson E, Mohammed A, Gardel DJ, Gothelf KV, Shih WM. DNA origami nanotechnology:
+    from self-assembly to structure, dynamics, and applications. Nat Methods 2015;12:671–81.
+
+    - [30] Pan K, Kim D-N, Zhang F, Aldaye FA, Yin P, Hayes BF, Bathe M. Lattice-free
+    prediction of 3D DNA origami nanostructure design. Nucleic Acids Res 2012;40:12113–25.
+
+    - [31] Malo A, Aldaye FA, Sleiman HF. A multi-reaction model for predicting the
+    folding kinetics of DNA systems. Nucleic Acids Res 2020;48:8515–26.
+
+    - [32] Sanger A, Ouldridge TE, Henrich O, Rovigatti U, Sulc P. A primer on the
+    oxDNA model of DNA: when to use it, how to simulate it and how to interpret the
+    results. Nat Comput Sci 2021;1:83–95.
+
+    - [33] Poppleton E, Marshall A, Des S, Joseph J, Sulc P. Nanoscale: a repository
+    for DNA nanodevice designs. Nucleic Acids Res 2022;50:26–32.
+
+    - [34] Zhang Y, Seeman NC. Construction of a DNA-truncated DNA double crossover
+    molecule and analysis of large DNA and RNA nanostructures through interactive
+    visualization, editing and molecular simulation. Nucleic Acids Res 2020;48:672.
+
+    '
+  mdcn: '
+
+
+    ## 5. 结论
+
+
+    在本研究中，我们提出了一种首个算法解决方案，用于解决将原始链和支架序列列表转换回折纸纳米结构指导示意图的逆问题。我们在文献中的36个折纸测试集上展示了我们流水线的良好性能。
+
+
+    逆向工程并非一门精确科学，重建原始源数据的成功与否在很大程度上取决于在转换为最终成品的过程中丢失了多少信息。在折纸纳米结构设计的情况下，我们能够充分恢复两个主要的信息丢失阶段，从而在大多数情况下重建近似的折纸指导示意图。通过整合进一步的信息，例如功能的歧义性、全局折纸设计中的对称性以及其他考虑因素，人类通用智能随后能够在所选的折纸CAD设计工具中，最终架起回到可编辑源示意图的桥梁。
+
+
+    总体而言，我们的工作希望使折纸纳米结构设计的交换更加透明和可靠，前提是原始序列列表继续作为事实上的交换格式。此外，从从出版物中挖掘的折纸序列创建接触图来看，我们的工作可以为核酸纳米技术领域未来的数据驱动方法做出贡献。
+
+
+    ## 资助
+
+
+    本工作获得皇家学会国际交流计划（IE/R1/180080）资助，授予B.S-E和J.U.E；英国研究与创新署（UKRI）资助（EP/N031962/1）授予N.K；欧盟“视野2020”项目“用于炎症转运至细胞的AI赋能RNA纳米技术递送系统”（协议编号899849）资助，授予N.K.A和J.U；以及皇家工程学院新兴技术讲席资助，授予N.K。
+
+
+    ## CRediT作者贡献声明
+
+
+    Ben Shirt-Ediss：概念化，软件，验证，资金获取，撰写 - 原始草稿，撰写 - 审阅与编辑。Jordan Connolly：验证。Juan Elezgaray：资金获取，撰写
+    - 审阅与编辑。Emanuela Torelli：资金获取，撰写 - 审阅与编辑。Silvia Adriana Navarro：撰写 - 审阅与编辑。Jaume
+    Bacardit：资源，撰写 - 审阅与编辑。Natalia Krasnogor：监督，资金获取，撰写 - 审阅与编辑。
+
+
+    ## 竞争利益声明
+
+
+    作者声明，他们没有已知的可能影响本文所报告工作的竞争性财务利益或个人关系。
+
+
+    ## 数据可用性
+
+
+    Python源代码（MIT许可证）和文档位于 https://renovo.readthedocs.io。该代码包含一个用于从序列列表逆向工程折纸示意图的Python
+    JupyterLab笔记本。源代码的永久快照位于 DOI 10.5281/zenodo.8156299。
+
+
+    ## 附录 A. 支持信息
+
+
+    与本文相关的补充数据可在在线版本中找到，网址为 doi:10.1016/j.csbj.2023.07.011。
+
+
+    ## 参考文献
+
+
+    - [1] Sey D, Fan C, Gothelf KV, H. J, Lin C, Liu L, Liu N, Nijmehjs MAD, Saezz
+    B, Simmel FC, Yan H, Zhang P. DNA折纸。Nat Rev Methods Primers 2021;1:13.
+
+    - [2] Hong F, Zhang F, Liu Y, Yan H. DNA折纸：用于创建高阶结构的支架。Chem Rev 2017;117(12):7253–80.
+
+    - [3] Raveendran M, Lee A, Sharma R, Wahls A, Curtis P. 单分子生物物理学DNA纳米结构的理性设计。Nat
+    Commun 2020;11:4384.
+
+    - [4] Rothemund PWK. 折叠DNA以创建纳米级形状和图案。Nature 2006;440(7082):297–302.
+
+    - [5] Biacchesi A, Jacquemet S, Sacca B. 自组装人工DNA纳米载体及其生物连接。Small 2022;2202253.
+
+    - [6] Stulz E, Bayley H. DNA纳米孔：化学领域的新时代 V, Vykruta VS, Hamilton JR, Stahl C,
+    Lopez DM, Sandovalspinosa CR, Deyra AE, Lew J, Poirer MG, Marson A, Castro CE,
+    Doudna JA. 基于CRISPR-Cas9的人类细胞中DNA的核转运与修复。Nat Nanotechnol 2019;14:656–68.
+
+    - [7] Chandrasekaran AR, Anderson N, Rizer M, Halverson K, Wang Q. 超越折叠：作为纳米技术模块化平台的DNA折纸。Biotechnol
+    Adv 2019;37:107399.
+
+    - [8] Hung AM, Michel CM, Bozano LD, Osterbur LW, Wallraff GM, Chiu JN. 由光刻限制的DNA折纸定向的大面积空间有序金纳米粒子阵列。Nat
+    Nanotechnol 2010;5(2):121–6.
+
+    - [9] Thubagere AJ, Li J, Johnson RF, Chen Z, Doroudi S, Lee YY, Izatt G, Wittman
+    S, Srinivas N, Woods D, Winfree E, Qian L. 一种货物分拣DNA机器人。Science 2017;357:635.
+
+    - [10] 367. http://doi.org/10.1126/science.aam6658.
+
+    - [11] Ke Y, Douglas T, Liu M, Shih W, Wang J. DNA折纸：一种存储它们全部的方法。Molecules 2021;27:63.
+
+    - [12] Poppleton E, Marshall A, Des S, Joseph J, Sulc P. Nanoscale：DNA纳米器件设计的存储库。Nucleic
+    Acids Res 2022;50:26–32.
+
+    - [13] Rothemund SM, Marky LA, Kallenbach NR, Seeman NC. 带有SHM-Wi的RNA嵌合体。使用CaDNAno对3D
+    DNA折纸形状进行快速原型制作。Nucleic Acids Res 2009;37:5001–6.
+
+    - [14] Castro CE, Kilian KA, Cartwright JL, Douglas T, Douglas SM, Gutu KM, SmithDM.
+    使用CAD软件设计DNA纳米结构的艺术。Molecules 2021;22:2687.
+
+    - [15] Keleci T, Barisic I. DNA纳米结构的计算机模拟。Comput Struct Biotechnol J 2023;21:3615–26.
+
+    - [16] Doty D, Lee, Siebert T. Scadnano：一种基于浏览器、可脚本化的DNA纳米结构设计工具。收录于：Geary C,
+    Patitz MJ，编. 第26届DNA计算与分子编程国际会议（DNA 26）。莱布尼茨信息学国际会议录（LIPIcs），第174卷。德国达格斯塔尔：Schloss
+    Dagstuhl-Leibniz-Zentrum für Informatik；2020年. p. 9:1–9:17.
+
+    - [17] Levy N, Schalan N, ElNashar A. 用于DNA纳米结构的3D建模软件。收录于：2017年IEEE生物信息学与生物医学国际会议（BIBM）和分子编程（DNA
+    27）。莱布尼茨信息学国际会议录（LIPIcs），第205卷。德国达格斯塔尔：Schloss Dagstuhl - Leibniz-Zentrum fuer
+    Informatik；2021年. p. 1–17.
+
+    - [18] Balabutsa B, Arias DS, Cagan J, Taylor RE. 通过形状退火生成DNA折纸纳米结构。Appl Sci 2021;11:21950.
+
+    - [19] Dunn DE, Rademacher F, Ouldridge TE, Kwiatkowska M, Turrall M, Bath J.
+    使用多目标优化进行DNA折纸结构的自动化设计。Nat Commun 2017;8:1–11.
+
+    - [20] Jia H, Liedl T, Linko V, Pojman G. 一种无标记光散射方法，用于解析DNA纳米结构的组装与解组装。Biophys
+    J 2022;121:4890–9.
+
+    - [21] Rothemund PWK, Papadakis N, Rothemund PWK. DNA矩形的算法自组装。Eur J Oper Res 1999;119:557–81.
+
+    - [22] Torelli E, Koyfman J, Shirt-Ediss B, Palatinschi V, Voitkovska K, Krasnogor
+    N. ACS Synth Biol 2020;9:1682–92.
+
+    - [23] Torelli E, Koyfman JW, Gu JY, Simmel T, Upliana T, Voitkovska K, Krasnogor
+    N. 将平面折叠为生物正交RNA折纸的非热折叠。ACS Synth Biol 2022;11:1454–66.
+
+    - [24] Parsons MF, Alif M, Li J, Shepherd TR, Ratanaraj S, Zhang P, Pullens KM,
+    Choi W, Rovinski S, Bathe M. DNA支架线框折纸。Nat Commun 2022;13:749.
+
+    - [25] Wang H, Hyeon K, So, Tran H, Cao, Mao C. RNA-DNA杂交折纸：使用短DNA辅助链将长RNA单链折叠成复杂纳米结构。Angew
+    Chem Int Ed Engl 2014;53:12028–32.
+
+    - [26] Rothemund PWK. 折叠DNA以创建纳米级形状和图案。Nature 2006;440:297–302.
+
+    - [27] Woe, Rothemund PWK. 基于DNA纳米结构几何的可编程分子识别。Nat Chem 2011;3:620–7.
+
+    - [28] Castro CE, Kilkfner F, Kim D-N, Shiao E, Wauer T, Wortmann P, Bathe M,
+    Dietz H. 支架DNA折纸入门。Nat Methods 2011;8:221–9.
+
+    - [29] Benson E, Mohammed A, Gardel DJ, Gothelf KV, Shih WM. DNA折纸纳米技术：从自组装到结构、动力学和应用。Nat
+    Methods 2015;12:671–81.
+
+    - [30] Pan K, Kim D-N, Zhang F, Aldaye FA, Yin P, Hayes BF, Bathe M. 3D DNA折纸纳米结构设计的无晶格预测。Nucleic
+    Acids Res 2012;40:12113–25.
+
+    - [31] Malo A, Aldaye FA, Sleiman HF. 用于预测DNA系统折叠动力学的多反应模型。Nucleic Acids Res 2020;48:8515–26.
+
+    - [32] Sanger A, Ouldridge TE, Henrich O, Rovigatti U, Sulc P. oxDNA DNA模型入门：何时使用、如何模拟以及如何解释结果。Nat
+    Comput Sci 2021;1:83–95.
+
+    - [33] Poppleton E, Marshall A, Des S, Joseph J, Sulc P. Nanoscale：DNA纳米器件设计的存储库。Nucleic
+    Acids Res 2022;50:26–32.
+
+    - [34] Zhang Y, Seeman NC. 构建DNA截短DNA双交叉分子，并通过交互式可视化、编辑和分子模拟分析大型DNA和RNA纳米结构。Nucleic
+    Acids Res 2020;48:672.
+
+
+    '
+  merge: 0
+- raw:
+  - '[PAGE 11]
+
+
+    [33] Dannenberg F, Dumm K, Bath J, Kivitsöska M, Turberfield AJ, Guildayle TE.
+    Modelling DNA origami self-assembly at the domain level. J Chem Phys 2015;143:
+    165102.
+
+
+    [34] Kamada T, Kawai S. An algorithm for drawing general undirected graphs. Inf
+    Process Lett 1989;31:7–15.
+
+
+    [35] V. Asturiano, 3D Force-Directed Graph, https://vasturiano.github.io/3d-force-graph/,
+    Last Accessed 19 April 2023.
+
+
+    [36] Schüttelkopf AW, Atoni A. http://vastroiano.github.io/force/, Last Accessed
+    19 April 2023.
+
+
+    [37] Jun H, Wang X, Parsons MF, Bricker WP, John T, Li S, Jackson S, Chiu W, Bathe
+    M. Rapid prototyping of arbitrary 2D and 3D wireframe DNA origami. Nat Chem Biol
+    2017;13:420–7.
+
+
+    [38] Said H, Schiller V, Jaber EJ, Wege C, Liedl T, Richert CML. A small scaffold
+    for DNA origami. Nanoscale 2015;2:844–9.
+
+
+    [39] Nannenga B, Gonen S. The promise of a novel phageimal to produce custom DNA
+    origami scaffolds. Syn Biol 2018;3: ysx018. https://doi.org/10.1093/synbio/ysx018.
+
+
+    [40] Byrne S, Mayne J, Martinez A, Girão T, Ferner H, Sarnon EG, Labbe TH. An
+    RNA-scaffold miniature-scaffold for DNA origami. Nanoscale 2015;17:1621–4.
+
+
+    [41] Krozya J, Ceccarelli A, Torelli E, Lopiccolo A, Gu JY, Fellermann H, Stimmling
+    U, Krzyzan N. Designing uniquely addressable bio-orthogonal synthetic scaffolds
+    for DNA and RNA origami. bioRxiv 2017. DOI: 10.1101/160271.
+
+
+    [42] Yoshida T, Endo M, Kashiwagi G, Hidaka K, Bath J, Sugiyama H. Sequence-selective
+    single-molecule alkylation with a pyrrole-imidazole polyamide visualized in a
+    DNA nanofabricated J. Am Chem Soc 2012;134:4454–60.
+
+
+    [43] Göpfrich K, Ricci F, Miedl M, Kuruma S, Joo Y, Göpfrich K, Ohmann A, Howorka
+    S, Corn V, Ravoo B. DNA origami as a size-selective membrane pore formed from
+    DNA origami. ACS Nano 2016;10:8207–14.
+
+
+    [44] Majima J, Patrone PN, Schiffels D, Dzwolak J, Keserý AJ, Porry F, Liddle
+    JA, Aksimentiev A, Keyser UF, Dietz H. DNA origami folding via affine transformations.
+    Nucleic Acids Res 2020;48:5286–98.
+
+
+    [45] Endo M, Yang Y, Suzuki Y, Hidaka K, Sugiyama H. Single-molecule visualization
+    of the hybridization and dissociation of proteinaceous oligonucleotide and their
+    kinetics/thermodynamic behavior in a DNA nanostructure. Angew Chem Int Ed 2012;51:10118–22.
+
+
+    [46] Ke Y, Lindsay S, Chang Y, Liu Y, Yan H. Self-Assembled Water-Soluble Nucleic
+    Acid Probe Tiles for Label-Free Hybridization Assays. J Am Chem Soc 2004;126:9190–3.
+
+
+    [47] Gopinath A, Thubagere M, Liotta C, Wetzer HA, Kirkpatrick D, Rothemund PWK.
+    Absolute and arbitrary orientation of single-molecule shapes. Nat Nanotechnol
+    2017;12:710–7. https://doi.org/10.1038/nnano.2017.105.
+
+
+    [48] Jasti J, Bhattacharya B, Bhattacharya M, Liao V, Reconfigurable, DNA origami
+    nanopore for pH-controlled encapsulation and display of cargo. ACS Nano 2019;13:5999–67.
+
+
+    [49] Mohammad-R, Gardel J, Masic S, Cezlier E, Oropen P, Högerger B. DNA rendering
+    of polyhedral meshes at the nanoscale. Nature 2015;523:441–4.
+
+
+    [50] Han D, Pal S, Nangreave J, Deng Z, Liu Y, Yan H. DNA origami with complex
+    curvatures in three-dimensional space. Science 2011;332:342–6.'
+  md: '
+
+    - [33] Dannenberg F, Drum K, Bath J, Kivitsöska M, Turberfield AJ, Ouldridge TE.
+    Modelling DNA origami self-assembly at the domain level. J Chem Phys 2015;143:
+    165102.
+
+
+    - [34] Kamada T, Kawai S. An algorithm for drawing general undirected graphs.
+    Inf Process Lett 1989;31:7–15.
+
+
+    - [35] V. Asturiano, 3D Force-Directed Graph, https://vasturiano.github.io/3d-force-graph/,
+    Last Accessed 19 April 2023.
+
+
+    - [36] Schüttelkopf AW, Antoni A. http://vasturiano.github.io/force/, Last Accessed
+    19 April 2023.
+
+
+    - [37] Jun H, Wang X, Parsons MF, Bricker WP, John T, Li S, Jackson S, Chiu W,
+    Bathe M. Rapid prototyping of arbitrary 2D and 3D wireframe DNA origami. Nat Chem
+    Biol 2017;13:420–7.
+
+
+    - [38] Said H, Schiller V, Jaber EJ, Wege C, Liedl T, Richert CML. A small scaffold
+    for DNA origami. Nanoscale 2015;2:844–9.
+
+
+    - [39] Nannenga B, Gonen S. The promise of a novel phageimal to produce custom
+    DNA origami scaffolds. Syn Biol 2018;3: ysx018. https://doi.org/10.1093/synbio/ysx018.
+
+
+    - [40] Byrne S, Mayne J, Martinez A, Girão T, Ferner H, Sarnon EG, Labbe TH. An
+    RNA-scaffold miniature-scaffold for DNA origami. Nanoscale 2015;17:1621–4.
+
+
+    - [41] Krozya J, Ceccarelli A, Torelli E, Lopiccolo A, Gu JY, Fellermann H, Stimmling
+    U, Krzyzan N. Designing uniquely addressable bio-orthogonal synthetic scaffolds
+    for DNA and RNA origami. bioRxiv 2017. DOI: 10.1101/160271.
+
+
+    - [42] Yoshida T, Endo M, Kashiwagi G, Hidaka K, Bath J, Sugiyama H. Sequence-selective
+    single-molecule alkylation with a pyrrole-imidazole polyamide visualized in a
+    DNA nanofabricated J. Am Chem Soc 2012;134:4454–60.
+
+
+    - [43] Göpfrich K, Ricci F, Miedl M, Kuruma S, Joo Y, Göpfrich K, Ohmann A, Howorka
+    S, Corn V, Ravoo B. DNA origami as a size-selective membrane pore formed from
+    DNA origami. ACS Nano 2016;10:8207–14.
+
+
+    - [44] Majima J, Patrone PN, Schiffels D, Dzwolak J, Keserý AJ, Porry F, Liddle
+    JA, Aksimentiev A, Keyser UF, Dietz H. DNA origami folding via affine transformations.
+    Nucleic Acids Res 2020;48:5286–98.
+
+
+    - [45] Endo M, Yang Y, Suzuki Y, Hidaka K, Sugiyama H. Single-molecule visualization
+    of the hybridization and dissociation of proteinaceous oligonucleotide and their
+    kinetics/thermodynamic behavior in a DNA nanostructure. Angew Chem Int Ed 2012;51:10118–22.
+
+
+    - [46] Ke Y, Lindsay S, Chang Y, Liu Y, Yan H. Self-Assembled Water-Soluble Nucleic
+    Acid Probe Tiles for Label-Free Hybridization Assays. J Am Chem Soc 2004;126:9190–3.
+
+
+    - [47] Gopinath A, Thubagere M, Liotta C, Wetzer HA, Kirkpatrick D, Rothemund
+    PWK. Absolute and arbitrary orientation of single-molecule shapes. Nat Nanotechnol
+    2017;12:710–7. https://doi.org/10.1038/nnano.2017.105.
+
+
+    - [48] Jasti J, Bhattacharya B, Bhattacharya M, Liao V, Reconfigurable, DNA origami
+    nanopore for pH-controlled encapsulation and display of cargo. ACS Nano 2019;13:5999–67.
+
+
+    - [49] Mohammad-R, Gardel J, Masic S, Cezlier E, Oropen P, Högerger B. DNA rendering
+    of polyhedral meshes at the nanoscale. Nature 2015;523:441–4.
+
+
+    - [50] Han D, Pal S, Nangreave J, Deng Z, Liu Y, Yan H. DNA origami with complex
+    curvatures in three-dimensional space. Science 2011;332:342–6.
+
+    '
+  mdcn: '
+
+
+    - [33] Dannenberg F, Drum K, Bath J, Kivitsöska M, Turberfield AJ, Ouldridge TE.
+    在域层面建模 DNA origami 自组装. J Chem Phys 2015;143: 165102.
+
+
+    - [34] Kamada T, Kawai S. 绘制一般无向图的算法. Inf Process Lett 1989;31:7–15.
+
+
+    - [35] V. Asturiano, 3D 力导向图, https://vasturiano.github.io/3d-force-graph/, 最后访问
+    19 April 2023.
+
+
+    - [36] Schüttelkopf AW, Antoni A. http://vasturiano.github.io/force/, 最后访问 19
+    April 2023.
+
+
+    - [37] Jun H, Wang X, Parsons MF, Bricker WP, John T, Li S, Jackson S, Chiu W,
+    Bathe M. 任意 2D 和 3D 线框 DNA origami 的快速原型制作. Nat Chem Biol 2017;13:420–7.
+
+
+    - [38] Said H, Schiller V, Jaber EJ, Wege C, Liedl T, Richert CML. 一种用于 DNA origami
+    的小支架. Nanoscale 2015;2:844–9.
+
+
+    - [39] Nannenga B, Gonen S. 利用新型噬菌体生产定制 DNA origami 支架的前景. Syn Biol 2018;3: ysx018.
+    https://doi.org/10.1093/synbio/ysx018.
+
+
+    - [40] Byrne S, Mayne J, Martinez A, Girão T, Ferner H, Sarnon EG, Labbe TH. 一种用于
+    DNA origami 的 RNA-支架微型支架. Nanoscale 2015;17:1621–4.
+
+
+    - [41] Krozya J, Ceccarelli A, Torelli E, Lopiccolo A, Gu JY, Fellermann H, Stimmling
+    U, Krzyzan N. 为 DNA 和 RNA origami 设计唯一可寻址的生物正交合成支架. bioRxiv 2017. DOI: 10.1101/160271.
+
+
+    - [42] Yoshida T, Endo M, Kashiwagi G, Hidaka K, Bath J, Sugiyama H. 使用吡咯-咪唑聚酰胺的序列选择性单分子烷基化并在
+    DNA 纳米制造中可视化. J. Am Chem Soc 2012;134:4454–60.
+
+
+    - [43] Göpfrich K, Ricci F, Miedl M, Kuruma S, Joo Y, Göpfrich K, Ohmann A, Howorka
+    S, Corn V, Ravoo B. 作为尺寸选择性膜孔的 DNA origami，由 DNA origami 形成. ACS Nano 2016;10:8207–14.
+
+
+    - [44] Majima J, Patrone PN, Schiffels D, Dzwolak J, Keserý AJ, Porry F, Liddle
+    JA, Aksimentiev A, Keyser UF, Dietz H. 通过仿射变换进行 DNA origami 折叠. Nucleic Acids
+    Res 2020;48:5286–98.
+
+
+    - [45] Endo M, Yang Y, Suzuki Y, Hidaka K, Sugiyama H. DNA 纳米结构中蛋白质寡核苷酸杂交和解离的单分子可视化及其动力学/热力学行为.
+    Angew Chem Int Ed 2012;51:10118–22.
+
+
+    - [46] Ke Y, Lindsay S, Chang Y, Liu Y, Yan H. 用于无标记杂交检测的自组装水溶性核酸探测瓦片. J Am Chem
+    Soc 2004;126:9190–3.
+
+
+    - [47] Gopinath A, Thubagere M, Liotta C, Wetzer HA, Kirkpatrick D, Rothemund
+    PWK. 单分子形状的绝对和任意取向. Nat Nanotechnol 2017;12:710–7. https://doi.org/10.1038/nnano.2017.105.
+
+
+    - [48] Jasti J, Bhattacharya B, Bhattacharya M, Liao V, 可重构的、用于 pH 控制的货物封装和展示的
+    DNA origami 纳米孔. ACS Nano 2019;13:5999–67.
+
+
+    - [49] Mohammad-R, Gardel J, Masic S, Cezlier E, Oropen P, Högerger B. 纳米尺度多面体网格的
+    DNA 渲染. Nature 2015;523:441–4.
+
+
+    - [50] Han D, Pal S, Nangreave J, Deng Z, Liu Y, Yan H. 三维空间中具有复杂曲率的 DNA origami.
+    Science 2011;332:342–6.
+
+
+    '
+  merge: 0
