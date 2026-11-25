@@ -1,0 +1,13 @@
+This can give you a big speedup.12 However, it does require that all your single-assertion tests are actually independent and have no side effects. But if you've been following all the advice so far, you're doing that anyway. Single-assertion is very nice during active development. But if you are having a speed issue and want to go back and update parts of the code that aren't under active development to roll the tests together, that's potentially a big speed win for not much cost.
+
+# ## 19.5 Using a Faster Test Runner
+
+At some point, you'll reach the end of what you can reasonably do by changing the content of your tests or your application, and it's time to start changing the context in which those tests run. A number of tools allow you to use your machine resources more efficiently, either by reducing the amount of time spent starting up the Rails environment or by allowing you to run tests in parallel. We'll cover some of the tools here, but this list is not intended to be exhaustive; there are a lot of different tools out there.
+
+Before we dive into various test servers, it's worth mentioning that you may be able to get a speed boost just by changing Ruby versions. Ruby 1.9.2 is significantly faster than Ruby 1.8.7, but 1.9.2 may not be feasible for your production system. The team that created Phusion Passenger also created a Ruby 1.8.7-compatible interpreter called the Ruby Enterprise Edition (REE), which is optimized for server use and uses less memory than the basic Ruby 1.8.7. Converting to REE should be simple for most Ruby 1.8.7, and you could see a big speedup.13 JRuby is also a possibility for its overall performance, but JRuby's big downside for TDD purposes is that its startup time is pretty slow, which can be an issue if you are starting an interpreter every five minutes to run your new tests.
+
+That brings us to Spork, which allows you to keep a Ruby interpreter open and run RSpec and Cucumber tests in that interpreter without restarting Rails.14 The name presumably comes from a combination of
+
+12. Nick Gauthier, in his Grease Your Suite presentation, http://grease-your-suite.heroku.com, describes a test suite that went from 13:15 to 5:32 using just fast_context.
+13. My experience is that you can get about 10-20 percent speedup with little effort. Nick Gauthier's previously mentioned presentation suggests that you can do a lot better if you have the RAM and are willing to tweak some environment variables.
+14. There's a plugin that ties Spork to Test::Unit, which we won't be discussing here.
