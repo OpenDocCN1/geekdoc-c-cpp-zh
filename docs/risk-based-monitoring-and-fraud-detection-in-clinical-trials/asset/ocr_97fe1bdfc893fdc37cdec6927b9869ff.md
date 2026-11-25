@@ -1,0 +1,1 @@
+identified in the study database (Figure 2.6 on page 34). The dialog for **Update Study Risk Data Set** is straightforward, allowing the user to select only the study.

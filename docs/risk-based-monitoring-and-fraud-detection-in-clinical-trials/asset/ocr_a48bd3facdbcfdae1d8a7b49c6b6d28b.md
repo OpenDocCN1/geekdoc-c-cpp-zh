@@ -1,0 +1,7 @@
+# Figure 4.5 JMP Calendar Widget
+
+![](bbox=[0.13, 0.13, 0.8, 0.66])
+
+Figure 4.4 on page 134 displays an entry for Hurricane Gilbert, and I have selected USA as the country affected by the hurricane since this is where my clinical sites are located. Countries available for selection will be based upon the studies registered within JMP Clinical. As studies are added or data updated, a cumulative list of countries is saved to a database for ease of selection. Below, I describe how it is possible to add events for countries that have yet to be added to this database.
+
+Once all data are supplied, click Create Holiday or Event to save the event to a database. Perform the same exercise to add an event for Hurricane Hugo. Running Weekdays and Holidays and subsetting to Holidays and Visit Start Dates using the Data Filter will provide the list of holidays displayed in Figure 4.6 on page 136. Notice that 60 clinic visits occurred during the time Hurricane Gilbert was over the Midwestern United States. Further investigation into the sites in which these visits occurred (from the Study Site Identifier histogram) coupled with the knowledge of the locations of these sites will signify if anything unusual has taken place. The absence of Hurricane Hugo from the list implies that no visits took place while the hurricane was

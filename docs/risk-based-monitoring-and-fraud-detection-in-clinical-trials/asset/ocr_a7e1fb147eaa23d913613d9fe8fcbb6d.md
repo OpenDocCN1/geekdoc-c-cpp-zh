@@ -1,0 +1,7 @@
+# 2.4.3 Subject-Level Risk
+
+A benefit of performing your RBM analysis and review within JMP Clinical is the readily available access to subject-level data through the study database. RBM drill downs allow the analyst to easily select “interesting” sites, or sites from “interesting” countries; these selections can be used to identify and display subjects from these study centers by clicking the Show Subjects drill down. For example, use Select Rows Using Risk Indicator to select rows with severe risk for the Overall Risk Indicator. Now click Show Subjects to open a data table of the 89 study participants from these nine clinical sites (Figure 2.29 on page 69). The data table contains risk indicators derived from the study database at the subject level. This table can be reviewed to identify the specific subjects meeting criteria reported at the site level (for example, which subjects died or discontinued the study). A data filter (Rows > Data Filter) can be used to help highlight observations of interest. For selected rows, the analyst can explore the subjects in further detail by generating graphical and tabular patient profiles using Patient Profiles (Figure 2.30 on page 70) to summarize the totality of a subject’s data in a single tab, or by generating written summaries of their adverse events using AE Narrative.
+
+# Figure 2.30 Patient Profile
+
+![](bbox=[0.062, 0.46, 0.86, 0.925])

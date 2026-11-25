@@ -1,0 +1,7 @@
+# Figure 1.4 Big Class Distribution Script
+
+![](bbox=[0.135, 0.13, 0.925, 0.545])
+
+# 1.5 Clinical Trial Example: Nicardipine
+
+JMP Clinical ships with sample data from a randomized, placebo-controlled clinical trial of nicardipine hydrochloride, a calcium channel blocker used to treat high blood pressure, angina, and congestive heart failure [41]. The drug comes in both oral and intravenous formulations. Because nicardipine also shows activity on blood vessels in the brain, this clinical trial was designed to ascertain whether there was any benefit in using nicardipine in the treatment of patients who experienced a subarachnoid hemorrhage (SAH), bleeding between the brain and the tissues that cover the brain. Patients were dosed with either intravenous nicardipine (up to 15 mg/kg/hr) or placebo for up to two weeks with the goal of reducing the incidence of delayed cerebral vasospasm, a leading cause of death for individuals experiencing an SAH. The trial randomized 906 subjects at 41 centers in the United States and Canada; 902 participants at 40 sites received treatment and constitute the Safety Population. The remaining four subjects are labeled as screen failures in the sample data. Throughout the book, nicardipine will refer to the drug, while **Nicardipine** will refer to the clinical trial registered within JMP Clinical.

@@ -1,0 +1,5 @@
+# Figure 5.13 Clinical Review Builder
+
+![](bbox=[0.06, 0.13, 0.86, 0.66])
+
+Summary output for the review is contained in a JMP Journal as **Review Quality and Fraud for Study Nicardipine** (Figure 5.14 on page 195). Each button in the Journal corresponds to the output of a single JMP Clinical report. For example, clicking on **Birthdays and Initials** will open the tabbed report presented in Figure 5.1 on page 181. This or any review can be applied to any study registered within JMP Clinical. However, if certain data are not available based upon selected reports or requested options within those reports, error messages will appear. In this case, create a new report altering the contents of an existing report to be appropriate for the study of interest. For example, click **New** to create a report and provide a **New Review Name** (e.g., Patient Fraud); clicking **OK** with Quality and Fraud highlighted under **Existing Reviews** and **Add reports from the reviews selected above** selected will add all reports from the Quality and Fraud review to the Patient Fraud review.

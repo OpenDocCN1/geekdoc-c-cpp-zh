@@ -2055,6 +2055,7 @@
 +   [从原始支架和订书钉序列列表逆向工程 DNA origami 纳米结构设计](docs/reverse-engineering-dna-origami-nanostructure-designs-from-r/README.md)
 +   [逆向工程初学者指南](docs/reverse-engineering-for-beginners/README.md)
 +   [RISC-V 编程指南：RISC-V 微控制器与 C/C++ 入门指南](docs/risc-v-programming-guide-getting-started-with-the-risc-v-mic/README.md)
++   [临床试验基于风险的监测和欺诈检测：JMP 和 SAS 使用指南](docs/risk-based-monitoring-and-fraud-detection-in-clinical-trials/README.md)
 +   [人工智能风险](docs/risks-of-artificial-intelligence/README.md)
 +   [伊斯兰灵性仪式：东爪哇 Majils Dhikr 小组研究](docs/rituals-of-islamic-spirituality-a-study-of-majils-dhikr-grou/README.md)
 +   [Ruby 与 C++ 编程简明：编程初学者指南 - 二本合一](docs/ruby-and-c-programming-made-simple-a-beginners-guide-to-prog/README.md)
