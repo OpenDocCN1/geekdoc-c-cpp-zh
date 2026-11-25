@@ -1963,6 +1963,7 @@
 +   [C# Encoq 2 神经网络编程](docs/programming-neural-networks-with-encoq-2-in-c/README.md)
 +   [犬猫代谢性和自身免疫性疾病编程：与肠道微生物组的关联](docs/programming-of-metabolic-and-autoimmune-diseases-in-canine-a/README.md)
 +   [C++ 编程原理与实践](docs/programming-principles-and-practice-using-c/README.md)
++   [C++ 编程：原理与实践 第2版](docs/programming-principles-and-practice-using-c-2nd-edition/README.md)
 +   [C++编程：原理与实践（第2版，书签）](docs/programming-principles-and-practice-using-c-2nd-edition-book/README.md)
 +   [C++ 编程：原则与实践](docs/programming-principles-and-practice-using-c-3rd-edition/README.md)
 +   [C++ 编程：原理与实践（第二版）](docs/programming-principles-and-practice-using-c-second-edition/README.md)

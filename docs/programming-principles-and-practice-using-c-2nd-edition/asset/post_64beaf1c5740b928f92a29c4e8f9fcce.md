@@ -1,0 +1,402 @@
+
+- results, plausibility checking, 891
+- rounding errors, 891
+- rows, 895-896
+- size, 891-895
+- sizeof(), 892
+- smallest integer, finding, 917
+- standard mathematical functions, 917-918, 1181-1182
+- truncation, 893
+- valarray, 1183
+- whole numbers, See Integers
+- Nygaard, Kristen, 835-835
+
+## O
+
+- .obj file suffix, 48
+- Object, 60, 1220
+- aliases. See References
+- behaving like a function. See Function object
+- constructing, 184
+- copying, 1115, 1119
+- current (this), 317-338
+- Date example, 334-338
+- initializing, 333-334. See also Constructors
+- layout in memory, 306-309, 506-507
+- methods, 185-1066
+- named. See Variables
+- Shape example, 495
+- sizeof(), 590-591
+- state, 2, 305
+- type, 77-78
+- value. See Values
+- Object code, 48, 1220. See also Executable code
+- Object-oriented programming, 1220
+- "From now on" 10
+- := generic programming, 682
+- for graphics, basics of, 513-514
+- history of, 816-834
+- oct, 382-382, 1174
+- Octal number system, 381-383, 1077-1078
+- Off-by-one error, 149
+- ofstream, 351-352
+- Old-style casts, 1040
+- One-dimensional (1D) matrices, 901-904
+- On-time delivery, ideals, 810
+- 0o octal, character literal, 1080
+- OOP. See Object-oriented programming
+- Opaque types, 1060
+- open(), 352, 1170
+- Open modes, 389-390
+
+- Open shapes, 455-456
+- Opening files, 350-352. See also File I/O
+- binary files, 390-393
+- binary mode, 389
+- C-style I/O, 1186
+- failure to open, 389
+- file streams, 350-352
+- nonexistent files, 389
+- open modes, 389-390
+- testing after opening, 352
+- Operator, 463-465, 455-456, 497
+- Operators, 66-69, 305, 1220
+- chaining, 180-181
+- graphics classes, 490-491
+- operator, 1038
+- Operator overloading, 321
+- C++ standard operators, 322-323
+- restrictions, 322
+- user-defined operators, 322
+- uses for, 321-323
+- Operator, 97-99
+- ! not, 1087
+- != not-equal (inequality), 1088
+- & address of operator, 588, 1087
+- & (binary) bitwise and, 95, 1089, 1094
+- && logical and, 1089, 1094
+- &= and assign, 1090
+- % remainder (modulo), 1088
+- %= remainder (modulo) and assign, 1090
+- * (binary) multiply, 1088
+- * (unary) object contents, pointing to, 1087
+- *= multiply and assign, 1089
+- + add (plus), 1088
+- ++ increment, 1087
+- += add and assign, 1090
+- - subtract (minus), 1088
+- - subtract (minus), 65, 1088
+- -> arrow operator, 1087, 1141
+- -> (arrow) member access, 608, 1087, 1109, 1141
+- . (dot) member access, 1086-1087
+- / divide, 1088
+- /= divide and assign, 1090
+- : scope resolution, 1086
+- << less than, 1088
+- << shift left, 1088. See also ostream
+- <<= shift left and assign, 1090
+- <= less than or equal, 1088
+- = assign, 1089
+- == equal, 1088
+- > greater than, 1088
+
+## Operator, continued
+
+- >> greater than or equal, 1088
+- >> shift right, 1088. See also stream
+- >>= shift right and assign, 1090
+- ?: conditional expression (arithmetic if), 1089
+- [ subscript, 1086
+- ^ bitwise exclusive or, 1089, 1094
+- ^= xor and assign, 1090
+- | bitwise or, 1089, 1094
+- |= or and assign, 1090
+- || logical or, 1089, 1094
+- ~ complement, 1087
+- delete, 1087, 1088
+- const_cast, 1086, 1095
+- delete, 1087, 1094-1095
+- delete[], 1087, 1094-1095
+- dereference. See Contents of dynamic_cast, 1086, 1095
+- expressions, 1086-1095
+- new, 1087, 1094-1095
+- reinterpret_cast, 1086, 1095
+- sizeof, 1087, 1094
+- static_cast, 1086, 1095
+- flows, 1086
+- operator, 1086
+- Operators, or, laws of, 931
+- or, synonym for, 1038
+- Order of evaluation, 291-292
+- or_eq, synonym for |=, 1038
+- ostream, 347-349, 1168-1169
+- << text output, 851, 855
+- << user-defined, 363-365
+- binary I/O, 390-393
+- connecting to output device, 1170
+- file I/O, fstream, 348-354, 1170
+- stringstreams, 359
+- using with iostream, 1054
+- ostream, 1134, 1168-1169, 1173
+- ostream iterator type, 790-793
+- ostrstream, 394-395
+- out mode, 389, 1170
+- Out-of-class member definition, 1112
+- Out-of-range conditions, 595-596
+- Out box example, 443, 563-564
+- out of range, 149-150, 152
+- Output, 1220. See also input/output; I/O streams
+- devices, 346-347
+- to file. See file I/O; writing files
+- floating point values, 384-385
+
+- format specifier %, 1187
+- formatting. See input/output, formatting
+- integers, 381-383
+- iterator, 752, 1142
+- operations, 1173
+- streams. See I/O streams
+- to string. See stringstream
+- testing, 1001
+- Output <<, 47, 67, 1173
+- complex, 920, 1183
+- string, 851
+- text output, 851, 855
+- user-defined, 363-365
+- Output iterator, 891-895, 1220
+- Overloading, 1104-1105, 1221
+- alternative to, 526
+- C++ and C, 1026
+- on const, 647-648
+- linkage, 140
+- operators. See Operator overloading and overloading, 508-511
+- resolution, 1104-1105
+- Override, 508-511, 1221
+
+## P
+
+- Padding, C-style I/O, 1188
+- pair, 1165-1166
+- reading sequence elements, 1152-1153
+- searching, 1158
+- sorting, 1158
+- Palindromes, example, 659-660
+- Paradigm, 815-818, 1221
+- Parameterization, function objects, 767
+- Parameterized type, 682-683
+- Parameters, 1221
+- functions, 47, 115
+- list, 115
+- naming, 273
+- output, 273
+- templates, 679-681, 687-689
+- Parametric polymorphism, 682-683
+- Parsers, 190, 195
+- Expression example, 190, 197-200, 202-203
+- functions required, 196
+- grammar rules, 194-195
+- rules to tokens, 194
+- Parsing
+- expressions, 190-193
+- grammar: English, 193-194
+- grammar, programming, 190-193
+- tokens, 190-193
+- partial_sort(), 1157
+- partial_sort_copy(), 1156
+- partial_sum(), 770, 1184
+- partial(), 1158
+- Pascal language, 829-831
+- Passing arguments
+- by const reference, 276-278, 281-284
+- copies of, 276
+- modified arguments, 278
+- by non-const reference, 281-284
+- by reference, 279-284
+- temporary objects, 282
+- unmodified arguments, 277
+- by value, 276, 281-284
+- Patterns. See Regular expressions
+- Performance
+- C++ and C, 1024
+- fib, 810
+- testing, 1012-1014
+- timing, 1015-1016
+- Permutations, 1160-1161
+- Peterson, Lawrence, 15
+- Pictures. See Graphics
+- Plotting, 911-912
+- Pixels, 419-420
+- plus(), 1164
+- Point example, 445-447
+- pointers, 1147
+- Pointers. See also Arrays; Iterators; Memory
+- contents of, 594
+- in declarations, 582, 1099
+- for subscripting, 594
+- arithmetic, 651-652
+- array. See Pointers and arrays
+- casting. See Type conversion
+- to class objects, 606-608
+- conversion. See Type conversion
+- to current object, this, 618-620
+- debugging, 656-659
+- declaration, C-style strings, 1049-1050
+- decrementing, 651-652
+- definition, 587-588, 1221
+- deleted, 657-658
+- explicit type conversion. See Type conversion
+- to functions, 1034-1036
+- initializing, 651-652
+- initializing, 596-598, 657
+- to iterators, 1140
+
+- literal 0, 1081
+- to local variables, 658
+- moving around, 651
+- to nonexistent elements, 657-658
+- null, 5, 598, 656-658, 1081
+- NULL macro, 1190
+- to objects pointed to, 593-594
+- out of bounds, 655-656
+- Palindromes, example, 661-662
+- ranges, 595-596
+- reading and writing through, 594-596
+- semantics, 637
+- size, getting, 590-591
+- subscripting [], 594
+- this, 676-677
+- unknown, 608-610
+- void*, 608-610
+- Pointers and arrays
+- converting array names to, 653-654
+- converting array elements, 650-652
+- pointers and inheritance
+- polymorphism, 951-954
+- a problem, 944-948
+- a solution, 947-951
+- user-defined interface class, 947-951
+- vector alternative, 947-951
+- Pointers and references
+- differences, 610-611
+- inheritance, 612-613
+- list example, 613-622
+- parameters, 611-612
+- this pointer, 620-622
+- pointers, 920, 1183
+- Polar coordinates, 920, 1183
+- Polygon example, 427-428, 458-460, 497
+- to Closed polyline, 458
+- invariants, 460
+- Polyline example
+- closed, 456-458
+- marked, 474-476
+- open, 455-456
+- rectangles, 429-431
+- Polymorphism
+- ad hoc, 682-683
+- encoded objects, 951-954
+- inheritance, 682-683
+- name, 682-683
+- templates, 582-683
+- Pools, embedded systems, 911-940
+- Pop-up menus, 572
+
+- pop_back(), 1149
+- pop_front(), 1149
+- pop_heap(), 1160
+- Portability, 11
+- C++, 1075
+- FLTK, 418, 1204
+- Positioning in files, 393–394
+- Post-conditions, 165–166, 1001–1002, 1221. See also Invariants
+- Post-decrement --, 1086, 1101
+- Post-increment ++, 1086, 1101
+- Postfix expressions, 1086
+- Pre-conditions, 163–165, 1001–1002, 1221. See also Invariants
+- Pre-decrement --, 1087, 1101
+- Pre-increment ++, 1087, 1101
+- Precision, in expressions, 1090
+- Precision, numeric, 386–387, 891–895
+- Predicates, 763
+- on class members, 767–768
+- function objects, 1163
+- passing, See Function objects
+- searching, 763–764
+- Predictability, 931
+- error handling, 393–934
+- features to avoid, 932
+- memory allocation, 936, 940
+- Preprocessing, 285
+- Preprocessor directives
+- #define, 1129
+- #undef, 1058–1059
+- #include, 1059
+- #include, including headers, 1129
+- Preprocessor, 1128
+- coding standards, 978–979
+- prev_permutation(), 1161
+- Princeton University, 838
+- print character class, 878, 1179
+- Printable characters, identifying, 397
+- printf() family
+- conversion specification, 1187
+- conversion specifications, 1188–1189
+- gets(), 1052, 1190–1191
+- output formats, user-defined types, 1189–1190
+- padding, 1188
+- printf(), 1050–1051, 1187
+- scanf(), 1052–1053, 1190
+- stderr, 1189
+- stdin, 1189
+- stdout, 1190–1191
+- stdio, 1189
+
+- synchronizing with I/O streams, 1050–1051
+- truncation, 1189
+- Printing
+- error messages, 150–151
+- variable values, 246
+- priority queue container adaptor, 1144
+- Private, 312
+- base classes, 511
+- implementation details, 210, 306–308, 312–313
+- members, 492–493, 505, 511
+- private: label, 306, 1037
+- Problem analysis, 175
+- development stages, 176
+- estimating resources, 177
+- problem stages, 176–177
+- programming strategy, 178
+- strategy, 176–178
+- Problem statement, 176–177
+- Procedural programming languages, 815–816
+- Programmers. See also Programming
+- communication skills, 22
+- computation ideas, 92–94
+- skills requirements, 22–23
+- stereotypes of, 21–22
+- worldwide numbers of, 843
+- Programming, xxii, 1221. See also Computation; Software
+- abstract first approach, 10
+- analysis stage, 35
+- bottom-up approach, 9
+- C first approach, 9
+- concept-based approach, 6
+- concrete-first approach, 6
+- depth-first approach, 6
+- design stage, 35
+- environments, 52
+- feedback, 36
+- generic, 1219
+- implementation, 36
+- magical approach, 10
+- object oriented, 10, 1220
+- programming stage, 36
+- software engineering principles first approach, 10
+- stages of, 35–36
+- testing stage, 36
+- top-down approach, 9–10
+- writing a program, See Calculator example
+- Programming languages, 818–819, 821, 843
+- Ada, 832–833
+- Algol60, 829–872
