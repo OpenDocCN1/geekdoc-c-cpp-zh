@@ -1964,6 +1964,7 @@
 +   [犬猫代谢性和自身免疫性疾病编程：与肠道微生物组的关联](docs/programming-of-metabolic-and-autoimmune-diseases-in-canine-a/README.md)
 +   [C++ 编程原理与实践](docs/programming-principles-and-practice-using-c/README.md)
 +   [C++编程：原理与实践（第2版，书签）](docs/programming-principles-and-practice-using-c-2nd-edition-book/README.md)
++   [C++ 编程：原则与实践](docs/programming-principles-and-practice-using-c-3rd-edition/README.md)
 +   [C++ 编程：原理与实践（第二版）](docs/programming-principles-and-practice-using-c-second-edition/README.md)
 +   [C++程序：原理与实践（第三版）](docs/programming-principles-and-practice-using-c-third-edition/README.md)
 +   [C++ 编程：原理与实践](docs/programming-principles-and-practices-using-c/README.md)
