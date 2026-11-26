@@ -2094,6 +2094,7 @@
 +   [Sas 9.3 数据集选项：参考 (sas 文档)](docs/sas-93-data-set-options-reference-sas-documentation/README.md)
 +   [SAS 9.3 语句参考手册](docs/sas-93-statements-reference/README.md)
 +   [SAS 9.4 图形模板语言：用户指南](docs/sas-94-graph-template-language-users-guide/README.md)
++   [SAS 认证准备指南：SAS 9 的高级编程 第三版](docs/sas-certification-prep-guide-advanced-programming-for-sas-9-/README.md)
 +   [SAS 认证备考指南：SAS 9 基础编程](docs/sas-certification-prep-guide-base-programming-for-sas-9/README.md)
 +   [SAS 认证备考指南：SAS 9 基础编程，第三版](docs/sas-certification-prep-guide-base-programming-for-sas-9-thir/README.md)
 +   [SAS 认证专家备考指南：使用 SAS 9.4 基础编程](docs/sas-certified-specialist-prep-guide-base-programming-using-s/README.md)
