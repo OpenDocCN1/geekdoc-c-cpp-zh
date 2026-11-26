@@ -2142,6 +2142,7 @@
 +   [面向灵活性的软件设计：如何避免陷入编程死胡同](docs/software-design-for-flexibility-how-to-avoid-programming-you/README.md)
 +   [软件工程：一种敏捷统一方法论 ISE](docs/software-engineering-an-agile-unified-methodology-ise/README.md)
 +   [软件工程：有效教学与学习方法及实践](docs/software-engineering-effective-teaching-and-learning-approac/README.md)
++   [科学的软件工程 (Chapman & Hall／CRC Computational Science)](docs/software-engineering-for-science-chapman-hallcrc-computation/README.md)
 +   [软件布道与道德修辞：数字民主中的代码正义（Routledge 修辞与传播研究）](docs/software-evangelism-and-the-rhetoric-of-morality-coding-just/README.md)
 +   [软件测试：匠人之方法，第五版](docs/software-testing-a-craftsmans-approach-fifth-edition/README.md)
 +   [软件测试：匠心方法，第四版](docs/software-testing-a-craftsmans-approach-fourth-edition/README.md)
