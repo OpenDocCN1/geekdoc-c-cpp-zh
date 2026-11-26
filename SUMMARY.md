@@ -2107,6 +2107,7 @@
 +   [Enterprise Guide 用户 SAS 编程指南（第二版）](docs/sas-programming-for-enterprise-guide-users-second-edition/README.md)
 +   [基于 Medicare 行政数据统计分析系统的 SAS 编程](docs/sas-programming-with-medicare-administrative-data-statistica/README.md)
 +   [SAS® 统计示例](docs/sas-statistics-by-example/README.md)
++   [SAS Viya：Python 视角](docs/sas-viya-the-python-perspective/README.md)
 +   [Scala 快速入门指南](docs/scala-for-the-impatient/README.md)
 +   [Schaum's Outline C 程序设计理论与习题](docs/schaums-outline-of-theory-and-problems-of-programming-with-c/README.md)
 +   [科学编程与计算机架构 (科学与工程计算)](docs/scientific-programming-and-computer-architecture-scientific-/README.md)
