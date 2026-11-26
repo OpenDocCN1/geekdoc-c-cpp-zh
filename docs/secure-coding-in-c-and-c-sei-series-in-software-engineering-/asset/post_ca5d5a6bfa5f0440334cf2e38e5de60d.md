@@ -1,0 +1,263 @@
+
+- initialization, 151–153
+- memory leaks, 158
+- referencing freed memory, 156–157
+- scalars and arrays, 174–175
+- zero-length allocations, 159–160
+- consistent conventions for, 212–213
+- first-fit allocation, 181
+- free() function, 147
+- improperly paired memory management functions and, 172–176
+- incorrect pairing of C and C++ allocation and deallocation functions and, 172–173
+- incorrect pairing of scalar and array operators and, 174–175
+- malloc function, 146–147
+- mitigation strategies, 212–222
+- notable vulnerabilities, 222–224
+- and randomization, 215
+- realloc() function, 146, 149, 153
+- Dynamic random-access memory (DRAM) systems, multicore, DoS attacks in, 399
+- Dynamic randomized-input functional testing, 513–514
+- Dynamic storage allocation, 181–182
+- Dynamic storage duration, 162
+- Dynamic use of static content, 338–339
+
+## E
+
+- ECLAIR, 506, 506n
+- Economy of mechanism, 488–489
+- e-crime. See Cybercrime
+- Edison Design Group (EDG) compiler, 507
+- Education
+  - online secure coding course, 481
+  - in secure coding, 480–481
+- Effective C++ (Meyers), 341
+- Effective group ID (EGID), 416–427
+- Effective user ID (EUID), 415–427
+- Eiffel, 20
+- eip register. See Instruction pointer (eip)
+- ELF (executable and linking format), 127–129
+- encode_pointer() function, 140–142
+- Environment(s), supervised, 496
+- Equivalence errors, 435–437
+- Error conditions
+  - concurrency programming, 362–368
+  - corrupted values, 364–365
+  - race conditions, 362–364
+  - volatile objects, 365–368
+  - dynamic memory management, 151–162, 172–180
+    - checking return values, 153–155
+    - dereferencing null or invalid pointers, 155–156
+    - DR #400, 161–162
+    - freeing memory multiple times, 157–158
+    - improperly paired functions, 172–176
+    - initialization, 151–153
+    - memory leaks, 158
+    - referencing freed memory, 156–157
+    - scalars and arrays, 174–175
+    - zero-length allocations, 159–160
+  - integers, 242t, 255t–256t. See also Integer overflow
+    - conversion errors, 285, 288
+    - exceptional condition errors, 256–257, 257t
+    - integer type range errors, 288
+    - nonexceptional integer logic errors, 287–288
+    - sign errors, 251, 254
+    - truncation errors, 251, 254, 256–257, 257t, 259–260, 285–287, 288
+  - string manipulation, 42–50
+    - null-termination errors, 48–49
+    - off-by-one errors, 47
+    - string truncation, 49
+    - unbounded string copies, 42–47
+    - without functions, 49–50
+- Escape sequences, 34
+- EServer password-protected file access vulnerability, 436
+- Ettercap version NG-0.7.2, 349
+- Evans, Jason, 216. See also jemalloc memory manager
+- Event thread, 380
+- Exception, definition, 136
+- Exception handling, 136–139, 206
+  - for new operator, 165
+  - structured, 136–139
+  - system default, 136–137, 139
+  - vectored, 136–137
+- Exec Shield, 346
+- Executable and linking format (ELF), 127–129
+- Execute Disable (XD) bit, 114
+- Execute Never (XN) bit, 114
+- Execution character set, 32
+- "Exploiting Concurrency Vulnerabilities in System Call Wrappers" (Watson), 400
+- Exploits, 16–17
+  - arc injection, 69–70
+  - code injection, 64–69, 70
+  - definition, 16
+  - for `lsPasswordOK` program, stack smashing, 59–64
+  - proof-of-concept, 16
+  - remote procedure call, Blaster worm and, 3–4
+  - return-oriented programming, 71–72
+- Extended alignment, 148
+- Extended base pointer (ebp) register, 56–57
+- Extended characters, 32
+- Extended integers, 226, 241
+- Extraction operator, 46–47
+
+## F
+
+- Fail-safe defaults, 488–489
+- Failure Observation Engine (FOE), 514, 514n
+- Fallon, Elias, 512
+- False negatives, in static analysis, 507–509, 508t
+- False positives, 304
+  - in static analysis, 507–509, 508t
+- _fastcall_, 313
+- fchmod() function, 430–431
+- fclose() function, 410
+- fcntl() function, 64, 84–86, 87, 89t
+- File(s)
+  - attributes, 448–450
+  - closing, 217
+  - create without replace, 453–456
+  - identification, 432–450
+    - using multiple file attributes, 448–450
+  - opening and closing, 409–410
+  - secure delete, 444
+  - special, 406–407, 445
+  - stream, 408
+  - temporary
+    - and appropriate privileges, 460, 461t
+    - create without replace, 460, 461t
+    - creation functions, 459–460, 461t
+    - creation in shared directories, 459–460, 461t
+    - and exclusive access, 460, 461t
+    - and removal before termination, 460, 461t
+    - with unique and unpredictable file names, 459–460, 461t
+- File I/O
+  - access control, 413–432
+    - changing privileges, 417–421
+      - privilege management functions, 419–421
+    - process privileges, 415–417
+    - UNIX file permissions, 413–415
+  - basics of, 403–407
+    - byte input/output functions, 407
+    - in C++, 412
+  - concurrency, 467–469
+    - advisory locks, 458
+    - exclusive locks, 458
+    - file locking, 456–458
+    - mandatory locks, 458
+    - named mutex object, 457–458
+    - named semaphores, 457–458
+    - shared locks, 458
+    - synchronization primitives, 456–458
+    - synchronizing across processes, 456–458
+    - trusted/untrusted control flows, 450–451
+  - data streams, 408
+  - and exclusive access, 456–458
+  - interfaces, 407–412
+  - mitigation strategies, 461–471
+    - atomic operations, 463
+    - checking for symbolic links, 464–467
+    - chroot jail, 470
+    - closing the race window, 462–467
+    - container virtualization, 470
+    - controlling access to race object, 469–471
+    - dynamic analysis tools, 471
+    - eliminating race objects, 467–469
+    - exposure control, 470–471
+    - file descriptors versus file names, 468–469
+    - Helgrind tool, 471
+    - mutual exclusion migration, 462
+    - principle of least privilege, 469
+    - race detection tools, 471
+    - reopening files, 463–464
+    - secure directories, 470
+    - shared resources, 467–468
+    - static analysis tools, 471
+    - Thread Checker, 471
+    - thread-safe functions, 462–463
+    - and synchronizing across processes, 456–458
+  - vulnerabilities
+    - directory traversal, 432–435
+    - path equivalence, 435–437
+    - privilege escalation, 418
+    - symlink-related, 438–439
+    - time of check, time of use (TOCTOU), 451–453, 455
+  - wide-character input/output functions, 408, 412
+- File lock, 458
+  - advisory, 458
+  - exclusive, 458
+  - mandatory, 458
+  - shared, 458
+- File name(s), 405–406
+  - binding to file objects, 432
+  - canonicalization, 439–442
+  - unique and unpredictable, for temporary files, 459–460, 461f
+  - using file descriptors instead of, 468–469
+- File system(s), 404–406
+  - distributed, 404
+  - hierarchical, 404
+- Financial loss(es). See Costs
+- Finite-state automaton (FSA), 420, 420f
+- First-fit memory allocation, 181
+- Flags, 316
+  - compilation, 503–504, 504f
+- Floating point, 299–300, 324
+- fmemopen() function, 78–79
+- FOE (Failure Observation Engine), 514, 514n
+- foo() function, 57
+  - function epilogue for, 58–59
+  - function prologue for, 58, 58f
+- Foote, Jonathan, 514
+- fopen() function, 409–410, 411f
+  - and file creation, 453–456
+  - and permissions, 429–432
+- fopen_s() function, 456
+- Format string(s), 309–310, 314–318
+  - conversion specifications in, 314–315
+  - conversion specifier, 315, 315f–316t
+  - dynamic, 338–339
+  - excluding user input from, 338
+  - flags, 316
+  - interpretation, 314
+  - length modifier, 317, 317f–318t
+  - ordinary characters in, 314
+  - precision, 316
+  - width, 316
+- Format string vulnerability(ies), 319–320, 349–351
+  - brute-forcing, 351
+  - and crashing a program, 321–322
+  - defeating stack randomization and, 332–333
+  - detection, static taint analysis and, 343–344
+  - and direct parameter access memory write, 335–337
+  - exploitable, 321, 349–351
+  - heap-based, exploiting, 351
+  - and viewing memory content, 324–326, 325f
+  - and viewing stack content, 322–324, 323f
+  - wide-character, 332
+  - and writing addresses in two words, 334–335
+  - WU-FTP, 319
+- FormatGuard, 346–347
+- Formatted output, 309–351
+  - mitigation strategies, 337–348
+    - C11 Annex K bounds-checking interfaces, 340–341
+    - compiler checks, 342–343
+    - dynamic use of static content, 338–339
+    - excluding user input from format strings, 338
+    - Exec Shield, 346
+    - FormatGuard, 346–347
+    - iostream versus stdio, 341–342
+    - modifying variadic function implementation, 344–346
+    - restricting bytes written, 339–340
+    - static binary analysis, 347–348
+    - static taint analysis, 343–344
+    - testing, 342
+    - -Wformat flag, 343
+    - -Wformat-nonliteral flag, 343
+    - -Wformat-security flag, 343
+  - variadic functions, 309–313, 344–346
+  - vulnerabilities
+    - buffer overflow, 319–321
+    - CDE ToolTalk, 348–349
+    - crashing a program, 321–322
+    - direct argument access, 335–337
+    - Ettercap version NG-0.7.2, 349
+    - internationalization, 331
+    - output streams, 321

