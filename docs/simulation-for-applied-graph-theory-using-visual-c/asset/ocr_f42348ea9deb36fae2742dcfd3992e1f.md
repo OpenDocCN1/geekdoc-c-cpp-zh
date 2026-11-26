@@ -1,0 +1,15 @@
+# 9
+
+# Target Detection Application
+
+# 9.1 Target Detection Problem
+
+One active use of graph theory today is in detecting targets over some critical geographical area. The targets can be intruders and unauthorized vehicles to a security area, visible and invisible rays emitted from electronic devices, or dangerous chemicals produced from a leakage. Early detection of the targets may help in preventing a major catastrophe from happening that can cause heavy damage to properties and people.
+
+In general, the target detection problem can be reduced to a graph model by considering the entities in the problem as a network. In its simplest case, the targets are modeled as the nodes of a graph. The edges are represented from the way the targets interact with each other. For example, an edge is formed when a target communicates with another target through a radio frequency. Hence, the graph is the network of the targets in the region. It follows that the reduction of the target network into a graph means several properties of the graph can be applied for solving the target detection problem.
+
+Target detection is about the use of sensors, computers, cameras, and other technological resources to detect certain targets for security, surveillance, and intelligence purposes. The targets may be hidden deeply in a region that cannot be traced easily through standard means. For example, a high-resolution camera can be used to recognize a target in its captured image within its shooting range. Images taken from the camera can be analyzed for real-time or offline processing. The camera is limited in its capability if the target is not located within its range. As well, some targets cannot be detected by standard cameras. Specialized sensors mounted on cameras for detecting infrared, ultraviolet, and other invisible rays may be used instead.
+
+Despite these limitations, the camera is still an efficient tool to detect a target. For detecting a target outside of its range, the camera can be combined with sensors as part of the target detection system. For example, a series of aerial images of the ground can be captured by mounting the camera on a helicopter. These images are then analyzed to describe the region for purposes such as detecting some unusual objects or patterns. The images can also be organized to produce an aerial animation of flight over the region.
+
+Recently, several high-tech devices have been deployed for target detection. Cameras and sensors that are capable of detecting ultrasound, infrared, and multispectral rays are some of the common devices used. Cameras with sensors have been widely used in unmanned aerial vehicles (UAVs), more commonly called drones, for capturing ground images. An UAV is an unmanned remote control vehicle that is capable of flying several kilometers from its base. The vehicle is controlled from the ground, and its size ranges from as small as a book to as large as a normal aircraft. In many cases, the device has been pre-programmed to fly according to a flight path. Due to their generally smaller size, UAVs are

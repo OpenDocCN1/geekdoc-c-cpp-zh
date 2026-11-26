@@ -1,0 +1,12 @@
+# # 10
+Network Routing Application
+
+# ## 10.1 Network Routing Problem
+
+Routing is a common problem about finding a feasible or optimal path for connecting two or more points in the network. Here, the network refers to any system with full infrastructure support such as transportation lines in roads and railways, circuits in electronic boards, and arteries in the human body. The main objective of routing is to provide a path that minimizes the communication or transportation costs between points. The costs in this context may refer to operational factors such as time, speed, distance, and monetary value. Hence, routing is inherently an optimization problem that has its roots in graph theory. Routing is implemented in common networks such as printed circuit boards, telephone networks (circuit switching), social networks, electronic data networks, and transportation networks (resource distribution). In a printed circuit board, for example, routing between two points is derived from the necessity to connect the two points in order to minimize the congestion in the circuit. Space is very limited in the circuit, and at the same time the circuit needs to accommodate many pins, vias, transistors, diodes, and other electronic components. Therefore, a good routing technique that leads to low congestion makes it possible to achieve this objective.
+
+# ## 10.2 Routing in a Reconfigurable Mesh Network
+
+A reconfigurable mesh network is a massively parallel rectangular network that is capable of changing its connectivity according to the program requirements. A rectangular reconfigurable mesh network is arranged in a m x n grid with m rows and n columns of nodes. The network is supported by fast algorithms for bus configuration, communication, and constant-time computation with low complexity.
+
+The reconfigurable mesh network is implemented as a parallel computation model that captures the salient features for solving problems in areas such as graph theory and digitized images. The conceptual model is machine-independent, which means that it can easily be adopted to any parallel computational model for a variety of high-performance computational problems. In the PRAM model [1], an array of processors is interconnected by a reconfigurable bus system for producing patterns of computation according to the problem requirements. Among the problems suitable for adoption using this arrangement are low-level arithmetic operations including number sorting and permutation whose results are produced in low complexity [2].

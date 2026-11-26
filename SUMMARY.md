@@ -2133,6 +2133,7 @@
 +   [软件工程的简单统计方法：数据与模式](docs/simple-statistical-methods-for-software-engineering-data-and/README.md)
 +   [Simplifying C](docs/simplifying-c/README.md)
 +   [简易编程：C# 与 Visual Basic](docs/simply-programming-c-and-visual-basic/README.md)
++   [应用图论仿真 Visual C++ 使用指南](docs/simulation-for-applied-graph-theory-using-visual-c/README.md)
 +   [微分方程组组与多维振动（科学技术数学与物理）](docs/simultaneous-systems-of-differential-equations-and-multi-dim/README.md)
 +   [奇异微分方程与特殊函数（科学技术数学与物理）](docs/singular-differential-equations-and-special-functions-mathem/README.md)
 +   [社交媒体与大脑：网络通信如何改变我们的思维与表达方式](docs/social-media-and-your-brain-web-based-communication-is-chang/README.md)
