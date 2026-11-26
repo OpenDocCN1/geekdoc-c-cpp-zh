@@ -1,0 +1,3 @@
+maintain WSS 3.0 or MOSS 2007 sites, you should install SPD 2007 in a different client). In testing, it is sometimes useful to install SPD 2010 on the server. Testing is often done in virtual machines that have less memory and are generally slower than production servers; because SPD 2010 is not always quick to open pages, you may have annoying timeouts if using SPD 2010 on your (testing) host machine.
+
++   3. This hour was entirely written using SPD 2010 installed on the server; the previous two hours were written using a copy of SPD 2010 installed on a (Windows 7) client.

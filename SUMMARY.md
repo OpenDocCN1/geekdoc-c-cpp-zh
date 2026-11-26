@@ -2084,6 +2084,7 @@
 +   [HTML、CSS 和 JavaScript 自学教程 合订本](docs/sams-teach-yourself-html-css-and-javascript-all-in-one-paper/README.md)
 +   [Objective-C 24小时自学教程](docs/sams-teach-yourself-objective-c-in-24-hours/README.md)
 +   [Sams 自学 PHP、MySQL® 和 Apache 全合一，第五版 (Chris Mathews 系列)](docs/sams-teach-yourself-php-mysql-and-apache-all-in-one-fifth-ed/README.md)
++   [SharePoint Foundation 2010 24小时自学指南](docs/sams-teach-yourself-sharepoint-foundation-2010-in-24-hours/README.md)
 +   [Sams 自学 Visual C# 2010 24小时完全入门指南](docs/sams-teach-yourself-visual-c-2010-complete-starter-kit-in-24/README.md)
 +   [Sams 自学 Visual C# 2010 24 小时教程：完整入门套件（Sams 24 小时自学系列）](docs/sams-teach-yourself-visual-c-2010-in-24-hours-complete-start/README.md)
 +   [Windows Phone 7 游戏编程 24小时自学教程](docs/sams-teach-yourself-windows-phone-7-game-programming-in-24-h/README.md)
