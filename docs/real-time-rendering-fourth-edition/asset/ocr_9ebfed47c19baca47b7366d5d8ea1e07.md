@@ -1,0 +1,12 @@
++   [1967] Zhao, Guangyuan, and Xianming Sun, "Error Analysis of Using Henyey-Greenstein in Monte Carlo Radiative Transfer Simulations," Electromagnetics Research Symposium, Mar. 2010. Cited on p. 958
++   [1968] Zhdan, Dmitry, "Tiled Shading: Light Culling—Reaching the Speed of Light," Game Developers Conference, Mar. 2016. Cited on p. 894
++   [1969] Zhou, Kun, Yuyao Hu, Stephen Lin, Baining Guo, and Heung-Yeung Shum, "Precomputed Shadow Fields for Dynamic Scenes," ACM Transactions on Graphics (SIGGRAPH 2005), vol. 24, no. 3, pp. 1196–1201, 2005. Cited on p. 466
++   [1970] Zhou, Kai, Jingwan Lu, Sylvain Paris, and Feng Xu, "An Ambient Light Illumination Model," in Rendering Techniques ’96, Springer, pp. 45–56, June-July 1998. Cited on p. 449, 454, 457
++   [1971] Zinck, Jason, Matt Piette, and Jack Hoxley, Practical Rendering & Computation with Direct3D 11, CRC Press, 2011. Cited on p. 47, 54, 90, 518, 519, 520, 568, 795, 813, 814, 914
++   [1972] Zwicker, Mario, Cem Yuksel, Werner Andreas, and John Keyser, "Dual Scattering Approximation for Fast Multiple Scattering in Hair," ACM Transactions on Graphics (SIGGRAPH 2008), vol. 27, no. 3, pp. 1–10, 2008. Cited on p. 648
++   [1973] Ziona, Ronaldas, "Better Geometry Batching Using Light Buffers," in Wolfgang Engel, ed., ShaderX7, Charles River Media, pp. 5–16, 2005. Cited on p. 893
++   [1974] Zirr, Tobias, and Anton Kaplanyan, "Real-Time Rendering of Procedural Multiscale Materials," Symposium on Interactive 3D Graphics and Games, Feb. 2016. Cited on p. 372
++   [1975] Zorin, Denis, Peter Schröder, and Wim Sweldens, "Interpolating Subdivision for Meshes with Arbitrary Topology," in SIGGRAPH ’96: Proceedings of the 23rd Annual Conference on Computer Graphics and Interactive Techniques, ACM, pp. 189–192, Aug. 1996. Cited on p. 761
++   [1976] Zorin, Denis, Stationary Subdivision and Multiresolution Surface Representations, PhD thesis, Cal-TR-97-93, California Institute of Technology, 1997. Cited on p. 759, 761
++   [1977] Zorin, Denis, Peter Schröder, Tony DeRose, Leif Kobbelt, Avi Levin, and Wim Sweldens, SIGGRAPH Subdivision for Modeling and Animation course, July 2000. Cited on p. 756, 760, 761, 762, 781
++   [1978] Zou, Ming, Tao Ju, and Nathan Carr, "An Algorithm for Triangulating Multiple 3D Polygons," Computer Graphics Forum, vol. 32, no. 5, pp. 157–166, 2013. Cited on p. 685

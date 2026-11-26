@@ -1,0 +1,313 @@
+
+- pre-lighting, 892
+- pre-order traversal, 835
+- precision, 712–715
+  - color, 186, 1010
+  - depth, 1010
+  - floating point, 713
+  - mobile, 814
+  - subpixel, 689
+- precomputed radiance transfer, 471, 478, 479, 481
+  - local deformable, 481
+- predictive rendering, 280
+- prefiltering, 280
+- primitive generator, 44
+- primitive shader, 1037
+- Prince of Persia, 658
+- prism, 113
+- probability, geometric analysis, 480, 484
+- probability, geometric, 953–954
+- procedural modeling, 222, 672, 682
+- procedural texturing, see texturing, procedural
+- process
+  - pixel, see pixel, shader
+  - vertex, see vertex, shader
+- progressive refinement, 510, 547
+- projective texturing, 1044
+  - 3D polygon, 926
+  - 3D triangle to 2D, 962
+  - bounding volume, 861–864
+  - clipping, 861–864
+  - orthographic, 17–18, 59, 83–95
+  - parallel, see projection, orthographic
+  - perspective, 17, 59, 96–108, 1014
+  - sphere, 113
+  - z-buffer, 172
+- projective texturing, see texturing, projective
+- proxy object, 819
+- PRT, see precomputed radiance transfer
+- PSM, 111
+- Ptex, 191
+- purple fringes, 628
+- PVRTC, see under texturing, compression
+- PVS, see potentially visible set
+- PzrSurface, 343, 359, 363, 364
+- QEM, 708
+- qusd, 51, 801, 994
+- qusd overshadowing, 787, 853, 863, 910, 994
+- quadratic curve, see curves, quadratic
+- quadratic equation, see curves, quadratic
+- quadratic error metric, 708
+- quadtree, see under spatial data structure
+- Quake, 37, 474
+- Quake II, 474
+- Quake III, 37, 402
+- quantization, scalar, 714
+- Quantum Break, 496
+- quartic curve, see curves, quartic
+- quartic equation, 77–84
+  - addition, 77
+  - conjugate, 77, 78
+  - definition, 76
+  - depressed, 76
+  - identity, 77
+  - imaginary units, 76
+  - inverse, 77
+  - linearization, 78
+  - logarithm, 76
+  - matrix conversion, 79–81
+  - multiplication, 77
+  - roots, 78
+  - power, 78
+  - solver, 81–83
+  - spherical linear interpolation, 81–82
+  - splines, 82–83
+  - transforms, 79–84
+  - unit, 78, 79
+- Quickhull, 950
+- Quincunx, see antialiasing, Quincunx
+- quincunx curve, 181
+- radiance, 869–870, 273, 425
+  - distribution, 269
+  - incoming, 315
+- radiance, see exitance
+- radiosity, 268
+  - flux, 268
+  - intensity, 269
+- radiosity, 442–443
+  - normal mapping, 402–404
+  - progressive, 483
+- RAGE
+- Rainbow Six Siege, 887
+- range-based fog, see fog
+- raster engine, 1031
+- raster operations, see ROP
+- rasterization, see under pipeline
+  - conservative, 22, 139, 259, 582, 1001
+  - inner, 1001
+  - outer, 1001
+  - overestimated, 1001
+  - underestimated, 1001
+- rasterizer order view, 58, 139, 156
+- rasterize stage, see pipeline, rasterization
+- Ratios, 838
+- rational linear interpolation, 720
+- ray, 943–944
+  - casting, 443
+  - function, 437
+  - marching, 199, 216–220, 262, 570, 594, 607, 608, 614, 618, 618, 620–622, 629, 631, 633, 635, 636
+  - tracing, 26, 295, 261, 443–445, 530, 586, 802, 935, 1006, 1044–1047
+  - architecture, 1039
+  - intersection, 1038
+  - voxel, 584
+- ray/object intersection, see specific objects under intersection testing
+- Rayleigh scattering, see scattering, Rayleigh
+- reciprocity, 312
+- reconstruction, 131, 133–136
+- reduce, 245, 896
+- reflection
+  - anisotropic, 328
+  - directional-hemispherical, 313
+  - equation, 311, 437
+  - hemispherical-directional, 313
+  - isotropic, 328
+  - spectral, 279
+  - reflectance lobe, see under BRDF
+- reflection, 314, 315, 623, 626, 630
+  - equation, see reflection, 413
+  - equation, see reflectance, equation
+  - external, 317
+  - internal, 317, 325
+  - total, 317
+  - law of, 304
+  - mapping, 405
+  - plane, 405–405, 839
+  - probe, 494
+  - localized, 500
+  - proxy, 506
+  - radiance, 505–509
+  - transform, see transform, reflection
+- refraction, 149, 302, 626–630, 631–633, 638, 639
+  - image-space, 630
+  - refraction index, 298
+- refresh rate, 1
+  - vertical, 1011
+- register combiners, 38
+- regular grid, 277, 807, 804, 1005
+- regular texture, 758
+- relief texture mapping, see texturing, relief
+- relighting, 547
+- rendering, 845
+  - Kajiya, 750
+- rendering, 437–438
+  - equation, 437–438
+  - spectrum, 545–546
+  - state, 794
+- RenderMan, 57, 59
+- repeated linear interpolation, see interpolation, reprojected, linear
+- reprojection, 143, 522–523, 936
+- resampling, 136–137
+- retopology, 712
+- retrace, vertical, 25
+- retroreflection, 25
+- retroreflection, 330
+- reversed z, 522
+- reversed z, 1000
+- Reyes, 908–912
+- RGB, 176
+  - cube, 275
+  - color mode, see color, mode, true color
+  - to grayscale, 278
+- RGBA, 150, 159, 1010
+- RGBE, 150, 159
+- ROSS, see tessellation, rotated grid
+- right-hand rule, 692
+- right-handed, 92
+- rigid-body transformation, see transform, rigid-body
+- ringing, 26, 428, 428, 570
+- roll, 70, 72
+- ROP, 24, 25, 1010, 1032–1033
+- roping, 165
+- rotation, see under transform
+- roughness, 304
+- ROV, see rasterizer order view
+- RSM, see shadow, map, reflective
+- SSTC, 192
+- saccade, 931
+- SAH, see surface area heuristic
+- sample, 22
+  - band-limited, 137, 143, see also antialiasing
+- sampling, 30-dimensional, 133
+  - continuous, 141
+  - continuous signal, 131
+  - delta function, 131
+  - Nyquist limit, 135, 182, 186
+  - pattern, 143
+  - stochastic, 145, 149
+  - stratified, 133
+  - theorem, 133
+- SAT, see intersection testing, separating axis test
+- saturation, 175
+- SBRDF, 316
+- scalable link interface, 1013
+- scaling, see under transform
+- scan conversion, 1013
+- scanline interleaver, 1013
+- scatter operation, 531
+- scattering, 297, 589–599
+  - backward, 597, 598, 599
+  - forward, 597, 598, 599, 607, 638
+  - geometric, 596, 599, 599
+  - MIS, 597, 597, 616, 614, 620
+  - multiple, 607, 616, 616, 621–628, 633, 643–646
+  - Rayleigh, 298, 596–597, 613, 614
+  - single, 589, 592, 610, 614, 618, 633, 638
+  - subsurface scattering,
+  - Tyndall, 298
+- scene graph, see under spatial data structure
+- screen space, 283
+- Schlick approximation, 599
+- scoreboard, 1031
+- scotopic, 271
+- screen
+  - coordinates, 20
+  - mapping, 20
+- screen coverage, 772, 868
+- seRGX, 982
+- SDF, 26, 256
+- SDM, see shadow, map, sample distribution
+- second-order equation, 957
+- section, 19
+- segmentation, 683
+- semiconductor, 324
+- separating axis test, see under intersection
+- separation of variables, 324
+- separating hyperplane theorem, 946
+- SGI algorithm, see triangle, strip
+- shade tree, 37
+- shader
+  - cores, 30
+  - storage buffer object, see unordered access
+  - view
+  - unified and unified shader architecture
+- Shader Model, 38
+- Shadertoy, 199, 222, 753, 1048
+- shading, 10
+  - deferred, see clustered shading
+  - deferred, see deferred shading
+  - equation, 16
+  - flat, 120
+  - forward, 883
+  - Gouraud, 118
+  - hard, 652
+  - language, 35
+  - modification, 106
+  - Lambertian, 109
+  - Phong, 118
+  - pixel, 23, see also pixel shader
+  - tone mapping, shading
+  - toon, 652–653
+  - vertex, see vertex, shader
+- shadow, 223–265
+  - acne, 236
+  - anti-shadow, 227
+  - buffer, 234
+  - cascaded shadowing, 251
+  - on curved surfaces, 229–230
+  - depth map, 234
+  - hard, 223
+  - map, 223, 224–258, 594, 604
+    - adaptive volumetric, 258
+    - bias, 236–239
+    - cascaded, 242–247
+    - contact, 235
+    - depth, 257–258, 638
+    - dual, 236
+    - exponential, 256–257
+    - filtering, 237–237
+    - imperfect, 492–497
+    - irregular, 259–264
+    - light space perspective, 241
+    - minimizing, 256
+    - moment, 256
+    - omnidirectional, 234
+    - opacity, 257, 612
+    - penumbra, 224
+    - perspective, 241
+    - reflective, 491, 493
+    - sample distribution, 245
+    - sampling, 238
+    - sparse, 246, 263
+    - translucent, 639
+    - trapezoidal, 241
+    - volumetric, 235
+  - penumbra, 224, 228
+  - percentage-closer soft, 250–252
+  - planar, 223–224
+  - soft, 228–229
+  - projection, 225–227
+  - screen-space, 262
+  - shadow map, 227–229, 247–252, 442
+  - umbra, 224
+  - volume, 230–233
+  - volumes, 644
+- shadowing-making function, see shadow-mapping function
+- shape blending, see transforming, morph targets
+- shared memory multiprocessor, see
+- shear, see multiprocessor, shared memory
+- shell, 646
+- shell mapping, 220, 659
+- shortest arc, 81
+- shortcut effect, 670
+- Strike, 4, 891
+- signed distance field, 454, 579, 677

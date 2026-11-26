@@ -1,0 +1,59 @@
+
+- [973] Jeff Lauder. “后光现实主义时代,” 《游戏开发者》, 第 8 卷, 第 6 期, 第 18–22 页, 2001 年 6 月. 引用于第 670 页
+- [974] Hayden Landis. “可投产的全局光照,” SIGGRAPH RenderMan in Production 课程, 2002 年 7 月. 引用于第 448, 465 页
+- [975] Anders Langlands. “渲染颜色空间,” allSliders 博客, 2016 年 6 月 23 日. 引用于第 278 页
+- [976] Douglas Lammann, and David Luebke. “近眼光场显示,” 《ACM 图形学汇刊》, 第 32 卷, 第 6 期, 第 220:1–220:10 页, 2013 年 11 月. 引用于第 549, 923 页
+- [977] Stefano Lanza. “水下神光的动画与渲染,” 在 Wolfgang Engel 编, ShaderX7. Charles River Media, 第 315–327 页, 2006. 引用于第 626, 631 页
+- [978] Eugene Lapidous, and Guofang Jiao. “低成本图形硬件的最优深度缓冲,” 在《ACM SIGGRAPH/EUROGRAPHICS 图形硬件研讨会论文集》中, 1991. 引用于第 776 页
+- [979] E. S. Larsen, and C. B. Pedersen. “基于扫掠球体积的快速邻近性查询,” 技术报告 TR99-018, 北卡罗来纳大学计算机科学系, 1999. 引用于第 976 页
+- [980] Tomas Larsson, and Tomas Akenine-Möller. “连续变形体碰撞检测,” 在 Eurographics 2001—短文集中, Eurographics 协会, 第 325–335 页, 2001 年 9 月. 引用于第 821 页
+- [981] Tomas Larsson, and Tomas Akenine-Möller. “用于广义碰撞检测的动态包围体层次结构,” 《Computers & Graphics》, 第 30 卷, 第 3 期, 第 451–460 页, 2006. 引用于第 821 页
+- [982] Thomas Larsson, Tomas Akenine-Möller, and Eric Lengyel. “关于更快的球-盒重叠测试,” 《journal of graphics tools》, 第 12 卷, 第 1 期, 第 3–8 页, 2007. 引用于第 977 页
+- [983] Thomas Larsson. “高效椭球-OBB 相交测试,” 《journal of graphics tools》, 第 13 卷, 第 1 期, 第 31–43 页, 2008. 引用于第 978 页
+- [984] Thomas Larsson, and Lina Källberg. “紧贴定向包围盒的肥厚计算,” 在 Eric Lengyel 编, Game Engine Gems & A K Peters, Ltd., 第 8–15 页, 2011. 引用于第 951, 952 页
+- [985] Olin Lathrop, David Kirk, and Doug Voorhies. “基于子像素寻址的精确渲染,” 《IEEE 计算机图形学与应用》, 第 10 卷, 第 5 期, 第 45–53 页, 1990 年 9 月. 引用于第 689 页
+- [986] Lutz Latta. “GPU 上的大规模并行粒子系统,” 在 Wolfgang Engel 编, ShaderX7. Charles River Media, 第 119–133 页, 2004. 也在 GDC 2004 上发表, 并以“构建百万粒子系统”在 Gamasutra 上发表, 2004 年 7 月 28 日. 引用于第 568, 571 页
+- [987] Lutz Latta. “关于粒子效果的一切,” 游戏开发者大会, 2007 年 3 月. 引用于第 568, 569, 571 页
+- [988] Andrew Lauritzen. “积分图方差阴影贴图,” 在 Hubert Nguyen 编, GPU Gems 3. Addison-Wesley, 第 157–182 页, 2007. 引用于第 188, 252, 535, 255 页
+- [989] Andrew Lauritzen, and Michael McCool. “分层方差阴影贴图,” 在 Graphics Interface 2008 中. 加拿大人机交流学会, 第 139–146 页, 2008 年 5 月. 引用于第 255 页
+- [990] Andrew Lauritzen. “面向当前和未来渲染管线的延迟渲染,” SIGGRAPH Beyond Programmable Shading 课程, 2010 年 7 月. 引用于第 888, 893, 895, 896, 914 页
+- [991] Andrew Lauritzen, Marco Salvi, and Aaron Lefohn. “采样分布阴影贴图,” 在交互式 3D 图形与游戏研讨会中, ACM, 第 97–102 页, 2011 年 2 月. 引用于第 94, 101, 244, 245 页
+- [992] Andrew Lauritzen. “灯光与像素交互：关于前向渲染与延迟渲染的推理,” SIGGRAPH Beyond Programmable Shading 课程, 2012 年 8 月. 引用于第 682, 887, 896 页
+- [993] Andrew Lauritzen. “面向图形计算的未来方向,” SIGGRAPH 实时渲染未解问题课程, 2017 年 8 月. 引用于第 32, 812, 908 页
+- [994] Steve LaValle. “预测的潜在力量,” Oculus 开发者博客, 2013 年 7 月 12 日. 引用于第 915, 920, 936, 939 页
+- [995] Steven M. LaValle, Anna Yershova, Max Katsev, and Michael Antonov. “Oculus Rift 的头部追踪,” 在 IEEE 机器人与自动化国际会议 (ICRA) 中, IEEE 计算机学会, 第 187–194 页, 2014 年 5-6 月. 引用于第 915, 936, 936 页
+- [996] Philip Laen. MipFlat 网站和软件, 2015. 引用于第 597, 599 页
+- [997] Peter D. Larr. 线性代数及其应用, 第二版, John Wiley & Sons, Inc., 纽约, 奇切斯特, 1980.
+- [998] Samuli Laine. “《使命召唤：黑色行动》中的基于物理的光照,” SIGGRAPH 游戏实时渲染进展课程, 2011 年 8 月. 引用于第 340, 370, 371, 421, 476 页
+- [999] Dimitar Lazarov. “《使命召唤：黑色行动 II》中更具物理特性的表现,” SIGGRAPH 基于物理的着色：理论与实践课程, 2013 年 7 月. 引用于第 352, 421, 502 页
+- [1000] F. Lazarus, and A. Verroust. “三维变形：一项综述,” 《The Visual Computer》, 第 14 卷, 第 9 期, 第 373–389 页, 1998. 引用于第 87, 102 页
+- [1001] Binh Huy Le, and Jessica K. Hodgins. “具有优化旋转中心的实时骨骼蒙皮,” 《ACM 图形学汇刊》, 第 35 卷, 第 4 期, 第 37:1–37:10 页, 2016. 引用于第 87 页
+- [1002] Richard Leadbetter. “《极限竞速：地平线 2》的制作,” Eurogamer.net, 2014 年 10 月 11 日. 引用于第 141, 900 页
+- [1003] Pascal Lecoq, Pascal Gautron, Jean-Endes Marvie, and Gael Sourimant. “亚像素阴影贴图,” 在《第 18 届 ACM SIGGRAPH 交互式 3D 图形与游戏研讨会论文集》中, ACM, 第 105–110 页, 2014. 引用于第 259 页
+- [1004] Jeong-Min Lee, Arthur G. R. Gray, and Sung-Eui Yoon. “Ray-Map：面向实时面光源着色的解析近似,” 《IEEE 可视化与计算机图形学汇刊》, 第 23 卷, 第 5 期, 第 1428–1441 页, 2017. 引用于第 399 页
+- [1005] Aaron W. F. Lee, David Dobkin, Wim Sweldens, and Peter Schröder. “多分辨率网格变形,” 在《SIGGRAPH ’99：第 26 届计算机图形与交互技术年会论文集》中, ACM Press/Addison-Wesley 出版公司, 第 343–350 页, 1999. 引用于第 87 页
+- [1006] Aaron Lee, Henry Moreton, and Hugues Hoppe. “置换细分曲面,” 在《SIGGRAPH ’00：第 27 届计算机图形与交互技术年会论文集》中, ACM Press/Addison-Wesley 出版公司, 第 85–94 页, 2000 年 7 月. 引用于第 706, 765, 766 页
+- [1007] Aaron Lee. “构建你自己的细分曲面,” Gamasutra, 2000 年 9 月 8 日. 引用于第 706 页
+- [1008] Ikyunho Lee, and Min-Ho Kyung. “使用嵌入式树坍缩的并行网格简化,” 《The Visual Computer》, 第 32 卷, 第 6 期, 第 967–976 页, 2016. 引用于第 709 页
+- [1009] Hyunju Lee, Sungtae Kwon, and Seoungyong Lee. “实时铅笔渲染,” 在《第 4 届非写实动画与渲染国际研讨会论文集》中, ACM, 第 37–45 页, 2006. 引用于第 672 页
+- [1010] Jongseok Lee, Sungyul Chos, and Seungyong Lee. “面向移动图形的网格几何压缩,” 在《2010 年第 7 届 IEEE 消费者通信与网络会议》中, IEEE 计算机学会, 第 1–5 页, 2010. 引用于第 714 页
+- [1011] Mark Lee. “《抵抗 2》中的预光照,” 游戏开发者大会, 2009 年 3 月. 引用于第 992 页
+- [1012] Sungkil Lee, and Elmer Eisemann. “实用实时镜头光晕渲染,” 《Computer Graphics Forum》, 第 32 卷, 第 4 期, 第 1–6 页, 2013. 引用于第 526 页
+- [1013] W.-J. Lee, Y. Youngsam, J. Lee, J.-W. Kim, J.-H. Nah, S. Jung, S. Lee, H.-S. Park, and T.-J. Lee. “SCORT：面向实时光线追踪的移动 GPU 架构,” 在《第 45 届夏威夷国际系统科学会议论文集》中, ACM, 第 109–119 页, 2013 年 7 月. 引用于第 1039 页
+- [1014] Yunyin Lee, Lee Markosian, Seungyong Lee, and John F. Hughes. “基于抽象着色的线条画,” 《ACM 图形学汇刊》(SIGGRAPH 2007), 第 26 卷, 第 3 期, 第 18:1–18:6 页, 2007 年 7 月. 引用于第 656 页
+- [1015] Eric Lengyel, and J. Harrison. “60 帧每秒的橄榄球：渲染 Madden NFL 10 的挑战,” 游戏开发者大会, 2010 年 3 月. 引用于第 198 页
+- [1016] Sylvain Lefebvre, and Fabrice Neyret. “基于模式的程序纹理,” 在《2003 年交互式 3D 图形研讨会论文集》中, ACM, 第 203–212 页, 2003. 引用于第 175 页
+- [1017] Sylvain Lefebvre, Samuel Hornus, and Fabrice Neyret. “GPU 上的八叉树纹理,” 在 Matt Pharr 编, GPU Gems 2, Addison-Wesley, 第 595–613 页, 2005. 引用于第 190 页
+- [1018] Sylvain Lefebvre, and Hugues Hoppe. “完美空间哈希,” 《ACM 图形学汇刊》, 第 25 卷, 第 3 期, 第 579–588 页, 2006 年 7 月. 引用于第 190 页
+- [1019] Jaakko Lehtinen. “预计算与捕获光传输框架,” 《ACM 图形学汇刊》, 第 26 卷, 第 4 期, 第 13:1–13:22 页, 2007. 引用于第 481 页
+- [1020] Jaakko Lehtinen. 高效基于物理照明的理论与算法, 博士论文, 阿尔托大学理工学院, 芬兰埃斯波, 2009. 引用于第 481 页
+- [1021] Jaakko Lehtinen, Tero Karras, Samuli Laine, Miika Aittala, Frédo Durand, and Timo Aila. “面向光传输的无网格层次表示,” 《ACM 图形学汇刊》, 第 27 卷, 第 3 期, 第 37:1–37:9 页, 2008. 引用于第 484 页
+- [1022] Eric Lengyel. “调整顶点的投影深度值,” 在 Mark DeLoura 编, Game Programming Gems, Charles River Media, 第 361–365 页, 2000. 引用于第 266, 567 页
+- [1023] Eric Lengyel. “J-三角形消除与重新三角剖分,” 在 Dante Treglia 编, Game Programming Gems 3, Charles River Media, 第 338–343 页, 2002. 引用于第 690 页
+- [1024] Eric Lengyel, 编. Game Engine Gems & A K Peters, Ltd., 2011. 引用于第 815 页
+- [1025] Eric Lengyel. 3D 游戏编程与计算机图形学数学, 第三版, Charles River Media, 2011. 引用于第 102, 209, 210 页
+- [1026] Eric Lengyel. “游戏数学案例研究,” 游戏开发者大会, 2015 年 3 月. 引用于第 863 页
+- [1027] Eric Lengyel. “平滑地平线贴图,” 在 Eric Lengyel 编, Game Engine Gems 5, CRC Press, 第 73–83 页, 2016. 引用于第 214 页
+- [1028] Eric Lengyel. “直接从字形轮廓进行 GPU 友好的字体渲染,” 《Journal of Computer Graphics Techniques》, 第 6 卷, 第 2 期, 第 31–47 页, 2017. 引用于第 677, 970 页
+- [1029] Jerome Lengyel. “图形与视觉的融合,” 《Computer》, 第 31 卷, 第 7 期, 第 46–53 页, 1998 年 7 月. 引用于第 546 页
+- [1030] Jerome Lengyel. “实时毛发,” 在《Rendering Techniques 2000》中, Springer, 第 243–256 页, 2000 年 6 月. 引用于第 853 页

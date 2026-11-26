@@ -1,0 +1,18 @@
++   [1740] Tarini, Marco, Kai Hormann, Paolo Cignoni, and Claudio Montani, "Poly-Cube-Maps," ACM Transactions on Graphics (SIGGRAPH 2004), vol. 23, no. 3, pp. 853–860, Aug. 2004. Cited on p. 171
++   [1741] Tatarchuk, Natalya, "Artist-Directable Real-Time Rain Rendering in City Environments," SIGGRAPH Advanced Real-Time Rendering in 3D Graphics and Games course, Aug. 2006. Cited on p. 604.
++   [1742] Tatarchuk, Natalya, "Dynamic Parallax Occlusion Mapping with Approximate Soft Shadows," ShaderX^5: Advanced Rendering with DirectX and OpenGL, Wolfgang Engel, ed., Aug. 2006. Cited on p. 217, 218, 222
++   [1743] Tatarchuk, Natalya, "Practical Parallax Occlusion Mapping with Approximate Soft Shadows for Detailed Surface Rendering," SIGGRAPH Advanced Real-Time Rendering in 3D Graphics and Games course, Aug. 2006. Cited on p. 217, 218, 222
++   [1744] Tatarchuk, Natalya, and Jeremy Shopf, "Real-Time Medical Visualization with FireGL," SIGGRAPH AMD Technical Talk, Aug. 2007. Cited on p. 607, 753
++   [1745] Tatarchuk, Natalya, "Real-Time Tessellation on GPU," SIGGRAPH Advanced Real-Time Rendering in 3D Graphics and Games course, Aug. 2008. Cited on p. 770
++   [1746] Tatarchuk, Natalya, Chris Brennan, Jason Mitchell, Chris Green, Johan Andersson, Martin Mittring, Shannon Drone, and Nico Galoppo, SIGGRAPH Advanced Real-Time Rendering in 3D Graphics and Games course, Aug. 2007. Cited on p. 1115
++   [1747] Tatarchuk, Natalya, Chris Tchou, and Joe Zenzer, "Destiny: From Mystic Science Fiction to Rendering in Real-Time," SIGGRAPH Advances in Real-Time Rendering in Games course, July 2013. Cited on p. 566, 569, 692
++   [1748] Tatarchuk, Natalya, and Shi Kai Wang, "Creating Content to Drive Destiny's Investment Portfolio," Siggraph Course: Bungie Thorum All, SIGGRAPH Production Session, Aug. 2014. Cited on p. 366
++   [1749] Tatarchuk, Natalya, "Destiny's Multithreaded Rendering Architecture," Game Developers Conference, Mar. 2015. Cited on p. 815
++   [1750] Tatarchuk, Natalya, and Chris Tchou, "Destiny Shader Pipeline," Game Developers Conference, Feb.-Mar. 2017. Cited on p. 128, 129, 815
++   [1751] Taubin, Gabriel, André Guéziec, William Horn, and François Lazennec, "Progressive Forest Split Compression," in SIGGRAPH 98: Proceedings of the 25th Annual Conference on Computer Graphics and Interactive Techniques, ACM, pp. 123–132, July 1998. Cited on p. 706
++   [1752] Taylor, Philip, "Per-Pixel Lighting," DirectX DirectX column, Nov. 13, 2001. Cited on p. 432
++   [1753] Tector, C., "Streaming Massive Environments from Zero to 200MPH," Game Developers Conference, Mar. 2010. Cited on p. 871
++   [1754] Teixeira, Diogo, "Baking Normal Maps on the GPU," in Hubert Nguyen, ed., GPU Gems 5, Addison-Wesley, pp. 491–512, 2007. Cited on p. 853
++   [1755] Teller, Seth J., and Carlo H. Séquin, "Visibility Preprocessing for Interactive Walkthroughs," in Computer Graphics (SIGGRAPH 91 Proceedings), vol. 25, no. 4, pp. 61–69, July 1991. Cited on p. 367
++   [1756] Teller, Seth J., Visibility Computations in Densely Occluded Polyhedral Environments, PhD thesis, Department of Computer Science, University of Berkeley, 1992. Cited on p. 837
++   [1757] Teller, Seth, and Pat Hanrahan, "Global Visibility Algorithms for Illumination Computations," in SIGGRAPH 94: Proceedings of the 21st Annual Conference on Computer Graphics and Interactive Techniques, ACM, pp. 443–450, July 1994. Cited on p. 837

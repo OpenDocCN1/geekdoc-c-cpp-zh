@@ -1,0 +1,13 @@
+![](bbox=[0.15, 0.1, 0.85, 0.26])
+
+Figure 11.19 Ambient aperture lighting approximates the actual shape of unoccluded regions above the shaded point with a cone. On the left, the area light source is shown in yellow and the visible horizon for the surface location is shown in blue. On the right, the horizon is simplified to a circle, which is the edge of a cone projecting up and to the right from the surface location, shown with dashed lines. Occlusion of the area light is then estimated by intersecting its cone with the occlusion cone, yielding the area shown in red.
+
+# 11.4.2 Dynamic Computation of Directional Occlusion
+
+Many of the methods used for generating ambient occlusion can also be used to generate directional visibility information. Spherical harmonic exponentiation by Ren et al. [1482], and its screen-space variant by Sloan et al. [1655] generate visibility in a form of spherical harmonic vectors. If more than one SH band is used, these methods natively provide directional information. Using more bands allows encoding visibility with more precision.
+
+Cone tracing methods, such as those from Crassin et al. [305] and Wright [1910], provide one occlusion value for every trace. For quality reasons, even the ambient occlusion estimations are performed using multiple traces, so the available information is already directional. If visibility in a particular direction is needed, we can trace fewer cones.
+
+Iwanski [806] also uses cone tracing, but he restricts it to just one direction. The results are used to generate soft shadows cast onto static geometry by dynamic characters who are approximated with a set of spheres, similar to Ren et al. [1482] and Sloan et al. [1655]. In this solution, lighting for the static geometry is stored using AHD encoding (Section 10.3.3). Visibility for ambient and directional components can be handled independently. Occlusion of the ambient part is computed algorithmically: A single cone is traced and intersected with the spheres to calculate the attenuation factor for the directional component.
+
+Many of the screen-space methods can also be extended to provide directional occlusion information. Klehm et al. [904] use the z-buffer array to compute screen-space bent cones, which are in fact circular apertures, much like those precomputed offline by Oat and Sander [1307]. When scanning the neighborhood of a pixel, they sum the unoccluded directions. The length of the resulting vector can be used to
