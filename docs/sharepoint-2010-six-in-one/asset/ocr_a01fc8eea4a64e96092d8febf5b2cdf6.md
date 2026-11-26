@@ -1,0 +1,17 @@
+Webs are very similar to site collections, but are a little less robust. Security groups set up at a web level are visible and accessible throughout the parent site collection and other sibling webs. Features can be managed at both the site-collection and the web level.
+
+Site templates are available to create sites and webs based on previously configured lists, libraries, and settings. The templates available out of the box vary on the level of product and will use a variety of list types to get things kick-started. A few templates are available with SharePoint Foundation; more are available with SharePoint Server. Other templates are also available from Microsoft and other vendors. Custom templates are commonly distributed with other products.
+
+Administrators should also take note that site collections are assigned to content databases. A site collection belongs to one and only one content database. This will be important when planning the data and site architecture. You can find more information on this in Chapter 2.
+
+# Lists and Libraries
+
+Lists are the heavy lifters of SharePoint. They contain all sorts of content and data and are the structure on top of which many of the features and functionality of SharePoint are built.
+
+In many ways analogous to spreadsheets or database tables, lists contain “items” where Excel and databases have “rows.” SharePoint libraries are specialized lists where the item is a file that has been uploaded to SharePoint. Lists and libraries both use columns in much the same way as spreadsheets and tables do, though you will also hear terms like “metadata,” “properties,” and “fields.” Properties are covered in more detail in the next section.
+
+Much of the value of SharePoint lists is that they can be created, customized, and managed without needing to rely on IT resources. If desired, they can contain millions of items with dozens of different fields.
+
+Countless examples of lists are available, but let’s take a look at some of the most common ones. As mentioned in the collaboration scenario earlier, many organizations use SharePoint as a team resource — a common place to store and manage content and to communicate to each other. A document library is created to manage common documents. I’ve intentionally said “manage” and not “store.” Although you may have stored documents and files on the file share for years, you can now manage your documents and content more effectively using a library. You can save multiple versions of a document as it is being developed, keeping notes on what has changed or what needs to change and not having to save over previous versions or change the filename to track versions.
+
+A new feature in SharePoint and Office 2010 gives users the ability to co-author documents, adding and changing things at the same time. The status of a document can be tracked as it moves from a draft to a final state, thus allowing users to create views to find documents more easily. Users may use a view that filters out non-final versions of documents if they’re only looking for final products. Managers may use a view that shows non-final versions of documents so they can see who is working on what documents at any given time. Workflows can also be used to manually or automatically facilitate business processes. When a final approver signs off on a document, the status can be changed to “final” so that the document shows up in the correct view.

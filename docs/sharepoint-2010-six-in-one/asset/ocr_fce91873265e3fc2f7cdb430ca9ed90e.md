@@ -1,0 +1,13 @@
+What if a person is far away on the organization chart from the search user, but the two are currently working together on a cross-departmental project? In the People Search results pane, each result entry contains a link to add a person as a colleague. By selecting this link, the search user places the person within his or her social network, which will in turn impact the relevance of search results.
+
+SharePoint goes a step beyond the simple metrics of social distance and also factors in social frequency. This takes two forms, authorship and social participation. Authorship is a factor based on how much a person interacts with content in the system — the more content a user authors or edits, the higher the search relevance results. Not only does this place a particular user’s content above others, it helps the organization identify centers of expertise. Social participation works in much the same way by factoring in the amount of tagging that a person does to content.
+
+# SUMMARY
+
+Search in the enterprise using the SharePoint 2010 stack of products involves a lot of moving parts. The crawling engine gathers information about content from a variety of locations including SharePoint, databases and line-of-business systems, websites, file shares, Exchange, and Lotus Notes. The crawler communicates with the indexer, which organizes and stores the crawled content and properties in index databases. The query server pulls search results from the index databases in response to search queries, and the user interface accepts queries and presents results.
+
+Selecting a search product in the SharePoint 2010 stack can be a daunting exercise because many search offerings are intended for different purposes, from entry level to full-featured enterprise-scale solutions. Deciding between products and when to migrate to higher levels requires that you complete regular audits of your users and the content that the system is crawling.
+
+All the SharePoint search products provide a rich set of user interfaces that allow the user to submit search queries and view results. The search experience is greatly enhanced with features that allow for refinement of searches (previously known as search facets), the display of Best Bets and exact matches, and at the higher end thumbnails and previews.
+
+After reading this chapter, you should have a good understanding of what search is, as well as what can be done with search in the SharePoint 2010 stack. The next chapter digs deeper into building your search solution so that it will successfully deliver relevant and timely results to your search users.

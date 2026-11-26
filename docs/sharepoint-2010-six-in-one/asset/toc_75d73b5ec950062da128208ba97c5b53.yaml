@@ -1,0 +1,101 @@
+level_changes:
+- line: 319
+  before: 2
+  after: 3
+- line: 347
+  before: 2
+  after: 3
+- line: 372
+  before: 2
+  after: 3
+- line: 390
+  before: 2
+  after: 3
+- line: 412
+  before: 2
+  after: 3
+- line: 441
+  before: 2
+  after: 3
+- line: 457
+  before: 2
+  after: 3
+- line: 485
+  before: 2
+  after: 3
+- line: 504
+  before: 2
+  after: 3
+- line: 531
+  before: 2
+  after: 3
+- line: 551
+  before: 2
+  after: 3
+- line: 580
+  before: 2
+  after: 3
+- line: 7682
+  before: 1
+  after: 2
+- line: 7684
+  before: 2
+  after: 3
+- line: 8525
+  before: 1
+  after: 2
+- line: 8527
+  before: 1
+  after: 2
+- line: 8533
+  before: 2
+  after: 3
+- line: 8535
+  before: 1
+  after: 3
+text_changes:
+- line: 319
+  before: 第10章：业务连接服务简介 265
+  after: 第 10 章：业务连接服务简介 265
+- line: 347
+  before: 第11章：使用业务连接服务构建解决方案 285
+  after: 第 11 章：使用业务连接服务构建解决方案 285
+- line: 372
+  before: 第12章：为什么在 SharePoint 2010 中社交网络很重要 317
+  after: 第 12 章：为什么在 SharePoint 2010 中社交网络很重要 317
+- line: 390
+  before: 第13章：标记和评分 329
+  after: 第 13 章：标记和评分 329
+- line: 412
+  before: 第14章：我的网站 349
+  after: 第 14 章：我的网站 349
+- line: 441
+  before: 第15章：工作流简介和背景 377
+  after: 第 15 章：工作流简介和背景 377
+- line: 457
+  before: 第16章：在 SharePoint 2010 中构建和使用工作流 401
+  after: 第 16 章：在 SharePoint 2010 中构建和使用工作流 401
+- line: 485
+  before: 第17章：Visual Studio：当 SharePoint Designer 不足够时 425
+  after: 第 17 章：Visual Studio：当 SharePoint Designer 不足够时 425
+- line: 504
+  before: 第18章：企业搜索简介 461
+  after: 第 18 章：企业搜索简介 461
+- line: 531
+  before: 第19章：管理和自定义 485
+  after: 第 19 章：管理和自定义 485
+- line: 551
+  before: 第20章：FAST 搜索 521
+  after: 第 20 章：FAST 搜索 521
+- line: 580
+  before: 第21章：总结全书 543
+  after: 第 21 章：总结全书 543
+- line: 2880
+  before: 6 层叠样式表和 SharePoint
+  after: 第 6 章：层叠样式表和 SharePoint
+- line: 7682
+  before: 标记和评分
+  after: 第 13 章：标记和评分
+- line: 8533
+  before: '15'
+  after: 第 15 章：工作流简介和背景
