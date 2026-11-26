@@ -2139,6 +2139,7 @@
 +   [社交媒体与大脑：网络通信如何改变我们的思维与表达方式](docs/social-media-and-your-brain-web-based-communication-is-chang/README.md)
 +   [软件架构 1 (计算机工程 (Wiley))](docs/software-architecture-1-computer-engineering-wiley/README.md)
 +   [软件工之道：专业主义、务实主义与自豪 (Robert C. Martin 系列)](docs/software-craftsman-the-professionalism-pragmatism-pride-robe/README.md)
++   [软件设计示例：JavaScript 工具基础介绍](docs/software-design-by-example-a-tool-based-introduction-with-ja/README.md)
 +   [面向灵活性的软件设计：如何避免陷入编程死胡同](docs/software-design-for-flexibility-how-to-avoid-programming-you/README.md)
 +   [软件工程：一种敏捷统一方法论 ISE](docs/software-engineering-an-agile-unified-methodology-ise/README.md)
 +   [软件工程：有效教学与学习方法及实践](docs/software-engineering-effective-teaching-and-learning-approac/README.md)
