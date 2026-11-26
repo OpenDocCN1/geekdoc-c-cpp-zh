@@ -2123,6 +2123,7 @@
 +   [SEI CERT C 编码标准：开发安全、可靠和安全系统的规则](docs/sei-cert-c-coding-standard-rules-for-developing-safe-reliabl/README.md)
 +   [砌体集群的地震脆弱性预测：迭代有限元上界极限分析近似无抗拉能力](docs/seismic-vulnerability-prediction-of-masonry-aggregates-itera/README.md)
 +   [C++ 选编话题](docs/selected-topics-in-c/README.md)
++   [序列决策分析与建模：Python 建模](docs/sequential-decision-analytics-and-modeling-modeling-with-pyt/README.md)
 +   [Servlet & JSP：教程指南](docs/servlet-jsp-a-tutorial-a-tutorial-series/README.md)
 +   [手把手教你做一个 C 语言编译器](docs/shoubashou-c-cmplr/README.md)
 +   [西蒙·考维尔：从邮件房到偶像成名（高中学历或更低学历的非凡成功）](docs/simon-cowell-from-the-mailroom-to-idol-fame-extraordinary-su/README.md)
