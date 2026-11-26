@@ -1,0 +1,11 @@
+![](bbox=[0.186, 0.186, 0.773, 0.436])
+
+Figure 8.15. A scene with four different tone transforms applied. Differences are primarily seen in the circled areas, where some pixel values are especially high. Upper left: clipping (plus sRGB OETF) [407]. upper right: Reinhard [1478]; lower left: Durkin [392]; lower right: Frostbite (hue-preserving) [407]. The Reinhard, Durkin, and Frostbite transforms all use a logarithmic curve to avoid clipping. However, the Reinhard curve tends to desaturate the darker parts of the image [628, 629], while the Durkin transform increases saturation in darker regions, which is sometimes regarded as a desirable trait [630]. By design, the Frostbite transform preserves both saturation and hue, avoiding the strong hue shift that can be seen in the lower left circle on the other three images. (Images courtesy of @2018 Electronic Arts Inc.)
+
+# Exposure
+
+A commonly used family of techniques for computing exposure relies on analyzing the scene-referred luminance values. To avoid introducing stalls, this analysis is typically done by sampling the previous frame.
+
+Following a recommendation by Reinhard et al. [1478], one metric that was used in earlier implementations is the log-average scene luminance. Typically, the exposure was determined by computing the log-average value for the frame [224, 1674]. This log-average is computed by performing a series of down-sampling post-process passes, until a final, single value for the frame is computed.
+
+Using an average value tends to be too sensitive to outliers, e.g., a small number of bright pixels could affect the exposure for the entire frame. Subsequent implementations ameliorated this problem by instead using a histogram of luminance values. Instead of the average, a histogram allows computing the median, which is more robust. Additional data points in the histogram can be used for improved results. For example, in _The Orange Box_ by Valve, heuristics based on the 95th percentile and the median were used to determine exposure [1821]. Mittling describes the use of compute shaders to generate the luminance histogram [1229].

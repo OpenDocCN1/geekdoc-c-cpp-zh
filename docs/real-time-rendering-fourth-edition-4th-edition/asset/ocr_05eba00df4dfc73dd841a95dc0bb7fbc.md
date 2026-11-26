@@ -1,0 +1,9 @@
+![](bbox=[0.2, 0.19, 0.77, 0.46])
+
+# Further Reading and Resources
+
+For inspiration about non-photorealistic and toon rendering, read Scott McCloud’s Understanding Comics [1157]. For a view from a researcher’s perspective, see Hertzmann’s article [728] on using NPR techniques to help build scientific theories about art and illustration.
+
+The book Advanced Graphics Programming Using OpenGL [1192], despite being written during the era of fixed-function hardware, is worthwhile chapters on a wide range of technical illustration and scientific visualization techniques. Though also somewhat dated, the books by the Gooches [563] and by Strothotte [1719] are good starting places for NPR algorithms. Surveys of contour edge and stroke rendering techniques are provided by Isenberg et al. [799] and Hertzmann [727]. The lectures from the SIGGRAPH 2008 course by Rusinkiewicz et al. [1521] also examine stroke rendering in detail, including newer work, and Bénard et al. [130] survey frame-to-frame coherence algorithms. For artistic image-processing effects, we refer the interested reader to the overview by Kyrianiadis et al. [949]. The proceedings of the International Symposium on Non-Photorealistic Animation and Rendering (NPAR) focus on research in the field.
+
+Mitchell et al. [1223] provide a case study about how engineers and artists collaborated to give a distinctive graphic style to the game Team Fortress 2. Shodhan and Willmott [1632] discuss the post-processing system in the game Spore and include pixel shaders for oil paint, old film, and other effects. The SIGGRAPH 2010 course “Stylized Rendering in Games” is another worthwhile source for practical examples. In particular, Thibault and Cavanaugh [1761] show the evolution of the art

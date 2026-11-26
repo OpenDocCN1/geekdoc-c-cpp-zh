@@ -1,0 +1,7 @@
+# 17.2.4 PN Triangles
+
+Given an input triangle mesh with normals at each vertex, the goal of the PN triangle scheme by Vlachos et al. [1819] is to construct a better-looking surface compared to using just triangles. The letters “PN” are short for “point and normal,” since that is all the data you need to generate the surfaces. They are also called N-patches. This scheme attempts to improve the triangle mesh’s shading and silhouettes by creating a curved surface to replace each triangle. Tessellation hardware is able to make each surface on the fly because the tessellation is generated from each triangle’s points and normals, with no neighbor information needed. See Figure 17.27 for an example. The algorithm presented here builds upon work by van Overveld and Wyvill [341].
+
+![](bbox=[0.21, 0.378, 0.753, 0.739])
+
+Figure 17.27. The columns show different levels of detail of the same model. The original triangle data, consisting of 414 triangles, is shown on the left. The middle model has 3,726 triangles, while the right has 20,286 triangles, all generated with the presented algorithm. Note how the silhouette and the shading improve. The bottom row shows the models in wireframe, which reveals that each original triangle generates the same amount of subtriangles. (Model courtesy of 4t Software. Images from ATI Technologies Inc. demo.)

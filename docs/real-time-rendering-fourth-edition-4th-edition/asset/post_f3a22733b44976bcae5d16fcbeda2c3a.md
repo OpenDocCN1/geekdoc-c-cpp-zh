@@ -1,0 +1,313 @@
+
+- bandwidth, 1006
+- controller, 1038
+- dynamic random access, 791
+- hierarchy, 791
+- optimization, see optimization, memory
+- UMA, 1007
+- umbra, 700–707
+- wall, 791
+- merging of pixels, 24–25
+- merging stage, 24–25, 53
+- mesh
+  - cache-oblivious, 700–701
+  - parameterization, 173
+  - segmentation, 683
+  - smoothing, 694–696
+  - solidity, 693–694
+  - triangle, 691, 699–701
+  - triangle strip, 701
+- MeshLab, 605, 710
+- mesoscale, 208–209, 367
+- message-passing architecture, see metaballs, multiprocessing, message-passing
+- metaballs
+- metaball, 40, 48, 683, 751
+- Metal, 323, 814
+- metal, 424
+- Metal Gear Solid V: Ground Zeroes, 289
+- metameric failure, 280
+- metamers, 273
+- microfacets, 431–436
+- microgeometry, 331–342, 327–330
+  - masking, 328
+  - shadowing, 328
+- micropolygon, 26
+- microscope, 208, 367
+- Mie scattering, see scattering, Mie
+- Minecraft, 579, 842
+- mipmap, see mipmap under texturing
+- mipmap chain, 184
+- mipmapping, see under texturing, minification
+- mirror transform, see transform, reflection
+- Mirror’s Edge Catalyst, 916
+- mixed reality, 917
+- MLAA, see antialiasing, morphological
+- MNU, 1024
+- model space, 15
+- modeler
+  - solid, 682
+  - surface, 683
+- modified loop subdivision, see surfaces, modified subdivision
+- modified Gram-Schmidt, 344
+- Monte Carlo integration, 385, 418, 419, 423, 444, 451, 459, 507
+  - noise, 445, 511
+- Moore’s Law, 1042
+- morph targets, see under transform
+- morphing, see under transform
+- Morton sequence, 1018
+- mosaicing, see texturing, tiling
+- motion blur, 536–542, 835
+- MPEG-2, 712
+- MRT, 5
+- MSAA, see antialiasing, multisampling
+- multi-view, 928
+- multicore, 806
+- multiprocessing, 805–814, 1023
+  - dynamic assignment, 810
+  - message passing, 806
+  - parallel, 808–810
+  - pipeline, 806–809
+  - static assignment, 810
+  - symmetric, 806
+  - task, 811–812
+  - threads, 806
+- multiprocessor, 1003
+  - shared memory, 806, 1003
+  - streaming, see streaming, multiprocessor
+- multisampling, see under antialiasing
+- multitexturing, see texturing
+- multum in parvo, 153
+- N-patch, see surfaces, PN triangle
+- N-rooks sampling, 143
+- nailboard, see impostor, depth sprite
+- nanoparticles, 350
+- NDF, 332, 337–346, 367, 498
+  - anisotropic, 343–346
+  - Beckmann, 338
+  - Blinn-Phong, 339, 340
+  - filtering, 367–372
+  - generalized Trowbridge-Reitz, see NDF, GTR
+  - GGX, 340–342, 369
+  - GTR, 342
+  - isotropic, 338–343
+  - shape-invariance, 339
+  - Trowbridge-Reitz, see NDF, GGX
+- near plane, 95, 98, 862, 981
+- nearest neighbor under filter and texturing, magnification
+- minification under texturing,
+- Need for Speed, 616
+- Newell’s formula, 655
+- node, 819–819
+  - triangle, 819
+  - leaf, 819
+  - root, 819
+  - node hierarchy, 828
+- noise, 872
+- noise function, see texturing, noise
+- non-photorealistic rendering, 651–673
+- noncommutativity, 65, 77
+- normal
+  - cone, 833–835
+  - incidence, 317
+  - map, see under bump mapping
+  - normal mapping, see under transform, normal
+  - normal distribution function, see NDF
+  - normal-masking independence, 334
+  - normalized device coordinates, 19, 94, 98, 100
+- NPR, see non-photorealistic rendering
+- NVIDIA, 781
+- NURBS, 781
+- NVIDIA Pascal, see under hardware
+- Nyquist limit, see under sampling
+- OBB, 945, 946, 976
+- OBB/object intersection, see specific objects under intersection testing
+- object-based shading, 908–912
+- obscurance, 449, 450, 454, 457
+  - volumetric, 459
+- occluder, 844
+- occluding power, 844
+- occlusion culling, see culling, occlusion
+- occupancy, 32, 127, 801, 886, 898, 1005
+- occupancy function, 459
+- octahedral mapping, 413
+- octave, 198
+- octree, see under spatial data structure
+- octrees, 180
+- Oculus Rift, 915, 916, 923, 935
+- OETF, see optical electric transfer function
+- Okami, 653
+- opacity, 149
+- Open3DOG, 712
+- OpenCL, 54
+- OpenCT, 712
+- OpenGL, 39–41
+  - extensions, 40
+- OpenGL ES, 41, 194
+- OpenGL Shading Language, 35
+- OpenSubdiv, 777–779
+- optical axis, 161
+- optical electric transfer function, 161
+- geometrical, 303
+- physical, 359
+- wave, 359
+- optimization
+  - animation stage, 790–793
+  - code, 790–793
+  - geometry processing, 798–800
+  - lighting, 798–800
+  - memory, 791–793
+  - merging, 805
+  - mobile, 814
+  - pipeline, 784–815
+  - pixel processing, 800–804
+  - pixel shader, 803
+  - pixel shader 2.0, 800
+- The Orange Box, 288
+- The Order: 1886, 91, 357, 365, 370, 477, 498, 896
+- ordinary vector, 758
+- Oren and Nayar model, 354
+- orientation, see under polygon
+- orientation matrix, see OBB
+- orienting the camera, 67
+- over operator, 150–151, 856
+- overblurring, 186
+- overclock, 787
+- overlay, see under pixel
+- overwrite, see under pixel
+- packed pixel format, 1010
+- padding, 792
+- painter's algorithm, 551, 824
+- painterly rendering, 652
+- pan, 538
+- panorama, 721
+- parabolic mapping, 413
+- parallax, 548
+  - mapping, 167, 214–220
+  - occlusion mapping, see under texturing
+- parallel
+  - architectures, 1020
+  - graphics, 1019
+  - processing, see multiprocessing, parallel
+  - projection, see projection, orthographic
+- parallelism, 810
+  - spatial, 806
+  - temporal, 806
+- parametric curves, see curves, parametric
+- parametric surfaces, see surfaces, parametric
+- participating media, 310
+  - absorption, 590
+  - extinction, 590, 593, 595, 610, 616, 624, 630, 649
+  - optical depth, 594, 595
+  - phase function, 590, 623, 626, 638, 644
+  - geometric, see scattering, geometric
+  - Mie, see scattering, Mie
+  - Rayleigh, see scattering, Rayleigh
+- particle
+  - soft, 558–559
+  - system, 567–572
+- Pascal, see hardware, NVIDIA Pascal
+- patch, 736
+- path tracing, 26, 444, 510, 1043, 1044
+- PCF, see percentage-closer filtering
+- PCI Express, 1006
+- Pearl Harbor, 446
+- pen and ink, 652
+- pending buffer, 1013
+- pendulum, see under shadow
+- penumbra, 796
+- per-vertex operations, 14
+- percentage-closer filtering, 247–250, 849
+- perceptual quantizer, see PQ
+- performance measurement, 788–790
+- perp dot product, 6, 987, 898
+- perspective
+  - division, 19
+  - projection, see projection, perspective
+  - warping, 241
+- perspective-correct interpolation, see perspective interpolation
+- Peter Panning, 238
+- Phong lighting equation, see BRDF, Phong
+- Phong shading, 118
+- Phong tessellation, see under surfaces
+- photogrammetry, 573, 682
+- photomontage, 271, 273, 275, 278
+- photometry, 271
+- photopic, 271
+- photorealistic rendering, 545, 651
+- PhyreEngine, 803
+- pick with ray intersection testing, picking algorithm, 942, 934, 957
+- piecewise Bézier curves, see curves, piecewise
+- ping-pong buffers, 820, 525
+- pipeline, 11–27, 783–815
+  - application stage, 12, 13–14, 783
+  - fixed function, 27
+  - flush, 1005
+  - functional stages, 13
+  - geometry processing, 12, 14–21, 783
+  - parallelism, 1003
+  - pixel processing, 12, 22–25, 783
+  - rasterization, 12, 21–22, 783, 993–998
+  - software, 806
+  - speedup, 12
+  - stage, 12–13
+- Pirates of the Caribbean, 454
+- pitch, 70, 72
+- PIX, 785
+- pixel
+  - local storage, 1027
+  - overdraw, 701, 801
+  - processing, see under pipeline
+  - shader, 23, 49–52
+  - synchronization, 156
+- Pixel-Planes, see under hardware
+- pixelation, 178
+- PixelFlow, 1022
+- pixels per inch, 817
+- pixels per second, 788
+- plane
+  - axis-aligned, 8
+  - coordinate, 8
+  - plane masking, 836
+  - plane/object intersection, see specific objects
+- PLAYSTATION under hardware
+- point cloud, 572–578, 683
+- point rendering, 572–578
+- point-based visibility, 842
+- pointer indirection, 792
+- Poisson disk, 249
+- Pokémon GO, 917
+- polygon maps, 171
+- polygon
+  - bowtie, 684
+  - consolidation, 691
+  - contour, 686
+  - crack, 685
+  - edge cracking, see cracking, polygon edge
+  - edge stitching, 689
+  - hourglass, 684
+  - loop, 686
+  - merging, 691
+  - mesh, 691
+  - normal, 691–693
+  - sorting, 824
+  - soup, 691
+  - star-shaped, 686
+  - T-vertex, 689–690
+- polygon-aligned BSP tree, see spatial data structures, BSP tree
+- polygonal techniques, 553
+- polygonalization, 583, 683
+- polymorph engine, 1031
+- polymorph, 562
+- POM, 217
+- portal, see under level of detail
+- port, 1006
+- portal culling, see culling, portal
+- pose, 921, 924, 938
+- post-processing, 514
+- posterization, 652, 1010
+- potentially visible set, 831
+- power form, 724
+- power gating, 1028
+- PowerTune, 789
+- PowerVR, 196
+- PQ, 281

@@ -1,0 +1,128 @@
+
+- triangle/object intersection, see specific objects under intersection testing
+- triangulated irregular network, 705, 877
+- triangulation, 683-686
+  - Delaunay, 684
+- trilinear, 422
+- trilinear interpolation, 186
+- triple buffer, 1013
+- tristimulus values, 273
+- true color mode, see color mode, true color
+- TSM, see shadow, map, trapezoidal
+- turbulence, 198
+- TXAA, 142
+- Tyndall scattering, 298
+- UAV, see unordered access view
+- ubershader, 126
+- UBO, 705
+- UMA, see unified memory architecture
+- umbra, 224
+- Uncharted 2, 286, 357
+- Uncharted 3, 879
+- Uncharted 4, 290, 356-359, 492
+- Under the Dog's Fortune, 893
+- under operator, 1053
+- underclock, 787
+- unified memory architecture, 1007
+- unified shader architecture, 35, 786
+- uniform buffer object, 767
+- Unity engine, 707
+- Unity engine, 128, 287, 476, 482, 489, 740, 930
+- unordered access view, 51-52, 87, 155, 192, 896, 1016
+- Unreal Engine, 104, 113, 114, 116, 126, 128-130, 143, 287, 325, 361, 383, 493, 495, 556
+- up direction, 701, 740, 890, 930, 1048
+- upsampling, 136
+- valence, 699, 758
+- Valgrind, 792
+- voxel, see Voxel layout, 827-828
+- VAO, 703
+- variance mapping, 370
+- VDC, see video display controller
+- vector irradiance, 379-380, 389
+- vector normal, 7
+- Vega, see under hardware
+- verge, 924, 932
+- vertex
+  - array object, 703
+  - blending, see under transform
+  - buffer, 701-705, 793
+  - cache, see cache, vertex
+  - clustering, 709
+  - compression, 712-715
+  - correspondence, 87
+  - culling, 703
+  - shader, 15-16, 42-43
+  - shadow, 43
+  - effects, 43
+  - skinning, 87
+  - stream, 702
+- vertical refresh rate, 1011
+- vertical retrace, see retrace, vertical
+- vertical synchronization, see synchronization
+- vertices per second, 788
+- VGA, 1011
+- video display controller, 1011
+- video graphics array, 1011
+- video memory, 1006, 1011
+- view frustum culling, see culling, view frustum
+- view space, 15, 26
+- view transform, see transform, view
+- view-independent progressive meshing, 706
+- VIPM, 706
+- virtual point light, 491
+- virtual reality, 912, 915-940
+  - compositor, 924
+  - optics, 921-922
+- visibility buffer, see buffer, visibility
+  - buffer, 470, 471
+  - cone, 446
+  - function, 446
+  - test, 843
+- visual appearance, 103
+- Vive, 915, 916, 917, 922, 925, 934
+- von Mises-Fisher distribution, 397
+- voxelization, 586-586
+- voxelization, 586-586, 610-612, 974
+- VPL, see virtual point light
+- VSM, see shadow, map, variance
+- vsync, see synchronization with monitor
+- Vulkan, 792
+- Wall tiles, 814
+- Wang tiles, 175
+- Ward model, 314
+- warp, 31
+- watercolor, 652, 665
+- watermark model, 693
+- watt, 268
+- wave
+  - electromagnetic, 293
+  - transverse, 293
+- wavefront, 31, 1035
+- wavelength, 267, 293
+- wavelets, 199
+- WebGL, 41, 50, 122, 125, 129, 189, 201, 208, 407, 485, 568, 628, 631, 713, 796, 805, 829, 1048
+- welding, 389, 691
+- white point, 274
+- Wii, see under hardware
+- winding direction, 692
+- winding number, 968
+- window coordinates, 20
+- windowing, 674, 675
+- The Watch, 2, 463, 420, 526, 534, 873, 1049
+- world space, 15
+- wrap, see texturing, repeat
+- wrap lighting, 382, 633
+- Xbox, see under hardware
+- XR, 915
+- Y'CbCr, 892
+- yaw, 70n
+- YCoCg, 197-198, 804-805
+- yon, 39n
+- z-buffer, see under buffer
+- z-fighting, 1014
+- z-prepass, 805, 881, 882, 901, 1016
+- z-pyramid, 846
+- Zzazon, 17
+- zmax, see culling, zmax
+- zmin-culling, see culling, zmin
+- zonal harmonics, 401, 428, 430, 470

@@ -2048,6 +2048,7 @@
 +   [C 语言树莓派 IoT，第 2 版](docs/raspberry-pi-iot-in-c-2nd-edition/README.md)
 +   [RxJS 响应式编程：理解你的异步 JavaScript 代码](docs/reactive-programming-with-rxjs-untangle-your-asynchronous-ja/README.md)
 +   [C++ 编程精读](docs/readings-from-programming-with-c/README.md)
++   [实时渲染 第4版](docs/real-time-rendering-fourth-edition-4th-edition/README.md)
 +   [RTEMS 和多核处理器实时系统开发（嵌入式系统）](docs/real-time-systems-development-with-rtems-and-multicore-proce/README.md)
 +   [真实世界 .NET 4、C# 和 Silverlight：15 位 MVP 的不可实缺的经验](docs/real-world-net-4-c-and-silverlight-indispensible-experiences/README.md)
 +   [休闲活动规划：设计与策划休闲体验](docs/recreation-programming-designing-and-staging-leisure-experie/README.md)
