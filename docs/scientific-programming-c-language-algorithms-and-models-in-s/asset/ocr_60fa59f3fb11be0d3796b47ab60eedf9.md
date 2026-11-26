@@ -1,0 +1,11 @@
+![](bbox=[0.455, 0.105, 0.545, 0.165])
+
+Fig. 14.6. The so-called R-pentomino was the first interesting scheme, which motivated Conway to study the game of life in depth. It consists of only five living variables. The evolution starting from this pattern, reaches a stationary point only after 1103 iterations, after the variables propagated throughout a large region of the lattice and after having gone through a large number of intermediate states.
+
+The R-pentomino is one of the many exceptions that make the game of life interesting. Other typical configurations have various levels of interest. The simplest and less dynamic configurations are stationary, i.e., they do not vary with time. They are called *still lives*, of which some are given in Figure 14.7. In order for a figure to be stationary, all living variables should have 2 or 3 neighbors and no dead cell should have 3 neighbors. Clearly a compact shape (called *block*) is the simplest shape satisfying this condition. Each of the four living variables has 3 living neighbors, while the dead variables adjacent to the square all have 2 neighbors which are alive. For example, the R-pentomino, disseminates several blocks throughout its evolution. These remain abandoned in the two-dimensional world of the game of life. Figure 14.7 also includes some other stable shapes: a *beehive*, a *boat*, a *ship* (similar to a boat, but a bit bigger) and a *loaf*.
+
+![](bbox=[0.355, 0.585, 0.645, 0.715])
+
+Fig. 14.7. *Still lives* (i.e., stable shapes which do not change throughout the game dynamics). On top, from left to right: a *block*, a *beehive* and a *boat*. On the bottom, again from left to right: a *ship* and a *loaf*.
+
+A second category of noteworthy shapes are the *oscillators*, which periodically repeat elementary structures. The *blinker* and the *toad* are shown in Figure 14.8. For example, the *blinker* oscillates with a period equal to one between a horizontal bar of three living variables and a vertical one of three living variables. The moving shapes are extremely interesting. For

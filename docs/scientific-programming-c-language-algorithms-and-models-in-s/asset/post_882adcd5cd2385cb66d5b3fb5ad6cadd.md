@@ -1,0 +1,417 @@
+
+- orbit, 290
+
+- order, 242, 243, 245, 247-250, 253, 257, 271-273, 275, 276, 290, 295, 312, 314, 340, 395, 427
+  - lexicographic, 390
+  - of a primitive element, 312-314
+- order parameter, 398, 635
+- ordering of computations, 27
+- orthogonal polynomials, 232
+- oscillations
+  - small, 287
+- oscillator, 288
+  - damped, 289
+  - harmonic, 241, 242, 244, 248, 254, 255, 259, 268, 276, 286-288, 294
+- overflow, 17, 290, 327
+
+- Pacifici, Luca, 543
+- paging, 282
+- parameter
+  - actual, 186
+  - effective, 186
+  - formal, 186
+  - function, 177
+  - list, 184
+- parsing, 377
+- particle, 285, 303, 333, 353-360, 362, 363, 372-374, 389, 399, 416
+- path, 59, 503
+  - simple, 503
+- pendulum, 266-269, 296-298
+  - double, 299
+  - simple, 266-268, 296
+- pentomino-R, 428, 429, 432
+- percolation, 369, 388, 391, 393-398, 400, 401, 416, 521, 603
+  - in a bidimensional lattice, 522
+  - in random lattices, 424
+- period, 244, 254, 270, 281, 288, 289, 291, 297, 298, 304-314, 415, 429-431
+  - maximal, 306, 311, 312, 314
+- periodic state, 588
+- peripheral, 38
+- persistence, 168
+
+- perturbation, 250, 277
+- pesticide, 220
+- phase, 243, 298, 362, 398
+- phase space, 245, 246, 249, 256, 297
+- phase transition, 525, 635
+- percolation, 395
+- pixel, 34
+- plane (UNICODE), 33
+- planet, 271, 289-291
+- plot, 248, 255, 257, 293, 294, 297, 298, 338, 339, 349, 362
+  - parametric, 248, 255, 298, 349
+- Poincaré section, 297, 298
+- pointer, 149, 201, 268, 269, 280, 262-264, 327, 375-382, 385-387, 401
+  - arithmetics, 159
+  - decimal, 150
+  - NULL, 170
+  - to array, 153, 154, 163
+  - to file, 169, 377
+  - to function, 206
+  - to pointer, 166, 564
+  - to string, 158, 379
+  - to structure, 261, 269, 375, 376, 379, 385
+  - to void, 280
+  - to void, 150
+- Polymorphism, 54
+- pop, 473
+- portability, 49, 286
+- porting, 57
+- position, 242, 243, 245, 247, 249, 255, 267-269, 277, 285, 287, 296, 298, 334-336
+- positional numeral system, 8
+- post-decrement, 72
+- post-increment, 72
+- potential, 242, 244
+- pow, 266
+- pre-decrement, 72
+- pre-increment, 72
+- preprocessor, 60, 84
+- Prim algorithm, 516
+- prime number, 113, 310
+- primitive, 331
+- primitive element, 312-314
+
+- printf, 80, 553
+- priority, 410
+  - operators, 74
+  - order, 74
+- probability distribution
+  - exponential, 331
+  - gaussian, 330, 331, 348, 351
+  - non uniform, 302, 304, 330
+  - normal, 203, 330, 331, 348, 351
+  - uniform, 301, 304, 314, 317, 318, 322-324, 330-332, 349, 352, 354, 360, 364, 393
+- problem
+  - canonical, 560
+  - decision, 439
+  - Kepler, 289
+- procedural languages, 52
+- procedure, 37
+- process
+  - scalar, 261, 345
+  - vector, 261
+- profiler, 619
+- program, 40
+- programming, 37
+- programming language, 40
+- programming style, 74
+- promotion, 71
+- proposition, 28
+- prototype, 180
+- function, 280, 387, 379, 381, 416
+- pseudo-random number, 235
+- punctuation mark, 377, 381
+- push, 473
+- putchar, 142
+- quadrature formula, 224
+- quadruple
+  - precision, 24
+- queue, 473
+  - priority, 477, 516
+- Quicksort, 452, 461
+- RAM, 17, 38
+- rand, 328, 337
+- random graph, 522
+- random order update, 611
+
+- random sequence, 303-305, 307-309, 311, 316-318, 321, 324, 326, 332, 338
+- random walk, 333, 336-339, 341, 346-352, 355, 365, 366, 503
+  - in random environment, 364-366
+- rational
+  - numbers, 22
+- real numbers, 25
+- realloc, 283, 284, 376
+- recombination, 653
+- rectangle rule, 223, 224
+- recursion, 369, 382, 383, 435, 451
+- recursivity, 369, 382, 383
+- regime
+  - equilibrium, 590
+  - out of equilibrium, 590, 630, 633
+- regression, 39
+  - linear, 213
+- relation
+  - iterative, 249, 253, 272, 273, 277
+  - recurrence, 309, 343
+- relocatable code, 52
+- remainder, 219, 222
+- representation
+  - of characters, 31
+  - of floating point numbers, 23
+  - of images, 34
+  - of logical values, 28
+  - of movies, 34
+  - of negative numbers, 18
+  - of numbers
+    - in excess, 21
+    - in ten's complement, 20
+    - in the base's complement, 19
+    - in two's complement, 19, 20
+  - of rational numbers, 22
+  - of sounds, 31
+  - of strings, 31
+- representation system, 16
+- represented, 653
+- rescaling, 649
+- return, 179
+- Richards, Martin, 57
+- reproducibility, 267
+
+- Ritchie, Dennis, 57
+- ROM, 58
+- roman numeral system, 8
+- rounding, 246, 273, 296
+  - error, 273
+- rounding error, 25
+- rounding problem, 227
+- RPN, 472
+- rule, 250, 326, 334, 336, 364, 414, 417-420, 422-427, 432
+- safety, 268
+- sampling
+  - importance, 584
+  - uniform, 582
+- SAT, 569
+- satisfiability, 569
+- satisfiable
+  - law, 645
+  - relations, 648
+- scanf, 80, 152, 268, 553
+- scientific notation, 23
+- scope, 180, 182
+- search
+  - binary, 130
+  - breadth-first, 513, 521
+  - depth-first, 512, 521
+  - on a graph, 511
+  - tree, 573
+- seed, 235, 304, 306, 314
+- segmentation fault, 160
+- selection, 653
+- selection structure, 96, 97, 609
+- semantics, 40
+- separator, 146
+- sequential descent rule, 547
+- sequential execution, 96
+- sequential order update, 611
+- shell, 61
+- shellsort, 220
+- shift register, 302, 325-329
+- short, 68, 406
+- signed, 68
+- Simpson formula, 230
+- Simpson, Thomas, 230
+- simulated annealing, 660
+
+- simulation, 297, 298, 303, 304, 330, 349, 351, 373, 424
+- single spin flip dynamics, 607
+- sizeof, 79, 175, 281, 286, 337, 413
+- slack variable, 560
+- small oscillations, 287
+- smallest representable number in binary, 19
+- solution
+  - feasible, 561
+  - optimal, 561
+- sorting
+  - Quicksort, 452
+  - Heapsort, 487
+  - Insertion sort, 441
+- sound
+  - representation, 35
+  - sequence file, 60
+- spanning tree, 504
+- spatial correlation function, 646
+- SPEC, 18
+- specifier, 68
+- spin, 354, 389, 602
+- spiral, 256
+- spring, 242, 243, 287, 289
+- sprintf, 158
+- sqrt, 266
+- srand, 235
+- stability, 246, 250, 251, 276, 277, 279
+- stack, 456, 473, 513, 608
+  - representation, 473
+- standard form, 560
+- standard output, 62
+- state
+  - asymptotic, 420, 425
+  - of a Markov chain, 586
+  - aperiodic, 588
+  - ergodic, 588
+  - periodic, 588
+  - transient, 588
+- statement, 39, 67
+  - composite, 67
+- static, 268
+- statistical mechanics, 303
+- stdarg.h, 555
+- stdef.h, 281
+
+- stdio.h, 158, 170
+- stdio.h, 83
+- stdlib.h, 181
+- stdlib.h, 88, 279, 283
+- stdout, 62, 280
+- Stirling approximation, 371
+- stockholder, 27
+- strcmp, 381, 387
+- stream, 169
+- string, 31, 140, 259, 372, 375, 378, 379, 381, 387
+- string.h, 379, 381
+- struct, 241, 259-262, 267, 268, 274, 281, 289, 349, 370, 371, 375, 376, 385, 402
+- structure, 459-561, 266-269, 281, 375, 376, 380, 382, 384, 385, 402
+  - buckets, 470, 509
+  - characteristic, 96
+  - heap, 477
+  - iteration, 102
+  - iteration structure, 96
+  - linear, 470
+  - linked list, 475
+  - priority queue, 477
+  - queue, 473
+  - selection structure, 96, 97
+  - sequential structure, 96
+  - stack, 473
+  - structured language, 57
+- subarray, 163
+- subtraction
+  - rounding error, 26
+- sun, 289-291
+- surplus variable, 560
+- swap, 459
+- switch, 303, 305, 388, 389, 393-395, 413
+- symbol, 71
+- syntax, 230
+- synaxis, 40
+- system, 271, 279, 280
+
+- tangent method, 112
+- Taylor expansion, 242, 246, 247, 272, 273
+- temperature, 604, 605
+- ten's complement, 20
+- terminal, 269
+- terminating character, 140
+- territory, 393
+- test
+  - Kolmogorov-Smirnov, 323
+  - χ², 302, 318, 320, 321, 324
+  - ∂χ², 317
+  - Kolmogorov-Smirnov, 302, 322
+  - spectral, 315, 322
+  - statistical, 314, 316
+  - Bohm-Jacopini, 96
+  - Cockshott, 312, 314
+  - maximum period, 309, 311
+  - primitive element, 313
+  - thermalization, 628, 663
+  - times, 628
+  - thermodynamic limit, 522, 645
+- Thompson, Ken, 57
+- time
+  - decorrelation, 592
+  - time scale, 254, 338
+- Torvalds, Linus, 61
+- toxicity, 220
+- toxicological assay, 220
+- trajectory, 245, 246, 248, 250, 288, 294-296, 337, 338
+- transient state, 588
+- transistor, 17
+- trap, 365, 366, 368
+- trapezoid formula, 233
+- trapezoid rule, 226
+- traveler, 333, 334
+- traveling salesman problem, 506, 511
+- tree, 383-388, 457, 504, 518
+  - balanced, 385
+  - binary, 383-385, 489, 492
+  - binary search, 489
+  - fundamental property, 491
+  - delete, 496
+  - depth, 457, 489, 493
+  - inserting, 492
+  - minimum spanning, 515
+  - search, 494, 573
+  - spanning, 504
+  - unbalanced, 385
+- triangle, 423
+- true, 28, 77
+- truncation, 273, 308, 339
+- truth table, 30, 407, 408, 414, 423, 424
+- two's complement, 19
+- type, 66, 68
+  - derived, 279, 281, 285, 286
+  - type casting, 58
+  - typed, 68
+    - strongly, 68, 267
+    - weakly, 68
+- UML language, 57
+- typedef, 271, 279, 286
+- Ulam, Stanislaw, 416
+- unary operator, 29
+- underflow, 25
+- UNICODE, 33
+- union, 369-374, 413
+- units, 18
+- UNIVAC, 46
+- universality, 351
+  - class, 625, 649
+- UNIX, 350
+- unsigned, 68, 285, 326, 337, 371, 383, 406, 408-411, 413, 415, 416
+- va_arg, 555
+- va_end, 555
+- va_list, 555
+- va_start, 555
+- value, 316, 342
+  - average, 316, 342
+  - expected, 335, 341, 348
+  - return, 178
+- variable, 50, 68
+  - artificial, 567
+  - auxiliary, 190, 442
+  - binary, 323, 405, 408, 409, 413, 416
+  - Boolean, 408
+  - character, 68
+  - constant, 156
+  - global, 197, 377, 378, 380
+  - integer, 68
+  - local, 197, 383
+  - occupation, 353
+  - random, 315, 317, 318, 321, 323, 325, 335, 337, 352, 353, 364
+  - slack, 560
+  - state, 279
+  - surplus, 560
+  - variadic, 553
+- variance, 214, 316, 330, 638
+- vector, 123, 261, 280, 281, 283, 290, 307, 321, 325-327, 329, 345, 349, 357, 376, 389
+- vector, 34
+- velocity, 243, 245, 247-249, 252-255, 267-269, 272-274, 287, 288, 294, 295, 297, 298, 327, 355, 372-374, 430
+- vertex, 502
+  - adjacent, 503
+  - degree, 503
+  - nearest neighbor, 503
+- viscous fluid, 294
+- void, 150, 180
+- volume, 356, 360, 361, 395
+  - infinite, 361
+- von Neumann, John, 416
+- walk
+  - Wiener, 337
+- walker
+  - drunk, 333, 334, 339, 340, 343
+- while, 103
+- Windows, 61, 279, 292, 350
+  - Windows classification, 418, 419, 423, 425, 426
+- word, 17, 438
+- writing on file, 532
+- WWW, 502
+- XOR, 30, 78, 326-329, 405, 407, 408, 414, 415, 419, 420, 422, 423

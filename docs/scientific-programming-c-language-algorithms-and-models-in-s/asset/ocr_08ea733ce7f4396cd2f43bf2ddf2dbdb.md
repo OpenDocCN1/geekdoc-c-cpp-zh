@@ -1,0 +1,9 @@
+ferromagnetic interaction fosters the alignment of the spins. The minus sign preceding the sum is needed because the preferred configurations in nature are those minimizing the energy. Indeed, two aligned spins have energy \(-J\), while two spins in the opposite direction have energy \(+J\). It is easy to generalize this model to other interaction topologies. We can take any graph, place spins on its vertices and have each couple of spins connected by an edge to interact with a coupling term \(-Js_is_j\).
+
+We follow the advice of Section 10.4 to use in a simulation the simplest measurement units. As of energy (19.20) is an integer multiple of \(J\) (which is typically a small number for real materials), we decide to use precisely \(J\) as the measurement unit for the energies. Therefore, we substitute \(J\) by 1 in the expression (19.20), keeping in mind that an energy equal to, e.g., \(-1.73\) in our simulation corresponds to an energy of \(-1.73 J\) in the original model.
+
+![](bbox=[0.3, 0.42, 0.7, 0.58])
+
+Fig. 19.6 The Ising model on a square two-dimensional lattice.
+
+This model is important in many scientific fields because, even though it is very simply defined (or maybe, exactly thanks to this), and it can be adapted in order to describe very different phenomena. Lenz and Ising introduced this model for the first time in 1924 to study the phenomenon of ferromagnetism. Nevertheless, the model can easily describe a lattice gas of interacting particles (in Section 12.3 we study the case of a non-interacting lattice gas) or the percolation phenomenon (see Chapter 13). Making some small changes, the model can describe very different phenomena, such as the diffusion of an epidemic, how public opinions form or how to reconstruct a black and white picture, damaged by a random noise which inverted the color of some of its pixels (and these are only few among the many possible applications).

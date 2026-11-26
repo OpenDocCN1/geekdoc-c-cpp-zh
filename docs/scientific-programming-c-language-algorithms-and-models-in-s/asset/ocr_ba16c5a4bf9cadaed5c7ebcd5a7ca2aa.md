@@ -1,0 +1,11 @@
+![](bbox=[0.35, 0.11, 0.65, 0.24])
+
+Fig. 13.4 Connected components of a two-dimensional lattice.
+
+system connected components. For now, we consider an easy approach and neglect efficiency.
+
+We consider a two-dimensional square lattice containing randomly placed breakdowns with density \( p \). In each site we define a variable identifying the connected components. When we have finished applying the algorithm this variable should have the same value on all sites belonging to the same connected component and be different for each separate connected component. First of all we initialize the label for all sites with a breakdown with a site-dependent number which is different for each site. For example, if the lattice size is \( L_x \times L_y \), we can choose the label of the site \( (x, y) \) to be \( x + L_x \cdot y \). For all working sites we can choose one value, different from the previous one. By convention, all sites with this label (for example, a negative value) should not be considered.
+
+We choose a site with a breakdown: for example we select the first one of the lattice in lexicographic order, and we examine the variables of its nearest neighbors sites. In Section 12.3 we discuss how to identify the nearest neighbors of a given site. For each broken nearest neighbor with a label different than the site under consideration, we copy the smallest label into the larger one. For example, if the label of the considered broken site is 6 and the broken nearest neighbor is labeled 18, the latter label is set equal to 6 and the label of the considered site remains the same. In the opposite case (18 on our site and 6 on the nearest neighboring site) we copy the label of the first nearest neighbor to this site. In both cases the result is that the smallest label characterizes, after this step, both breakdowns. If we copied a label we increase the number of changes we have made by one.
+
+We repeat this procedure of comparing a broken site with all its broken nearest neighbors on all lattice sites. When the total number of changes performed during an analysis of all connections of the lattice is zero, the procedure has converged and we have achieved the desired property: now

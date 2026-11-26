@@ -1,0 +1,13 @@
+In order to correctly apply the theory it is crucial to make a good estimate of the input size \( N \). Indeed, depending on the problem under consideration, the input size \( N \) should be defined in different ways. For example, in a data sorting algorithm, \( N \) is the number of objects to be sorted. However, for an algorithm computing the factorization of a number, \( N \) is the number of bits required to represent this number. The rule that \( N \) is the number of bits required to encode the complete input may be enough to classify a problem as P or NP (see box on page 439). However, in order to compute the exact power determining the growth of an algorithm complexity, a more precise definition of \( N \) is needed. This becomes clearer by considering an example.
+
+Consider a quadratic sorting algorithm, i.e., its execution requires a number of operations proportional to \( M^2 \), where \( M \) is the number of input datapoints which need to be sorted. If all datapoints are composed of \( B \) bits, a single comparison operation between two elements takes a time which is proportional to \( B \). Therefore, the total execution time is proportional to \( B \cdot M^2 \), which cannot be expressed as a function of the number of input bits, i.e., \( N = B \cdot M \), only. Therefore, with this specific algorithm, sorting 100 numbers of 30 bits each requires more time than sorting 30 numbers of 100 bits each, even though the total number of input bits is the same in both cases.
+
+Bear in mind that these kinds of situations are rather though. Typically, the computer memorizes every single input datapoint in a memory word, consisting of \( B = 32 \) or \( B = 64 \) bits in most of today's computers. Therefore, in the majority of the cases, the rule that \( N \) is either the number of bits, or the number of memory words to represent the input is perfectly fine.
+
+From a practical viewpoint, the most useful classification is the one which divides the algorithms between the following two classes:
+
++   - polynomial (or subexponential) algorithms, whose execution time grows as \( T = \mathcal{O}(N^\alpha) \), and that solve problems belonging to the P (polynomial) class;
+
++   - exponential algorithms, whose execution time grows as \( T = \mathcal{O}(e^{\alpha N}) \), and that solve also problems belonging to the NP (nondeterministic polynomial) class.
+
+The definitions of classes P and NP together with a short account on computational complexity theory are given in the box on page 439.

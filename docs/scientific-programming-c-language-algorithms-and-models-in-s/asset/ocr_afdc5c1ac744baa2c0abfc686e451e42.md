@@ -1,0 +1,11 @@
+14), working directly on the bits of the number i? Next, consider all elements of a heap at depth h in the binary tree representation. The indices of these elements (or better their binary representations) have a common trait. Which one?
+
+The data contained in a heap have to satisfy the fundamental heap property. Namely, the priority of any element should never exceed the one of its parent element. For the type of priority we assumed (the “bigger than” operator), the heap property entails that the relation v[i] <= v[(int) (i/2)] should be satisfied for each index (1<=i<=numData). Thus, the root always contains the element with highest priority (the biggest one in our case).
+
+Figure 16.6 contains a couple of examples of correctly filled heaps. It is easy to verify that each child is less than or equal to the parent. Also note that the data of these two heaps are the same, but they are arranged in a different way. Indeed, the way to store data in a heap are not unique. This is due to the fact that the data are only partially sorted. Namely, each element has a higher priority than all those contained in the subtree of which it is the root and has a lower priority than all those found on the path leading to the root. No order is established with respect to all other elements of the structure. In the heap represented by the left tree of Figure 16.6, the element 6 is at a higher level than the element 10. This is allowed because they belong to different branches and therefore there is not a direct comparative relation between them.
+
+![](bbox=[0.1, 0.62, 0.9, 0.75])
+
+Fig. 16.6 Two different, both valid ways to maintain the same data in a heap. In a heap type data structure each element has a lower priority (i.e., a lower value in this case) than the parent. However, there does not exist any direct relation between elements belonging to different branches. For example, the elements 6 and 10 occupy different levels in the two heaps.
+
+To prove a heap is a good priority queue, we need to show that it is efficient to enter a new element with any possible priority as well as to read or remove the highest priority element. Reading the highest priority

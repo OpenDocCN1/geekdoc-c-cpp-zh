@@ -1,0 +1,13 @@
+proportionally to \( N^{-1/3} \).
+
+For \( c < 1 \) the fraction of vertices belonging to the largest cluster decreases towards zero as \( N \) increases, while for \( c > 1 \) it tends towards the asymptotic value \( m(c) \). Note that, precisely at the critical point, the dependence on \( N \) is an inverse power of \( N \). In this case, the interpolation of the numerical data, shown in Figure 17.11(bottom), suggests the behavior\(^9\)
+
+\(\langle S_{max} \rangle_{c=1} \propto N^{-1/3}\), that is \(\langle S_{max} \rangle_{c=1} \propto N^{2/3}\).
+
+In Section 20.3.4 we explain in detail how to relate this scaling law to the one explaining the shrinking of the critical region by increasing \( N \).
+
+Instead, in Figure 17.12(top) we show \(\langle S \rangle_c\) as a function of the average degree. The curve representing the behavior in the thermodynamic limit is shown with a thick line. It is mostly covered by the numerical data, that perfectly coincide with it far from the critical point. The scale of the \( y \) axis is logarithmic to make the data more readable; in a linear scale only the data for the largest values of \( N \) would be readable. We use this occasion to remind once more that the choice of the scale to represent the numerical data is of fundamental importance. Indeed, the information extracted from a data set often depend on how these data are graphically presented. There are no fixed rules describing how to proceed when plotting them. Usually, some good sense is enough to get the best results. For example, if the data we are plotting accumulate for small values of one of the variables, it is quite probable we need to use a logarithmic scale for that variable. We suggest the following general rule: the data should occupy a large part of the space available in a way as uniform as possible.
+
+Let us further analyze the data shown in Figure 17.12(top). Note that when \( c \) approaches the critical point \( c_p = 1 \), the numerical data leave the analytical curve \( (1-m)/(1-(1-m)^p) \) representing the behavior in the thermodynamic limit: this is unavoidable given that the mean cluster size is clearly upper bounded by the system size \( N \), while at the critical point, the analytical prediction in the thermodynamic limit diverges according to a power law, \(\langle S' \rangle_c \simeq 1/c - 1\). So, the numerical data cannot follow this curve up to \( c = 1 \).
+
+Finally, observe in Figure 17.12(bottom) that precisely at the critical point, the growth of \(\langle S' \rangle_c\) with \( N \) follows a power law with exponent 1/3. This growth, like the one of \(\langle S_{max} \rangle_c\), can be related to the shrinking of the critical region. In Section 20.3.4 we discuss this issue more in detail.

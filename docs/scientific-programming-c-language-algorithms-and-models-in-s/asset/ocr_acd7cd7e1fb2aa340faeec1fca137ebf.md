@@ -1,0 +1,14 @@
+# Measuring time in computers
+
+In C, the function `time()` returns the number of seconds that have passed ever since a conventional date, called Epoch, coinciding with the time 00:00:00 UTC (Universal Coordinated Time) of January the 1st, 1970. The first use of this measurement unit dates back to the UNIX programming manual, published at the end of 1971 and adopting the 1st of January of that same year as starting instance. The current definition dates back to 2001. The time interval returned by the `time` function does not really coincide with the true elapsed time. Indeed, a day does not have a fixed length, while in Epoch measure it has been set to 86 400 s. The UTC time measure is regulated by atomic clocks managed by the IERS (International Earth Rotation and Reference Systems Service). To keep the UTC time synchronized with the rotation of the Earth, the IERS services decide to add or remove a second (_leap second_), when necessary. This always occurs at UTC midnight of the day fixed by the IERS (the last day of the month during which the correction took place). In these occasions, the time 23:59:60 does not coincide with the time 00:00:00 of the next day, as is usually the case. This correction is made simultaneously all over the globe, and thus the local time at which it occurs varies from country to country. When this correction is made, a single Epoch time value represents two separate time instances, namely, 23:59:60 and 00:00:00 of the next day. The first correction dates back to June 30, 1972. Ever since then up to June 2005, 22 corrections have been made. The last time was at midnight of December 31, 1998. As is clear from the table included in this box, in Epoch the value t = 915 148 800 indicates two different time instances. The website of the IERS is available at http://www.iers.org.
+
+| UTC time | Epoch |
+| :--- | :--- |
+| 31/12/1998 23:59:59 | 915 148 799 |
+| 31/12/1998 23:59:60 | 915 148 800 |
+| 01/01/1999 00:00:00 | 915 148 800 |
+| 01/01/1999 00:00:01 | 915 148 801 |
+
+The unsynchronized instances between Epoch and UTC are governed by the POSIX rules (Portable Operating Systems Interface for computer environment) issued by the IEEE. To keep the algorithms of the standard functions simple, they assume any possible correction is accounted for by the user.
+
+Usually, the Epoch is represented by a 32 bit signed integer. The smallest value corresponds to December 13, 1901 at 20:45:52, while the largest value will be reached on January 19, 2038 at 03:14:07 (covering a total of about 136 years). On that day, the Epoch representation will have to be changed (for example, by extending the number of bits to 64). This is why this date is anxiously awaited as the event might create a lot more problems than the notorious Millennium bug did.

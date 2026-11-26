@@ -1,0 +1,11 @@
+The set of all undirected graphs is a subset of the directed graphs as each undirected edge can be viewed as the union of two directed edges between the same vertices, but with opposite directions. Even though the class of directed graphs is more general than that of undirected graphs, we mainly deal with the latter kind in this chapter as they are enough for our purposes. In the following, to introduce some graph properties we refer to the undirected graph in Figure 17.1(a).
+
+![](bbox=[0.15, 0.26, 0.85, 0.41])
+
+Fig. 17.1 Examples of graphs consisting of 9 vertices and 7 edges: (a) an undirected graph (b) a directed graph
+
+Two vertices are said to be adjacent or neighbors (or nearest neighbors) if there exists an edge directly connecting them. In the example in the figure, the vertices 1 and 4 are adjacent, just like 5 and 6. Instead, the vertices 2 and 3 or 7 and 8 are not adjacent. The degree of a vertex is equal to the number of edges incident on that vertex. For example, for the graph in Figure 17.1(a), we have that c1 = 1, c2 = 0, c3 = 1, c4 = 1, c5 = 3, c6 = 3, c7 = 1, c8 = 2 and c9 = 2. The vertex 2 is an isolated vertex. In case of a directed graph, we possibly have to define two different degrees, one counting the edges leaving the vertex (out-degree), and another counting those arriving (in-degree).
+
+A path from vertex X to a vertex Y is a sequence Z0, Z1, ..., Zn-1, Zn of vertices, such that Z0 = X, Zn = Y and each couple of successive vertices is connected, i.e., such that (Zi-1, Zi) ∈ E for i = 1, ..., n. For example, the vertex sequence 7-5-6-3 is a path, made of the edges (7, 5), (5, 6) and (6, 3). Not all vertex couples can be the ending point of a path. For example, there does not exist any path between the vertices 4 and 3. Vice versa, when it does exist, the path between two vertices may not be unique. Two other paths between 7 and 3 are the sequences 7-5-8-9-6-3 and 7-5-6-9-8-5-6-3. The first one is a simple path because none of its vertices is repeated throughout the sequence.
+
+A graph is said to be connected if there exists a path between every cou-

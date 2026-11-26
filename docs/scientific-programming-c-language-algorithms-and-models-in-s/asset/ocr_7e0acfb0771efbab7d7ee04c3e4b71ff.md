@@ -1,0 +1,13 @@
+input (thus, the pointer `a` is equal to `0xbffff7a0`). It accesses the pointed variables with the indirection operator ¶. The swap occurs, with the help of an auxiliary variable, by changing the content of the addresses supplied by the pointers on the lines 16-18. The pointers `a` and `b` are visible only in the scope of the `swap` function. However, their value refers to the actual map of the program memory. Therefore, the expression `*a` returns the content of the memory located at the address `0xbffff7a0`, which is the actual value of the address of the variable `x` in `main`. Note that if we changed the value of a pointer in the `swap` function, writing for example `a++`, the value of `x` in the `main` would not have changed, according to the scope rules discussed in Section 7.1.
+
+In Section 7.2 we saw that passing an array from one function to another by value is rather problematic. Still, it is fundamental to encode complex problems in a modular way. The solution is again to use pointers as function parameters. Remember that, given for example an array `a[10]`, the name `a` is a pointer to the array itself and a generic element `a[i]` has the address (`a + j`). As was the case for the `swap` function, we include a pointer, to an array in this case, as a parameter of the function. In this way the entire array becomes accessible to the called function by indirecting the transmitted address and the successive ones. In particular, we can change the values of the array elements. We can also write algorithms on arrays which are not dependent on the length of the array declared in the calling program. Similarly, we can declare a function of the type pointer to an array and return to the calling function an array that has been filed inside the called function. In conclusion, including pointers to arrays as parameters or return arguments of a function extends a lot a program computing capability. Still, this mechanism has a peculiar, rather complicated, syntax in C. This is why we discuss the syntax as well as the mechanism of array passing between functions.
+
+# 7.3.1 Array in input and output
+
+Let us consider a function `f` of the void type receiving in input an integer array `int data[10]` declared in the calling function. We can declare this array as a formal parameter of `f` in three different ways all having the same result.
+
+```
+void f(int data[10]);
+void f(int *data);
+void f(int data[]);
+```

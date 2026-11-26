@@ -1,0 +1,11 @@
+elementary steps. As a result, it is always possible to write a program performing such a translation. More precisely, such a program first acquires a sequence of alphanumeric characters and generates from it a bit sequence representing the corresponding set of machine statements. This type of program is called a *compiler*.
+
+The introduction of compilers fostered the definition of more advanced and abstract languages. Though the assembly language is more comprehensible then binary code, it still has some undesired features: it is verbose, depends on the specific CPU architecture on which it is executed and forces programmers to design a solution to each, possibly complex, problem in terms of elementary objects such as registers and memory locations. This clearly shows the need for new languages.
+
+A more “intelligent” compiler allows us to formulate programs in a more natural language, associating automatically one or even more machine language instructions to each of the statements in the new language. The production of a compiler for very high-level languages is an arduous, though not impossible task. Today, many compilers are even able to optimize the code written by the programmer. Indeed, compilers for the assembly language (also known as *assemblers*) are generally distinguished from compilers translating more advanced languages.
+
+# The invention of the compiler
+
+Grace Brewster Murray Hopper (1906-1992) developed the first compiler in programming language history, known as the A-0 compiler. Hopper used it to program the UNIVAC (UNIVersal Automatic Computer), the first commercial computer built in the USA. She also introduced the term *bug* to indicate a programming error. Indeed, in 1945, while working on the Mark II computer, Hopper and her colleagues discovered an insect which had sneaked into the machine and in this way broke a relay preventing the computer to work properly. The *debugging* operation (localizing and removing that bug and substituting the relay) was successful, and ever since, this same term has been used to indicate the search for errors and the correction of their code.
+
+Using a higher level language, the program we first wrote in machine language and next in assembly language, can be rewritten as

@@ -1,0 +1,11 @@
+First, however, let us comment on how the code can be optimized. A function executing a certain algorithm can be programmed in many different ways. Code optimization is the search for the most efficient one among these. In terms of the mathematical expressions in (15.1) this corresponds to minimizing the coefficients $n_1$, $n_2$ ad $n_3$ (if we did not write some awful code, the power of $N$ should not vary!). Of course such a search has a cost, namely the time it takes the programmer to find it. It is therefore important to understand a priori where in the program optimization could lead to better results. For example, referring again to expression (15.1), it is clearly more useful to decrease the coefficients $n_2 \propto n_3$, which are multiplied by a term of order $N^2$, rather than $n_1$ which is multiplied by a term of order $N$. Several techniques (and many "tricks") exist to obtain such optimization: one of which we already saw, namely, using an auxiliary variable, and others will be shown throughout the following chapters.
+
+# 15.2.2 Improving Insertion sort
+
+Before passing on to more efficient algorithms, let us still discuss a little more the Insertion sort algorithm and show how it is possible to improve the performance of an algorithm with essentially little effort. We just saw how the execution time of this algorithm grows as $\mathcal{O}(N^2)$. The memory needed during execution is $2N$, as it uses one vector in input and another in output. Even if the powers of $N$ with which these resources grow cannot be improved upon (unless we change algorithm), by optimizing the program we can decrease the coefficients.
+
+# Hands on 15.3 - Insertion sort with less memory
+
+![](bbox=[0.1, 0.7, 0.25, 0.75])
+
+Suppose that the main limitation of the computer we are using is the memory used by the Insertion sort algorithm. Adapt the program written in the Hands on 15.1 such that the data are kept in one sole vector. At the beginning this vector contains the input data, while at the end it contains the sorted data.

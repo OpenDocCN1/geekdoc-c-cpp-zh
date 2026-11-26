@@ -2113,6 +2113,7 @@
 +   [Scala 快速入门指南](docs/scala-for-the-impatient/README.md)
 +   [Schaum's Outline C 程序设计理论与习题](docs/schaums-outline-of-theory-and-problems-of-programming-with-c/README.md)
 +   [科学编程与计算机架构 (科学与工程计算)](docs/scientific-programming-and-computer-architecture-scientific-/README.md)
++   [科学编程：C语言、算法与科学模型](docs/scientific-programming-c-language-algorithms-and-models-in-s/README.md)
 +   [青少年 Scratch 编程指南](docs/scratch-programming-for-teens/README.md)
 +   [Scratch 编程游乐场：制作酷游戏学习编程](docs/scratch-programming-playground-learn-to-program-by-making-co/README.md)
 +   [C 和 C++ 安全编码 2](docs/secure-coding-in-c-and-c-2/README.md)

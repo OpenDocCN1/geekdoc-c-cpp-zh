@@ -1,0 +1,11 @@
+# 17.3.2 Minimum spanning tree
+
+Given an undirected and weighted graph^3 G = (V, E), the minimum spanning tree (MST), is the one whose sum of the edge weights is minimum. In case the edge weights are all different from each other, the MST may not be unique. In the latter case, the MST search algorithm should find one of them. Figure 17.7 contains a weighted graph with two possible MST: the edges (A, D) and (H, J), as well as (C, F) and (G, K), can be exchanged without changing the spanning tree total weight.
+
+![](bbox=[0.146, 0.293, 0.853, 0.413])
+
+Fig. 17.7 Two possible minimum spanning trees of the same graph.
+
+The MST problem has a broad range of applications. For example, suppose an electricity company needs to build a new distribution network connecting the electric power plant plat and N - 1 locations spread out over the territory. Obviously, the company wants to know the spread of the networks carrying current to all of the locations costs less. This problem can be restated as a MST search problem on a graph whose N vertices correspond to the locations in need of electric power together with the electric power plant. The edge weight reflects the cost to build the electric line between the two locations connected by such an edge. This cost is typically proportional to the distance, but not only (it is more expensive to build a power line in a mountain area than across a flat land).
+
+The most common greedy strategies to search a MST are known as the Prim's algorithm and the Kruskal's algorithm. In both strategies, the MST grows by adding one edge during each step of the algorithm. More precisely, these algorithms generate a sequence of graphs H_i = (V, E_i) with i = 0, ..., N - 1, which are subgraphs of G containing an increasing number of edges |E_i| = i: E_0 = \emptyset \subset E_1 \subset ... \subset E_{N-1} \subseteq E. The sequence starts from H_0 containing only the (isolated) vertices of G, and stops at H_{N-1}, i.e., the MST. At the ith step, given the subgraph H_{i-1}, a new edge (which is certainly part of the MST) is selected and added in order to obtain H_i. Let us discuss these choices in Prim's and Kruskal's algorithms.

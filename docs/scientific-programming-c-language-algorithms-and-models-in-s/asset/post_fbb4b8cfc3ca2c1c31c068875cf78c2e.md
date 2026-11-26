@@ -1,0 +1,313 @@
+
+- gcc, 61, 269, 337
+- gene, 653
+- generator
+  - L'Ecuyer, 337, 338
+  - linear congruences, 301, 304, 308, 309, 313, 321, 326
+  - Marsaglia, 329
+  - minimal standard, 313, 314
+  - pseudo-random numbers, 301, 302, 304-309, 311-317, 319-321, 325, 326, 328, 329, 334, 337-339, 373, 415, 422
+  - purely multiplicative, 302, 308, 311, 312
+  - RANDU, 314-317
+  - RANDU, 329
+- getchar, 142
+- Gibbs-Bolzano distribution, 660
+- measure, 605
+- Gigabyte, 18
+- GNU, 61
+- gnuplot, 257, 292, 293, 348
+- Go, 393
+- gobar, 393
+- golden section, 542, 543
+  - rule, 542, 547
+- goto, 96
+- GPL, 61
+- gradient, 548
+  - conjugate, 557
+- graph, 501, 502
+  - complete, 506
+  - connected, 503
+  - dense, 506
+  - directed, 502
+  - distance on a, 514
+  - random, 522
+  - sparse, 506
+  - undirected, 502
+  - weighted, 506
+- Gray code, 571, 573
+- Gray, Frank, 573
+- gyration radius, 399, 401
+- Hamilton, Sir William Rowan, 510
+- Hanoi tower, 453, 573
+- hardware, 308, 372, 393, 411, 424
+- Hart, Timothy, 47
+- header, 69, 83, 378
+- heap, 477, 492, 516
+  - building, 480
+  - delete, 482
+  - depth, 478
+  - fundamental property, 479
+- Heapsort, 487
+- hexadecimal digits, 14
+  - numerical system, 13
+  - to binary conversion, 15
+  - to decimal conversion, 14
+- hiding a variable, 183
+- histogram, 200, 350, 351, 374
+- Holland, John, 653
+- Hopper, Grace, 46
+- Hoshen-Kopelman algorithm, 527
+- hyperlink, 502
+- hypermutation, 656
+- I/O, 38
+- IDE, 61
+- IEEE 754, 23, 24
+- if/else, 99
+- images representation, 34
+- increment, 246, 248, 254, 304, 311, 314, 335
+- incremental ratio, 207
+- incremental referencing, 402
+- infinitesimal, 247, 272
+- inheritance, 55
+- input size, 438
+- input/output, 38, 80, 168
+- Insertion sort, 441-449
+- instability, 252
+- instruction, 259, 266, 268, 279, 281, 293, 339, 341, 371, 403, 411, 412, 422
+- int, 68, 316, 370-372, 374, 378, 406, 408, 411, 422
+- integral, 221
+- integration, 241, 242, 244-248, 250, 254-259, 262, 267, 268, 271-274, 276, 279, 288, 291, 295, 303, 319, 330, 345, 347
+  - multidimensional, 581
+  - numerical, 241, 242, 244, 245, 247, 248, 254, 271, 273, 274, 291, 295, 319
+  - of differential equations, 241
+  - step, 244, 247, 267
+  - with Monte Carlo method, 580
+- integration, numerical, 222
+- intensive quantity, 604
+- interpolation, 211, 258, 289, 292, 348, 363, 368
+  - optimal, 363, 368
+  - polynomial, 217
+  - with Lagrange polynomials, 217
+- interpolation, 48
+- interpreted language, 48
+- interpreter, 48
+- Ising model, 406, 568, 602-608, 626, 629, 645
+- iteration, 102, 249, 253, 272, 273, 277
+  - structure, 96
+- jackknife, 642
+- Jacopini, Giuseppe, 96
+- Japan, 393
+- Java, 49
+- Java Virtual Machine, 49
+- JVM, 49
+- Königsberg bridges, 505
+- Kahn algorithm, 228
+- Kernighan, Brian, 57
+- kilobyte, 18
+- Kitab al-jabr, 95
+- Kronecker δ, 342
+- Kronecker symbol, 218
+- Kruskal algorithm, 517
+- label, 294, 353, 390, 392, 396, 400, 401, 403, 404
+- Lagrange polynomial, 217, 218, 222, 226, 230
+- Landau free energy, 606
+- language
+  - object oriented, 52
+  - procedural, 52
+  - structured, 57
+  - typed, 57
+- largest representable number, 17
+  - in binary, 18
+- largest representable number (in binary), 19
+- larvae, 220
+- lattice, 341-345, 351-357, 360-364, 366, 388-399, 401, 402, 404, 420, 422, 423, 426, 429
+  - cubic
+    - face centered, 341
+    - simple, 341, 352
+  - spacing, 345, 355, 363, 389
+  - square, 341, 342, 351, 353, 360, 388, 390, 391, 394, 394, 398, 426
+  - triangular, 341, 351, 356, 388, 398
+- lattice gas, 389, 391, 603
+- leaf, 385-388
+- leaf second, 147
+- least squares, 213
+- Legendre polynomials, 232
+- length, 259, 287, 290, 293, 303, 308, 309, 337, 348, 375, 379, 398-400, 412, 424
+- level, 43
+- Levi, Michael, 47
+- Liben, Abac, 7
+- library, 52, 266, 283, 330
+  - function, 52
+  - mathematical, 88, 266
+- LIFO, 473
+- limit
+  - of infinite volume, 361, 395, 398, 399
+- limits.h, 85
+- linear programming, 559
+- linker, 49, 51, 60
+- linking, 52
+- Linux, 60, 279, 292, 350
+- Lisp, 47
+- list, 280, 282, 325, 369, 375, 376, 378-388, 400
+  - adjacency, 509
+  - concatenated, 369, 374-376, 380, 382, 401
+  - direct, 381
+  - inverse, 377, 381
+  - linked, 475
+- location, 38
+- logarithm, 438, 371
+- logarithmic scale, 338, 340-342, 362, 367
+- logical operators, 29
+- long, 68
+- long int, 285, 371, 406, 411, 416
+- long long int, 285, 337, 371, 383, 406, 416
+- look-up table, 610
+- loop rolling, 617
+- Lucas, Edouard, 573
+- Lukasiewicz, Jan, 472
+- machine language, 40
+- macro, 87
+- magnetic moment, 602
+- magnetic susceptibility, 648, 650
+- magnetization, 604, 606
+- main, 66, 181, 267, 269, 358, 373, 377, 392
+  - type of function, 181
+- malloc, 271, 279-283, 288, 289, 311, 338, 379, 387
+- mantissa, 23
+- Markov chain, 585, 586
+  - decomposable, 587
+  - reducible, 587
+- mask, 410-412, 415
+- mass, 242, 243, 287, 289-291, 295
+  - gravitational, 242
+- matrix, 586
+- math.h, 85, 88, 266
+- matrix, 123, 276-278
+  - adjacency, 508
+  - bidimensional, 276
+  - square, 276
+  - transition, 276-278
+- Maxwell-Boltzmann distribution, 605
+- mean acceptance rate, 597
+- mean estimator, 638
+- mean square distance, 355-357
+- Megabyte, 18
+- memory, 38
+  - allocation, 260, 268, 282, 375, 376, 387
+  - dynamic, 271, 279-284, 288, 289, 340, 341, 366
+  - static, 280, 281
+  - contiguous, 282, 376
+  - data, 260, 268, 280
+- Mergesort, 130
+- method, 53
+  - Verlet, 274
+  - accept, 331, 332
+  - biasing reject, 340, 552
+  - conjugate gradient, 557
+  - Euler, 241, 245-258, 268, 272, 275-279
+  - Euler-Cromer, 241, 245, 246, 248, 249, 252, 254-258, 268, 269, 276, 278, 279
+  - gradient, 548, 550
+  - leapfrog, 245, 252-254
+  - midpoint, 225, 245, 252-254
+  - Monte Carlo, 303, 579
+  - Newton's, 112
+  - predictor corrector, 245, 272, 274, 275
+  - rectangle, 581
+  - relaxation, 547, 550
+  - Runge-Kutta, 245, 272, 274, 275, 291, 295
+  - simplex, 561
+  - tangent, 112
+  - Verlet, 245, 271-273
+  - Verlet velocity, 245, 272, 274
+- Metropolis algorithm, 596, 607
+- midpoint method, 231
+- midpoint formula, 225
+- minimum cost, 652
+- minimum spanning tree, 515
+- model, 242, 304, 343, 353, 396, 405, 416-418, 426-428, 431
+- modifier
+  - format, 117
+- modulo, 302, 304, 305, 308-310, 312-314, 327, 337-339, 424
+- modulus, 277, 290, 295, 298
+- Monte Carlo, 234, 303, 579, 621
+  - integration, 234
+  - method, 234
+  - sweep, 611
+- motion
+  - amplitude of, 243, 254, 289
+  - harmonic, 241-243
+- mountain, 333, 364
+- movies
+  - representation, 34
+- M_PI, 331
+- multi-scan coding, 408
+- multiple, 309-312, 357, 413
+- multiplication, 308, 314, 370, 408-410, 414
+- multiplier, 302, 304, 309, 312, 313
+- mutation, 653
+- Mytius Galloprovincialis, 220
+- name
+  - of a function, 66
+- NaN, 24
+- NAND, 30
+- negative numbers representation, 18
+- nested cycle, 113
+- network, 292, 388, 393-395, 431
+  - telephone, 388, 389, 393, 395
+- newline, 32, 87, 169
+- Newton quadrature formula, 224
+- Newton's method, 112
+- node, 457
+  - depth, 457, 478, 493
+- normal form, 23
+- NOT, 29, 405, 409, 411, 412
+- notation
+  - 406-411, 414, 415
+  - hexadecimal, 411
+  - infix, 472
+  - inverse Polish, 472
+  - octal, 411
+  - postfix, 472
+- NULL, 32, 170
+- null character, 32
+- number
+  - prime, 309, 310, 312, 313
+  - random, 325-327, 329, 338, 339, 349, 354, 415
+- numeral, 7
+- numerical system, 7
+  - binary, 10
+  - hexadecimal, 13
+  - positional, 8
+  - roman, 8
+- numerical integration, 222
+- object
+  - code, 60
+  - file, 60
+  - program, 47
+- object oriented programming, 53
+- offset, 616
+- OOP, 53
+- opCode, 39
+- Open Source, 60
+- operating system, 58, 279, 282, 411
+- operation code, 39
+- operator, 28, 71
+  - assignment, 78
+  - binary, 29, 71, 405-407, 409, 410, 420
+  - boolean, 29
+  - cast, 79
+  - dereference, 151
+  - equality, 78
+  - indirection, 151
+  - logical, 29, 328, 405, 407, 408, 410
+  - negation, 72, 77
+  - reference, 150
+  - relational, 78
+  - sizeof, 71
+  - ternary, 71
+  - unary, 29, 71, 281, 406, 410
+- optimization, 269, 539, 652
+  - of a code, 608
+- option, 269
+- OR, 29, 77, 328, 405, 407, 415
+  - exclusive, 30

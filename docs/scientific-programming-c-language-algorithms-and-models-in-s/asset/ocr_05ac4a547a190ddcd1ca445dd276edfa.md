@@ -1,0 +1,11 @@
+The average degree of a graph consisting of $N$ vertices may vary between 0 and $N - 1$. The limit cases are a minimally connected graph, which is a set of isolated vertices, $c_i = 0 \forall i \in V$, with no edges ($E = \emptyset$), and a maximally connected graph, called a _complete graph_, containing an edge between each couple of vertices. A complete graph of $N$ vertices has precisely $M = N(N - 1)/2$ edges and all its vertices have degree $N - 1$. We leave it to the reader to verify this relation between the number of vertices $N$ and the number of edges $M$ of a complete graph.
+
+It is useful to define two classes of graphs based on their average degree. _Dense graphs_ contain a fraction (not varying with $N$) of all possible edges, i.e., we have that $M = \mathcal{O}(N^2)$ and $\bar{c} = \mathcal{O}(N)$. _Sparse graphs_ have an average degree which does not grow with $N$ or, at most, goes like $\mathcal{O}(\log N)$. Reconsidering the example of two algorithms with execution times $T_1$ and $T_2$, we recommend to select the first one for dense graphs and the second to deal with sparse graphs.
+
+When reducing a problem into its equivalent graph representation, we often also need to provide other information apart from the topology (that only specifies which vertices are connected). For example, to compute the shortest cycle passing through all vertices of the graph (the so-called traveling salesman problem), we need to give a number to each edge, called _weight_, representing the distance between the two vertices it connects. If the edges of a graph have a weight, we have a _weighted graph_. In general, an edge weight does not always represent a distance, but a generic cost associated to that edge.
+
+![](bbox=[0.25, 0.62, 0.75, 0.75])
+
+Fig. 17.2 Two different graphic representations of the same graph: the visual aspect of the one on the right is more telling.
+
+We conclude this introduction to graphs with a comment on how they are _graphically represented_ i.e. how we can draw them. Remember that a graph only gives us information on the system topology, i.e., which vertices are connected. Its does not tell us anything about their geometry, i.e., how they should be spatially arranged. When drawing a graph on
