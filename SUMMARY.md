@@ -2128,6 +2128,7 @@
 +   [Servlet & JSP：教程指南](docs/servlet-jsp-a-tutorial-a-tutorial-series/README.md)
 +   [SharePoint 2010 六合一](docs/sharepoint-2010-six-in-one/README.md)
 +   [手把手教你做一个 C 语言编译器](docs/shoubashou-c-cmplr/README.md)
++   [Silverlight 4：问题 - 设计 - 解决方案](docs/silverlight-4-problem---design---solution/README.md)
 +   [西蒙·考维尔：从邮件房到偶像成名（高中学历或更低学历的非凡成功）](docs/simon-cowell-from-the-mailroom-to-idol-fame-extraordinary-su/README.md)
 +   [软件工程的简单统计方法：数据与模式](docs/simple-statistical-methods-for-software-engineering-data-and/README.md)
 +   [Simplifying C](docs/simplifying-c/README.md)
