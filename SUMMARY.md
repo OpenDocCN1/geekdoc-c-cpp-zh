@@ -2100,6 +2100,7 @@
 +   [SAS 核心：精通数据分析 SAS 战](docs/sas-essentials-mastering-sas-for-data-analytics/README.md)
 +   [SAS 函数示例 第2版](docs/sas-functions-by-example-2nd-edition/README.md)
 +   [SAS 函数示例，第二版](docs/sas-functions-by-example-second-edition/README.md)
++   [SAS 哈希对象编程简易指南](docs/sas-hash-object-programming-made-easy/README.md)
 +   [SAS 编程 1：基础：课程笔记](docs/sas-programming-1-essentials-course-notes/README.md)
 +   [SAS® 编程 2：数据处理技术：课程笔记](docs/sas-programming-2-data-manipulation-techniques-course-notes/README.md)
 +   [Enterprise Guide 用户 SAS 编程指南（第二版）](docs/sas-programming-for-enterprise-guide-users-second-edition/README.md)

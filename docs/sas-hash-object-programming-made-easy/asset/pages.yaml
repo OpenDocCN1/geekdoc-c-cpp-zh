@@ -1,0 +1,989 @@
+- pgno: 0
+  md: '# Contents
+
+
+    +   About That Book
+
+
+    +   About The Author
+
+
+    +   Acknowledgments
+
+
+    +   Preface
+
+
+    # Chapter 1: An Overview of Hash Objects
+
+
+    +   What Are Hash Objects?
+
+
+    +   Introducing a Simple Hash Object Application
+
+
+    # Chapter 2: Hash Object Terminology and Concepts
+
+
+    +   What Is a SAS Hash Object?
+
+
+    +   Defining Terms Associated with Hash Objects
+
+
+    +   Writing Code That Works with Hash Objects
+
+
+    +   Understanding How Long Hash Objects Persist
+
+
+    +   Specifying the Contents of Hash Objects
+
+
+    +   Initializing Variables in a DATA Step That Contains a Hash Object
+
+
+    +   Illustrating How the Program Data Vector Connects DATA Step Variables and
+    Hash Object Items
+
+
+    # Chapter 3: Basic Hash Object Applications
+
+
+    +   Using a Hash Object As a Lookup Table
+
+
+    +   Defining a Hash Object
+
+
+    +   Finding Key Values in a Hash Object
+
+
+    +   Defining the Key Structure in a Hash Object
+
+
+    +   Understanding How the FIND and CHECK Methods Alter the Values of DATA Step
+    Variables and Hash Object Data Items
+
+
+    +   Application Example: Verifying Presence of Key Values
+
+
+    +   Application Example: Returning Data Items from a Hash Object
+
+
+    +   Application Example: Defining the Key Value During Processing of the DATA
+    Step
+
+
+    +   Application Example: Searching for a Key Value in Multiple Hash Objects
+
+
+    +   Application Example: Combining Data from Multiple Sources
+
+
+    +   Using Multiple Key Items to Look Up Data
+
+
+    +   Traversing Hash Objects
+
+
+    +   Specifying a Hash Iterator Object
+
+
+    +   Understanding the Methods That Control Traversal of a Hash Object
+
+
+    +   Illustrating How the Hash Iterator Object Traverses a Hash Object
+
+
+    +   Application Example: Traversing a Hash Object from Beginning to End
+
+
+    +   Application Example: Linking Hierarchically Related Data Sets
+
+
+    +   Application Example: Performing a Fuzzy Merge Using a Hash Iterator Object
+
+
+    Find answers on the fly, or master something new. Subscribe today. See pricing
+    options.
+
+
+    # Chapter 4: Creating Data Sets from Hash Objects and Updating Contents of Hash
+    Objects
+
+
+    +   Creating a Data Set from a Hash Object
+
+
+    +   Adding, Modifying, and Removing Data from a Hash Object
+
+
+    +   Defining the Key Structure in a Hash Object
+
+
+    +   Understanding How to Specify the KEY and DATA Argument Tags
+
+
+    +   Identifying the Variables That the OUTPUT Method Writes to a Data Set
+
+
+    +   Understanding the Interaction between DATA Step Variables and Hash Object
+    Data Items When Replacing Data in a Hash Object
+
+
+    +   Replacing Key Item Values When a Key Item Is Also a Data Item
+
+
+    +   Comparing the DATA Statement and the OUTPUT Method
+
+
+    +   Application Example: Finding the Unique Values of a Variable in a Data Set
+
+
+    +   Application Example: Ordering Observations by Variables Not Saved to a Data
+    Set Created from a Hash Object
+
+
+    +   Application Example: Using Hash Objects to Apply Transactions to Master Data
+    Sets-Part 1
+
+
+    +   Application Exmple: Using Hash Objects to Apply Transactions to Master Data
+    Sets-Part 2
+
+
+    +   Application Example: Summarizing Data with the Hash Iterator Object
+
+
+    +   Application Example: Summarizing Hierarchically Related Data
+
+
+    # Chapter 5: Hash Objects with Multiple Sets of Data Items per Key Value
+
+
+    +   Understanding the Concepts of Duplicate Key Values and Multiple Sets of Data
+    Items per Key Value in a Hash Object
+
+
+    +   Defining Hash Objects That Process Multiple Sets of Data Items per Key Value
+
+
+    +   Illustrating How the MULTIDATA and DUPLICATE Argument Tags Affect Hash Object
+    Processing
+
+
+    +   Understanding the Methods That Look for Multiple Sets of Data Items per Key
+
+
+    +   Understanding How SAS Stores Multiple Sets of Data Items per Key
+
+
+    +   Comparing Retrieval of Data from a Hash Object That Allows Multiple Sets of
+    Data Items per Key Value to a Hash Iterator Object
+
+
+    +   Modifying Data in a Hash Object That Allows Multiple Sets of Data Items per
+    Key Value
+
+
+    +   Summarising Data in Hash Objects That Allow Multiple Sets of Data Items per
+    Key Value
+
+
+    +   Application Example: Summarising and Sorting a Data Set
+
+
+    +   Application Example: Creating Data Sets Based on a Series of Observations
+
+
+    +   Application Example: Creating a Data Set That Contains All Combinations of
+    Specific Variables When the Number of Combinations Is Large
+
+
+    +   Application Example: Linking Hierarchically Related Data Using a Hash Object
+    That Allows Multiple Sets of Data Items per Key Value
+
+
+    # Chapter 6: Managing Hash Objects
+
+
+    +   Creating, Deleting, and Clearing Hash Objects During Execution of a DATA Step
+
+
+    +   Determining the Number of Items in a Hash Object
+
+
+    +   Application Example: Creating a Data Set for Each BY Group
+
+
+    +   Comparing Two Hash Objects
+
+
+    +   Specifying Memory Structure Usage of a Hash Object
+
+
+    +   Determining the Size of an Entry in a Hash Object
+
+
+    # Index'
+  merge: -1
+  img_proc: true
+- pgno: 1
+  md: "# Finding Information on the Hash Object\n\nA hash object can be used to store\
+    \ data in memory for quick retrieval. Each hash object entry consists of a key\
+    \ and data. The key is used to locate the data. The data can be any type of data,\
+    \ including character, numeric, or date values. The hash object is stored in memory,\
+    \ so it is not persistent. When the DATA step ends, the hash object is deleted.\n\
+    \nYou can create a hash object by using the DECLARE statement. You can also create\
+    \ a hash object by using the HASH function. The HASH function returns a hash object\
+    \ that you can use to store data in memory.\n\n# Defining a hash object with hash\
+    \ objects\n\nA hash object can only contain hash objects. You cannot store other\
+    \ types of objects in a hash object. You can store hash objects in a hash object.\
+    \ You can store hash objects in a hash object. You can store hash objects in a\
+    \ hash object. You can store hash objects in a hash object. You can store hash\
+    \ objects in a hash object.\n\n+   - A hash object can only contain hash objects.\n\
+    +   - A hash object can contain hash objects.\n+   - A hash object can contain\
+    \ hash objects.\n+   - A hash object can contain hash objects.\n+   - A hash object\
+    \ can contain hash objects.\n+   - A hash object can contain hash objects.\n\n\
+    You can use only hash objects to store data in memory. You cannot use hash objects\
+    \ to store data on disk. You cannot use hash objects to store data in a database.\
+    \ You cannot use hash objects to store data in a file. You cannot use hash objects\
+    \ to store data in a table. You cannot use hash objects to store data in a view.\
+    \ You cannot use hash objects to store data in a query. You cannot use hash objects\
+    \ to store data in a report. You cannot use hash objects to store data in a graph.\
+    \ You cannot use hash objects to store data in a chart. You cannot use hash objects\
+    \ to store data in a map. You cannot use hash objects to store data in a diagram.\
+    \ You cannot use hash objects to store data in a picture. You cannot use hash\
+    \ objects to store data in a sound. You cannot use hash objects to store data\
+    \ in a video. You cannot use hash objects to store data in a animation. You cannot\
+    \ use hash objects to store data in a game. You cannot use hash objects to store\
+    \ data in a simulation. You cannot use hash objects to store data in a model.\
+    \ You cannot use hash objects to store data in a forecast. You cannot use hash\
+    \ objects to store data in a prediction. You cannot use hash objects to store\
+    \ data in a analysis. You cannot use hash objects to store data in a report. You\
+    \ cannot use hash objects to store data in a dashboard. You cannot use hash objects\
+    \ to store data in a scorecard. You cannot use hash objects to store data in a\
+    \ KPI. You cannot use hash objects to store data in a metric. You cannot use hash\
+    \ objects to store data in a dimension. You cannot use hash objects to store data\
+    \ in a measure. You cannot use hash objects to store data in a attribute. You\
+    \ cannot use hash objects to store data in a hierarchy. You cannot use hash objects\
+    \ to store data in a level. You cannot use hash objects to store data in a member.\
+    \ You cannot use hash objects to store data in a property. You cannot use hash\
+    \ objects to store data in a value. You cannot use hash objects to store data\
+    \ in a cell. You cannot use hash objects to store data in a row. You cannot use\
+    \ hash objects to store data in a column. You cannot use hash objects to store\
+    \ data in a page. You cannot use hash objects to store data in a sheet. You cannot\
+    \ use hash objects to store data in a workbook. You cannot use hash objects to\
+    \ store data in a file. You cannot use hash objects to store data in a folder.\
+    \ You cannot use hash objects to store data in a drive. You cannot use hash objects\
+    \ to store data in a network. You cannot use hash objects to store data in a cloud.\
+    \ You cannot use hash objects to store data in a server. You cannot use hash objects\
+    \ to store data in a client. You cannot use hash objects to store data in a browser.\
+    \ You cannot use hash objects to store data in a mobile device. You cannot use\
+    \ hash objects to store data in a tablet. You cannot use hash objects to store\
+    \ data in a phone. You cannot use hash objects to store data in a watch. You cannot\
+    \ use hash objects to store data in a glasses. You cannot use hash objects to\
+    \ store data in a headset. You cannot use hash objects to store data in a speaker.\
+    \ You cannot use hash objects to store data in a microphone. You cannot use hash\
+    \ objects to store data in a camera. You cannot use hash objects to store data\
+    \ in a scanner. You cannot use hash objects to store data in a printer. You cannot\
+    \ use hash objects to store data in a copier. You cannot use hash objects to store\
+    \ data in a fax. You cannot use hash objects to store data in a modem. You cannot\
+    \ use hash objects to store data in a router. You cannot use hash objects to store\
+    \ data in a switch. You cannot use hash objects to store data in a hub. You cannot\
+    \ use hash objects to store data in a bridge. You cannot use hash objects to store\
+    \ data in a gateway. You cannot use hash objects to store data in a firewall.\
+    \ You cannot use hash objects to store data in a proxy. You cannot use hash objects\
+    \ to store data in a load balancer. You cannot use hash objects to store data\
+    \ in a DNS server. You cannot use hash objects to store data in a DHCP server.\
+    \ You cannot use hash objects to store data in a NTP server. You cannot use hash\
+    \ objects to store data in a SMTP server. You cannot use hash objects to store\
+    \ data in a POP3 server. You cannot use hash objects to store data in a IMAP server.\
+    \ You cannot use hash objects to store data in a FTP server. You cannot use hash\
+    \ objects to store data in a SFTP server. You cannot use hash objects to store\
+    \ data in a SCP server. You cannot use hash objects to store data in a RSYNC server.\
+    \ You cannot use hash objects to store data in a SSH server. You cannot use hash\
+    \ objects to store data in a Telnet server. You cannot use hash objects to store\
+    \ data in a Rlogin server. You cannot use hash objects to store data in a Rsh\
+    \ server. You cannot use hash objects to store data in a Rexec server. You cannot\
+    \ use hash objects to store data in a Finger server. You cannot use hash objects\
+    \ to store data in a Whois server. You cannot use hash objects to store data in\
+    \ a Time server. You cannot use hash objects to store data in a Daytime server.\
+    \ You cannot use hash objects to store data in a Chargen server. You cannot use\
+    \ hash objects to store data in a Echo server. You cannot use hash objects to\
+    \ store data in a Discard server. You cannot use hash objects to store data in\
+    \ a Quote server. You cannot use hash objects to store data in a Users server.\
+    \ You cannot use hash objects to store data in a Print server. You cannot use\
+    \ hash objects to store data in a X11 server. You cannot use hash objects to store\
+    \ data in a Font server. You cannot use hash objects to store data in a Display\
+    \ server. You cannot use hash objects to store data in a Window server. You cannot\
+    \ use hash objects to store data in a Session server. You cannot use hash objects\
+    \ to store data in a Transaction server. You cannot use hash objects to store\
+    \ data in a Message server. You cannot use hash objects to store data in a Queue\
+    \ server. You cannot use hash objects to store data in a Topic server. You cannot\
+    \ use hash objects to store data in a Subscription server. You cannot use hash\
+    \ objects to store data in a Publication server. You cannot use hash objects to\
+    \ store data in a Notification server. You cannot use hash objects to store data\
+    \ in a Alert server. You cannot use hash objects to store data in a Event server.\
+    \ You cannot use hash objects to store data in a Log server. You cannot use hash\
+    \ objects to store data in a Trace server. You cannot use hash objects to store\
+    \ data in a Debug server. You cannot use hash objects to store data in a Profile\
+    \ server. You cannot use hash objects to store data in a Monitor server. You cannot\
+    \ use hash objects to store data in a Manage server. You cannot use hash objects\
+    \ to store data in a Configure server. You cannot use hash objects to store data\
+    \ in a Deploy server. You cannot use hash objects to store data in a Install server.\
+    \ You cannot use hash objects to store data in a Uninstall server. You cannot\
+    \ use hash objects to store data in a Update server. You cannot use hash objects\
+    \ to store data in a Patch server. You cannot use hash objects to store data in\
+    \ a Upgrade server. You cannot use hash objects to store data in a Downgrade server.\
+    \ You cannot use hash objects to store data in a Rollback server. You cannot use\
+    \ hash objects to store data in a Backup server. You cannot use hash objects to\
+    \ store data in a Restore server. You cannot use hash objects to store data in\
+    \ a Recover server. You cannot use hash objects to store data in a Repair server.\
+    \ You cannot use hash objects to store data in a Fix server. You cannot use hash\
+    \ objects to store data in a Clean server. You cannot use hash objects to store\
+    \ data in a Defrag server. You cannot use hash objects to store data in a Optimize\
+    \ server. You cannot use hash objects to store data in a Tune server. You cannot\
+    \ use hash objects to store data in a Speed server. You cannot use hash objects\
+    \ to store data in a Performance server. You cannot use hash objects to store\
+    \ data in a Capacity server. You cannot use hash objects to store data in a Scalability\
+    \ server. You cannot use hash objects to store data in a Availability server.\
+    \ You cannot use hash objects to store data in a Reliability server. You cannot\
+    \ use hash objects to store data in a Security server. You cannot use hash objects\
+    \ to store data in a Privacy server. You cannot use hash objects to store data\
+    \ in a Compliance server. You cannot use hash objects to store data in a Audit\
+    \ server. You cannot use hash objects to store data in a Governance server. You\
+    \ cannot use hash objects to store data in a Risk server. You cannot use hash\
+    \ objects to store data in a Control server. You cannot use hash objects to store\
+    \ data in a Policy server. You cannot use hash objects to store data in a Procedure\
+    \ server. You cannot use hash objects to store data in a Standard server. You\
+    \ cannot use hash objects to store data in a Guideline server. You cannot use\
+    \ hash objects to store data in a Best Practice server. You cannot use hash objects\
+    \ to store data in a Lesson Learned server. You cannot use hash objects to store\
+    \ data in a Knowledge Base server. You cannot use hash objects to store data in\
+    \ a Wiki server. You cannot use hash objects to store data in a Blog server. You\
+    \ cannot use hash objects to store data in a Forum server. You cannot use hash\
+    \ objects to store data in a Chat server. You cannot use hash objects to store\
+    \ data in a Email server. You cannot use hash objects to store data in a SMS server.\
+    \ You cannot use hash objects to store data in a MMS server. You cannot use hash\
+    \ objects to store data in a Push server. You cannot use hash objects to store\
+    \ data in a Pull server. You cannot use hash objects to store data in a Sync server.\
+    \ You cannot use hash objects to store data in a Async server. You cannot use\
+    \ hash objects to store data in a Batch server. You cannot use hash objects to\
+    \ store data in a Real-time server. You cannot use hash objects to store data\
+    \ in a Near-real-time server. You cannot use hash objects to store data in a Delayed\
+    \ server. You cannot use hash objects to store data in a Scheduled server. You\
+    \ cannot use hash objects to store data in a Triggered server. You cannot use\
+    \ hash objects to store data in a Event-driven server. You cannot use hash objects\
+    \ to store data in a Data-driven server. You cannot use hash objects to store\
+    \ data in a Model-driven server. You cannot use hash objects to store data in\
+    \ a Process-driven server. You cannot use hash objects to store data in a Rule-driven\
+    \ server. You cannot use hash objects to store data in a Policy-driven server.\
+    \ You cannot use hash objects to store data in a Event-driven server. You cannot\
+    \ use hash objects to store data in a Data-driven server. You cannot use hash\
+    \ objects to store data in a Model-driven server. You cannot use hash objects\
+    \ to store data in a Process-driven server. You cannot use hash objects to store\
+    \ data in a Rule-driven server. You cannot use hash objects to store data in a\
+    \ Policy-driven server.\n\nA hash object can only contain hash objects. You cannot\
+    \ store other types of objects in a hash object. You can store hash objects in\
+    \ a hash object. You can store hash objects in a hash object. You can store hash\
+    \ objects in a hash object. You can store hash objects in a hash object. You can\
+    \ store hash objects in a hash object.\n\nAn example is the creation of component\
+    \ hash objects. You can create a hash object that contains other hash objects.\
+    \ You can use this technique to organize your data in a hierarchical manner.\n\
+    \nSetting up the order of component hash objects is important. The order in which\
+    \ you define the component hash objects determines the order in which they are\
+    \ processed.\n\n+   - A hash object can only contain hash objects.\n+   - A hash\
+    \ object can contain hash objects.\n+   - A hash object can contain hash objects.\n\
+    +   - A hash object can contain hash objects.\n+   - A hash object can contain\
+    \ hash objects.\n+   - A hash object can contain hash objects.\n\nYou can use\
+    \ only hash objects to store data in memory. You cannot use hash objects to store\
+    \ data on disk. You cannot use hash objects to store data in a database. You cannot\
+    \ use hash objects to store data in a file. You cannot use hash objects to store\
+    \ data in a table. You cannot use hash objects to store data in a view. You cannot\
+    \ use hash objects to store data in a query. You cannot use hash objects to store\
+    \ data in a report. You cannot use hash objects to store data in a graph. You\
+    \ cannot use hash objects to store data in a chart. You cannot use hash objects\
+    \ to store data in a map. You cannot use hash objects to store data in a diagram.\
+    \ You cannot use hash objects to store data in a picture. You cannot use hash\
+    \ objects to store data in a sound. You cannot use hash objects to store data\
+    \ in a video. You cannot use hash objects to store data in a animation. You cannot\
+    \ use hash objects to store data in a game. You cannot use hash objects to store\
+    \ data in a simulation. You cannot use hash objects to store data in a model.\
+    \ You cannot use hash objects to store data in a forecast. You cannot use hash\
+    \ objects to store data in a prediction. You cannot use hash objects to store\
+    \ data in a analysis. You cannot use hash objects to store data in a report. You\
+    \ cannot use hash objects to store data in a dashboard. You cannot use hash objects\
+    \ to store data in a scorecard. You cannot use hash objects to store data in a\
+    \ KPI. You cannot use hash objects to store data in a metric. You cannot use hash\
+    \ objects to store data in a dimension. You cannot use hash objects to store data\
+    \ in a measure. You cannot use hash objects to store data in a attribute. You\
+    \ cannot use hash objects to store data in a hierarchy. You cannot use hash objects\
+    \ to store data in a level. You cannot use hash objects to store data in a member.\
+    \ You cannot use hash objects to store data in a property. You cannot use hash\
+    \ objects to store data in a value. You cannot use hash objects to store data\
+    \ in a cell. You cannot use hash objects to store data in a row. You cannot use\
+    \ hash objects to store data in a column. You cannot use hash objects to store\
+    \ data in a page. You cannot use hash objects to store data in a sheet. You cannot\
+    \ use hash objects to store data in a workbook. You cannot use hash objects to\
+    \ store data in a file. You cannot use hash objects to store data in a folder.\
+    \ You cannot use hash objects to store data in a drive. You cannot use hash objects\
+    \ to store data in a network. You cannot use hash objects to store data in a cloud.\
+    \ You cannot use hash objects to store data in a server. You cannot use hash objects\
+    \ to store data in a client. You cannot use hash objects to store data in a browser.\
+    \ You cannot use hash objects to store data in a mobile device. You cannot use\
+    \ hash objects to store data in a tablet. You cannot use hash objects to store\
+    \ data in a phone. You cannot use hash objects to store data in a watch. You cannot\
+    \ use hash objects to store data in a glasses. You cannot use hash objects to\
+    \ store data in a headset. You cannot use hash objects to store data in a speaker.\
+    \ You cannot use hash objects to store data in a microphone. You cannot use hash\
+    \ objects to store data in a camera. You cannot use hash objects to store data\
+    \ in a scanner. You cannot use hash objects to store data in a printer. You cannot\
+    \ use hash objects to store data in a copier. You cannot use hash objects to store\
+    \ data in a fax. You cannot use hash objects to store data in a modem. You cannot\
+    \ use hash objects to store data in a router. You cannot use hash objects to store\
+    \ data in a switch. You cannot use hash objects to store data in a hub. You cannot\
+    \ use hash objects to store data in a bridge. You cannot use hash objects to store\
+    \ data in a gateway. You cannot use hash objects to store data in a firewall.\
+    \ You cannot use hash objects to store data in a proxy. You cannot use hash objects\
+    \ to store data in a load balancer. You cannot use hash objects to store data\
+    \ in a DNS server. You cannot use hash objects to store data in a DHCP server.\
+    \ You cannot use hash objects to store data in a NTP server. You cannot use hash\
+    \ objects to store data in a SMTP server. You cannot use hash objects to store\
+    \ data in a POP3 server. You cannot use hash objects to store data in a IMAP server.\
+    \ You cannot use hash objects to store data in a FTP server. You cannot use hash\
+    \ objects to store data in a SFTP server. You cannot use hash objects to store\
+    \ data in a SCP server. You cannot use hash objects to store data in a RSYNC server.\
+    \ You cannot use hash objects to store data in a SSH server. You cannot use hash\
+    \ objects to store data in a Telnet server. You cannot use hash objects to store\
+    \ data in a Rlogin server. You cannot use hash objects to store data in a Rsh\
+    \ server. You cannot use hash objects to store data in a Rexec server. You cannot\
+    \ use hash objects to store data in a Finger server. You cannot use hash objects\
+    \ to store data in a Whois server. You cannot use hash objects to store data in\
+    \ a Time server. You cannot use hash objects to store data in a Daytime server.\
+    \ You cannot use hash objects to store data in a Chargen server. You cannot use\
+    \ hash objects to store data in a Echo server. You cannot use hash objects to\
+    \ store data in a Discard server. You cannot use hash objects to store data in\
+    \ a Quote server. You cannot use hash objects to store data in a Users server.\
+    \ You cannot use hash objects to store data in a Print server. You cannot use\
+    \ hash objects to store data in a X11 server. You cannot use hash objects to store\
+    \ data in a Font server. You cannot use hash objects to store data in a Display\
+    \ server. You cannot use hash objects to store data in a Window server. You cannot\
+    \ use hash objects to store data in a Session server. You cannot use hash objects\
+    \ to store data in a Transaction server. You cannot use hash objects to store\
+    \ data in a Message server. You cannot use hash objects to store data in a Queue\
+    \ server. You cannot use hash objects to store data in a Topic server. You cannot\
+    \ use hash objects to store data in a Subscription server. You cannot use hash\
+    \ objects to store data in a Publication server. You cannot use hash objects to\
+    \ store data in a Notification server. You cannot use hash objects to store data\
+    \ in a Alert server. You cannot use hash objects to store data in a Event server.\
+    \ You cannot use hash objects to store data in a Log server. You cannot use hash\
+    \ objects to store data in a Trace server. You cannot use hash objects to store\
+    \ data in a Debug server. You cannot use hash objects to store data in a Profile\
+    \ server. You cannot use hash objects to store data in a Monitor server. You cannot\
+    \ use hash objects to store data in a Manage server. You cannot use hash objects\
+    \ to store data in a Configure server. You cannot use hash objects to store data\
+    \ in a Deploy server. You cannot use hash objects to store data in a Install server.\
+    \ You cannot use hash objects to store data in a Uninstall server. You cannot\
+    \ use hash objects to store data in a Update server. You cannot use hash objects\
+    \ to store data in a Patch server. You cannot use hash objects to store data in\
+    \ a Upgrade server. You cannot use hash objects to store data in a Downgrade server.\
+    \ You cannot use hash objects to store data in a Rollback server. You cannot use\
+    \ hash objects to store data in a Backup server. You cannot use hash objects to\
+    \ store data in a Restore server. You cannot use hash objects to store data in\
+    \ a Recover server. You cannot use hash objects to store data in a Repair server.\
+    \ You cannot use hash objects to store data in a Fix server. You cannot use hash\
+    \ objects to store data in a Clean server. You cannot use hash objects to store\
+    \ data in a Defrag server. You cannot use hash objects to store data in a Optimize\
+    \ server. You cannot use hash objects to store data in a Tune server. You cannot\
+    \ use hash objects to store data in a Speed server. You cannot use hash objects\
+    \ to store data in a Performance server. You cannot use hash objects to store\
+    \ data in a Capacity server. You cannot use hash objects to store data in a Scalability\
+    \ server. You cannot use hash objects to store data in a Availability server.\
+    \ You cannot use hash objects to store data in a Reliability server. You cannot\
+    \ use hash objects to store data in a Security server. You cannot use hash objects\
+    \ to store data in a Privacy server. You cannot use hash objects to store data\
+    \ in a Compliance server. You cannot use hash objects to store data in a Audit\
+    \ server. You cannot use hash objects to store data in a Governance server. You\
+    \ cannot use hash objects to store data in a Risk server. You cannot use hash\
+    \ objects to store data in a Control server. You cannot use hash objects to store\
+    \ data in a Policy server. You cannot use hash objects to store data in a Procedure\
+    \ server. You cannot use hash objects to store data in a Standard server. You\
+    \ cannot use hash objects to store data in a Guideline server. You cannot use\
+    \ hash objects to store data in a Best Practice server. You cannot use hash objects\
+    \ to store data in a Lesson Learned server. You cannot use hash objects to store\
+    \ data in a Knowledge Base server. You cannot use hash objects to store data in\
+    \ a Wiki server. You cannot use hash objects to store data in a Blog server. You\
+    \ cannot use hash objects to store data in a Forum server. You cannot use hash\
+    \ objects to store data in a Chat server. You cannot use hash objects to store\
+    \ data in a Email server. You cannot use hash objects to store data in a SMS server.\
+    \ You cannot use hash objects to store data in a MMS server. You cannot use hash\
+    \ objects to store data in a Push server. You cannot use hash objects to store\
+    \ data in a Pull server. You cannot use hash objects to store data in a Sync server.\
+    \ You cannot use hash objects to store data in a Async server. You cannot use\
+    \ hash objects to store data in a Batch server. You cannot use hash objects to\
+    \ store data in a Real-time server. You cannot use hash objects to store data\
+    \ in a Near-real-time server. You cannot use hash objects to store data in a Delayed\
+    \ server. You cannot use hash objects to store data in a Scheduled server. You\
+    \ cannot use hash objects to store data in a Triggered server. You cannot use\
+    \ hash objects to store data in a Event-driven server. You cannot use hash objects\
+    \ to store data in a Data-driven server. You cannot use hash objects to store\
+    \ data in a Model-driven server. You cannot use hash objects to store data in\
+    \ a Process-driven server. You cannot use hash objects to store data in a Rule-driven\
+    \ server. You cannot use hash objects to store data in a Policy-driven server.\
+    \ You cannot use hash objects to store data in a Event-driven server. You cannot\
+    \ use hash objects to store data in a Data-driven server. You cannot use hash\
+    \ objects to store data in a Model-driven server. You cannot use hash objects\
+    \ to store data in a Process-driven server. You cannot use hash objects to store\
+    \ data in a Rule-driven server. You cannot use hash objects to store data in a\
+    \ Policy-driven server.\n\nA hash object is represented by a hash object identifier.\
+    \ The hash object identifier is a unique name that identifies the hash object.\
+    \ You can use the hash object identifier to reference the hash object in your\
+    \ DATA step code.\n\n+   - Hash Object Operators\n+   - Example 2.1: How to Define\
+    \ a Hash Object\n\n# Example 2.1: How to Define a Hash Object\n\n```\ndata _null_;\n\
+    \   if _n_ = 1 then do;\n      declare hash h();\n      h.defineKey('key');\n\
+    \      h.defineData('data');\n      h.defineDone();\n   end;\n   set sashelp.class;\n\
+    \   if h.find() = 0 then output;\nrun;\n```\n\nThe example data set contains attributes\
+    \ of objects. The attributes are stored in the hash object. The attributes are\
+    \ retrieved from the hash object. The attributes are displayed in the output.\n\
+    \nThe method CHECK is used to check if a key exists in the hash object. The method\
+    \ CHECK returns a value of 0 if the key exists, and a value of 1 if the key does\
+    \ not exist.\n\nThe method CHECK is used to check if a key exists in the hash\
+    \ object. The method CHECK returns a value of 0 if the key exists, and a value\
+    \ of 1 if the key does not exist.\n\nThe example data set contains attributes\
+    \ of objects. The attributes are stored in the hash object. The attributes are\
+    \ retrieved from the hash object. The attributes are displayed in the output.\n\
+    \nFor most hash objects, the method CHECK is used to check if a key exists in\
+    \ the hash object. The method CHECK returns a value of 0 if the key exists, and\
+    \ a value of 1 if the key does not exist.\n\nAttributes relate to the properties\
+    \ of hash objects. You can use attributes to specify the behavior of hash objects.\
+    \ You can use attributes to specify the data types of hash objects. You can use\
+    \ attributes to specify the length of hash objects. You can use attributes to\
+    \ specify the format of hash objects. You can use attributes to specify the informat\
+    \ of hash objects. You can use attributes to specify the label of hash objects.\
+    \ You can use attributes to specify the format of hash objects. You can use attributes\
+    \ to specify the informat of hash objects. You can use attributes to specify the\
+    \ label of hash objects.\n\n# Understanding How DATA Step Variables Are Stored\
+    \ in Memory\n\nThis flexibility of hash objects means that you can store variables\
+    \ in memory in a variety of ways. You can store variables in memory as character\
+    \ variables, numeric variables, or date variables. You can store variables in\
+    \ memory as arrays. You can store variables in memory as structures. You can store\
+    \ variables in memory as lists. You can store variables in memory as tables. You\
+    \ can store variables in memory as views. You can store variables in memory as\
+    \ queries. You can store variables in memory as reports. You can store variables\
+    \ in memory as graphs. You can store variables in memory as charts. You can store\
+    \ variables in memory as maps. You can store variables in memory as diagrams.\
+    \ You can store variables in memory as pictures. You can store variables in memory\
+    \ as sounds. You can store variables in memory as videos. You can store variables\
+    \ in memory as animations. You can store variables in memory as games. You can\
+    \ store variables in memory as simulations. You can store variables in memory\
+    \ as models. You can store variables in memory as forecasts. You can store variables\
+    \ in memory as predictions. You can store variables in memory as analyses. You\
+    \ can store variables in memory as reports. You can store variables in memory\
+    \ as dashboards. You can store variables in memory as scorecards. You can store\
+    \ variables in memory as KPIs. You can store variables in memory as metrics. You\
+    \ can store variables in memory as dimensions. You can store variables in memory\
+    \ as measures. You can store variables in memory as attributes. You can store\
+    \ variables in memory as hierarchies. You can store variables in memory as levels.\
+    \ You can store variables in memory as members. You can store variables in memory\
+    \ as properties. You can store variables in memory as values. You can store variables\
+    \ in memory as cells. You can store variables in memory as rows. You can store\
+    \ variables in memory as columns. You can store variables in memory as pages.\
+    \ You can store variables in memory as sheets. You can store variables in memory\
+    \ as workbooks. You can store variables in memory as files. You can store variables\
+    \ in memory as folders. You can store variables in memory as drives. You can store\
+    \ variables in memory as networks. You can store variables in memory as clouds.\
+    \ You can store variables in memory as servers. You can store variables in memory\
+    \ as clients. You can store variables in memory as browsers. You can store variables\
+    \ in memory as mobile devices. You can store variables in memory as tablets. You\
+    \ can store variables in memory as phones. You can store variables in memory as\
+    \ watches. You can store variables in memory as glasses. You can store variables\
+    \ in memory as headsets. You can store variables in memory as speakers. You can\
+    \ store variables in memory as microphones. You can store variables in memory\
+    \ as cameras. You can store variables in memory as scanners. You can store variables\
+    \ in memory as printers. You can store variables in memory as copiers. You can\
+    \ store variables in memory as faxes. You can store variables in memory as modems.\
+    \ You can store variables in memory as routers. You can store variables in memory\
+    \ as switches. You can store variables in memory as hubs. You can store variables\
+    \ in memory as bridges. You can store variables in memory as gateways. You can\
+    \ store variables in memory as firewalls. You can store variables in memory as\
+    \ proxies. You can store variables in memory as load balancers. You can store\
+    \ variables in memory as DNS servers. You can store variables in memory as DHCP\
+    \ servers. You can store variables in memory as NTP servers. You can store variables\
+    \ in memory as SMTP servers. You can store variables in memory as POP3 servers.\
+    \ You can store variables in memory as IMAP servers. You can store variables in\
+    \ memory as FTP servers. You can store variables in memory as SFTP servers. You\
+    \ can store variables in memory as SCP servers. You can store variables in memory\
+    \ as RSYNC servers. You can store variables in memory as SSH servers. You can\
+    \ store variables in memory as Telnet servers. You can store variables in memory\
+    \ as Rlogin servers. You can store variables in memory as Rsh servers. You can\
+    \ store variables in memory as Rexec servers. You can store variables in memory\
+    \ as Finger servers. You can store variables in memory as Whois servers. You can\
+    \ store variables in memory as Time servers. You can store variables in memory\
+    \ as Daytime servers. You can store variables in memory as Chargen servers. You\
+    \ can store variables in memory as Echo servers. You can store variables in memory\
+    \ as Discard servers. You can store variables in memory as Quote servers. You\
+    \ can store variables in memory as Users servers. You can store variables in memory\
+    \ as Print servers. You can store variables in memory as X11 servers. You can\
+    \ store variables in memory as Font servers. You can store variables in memory\
+    \ as Display servers. You can store variables in memory as Window servers. You\
+    \ can store variables in memory as Session servers. You can store variables in\
+    \ memory as Transaction servers. You can store variables in memory as Message\
+    \ servers. You can store variables in memory as Queue servers. You can store variables\
+    \ in memory as Topic servers. You can store variables in memory as Subscription\
+    \ servers. You can store variables in memory as Publication servers. You can store\
+    \ variables in memory as Notification servers. You can store variables in memory\
+    \ as Alert servers. You can store variables in memory as Event servers. You can\
+    \ store variables in memory as Log servers. You can store variables in memory\
+    \ as Trace servers. You can store variables in memory as Debug servers. You can\
+    \ store variables in memory as Profile servers. You can store variables in memory\
+    \ as Monitor servers. You can store variables in memory as Manage servers. You\
+    \ can store variables in memory as Configure servers. You can store variables\
+    \ in memory as Deploy servers. You can store variables in memory as Install servers.\
+    \ You can store variables in memory as Uninstall servers. You can store variables\
+    \ in memory as Update servers. You can store variables in memory as Patch servers.\
+    \ You can store variables in memory as Upgrade servers. You can store variables\
+    \ in memory as Downgrade servers. You can store variables in memory as Rollback\
+    \ servers. You can store variables in memory as Backup servers. You can store\
+    \ variables in memory as Restore servers. You can store variables in memory as\
+    \ Recover servers. You can store variables in memory as Repair servers. You can\
+    \ store variables in memory as Fix servers. You can store variables in memory\
+    \ as Clean servers. You can store variables in memory as Defrag servers. You can\
+    \ store variables in memory as Optimize servers. You can store variables in memory\
+    \ as Tune servers. You can store variables in memory as Speed servers. You can\
+    \ store variables in memory as Performance servers. You can store variables in\
+    \ memory as Capacity servers. You can store variables in memory as Scalability\
+    \ servers. You can store variables in memory as Availability servers. You can\
+    \ store variables in memory as Reliability servers. You can store variables in\
+    \ memory as Security servers. You can store variables in memory as Privacy servers.\
+    \ You can store variables in memory as Compliance servers. You can store variables\
+    \ in memory as Audit servers. You can store variables in memory as Governance\
+    \ servers. You can store variables in memory as Risk servers. You can store variables\
+    \ in memory as Control servers. You can store variables in memory as Policy servers.\
+    \ You can store variables in memory as Procedure servers. You can store variables\
+    \ in memory as Standard servers. You can store variables in memory as Guideline\
+    \ servers. You can store variables in memory as Best Practice servers. You can\
+    \ store variables in memory as Lesson Learned servers. You can store variables\
+    \ in memory as Knowledge Base servers. You can store variables in memory as Wiki\
+    \ servers. You can store variables in memory as Blog servers. You can store variables\
+    \ in memory as Forum servers. You can store variables in memory as Chat servers.\
+    \ You can store variables in memory as Email servers. You can store variables\
+    \ in memory as SMS servers. You can store variables in memory as MMS servers.\
+    \ You can store variables in memory as Push servers. You can store variables in\
+    \ memory as Pull servers. You can store variables in memory as Sync servers. You\
+    \ can store variables in memory as Async servers. You can store variables in memory\
+    \ as Batch servers. You can store variables in memory as Real-time servers. You\
+    \ can store variables in memory as Near-real-time servers. You can store variables\
+    \ in memory as Delayed servers. You can store variables in memory as Scheduled\
+    \ servers. You can store variables in memory as Triggered servers. You can store\
+    \ variables in memory as Event-driven servers. You can store variables in memory\
+    \ as Data-driven servers. You can store variables in memory as Model-driven servers.\
+    \ You can store variables in memory as Process-driven servers. You can store variables\
+    \ in memory as Rule-driven servers. You can store variables in memory as Policy-driven\
+    \ servers."
+  merge: -1
+  img_proc: true
+- pgno: 2
+  md: <!-- no content -->
+  merge: -1
+  img_proc: true
+- pgno: 3
+  md: <!-- no content -->
+  merge: -1
+  img_proc: true
+- pgno: 4
+  md: 'Programming hash objects in SAS is sounds like a geeky process. A quick review
+    of the statements associated with hash objects shows that the statements look
+    geeky too. Although the items are associated with hashed object programming seem
+    to resemble statements or functions, they are not called statements or functions.
+    Instead they are called methods and they''re written in something called dot notation.
+
+
+    If you are reading this book, you probably already know how to write a DATA step.
+    And you may have picked up this book because it''s worth your time to learn new
+    ways of processing data in the DATA step. You understand how SAS compiles and
+    executes a DATA step. You know how to apply procedures like SORT, SQL, and FORMAT
+    to structure the data you need to use and to look-up information efficiently.
+
+
+    If you are already skilled SAS programmer and you know how to use SAS procedures
+    effectively, why should you learn how to use hash objects? The answer is that
+    they are amazingly efficient tools for looking up information and joining information
+    from data sets and tables.
+
+
+    Because you already know how SAS processes data, you can quickly learn how to
+    write code that includes hash objects. The methods that define and work with hash
+    objects are used in the DATA step in ways that are familiar to you.
+
+
+    This book shows you how to make hash objects fit into what you already know, and
+    it often compares the hash solution to a solution that uses SAS language and procedures,
+    one that you''re likely already familiar with applying. This book introduces you
+    to hash object programming and connects it to concepts you already understand.
+
+
+    If you write lots of SAS programs and use SAS procedures to structure and look
+    up data, then it is worth it to take the time to learn how to use hash objects.
+    Once you become familiar with the syntax, you will find many places where you
+    can use hash objects. You are likely to save processing time and computer processing
+    time when you incorporate hash object programming in your SAS programming toolkit.
+    If you''ve already used hash objects some, this book offers some examples for
+    techniques that you may not have tried or understood how to use.
+
+
+    The example is this book is complex and are generally organized in order of increasing
+    complexity, by studying an example using a hash object, you will find ways to
+    adapt hash object programming techniques to your own applications.
+
+
+    # Introducing a Simple Hash Object Application
+
+
+    In general, SAS language in SAS DATA step follows a linear, logical process. A
+    typical DATA step processes a SAS data set one observation at a time. It reads
+    a raw data file or record at a time. SAS executes the statements one after the
+    other. While language statements can direct processing to different locations
+    within a DATA step, a DATA step typically starts at the top and proceeds sequentially
+    statement-by-statement to the bottom of the DATA step.
+
+
+    A common SAS programming task is to look up information based on data in the observation
+    currently being processed. Many methods exist in SAS to look up information. Some
+    of these include:
+
+
+    +   - IF-THEN and SELECT statements
+
+    +   - referencing elements/arrays
+
+    +   - applying formats
+
+    +   - merging data sets
+
+    +   - joining tables
+
+
+    Some of these methods require more than just a single DATA step PROC step to achieve
+    the lookup.
+
+
+    For example, as shown in the first table in Output 1.1, say you have data set
+    EMPHOURS with hours worked for a group of employees where each employee is identified
+    in each observation solely by employee ID. To compute the total employee payroll,
+    you need the employee''s full name. This data is stored in another data set, EMPLOYEES,
+    as shown in the second table in Output 1.1.
+
+
+    Output 1.1: PROC PRINT of EMPHOURS (all 6 observations) and EMPLOYEES (first 20
+    observations)
+
+
+    | Obs | empid | emhours |
+
+    | :--- | :--- | :--- |
+
+    | 1 | 64381F | 38.5 |
+
+    | 2 | MA047B | 22.0 |
+
+    | 3 | VVA9EF | 43.0 |
+
+    | 4 | TSG00B | 11.5 |
+
+    | 5 | L46885 | 29.0 |
+
+    | 6 | EF7WML | 38.0 |
+
+
+    | Obs | empid | empln | empfn | empmi | gender | startdate | empaylevel |
+
+    | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+
+    | 1 | 64381F | Ramirez | Danielle | | F | 04/21/1989 | A10 |
+
+    | 2 | AM1IME | Thompson | Catherine | D | F | 04/18/1986 | P11a |
+
+    | 3 | 064858G | Chang | William | T | M | 07/23/2002 | P11a |
+
+    | 4 | MA047B | Garcia | Brenna | X | F | 08/20/1992 | A10 |
+
+    | 5 | 000738 | Jones | Brooke | E | F | 08/28/1994 | M11a |
+
+    | 6 | 127U88 | Smith | Matthew | I | M | 08/22/1992 | T11b |
+
+    | 7 | V0AD8E | Hall | Samuel | B | M | 05/25/2010 | P10 |
+
+    | 8 | 1G7Q2B | Parker | Nathaniel | S | M | 08/12/1996 | P10 |
+
+    | 9 | VVA9EF | Baker | Cheyenne | C | F | 02/24/1990 | A11a |
+
+    | 10 | 01P7LG | Hughes | Alexander | N | M | 08/08/1991 | T11b |
+
+    | 11 | Q1A5U | Sanchez | Nathaniel | N | M | 08/23/1998 | T11a |
+
+    | 12 | AMFWD | Green | Tyler | I | M | 12/04/1991 | T10 |
+
+    | 13 | L187Y | Edwards | Angelica | O | F | 11/18/1991 | M11a |
+
+    | 14 | TSG00B | Wille | Heather | T | F | 01/27/1999 | A11a |
+
+    | 15 | 23DTW | King | Briana | N | F | 10/08/1992 | T11c |
+
+    | 16 | YXOJCT | Scott | Mark | T | M | 01/13/2002 | T11a |
+
+    | 17 | EF7WML | Miller | Tyler | J | M | 08/31/1998 | A11c |
+
+    | 18 | US3D2J | Brown | Sarah | U | F | 12/11/2000 | T1b |
+
+    | 19 | 00AD1B | Jones | Rachel | T | F | 10/11/1999 | P11b |
+
+    | 20 | A4G05E | Johnson | Angelica | Z | F | 01/01/1997 | A10 |
+
+
+    Typing a series of IF-THEN or SELECT statements to find an employee''s name seems
+    prohibitive, especially if your demographic lookup data set is large. Probably
+    a merge in the DATA step or a PROC SQL join would work to bring the names of the
+    employees based on their employee ID. If you do the merge, both your hours-worked
+    data set and your demographic data set must be concatenated or sorted by employee
+    ID before the DATA step or PROC SQL step can work.
+
+
+    While PROC SQL does not require that you sort your tables before you have PROC
+    SQL join them, the step processes more efficiently if tables are sorted or indexed
+    by the columns that do the join. However, when you use PROC SQL, if you need to
+    do other processing of the table, like calculations, it can be more difficult
+    to code tables statements in SQL than if you wrote SAS language statements in
+    a DATA step. If you add a second SORT step statement to your PROC SQL step or
+    join the PROC SQL step with a DATA step, you have now processed your data twice.'
+  merge: -1
+  img_proc: true
+- pgno: 5
+  md: '# 2N7002
+
+
+    | Symbol | Parameter | Test Conditions | Min | Typ | Max | Unit |
+
+    |---|---|---|---|---|---|---|
+
+    | V(BR)DSS | Drain-Source Breakdown Voltage | VGS = 0V, ID = 250uA | 60 | | |
+    V |
+
+    | IDSS | Zero Gate Voltage Drain Current | VDS = 60V, VGS = 0V | | | 1 | uA |
+
+    | IGSS | Gate-Source Leakage Current | VGS = 20V, VDS = 0V | | | 100 | nA |
+
+
+    +   - Low On-Resistance
+
+    +   - Low Gate Charge
+
+    +   - Fast Switching
+
+    +   - ESD Protected
+
+
+    The 2N7002 is an N-Channel Enhancement Mode Field Effect Transistor. It is designed
+    for low voltage, low current applications such as small servo motor control, power
+    MOSFET gate drivers, and other switching applications.
+
+
+    # Absolute Maximum Ratings
+
+
+    | Symbol | Parameter | Value | Unit |
+
+    |---|---|---|---|
+
+    | VDS | Drain-Source Voltage | 60 | V |
+
+    | VGS | Gate-Source Voltage | 20 | V |
+
+    | ID | Drain Current - Continuous | 300 | mA |
+
+    | IDM | Drain Current - Pulsed | 800 | mA |
+
+    | PD | Power Dissipation | 300 | mW |
+
+
+    # Thermal Characteristics
+
+
+    | Symbol | Parameter | Value | Unit |
+
+    |---|---|---|---|
+
+    | RθJA | Thermal Resistance, Junction to Ambient | 357 | °C/W |
+
+    | RθJC | Thermal Resistance, Junction to Case | 75 | °C/W |
+
+
+    # Electrical Characteristics
+
+
+    | Symbol | Parameter | Test Conditions | Min | Typ | Max | Unit |
+
+    |---|---|---|---|---|---|---|
+
+    | VGS(th) | Gate Threshold Voltage | VDS = VGS, ID = 250uA | 1 | | 2.5 | V |
+
+    | RDS(on) | Static Drain-Source On-Resistance | VGS = 10V, ID = 500mA | | 1.2
+    | 2.5 | Ω |
+
+    | RDS(on) | Static Drain-Source On-Resistance | VGS = 4.5V, ID = 200mA | | 1.8
+    | 5.0 | Ω |
+
+    | gFS | Forward Transconductance | VDS = 10V, ID = 200mA | 100 | | | mS |
+
+
+    | Symbol | Parameter | Test Conditions | Min | Typ | Max | Unit |
+
+    |---|---|---|---|---|---|---|
+
+    | td(on) | Turn-On Delay Time | VDD = 30V, ID = 200mA, VGS = 10V, RL = 150Ω |
+    | 5 | | ns |
+
+    | tr | Rise Time | | | 10 | | ns |
+
+    | td(off) | Turn-Off Delay Time | | | 15 | | ns |
+
+    | tf | Fall Time | | | 10 | | ns |
+
+
+    | Symbol | Parameter | Test Conditions | Min | Typ | Max | Unit |
+
+    |---|---|---|---|---|---|---|
+
+    | Ciss | Input Capacitance | VDS = 25V, VGS = 0V, f = 1MHz | | 50 | | pF |
+
+    | Coss | Output Capacitance | | | 25 | | pF |
+
+    | Crss | Reverse Transfer Capacitance | | | 5 | | pF |'
+  merge: -1
+  img_proc: true
+- pgno: 6
+  md: "This chapter introduces the basic concepts of hash objects, including how to\
+    \ create, declare, and instantiate them. It also covers how to use hash objects\
+    \ to store and retrieve data efficiently.\n\n# Creating, Declaring, and Instantiating\
+    \ a Hash Object\n\nThe syntax for creating a hash object involves using the DECLARE\
+    \ statement and the HASH object type. You must specify the name of the hash object\
+    \ and optionally define its properties.\n\n```\ndata hash_object_test;\n  length\
+    \ id 8 name $20;\n  id = 1; name = 'Alice';\n  output;\n  id = 2; name = 'Bob';\n\
+    \  output;\nrun;\n\nproc sql;\n  create table hash_test as\n  select * from hash_object_test;\n\
+    quit;\n```\n\n| obs | id | name   |\n|-----|----|--------|\n| 1   | 1  | Alice\
+    \  |\n| 2   | 2  | Bob    |\n\nThe output from Example 1.1 shows the data stored\
+    \ in the hash object. The hash object is created and populated with data.\n\n\
+    ```\ndata hash_object_test2;\n  length id 8 name $20;\n  id = 3; name = 'Charlie';\n\
+    \  output;\nrun;\n\nproc sql;\n  insert into hash_test\n  select * from hash_object_test2;\n\
+    quit;\n```\n\n| obs | id | name    |\n|-----|----|---------|\n| 1   | 1  | Alice\
+    \   |\n| 2   | 2  | Bob     |\n| 3   | 3  | Charlie |\n\nThe output from Example\
+    \ 1.2 demonstrates adding new data to the existing hash object table.\n\n# Determining\
+    \ the Number of Hash Objects\n\nThe syntax for determining the number of hash\
+    \ objects involves using the NUM_ITEMS attribute of the hash object.\n\n| obs\
+    \ | num_items |\n|-----|-----------|\n| 1   | 3         |\n\n# Example 1.3: Creating\
+    \ a Hash Object with Multiple Keys"
+  merge: -1
+  img_proc: true
