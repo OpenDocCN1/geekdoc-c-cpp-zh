@@ -2097,6 +2097,7 @@
 +   [SAS 认证准备指南：SAS 9 的高级编程 第三版](docs/sas-certification-prep-guide-advanced-programming-for-sas-9-/README.md)
 +   [SAS 认证备考指南：SAS 9 基础编程](docs/sas-certification-prep-guide-base-programming-for-sas-9/README.md)
 +   [SAS 认证备考指南：SAS 9 基础编程，第三版](docs/sas-certification-prep-guide-base-programming-for-sas-9-thir/README.md)
++   [SAS 认证预备指南：SAS 9 的 Base 编程 [第5版]](docs/sas-certification-prep-guide-base-programming-for-sas9-5th-e/README.md)
 +   [SAS 认证专家备考指南：使用 SAS 9.4 基础编程](docs/sas-certified-specialist-prep-guide-base-programming-using-s/README.md)
 +   [SAS 核心：精通数据分析 SAS 战](docs/sas-essentials-mastering-sas-for-data-analytics/README.md)
 +   [SAS 函数示例 第2版](docs/sas-functions-by-example-2nd-edition/README.md)
