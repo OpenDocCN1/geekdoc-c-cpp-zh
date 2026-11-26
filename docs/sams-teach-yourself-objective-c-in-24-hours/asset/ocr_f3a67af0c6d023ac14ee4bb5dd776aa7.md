@@ -1,0 +1,1 @@
+Browse the sample code on developer.apple.com. You can download each project, but you can also browse them online. Do not worry about the functionality, but just explore the interface files to see how classes are declared. After you have looked at several of the samples, you should start to see the patterns of class declaration.

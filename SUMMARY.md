@@ -2079,6 +2079,7 @@
 +   [Sams 每天一小时学会 C 编程](docs/sams-teach-yourself-c-programming-in-one-hour-a-day/README.md)
 +   [Sams 24 小时自学 HTML 和 CSS（包含新的 HTML 5 内容）第 8 版](docs/sams-teach-yourself-html-and-css-in-24-hours-includes-new-ht/README.md)
 +   [Sams 学 HTML, CSS 和 JavaScript 全合指南](docs/sams-teach-yourself-html-css-and-javascript-all-in-one-gal-z/README.md)
++   [Objective-C 24小时自学教程](docs/sams-teach-yourself-objective-c-in-24-hours/README.md)
 +   [Sams 自学 PHP、MySQL® 和 Apache 全合一，第五版 (Chris Mathews 系列)](docs/sams-teach-yourself-php-mysql-and-apache-all-in-one-fifth-ed/README.md)
 +   [Sams 自学 Visual C# 2010 24小时完全入门指南](docs/sams-teach-yourself-visual-c-2010-complete-starter-kit-in-24/README.md)
 +   [Sams 自学 Visual C# 2010 24 小时教程：完整入门套件（Sams 24 小时自学系列）](docs/sams-teach-yourself-visual-c-2010-in-24-hours-complete-start/README.md)

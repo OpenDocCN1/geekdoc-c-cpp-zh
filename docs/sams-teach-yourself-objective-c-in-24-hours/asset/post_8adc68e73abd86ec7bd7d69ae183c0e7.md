@@ -1,0 +1,354 @@
+
+## G
+
+- garbage collection, 222
+- GCD (Grand Central Dispatch), 285-286
+- getReturnValue method, 174-175
+- Git, 11, 50-56
+  - discarding changes, 56
+  - history of, 48
+  - remote repositories, 58-60
+  - tracking changes, 51-55
+- global concurrent dispatch queues, 288-289
+- Grand Central Dispatch (GCD), 285-286
+- groups of classes, 180-182
+
+## H
+
+- H files, 33, 66, 70-71
+- headers
+  - action headers, 159
+  - .h files, 70-71
+  - precompiled header files (.pch), 319
+  - prefix headers, 67-69
+- heap, copying blocks to, 269
+- hiding
+  - associative references in declared property, 253
+  - methods, 29
+- history of Git, 48
+- history of Objective-C, 7-8, 249-250
+- hyphen (-), 142
+
+## I
+
+- IBAction, 159
+- IBOutlet, 137
+- id data type, 114-117, 129
+- id variable, 35
+- identifying exceptions, 275-278
+- if statements, 315
+- #ifdef directive, 67
+- #ifndef directive, 67
+- Imageset folder, 318
+- Images.xcassets folder, 318
+- @implementation directive, 74
+- implementation files, defining classes in
+  - CurrencyConverter, 190-191
+  - convertCurrency: method, 191-193
+  - convertUnits: method, 193
+  - init methods, 200-202
+  - method implementation, 197-200
+  - Testbed app, 193-196
+- Implementing
+  - concurrency, 284
+  - methods, 194-200
+  - object-oriented programming, 21-22
+  - properties, 138-139
+  - selectors, 170-171
+- #import directive, 68-69
+- #include directive, 68
+- informal protocols, 246
+- inheritance, 29-30
+- init methods, 38, 200-202
+- initializers, 37-38
+- Initializing objects, 37-38
+- initWithBool method, 142
+- initWithFactor method, 201
+- inline function pointers, 261
+- instance methods, versus class methods, 142-143
+- Instance variables
+  - associative references
+    - compared to properties, 127
+    - creating for CurrencyConverter with class name, 117-119
+    - with id, 114-117
+    - with superclass name, 119-123
+  - declaring
+    - explained, 107, 111
+    - legacy instance variable declarations, 138
+    - visibility, 123
+- instances
+  - overview, 25
+  - testing whether instance can respond to selector, 175-176
+- instancesRespondToSelector method, 176
+- instanceType keyword, 36
+- instantiating classes, 111-112
+  - ARC (automatic reference counting), 113
+  - choosing context, 112-114
+  - placing class instances in context, 112
+- Instruments, 310
+- Interface Builder, selectors with, 171
+- @interface directive, 74
+- interprocess communication
+  - (IPC), 182
+- invocationWithMethodSignature method, 172
+- invoke method, 175
+- invokeWithTarget method, 175
+- invoking NSInvocation object, 175
+- iOS developer program, 9-10
+- iOS projects
+  - actions
+  - building projects with, 155-157
+  - OS X versus iOS, 159-161
+  - iOS archives, creating, 324
+  - project files, 65-66
+  - structure of, 64
+  - testbed apps
+    - adding text fields, 82-84
+    - building, 78
+    - connecting text fields to code, 89-91
+    - creating, 193-196
+    - message syntax, 94-95
+    - sending messages to text fields, 92-94
+- IPC (interprocess communication), 182
+- iterating through arrays, 206
+- ivars. See instance variables
+
+## J-K
+
+- Jobs, Steve, 7
+- Kay, Alan, 165
+- Kernighan, Brian W., 24
+- keyEnumerator method, 215
+- keys
+  - instanceType, 36
+  - strong, 226
+  - unsafe_unretained, 227
+  - weak, 226
+
+## L
+
+- language services, 182
+- LaunchImage.launchImage folder, 318
+- layers (frameworks), 23-24
+- legacy instance variable declarations, 138
+- __LINE__ macro, 295
+- literals, creating collections with, 212
+- localization, .lproj files, 318
+- locks, synchronizing with, 287
+- logs
+  - NSLog, 295-297
+  - overview, 293-294
+  - troubleshooting with, 294
+  - viewing, 294
+- loops, for loops, 298-302
+- Love, Tom, 7, 165, 179
+- .lproj files, 318
+
+## M
+
+- .m files, 33, 66, 71-73
+- Mac archives, creating, 322-323
+- Mac OS developer program, 9-10
+- macro definition directive, 66-67
+- macros, logging, 295
+- main.m file, 69-70
+- managing memory. See memory management
+- manual reference counting, 222-225
+- membership categories (developer program), 9-10
+- membership in collections, testing, 217
+- memory leaks, 306, 310
+- memory management
+  - autoreleasing variables, 228
+  - blocks, copying to heap, 269
+  - garbage collection, 222
+  - for objects, 132
+  - overview, 221-222
+  - reference counting
+    - ARC (automatic reference counting), 225-227
+    - explained, 222
+    - manual reference counting, 222-225
+    - variable qualifiers, 227
+  - memory utilization, monitoring, 307-308
+- messages
+  - accessing properties with, 133
+  - adding to breakpoints, 298-300
+  - color, setting, 92-94
+  - message syntax, 94-95
+  - nesting, 36
+  - overview, 33, 165-166
+  - receivers, 166
+  - release, 224
+  - retain, 224, 228
+  - selectors
+    - creating from string, 169-170
+    - creating with @selector, 169
+    - implementing, 170-171
+    - with Interface Builder, 171
+    - overview, 166
+    - performSelector, 169-171
+    - SEL data type, 168-169
+    - setting, 174
+    - testing whether instance can respond to selector, 175-176
+    - sending to text fields, 92-94
+    - signatures, creating, 172
+    - simple example, 33-34
+    - structure of, 92
+- methods. See also functions; protocols
+  - accessors
+    - creating with @synthesize, 138
+    - overview, 28, 136, 226
+  - actions, 107
+  - addObserver, 186
+  - addObserverForName, 186
+  - allObjects, 215
+  - alloc, 35, 37-38, 113
+  - anyObject, 218
+  - applicationDidFinishLaunchingWithOptions, 201
+  - arrayWithArray, 210
+  - arrayWithContentsOfFile, 213
+  - arrayWithContentsOfURL, 213
+  - arrayWithObject, 210
+  - calculate, 133
+  - class methods, 35
+  - class methods versus instance methods, 142-143
+  - containsObject, 215
+  - convertCurrency, 191-193
+  - convertUnits, 193, 201
+  - convertUnits:withFactor:, 194-200
+  - dealloc, 113, 223
+  - declaring, 34, 143
+    - arguments, 145
+    - method names, 144-145
+    - return values, 143-144, 146-147
+    - writing method declarations, 146
+  - description, 104
+  - dictionaryWithContentsOfFile, 214
+  - dictionaryWithContentsOfURL, 214
+  - dictionaryWithDictionary, 210
+  - dictionaryWithObject, 212
+  - dictionaryWithObjects, 212
+  - didFinishLaunchingWithOptions, 244, 262
+  - draw, 104
+  - enumerateKeysAndObjectsUsingBlock, 260, 268
+  - enumerateLinesUsingBlock, 260, 267-268
+  - enumerateObjectsUsingBlock, 260, 268
+  - exceptionWithName, 278
+  - getReturnValue, 174-175
+  - hiding, 29
+  - implementing, 194-200
+  - init methods, 38, 200-202
+  - initWithBool, 142
+  - initWithFactor, 201
+  - instancesRespondToSelector, 176
+  - invocationWithMethodSignature, 172
+  - invoke, 175
+  - invokeWithTarget, 175
+  - keyEnumerator, 215
+  - nextObject, 214
+  - numberWithBool, 142
+  - objectAtIndex, 218
+  - objectEnumerator, 215
+  - objectForKey, 215, 218
+  - optional methods, 236
+  - parameters, 36-37
+  - postNotification, 185
+  - postNotificationName, 185
+  - removeObserver, 186
+  - respondsToSelector, 176
+  - return values, getting, 174-175
+  - returning multiple result values from, 112-114
+  - reverseObjectEnumerator, 215
+  - setArgument, 174
+  - setByAddingObject, 214
+  - setByAddingObjectsFromArray, 214
+  - setByAddingObjectsFromSet, 214
+  - setSelector, 174
+  - setTarget, 173
+  - setter semantics, 137
+  - setWithArray, 214
+  - setWithObjects:, 215
+  - setWithSet, 210
+  - signatures, 36-37, 172
+  - superclass methods, calling, 104
+  - syntax, 142
+  - useTypeDefFunctionPointer, 262
+  - writeToFile, 213
+  - writeToURL:, 213-214
+- missing files, 65
+- modifying class hierarchy, 241-242
+- monitoring
+  - CPU utilization, 306-307
+  - energy, 308-309
+  - with Instruments app, 310
+  - memory utilization, 307-308
+- multicore processors, 283-284
+- multiple result values, returning from methods, 112-114
+- mutability, 182-183
+- mutable classes, 182-183
+- mutable collections, 207
+- MyApp-Info.plist file, 319
+
+## N
+
+- name property (NSException), 274
+- Name value (NSNotification), 183
+- names
+  - class name, creating instance variables with, 117-119
+  - method names, 144-145
+  - superclass name, creating instance variables with, 119-123
+- naming classes, 98-99
+- NeXT, 7
+- nextObject method, 214
+- NeXTSTEP, 7
+- nesting messages, 36
+- nil value, 212
+- notifications, 182-186
+  - posting, 185
+  - registering to receive, 186
+  - removing observers, 186
+  - values, 183-185
+- NSArray class, 209-210
+  - creating and enumerating, 215-217
+  - enumerateObjectsUsingBlock: method, 268
+  - iterating through, 206
+- NSAutoreleasePool class, 228
+- NSDate class, 208
+- NSDictionary class
+  - enumerateKeysAndObjectsUsingBlock: method, 268
+  - overview, 209-210
+- NSEnumerationConcurrent class, 266
+- NSEnumerationReverse class, 267
+- NSEnumerator class, 256
+  - methods, 214-215
+  - NSEnumerator instances, creating, 215
+- NSError class, 274-275
+- NSException class, 272-274
+- NSInvocation object
+  - creating, 172
+  - invoking, 175
+  - overview, 172
+  - properties, 173-175
+- NSLog class, 295-297
+- NSNotification class, 183
+- NSNotificationCenter class, 185
+- NSNumber class
+  - getters, 192
+  - overview, 183, 208
+- NSObject class, 34, 179-180
+- NSOperationQueue class, 287
+- NSProxy class, 180
+- NSSet class
+  - enumerateObjectsUsingBlock: method, 268
+  - overview, 209-210
+- NSString class
+  - enumerateLinesUsingBlock: method, 267-268
+  - overview, 209
+- NSStringFromClass, 296
+- NSStringFromSelector, 296
+- numberWithBool method, 142
+
+## O
+
+- objc_getAssociatedObject function, 251-252
+- objc_removeAssociatedObjects function, 251
+- objc_setAssociatedObject function, 250, 251, 254
