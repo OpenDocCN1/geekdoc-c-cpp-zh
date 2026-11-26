@@ -1,0 +1,6 @@
+![](bbox=[0.15, 0.1, 0.85, 0.65])
+
+# Fig. 8. CoolBOT: Secure Navigation System.
+
+periodically a 360° virtual scan for the ND+ algorithm), NDNavigation (implements the ND+ algorithm) and ShortTermPlanner (a planner which uses the grid map for planning paths in the robot surroundings using a modification of the numerical navigation function NF2 found in [Jean-Claude Latombe (1991)]). On other machine another integration is shown hosting four view windows, which is what we can see when monitoring the system remotely. In addition, to connect to machine, there is a web browser hosting a Java applet using a CoolBOT proto to connect to some of the components of the system.
+In order to clarify how the integration of Fig. 8 has been built, and also to clarify the process of development of each of its components, in next paragraphs we will have a look at the description files used to generate some of them, including the whole integration shown in the figure. Thus, in Fig. 9 we can see the description file accepted by coolbot-c of one of the

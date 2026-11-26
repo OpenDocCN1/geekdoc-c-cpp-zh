@@ -2061,6 +2061,7 @@
 +   [临床试验基于风险的监测和欺诈检测：JMP 和 SAS 使用指南](docs/risk-based-monitoring-and-fraud-detection-in-clinical-trials/README.md)
 +   [人工智能风险](docs/risks-of-artificial-intelligence/README.md)
 +   [伊斯兰灵性仪式：东爪哇 Majils Dhikr 小组研究](docs/rituals-of-islamic-spirituality-a-study-of-majils-dhikr-grou/README.md)
++   [机器人系统：应用、控制与编程](docs/robotic-systems---applications-control-and-programming/README.md)
 +   [Ruby 与 C++ 编程简明：编程初学者指南 - 二本合一](docs/ruby-and-c-programming-made-simple-a-beginners-guide-to-prog/README.md)
 +   [Rust 与 C++ 编程：编程初学者指南](docs/rust-and-c-programming-made-simple-a-beginners-guide-to-prog/README.md)
 +   [Rust 快速入门指南](docs/rust-crash-course-1/README.md)

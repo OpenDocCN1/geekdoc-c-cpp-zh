@@ -1,0 +1,9 @@
+net maps 24 (3x8 feature points) inputs characterizing object cartesian feature position and arm joint positions into the (six) differential changes in arm joints positions. The network is presented with some arm motion in various directions. Once the neural system has learned with presented patterns and required mapping, it is ready to be employed in the visual servo controller. Trained neural net was able to map nonlinear relations relating object movement to differential changes in arm joint space. Object path of motion was defined and simulated via RIVES Algorithm, as given in (Cian et al., 2004), after such large number of running and patterns, it was apparent that the learning neural system was able to capture such nonlinear relations.
+
+# 5.2 The execution phase
+
+Execution starts primary while employing learned neural system within the robotics dynamic controller (which is mainly dependent on visual feature Jacobian). In reference to Fig. (7), visual servoing dictates the visual features extraction block. That was achieved by the use of the Epipolar Toolbox. For assessing the proposed visual servo algorithm, simulation of full arm dynamics has been achieved using kinematics and dynamic models for the Puma 560 arm. Robot Toolbox has been used for that purpose. In this respect, also Fig. (8) shows an “aerial view” of actual object “initial” posture and the “desired” posture. This is prior to visual servoing to take place. The figure also indicates some scene features. Over simulation, Fig. (9) shows an “aerial view” of the Robot arm-camera servoing, as
+
+![](bbox=[0.115, 0.475, 0.885, 0.845])
+
+Fig. 8. Top view. Actual object position and desired position before the servoing
