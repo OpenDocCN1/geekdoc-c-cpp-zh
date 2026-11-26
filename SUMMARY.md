@@ -2086,6 +2086,7 @@
 +   [Sams 自学 PHP、MySQL® 和 Apache 全合一，第五版 (Chris Mathews 系列)](docs/sams-teach-yourself-php-mysql-and-apache-all-in-one-fifth-ed/README.md)
 +   [Sams 自学 Visual C# 2010 24小时完全入门指南](docs/sams-teach-yourself-visual-c-2010-complete-starter-kit-in-24/README.md)
 +   [Sams 自学 Visual C# 2010 24 小时教程：完整入门套件（Sams 24 小时自学系列）](docs/sams-teach-yourself-visual-c-2010-in-24-hours-complete-start/README.md)
++   [Windows Phone 7 游戏编程 24小时自学教程](docs/sams-teach-yourself-windows-phone-7-game-programming-in-24-h/README.md)
 +   [SAP 扩展仓库管理：流程、功能与配置](docs/sap-extended-warehouse-management-processes-functionality-an/README.md)
 +   [SAP Fiori 实现与开发指南](docs/sap-fiori-implementation-and-development/README.md)
 +   [SAS 9.2 语言参考：概念指南](docs/sas-92-language-reference-concepts/README.md)
