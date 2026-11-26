@@ -1,0 +1,128 @@
+level_changes:
+- line: 86
+  before: 2
+  after: 1
+- line: 7513
+  before: 2
+  after: 1
+- line: 7515
+  before: 3
+  after: 2
+- line: 15360
+  before: 2
+  after: 1
+- line: 22951
+  before: 2
+  after: 1
+- line: 25819
+  before: 2
+  after: 1
+text_changes:
+- line: 126
+  before: 谁在使用用 C++ 编写的程序？
+  after: 谁在使用 C++ 编写的程序？
+- line: 1765
+  before: Output
+  after: 输出
+- line: 1774
+  before: Analysis
+  after: 分析
+- line: 1778
+  before: Tip
+  after: 提示
+- line: 1782
+  before: Scoped Enumerations
+  after: 作用域枚举
+- line: 1822
+  before: 'Defining Constants by Using #define'
+  after: '使用 #define 定义常量'
+- line: 1832
+  before: Caution
+  after: 注意
+- line: 1836
+  before: Keywords You Cannot Use as Variable or Constant Names
+  after: 不能用作变量或常量名的关键字
+- line: 1871
+  before: Summary
+  after: 总结
+- line: 1877
+  before: Q&A
+  after: 问答
+- line: 5824
+  before: Output
+  after: 输出
+- line: 5829
+  before: Analysis
+  after: 分析
+- line: 5833
+  before: Note
+  after: 注意
+- line: 5837
+  before: How Function Calls Are Handled by the Microprocessor
+  after: 微处理器如何处理函数调用
+- line: 6430
+  before: Analysis
+  after: 分析
+- line: 6434
+  before: Input
+  after: 输入
+- line: 6438
+  before: Listing 8.6 Demonstrating That Pointers to Different Types Have the Same
+    Sizes
+  after: 清单 8.6 演示不同类型的指针具有相同的大小
+- line: 7445
+  before: Workshop
+  after: 研习
+- line: 7449
+  before: Quiz
+  after: 测验
+- line: 7456
+  before: Exercises
+  after: 练习
+- line: 9599
+  before: Lesson 10. Implementing Inheritance
+  after: 第 10 课。实现继承
+- line: 9623
+  before: Basics of Inheritance
+  after: 继承基础
+- line: 9641
+  before: Inheritance and Derivation
+  after: 继承与派生
+- line: 9649
+  before: Note
+  after: 注意
+- line: 9661
+  before: Table 10.1 Examples of Public Inheritance Taken from Daily Life
+  after: 表 10.1 取自日常生活的公有继承示例
+- line: 9695
+  before: C++ Syntax of Derivation
+  after: C++ 派生语法
+- line: 9739
+  before: A Note About Terminology
+  after: 关于术语的说明
+- line: 9751
+  before: Input
+  after: 输入
+- line: 9755
+  before: Listing 10.1 A Simple Inheritance Hierarchy Demonstrated Using the Piscean
+    World
+  after: 清单 10.1 使用鱼类世界演示的简单继承层次
+- line: 9812
+  before: Output
+  after: 输出
+- line: 9824
+  before: Analysis
+  after: 分析
+- line: 9832
+  before: The Access Specifier Keyword `protected`
+  after: 访问说明符关键字 `protected`
+- line: 9848
+  before: Note
+  after: 注意
+- line: 9860
+  before: Input
+  after: 输入
+- line: 9864
+  before: Listing 10.2 A Better `Fish` Class, Using the `protected` Keyword to Expose
+    Its Member Attribute Only to the Derived Classes
+  after: 清单 10.2 更好的 `Fish` 类，使用 `protected` 关键字仅将其成员属性暴露给派生类

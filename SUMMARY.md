@@ -2073,6 +2073,7 @@
 +   [C++ 每天一小时入门指南](docs/sams-teach-yourself-c-in-one-hour-a-day-2017/README.md)
 +   [Sams 每天一小时学会 C++，第 7 版](docs/sams-teach-yourself-c-in-one-hour-a-day-7th-edition/README.md)
 +   [Sams 每天一小时学会 C++，第 8 版](docs/sams-teach-yourself-c-in-one-hour-a-day-8th-edition/README.md)
++   [C++ 自学指南：每天一小时（第9版，C++20 覆盖）](docs/sams-teach-yourself-c-in-one-hour-a-day-9th-edition-c20-cove/README.md)
 +   [Sams 每天一小时自学 C++，第八版 (ROBIN ROBIN LN's Library)](docs/sams-teach-yourself-c-in-one-hour-a-day-eighth-edition-robin/README.md)
 +   [Sams 每天一小时学会 C++，第七版](docs/sams-teach-yourself-c-in-one-hour-a-day-seventh-edition/README.md)
 +   [Sams 每天一小时学会 C 编程](docs/sams-teach-yourself-c-programming-in-one-hour-a-day/README.md)

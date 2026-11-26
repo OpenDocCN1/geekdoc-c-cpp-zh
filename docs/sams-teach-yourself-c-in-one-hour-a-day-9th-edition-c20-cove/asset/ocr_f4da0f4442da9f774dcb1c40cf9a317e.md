@@ -1,0 +1,9 @@
+# Analysis
+
+The example uses `ranges::find()` in Line 25 to find an integer supplied by you in the range, `ranges::sort()` in Line 31 organizes the contents of the vector in ascending order. `ranges::fill()` is used to reset all elements, and `ranges::for each()` is used to convert every character in the string to lowercase. What's special about these constrained algorithms is that they didn't necessarily require you to specify the starting and ending limits of the range (but you may do so if you need the algorithm to work on a part of the input collection).
+
+| DO | DON'T |
+| :--- | :--- |
+| DO remember to use a container's `erase()` member method after using the algorithms `remove()`, `remove if()`, or `unique()` to resize the container. | DON'T forget to sort a container using `sort()` before calling `unique()` to remove repeating adjacent values. `sort()` ensures that all elements of a value are aligned adjacent to each other, making `unique()` effective. |
+| DO always check the iterator returned by the `find()`, `find if()`, `search()`, or `search n()` functions for validity before using it by comparing against the end of the container. | DON'T insert elements into a sorted container at randomly chosen positions. Rather, insert them using positions returned by `lower bound()` or `upper bound()` to ensure that the sorted order of elements remains undisturbed. |
+| DO choose `stable partition()` over `partition()` and `stable sort()` over `sort()` when the relative ordering of sorted elements is important | DON'T forget that `binary search()` is used only on a sorted container. |
