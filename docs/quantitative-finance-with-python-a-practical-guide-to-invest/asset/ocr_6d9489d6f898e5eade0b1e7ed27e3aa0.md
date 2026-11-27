@@ -1,0 +1,3 @@
+![](bbox=[0.28, 0.1, 0.72, 0.34])
+
+This period of market activity highlights several important points about foreign exchange markets. First, it highlights the tension that can occur between speculators and central banks when engaging in the market. Secondly, it shows the unique feature of a potentially pegged currency. A trade such as selling a digital option below the EURCHF peg may have seemed to be a near arbitrage opportunity, but as we can would have led to massive losses in 2015. Along these lines, this is also a great example of the non-stationarity of the underlying data that we are working with as quants.

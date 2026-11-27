@@ -1,0 +1,143 @@
+
+- Swaptions, 325, 334, 339, 351, 354, 358-360
+  - CDS, 364, 383
+  - Payer, 334, 340
+  - Receiver, 334
+- Synthetic Data, 80
+- Synthetic Instruments, 323, 356, 375, 380, 386
+- Systematic Investing Strategies, 24
+- Systematic Options Strategies, 577
+- Systemic Defaults, 400
+- Systemic Risk Factors, 505
+- Systemic Risks, 481, 566, 568
+- t-distribution, 60, 61
+- T-Forward Measure, 337, 338, 349, 351
+- T-Forward Numeraire, 336, 337
+- t-Statistic, 61
+- t-statistic, 61
+- t-Statistics, 615, 623
+- t-statistics, 503-505
+- Tangency Portfolio, 480-482
+- Tangent, 36, 214, 480
+- Taylor Series, 40, 207, 249-251, 260, 276, 537, 539
+- Technical Analysis, 52, 482, 561
+- Template Method, 122, 275
+- Term Premia Models, 332
+- Term Premium, 332
+- Term Structure, 327, 336, 348, 349, 376
+- Term Structure Models, 334-336, 353
+- Term Structures, 363
+- Theta, 270, 536, 572
+- Theta Decay, 270, 271, 273, 286
+- Tikhonov Regularization, 330
+- Time Series Analysis, 545
+- Time Series Models, 64, 65, 67, 503, 593
+- Time Value of Money, 74
+- Total Risk Contributions, 496
+- Trading Error, 472
+- Trading, 80
+- Tranche Loss Distribution, 390
+- Tranche Survival Probability, 390
+- Transactions Costs, 47, 279, 471, 549, 550, 552, 556, 559, 560, 577, 624
+  - Bid-Offer, 549
+  - Commissions, 549
+- Transformation Techniques, 194
+- Transition Densities, 179
+- Treasuries, 318, 323, 356
+- Treasury Options, 335
+- Tridiagonal Matrix, 255, 258-260
+- Turnover, 547, 549, 556
+- Two Factor Gaussian Short Rate Model, 347
+- type function, 88
+- Type I Errors, 485
+- type I Errors, 621
+- Type II Errors, 485
+- type II Errors, 621
+- Types in Python, 88
+- Unconstrained Optimization, 213, 215
+- Uniform Distribution, 226, 228-230, 234
+- Unit Roots, 69
+- Unit Tests, 146
+- Univariate Linear Regression, 56, 57
+- Univariate Regression Models, 59
+- Unstructured Data, 6
+- Unsupervised Learning, 593-595, 597, 599-601, 603, 604
+- User Defined Functions, 92
+- Utility Functions, 463, 490
+  - Decreasing Marginal Utility, 463
+  - Quadratic, 464
+- Value, 565, 571, 572
+- Value at Risk, 80, 272, 490-493, 508, 526, 527, 533-535, 555
+- Value Effect, 53
+- Value Factor, 109, 471
+- Value Premia, 53
+- Value Premium, 483
+- Vanilla Options, 12, 181, 263, 282, 291, 334, 339, 405, 424, 434
+- Vanna-Volga, 414
+- Variance, 28, 31, 37, 38, 476
+- Variance Explained, 61
+- Variance Gamma, 174, 176, 210, 240, 394, 423
+
+- Variance Gamma Model, 174-176, 178, 182, 626
+- Variance Ratio Test, 553
+- Variance Reduction Techniques, 241, 245
+- Variance Swaps, 264, 421
+- Vasicek Model, 342, 344-347
+- Vector Autoregressive Models, 562
+- Vega, 536
+- Vega-Hedging, 280, 281
+
+- VGSA Model, 175, 178
+- Views, 487
+
+- VIX, 209, 294, 435, 436, 445
+- VIX Futures, 454
+- Volatility, 38, 162, 291, 508, 517, 526, 572
+  - Clustering, 513
+  - High Frequency Estimators, 580
+  - Mean Reversion, 71, 513, 517, 580, 581
+- Volatility Carry, 451
+- Volatility Clustering, 175
+- Volatility Cube, 341, 353
+- Volatility Decay, 449
+- Volatility Derivatives
+  - Static Replication, 422
+
+- Volatility Premium, 398
+- Volatility Risk Premia, 579
+- Volatility Risk Premium, 282, 286, 292, 433, 455, 546, 578
+- Volatility Skew, 155, 160, 162, 165, 169, 170, 173, 176, 178, 180, 246, 283, 289, 292, 308, 309, 339, 340, 348, 350, 418, 579, 582
+- Volatility Skews, 168, 177, 266
+- Volatility Smile, 170, 178, 310, 352
+- Volatility Smiles, 350
+- Volatility Surface, 162, 165, 166, 169, 170, 176, 180, 181, 222, 266, 420-422, 451
+- Volatility Surfaces, 157, 171, 177, 179, 217, 221, 265, 273, 274, 279, 287, 289, 292, 341, 394, 398, 440, 460, 576, 582, 625, 626
+- Volatility Swaps, 264, 421
+- Volatility Term Structure, 162, 168, 173, 176, 178, 287, 292, 582
+- Waterfall, 395
+- Weighted Monte Carlo, 80, 221, 305-308, 311, 420, 423, 444, 584
+
+- Wiener Process, 34
+- While Loops, 90
+- White Noise, 66, 68, 69
+  - Gaussian, 66
+- Writing Files, 128
+
+- Yahoo Finance Data, 128, 134
+- Yield Curve, 82, 310, 317, 322, 323, 326-332, 335, 338, 341-343, 345, 348, 355, 366, 376, 377, 538, 543
+  - Construction, 323, 327, 330, 331
+  - Curvature, 322
+  - Level, 540, 544
+  - Multi-Curve Construction, 328
+  - Parallel Shift, 355, 539
+  - PCA, 543
+  - Slope, 332, 333, 335, 334, 357, 538, 544
+  - Steepening, 357
+- Yield Curve Construction, 324
+- Yield Curves, 333
+- Yield-to-Maturity, 320, 322, 323, 326, 327
+
+- Z-Score
+  - Rolling, 563
+- Zero Coupon Bonds, 10, 89
+- Zero Rates, 326

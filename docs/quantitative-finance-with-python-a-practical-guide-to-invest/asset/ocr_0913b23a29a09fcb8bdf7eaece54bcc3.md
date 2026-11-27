@@ -1,0 +1,16 @@
+# ## 13.12.7 Berm vs. Most Expensive European
+
+Another interesting relationship and ensuing traded structure in rates is that between Bermudan and vanilla Swaptions. As mentioned, vanilla swaptions are European instruments whereas Bermudans also exercise at several potential exercise dates. The difference in valuation between the two isolates the additional exercise premium that an investor receives for the additional optionality in the exercise choice. As a result, investors may choose to trade one against the other, as in the example below:
+
+| Long/Short | Instrument |
+|---|---|
+| Long | 5y no call 30 Bermudan with strike K |
+| Short | 5y25y Swaption with strike K |
+
+Here, a 5 yr no call 30 year Berm refers to a Berm whose first exercise date is in 5 years and the swap that is exercised into is 30 years less the time to exercise28. Let's also assume that exercise is possible on an annual bases, i.e. after 5 years, 6 years, and so on. It should be emphasized that the first exercise date of the Berm has been chosen to match the expiry of the sold vanilla swaption. This structure will require a cash outlay, as a Berm is by definition more expensive than its corresponding European because of the added optionality.
+
+If this Berm is purchased and a European corresponding swaption is sold, then the resulting exposure has interesting properties and it turns out this structure is an effective way of isolating relative value of the optionality embedded in the exercise decision. To see this, consider the position at the expiry of the swaption that was sold. If that option expires deeply in-the-money, then the Bermudan can be exercised to cover this obligation. This would be the worst case scenario for the trade as the investor would lose his or her initial premium. Conversely, if the first swaption expires out-of-the-money, then the swaption that we sold will expire worthless. Our Berm, however, will still have value as it has exercise dates further out in the future. A natural next step in our investment strategy would be to then sell another vanilla option corresponding to the next exercise date. We can then repeat this exercise until we are forced to exercise to cover our sold option obligation.
+
+It should be noted that the precise remaining value of the Berm in this scenario will be highly dependent on where the par swap rate is relative to the strike of the option. If the Berm has become deeply out-of-the-money, then the value of future exercise dates is likely to be negligible. As a result, this structure leads to a payoff that is dependent on the par swap rate at expiry. Said differently, there is a short gamma profile29 of this structure as constructed. To see this, consider rate levels at high and low extremes. In each case, our trade becomes close to worthless, resulting in us simply losing our premium.
+
+The argument presented here for the first European can be easily generalized to use the most expensive European as the sold vanilla option. Intuitively, this is

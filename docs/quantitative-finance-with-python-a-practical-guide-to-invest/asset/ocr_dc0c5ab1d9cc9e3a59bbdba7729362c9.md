@@ -1,0 +1,16 @@
+FX markets are no different, with their own set of potentially harvestable premia which hedge funds and other buy-side institutions look to take advantage of. Perhaps the most well-known and widely documented such phenomenon in FX markets is the carry premia. Earlier in the chapter, in section 15.2 we discussed the dynamics of FX forward valuations and the propensity for FX spot exchange rates to under-realize relative to their forwards. This is ultimately the basis for carry as an investment strategy.
+
+Carry is a type of strategy that many institutions pursue in a variety of different forms. Even those who are not directly pursuing carry strategies are acutely aware of the carry properties of their portfolio. Simply stated, carry tells us what happens to our portfolio if nothing happens except the passage of time. As such, it is a quantity that is of direct interest to any portfolio manager, regardless of the type of instrument or asset class they are engaging in. From a quant perspective, it can be thought of as the partial derivative of our portfolio value with respect to time.
+
+In the context of FX rates, carry means that exchange rates remain unchanged. There are many ways to structure carry trades in fx, ranging from spot positions in the currency to forwards to options. In the following table, we highlight how FX carry trades would be constructed in the forward and options space:
+
+| Condition | Forward Type | Option Type | Description |
+| :--- | :--- | :--- | :--- |
+| \( S_0 > F \) | Buy at \( F \), Sell at \( S_T \) | Long Call, Short Put | \( S_T \) expected higher than \( F \) |
+| \( S_0 < F \) | Sell at \( F \), Buy at \( S_T \) | Short Call, Long Put | \( S_T \) expected lower than \( F \) |
+
+where \( S_0 \) is the current value of the exchange rate and \( F \) is the value of the forward contract.
+
+In the case of a forwards implementation, we can see that, if we observe that the current exchange rate is above the forward, then we expect the exchange rate at expiry in the future to be above the current forward rate. Therefore we should buy the forward at \( F \) and then at expiry sell at \( S_T \) which we expect to be above \( F \), earning a profit of \( S_T - F \) if our premise ends up being true. Conversely, if we observe \( S_0 \) to be below \( F \), then we should sell the forward contract at \( F \) and buy at expiry for \( S_T \) as we expect the value of the exchange rate at expiry to be below the forward contract value, collecting a profit of \( F - S_T \) if we are correct. In the case of options, we can structure the carry trade multiple ways depending on whether we want to be long or short volatility.
+
+Just as there are many ways to implement a carry strategy, there are also many ways to build an underlying carry signal and translate it into a portfolio. The canonical carry definition in FX is one that is based exclusively on the interest rate differential between the two economies [161]. If we were to pursue this approach, and an approach that buys and sells the top/bottom N<sup>6</sup>, a carry strategy at any given time could be formulated by comparing the magnitude of the deviations in \( F \) and \( S \). The strategy would then be long the carry trade structures in 15.5.2 where \( F \) is the

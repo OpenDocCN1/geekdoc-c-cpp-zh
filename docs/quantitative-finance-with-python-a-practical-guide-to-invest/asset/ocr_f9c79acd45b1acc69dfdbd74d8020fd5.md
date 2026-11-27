@@ -1,0 +1,15 @@
+key role in the transactions costs we should expect to pay. Options, for example, inherently have higher transactions costs than single stocks or futures contracts. In the case of options back-tests, 5% is a reasonable estimate for transactions costs of European, vanilla options, in stark contrast to 5bps for a stock or futures trade. If we then look to use more exotic options, we should expect our transactions costs will continue to grow.
+
++   • Liquidity: The relative liquidity of the asset we are trading will also play a large role in our expected transactions costs. If we are employing an ETF trading strategy that trades SPY, our transactions costs are likely to be negligible due to the liquidity of the ETF. Conversely, if we are looking to trade less liquid, specialty ETFs, we should expect to pay higher costs.
+
+# 20.2.3 Evaluating Back-Test Performance
+
+Once you have finished your rigorous research process, beginning with a piece of theory that you validated experimentally via historical data, the next step is to decide how enticing the strategy is, and whether it should be allocated capital. This involves evaluating back-tested performance, and making a judgment about the likely persistence of this performance going forward. Due to its nature, this process is somewhat objective, and can rely on standard metrics of back-tested performance, and also somewhat subjective. Some of the more helpful metrics that can guide us here (i.e. Sharpe & Calmar Ratio) are discussed in 20.2.5. The subjective element arises from the need to decide how likely these results are to persist out-of-sample and how reasonable your assumptions were. You also need to be sure that you didn't fall for any common quant traps, such as looking ahead or making unrealistic execution assumptions. The most common of such traps, are detailed in the following section.
+
+# 20.2.4 Most Common Quant Traps
+
+When back-testing quant strategies there are many potential pitfalls that we must overcome. Relying solely on back-tests is itself a quant trap in many ways because we are relying on backward looking results to inform our decisions about forward looking results from a complex, non-stationary system prone to feedback loops and regime changes. This, of course, doesn't mean back-tests are without use or merit, but it does mean that back-tests should be augmented with additional robustness tests, scenario analyses and economic justification. Further, we need to keep firmly in mind, that outcomes that we observe in a back-test are just a single realization from a broader, latent return distribution. This no doubt creates challenges, but also is an essential philosophical anchor.
+
+That said, avoiding certain traps are fully within our control and should be avoided at all costs. A few of the most common traps that quants often find themselves running into are:
+
++   • Looking Ahead: Using data in the back-tests prior to when it became publicly available. This could happen via an in-sample parameter calibration, or by not incorporating the proper lag to economic data that is released with a delay.

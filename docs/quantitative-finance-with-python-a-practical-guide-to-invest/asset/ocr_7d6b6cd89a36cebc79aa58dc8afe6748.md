@@ -1,0 +1,16 @@
+significant margin, it might lead us to want to buy shares in Coke and sell shares in Pepsi. Pairs trading provides a quantitative framework for this approach. The most common implementation of a pairs trading algorithm is to combine a long position in an asset whose relative performance is anomalously poor, and a short position in a highly correlated asset whose performance has been superior. The long-short nature of the trade eliminates some of the exposure to overarching factors, such as the market, that would be present if we were to focus only on the long or short leg in isolation.
+
+The first step in building a pairs trading algorithm is to identify a cointegrating relationship, or set of cointegrating relationships that we want to take advantage of. A handful of different approaches have been proposed to accomplish this, such as the Engle-Granger two step method [69] and the Johansen test [109]. In the Engle-Granger method, we take a two step approach, the first step of which is use standard regression techniques to find the optimal hedge ratio between two assets, \(x\) and \(y\). We do this via a regression of the following form:
+
+```
+\(y_t = \beta x_t + \epsilon_t\) (20.17)
+```
+
+where \(y_t\) and \(x_t\) are the price processes at time \(t\) for \(x\) and \(y\), respectively. The fact that the price processes are used here should be emphasized, as it is a deviation from many of the factor model constructions that we have seen earlier in the book. Fundamentally, the hedge ratio is chosen to minimize the idiosyncratic, spread component and maximize the part that is explained by the overarching relationship between the two assets.
+
+Once the proper hedge ratio has been identified, we can then test the residual, or spread, \(\epsilon_t\) for auto-correlation. Conditional on a given hedge ratio, this can be accomplished using standard stationarity test, such as an augmented Dickey-Fuller test. Calculation of the optimal hedge ratio, however is an important step, as a pair might not be stationary if we use the “wrong” hedge ratio, but still very well could be with the proper hedge ratio. Importantly, pairs trading tells us that even though the individual price processes for \(x\) and \(y\) are non-stationary, that if we combine them in the right ratio, \(\beta\), they are collectively stationary. This stationarity can then be exploited by taking positions when the spread, \(\epsilon_t\) becomes large.
+
+Once we have identified a cointegrating relationship, we can trade it by monitoring the spread between the price processes and entering trades when the deviation exceeds a given tolerance. A common approach, but by no means the only methodology, is to make a trading rule that is based on the rolling z-score of the underlying spread, \(\epsilon_t\), which would lead to this type of rule:
+
++   - \(z > z_{\text{threshold}}\): Enter a position that is short the spread, \(\epsilon\) by selling one share of asset \(y\) and buying \(\beta\) shares of asset \(x\).
++   - \(z < -z_{\text{threshold}}\): Enter a long position in the spread, \(\epsilon\) that is long one share of asset \(y\) and is short \(\beta\) shares of the asset \(x\).

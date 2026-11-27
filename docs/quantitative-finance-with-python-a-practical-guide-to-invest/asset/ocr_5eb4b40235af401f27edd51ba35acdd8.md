@@ -1,0 +1,15 @@
+This trend in the availability of data is likely to continue. It has been said that something like 90% of the financial data available to market participants is from the last decade and further proliferation of data is likely to make this statement true in the next few decades as well. This is a welcome trend for quants, finTech firms and data scientists looking to apply their skills in finance as it provides a richer opportunity set. This data is not without challenges, however, as the fact that these datasets are new makes it challenging to thoroughly analyze them historically in different regimes. It stands to reason, however, that the reward for being able to process these new data sources robustly should also be quite high before other market participants catch on.
+
+# 1.6.3 Commoditization of Factor Premias
+
+Another key trend in the quant finance and investment management community has been the evolution of the concepts of alpha and beta. Traditionally, investment returns have been viewed against a benchmark with comparable market exposure. This means that for most hedge funds, if they arguably take minimal market exposure, or beta, over long periods of time, then their performance17 would be judged in absolute terms. For asset management firms who take large amounts of beta, their performance would be judged against a balanced benchmark with the appropriate beta, such as a 60/4018. This ensures that investment managers are compensated for the excess returns, or alpha that they generate but are not compensated for their market exposure, which could easily be replicated elsewhere more cheaply.
+
+More recently, there has been a movement toward identification of additional factors, or risk premia, such as carry, value, momentum, (low) volatility and quality. This has created a headwind for many investment firms as the returns in these premia have become increasingly commoditized, leading to lower fees and cheaper replication. Further, returns from these premia, which used to be classified as alpha, have become another type of beta. Although in some ways this has been a challenge for the buy-side, it also creates an opportunity for quants who are able to identify and find robust ways to harvest these premia.
+
+# 1.6.4 Movement toward Incorporating Machine Learning/Artificial Intelligence
+
+In recent years, there has been a push toward using machine learning techniques and artificial intelligence to help solve quant finance and portfolio management problems. This trend is likely not going away, and recently many seminal works in machine learning have discussed the potential applications of these techniques in a financial setting19. For example, Machine Learning may help us with many quantitative tasks, such as extracting meaning from unstructured data, building complex optimal hedging schemes and creating higher frequency trading strategies.
+
+17And consequently their ability to charge performance fees.
+18A 60/40 portfolio has a 60% allocation to equities and 40% allocation to fixed income.
+19Such as Halpern [101] and Lopez de Prado [56] [58]

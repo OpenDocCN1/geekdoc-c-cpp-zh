@@ -1,0 +1,15 @@
+# 1.5.4 Model Validation
+
+Once we have implemented our model, a separate process must begin that convinces us that the model has implemented correctly and robustly. This process is referred to as model validation, and it is designed to catch unintended software bugs, identify model assumptions and limitations of the model. For simple models, this process may be relatively straight-forward, as we can verify our model against another independent third party implementation. As models get increasingly realistic, this process becomes much less trivial as the true model values themselves become elusive. In this context, we need to rely on a set of procedures to ensure that we have coded our models correctly. This model validation step is discussed in detail in chapter 7.
+
+# 1.6 TRENDS: WHERE IS QUANT FINANCE GOING?
+
+In this chapter we have tried to provide somewhat of a roadmap to the quant finance and investment management industry. As a relatively new, younger field, quant finance and investment management is still in a very dynamic phase. This is partly driven by technological innovations and partly driven by fundamental improvements to the underlying models. Along these lines, in the remainder of this section we highlight a few areas of potential evolution in the coming years and decades.
+
+# 1.6.1 Automation
+
+Automation is a key trend in the finance industry that is likely to continue for the foreseeable future. On the one hand, technological advances have led to the ability to streamline and automate processes that used to require manual intervention or calculations. Automation of these processes generally requires strong programming knowledge and often also requires a solid understanding of the underlying financial concepts. In some cases, automation may involve writing a script to take the place of a manual reconciliation process a portfolio manager used to do. More substantially, automation may also involve replacing human based trading algorithms with automated execution algorithms. This is a trend that we have seen in most exchange traded markets, that is, execution has gotten significantly lower-touch. In the future, there is the potential for this to extend to other segments of the market.
+
+# 1.6.2 Rapid Increase of Available Data
+
+Over the past few decades, a plethora of new data sources have become available, many of which are relevant for buy-side and sell-side institutions. This has created a dramatic rise in the number of big data problems and data scientists in the quant finance industry. Many of these data sources have substantially different structure than standard financial datasets, such as text data and satellite photographs. The ability to parse text data, such as newspaper articles, could be directly relevant to buy-side institutions who want to process news data using a systematic approach. Similarly, image data of store parking lots may provide insight into the demand for different stores and products that leads balance sheet data.
