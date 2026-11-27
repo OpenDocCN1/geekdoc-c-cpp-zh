@@ -1,0 +1,7 @@
+stream receiving the markup is a file, you can open the file in a browser for viewing. Alternatively, if your system has established a default browser for opening files with an .html extension, you can use the C++ library function system( "file_location.html" );
+
+to make the operating system open the HTML file using the default browser. This, of course, assumes that the HTML markup is stored in a file named "file_location.html".
+
+We learned in this chapter that a derived class object can be used wherever a base class object is expected. We use this fact to allow for more flexibility in the data that is passed as parameters to functions. We build this flexibility into an overloaded stream output operator, and into a stream constructor for a class derived from STL stringstream. It is able to write the stream output object cout because cout is an ostream object. It is also able to write to an ofstream object because ofstream inherits from ostream.
+
+C++ programmers often face a dilemma: Although vectors are preferable to arrays in many ways, arrays are more convenient to initialize. The solution we adopt is to use vectors as parameters to functions, but use arrays for initialization. To bridge the gap, we write a function class that has an overloaded function call operator that takes strings as parameters. Because stringVector derives from a vector of string, it can be used wherever a vector of string is expected. At the same time, its convert constructor allows for the use of arrays of strings, as shown in lines 91–100 of Program 11-22.

@@ -1,0 +1,5 @@
+to execute more than one statement with the `if-else` part place these statements inside a set of braces. `Program 4-6` illustrates this. It also illustrates a way to handle a classic programming problem: division by zero.
+
+Division by zero is mathematically impossible to perform and it normally causes a program to crash. This means the program will prematurely stop running, sometimes with an error message. `Program 4-6` shows a way to test the value of a divisor before the division takes place. On line 15 the value of `num2` is tested. If the user enters 0 for `num2`, then the `if` statement is executed by the `if` are executed, allowing the division to be performed and the result to be displayed. But if the user enters a zero for `num2`, the lines controlled by the `else` are executed instead, causing an error message to be displayed.
+
+Program 4-6

@@ -1,0 +1,9 @@
+operation may be executed with different speeds on different hardware, and that an operation that can be executed with one hardware instruction on one computer may require several hardware instructions on another computer. A consequence of this definition is that we can count any number of basic steps as one basic step. For example, an algorithm that executes n basic steps can accurately be described as executing n basic steps.
+
+It is important to realize that ordinary arithmetic and logic operations such as addition and comparison are not basic unless a constant bound is put on the size of the numbers being added or compared. The size of the bound does not matter as long as the bound is constant. It may be 32, 64, 128, or any other integer, and these numbers will still be basic.
+
+In the following discussion, we assume that all the numbers used in our algorithms as inputs, outputs, or computed intermediate results are bounded in size. This allows us to consider operations on them as basic.
+
+It only makes sense to describe an algorithm after we have described the problem the algorithm is supposed to solve. A complete problem description is described by stating what the input will look like, how big it is, and what output the algorithm solving the problem is supposed to produce. These must be described clearly, so there is no ambiguity, and generally, so the algorithm can work with any data set that fits the description.
+
+Let's look at an example. Suppose the problem P is to sum all the integer values in a one-dimensional array. We could describe the problem by saying that there is an array A of n integer values and that the output to be produced is the integer sum of these values. Formally, this is written as follows:

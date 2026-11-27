@@ -1,0 +1,3 @@
+we can use the `sizeof` function to display the contents of any integer array by passing the name of the array and its size as arguments. Program 8-16 uses this function to display the contents of two different arrays. Notice that they do not have to be the same size. Notice also the use of the `typedef` statement in this program. It creates the name `intArray` as an alias for an array of integers. The program uses two functions, `showArray` and `fillArray`, to indicate that the first parameter receives the starting address of an `int` array.
+
+# Program 8-16

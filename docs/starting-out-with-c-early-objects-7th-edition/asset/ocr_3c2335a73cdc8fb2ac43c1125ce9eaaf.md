@@ -1,0 +1,1 @@
+It is also important to learn the technique in case you ever have to write a C program. In C, the only way to get the effect of pass by reference is to use a pointer.

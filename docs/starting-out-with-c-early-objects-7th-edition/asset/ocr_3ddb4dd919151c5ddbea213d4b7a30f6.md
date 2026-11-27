@@ -1,0 +1,1 @@
+Friend functions and friend classes have access to both private and protected members.
