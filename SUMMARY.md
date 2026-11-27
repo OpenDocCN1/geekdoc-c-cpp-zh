@@ -2136,6 +2136,7 @@
 +   [应用图论仿真 Visual C++ 使用指南](docs/simulation-for-applied-graph-theory-using-visual-c/README.md)
 +   [微分方程组组与多维振动（科学技术数学与物理）](docs/simultaneous-systems-of-differential-equations-and-multi-dim/README.md)
 +   [奇异微分方程与特殊函数（科学技术数学与物理）](docs/singular-differential-equations-and-special-functions-mathem/README.md)
++   [奇异性、镜像对称与测线性西格玛模型（当代数学）](docs/singularities-mirror-symmetry-and-the-gauged-linear-sigma-mo/README.md)
 +   [社交媒体与大脑：网络通信如何改变我们的思维与表达方式](docs/social-media-and-your-brain-web-based-communication-is-chang/README.md)
 +   [Visual C++、MFC 和 STL 软件应用开发教程](docs/software-application-development-a-visual-c-mfc-and-stl-tuto/README.md)
 +   [软件架构 1 (计算机工程 (Wiley))](docs/software-architecture-1-computer-engineering-wiley/README.md)
