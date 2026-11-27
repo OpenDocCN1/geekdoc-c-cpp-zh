@@ -1,0 +1,2768 @@
+- raw:
+  - '[PAGE 0]
+
+
+    # Computational Semantics
+
+
+    # With
+
+
+    # Functional Programming
+
+
+    # Solutions to the Exercises
+
+
+    — December 4, 2009—
+
+
+    Jan van Eijck and Christina Unger'
+  - '[PAGE 1]
+
+
+    <!-- no content -->'
+  - "[PAGE 2]\n\n# Solutions to Exercises from Chapter 1\n\n1.1 For 10 facts there\
+    \ are $2^{10} = 1024$ possibilities. In general, $n$ facts yield $2^n$ possibilities.\
+    \ Every additional fact doubles the set of possibilities. The expressiveness of\
+    \ propositional logic is exponential in the number of atomic facts.\n\n1.2 Using\
+    \ $(X)^*$ for an arbitrary finite number of copies of $X$, we can characterize\
+    \ the pattern as: “Sentences can go on (and on)*.”\n\n1.3 It does follow from\
+    \ the example that there are infinitely many sentences. Still, each sentence has\
+    \ finite length. Finite sets of infinite things are different from infinite sets\
+    \ of finite things. The set of sentences of English is an example of an infinite\
+    \ set of finite things. So “Sentences can go on and on” does not mean that a single\
+    \ sentence can go on and on, but rather that the process of building longer and\
+    \ longer sentences can go on and on.\n\n# Solutions to Exercises from Chapter\
+    \ 2\n\n2.1 Since $\\emptyset$ has no members, it holds trivially that every member\
+    \ of $\\emptyset$ is a member of $A$, i.e. that $\\emptyset \\subseteq A$.\n\n\
+    2.2 The empty set $\\emptyset$ has no members, whereas $\\{\\emptyset\\}$ has\
+    \ exactly one member, namely $\\emptyset$.\n\n2.3\n\n$\\overline{\\overline{A}}\
+    \ = U - \\overline{A} = U - (U - A) = \\{x \\in U \\mid x \notin (U - A)\\} =\
+    \ \\{x \\in U \\mid x \\in A\\} = A.$\n\n2.4\n\n$\\{(\\text{Ks, Ks}), (\\text{Ks,\
+    \ Kr}), (\\text{Ks, A}), (\\text{Kr, Ks}), (\\text{Kr, Kr}), (\\text{Kr, A}),\
+    \ (\\text{A, Ks}), (\\text{A, Kr}), (\\text{A, A})\\}$.\n\n2.5 $\\{(n, n + 4)\
+    \ \\mid n \\in \\mathbb{N}\\}$.\n\n2.6 Since $R' \\subseteq R$ is given, we only\
+    \ have to show the other half of $R = R'$, i.e. we have to show that $R \\subseteq\
+    \ R'$. For that, assume $(x, y) \\in R$. Then $(y, x) \\in R'$. It"
+  - '[PAGE 3]
+
+
+    follows from this, by \(R'' \subseteq R\), that \((y, x) \in R\). But this means
+    that \((x, y) \in R''\). Since we have shown that if an arbitrary pair \((x, y)\)
+    is in \(R\) it is also in \(R''\), we have shown that \(R \subseteq R''\).
+
+
+    # 2.7
+
+
+    +   (1) not transitive, because the relation contains (1, 2) and (2, 3) but not
+    (1, 3)
+
+    +   (2) not transitive, because the relation contains (1, 3) and (3, 4) but not
+    (1, 4)
+
+    +   (3) transitive
+
+    +   (4) not transitive, because the relation contains (1, 2) and (2, 1) but not
+    (1, 1)
+
+    +   (5) transitive
+
+
+    2.8 This follows from the fact that the condition ‘for all x, y, z it holds that
+    if \((x, y) \in R\) and \((y, z) \in R\), then \((x, z) \in R\)’ is equivalent
+    to: ‘for all x, z it holds that if there is a y with \((x, y) \in R\) and \((y,
+    z) \in R\), then \((x, z) \in R\)’.
+
+
+    2.9. An example is the relation ‘less than’ on the natural numbers. It is transitive,
+    but if we compose it with itself, we get the relation \(\{(n, n + 2) \mid n \in
+    \mathbb{N}\}\) (‘at least two less than’), and this is not the same as ‘less than’.
+
+
+    2.10 If s is given by \(n \mapsto n + 1\), then \(s \cdot s\) is given by \(n
+    \mapsto n + 2\).
+
+
+    2.11. The characteristic function that corresponds with the relation \(\le\) on
+    the natural numbers is the function \(f: (\mathbb{N}, \mathbb{N}) \to \{\text{True,
+    False}\}\) given by \(f(n, m)\) equals True if and only if \(n \le m\).
+
+
+    2.12. Let \(f: A \to B\) be a function. We have to show that the relation \(R
+    \subseteq A^2\) given by \((x, y) \in R\) if and only if \(f(x) = f(y)\) is an
+    equivalence relation. This relation is reflexive, for \(f(x) = f(x)\) certainly
+    holds for all \(x \in A\), and therefore \((x, x) \in R\) for all \(x \in A\).
+    Suppose \((x, y) \in R\). This means that \(f(x) = f(y)\). Then also \(f(y) =
+    f(x)\), i.e. \((y, x) \in R\). So \(R\) is symmetric. Finally, assume \((x, y)
+    \in R\) and \((y, z) \in R\). Then \(f(x) = f(y)\) and \(f(y) = f(z)\). It follows
+    that \(f(x) = f(z)\), i.e. \((x, z) \in R\), and we have shown that \(R\) is transitive.'
+  - "[PAGE 4]\n\n2.13\n\n\\((\\lambda f \\lambda x \\to f (f x)) (\\lambda y \\to\
+    \ 1 + y)\\)\n\\(\\xrightarrow{\\beta} \\lambda x \\to (\\lambda y \\to 1 + y)\
+    \ ((\\lambda y \\to 1 + y) x)\\)\n\\(\\xrightarrow{\\beta} \\lambda x \\to (\\\
+    lambda y \\to 1 + y) (1 + x)\\)\n\\(\\xrightarrow{\\beta} \\lambda x \\to 1 +\
+    \ (1 + x)\\)\n\n2.14\n\n\\((\\lambda x \\to x x) (\\lambda x \\to x x)\\)\n\\\
+    (\\xrightarrow{\\beta} (\\lambda x \\to x x) (\\lambda x \\to x x)\\)\n\\(\\xrightarrow{\\\
+    beta} \\dots\\)\n\n\\((\\lambda x \\to x x x) (\\lambda x \\to x x x)\\)\n\\(\\\
+    xrightarrow{\\beta} (\\lambda x \\to x x x) (\\lambda x \\to x x x) (\\lambda\
+    \ x \\to x x x)\\)\n\\(\\xrightarrow{\\beta} \\dots\\)\n\n2.15\n\nDorothy likes\
+    \ Toto : t\n\nDorothy: e \t\t\t\t (\\(\\lambda y \\to y \\text{ likes Toto}\\\
+    )) : e \\to t\n\t\t\t\t\t\t\t\t\t\t (\\(\\lambda x \\lambda y \\to y \\text{ likes\
+    \ } x\\)) : e \\to e \\to t \t Toto: e\n\n2.16 It is not possible to find a finite\
+    \ type for \\((\\lambda x \\to x x) (\\lambda x \\to x x)\\). For it to have a\
+    \ type \\(\\tau\\), it would have to hold that \\((\\lambda x \\to x x) : \\delta\
+    \ \\to \\tau\\) and \\((\\lambda x \\to x x) : \\tau\\) (according to the typing\
+    \ rule for application). So we could conclude that \\(\\tau\\) equals \\(\\delta\
+    \ \\to \\tau\\), which is not possible because the type system is not recursive.\
+    \ (You can make the same consideration thinking about the type of \\(x\\) in \\\
+    (\\lambda x \\to x x\\))\n\n2.17 An appropriate type for *very* is \\((\\text{N}\
+    \ \\to \\text{N}) \\to (\\text{N} \\to \\text{N})\\). Then:"
+  - '[PAGE 5]
+
+
+    +   • ((very_(N->N)->(N->N) friendly_(N->N)) wizards)_N
+
+    +   • (((very_(N->N)->(N->N)) (very_(N->N)->(N->N)) friendly_(N->N))) wizards)_N
+
+
+    Note that the type N -> N also works for the example, with the bracketing:
+
+
+    (very (friendly wizard)).
+
+
+    But this makes the wrong prediction that (very_N->N wizards_N) is well-typed too.
+
+
+    # Solutions to Exercises from Chapter 3
+
+
+    ```
+
+    module SolFPH where
+
+
+    import FPH
+
+    ```
+
+
+    3.1 The operator `^` has precedence over `*` and `/`, which take precedence over
+    `+` and `-`.
+
+
+    3.2 The interpreter reads it as `2 ^ (3 ^ 4)`, for we get:
+
+
+    ```
+
+    Prelude> 2^3^4
+
+    2417851639229258349412352
+
+    Prelude> 2^(3^4)
+
+    2417851639229258349412352
+
+    Prelude> (2^3)^4
+
+    4096
+
+    ```
+
+
+    3.3 The general type of `(:)` is `a -> [a] -> [a]`. In this particular example
+    it is used to put a character in front of a string, so the type is instantiated
+    as
+
+
+    Char -> [Char] -> [Char].
+
+
+    3.4 (>3) denotes the property of being greater than 3, i.e. \lambda x -> x > 3,
+    and (3>) denotes the property of being less than 3, i.e. \lambda x -> 3 > x.'
+  - '[PAGE 6]
+
+
+    3.5 putStrLn (story (-1)) loops endlessly, because with every step the control
+    variable k is decreased by 1 and thus the base case of 0 is never reached.
+
+
+    3.6 A recursive definition requires a base case, and the definition of GNU as
+    ''GNU''s not Unix'' does not have one. (This kind of recursive definition without
+    a base case is called co-recursion.)
+
+
+    3.7 You might expect a -> a -> Bool as the type for (\ x y -> x /= y), but in
+    fact you get (Eq a) => a -> a -> Bool. This is because this general type for inequality
+    can only be instantiated by types whose instances can be checked for equality.
+
+
+    3.8 There is no difference. (The equivalence between expressions f and \x -> f
+    x is called η-equivalence, and the reduction step from \x -> f x to f is called
+    η-conversion.)
+
+
+    3.9 The type of the function composition all1 . (/=) is
+
+
+    (Eq a) => a -> [a] -> Bool.
+
+
+    The function checks whether an item of type a is unequal to all elements of a
+    list of type [a]. An appropriate name would therefore be notElem, for not element
+    of.
+
+
+    3.10 The type of all1 . (==) is the same as that of all1 . (/=):
+
+
+    (Eq a) => a -> [a] -> Bool.
+
+
+    An appropriate name for this function composition would be elem, for element of:
+
+
+    3.11 An algorithm for testing equality of infinite lists could proceed as follows.
+    Test the first elements of both lists for equality. If they are not equal, return
+    False, otherwise proceed with the rest of the list, until you find two elements
+    that are not equal. Note that this way equality of infinite lists is only falsifiable
+    but not verifiable in a finite number of steps. Here is an implementation (this
+    works for both finite and infinite lists):'
+  md: '
+
+    ## Computational Semantics with Functional Programming
+
+    ### Solutions to the Exercises
+
+    — December 4, 2009 —
+
+    Jan van Eijck and Christina Unger
+
+
+    ## Solutions to Exercises from Chapter 1
+
+
+    1.1 For 10 facts there are $2^{10} = 1024$ possibilities. In general, $n$ facts
+    yield $2^n$ possibilities. Every additional fact doubles the set of possibilities.
+    The expressiveness of propositional logic is exponential in the number of atomic
+    facts.
+
+
+    1.2 Using $(X)^*$ for an arbitrary finite number of copies of $X$, we can characterize
+    the pattern as: “Sentences can go on (and on)*.”
+
+
+    1.3 It does follow from the example that there are infinitely many sentences.
+    Still, each sentence has finite length. Finite sets of infinite things are different
+    from infinite sets of finite things. The set of sentences of English is an example
+    of an infinite set of finite things. So “Sentences can go on and on” does not
+    mean that a single sentence can go on and on, but rather that the process of building
+    longer and longer sentences can go on and on.
+
+
+    ## Solutions to Exercises from Chapter 2
+
+
+    2.1 Since $\emptyset$ has no members, it holds trivially that every member of
+    $\emptyset$ is a member of $A$, i.e. that $\emptyset \subseteq A$.
+
+
+    2.2 The empty set $\emptyset$ has no members, whereas $\{\emptyset\}$ has exactly
+    one member, namely $\emptyset$.
+
+
+    2.3
+
+
+    $\overline{\overline{A}} = U - \overline{A} = U - (U - A) = \{x \in U \mid x \notin
+    (U - A)\} = \{x \in U \mid x \in A\} = A.$
+
+
+    2.4
+
+
+    $\{(\text{Ks, Ks}), (\text{Ks, Kr}), (\text{Ks, A}), (\text{Kr, Ks}), (\text{Kr,
+    Kr}), (\text{Kr, A}), (\text{A, Ks}), (\text{A, Kr}), (\text{A, A})\}$.
+
+
+    2.5 $\{(n, n + 4) \mid n \in \mathbb{N}\}$.
+
+
+    2.6 Since $R'' \subseteq R$ is given, we only have to show the other half of $R
+    = R''$, i.e. we have to show that $R \subseteq R''$. For that, assume $(x, y)
+    \in R$. Then $(y, x) \in R''$. It follows from this, by \(R'' \subseteq R\), that
+    \((y, x) \in R\). But this means that \((x, y) \in R''\). Since we have shown
+    that if an arbitrary pair \((x, y)\) is in \(R\) it is also in \(R''\), we have
+    shown that $R \subseteq R''$.
+
+
+    2.7
+
+
+    - (1) not transitive, because the relation contains (1, 2) and (2, 3) but not
+    (1, 3)
+
+    - (2) not transitive, because the relation contains (1, 3) and (3, 4) but not
+    (1, 4)
+
+    - (3) transitive
+
+    - (4) not transitive, because the relation contains (1, 2) and (2, 1) but not
+    (1, 1)
+
+    - (5) transitive
+
+
+    2.8 This follows from the fact that the condition ‘for all x, y, z it holds that
+    if \((x, y) \in R\) and \((y, z) \in R\), then \((x, z) \in R\)’ is equivalent
+    to: ‘for all x, z it holds that if there is a y with \((x, y) \in R\) and \((y,
+    z) \in R\), then \((x, z) \in R\)’.
+
+
+    2.9. An example is the relation ‘less than’ on the natural numbers. It is transitive,
+    but if we compose it with itself, we get the relation \(\{(n, n + 2) \mid n \in
+    \mathbb{N}\}\) (‘at least two less than’), and this is not the same as ‘less than’.
+
+
+    2.10 If s is given by \(n \mapsto n + 1\), then \(s \cdot s\) is given by \(n
+    \mapsto n + 2\).
+
+
+    2.11. The characteristic function that corresponds with the relation \(\le\) on
+    the natural numbers is the function \(f: (\mathbb{N}, \mathbb{N}) \to \{\text{True,
+    False}\}\) given by \(f(n, m)\) equals True if and only if \(n \le m\).
+
+
+    2.12. Let \(f: A \to B\) be a function. We have to show that the relation \(R
+    \subseteq A^2\) given by \((x, y) \in R\) if and only if \(f(x) = f(y)\) is an
+    equivalence relation. This relation is reflexive, for \(f(x) = f(x)\) certainly
+    holds for all \(x \in A\), and therefore \((x, x) \in R\) for all \(x \in A\).
+    Suppose \((x, y) \in R\). This means that \(f(x) = f(y)\). Then also \(f(y) =
+    f(x)\), i.e. \((y, x) \in R\). So \(R\) is symmetric. Finally, assume \((x, y)
+    \in R\) and \((y, z) \in R\). Then \(f(x) = f(y)\) and \(f(y) = f(z)\). It follows
+    that \(f(x) = f(z)\), i.e. \((x, z) \in R\), and we have shown that \(R\) is transitive.
+
+
+    2.13
+
+
+    \((\lambda f \lambda x \to f (f x)) (\lambda y \to 1 + y)\)
+
+    \(\xrightarrow{\beta} \lambda x \to (\lambda y \to 1 + y) ((\lambda y \to 1 +
+    y) x)\)
+
+    \(\xrightarrow{\beta} \lambda x \to (\lambda y \to 1 + y) (1 + x)\)
+
+    \(\xrightarrow{\beta} \lambda x \to 1 + (1 + x)\)
+
+
+    2.14
+
+
+    \((\lambda x \to x x) (\lambda x \to x x)\)
+
+    \(\xrightarrow{\beta} (\lambda x \to x x) (\lambda x \to x x)\)
+
+    \(\xrightarrow{\beta} \dots\)
+
+
+    \((\lambda x \to x x x) (\lambda x \to x x x)\)
+
+    \(\xrightarrow{\beta} (\lambda x \to x x x) (\lambda x \to x x x) (\lambda x \to
+    x x x)\)
+
+    \(\xrightarrow{\beta} \dots\)
+
+
+    2.15
+
+
+    | Expression | Type |
+
+    | --- | --- |
+
+    | Dorothy likes Toto | t |
+
+    | Dorothy | e |
+
+    | \(\lambda y \to y \text{ likes Toto}\) | e \to t |
+
+    | \(\lambda x \lambda y \to y \text{ likes } x\) | e \to e \to t |
+
+    | Toto | e |
+
+
+    2.16 It is not possible to find a finite type for \((\lambda x \to x x) (\lambda
+    x \to x x)\). For it to have a type \(\tau\), it would have to hold that \((\lambda
+    x \to x x) : \delta \to \tau\) and \((\lambda x \to x x) : \tau\) (according to
+    the typing rule for application). So we could conclude that \(\tau\) equals \(\delta
+    \to \tau\), which is not possible because the type system is not recursive. (You
+    can make the same consideration thinking about the type of \(x\) in \(\lambda
+    x \to x x\))
+
+
+    2.17 An appropriate type for *very* is \((\text{N} \to \text{N}) \to (\text{N}
+    \to \text{N})\). Then:
+
+
+    - ((very_(N->N)->(N->N) friendly_(N->N)) wizards)_N
+
+    - (((very_(N->N)->(N->N)) (very_(N->N)->(N->N)) friendly_(N->N))) wizards)_N
+
+
+    Note that the type N -> N also works for the example, with the bracketing:
+
+
+    (very (friendly wizard)).
+
+
+    But this makes the wrong prediction that (very_N->N wizards_N) is well-typed too.
+
+
+    ## Solutions to Exercises from Chapter 3
+
+
+    ```
+
+    module SolFPH where
+
+
+    import FPH
+
+    ```
+
+
+    3.1 The operator `^` has precedence over `*` and `/`, which take precedence over
+    `+` and `-`.
+
+
+    3.2 The interpreter reads it as `2 ^ (3 ^ 4)`, for we get:
+
+
+    ```
+
+    Prelude> 2^3^4
+
+    2417851639229258349412352
+
+    Prelude> 2^(3^4)
+
+    2417851639229258349412352
+
+    Prelude> (2^3)^4
+
+    4096
+
+    ```
+
+
+    3.3 The general type of `(:)` is `a -> [a] -> [a]`. In this particular example
+    it is used to put a character in front of a string, so the type is instantiated
+    as
+
+
+    Char -> [Char] -> [Char].
+
+
+    3.4 (>3) denotes the property of being greater than 3, i.e. \lambda x -> x > 3,
+    and (3>) denotes the property of being less than 3, i.e. \lambda x -> 3 > x.
+
+
+    3.5 putStrLn (story (-1)) loops endlessly, because with every step the control
+    variable k is decreased by 1 and thus the base case of 0 is never reached.
+
+
+    3.6 A recursive definition requires a base case, and the definition of GNU as
+    ''GNU''s not Unix'' does not have one. (This kind of recursive definition without
+    a base case is called co-recursion.)
+
+
+    3.7 You might expect a -> a -> Bool as the type for (\ x y -> x /= y), but in
+    fact you get (Eq a) => a -> a -> Bool. This is because this general type for inequality
+    can only be instantiated by types whose instances can be checked for equality.
+
+
+    3.8 There is no difference. (The equivalence between expressions f and \x -> f
+    x is called η-equivalence, and the reduction step from \x -> f x to f is called
+    η-conversion.)
+
+
+    3.9 The type of the function composition all . (/=) is
+
+
+    (Eq a) => a -> [a] -> Bool.
+
+
+    The function checks whether an item of type a is unequal to all elements of a
+    list of type [a]. An appropriate name would therefore be notElem, for not element
+    of.
+
+
+    3.10 The type of all . (==) is the same as that of all . (/=):
+
+
+    (Eq a) => a -> [a] -> Bool.
+
+
+    An appropriate name for this function composition would be elem, for element of:
+
+
+    3.11 An algorithm for testing equality of infinite lists could proceed as follows.
+    Test the first elements of both lists for equality. If they are not equal, return
+    False, otherwise proceed with the rest of the list, until you find two elements
+    that are not equal. Note that this way equality of infinite lists is only falsifiable
+    but not verifiable in a finite number of steps. Here is an implementation (this
+    works for both finite and infinite lists):
+
+    '
+  mdcn: '
+
+
+    ## 基于函数式编程的计算语义
+
+    ### 练习题解答
+
+    — 2009年12月4日 —
+
+    Jan van Eijck 和 Christina Unger
+
+
+    ## 第1章练习题解答
+
+
+    1.1 对于10个事实，有 $2^{10} = 1024$ 种可能性。一般来说，$n$ 个事实产生 $2^n$ 种可能性。每增加一个事实，可能性集合就会翻倍。命题逻辑的表达能力随原子事实数量呈指数增长。
+
+
+    1.2 使用 $(X)^*$ 表示 $X$ 的任意有限个副本，我们可以将该模式描述为：“句子可以（不断）继续下去。”
+
+
+    1.3 从示例中确实可以得出存在无限多个句子的结论。不过，每个句子的长度都是有限的。无限事物的有限集合与有限事物的无限集合不同。英语句子集就是无限有限事物集合的一个例子。因此，“句子可以不断继续”并不意味着单个句子可以无限延长，而是指构建越来越长句子的过程可以无限继续。
+
+
+    ## 第2章练习题解答
+
+
+    2.1 由于 $\emptyset$ 没有成员，因此显然 $\emptyset$ 的每个成员都是 $A$ 的成员，即 $\emptyset \subseteq
+    A$。
+
+
+    2.2 空集 $\emptyset$ 没有成员，而 $\{\emptyset\}$ 恰好有一个成员，即 $\emptyset$。
+
+
+    2.3
+
+
+    $\overline{\overline{A}} = U - \overline{A} = U - (U - A) = \{x \in U \mid x \notin
+    (U - A)\} = \{x \in U \mid x \in A\} = A.$
+
+
+    2.4
+
+
+    $\{(\text{Ks, Ks}), (\text{Ks, Kr}), (\text{Ks, A}), (\text{Kr, Ks}), (\text{Kr,
+    Kr}), (\text{Kr, A}), (\text{A, Ks}), (\text{A, Kr}), (\text{A, A})\}$.
+
+
+    2.5 $\{(n, n + 4) \mid n \in \mathbb{N}\}$.
+
+
+    2.6 已知 $R'' \subseteq R$，我们只需证明 $R = R''$ 的另一半，即证明 $R \subseteq R''$。为此，假设 $(x,
+    y) \in R$。则 $(y, x) \in R''$。根据 $R'' \subseteq R$，可得 $(y, x) \in R$。但这意味着 $(x,
+    y) \in R''$。由于我们已证明任意对 $(x, y)$ 若在 $R$ 中则也在 $R''$ 中，因此已证明 $R \subseteq R''$。
+
+
+    2.7
+
+
+    - (1) 非传递，因为关系包含 (1, 2) 和 (2, 3) 但不包含 (1, 3)
+
+    - (2) 非传递，因为关系包含 (1, 3) 和 (3, 4) 但不包含 (1, 4)
+
+    - (3) 传递
+
+    - (4) 非传递，因为关系包含 (1, 2) 和 (2, 1) 但不包含 (1, 1)
+
+    - (5) 传递
+
+
+    2.8 这源于以下事实：条件“对所有 x, y, z，若 $(x, y) \in R$ 且 $(y, z) \in R$，则 $(x, z) \in R$”等价于：“对所有
+    x, z，若存在 y 使得 $(x, y) \in R$ 且 $(y, z) \in R$，则 $(x, z) \in R$”。
+
+
+    2.9 一个例子是自然数上的“小于”关系。它是传递的，但如果将其与自身复合，我们得到关系 \(\{(n, n + 2) \mid n \in \mathbb{N}\}\)（“至少小于两个”），这与“小于”不同。
+
+
+    2.10 若 $s$ 由 $n \mapsto n + 1$ 给出，则 $s \cdot s$ 由 $n \mapsto n + 2$ 给出。
+
+
+    2.11 与自然数上的关系 $\le$ 对应的特征函数是函数 $f: (\mathbb{N}, \mathbb{N}) \to \{\text{True,
+    False}\}$，其中 $f(n, m)$ 当且仅当 $n \le m$ 时等于 True。
+
+
+    2.12 设 $f: A \to B$ 为一个函数。我们需要证明关系 $R \subseteq A^2$（定义为 $(x, y) \in R$ 当且仅当 $f(x)
+    = f(y)$）是一个等价关系。该关系是自反的，因为对所有 $x \in A$ 都有 $f(x) = f(x)$，因此对所有 $x \in A$ 都有 $(x,
+    x) \in R$。假设 $(x, y) \in R$。这意味着 $f(x) = f(y)$。那么也有 $f(y) = f(x)$，即 $(y, x) \in
+    R$。所以 $R$ 是对称的。最后，假设 $(x, y) \in R$ 且 $(y, z) \in R$。则 $f(x) = f(y)$ 且 $f(y) =
+    f(z)$。由此可得 $f(x) = f(z)$，即 $(x, z) \in R$，我们已证明 $R$ 是传递的。
+
+
+    2.13
+
+
+    \((\lambda f \lambda x \to f (f x)) (\lambda y \to 1 + y)\)
+
+    \(\xrightarrow{\beta} \lambda x \to (\lambda y \to 1 + y) ((\lambda y \to 1 +
+    y) x)\)
+
+    \(\xrightarrow{\beta} \lambda x \to (\lambda y \to 1 + y) (1 + x)\)
+
+    \(\xrightarrow{\beta} \lambda x \to 1 + (1 + x)\)
+
+
+    2.14
+
+
+    \((\lambda x \to x x) (\lambda x \to x x)\)
+
+    \(\xrightarrow{\beta} (\lambda x \to x x) (\lambda x \to x x)\)
+
+    \(\xrightarrow{\beta} \dots\)
+
+
+    \((\lambda x \to x x x) (\lambda x \to x x x)\)
+
+    \(\xrightarrow{\beta} (\lambda x \to x x x) (\lambda x \to x x x) (\lambda x \to
+    x x x)\)
+
+    \(\xrightarrow{\beta} \dots\)
+
+
+    2.15
+
+
+    | 表达式 | 类型 |
+
+    | --- | --- |
+
+    | Dorothy likes Toto | t |
+
+    | Dorothy | e |
+
+    | \(\lambda y \to y \text{ likes Toto}\) | e \to t |
+
+    | \(\lambda x \lambda y \to y \text{ likes } x\) | e \to e \to t |
+
+    | Toto | e |
+
+
+    2.16 不可能为 \((\lambda x \to x x) (\lambda x \to x x)\) 找到一个有限类型。若要使其具有类型 $\tau$，则必须满足
+    $(\lambda x \to x x) : \delta \to \tau$ 且 $(\lambda x \to x x) : \tau$（根据应用的类型规则）。因此我们可以得出
+    $\tau$ 等于 $\delta \to \tau$，这是不可能的，因为类型系统不是递归的。（你可以思考 $\lambda x \to x x$ 中 $x$
+    的类型来做同样的考虑）
+
+
+    2.17 *非常* 的适当类型是 \((\text{N} \to \text{N}) \to (\text{N} \to \text{N})\)。那么：
+
+
+    - ((very_(N->N)->(N->N) friendly_(N->N)) wizards)_N
+
+    - (((very_(N->N)->(N->N)) (very_(N->N)->(N->N)) friendly_(N->N))) wizards)_N
+
+
+    注意，类型 N -> N 也适用于该示例，括号如下：
+
+
+    (very (friendly wizard))。
+
+
+    但这会做出错误的预测，即 (very_N->N wizards_N) 也是类型正确的。
+
+
+    ## 第3章练习题解答
+
+
+    ```
+
+    module SolFPH where
+
+
+    import FPH
+
+    ```
+
+
+    3.1 运算符 `^` 的优先级高于 `*` 和 `/`，而 `*` 和 `/` 的优先级又高于 `+` 和 `-`。
+
+
+    3.2 解释器将其读作 `2 ^ (3 ^ 4)`，因为我们得到：
+
+
+    ```
+
+    Prelude> 2^3^4
+
+    2417851639229258349412352
+
+    Prelude> 2^(3^4)
+
+    2417851639229258349412352
+
+    Prelude> (2^3)^4
+
+    4096
+
+    ```
+
+
+    3.3 `(:)` 的一般类型是 `a -> [a] -> [a]`。在这个特定示例中，它用于在字符串前放置一个字符，因此类型实例化为
+
+
+    Char -> [Char] -> [Char]。
+
+
+    3.4 `(>3)` 表示大于 3 的属性，即 `\lambda x -> x > 3`，而 `(3>)` 表示小于 3 的属性，即 `\lambda x
+    -> 3 > x`。
+
+
+    3.5 `putStrLn (story (-1))` 会无限循环，因为每一步控制变量 k 都会减 1，因此基准情况 0 永远不会达到。
+
+
+    3.6 递归定义需要一个基准情况，而 GNU 定义为 ''GNU''s not Unix'' 没有基准情况。（这种没有基准情况的递归定义称为共递归。）
+
+
+    3.7 你可能期望 `(\ x y -> x /= y)` 的类型为 `a -> a -> Bool`，但实际上你得到的是 `(Eq a) => a ->
+    a -> Bool`。这是因为不等式的这种通用类型只能由其实例可检查相等性的类型来实例化。
+
+
+    3.8 没有区别。（表达式 f 和 \x -> f x 之间的等价称为 η-等价，从 \x -> f x 到 f 的归约步骤称为 η-转换。）
+
+
+    3.9 函数组合 `all . (/=)` 的类型是
+
+
+    (Eq a) => a -> [a] -> Bool。
+
+
+    该函数检查类型 a 的一个项是否不等于类型 [a] 列表中的所有元素。因此，一个合适的名称是 notElem，意为“不属于元素”。
+
+
+    3.10 `all . (==)` 的类型与 `all . (/=)` 相同：
+
+
+    (Eq a) => a -> [a] -> Bool。
+
+
+    这个函数组合的合适名称是 elem，意为“属于元素”：
+
+
+    3.11 测试无限列表相等性的算法可以如下进行。测试两个列表的首元素是否相等。如果不相等，返回 False，否则继续处理列表的其余部分，直到找到两个不相等的元素。请注意，这种方式下无限列表的相等性只能在有限步数内被证伪，而不能被验证。以下是一个实现（适用于有限列表和无限列表）：
+
+
+    '
+  merge: -1
+- raw:
+  - "[PAGE 7]\n\n```\n```haskell\nlistEq :: (Eq a) => [a] -> [a] -> Bool\nlistEq []\
+    \     []     = True\nlistEq []     _      = False\nlistEq _      []     = False\n\
+    listEq (x:xs) (y:ys) = x == y && listEq xs ys\n```\n```\n\nIf the input lists\
+    \ are guaranteed to be infinite, the first three clauses can be dropped:\n\n```\n\
+    ```haskell\ninfListEq :: (Eq a) => [a] -> [a] -> Bool\ninfListEq (x:xs) (y:ys)\
+    \ = x == y && infListEq xs ys\n```\n```\n\nA call to `infListEq xs ys`, where\
+    \ both `xs` and `ys` are infinite, will either yield `False` or run forever.\n\
+    \n# 3.12\n\n```\n```haskell\nminList :: Ord a => [a] -> a\nminList [x]     = x\n\
+    minList (x:y:ys) = minList ((min x y) : ys)\n```\n```\n\nNote that this function\
+    \ is predefined in the Haskell Prelude as `minimum`.\n\n# 3.13\n\n```\n```haskell\n\
+    delete :: Ord a => a -> [a] -> [a]\ndelete x []     = []\ndelete x (y:ys) | x\
+    \ == y    = ys\n              | otherwise = y : (delete x ys)\n```\n```\n\nIn\
+    \ order for it to delete every occurence of x, the function has to be recursive\
+    \ also in the case of `x == y`, i.e. has to return `delete x ys` instead of `ys`.\n\
+    \n# 3.14"
+  - "[PAGE 8]\n\n```\nstr :: Ord a => [a] -> [a]\nstr [] = []\nstr xs = x : str (delete\
+    \ x xs)\n    where x = minList xs\n```\n\n# 3.16\n\n```\naverageLength :: String\
+    \ -> Rational\naverageLength sonnet = average (map f (words sonnet))\n    where\
+    \ f = length . filter (`notElem` \"?;,.\")\n```\n\n# 3.17\n\n```\nsublist :: Ord\
+    \ a => [a] -> [a] -> Bool\nsublist [] [] = True\nsublist xs [] = False\nsublist\
+    \ xs (y:ys) = prefix xs (y:ys) || sublist xs ys\n```\n\n# 3.18 The type of vh\
+    \ is Char -> Char.\n\n# 3.19\n\n```\ndata DeclClass = One | Two | Three | Four\
+    \ | Five\n\nswedishPlural :: String -> DeclClass -> String\nswedishPlural d =\
+    \ case d of\n    One -> init noun ++ \"or\"\n    Two -> init noun ++ \"ar\"\n\
+    \    Three -> if (last noun) `elem` swedishVowels\n        then noun ++ \"r\"\n\
+    \        else noun ++ \"er\"\n    Four -> noun ++ \"n\"\n    Five -> noun\n```"
+  - '[PAGE 9]
+
+
+    ```
+
+    appendSuffixY :: [Phoneme] -> [Phoneme] -> [Phoneme]
+
+    appendSuffixX stem suffix = stem ++ map (vh (vow stem)) suffix
+
+    where
+
+    vow = head . filter (’elem’ yaelmaniVowels)
+
+    hi = fValue High
+
+    vh p p’ | hi p == hi p’ = (fMatch Back (fValue Back p)
+
+    . fMatch Round (fValue Round p)) p’
+
+    | otherwise = p’
+
+    ```
+
+
+    # Solutions to Exercises from Chapter 4
+
+
+    ```
+
+    module SolFSynF where
+
+
+    import Data.List
+
+    import FSynF
+
+    ```
+
+
+    4.1
+
+
+    +   column -> A | B | C | D | E | F | G | H | I | J
+
+    +   row -> I | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10
+
+    +   attack -> column row
+
+    +   ship -> battleship | frigate | submarine | destroyer
+
+    +   reaction -> missed | hit ship | sunk ship
+
+    +   turn -> attack reaction
+
+    +   surrender -> attack defeated
+
+    +   game -> surrender | turn game'
+  - '[PAGE 10]
+
+
+    ```
+
+    colour → red | yellow | blue | green | orange
+
+    answer → black | white
+
+    guess → colour colour colour colour
+
+    reaction → {answer}
+
+    turn → guess reaction
+
+    game → turn | turn turn | turn turn turn | turn turn turn turn turn
+
+    ```
+
+
+    # 4.3 Grammar for chess:
+
+
+    ```
+
+    figure → King | Queen | Knight | Rook | Bishop | Pawn
+
+    row → a | b | c | d | e | f | g | h
+
+    column → 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
+
+    whitemove → figure row column
+
+    blackmove → figure row column
+
+    game → whitemove blackmove game
+
+    ```
+
+
+    The grammar for bingo is left to the reader.
+
+
+    4.4 The sure sign of an infinite context-free language is a production of the
+    form A → WAV, where W and V are not both empty. An example is the production rule
+    game → turn game. This is called recursive use of a nonterminal. The recursion
+    can also be indirect, via one or more other nonterminals: A → WBV, B → YAZ is
+    an example of recursive use of A, B. Check the grammars for this kind of recursion
+    and you have spotted the ones that generate infinite languages.
+
+
+    # 4.5 Introduce a rewrite symbol eps for the empty string:
+
+
+    ```
+
+    character → A | ... | Z | a | ... | z | - | . | ! | ? | ! | ; | :
+
+    string → eps | character string
+
+    eps →
+
+    ```'
+  - "[PAGE 11]\n\n4.6 We add a rule for adjectives (ADJ) and extend the rule for CNs\
+    \ with the possibility of having an adjective in front of a common noun (note\
+    \ that this is recursive and allows for NPs like *the happy evil dwarf*).\n\n\
+    ```\nADJ → happy | evil\nCN → ... | ADJ CN\n```\n\n4.7 First we add two rules\
+    \ for building PPs from a preposition and an NP. Then we extend the rule for NPs,\
+    \ in order to generate NPs like *a giant with a sword*. Note that we don't simply\
+    \ add a recursive production NP → NP PP. If we did this, we would only allow arbitrarily\
+    \ many PPs as NP modifiers but also generate NPs like *Little Mook with a sword*\
+    \ (which we want to exclude). Finally, we also extend the VP rule for building\
+    \ VPs with preposition phrases.\n\n```\nP → with\nPP → P NP\nNP → ... | DET CN\
+    \ PP\nVP → ... | TV NP PP\n```\n\n4.8 We extend the fragment with the following\
+    \ productions:\n\n```\nCOORD → and\nRCN → ... | CN that VP COORD VP\n      | CN\
+    \ that NP TV COORD NP TV\n```\n\nThese rules take into account that only 'parallel'\
+    \ RCNs may be coordinated (cf. [Ros67]); while *the dwarf that helped Goldilocks\
+    \ and admired Snow White* is fine, an NP like *the dwarf that Goldilocks helped\
+    \ and admired Snow White* is ungrammatical.\n\nHowever, they have the disadvantage\
+    \ that they are not recursive, so we cannot generate *the dwarf that helped Goldilocks\
+    \ and admired the princess that shuddered*"
+  - '[PAGE 12]
+
+
+    and laughed, unless we add more productions. We can do this, of course, but we
+    seem to miss a generalisation.
+
+
+    4.12 Assume p expresses the wizard polishes his wand, q expresses the wizard learns
+    a new spell, r expresses the wizard is lazy, s expresses the peasant will deal
+    with the devil, t expresses the peasant has a plan to outwit the devil, u expresses
+    unicorns exist, v expresses dragons exist, and w expresses goblins exist. Then
+    we can translate the sentences as follows.
+
+
+    +   1. The wizard polishes his wand and learns a new spell, or he is lazy. (4.1)
+
+    +      ~ ((p ∧ q) ∨ r
+
+    +   2. The peasant will deal with the devil only if he has a plan
+
+    +      to outwit him. (4.2)
+
+    +      ~ ~(s ∧ ~t)
+
+    +   3. If neither unicorns nor dragons exist, then neither do goblins. (4.3)
+
+    +      ~ ~(~u ∧ ~v ∧ w)
+
+
+    The problem was to find reasonable translations for only if and for if... then.
+
+
+    4.13 Define F1 (+) F2 as (F1 ∧ ~F2) ∨ (~F1 ∧ F2).
+
+
+    4.14 Formulas of propositional logic in Polish notation are uniquely readable.
+    The atoms are surely uniquely readable. Assume that P is uniquely readable. Then
+    ~P is as well. Assume that P1 and P2 are uniquely readable. Then ^P1P2 and V P1P2
+    are uniquely readable as well.
+
+
+    # 4.15
+
+
+    ```
+
+    opsNr :: Form -> Int
+
+    opsNr (P _) = 0
+
+    opsNr (Ng f) = 1 + opsNr f
+
+    opsNr (Cnj fs) = 1 + sum (map opsNr fs)
+
+    opsNr (Dsj fs) = 1 + sum (map opsNr fs)
+
+    ```
+
+
+    # 4.16'
+  - '[PAGE 13]
+
+
+    ```
+
+    ```haskell
+
+    depth :: Form -> Int
+
+    depth (P _ _) = 0
+
+    depth (Ng f) = 1 + depth f
+
+    depth (Cnj []) = 1
+
+    depth (Cnj fs) = 1 + maximum (map depth fs)
+
+    depth (Dsj []) = 1
+
+    depth (Dsj fs) = 1 + maximum (map depth fs)
+
+    ```
+
+    ```
+
+
+    # 4.17
+
+
+    ```
+
+    ```haskell
+
+    propNames :: Form -> [String]
+
+    propNames (P name) = [name]
+
+    propNames (Ng f) = propNames f
+
+    propNames (Cnj fs) = (sort.nub.concat) (map propNames fs)
+
+    propNames (Dsj fs) = (sort.nub.concat) (map propNames fs)
+
+    ```
+
+    ```
+
+
+    # 4.18
+
+
+    # Solutions to Exercises from Chapter 5
+
+
+    ```
+
+    ```haskell
+
+    module SolFSemF where
+
+
+    import FSynF
+
+    import FSemF
+
+    import InfEngine
+
+    import System.Random
+
+    ```
+
+    ```
+
+
+    Note: System.Random is used for random number generation in the Mastermind implementation.
+
+
+    # 5.1
+
+
+    As the picture on page ?? suggests, a battleship takes up five squares, a frigate
+    four,'
+  - '[PAGE 14]
+
+
+    a destroyer three, and a submarine two. To check whether a vessel is sunk by an
+    attack, find out whether find out if the ship ocu
+
+
+    ```
+
+    sunk :: Attack -> Ship -> State -> Bool
+
+    sunk (row,column) (positions,earlierHits) Battleship
+
+    sunk (row,column) Frigate
+
+    sunk (row,column) Submarine
+
+    sunk (row,column) Destroyer
+
+    ```
+
+
+    # 5.2
+
+
+    There are lots of other things to be said. E.g., you should not shout ''hit''
+    as a response to an attack when this is not true (Quality). You should not keep
+    quiet as a response to an attack (Quantity). You should not mumble something incomprehensible
+    as a response to an attack (Mode of Expression). When voicing an attack, you should
+    speak up loud and clear (Mode of Expression). In short, the Gricean maxims tell
+    you to play the game according to the rules, and they also tell you a thing or
+    two about how to interpret the rules.
+
+
+    # 5.3
+
+
+    +   (1) V+(¬p ∨ p) = 1,
+
+    +   (2) V+(p ∧ ¬p) = 0,
+
+    +   (3) V+(¬(p ∨ ¬p)) = 0
+
+    +   (4) V+(¬(p ∧ ¬p)) = 1,
+
+    +   (5) V+(p ∨ (q ∧ r)) = 1.
+
+
+    # 5.4
+
+
+    A tautology is a formula that is true for any valuation. If you negate a tautology
+    you get a formula that is false for any valuation. By definition, this is a contradiction.
+    Vice versa the same holds, so any negated contradiction is a tautology.
+
+
+    # 5.5
+
+
+    +   (1) p ∧ ¬q is satisfied by p ↦ 1, q ↦ 0.
+
+    +   (2) p ∧ ¬p is not satisfiable.
+
+    +   (3) p → ¬p is satisfied by p ↦ 0.
+
+
+    # 5.6'
+  md: "\n```haskell\nlistEq :: (Eq a) => [a] -> [a] -> Bool\nlistEq []     []    \
+    \ = True\nlistEq []     _      = False\nlistEq _      []     = False\nlistEq (x:xs)\
+    \ (y:ys) = x == y && listEq xs ys\n```\n\nIf the input lists are guaranteed to\
+    \ be infinite, the first three clauses can be dropped:\n\n```haskell\ninfListEq\
+    \ :: (Eq a) => [a] -> [a] -> Bool\ninfListEq (x:xs) (y:ys) = x == y && infListEq\
+    \ xs ys\n```\n\nA call to `infListEq xs ys`, where both `xs` and `ys` are infinite,\
+    \ will either yield `False` or run forever.\n\n## 3.12\n\n```haskell\nminList\
+    \ :: Ord a => [a] -> a\nminList [x]     = x\nminList (x:y:ys) = minList ((min\
+    \ x y) : ys)\n```\n\nNote that this function is predefined in the Haskell Prelude\
+    \ as `minimum`.\n\n## 3.13\n\n```haskell\ndelete :: Ord a => a -> [a] -> [a]\n\
+    delete x []     = []\ndelete x (y:ys) | x == y    = ys\n              | otherwise\
+    \ = y : (delete x ys)\n```\n\nIn order for it to delete every occurence of x,\
+    \ the function has to be recursive also in the case of `x == y`, i.e. has to return\
+    \ `delete x ys` instead of `ys`.\n\n## 3.14\n\n```haskell\nstr :: Ord a => [a]\
+    \ -> [a]\nstr [] = []\nstr xs = x : str (delete x xs)\n    where x = minList xs\n\
+    ```\n\n## 3.16\n\n```haskell\naverageLength :: String -> Rational\naverageLength\
+    \ sonnet = average (map f (words sonnet))\n    where f = length . filter (`notElem`\
+    \ \"?;,.\")\n```\n\n## 3.17\n\n```haskell\nsublist :: Ord a => [a] -> [a] -> Bool\n\
+    sublist [] [] = True\nsublist xs [] = False\nsublist xs (y:ys) = prefix xs (y:ys)\
+    \ || sublist xs ys\n```\n\n## 3.18 The type of vh is Char -> Char.\n\n## 3.19\n\
+    \n```haskell\ndata DeclClass = One | Two | Three | Four | Five\n\nswedishPlural\
+    \ :: String -> DeclClass -> String\nswedishPlural noun = case noun of\n    One\
+    \ -> init noun ++ \"or\"\n    Two -> init noun ++ \"ar\"\n    Three -> if (last\
+    \ noun) `elem` swedishVowels\n        then noun ++ \"r\"\n        else noun ++\
+    \ \"er\"\n    Four -> noun ++ \"n\"\n    Five -> noun\n```\n\n```haskell\nappendSuffixX\
+    \ :: [Phoneme] -> [Phoneme] -> [Phoneme]\nappendSuffixX stem suffix = stem ++\
+    \ map (vh (vow stem)) suffix\n    where\n    vow = head . filter (`elem` yaelmaniVowels)\n\
+    \    hi = fValue High\n    vh p p' | hi p == hi p' = (fMatch Back (fValue Back\
+    \ p)\n        . fMatch Round (fValue Round p)) p'\n    | otherwise = p'\n```\n\
+    \n## Solutions to Exercises from Chapter 4\n\n```haskell\nmodule SolFSynF where\n\
+    \nimport Data.List\nimport FSynF\n```\n\n### 4.1\n\n- column -> A | B | C | D\
+    \ | E | F | G | H | I | J\n- row -> I | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10\n-\
+    \ attack -> column row\n- ship -> battleship | frigate | submarine | destroyer\n\
+    - reaction -> missed | hit ship | sunk ship\n- turn -> attack reaction\n- surrender\
+    \ -> attack defeated\n- game -> surrender | turn game\n\n- colour → red | yellow\
+    \ | blue | green | orange\n- answer → black | white\n- guess → colour colour colour\
+    \ colour\n- reaction → {answer}\n- turn → guess reaction\n- game → turn | turn\
+    \ turn | turn turn turn | turn turn turn turn turn\n\n### 4.3 Grammar for chess:\n\
+    \n```text\nfigure → King | Queen | Knight | Rook | Bishop | Pawn\nrow → a | b\
+    \ | c | d | e | f | g | h\ncolumn → 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8\nwhitemove →\
+    \ figure row column\nblackmove → figure row column\ngame → whitemove blackmove\
+    \ game\n```\n\nThe grammar for bingo is left to the reader.\n\n### 4.4 The sure\
+    \ sign of an infinite context-free language is a production of the form A → WAV,\
+    \ where W and V are not both empty. An example is the production rule game → turn\
+    \ game. This is called recursive use of a nonterminal. The recursion can also\
+    \ be indirect, via one or more other nonterminals: A → WBV, B → YAZ is an example\
+    \ of recursive use of A, B. Check the grammars for this kind of recursion and\
+    \ you have spotted the ones that generate infinite languages.\n\n### 4.5 Introduce\
+    \ a rewrite symbol eps for the empty string:\n\n```text\ncharacter → A | ... |\
+    \ Z | a | ... | z | - | . | , | ! | ? | ; | :\nstring → eps | character string\n\
+    eps →\n```\n\n### 4.6 We add a rule for adjectives (ADJ) and extend the rule for\
+    \ CNs with the possibility of having an adjective in front of a common noun (note\
+    \ that this is recursive and allows for NPs like *the happy evil dwarf*).\n\n\
+    ```text\nADJ → happy | evil\nCN → ... | ADJ CN\n```\n\n### 4.7 First we add two\
+    \ rules for building PPs from a preposition and an NP. Then we extend the rule\
+    \ for NPs, in order to generate NPs like *a giant with a sword*. Note that we\
+    \ don't simply add a recursive production NP → NP PP. If we did this, we would\
+    \ only allow arbitrarily many PPs as NP modifiers but also generate NPs like *Little\
+    \ Mook with a sword* (which we want to exclude). Finally, we also extend the VP\
+    \ rule for building VPs with preposition phrases.\n\n```text\nP → with\nPP → P\
+    \ NP\nNP → ... | DET CN PP\nVP → ... | TV NP PP\n```\n\n### 4.8 We extend the\
+    \ fragment with the following productions:\n\n```text\nCOORD → and\nRCN → ...\
+    \ | CN that VP COORD VP\n      | CN that NP TV COORD NP TV\n```\n\nThese rules\
+    \ take into account that only 'parallel' RCNs may be coordinated (cf. [Ros67]);\
+    \ while *the dwarf that helped Goldilocks and admired Snow White* is fine, an\
+    \ NP like *the dwarf that Goldilocks helped and admired Snow White* is ungrammatical.\n\
+    \nHowever, they have the disadvantage that they are not recursive, so we cannot\
+    \ generate *the dwarf that helped Goldilocks and admired the princess that shuddered*\
+    \ and laughed, unless we add more productions. We can do this, of course, but\
+    \ we seem to miss a generalisation.\n\n### 4.12 Assume p expresses the wizard\
+    \ polishes his wand, q expresses the wizard learns a new spell, r expresses the\
+    \ wizard is lazy, s expresses the peasant will deal with the devil, t expresses\
+    \ the peasant has a plan to outwit the devil, u expresses unicorns exist, v expresses\
+    \ dragons exist, and w expresses goblins exist. Then we can translate the sentences\
+    \ as follows.\n\n- 1. The wizard polishes his wand and learns a new spell, or\
+    \ he is lazy. (4.1)\n  ~ ((p ∧ q) ∨ r)\n- 2. The peasant will deal with the devil\
+    \ only if he has a plan to outwit him. (4.2)\n  ~ ~(s ∧ ~t)\n- 3. If neither unicorns\
+    \ nor dragons exist, then neither do goblins. (4.3)\n  ~ ~(~u ∧ ~v ∧ w)\n\nThe\
+    \ problem was to find reasonable translations for only if and for if... then.\n\
+    \n### 4.13 Define F1 (+) F2 as (F1 ∧ ~F2) ∨ (~F1 ∧ F2).\n\n### 4.14 Formulas of\
+    \ propositional logic in Polish notation are uniquely readable. The atoms are\
+    \ surely uniquely readable. Assume that P is uniquely readable. Then ~P is as\
+    \ well. Assume that P1 and P2 are uniquely readable. Then ^P1P2 and V P1P2 are\
+    \ uniquely readable as well.\n\n### 4.15\n\n```haskell\nopsNr :: Form -> Int\n\
+    opsNr (P _) = 0\nopsNr (Ng f) = 1 + opsNr f\nopsNr (Cnj fs) = 1 + sum (map opsNr\
+    \ fs)\nopsNr (Dsj fs) = 1 + sum (map opsNr fs)\n```\n\n### 4.16\n\n```haskell\n\
+    depth :: Form -> Int\ndepth (P _ _) = 0\ndepth (Ng f) = 1 + depth f\ndepth (Cnj\
+    \ []) = 1\ndepth (Cnj fs) = 1 + maximum (map depth fs)\ndepth (Dsj []) = 1\ndepth\
+    \ (Dsj fs) = 1 + maximum (map depth fs)\n```\n\n### 4.17\n\n```haskell\npropNames\
+    \ :: Form -> [String]\npropNames (P name) = [name]\npropNames (Ng f) = propNames\
+    \ f\npropNames (Cnj fs) = (sort.nub.concat) (map propNames fs)\npropNames (Dsj\
+    \ fs) = (sort.nub.concat) (map propNames fs)\n```\n\n### 4.18\n\n## Solutions\
+    \ to Exercises from Chapter 5\n\n```haskell\nmodule SolFSemF where\n\nimport FSynF\n\
+    import FSemF\nimport InfEngine\nimport System.Random\n```\n\nNote: System.Random\
+    \ is used for random number generation in the Mastermind implementation.\n\n###\
+    \ 5.1 As the picture on page ?? suggests, a battleship takes up five squares,\
+    \ a frigate four, a destroyer three, and a submarine two. To check whether a vessel\
+    \ is sunk by an attack, find out if the ship ocu\n\n```haskell\nsunk :: Attack\
+    \ -> Ship -> State -> Bool\nsunk (row,column) (positions,earlierHits) Battleship\n\
+    sunk (row,column) Frigate\nsunk (row,column) Submarine\nsunk (row,column) Destroyer\n\
+    ```\n\n### 5.2 There are lots of other things to be said. E.g., you should not\
+    \ shout 'hit' as a response to an attack when this is not true (Quality). You\
+    \ should not keep quiet as a response to an attack (Quantity). You should not\
+    \ mumble something incomprehensible as a response to an attack (Mode of Expression).\
+    \ When voicing an attack, you should speak up loud and clear (Mode of Expression).\
+    \ In short, the Gricean maxims tell you to play the game according to the rules,\
+    \ and they also tell you a thing or two about how to interpret the rules.\n\n\
+    ### 5.3\n\n- (1) V+(¬p ∨ p) = 1,\n- (2) V+(p ∧ ¬p) = 0,\n- (3) V+(¬(p ∨ ¬p)) =\
+    \ 0\n- (4) V+(¬(p ∧ ¬p)) = 1,\n- (5) V+(p ∨ (q ∧ r)) = 1.\n\n### 5.4 A tautology\
+    \ is a formula that is true for any valuation. If you negate a tautology you get\
+    \ a formula that is false for any valuation. By definition, this is a contradiction.\
+    \ Vice versa the same holds, so any negated contradiction is a tautology.\n\n\
+    ### 5.5\n\n- (1) p ∧ ¬q is satisfied by p ↦ 1, q ↦ 0.\n- (2) p ∧ ¬p is not satisfiable.\n\
+    - (3) p → ¬p is satisfied by p ↦ 0.\n\n### 5.6\n"
+  mdcn: "\n\n```haskell\nlistEq :: (Eq a) => [a] -> [a] -> Bool\nlistEq []     []\
+    \     = True\nlistEq []     _      = False\nlistEq _      []     = False\nlistEq\
+    \ (x:xs) (y:ys) = x == y && listEq xs ys\n```\n\n如果输入列表保证是无限的，可以删除前三个子句：\n\n```haskell\n\
+    infListEq :: (Eq a) => [a] -> [a] -> Bool\ninfListEq (x:xs) (y:ys) = x == y &&\
+    \ infListEq xs ys\n```\n\n对 `infListEq xs ys` 的调用，其中 `xs` 和 `ys` 都是无限的，将产生 `False`\
+    \ 或永远运行。\n\n## 3.12\n\n```haskell\nminList :: Ord a => [a] -> a\nminList [x] \
+    \    = x\nminList (x:y:ys) = minList ((min x y) : ys)\n```\n\n请注意，此函数在 Haskell\
+    \ Prelude 中预定义为 `minimum`。\n\n## 3.13\n\n```haskell\ndelete :: Ord a => a -> [a]\
+    \ -> [a]\ndelete x []     = []\ndelete x (y:ys) | x == y    = ys\n           \
+    \   | otherwise = y : (delete x ys)\n```\n\n为了删除 x 的每个出现，函数在 `x == y` 的情况下也必须是递归的，即必须返回\
+    \ `delete x ys` 而不是 `ys`。\n\n## 3.14\n\n```haskell\nstr :: Ord a => [a] -> [a]\n\
+    str [] = []\nstr xs = x : str (delete x xs)\n    where x = minList xs\n```\n\n\
+    ## 3.16\n\n```haskell\naverageLength :: String -> Rational\naverageLength sonnet\
+    \ = average (map f (words sonnet))\n    where f = length . filter (`notElem` \"\
+    ?;,.\")\n```\n\n## 3.17\n\n```haskell\nsublist :: Ord a => [a] -> [a] -> Bool\n\
+    sublist [] [] = True\nsublist xs [] = False\nsublist xs (y:ys) = prefix xs (y:ys)\
+    \ || sublist xs ys\n```\n\n## 3.18 vh 的类型是 Char -> Char。\n\n## 3.19\n\n```haskell\n\
+    data DeclClass = One | Two | Three | Four | Five\n\nswedishPlural :: String ->\
+    \ DeclClass -> String\nswedishPlural noun = case noun of\n    One -> init noun\
+    \ ++ \"or\"\n    Two -> init noun ++ \"ar\"\n    Three -> if (last noun) `elem`\
+    \ swedishVowels\n        then noun ++ \"r\"\n        else noun ++ \"er\"\n   \
+    \ Four -> noun ++ \"n\"\n    Five -> noun\n```\n\n```haskell\nappendSuffixX ::\
+    \ [Phoneme] -> [Phoneme] -> [Phoneme]\nappendSuffixX stem suffix = stem ++ map\
+    \ (vh (vow stem)) suffix\n    where\n    vow = head . filter (`elem` yaelmaniVowels)\n\
+    \    hi = fValue High\n    vh p p' | hi p == hi p' = (fMatch Back (fValue Back\
+    \ p)\n        . fMatch Round (fValue Round p)) p'\n    | otherwise = p'\n```\n\
+    \n## 第4章练习题解答\n\n```haskell\nmodule SolFSynF where\n\nimport Data.List\nimport\
+    \ FSynF\n```\n\n### 4.1\n\n- 列 -> A | B | C | D | E | F | G | H | I | J\n- 行 ->\
+    \ I | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10\n- 攻击 -> 列 行\n- 舰船 -> 战列舰 | 护卫舰 | 潜艇\
+    \ | 驱逐舰\n- 反应 -> 未命中 | 命中舰船 | 击沉舰船\n- 回合 -> 攻击 反应\n- 投降 -> 攻击 被击败\n- 游戏 -> 投降\
+    \ | 回合 游戏\n\n- 颜色 → 红色 | 黄色 | 蓝色 | 绿色 | 橙色\n- 答案 → 黑色 | 白色\n- 猜测 -> 颜色 颜色 颜色 颜色\n\
+    - 反应 → {答案}\n- 回合 -> 猜测 反应\n- 游戏 -> 回合 | 回合 回合 | 回合 回合 回合 | 回合 回合 回合 回合 回合\n\n\
+    ### 4.3 国际象棋语法：\n\n```text\nfigure → King | Queen | Knight | Rook | Bishop | Pawn\n\
+    row → a | b | c | d | e | f | g | h\ncolumn → 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8\n\
+    whitemove → figure row column\nblackmove → figure row column\ngame → whitemove\
+    \ blackmove game\n```\n\n宾果游戏的语法留给读者。\n\n### 4.4 无上下文无穷语言的确定迹象是形式为 A → WAV 的产生式，其中\
+    \ W 和 V 不能同时为空。一个例子是产生式规则 game → turn game。这称为非终结符的递归使用。递归也可以是间接的，通过一个或多个其他非终结符：A\
+    \ → WBV, B → YAZ 是 A, B 递归使用的示例。检查语法中这种递归，你就能发现那些生成无穷语言的语法。\n\n### 4.5 为空字符串引入重写符号\
+    \ eps：\n\n```text\ncharacter → A | ... | Z | a | ... | z | - | . | , | ! | ? |\
+    \ ; | :\nstring → eps | character string\neps →\n```\n\n### 4.6 我们为形容词 (ADJ) 添加一条规则，并扩展\
+    \ CN 的规则，使其可以在普通名词前加上形容词（请注意，这是递归的，并允许像 *快乐邪恶的侏儒* 这样的名词短语）。\n\n```text\nADJ →\
+    \ happy | evil\nCN → ... | ADJ CN\n```\n\n### 4.7 首先，我们添加两条规则，用于从介词和名词短语构建介词短语。然后，我们扩展名词短语的规则，以生成像\
+    \ *拿着剑的巨人* 这样的名词短语。请注意，我们并不简单地添加递归产生式 NP → NP PP。如果我们这样做，我们将只允许任意多个介词短语作为名词短语的修饰语，但也会生成像\
+    \ *小木头人拿着剑* 这样的名词短语（我们希望排除）。最后，我们还扩展动词短语规则，用于用介词短语构建动词短语。\n\n```text\nP → with\n\
+    PP → P NP\nNP → ... | DET CN PP\nVP → ... | TV NP PP\n```\n\n### 4.8 我们用以下产生式扩展片段：\n\
+    \n```text\nCOORD → and\nRCN → ... | CN that VP COORD VP\n      | CN that NP TV\
+    \ COORD NP TV\n```\n\n这些规则考虑到只有“平行”的 RCN 才能协调（参见 [Ros67]）；而 *帮助了金发姑娘并欣赏白雪公主的侏儒*\
+    \ 是可以接受的，但像 *被金发姑娘帮助并欣赏白雪公主的侏儒* 这样的名词短语是不合语法的。\n\n然而，它们的缺点是不递归，因此除非添加更多产生式，否则我们无法生成\
+    \ *帮助了金发姑娘并欣赏那个颤抖的公主的侏儒* 并大笑。当然，我们可以这样做，但我们似乎错过了一个概括。\n\n### 4.12 假设 p 表示巫师擦拭他的魔杖，q\
+    \ 表示巫师学习新法术，r 表示巫师很懒，s 表示农民将与魔鬼交易，t 表示农民有计划智胜魔鬼，u 表示独角兽存在，v 表示龙存在，w 表示地精存在。那么我们可以按如下方式翻译句子。\n\
+    \n- 1. 巫师擦拭他的魔杖并学习新法术，或者他很懒。(4.1) ~ ((p ∧ q) ∨ r)\n- 2. 农民只有在有计划智胜魔鬼时才会与魔鬼交易。(4.2)\
+    \ ~ ~(s ∧ ~t)\n- 3. 如果独角兽和龙都不存在，那么地精也不存在。(4.3) ~ ~(~u ∧ ~v ∧ w)\n\n问题是为“仅当”和“如果...那么”找到合理的翻译。\n\
+    \n### 4.13 定义 F1 (+) F2 为 (F1 ∧ ~F2) ∨ (~F1 ∧ F2)。\n\n### 4.14 波兰表示法的命题逻辑公式具有唯一可读性。原子命题肯定具有唯一可读性。假设\
+    \ P 具有唯一可读性。那么 ~P 也具有。假设 P1 和 P2 具有唯一可读性。那么 ^P1P2 和 V P1P2 也具有唯一可读性。\n\n### 4.15\n\
+    \n```haskell\nopsNr :: Form -> Int\nopsNr (P _) = 0\nopsNr (Ng f) = 1 + opsNr\
+    \ f\nopsNr (Cnj fs) = 1 + sum (map opsNr fs)\nopsNr (Dsj fs) = 1 + sum (map opsNr\
+    \ fs)\n```\n\n### 4.16\n\n```haskell\ndepth :: Form -> Int\ndepth (P _ _) = 0\n\
+    depth (Ng f) = 1 + depth f\ndepth (Cnj []) = 1\ndepth (Cnj fs) = 1 + maximum (map\
+    \ depth fs)\ndepth (Dsj []) = 1\ndepth (Dsj fs) = 1 + maximum (map depth fs)\n\
+    ```\n\n### 4.17\n\n```haskell\npropNames :: Form -> [String]\npropNames (P name)\
+    \ = [name]\npropNames (Ng f) = propNames f\npropNames (Cnj fs) = (sort.nub.concat)\
+    \ (map propNames fs)\npropNames (Dsj fs) = (sort.nub.concat) (map propNames fs)\n\
+    ```\n\n### 4.18\n\n## 第5章练习题解答\n\n```haskell\nmodule SolFSemF where\n\nimport\
+    \ FSynF\nimport FSemF\nimport InfEngine\nimport System.Random\n```\n\n注意：System.Random\
+    \ 用于 Mastermind 实现中的随机数生成。\n\n### 5.1 如第 ?? 页图片所示，战列舰占据五个方格，护卫舰四个，驱逐舰三个，潜艇两个。要检查一艘舰船是否被攻击击沉，请找出该船\
+    \ ocu\n\n```haskell\nsunk :: Attack -> Ship -> State -> Bool\nsunk (row,column)\
+    \ (positions,earlierHits) Battleship\nsunk (row,column) Frigate\nsunk (row,column)\
+    \ Submarine\nsunk (row,column) Destroyer\n```\n\n### 5.2 还有很多其他话要说。例如，当攻击不属实时，你不应大喊“命中”（质量准则）。你不应对攻击保持沉默（数量准则）。你不应咕哝些听不懂的话作为对攻击的回应（表达方式准则）。在表述攻击时，你应该大声清晰地说话（表达方式准则）。简而言之，格赖斯准则告诉你要按照规则玩游戏，也告诉你如何解释规则的一两件事。\n\
+    \n### 5.3\n\n- (1) V+(¬p ∨ p) = 1，\n- (2) V+(p ∧ ¬p) = 0，\n- (3) V+(¬(p ∨ ¬p))\
+    \ = 0\n- (4) V+(¬(p ∧ ¬p)) = 1，\n- (5) V+(p ∨ (q ∧ r)) = 1。\n\n### 5.4 重言式是对于任何赋值都为真的公式。如果你否定一个重言式，你会得到一个对于任何赋值都为假的公式。按定义，这是矛盾式。反之亦然，因此任何被否定的矛盾式都是重言式。\n\
+    \n### 5.5\n\n- (1) p ∧ ¬q 被 p ↦ 1, q ↦ 0 满足。\n- (2) p ∧ ¬p 不可满足。\n- (3) p → ¬p\
+    \ 被 p ↦ 0 满足。\n\n### 5.6\n\n"
+  merge: 1
+- raw:
+  - '[PAGE 15]
+
+
+    +   (1) ¬¬p ≡ p is true.
+
+    +   (2) p → q ≡ ¬p ∨ q is true.
+
+    +   (3) ¬(p ↔ q) ≡ ¬p ∧ q is false.
+
+
+    # 5.7
+
+
+    +   (1) p ⊨ p ∨ q is true.
+
+    +   (2) p → q ⊨ ¬p → ¬q is false.
+
+    +   (3) ¬q ⊨ p → q is false.
+
+    +   (4) ¬p, q → p ⊨ ¬q is true.
+
+
+    5.8 Assume F1 ⊨ F2. This means that every valuation that makes F1 true makes F2
+    true. This in turn means that every valuation that makes F2 false makes F1 false.
+    But this means that every valuation that makes ¬F2 true makes ¬F1 true. In other
+    words, ¬F2 ⊨ ¬F1.
+
+
+    # 5.10
+
+
+    ```
+
+    impliesL :: [Form] -> Form -> Bool
+
+    impliesL = implies . Cnj
+
+    ```
+
+
+    # 5.11
+
+
+    ```
+
+    propEquiv :: Form -> Form -> Bool
+
+    propEquiv f1 f2 = implies f1 f2 && implies f2 f1
+
+    ```
+
+
+    # 5.12'
+  - "[PAGE 16]\n\n```\naltEval :: [String] -> Form -> Bool\naltEval [] (P c) = False\n\
+    altEval (i:xs) (P c)\n| c == i = True\n| otherwise = altEval xs (P c)\naltEval\
+    \ xs (Ng f) = not (altEval xs f)\naltEval xs (Cnj fs) = all (altEval xs) fs\n\
+    altEval xs (Dj fs) = any (altEval xs) fs\n```\n\n5.13 If colour repetition is\
+    \ allowed there are 5⁴ possible settings: five colour choices for the first position\
+    \ times five colour choices for the second position times five colour choices\
+    \ for the third position times five colour choices for the fourth position. If\
+    \ colour repetition is forbidden there are 5 × 4 × 3 × 2 settings left. Five choices\
+    \ for the first position, one choice less for the second position because the\
+    \ colour of the first position is ruled out for the second position, and so on.\n\
+    \n5.14 The formula for the first position:\n\n```\nr1 <-> ~(r1 \\/ b1 \\/ g1 \\\
+    / o1)\n/\\ g1 <-> ~(r1 \\/ b1 \\/ g1 \\/ o1)\n/\\ b1 <-> ~(r1 \\/ g1 \\/ b1 \\\
+    / o1)\n/\\ g1 <-> ~(r1 \\/ y1 \\/ b1 \\/ o1)\n/\\ o1 <-> ~(r1 \\/ y1 \\/ b1 \\\
+    / g1).\n```\n\nThe formula we are after is the conjunction of the formulas for\
+    \ the four positions.\n\n5.15 First include the function that was given:\n\n```\n\
+    getColours :: IO [Colour]\ngetColours = do\n i <- getStdRandom (randomR (0,4))\n\
+    \ j <- getStdRandom (randomR (0,4))\n k <- getStdRandom (randomR (0,4))\n l <-\
+    \ getStdRandom (randomR (0,4))\n return [toEnum i,toEnum j, toEnum k, toEnum l]\n\
+    ```"
+  - "[PAGE 17]\n\nNext, define a game for a given secret:\n\n```\nplaygame :: [Colour]\
+    \ -> IO ()\nplaygame secret =\n  do\n    putStrLn \"Give a sequence of four colours\
+    \ from RGBYO\"\n    str <- getLine\n    let guess = string2pattern str\n    in\
+    \ if guess /= secret\n       then let answer = reaction secret guess\n       \
+    \     in do\n                 putStrLn (show answer)\n                 putStrLn\
+    \ \"Please make another guess\"\n                 playgame secret\n       else\
+    \ putStrLn \"correct\"\n```\n\nFinally, the function that generates a secret and\
+    \ plays the game for that secret.\n\n```\nmm :: IO ()\nmm = do\n  secret <- getColours\n\
+    \  playgame secret\n```\n\n# 5.16\n\nStupid guesses are the guesses that are already\
+    \ ruled out by previous feedback. To check this, we have to keep track of the\
+    \ information state. The stupid function checks the guess against the current\
+    \ state, as follows.\n\n```\nstupid :: [Pattern] -> Pattern -> Bool\nstupid state\
+    \ guess = notElem guess state\n```\n\nThe initial information state is given by:"
+  - "[PAGE 18]\n\n```\nstartState :: [Pattern]\nstartState = let colours = [minBound..maxBound]\
+    \ in\n             [ [c1,c2,c3,c4] | c1 <- colours, c2 <- colours,\n         \
+    \                      c3 <- colours, c4 <- colours ]\n```\n\nNew version of the\
+    \ Mastermind game that uses this:\n\n```\nplay :: IO()\nplay = play0 startState\n\
+    ```\n\n```\nplay0 :: [Pattern] -> IO()\nplay0 state =\n  do\n    putStrLn \"Give\
+    \ a sequence of four colours from RGBY0\"\n    str <- getLine\n    let guess =\
+    \ string2pattern str\n    in do\n      if stupid state guess\n      then putStrLn\
+    \ \"Not very clever\"\n      else putStrLn \"Hmm, clever guess..\"\n      if guess\
+    \ /= secret\n      then let answer = reaction secret guess\n      in do\n    \
+    \    putStrLn (show answer)\n        putStrLn \"Please make another guess\"\n\
+    \        play0 (updateMM state guess answer)\n      else putStrLn \"correct\"\n\
+    ```\n\n# 5.17\n\n+   (1) To see that ∀x(Ax ∧ Bx) means something stronger than\
+    \ All A are B, consider a model with A = {a}, B = {a, b}. In this model, All A\
+    \ are B is true, but ∀x(Ax ∧ Bx) is false, for b is a counterexample: an element\
+    \ of the domain of discourse that is B but not A.\n\n+   (2) To see that ∃x(Ax\
+    \ → Bx) means something weaker than Some A are B,"
+  - '[PAGE 19]
+
+
+    consider a model with \( A = \emptyset \) and \( B = \{b\} \). Then \( b \) has
+    the property \( \lambda x.Ax \to Bx \), so \( \exists x(Ax \to Bx) \) is true.
+    But Some \( A \) are \( B \) is false in this model.
+
+
+    # 5.18
+
+
+    +   Someone walks and someone talks. (5.4)
+
+    +   \(\exists x(Person \ x \land Walk \ x \land Talk \ x)\)
+
+    +   No wizard cast a spell or mixed a potion. (5.5)
+
+    +   \(\neg \exists x(Wizard \ x \land \exists y \exists z((Spell \ y \land Cast
+    \ x \ z) \lor (Potion \ z \land Mix \ x \ z)))\)
+
+    +   Every ballad that is sung by a princess is beautiful. (5.6)
+
+    +   \(\forall x \forall y((Ballad \ x \land Princess \ y \land Sing \ y \ x) \to
+    Beautiful \ x)\)
+
+    +   If a knight finds a dragon, he fights it. (5.7)
+
+    +   \(\forall x \forall y((Knight \ x \land Dragon \ y \land Find \ x \ y) \to
+    Fight \ x \ y)\)
+
+
+    # 5.19
+
+
+    +   (1) \( M \models \exists x(Px \land Rxx) \) is true.
+
+    +   (2) \( M \models \forall x(Px \to \exists y Rxy) \) is true.
+
+    +   (3) \( M \models \forall x(\exists y Rxy \to Rxx) \) is false.
+
+
+    # 5.20
+
+
+    +   (1) \(\models \forall x Px \lor \exists x \neg Px \) is true.
+
+    +   (2) \(\models \exists x \exists y Rxy \to \exists x \exists y Ryx \) is false.
+
+    +   (3) \(\models \forall x Rxx \to \forall x \exists y Rxy \) is true.
+
+    +   (4) \(\models \exists x Rxx \to \forall x \exists y Ryx \) is false.'
+  - '[PAGE 20]
+
+
+    # 5.21 Define \( F_a^v \) as follows.
+
+
+    +   \( (P(t))_d^v := P(t_a^v) \)
+
+    +   \( (R(t_1, t_2))_d^v := R(t_{1a}^v, t_{2a}^v) \)
+
+    +   \( (S(t_1, t_2, t_3))_d^v := S(t_{1a}^v, t_{2a}^v, t_{3a}^v) \)
+
+    +   \( (\neg F)_d^v := \neg F_d^v \)
+
+    +   \( (F_1 \land F_2)_d^v := F_{1d}^v \land F_{2d}^v \)
+
+    +   \( (F_1 \lor F_2)_d^v := F_{1d}^v \lor F_{2d}^v \)
+
+    +   \( (\forall v F)_d^v := \forall v F \)
+
+    +   \( (\forall u F)_d^v := \forall u F_d^v \text{ for } u \text{ different from
+    } v \)
+
+    +   \( (\exists v F)_d^v := \exists v F_d^v \)
+
+    +   \( (\exists u F)_d^v := \exists u F_d^v \text{ for } u \text{ different from
+    } v \)
+
+
+    5.22 Assume that model M has a domain D with a name \(\hat{d}\) for each \( d
+    \in D \). Use \( F_d^v \) in the new version of the truth definition, where truth
+    is defined for all closed formulas of the language. Note that no variable assignments
+    are needed. Note also that \( a, a_1, \dots \) are used for constants of the language;
+    this includes the new names of the form \(\hat{d}\).
+
+
+    +   \( M \models P(a) \text{ iff } I(a) \in I(P) \)
+
+    +   \( M \models R(a_1, a_2) \text{ iff } (I(a_1), I(a_2)) \in I(R) \)
+
+    +   \( M \models S(a_1, a_2, a_3) \text{ iff } (I(a_1), I(a_2), I(a_3)) \in I(S)
+    \)
+
+    +   \( M \models a_1 = a_2 \text{ iff } I(a_1) = I(a_2) \)
+
+    +   \( M \models \neg F \text{ iff it is not the case that } M \models F \)
+
+    +   \( M \models (F_1 \land F_2) \text{ iff } M \models F_1 \text{ and } M \models
+    F_2 \)
+
+    +   \( M \models (F_1 \lor F_2) \text{ iff } M \models F_1 \text{ or } M \models
+    F_2 \)
+
+    +   \( M \models \forall v F \text{ iff for all } d \in D \text{ it holds that
+    } M \models F_d^v \)
+
+    +   \( M \models \exists v F \text{ iff for at least one } d \in D \text{ it holds
+    that } M \models F_d^v \)
+
+
+    # 5.23
+
+
+    # 5.24
+
+
+    +   (1) \(\forall x P x \equiv \exists x P x\) does not hold. On the model with
+    an empty domain, \(\forall x P x\)'
+  - '[PAGE 21]
+
+
+    is true, but \(\exists x P x\) is false. If we demand that all models have a non-empty
+    domain of discourse, then the statement holds.
+
+
+    +   (2) \(\exists x \exists y Rxy \equiv \exists x Rxx\) does not hold. Consider
+    a model with domain \(\{a, b\}\), where \(R\) is interpreted as \(\{(a, b)\}\).
+    Then \(\exists x \exists y Rxy\) is true, but \(\exists x Rxx\) is false.
+
+
+    +   (3) \(\exists y \forall x Rxy \equiv \forall x \exists y Rxy\) does hold.
+    If there is something that every woman desires, then for every women there is
+    something she desires.
+
+
+    # 5.25
+
+
+    +   (1) \(\forall x \forall y (Rxy \rightarrow Ryx), Rab \vDash Rba\) This holds.
+    The first premisse states that \(R\) is symmetric. So if \(Rab\) is true, \(Rba\)
+    has to be true as well.
+
+
+    +   (2) \(\forall x \forall y (Rxy \rightarrow Ryx), Rab \vDash Raa\) This does
+    not hold. The first premisse states that \(R\) is symmetric. But symmetry does
+    not imply reflexivity. Consider a model with domain \(\{a, b\}\) and with \(R\)
+    interpreted as \(\{(a, b), (b, a)\}\). Then both premisses are true in this model,
+    but the conclusion is false.
+
+
+    # 5.26
+
+
+    We have seen already that universal statements are translated using implications.
+    The formula says that it holds for everything in the domain of discourse that
+    if it is a boy then there exists a girl that he loves. This correctly expresses
+    the meaning of *Every boy loved a girl*, if we disregard tense.
+
+
+    # 5.27
+
+
+    +   Every girl that laughed helped a boy. \(\forall x ((Girl \land Laugh x) \rightarrow
+    \exists y (Boy y \land Help x y))\) (5.8)
+
+
+    +   No giant that shuddered killed every dwarf. \(\neg \exists x ((Giant x \land
+    Shudder x) \land \forall y (Dwarf y \rightarrow Kill x y))\) (5.9)
+
+
+    +   Every princess loved every dwarf that killed a giant. \(\forall x \forall
+    y ((Princess x \land Dwarf y \land \exists z (Giant z \land Kill y z)) \rightarrow
+    Love x y)\) (5.10)
+
+
+    +   Every boy admired a girl that no wizard helped. \(\forall x (Boy x \rightarrow
+    \exists y (Girl y \land \neg \exists z (Wizard z \land Help z y) \land Admire
+    x y))\) (5.11)'
+  md: "\n- (1) ¬¬p ≡ p is true.\n- (2) p → q ≡ ¬p ∨ q is true.\n- (3) ¬(p ↔ q) ≡ ¬p\
+    \ ∧ q is false.\n\n## 5.7\n\n- (1) p ⊨ p ∨ q is true.\n- (2) p → q ⊨ ¬p → ¬q is\
+    \ false.\n- (3) ¬q ⊨ p → q is false.\n- (4) ¬p, q → p ⊨ ¬q is true.\n\n## 5.8\n\
+    \nAssume F1 ⊨ F2. This means that every valuation that makes F1 true makes F2\
+    \ true. This in turn means that every valuation that makes F2 false makes F1 false.\
+    \ But this means that every valuation that makes ¬F2 true makes ¬F1 true. In other\
+    \ words, ¬F2 ⊨ ¬F1.\n\n## 5.10\n\n```\nimpliesL :: [Form] -> Form -> Bool\nimpliesL\
+    \ = implies . Cnj\n```\n\n## 5.11\n\n```\npropEquiv :: Form -> Form -> Bool\n\
+    propEquiv f1 f2 = implies f1 f2 && implies f2 f1\n```\n\n## 5.12\n\n```\naltEval\
+    \ :: [String] -> Form -> Bool\naltEval [] (P c) = False\naltEval (i:xs) (P c)\n\
+    | c == i = True\n| otherwise = altEval xs (P c)\naltEval xs (Ng f) = not (altEval\
+    \ xs f)\naltEval xs (Cnj fs) = all (altEval xs) fs\naltEval xs (Dj fs) = any (altEval\
+    \ xs) fs\n```\n\n## 5.13\n\nIf colour repetition is allowed there are 5⁴ possible\
+    \ settings: five colour choices for the first position times five colour choices\
+    \ for the second position times five colour choices for the third position times\
+    \ five colour choices for the fourth position. If colour repetition is forbidden\
+    \ there are 5 × 4 × 3 × 2 settings left. Five choices for the first position,\
+    \ one choice less for the second position because the colour of the first position\
+    \ is ruled out for the second position, and so on.\n\n## 5.14\n\nThe formula for\
+    \ the first position:\n\n```\nr1 <-> ~(r1 \\/ b1 \\/ g1 \\/ o1)\n/\\ g1 <-> ~(r1\
+    \ \\/ b1 \\/ g1 \\/ o1)\n/\\ b1 <-> ~(r1 \\/ g1 \\/ b1 \\/ o1)\n/\\ g1 <-> ~(r1\
+    \ \\/ y1 \\/ b1 \\/ o1)\n/\\ o1 <-> ~(r1 \\/ y1 \\/ b1 \\/ g1).\n```\n\nThe formula\
+    \ we are after is the conjunction of the formulas for the four positions.\n\n\
+    ## 5.15\n\nFirst include the function that was given:\n\n```\ngetColours :: IO\
+    \ [Colour]\ngetColours = do\n i <- getStdRandom (randomR (0,4))\n j <- getStdRandom\
+    \ (randomR (0,4))\n k <- getStdRandom (randomR (0,4))\n l <- getStdRandom (randomR\
+    \ (0,4))\n return [toEnum i,toEnum j, toEnum k, toEnum l]\n```\n\nNext, define\
+    \ a game for a given secret:\n\n```\nplaygame :: [Colour] -> IO ()\nplaygame secret\
+    \ =\n  do\n    putStrLn \"Give a sequence of four colours from RGBYO\"\n    str\
+    \ <- getLine\n    let guess = string2pattern str\n    in if guess /= secret\n\
+    \       then let answer = reaction secret guess\n            in do\n         \
+    \        putStrLn (show answer)\n                 putStrLn \"Please make another\
+    \ guess\"\n                 playgame secret\n       else putStrLn \"correct\"\n\
+    ```\n\nFinally, the function that generates a secret and plays the game for that\
+    \ secret.\n\n```\nmm :: IO ()\nmm = do\n  secret <- getColours\n  playgame secret\n\
+    ```\n\n## 5.16\n\nStupid guesses are the guesses that are already ruled out by\
+    \ previous feedback. To check this, we have to keep track of the information state.\
+    \ The stupid function checks the guess against the current state, as follows.\n\
+    \n```\nstupid :: [Pattern] -> Pattern -> Bool\nstupid state guess = notElem guess\
+    \ state\n```\n\nThe initial information state is given by:\n\n```\nstartState\
+    \ :: [Pattern]\nstartState = let colours = [minBound..maxBound] in\n         \
+    \    [ [c1,c2,c3,c4] | c1 <- colours, c2 <- colours,\n                       \
+    \        c3 <- colours, c4 <- colours ]\n```\n\nNew version of the Mastermind\
+    \ game that uses this:\n\n```\nplay :: IO()\nplay = play0 startState\n```\n\n\
+    ```\nplay0 :: [Pattern] -> IO()\nplay0 state =\n  do\n    putStrLn \"Give a sequence\
+    \ of four colours from RGBYO\"\n    str <- getLine\n    let guess = string2pattern\
+    \ str\n    in do\n      if stupid state guess\n      then putStrLn \"Not very\
+    \ clever\"\n      else putStrLn \"Hmm, clever guess..\"\n      if guess /= secret\n\
+    \      then let answer = reaction secret guess\n      in do\n        putStrLn\
+    \ (show answer)\n        putStrLn \"Please make another guess\"\n        play0\
+    \ (updateMM state guess answer)\n      else putStrLn \"correct\"\n```\n\n## 5.17\n\
+    \n- (1) To see that ∀x(Ax ∧ Bx) means something stronger than All A are B, consider\
+    \ a model with A = {a}, B = {a, b}. In this model, All A are B is true, but ∀x(Ax\
+    \ ∧ Bx) is false, for b is a counterexample: an element of the domain of discourse\
+    \ that is B but not A.\n\n- (2) To see that ∃x(Ax → Bx) means something weaker\
+    \ than Some A are B, consider a model with \\( A = \\emptyset \\) and \\( B =\
+    \ \\{b\\} \\). Then \\( b \\) has the property \\( \\lambda x.Ax \\to Bx \\),\
+    \ so \\( \\exists x(Ax \\to Bx) \\) is true. But Some \\( A \\) are \\( B \\)\
+    \ is false in this model.\n\n## 5.18\n\n- Someone walks and someone talks. (5.4)\n\
+    - \\(\\exists x(Person \\ x \\land Walk \\ x \\land Talk \\ x)\\)\n- No wizard\
+    \ cast a spell or mixed a potion. (5.5)\n- \\(\\neg \\exists x(Wizard \\ x \\\
+    land \\exists y \\exists z((Spell \\ y \\land Cast \\ x \\ z) \\lor (Potion \\\
+    \ z \\land Mix \\ x \\ z)))\\)\n- Every ballad that is sung by a princess is beautiful.\
+    \ (5.6)\n- \\(\\forall x \\forall y((Ballad \\ x \\land Princess \\ y \\land Sing\
+    \ \\ y \\ x) \\to Beautiful \\ x)\\)\n- If a knight finds a dragon, he fights\
+    \ it. (5.7)\n- \\(\\forall x \\forall y((Knight \\ x \\land Dragon \\ y \\land\
+    \ Find \\ x \\ y) \\to Fight \\ x \\ y)\\)\n\n## 5.19\n\n- (1) \\( M \\models\
+    \ \\exists x(Px \\land Rxx) \\) is true.\n- (2) \\( M \\models \\forall x(Px \\\
+    to \\exists y Rxy) \\) is true.\n- (3) \\( M \\models \\forall x(\\exists y Rxy\
+    \ \\to Rxx) \\) is false.\n\n## 5.20\n\n- (1) \\(\\models \\forall x Px \\lor\
+    \ \\exists x \\neg Px \\) is true.\n- (2) \\(\\models \\exists x \\exists y Rxy\
+    \ \\to \\exists x \\exists y Ryx \\) is false.\n- (3) \\(\\models \\forall x Rxx\
+    \ \\to \\forall x \\exists y Rxy \\) is true.\n- (4) \\(\\models \\exists x Rxx\
+    \ \\to \\forall x \\exists y Ryx \\) is false.\n\n## 5.21\n\nDefine \\( F_a^v\
+    \ \\) as follows.\n\n- \\( (P(t))_d^v := P(t_a^v) \\)\n- \\( (R(t_1, t_2))_d^v\
+    \ := R(t_{1a}^v, t_{2a}^v) \\)\n- \\( (S(t_1, t_2, t_3))_d^v := S(t_{1a}^v, t_{2a}^v,\
+    \ t_{3a}^v) \\)\n- \\( (\\neg F)_d^v := \\neg F_d^v \\)\n- \\( (F_1 \\land F_2)_d^v\
+    \ := F_{1d}^v \\land F_{2d}^v \\)\n- \\( (F_1 \\lor F_2)_d^v := F_{1d}^v \\lor\
+    \ F_{2d}^v \\)\n- \\( (\\forall v F)_d^v := \\forall v F \\)\n- \\( (\\forall\
+    \ u F)_d^v := \\forall u F_d^v \\text{ for } u \\text{ different from } v \\)\n\
+    - \\( (\\exists v F)_d^v := \\exists v F_d^v \\)\n- \\( (\\exists u F)_d^v :=\
+    \ \\exists u F_d^v \\text{ for } u \\text{ different from } v \\)\n\n## 5.22\n\
+    \nAssume that model M has a domain D with a name \\(\\hat{d}\\) for each \\( d\
+    \ \\in D \\). Use \\( F_d^v \\) in the new version of the truth definition, where\
+    \ truth is defined for all closed formulas of the language. Note that no variable\
+    \ assignments are needed. Note also that \\( a, a_1, \\dots \\) are used for constants\
+    \ of the language; this includes the new names of the form \\(\\hat{d}\\).\n\n\
+    - \\( M \\models P(a) \\text{ iff } I(a) \\in I(P) \\)\n- \\( M \\models R(a_1,\
+    \ a_2) \\text{ iff } (I(a_1), I(a_2)) \\in I(R) \\)\n- \\( M \\models S(a_1, a_2,\
+    \ a_3) \\text{ iff } (I(a_1), I(a_2), I(a_3)) \\in I(S) \\)\n- \\( M \\models\
+    \ a_1 = a_2 \\text{ iff } I(a_1) = I(a_2) \\)\n- \\( M \\models \\neg F \\text{\
+    \ iff it is not the case that } M \\models F \\)\n- \\( M \\models (F_1 \\land\
+    \ F_2) \\text{ iff } M \\models F_1 \\text{ and } M \\models F_2 \\)\n- \\( M\
+    \ \\models (F_1 \\lor F_2) \\text{ iff } M \\models F_1 \\text{ or } M \\models\
+    \ F_2 \\)\n- \\( M \\models \\forall v F \\text{ iff for all } d \\in D \\text{\
+    \ it holds that } M \\models F_d^v \\)\n- \\( M \\models \\exists v F \\text{\
+    \ iff for at least one } d \\in D \\text{ it holds that } M \\models F_d^v \\\
+    )\n\n## 5.23\n\n## 5.24\n\n- (1) \\(\\forall x P x \\equiv \\exists x P x\\) does\
+    \ not hold. On the model with an empty domain, \\(\\forall x P x\\) is true, but\
+    \ \\(\\exists x P x\\) is false. If we demand that all models have a non-empty\
+    \ domain of discourse, then the statement holds.\n\n- (2) \\(\\exists x \\exists\
+    \ y Rxy \\equiv \\exists x Rxx\\) does not hold. Consider a model with domain\
+    \ \\(\\{a, b\\}\\), where \\(R\\) is interpreted as \\(\\{(a, b)\\}\\). Then \\\
+    (\\exists x \\exists y Rxy\\) is true, but \\(\\exists x Rxx\\) is false.\n\n\
+    - (3) \\(\\exists y \\forall x Rxy \\equiv \\forall x \\exists y Rxy\\) does hold.\
+    \ If there is something that every woman desires, then for every woman there is\
+    \ something she desires.\n\n## 5.25\n\n- (1) \\(\\forall x \\forall y (Rxy \\\
+    rightarrow Ryx), Rab \\vDash Rba\\) This holds. The first premise states that\
+    \ \\(R\\) is symmetric. So if \\(Rab\\) is true, \\(Rba\\) has to be true as well.\n\
+    \n- (2) \\(\\forall x \\forall y (Rxy \\rightarrow Ryx), Rab \\vDash Raa\\) This\
+    \ does not hold. The first premise states that \\(R\\) is symmetric. But symmetry\
+    \ does not imply reflexivity. Consider a model with domain \\(\\{a, b\\}\\) and\
+    \ with \\(R\\) interpreted as \\(\\{(a, b), (b, a)\\}\\). Then both premises are\
+    \ true in this model, but the conclusion is false.\n\n## 5.26\n\nWe have seen\
+    \ already that universal statements are translated using implications. The formula\
+    \ says that it holds for everything in the domain of discourse that if it is a\
+    \ boy then there exists a girl that he loves. This correctly expresses the meaning\
+    \ of *Every boy loved a girl*, if we disregard tense.\n\n## 5.27\n\n- Every girl\
+    \ that laughed helped a boy. \\(\\forall x ((Girl \\land Laugh x) \\rightarrow\
+    \ \\exists y (Boy y \\land Help x y))\\) (5.8)\n\n- No giant that shuddered killed\
+    \ every dwarf. \\(\\neg \\exists x ((Giant x \\land Shudder x) \\land \\forall\
+    \ y (Dwarf y \\rightarrow Kill x y))\\) (5.9)\n\n- Every princess loved every\
+    \ dwarf that killed a giant. \\(\\forall x \\forall y ((Princess x \\land Dwarf\
+    \ y \\land \\exists z (Giant z \\land Kill y z)) \\rightarrow Love x y)\\) (5.10)\n\
+    \n- Every boy admired a girl that no wizard helped. \\(\\forall x (Boy x \\rightarrow\
+    \ \\exists y (Girl y \\land \\neg \\exists z (Wizard z \\land Help z y) \\land\
+    \ Admire x y))\\) (5.11)\n"
+  mdcn: "\n\n- (1) ¬¬p ≡ p 为真。\n- (2) p → q ≡ ¬p ∨ q 为真。\n- (3) ¬(p ↔ q) ≡ ¬p ∧ q\
+    \ 为假。\n\n## 5.7\n\n- (1) p ⊨ p ∨ q 为真。\n- (2) p → q ⊨ ¬p → ¬q 为假。\n- (3) ¬q ⊨\
+    \ p → q 为假。\n- (4) ¬p, q → p ⊨ ¬q 为真。\n\n## 5.8\n\n假设 F1 ⊨ F2。这意味着每个使 F1 为真的赋值也使\
+    \ F2 为真。这反过来意味着每个使 F2 为假的赋值也使 F1 为假。但这意味着每个使 ¬F2 为真的赋值也使 ¬F1 为真。换句话说，¬F2 ⊨ ¬F1。\n\
+    \n## 5.10\n\n```\nimpliesL :: [Form] -> Form -> Bool\nimpliesL = implies . Cnj\n\
+    ```\n\n## 5.11\n\n```\npropEquiv :: Form -> Form -> Bool\npropEquiv f1 f2 = implies\
+    \ f1 f2 && implies f2 f1\n```\n\n## 5.12\n\n```\naltEval :: [String] -> Form ->\
+    \ Bool\naltEval [] (P c) = False\naltEval (i:xs) (P c)\n| c == i = True\n| otherwise\
+    \ = altEval xs (P c)\naltEval xs (Ng f) = not (altEval xs f)\naltEval xs (Cnj\
+    \ fs) = all (altEval xs) fs\naltEval xs (Dj fs) = any (altEval xs) fs\n```\n\n\
+    ## 5.13\n\n如果允许颜色重复，则有 5⁴ 种可能的设置：第一个位置有五种颜色选择，乘以第二个位置有五种颜色选择，乘以第三个位置有五种颜色选择，乘以第四个位置有五种颜色选择。如果禁止颜色重复，则还剩下\
+    \ 5 × 4 × 3 × 2 种设置。第一个位置有五种选择，第二个位置少一种选择，因为第一个位置的颜色在第二个位置被排除，以此类推。\n\n## 5.14\n\
+    \n第一个位置的公式：\n\n```\nr1 <-> ~(r1 \\/ b1 \\/ g1 \\/ o1)\n/\\ g1 <-> ~(r1 \\/ b1\
+    \ \\/ g1 \\/ o1)\n/\\ b1 <-> ~(r1 \\/ g1 \\/ b1 \\/ o1)\n/\\ g1 <-> ~(r1 \\/ y1\
+    \ \\/ b1 \\/ o1)\n/\\ o1 <-> ~(r1 \\/ y1 \\/ b1 \\/ g1).\n```\n\n我们要找的公式是四个位置公式的合取。\n\
+    \n## 5.15\n\n首先包含给定的函数：\n\n```\ngetColours :: IO [Colour]\ngetColours = do\n i\
+    \ <- getStdRandom (randomR (0,4))\n j <- getStdRandom (randomR (0,4))\n k <- getStdRandom\
+    \ (randomR (0,4))\n l <- getStdRandom (randomR (0,4))\n return [toEnum i,toEnum\
+    \ j, toEnum k, toEnum l]\n```\n\n接下来，为给定的秘密定义一个游戏：\n\n```\nplaygame :: [Colour]\
+    \ -> IO ()\nplaygame secret =\n  do\n    putStrLn \"Give a sequence of four colours\
+    \ from RGBYO\"\n    str <- getLine\n    let guess = string2pattern str\n    in\
+    \ if guess /= secret\n       then let answer = reaction secret guess\n       \
+    \     in do\n                 putStrLn (show answer)\n                 putStrLn\
+    \ \"Please make another guess\"\n                 playgame secret\n       else\
+    \ putStrLn \"correct\"\n```\n\n最后，生成秘密并为该秘密运行游戏的函数。\n\n```\nmm :: IO ()\nmm =\
+    \ do\n  secret <- getColours\n  playgame secret\n```\n\n## 5.16\n\n愚蠢的猜测是之前反馈已经排除的猜测。要检查这一点，我们必须跟踪信息状态。stupid\
+    \ 函数根据当前状态检查猜测，如下所示。\n\n```\nstupid :: [Pattern] -> Pattern -> Bool\nstupid state\
+    \ guess = notElem guess state\n```\n\n初始信息状态由以下给出：\n\n```\nstartState :: [Pattern]\n\
+    startState = let colours = [minBound..maxBound] in\n             [ [c1,c2,c3,c4]\
+    \ | c1 <- colours, c2 <- colours,\n                               c3 <- colours,\
+    \ c4 <- colours ]\n```\n\n使用此功能的 Mastermind 游戏新版本：\n\n```\nplay :: IO()\nplay\
+    \ = play0 startState\n```\n\n```\nplay0 :: [Pattern] -> IO()\nplay0 state =\n\
+    \  do\n    putStrLn \"Give a sequence of four colours from RGBYO\"\n    str <-\
+    \ getLine\n    let guess = string2pattern str\n    in do\n      if stupid state\
+    \ guess\n      then putStrLn \"Not very clever\"\n      else putStrLn \"Hmm, clever\
+    \ guess..\"\n      if guess /= secret\n      then let answer = reaction secret\
+    \ guess\n      in do\n        putStrLn (show answer)\n        putStrLn \"Please\
+    \ make another guess\"\n        play0 (updateMM state guess answer)\n      else\
+    \ putStrLn \"correct\"\n```\n\n## 5.17\n\n- (1) 要看出 ∀x(Ax ∧ Bx) 比“所有A都是B”更强，请考虑\
+    \ A = {a}, B = {a, b} 的模型。在这个模型中，“所有A都是B”为真，但 ∀x(Ax ∧ Bx) 为假，因为 b 是一个反例：话语域中一个是\
+    \ B 但不是 A 的元素。\n\n- (2) 要看出 ∃x(Ax → Bx) 比“有些A是B”更弱，请考虑 \\( A = \\emptyset \\)\
+    \ 和 \\( B = \\{b\\} \\) 的模型。那么 \\( b \\) 具有属性 \\( \\lambda x.Ax \\to Bx \\)，所以\
+    \ \\( \\exists x(Ax \\to Bx) \\) 为真。但在这个模型中，“有些A是B”为假。\n\n## 5.18\n\n- 有人在走路，有人在说话。(5.4)\n\
+    - \\(\\exists x(Person \\ x \\land Walk \\ x \\land Talk \\ x)\\)\n- 没有巫师施法或调制药水。(5.5)\n\
+    - \\(\\neg \\exists x(Wizard \\ x \\land \\exists y \\exists z((Spell \\ y \\\
+    land Cast \\ x \\ z) \\lor (Potion \\ z \\land Mix \\ x \\ z)))\\)\n- 每首由公主演唱的民谣都是美丽的。(5.6)\n\
+    - \\(\\forall x \\forall y((Ballad \\ x \\land Princess \\ y \\land Sing \\ y\
+    \ \\ x) \\to Beautiful \\ x)\\)\n- 如果一名骑士发现一条龙，他就会与它战斗。(5.7)\n- \\(\\forall x\
+    \ \\forall y((Knight \\ x \\land Dragon \\ y \\land Find \\ x \\ y) \\to Fight\
+    \ \\ x \\ y)\\)\n\n## 5.19\n\n- (1) \\( M \\models \\exists x(Px \\land Rxx) \\\
+    ) 为真。\n- (2) \\( M \\models \\forall x(Px \\to \\exists y Rxy) \\) 为真。\n- (3)\
+    \ \\( M \\models \\forall x(\\exists y Rxy \\to Rxx) \\) 为假。\n\n## 5.20\n\n- (1)\
+    \ \\(\\models \\forall x Px \\lor \\exists x \\neg Px \\) 为真。\n- (2) \\(\\models\
+    \ \\exists x \\exists y Rxy \\to \\exists x \\exists y Ryx \\) 为假。\n- (3) \\(\\\
+    models \\forall x Rxx \\to \\forall x \\exists y Rxy \\) 为真。\n- (4) \\(\\models\
+    \ \\exists x Rxx \\to \\forall x \\exists y Ryx \\) 为假。\n\n## 5.21\n\n定义 \\( F_a^v\
+    \ \\) 如下。\n\n- \\( (P(t))_d^v := P(t_a^v) \\)\n- \\( (R(t_1, t_2))_d^v := R(t_{1a}^v,\
+    \ t_{2a}^v) \\)\n- \\( (S(t_1, t_2, t_3))_d^v := S(t_{1a}^v, t_{2a}^v, t_{3a}^v)\
+    \ \\)\n- \\( (\\neg F)_d^v := \\neg F_d^v \\)\n- \\( (F_1 \\land F_2)_d^v := F_{1d}^v\
+    \ \\land F_{2d}^v \\)\n- \\( (F_1 \\lor F_2)_d^v := F_{1d}^v \\lor F_{2d}^v \\\
+    )\n- \\( (\\forall v F)_d^v := \\forall v F \\)\n- \\( (\\forall u F)_d^v := \\\
+    forall u F_d^v \\text{ for } u \\text{ different from } v \\)\n- \\( (\\exists\
+    \ v F)_d^v := \\exists v F_d^v \\)\n- \\( (\\exists u F)_d^v := \\exists u F_d^v\
+    \ \\text{ for } u \\text{ different from } v \\)\n\n## 5.22\n\n假设模型 M 有一个域 D，D\
+    \ 中的每个 \\( d \\in D \\) 都有一个名称 \\(\\hat{d}\\)。在真值定义的新版本中使用 \\( F_d^v \\)，其中语言的所有闭合公式都定义了真值。请注意，不需要变量赋值。还请注意，\\\
+    ( a, a_1, \\dots \\) 用于语言的常量；这包括形式为 \\(\\hat{d}\\) 的新名称。\n\n- \\( M \\models P(a)\
+    \ \\text{ iff } I(a) \\in I(P) \\)\n- \\( M \\models R(a_1, a_2) \\text{ iff }\
+    \ (I(a_1), I(a_2)) \\in I(R) \\)\n- \\( M \\models S(a_1, a_2, a_3) \\text{ iff\
+    \ } (I(a_1), I(a_2), I(a_3)) \\in I(S) \\)\n- \\( M \\models a_1 = a_2 \\text{\
+    \ iff } I(a_1) = I(a_2) \\)\n- \\( M \\models \\neg F \\text{ iff it is not the\
+    \ case that } M \\models F \\)\n- \\( M \\models (F_1 \\land F_2) \\text{ iff\
+    \ } M \\models F_1 \\text{ and } M \\models F_2 \\)\n- \\( M \\models (F_1 \\\
+    lor F_2) \\text{ iff } M \\models F_1 \\text{ or } M \\models F_2 \\)\n- \\( M\
+    \ \\models \\forall v F \\text{ iff for all } d \\in D \\text{ it holds that }\
+    \ M \\models F_d^v \\)\n- \\( M \\models \\exists v F \\text{ iff for at least\
+    \ one } d \\in D \\text{ it holds that } M \\models F_d^v \\)\n\n## 5.23\n\n##\
+    \ 5.24\n\n- (1) \\(\\forall x P x \\equiv \\exists x P x\\) 不成立。在空域模型上，\\(\\forall\
+    \ x P x\\) 为真，但 \\(\\exists x P x\\) 为假。如果要求所有模型都有非空的话语域，则该语句成立。\n\n- (2) \\(\\\
+    exists x \\exists y Rxy \\equiv \\exists x Rxx\\) 不成立。考虑域为 \\(\\{a, b\\}\\) 的模型，其中\
+    \ \\(R\\) 被解释为 \\(\\{(a, b)\\}\\)。那么 \\(\\exists x \\exists y Rxy\\) 为真，但 \\(\\\
+    exists x Rxx\\) 为假。\n\n- (3) \\(\\exists y \\forall x Rxy \\equiv \\forall x \\\
+    exists y Rxy\\) 成立。如果存在某样东西是每个女人都渴望的，那么对于每个女人来说，都有她渴望的东西。\n\n## 5.25\n\n- (1)\
+    \ \\(\\forall x \\forall y (Rxy \\rightarrow Ryx), Rab \\vDash Rba\\) 成立。第一个前提陈述\
+    \ \\(R\\) 是对称的。所以如果 \\(Rab\\) 为真，\\(Rba\\) 也必须为真。\n\n- (2) \\(\\forall x \\forall\
+    \ y (Rxy \\rightarrow Ryx), Rab \\vDash Raa\\) 不成立。第一个前提陈述 \\(R\\) 是对称的。但对称性不蕴含自反性。考虑域为\
+    \ \\(\\{a, b\\}\\) 且 \\(R\\) 被解释为 \\(\\{(a, b), (b, a)\\}\\) 的模型。那么在这个模型中两个前提都为真，但结论为假。\n\
+    \n## 5.26\n\n我们已经看到，全称陈述使用蕴含进行翻译。该公式表明，对于话语域中的一切，如果它是男孩，那么存在他所爱的女孩。如果我们不考虑时态，这正确地表达了\
+    \ *每个男孩都爱了一个女孩* 的含义。\n\n## 5.27\n\n- 每个笑的女孩都帮助了一个男孩。\\(\\forall x ((Girl \\land\
+    \ Laugh x) \\rightarrow \\exists y (Boy y \\land Help x y))\\) (5.8)\n\n- 没有战栗的巨人杀死每个矮人。\\\
+    (\\neg \\exists x ((Giant x \\land Shudder x) \\land \\forall y (Dwarf y \\rightarrow\
+    \ Kill x y))\\) (5.9)\n\n- 每个公主都爱了每个杀死巨人的矮人。\\(\\forall x \\forall y ((Princess\
+    \ x \\land Dwarf y \\land \\exists z (Giant z \\land Kill y z)) \\rightarrow Love\
+    \ x y)\\) (5.10)\n\n- 每个男孩都钦佩了一个没有巫师帮助的女孩。\\(\\forall x (Boy x \\rightarrow \\\
+    exists y (Girl y \\land \\neg \\exists z (Wizard z \\land Help z y) \\land Admire\
+    \ x y))\\) (5.11)\n\n"
+  merge: 0
+- raw:
+  - "[PAGE 22]\n\nNote: there are other solutions, but these are logically equivalent\
+    \ to the formulas given here. This is because the same content can be expressed\
+    \ in predicate logic with different formulas.\n\n# 5.28\n\n# 5.29\n\n# 5.30\n\n\
+    # 5.31\n\n# 5.32 Mention of a class in a fact:\n\n```\nmention :: Class -> (Class,\
+    \ Class, Bool) -> Bool\nmention xs (ys, zs, _) =\n    elem xs [ys,zs] || elem\
+    \ (opp xs) [ys,zs]\n```\n\nFilter the facts from the knowledge base that mention\
+    \ a class A:\n\n```\nfilterKB :: Class -> KB -> KB\nfilterKB xs = filter (mention\
+    \ xs)\n```\n\nReport on a class A by listing what the knowledge base says about\
+    \ A:\n\n```\nreport :: KB -> Class -> [Statement]\nreport kb as = map f2s (filterKB\
+    \ as kb)\n```"
+  - "[PAGE 23]\n\n```\nmodule SolMCWPL where\nimport Model\nimport MCWPL\n```\n\n\
+    # 6.2\n\nThe expression (passivize admire) G checks whether the pair (Unspec,G)\
+    \ is in the denotation of admire, and it is not. However, we want to infer that\
+    \ (Unspec,G) is in the relation if (x,G) with some entity x is in the relation.\
+    \ Up to now, our implementation does not know how to do this inference, so we\
+    \ need to tell it. One way to do that is to build the closure of a relation under\
+    \ moving from some entity x to Unspec:\n\n```\nunspecClose :: [(Entity,Entity)]\
+    \ -> [(Entity,Entity)]\nunspecClose r = r ++ [ (Unspec,y) | x <- entities,\n y\
+    \ <- entities,\n (x,y) `elem` r ]\n++ [ (x,Unspec) | x <- entities,\n y <- entities,\n\
+    \ (x,y) `elem` r ]\n```\n\nThen we can define a relation like admire as follows:\n\
+    \n```\nadmire = curry ('elem` (unspecClose [(x,G) | x <- entities, person x]))\n\
+    ```\n\n# 6.3\n\n```\npassivize :: ThreePlacePred -> TwoPlacePred\npassivize r\
+    \ \\ x y -> r Unspec x y\n```"
+  - '[PAGE 24]
+
+
+    +   6.5
+
+
+    +   6.6
+
+
+    +   6.7
+
+
+    ```
+
+    checkSentence :: S -> Bool
+
+    checkSentence s = evl entities intPreds ...
+
+
+    intPreds :: String -> [Entity] -> Bool
+
+    intPreds "girl" = girl
+
+    ```
+
+
+    # Solutions to Exercises from Chapter 7
+
+
+    ```
+
+    module SolTCOM where
+
+
+    import TCOM
+
+    ```
+
+
+    +   7.1
+
+
+    ```
+
+    tree :: Integer -> [(Integer,Integer)]
+
+    tree n = [(n,x) | x <- [0..n]]
+
+
+    treeOfNumbers :: [(Integer,Integer)]
+
+    treeOfNumbers = concat [ tree n | n <- [0..] ]
+
+    ```
+
+
+    +   7.2
+
+
+    +   7.3'
+  - '[PAGE 25]
+
+
+    ```
+
+    type Quant = (Integer -> Bool) -> [Integer] -> Bool
+
+
+    check :: Quant -> (Integer,Integer) -> Bool
+
+    check q (n,m) = q ( \\ x -> 0 < x && x <= m ) [1..n+m]
+
+
+    genTree :: Quant -> [(Integer,Integer)]
+
+    genTree q = filter (check q) treeOfNumbers
+
+    ```
+
+
+    Here are two example applications, using the predefined quantifiers from Haskell:
+
+
+    ```
+
+    SolTCOM> take 10 (genTree all)
+
+    [(0,0),(0,1),(0,2),(0,3),(0,4),(0,5),(0,6),(0,7),(0,8),(0,9)]
+
+    SolTCOM> take 10 (genTree any)
+
+    [(0,1),(1,1),(0,2),(2,1),(1,2),(0,3),(3,1),(2,2),(1,3),(0,4)]
+
+    ```
+
+
+    +   - 7.4
+
+    +   - 7.5
+
+    +   - 7.6
+
+    +   - 7.7
+
+    +   - 7.8
+
+    +   - 7.9
+
+    +   - 7.10
+
+    +   - 7.11
+
+    +   - 7.12
+
+    +   - 7.13
+
+    +   - 7.14'
+  - '[PAGE 26]
+
+
+    +   7.15
+
+    +   7.16
+
+    +   7.17
+
+    +   7.18
+
+    +   7.19
+
+    +   7.20
+
+    +   7.21
+
+    +   7.22
+
+    +   7.23
+
+    +   7.24
+
+    +   7.25
+
+
+    # Solutions to Exercises from Chapter 8
+
+
+    ```
+
+    module SolEAI where
+
+
+    import FSynF
+
+    import Model
+
+    import Model12
+
+    import TCOM
+
+    import EAI
+
+    ```
+
+
+    8.1 A cow would still have four legs. People in the hypothetical situation would
+    say “five”, but that does not matter to us. We know how to call a tail.'
+  - "[PAGE 27]\n\n# 8.7\n\n```\ncnINT :: CN -> World -> Entity -> Bool\ncnINT Girl\
+    \ = iGirl\ncnINT Princess = iPrincess\nintensCN :: CN -> IEntity -> IBool\nintensCN\
+    \ = iProp . cnINT\n```\n\n# 8.8\n\n```\nnpINT :: NP -> World -> (Entity -> Bool)\
+    \ -> Bool\nnpINT np = \\\\ i -> intNP np\nintensNP :: NP -> (IEntity -> IBool)\
+    \ -> IBool\nintensNP = iPropToB . npINT\n```\n\n# Solutions to Exercises from\
+    \ Chapter 9\n\n```\nmodule SolP where\n\nimport P\n```\n\n# 9.1\n\n```\nimmdominance\
+    \ :: ParseTree a b -> Rel Pos\nimmdominance t = [ (p,q) | (p,q) <- properdominance\
+    \ t,\n                     not (any (inbetween p q) (pos t)) ]\nwhere inbetween\
+    \ p q r = (p,r) 'elem' (properdominance t)\n    && (r,q) 'elem' (properdominance\
+    \ t)\n```"
+  - '[PAGE 28]
+
+
+    # 9.2
+
+
+    For (1), assume that $p$ dominates $q$. Then clearly, no sister of $p$ dominates
+    $q$. It follows that $p$ does not c-command $q$. Thus, (1) follows from $p$ c-commands
+    $q$ by contraposition.
+
+
+    For (2), we reason again by contraposition. Suppose $q$ dominates $p$. Then there
+    is no sister of $p$ that dominates $q$. Therefore, $p$ does not c-command $q$.
+
+
+    Same recipe for (3). Assume the lowest branching node that dominates $p$ does
+    not dominate $q$. Then no sister of $p$ dominates $q$. Therefore, $p$ does not
+    c-command $q$.
+
+
+    # 9.3
+
+
+    ```
+
+    mutualcCommand :: ParseTree a b -> Rel Pos
+
+    mutualcCommand t = [ (p,q) | (p,q) <- cCommand t,
+
+    (q,p) `elem` cCommand t ]
+
+    ```
+
+
+    Here is why mutual c-command and sisterhood coincide:
+
+
+    Assume $p$ and $q$ c-command each other. Since $p$ c-commands $q$, $p$ has a sister
+    $r$ that dominates $q$. Moreover, it has to hold that $r$ and $q$ are the same:
+    if $r$ would properly dominate $q$, then $q$ could not have a sister that dominates
+    $p$, which contradicts the fact that $q$ does have such a sister because it c-commands
+    $p$. Therefore $r = q$, and since $p$ and $r$ are sisters, $p$ and $q$ are sisters.
+
+
+    The other direction is even more straightforward: if $p$ and $q$ are sisters,
+    then there trivially exists position that is sister of $p$ and dominates $q$ (namely
+    $q$ itself), and a position that is sister of $q$ and dominates $p$ (namely $p$
+    itself). Thus, $p$ and $q$ c-command each other.
+
+
+    # 9.4
+
+
+    A position $p$ *immediately precedes* a position $q$ in a tree if $p$ precedes
+    $q$ and there is no position $r$ such that $p$ precedes $r$ and $r$ precedes $q$.'
+  - "[PAGE 29]\n\n```\nimpprecedence :: ParseTree a b -> Rel Pos\nimpprecedence t\
+    \ = [ (p,q) | (p,q) <- precedence t,\n          not (any (inbetween p q) (pos\
+    \ t)) ]\n  where inbetween p q r = (p,r) 'elem' (precedence t)\n          && (r,q)\
+    \ 'elem' (precedence t)\n```\n\n# 9.5\n\n```\ncommand :: ParseTree a b -> Rel\
+    \ Pos\ncommand t = [ (p,q) | p <- pos t,\n          q <- pos t,\n          (p,q)\
+    \ 'notElem' (dominance t),\n          (q,p) 'notElem' (dominance t),\n       \
+    \   ([],p) 'elem' (dominance t),\n          ([],q) 'elem' (dominance t) ]\n```\n\
+    \n+   9.6\n+   9.7\n+   9.8\n+   9.9\n+   9.10\n+   9.11\n+   9.12\n+   9.13\n\
+    +   9.14"
+  - '[PAGE 30]
+
+
+    9.15
+
+
+    9.16
+
+
+    # Solutions to Exercises from Chapter 10
+
+
+    ```
+
+    module Sol1HRAS where
+
+    import HRAS
+
+    ```
+
+
+    +   10.1
+
+    +   10.2
+
+    +   10.3
+
+    +   10.4
+
+    +   10.5
+
+
+    # Solutions to Exercises from Chapter 11
+
+
+    ```
+
+    module Sol1CPSS where
+
+    import CPSS
+
+    ```
+
+
+    # 11.1
+
+
+    Both are of type ((e -> t) -> t) -> t.
+
+
+    ```
+
+    [[__ helped Dorothy]] = λQ ⇒ (Q (Help d))
+
+    [[Alice helped__]] = λQ ⇒ (Q (λx ⇒ ((Help x) a)))
+
+    ```'
+  - '[PAGE 31]
+
+
+    The types for adjectives are the following:
+
+
+    | value type | continuation type | computation type |
+
+    |---|---|---|
+
+    | (e → t) → (e → t) | ((e → t) → (e → t)) → t | ((e → t) → (e → t)) → t → t |
+
+
+    # 11.3
+
+
+    In order to compute the meaning of Everyone admired Goldilocks, first compute
+    the meaning of the VP admired Goldilocks. This is parallel to the meaning computation
+    of helped Dorothy on page 299, so we just give the result:
+
+
+    ```
+
+    [[admired Goldilocks]] = λk ↦ (k (Admire g))
+
+    ```
+
+
+    Next, this VP meaning is applied to the meaning of everyone:
+
+
+    ```
+
+    [[admired Goldilocks]] [everyone]
+
+    = λk ↦ ([everyone] (λn ↦ ([[admired Goldilocks]] (λm ↦ (k (m n))))))
+
+    = λk ↦ ([everyone] (λn ↦ ((λk'' ↦ (k'' (Admire g))) (λm ↦ (k (m n))))))
+
+    β→ λk ↦ ([everyone] (λn ↦ (k ((Admire g) n))))
+
+    = λk ↦ ((λk'' ↦ ∀x((Person x) → (k'' x))) (λn ↦ (k ((Admire g) n))))
+
+    β→ λk ↦ ∀x((Person x) → (k ((Admire g) x)))
+
+    ```
+
+
+    In order to compute the meaning of Goldilocks admired someone, again start with
+    computing the VP meaning:
+
+
+    ```
+
+    [[admired]] [[someone]]
+
+    = λk ↦ ([someone] (λn ↦ ([[admired]] (λm ↦ (k (m n))))))
+
+    = λk ↦ ([someone] (λn ↦ ((λk'' ↦ (k'' Admire)) (λm ↦ (k (m n))))))
+
+    β→ λk ↦ ([someone] (λn ↦ (k (Admire n))))
+
+    = λk ↦ ((λk'' ↦ ∃x((Person x) ∧ (k'' x))) (λn ↦ (k (Admire n))))
+
+    β→ λk ↦ ∃x((Person x) ∧ (k (Admire x)))
+
+    ```
+
+
+    Next, apply this VP meaning to the meaning of Goldilocks (we use (P x) as ab-'
+  - '[PAGE 32]
+
+
+    breviation of (Person x) and (A x) as abbreviation of (Admire x):
+
+
+    ```
+
+    `[[[admired someone] [Goldilocks]]]`
+
+    `= λk -> [[[Goldilocks]] (λn -> [[[admired someone] (λm -> (k (m n)))))]`
+
+    `= λk -> [[[G]] (λn -> (λk'' -> ∃x((P x) ∧ (k'' (A x))) (λm -> (k (m n)))))]`
+
+    `→ᵦ λk -> [[[G]] (λn -> ∃x((P x) ∧ (k ((A x) n))))]`
+
+    `= λk -> ((λk'' -> (k'' g)) (λn -> ∃x((P x) ∧ (k ((A x) n)))))`
+
+    `→ᵦ λk -> ∃x((P x) ∧ (k ((A x) g)))`
+
+    ```
+
+
+    # 11.6
+
+
+    Again we use (P x) as abbreviation of (Person x).
+
+
+    ```
+
+    `[[[helped] someone]]`
+
+    `= λk -> [[[helped] (λm -> [[[someone] (λn -> (k (m n)))))]]`
+
+    `= λk -> [[[helped] (λm -> ((λk'' -> ∃x((P x) ∧ (k'' x))) (λn -> (k (m n)))))]`
+
+    `→ᵦ λk -> [[[helped] (λm -> ∃x((P x) ∧ (k (m x))))]`
+
+    `= λk -> ((λk'' -> (k'' Help)) (λm -> ∃x((P x) ∧ (k (m x)))))`
+
+    `→ᵦ λk -> ∃x((P x) ∧ (k (Help x)))`
+
+    ```
+
+
+    ```
+
+    `[[[helped someone] everyone]]`
+
+    `= λk -> [[[helped someone] (λm -> [[[everyone] (λn -> (k (m n)))))]]`
+
+    `= λk -> ([[h. s] (λm -> ((λk'' -> ∀x((P x) -> (k'' x))) (λn -> (k (m n)))))]`
+
+    `→ᵦ λk -> ([[h. s] (λm -> ∀x((P x) -> (k (m x))))]`
+
+    `= λk -> ((λk'' -> ∀y((P y) ∧ (k (Help y)))) (λm -> ∀x((P x) -> (k (m x)))))`
+
+    `→ᵦ λk -> ∀y((P y) ∧ ∀x((P x) -> (k ((Help y) x)))))`
+
+    ```'
+  md: "\nNote: there are other solutions, but these are logically equivalent to the\
+    \ formulas given here. This is because the same content can be expressed in predicate\
+    \ logic with different formulas.\n\n### 5.28\n\n### 5.29\n\n### 5.30\n\n### 5.31\n\
+    \n### 5.32 Mention of a class in a fact:\n\n```\nmention :: Class -> (Class, Class,\
+    \ Bool) -> Bool\nmention xs (ys, zs, _) =\n    elem xs [ys,zs] || elem (opp xs)\
+    \ [ys,zs]\n```\n\n```\nfilterKB :: Class -> KB -> KB\nfilterKB xs = filter (mention\
+    \ xs)\n```\n\n```\nreport :: KB -> Class -> [Statement]\nreport kb as = map f2s\
+    \ (filterKB as kb)\n```\n\n```\nmodule SolMCWPL where\nimport Model\nimport MCWPL\n\
+    ```\n\n### 6.2\n\nThe expression (passivize admire) G checks whether the pair\
+    \ (Unspec,G) is in the denotation of admire, and it is not. However, we want to\
+    \ infer that (Unspec,G) is in the relation if (x,G) with some entity x is in the\
+    \ relation. Up to now, our implementation does not know how to do this inference,\
+    \ so we need to tell it. One way to do that is to build the closure of a relation\
+    \ under moving from some entity x to Unspec:\n\n```\nunspecClose :: [(Entity,Entity)]\
+    \ -> [(Entity,Entity)]\nunspecClose r = r ++ [ (Unspec,y) | x <- entities,\n y\
+    \ <- entities,\n (x,y) `elem` r ]\n++ [ (x,Unspec) | x <- entities,\n y <- entities,\n\
+    \ (x,y) `elem` r ]\n```\n\nThen we can define a relation like admire as follows:\n\
+    \n```\nadmire = curry (`elem` (unspecClose [(x,G) | x <- entities, person x]))\n\
+    ```\n\n### 6.3\n\n```\npassivize :: ThreePlacePred -> TwoPlacePred\npassivize\
+    \ r = \\ x y -> r Unspec x y\n```\n\n- 6.5\n- 6.6\n- 6.7\n\n```\ncheckSentence\
+    \ :: S -> Bool\ncheckSentence s = eval entities intPreds ...\n\nintPreds :: String\
+    \ -> [Entity] -> Bool\nintPreds \"girl\" = girl\n```\n\n## Solutions to Exercises\
+    \ from Chapter 7\n\n```\nmodule SolTCOM where\n\nimport TCOM\n```\n\n- 7.1\n\n\
+    ```\ntree :: Integer -> [(Integer,Integer)]\ntree n = [(n,x) | x <- [0..n]]\n\n\
+    treeOfNumbers :: [(Integer,Integer)]\ntreeOfNumbers = concat [ tree n | n <- [0..]\
+    \ ]\n```\n\n- 7.2\n- 7.3\n\n```\ntype Quant = (Integer -> Bool) -> [Integer] ->\
+    \ Bool\n\ncheck :: Quant -> (Integer,Integer) -> Bool\ncheck q (n,m) = q (\\ x\
+    \ -> 0 < x && x <= m) [1..n+m]\n\ngenTree :: Quant -> [(Integer,Integer)]\ngenTree\
+    \ q = filter (check q) treeOfNumbers\n```\n\nHere are two example applications,\
+    \ using the predefined quantifiers from Haskell:\n\n```\nSolTCOM> take 10 (genTree\
+    \ all)\n[(0,0),(0,1),(0,2),(0,3),(0,4),(0,5),(0,6),(0,7),(0,8),(0,9)]\nSolTCOM>\
+    \ take 10 (genTree any)\n[(0,1),(1,1),(0,2),(2,1),(1,2),(0,3),(3,1),(2,2),(1,3),(0,4)]\n\
+    ```\n\n- 7.4\n- 7.5\n- 7.6\n- 7.7\n- 7.8\n- 7.9\n- 7.10\n- 7.11\n- 7.12\n- 7.13\n\
+    - 7.14\n- 7.15\n- 7.16\n- 7.17\n- 7.18\n- 7.19\n- 7.20\n- 7.21\n- 7.22\n- 7.23\n\
+    - 7.24\n- 7.25\n\n## Solutions to Exercises from Chapter 8\n\n```\nmodule SolEAI\
+    \ where\nimport FSynF\nimport Model\nimport Model12\nimport TCOM\nimport EAI\n\
+    ```\n\n### 8.1\n\nA cow would still have four legs. People in the hypothetical\
+    \ situation would say “five”, but that does not matter to us. We know how to call\
+    \ a tail.\n\n### 8.7\n\n```\ncnINT :: CN -> World -> Entity -> Bool\ncnINT Girl\
+    \ = iGirl\ncnINT Princess = iPrincess\nintensCN :: CN -> IEntity -> IBool\nintensCN\
+    \ = iProp . cnINT\n```\n\n### 8.8\n\n```\nnpINT :: NP -> World -> (Entity -> Bool)\
+    \ -> Bool\nnpINT np = \\ i -> intNP np\nintensNP :: NP -> (IEntity -> IBool) ->\
+    \ IBool\nintensNP = iPropToB . npINT\n```\n\n## Solutions to Exercises from Chapter\
+    \ 9\n\n```\nmodule SolP where\n\nimport P\n```\n\n### 9.1\n\n```\nimmdominance\
+    \ :: ParseTree a b -> Rel Pos\nimmdominance t = [ (p,q) | (p,q) <- properdominance\
+    \ t,\n                     not (any (inbetween p q) (pos t)) ]\n  where inbetween\
+    \ p q r = (p,r) `elem` (properdominance t)\n      && (r,q) `elem` (properdominance\
+    \ t)\n```\n\n### 9.2\n\nFor (1), assume that $p$ dominates $q$. Then clearly,\
+    \ no sister of $p$ dominates $q$. It follows that $p$ does not c-command $q$.\
+    \ Thus, (1) follows from $p$ c-commands $q$ by contraposition.\n\nFor (2), we\
+    \ reason again by contraposition. Suppose $q$ dominates $p$. Then there is no\
+    \ sister of $p$ that dominates $q$. Therefore, $p$ does not c-command $q$.\n\n\
+    Same recipe for (3). Assume the lowest branching node that dominates $p$ does\
+    \ not dominate $q$. Then no sister of $p$ dominates $q$. Therefore, $p$ does not\
+    \ c-command $q$.\n\n### 9.3\n\n```\nmutualcCommand :: ParseTree a b -> Rel Pos\n\
+    mutualcCommand t = [ (p,q) | (p,q) <- cCommand t,\n(q,p) `elem` cCommand t ]\n\
+    ```\n\nHere is why mutual c-command and sisterhood coincide:\n\nAssume $p$ and\
+    \ $q$ c-command each other. Since $p$ c-commands $q$, $p$ has a sister $r$ that\
+    \ dominates $q$. Moreover, it has to hold that $r$ and $q$ are the same: if $r$\
+    \ would properly dominate $q$, then $q$ could not have a sister that dominates\
+    \ $p$, which contradicts the fact that $q$ does have such a sister because it\
+    \ c-commands $p$. Therefore $r = q$, and since $p$ and $r$ are sisters, $p$ and\
+    \ $q$ are sisters.\n\nThe other direction is even more straightforward: if $p$\
+    \ and $q$ are sisters, then there trivially exists position that is sister of\
+    \ $p$ and dominates $q$ (namely $q$ itself), and a position that is sister of\
+    \ $q$ and dominates $p$ (namely $p$ itself). Thus, $p$ and $q$ c-command each\
+    \ other.\n\n### 9.4\n\nA position $p$ *immediately precedes* a position $q$ in\
+    \ a tree if $p$ precedes $q$ and there is no position $r$ such that $p$ precedes\
+    \ $r$ and $r$ precedes $q$.\n\n```\nimpprecedence :: ParseTree a b -> Rel Pos\n\
+    impprecedence t = [ (p,q) | (p,q) <- precedence t,\n          not (any (inbetween\
+    \ p q) (pos t)) ]\n  where inbetween p q r = (p,r) `elem` (precedence t)\n   \
+    \       && (r,q) `elem` (precedence t)\n```\n\n### 9.5\n\n```\ncommand :: ParseTree\
+    \ a b -> Rel Pos\ncommand t = [ (p,q) | p <- pos t,\n          q <- pos t,\n \
+    \         (p,q) `notElem` (dominance t),\n          (q,p) `notElem` (dominance\
+    \ t),\n          ([],p) `elem` (dominance t),\n          ([],q) `elem` (dominance\
+    \ t) ]\n```\n\n- 9.6\n- 9.7\n- 9.8\n- 9.9\n- 9.10\n- 9.11\n- 9.12\n- 9.13\n- 9.14\n\
+    - 9.15\n- 9.16\n\n## Solutions to Exercises from Chapter 10\n\n```\nmodule Sol1HRAS\
+    \ where\nimport HRAS\n```\n\n- 10.1\n- 10.2\n- 10.3\n- 10.4\n- 10.5\n\n## Solutions\
+    \ to Exercises from Chapter 11\n\n```\nmodule Sol1CPSS where\nimport CPSS\n```\n\
+    \n### 11.1\n\nBoth are of type ((e -> t) -> t) -> t.\n\n```\n[[__ helped Dorothy]]\
+    \ = λQ ⇒ (Q (Help d))\n[[Alice helped__]] = λQ ⇒ (Q (λx ⇒ ((Help x) a)))\n```\n\
+    \nThe types for adjectives are the following:\n\n| value type | continuation type\
+    \ | computation type |\n|---|---|---|\n| (e → t) → (e → t) | ((e → t) → (e → t))\
+    \ → t | ((e → t) → (e → t)) → t → t |\n\n### 11.3\n\nIn order to compute the meaning\
+    \ of Everyone admired Goldilocks, first compute the meaning of the VP admired\
+    \ Goldilocks. This is parallel to the meaning computation of helped Dorothy on\
+    \ page 299, so we just give the result:\n\n```\n[[admired Goldilocks]] = λk ↦\
+    \ (k (Admire g))\n```\n\nNext, this VP meaning is applied to the meaning of everyone:\n\
+    \n```\n[[admired Goldilocks]] [everyone]\n= λk ↦ ([everyone] (λn ↦ ([[admired\
+    \ Goldilocks]] (λm ↦ (k (m n))))))\n= λk ↦ ([everyone] (λn ↦ ((λk' ↦ (k' (Admire\
+    \ g))) (λm ↦ (k (m n))))))\nβ→ λk ↦ ([everyone] (λn ↦ (k ((Admire g) n))))\n=\
+    \ λk ↦ ((λk' ↦ ∀x((Person x) → (k' x))) (λn ↦ (k ((Admire g) n))))\nβ→ λk ↦ ∀x((Person\
+    \ x) → (k ((Admire g) x)))\n```\n\nIn order to compute the meaning of Goldilocks\
+    \ admired someone, again start with computing the VP meaning:\n\n```\n[[admired]]\
+    \ [[someone]]\n= λk ↦ ([someone] (λn ↦ ([[admired]] (λm ↦ (k (m n))))))\n= λk\
+    \ ↦ ([someone] (λn ↦ ((λk' ↦ (k' Admire)) (λm ↦ (k (m n))))))\nβ→ λk ↦ ([someone]\
+    \ (λn ↦ (k (Admire n))))\n= λk ↦ ((λk' ↦ ∃x((Person x) ∧ (k' x))) (λn ↦ (k (Admire\
+    \ n))))\nβ→ λk ↦ ∃x((Person x) ∧ (k (Admire x)))\n```\n\nNext, apply this VP meaning\
+    \ to the meaning of Goldilocks (we use (P x) as abbreviation of (Person x) and\
+    \ (A x) as abbreviation of (Admire x):\n\n```\n[[[admired someone] [Goldilocks]]]\n\
+    = λk -> [[[Goldilocks]] (λn -> [[[admired someone] (λm -> (k (m n)))))]\n= λk\
+    \ -> [[[G]] (λn -> (λk' -> ∃x((P x) ∧ (k' (A x))) (λm -> (k (m n)))))]\n→ᵦ λk\
+    \ -> [[[G]] (λn -> ∃x((P x) ∧ (k ((A x) n))))]\n= λk -> ((λk' -> (k' g)) (λn ->\
+    \ ∃x((P x) ∧ (k ((A x) n)))))\n→ᵦ λk -> ∃x((P x) ∧ (k ((A x) g)))\n```\n\n###\
+    \ 11.6\n\nAgain we use (P x) as abbreviation of (Person x).\n\n```\n[[[helped]\
+    \ someone]]\n= λk -> [[[helped] (λm -> [[[someone] (λn -> (k (m n)))))]]\n= λk\
+    \ -> [[[helped] (λm -> ((λk' -> ∃x((P x) ∧ (k' x))) (λn -> (k (m n)))))]\n→ᵦ λk\
+    \ -> [[[helped] (λm -> ∃x((P x) ∧ (k (m x))))]\n= λk -> ((λk' -> (k' Help)) (λm\
+    \ -> ∃x((P x) ∧ (k (m x)))))\n→ᵦ λk -> ∃x((P x) ∧ (k (Help x)))\n\n[[[helped someone]\
+    \ everyone]]\n= λk -> [[[helped someone] (λm -> [[[everyone] (λn -> (k (m n)))))]]\n\
+    = λk -> ([[h. s] (λm -> ((λk' -> ∀x((P x) -> (k' x))) (λn -> (k (m n)))))]\n→ᵦ\
+    \ λk -> ([[h. s] (λm -> ∀x((P x) -> (k (m x))))]\n= λk -> ((λk' -> ∀y((P y) ∧\
+    \ (k (Help y)))) (λm -> ∀x((P x) -> (k (m x)))))\n→ᵦ λk -> ∀y((P y) ∧ ∀x((P x)\
+    \ -> (k ((Help y) x)))))\n"
+  mdcn: "\n注意：还有其他解决方案，但它们与这里给出的公式在逻辑上是等价的。这是因为相同的内容可以用不同的公式在谓词逻辑中表达。\n\n### 5.28\n\
+    \n### 5.29\n\n### 5.30\n\n### 5.31\n\n### 5.32 事实中对类的提及：\n\n```\nmention :: Class\
+    \ -> (Class, Class, Bool) -> Bool\nmention xs (ys, zs, _) =\n    elem xs [ys,zs]\
+    \ || elem (opp xs) [ys,zs]\n```\n\n```\nfilterKB :: Class -> KB -> KB\nfilterKB\
+    \ xs = filter (mention xs)\n```\n\n```\nreport :: KB -> Class -> [Statement]\n\
+    report kb as = map f2s (filterKB as kb)\n```\n\n```\nmodule SolMCWPL where\nimport\
+    \ Model\nimport MCWPL\n```\n\n### 6.2\n\n表达式 (passivize admire) G 检查对 (Unspec,G)\
+    \ 是否在 admire 的外延中，而实际上不在。然而，我们希望推断：如果 (x,G) 与某个实体 x 在关系中，那么 (Unspec,G) 也在该关系中。到目前为止，我们的实现不知道如何进行此推断，因此需要告诉它。实现这一点的一种方法是构建关系在从某个实体\
+    \ x 移动到 Unspec 下的闭包：\n\n```\nunspecClose :: [(Entity,Entity)] -> [(Entity,Entity)]\n\
+    unspecClose r = r ++ [ (Unspec,y) | x <- entities,\n y <- entities,\n (x,y) `elem`\
+    \ r ]\n++ [ (x,Unspec) | x <- entities,\n y <- entities,\n (x,y) `elem` r ]\n\
+    ```\n\n然后我们可以像下面这样定义类似 admire 的关系：\n\n```\nadmire = curry (`elem` (unspecClose\
+    \ [(x,G) | x <- entities, person x]))\n```\n\n### 6.3\n\n```\npassivize :: ThreePlacePred\
+    \ -> TwoPlacePred\npassivize r = \\ x y -> r Unspec x y\n```\n\n- 6.5\n- 6.6\n\
+    - 6.7\n\n```\ncheckSentence :: S -> Bool\ncheckSentence s = eval entities intPreds\
+    \ ...\n\nintPreds :: String -> [Entity] -> Bool\nintPreds \"girl\" = girl\n```\n\
+    \n## 第 7 章练习参考答案\n\n```\nmodule SolTCOM where\n\nimport TCOM\n```\n\n- 7.1\n\n\
+    ```\ntree :: Integer -> [(Integer,Integer)]\ntree n = [(n,x) | x <- [0..n]]\n\n\
+    treeOfNumbers :: [(Integer,Integer)]\ntreeOfNumbers = concat [ tree n | n <- [0..]\
+    \ ]\n```\n\n- 7.2\n- 7.3\n\n```\ntype Quant = (Integer -> Bool) -> [Integer] ->\
+    \ Bool\n\ncheck :: Quant -> (Integer,Integer) -> Bool\ncheck q (n,m) = q (\\ x\
+    \ -> 0 < x && x <= m) [1..n+m]\n\ngenTree :: Quant -> [(Integer,Integer)]\ngenTree\
+    \ q = filter (check q) treeOfNumbers\n```\n\n以下是两个示例应用，使用 Haskell 中预定义的量词：\n\n\
+    ```\nSolTCOM> take 10 (genTree all)\n[(0,0),(0,1),(0,2),(0,3),(0,4),(0,5),(0,6),(0,7),(0,8),(0,9)]\n\
+    SolTCOM> take 10 (genTree any)\n[(0,1),(1,1),(0,2),(2,1),(1,2),(0,3),(3,1),(2,2),(1,3),(0,4)]\n\
+    ```\n\n- 7.4\n- 7.5\n- 7.6\n- 7.7\n- 7.8\n- 7.9\n- 7.10\n- 7.11\n- 7.12\n- 7.13\n\
+    - 7.14\n- 7.15\n- 7.16\n- 7.17\n- 7.18\n- 7.19\n- 7.20\n- 7.21\n- 7.22\n- 7.23\n\
+    - 7.24\n- 7.25\n\n## 第 8 章练习参考答案\n\n```\nmodule SolEAI where\nimport FSynF\nimport\
+    \ Model\nimport Model12\nimport TCOM\nimport EAI\n```\n\n### 8.1\n\n一头牛仍然会有四条腿。在假设情境中，人们会说“五”，但这对我们无关紧要。我们知道如何称呼一条尾巴。\n\
+    \n### 8.7\n\n```\ncnINT :: CN -> World -> Entity -> Bool\ncnINT Girl = iGirl\n\
+    cnINT Princess = iPrincess\nintensCN :: CN -> IEntity -> IBool\nintensCN = iProp\
+    \ . cnINT\n```\n\n### 8.8\n\n```\nnpINT :: NP -> World -> (Entity -> Bool) ->\
+    \ Bool\nnpINT np = \\ i -> intNP np\nintensNP :: NP -> (IEntity -> IBool) -> IBool\n\
+    intensNP = iPropToB . npINT\n```\n\n## 第 9 章练习参考答案\n\n```\nmodule SolP where\n\
+    \nimport P\n```\n\n### 9.1\n\n```\nimmdominance :: ParseTree a b -> Rel Pos\n\
+    immdominance t = [ (p,q) | (p,q) <- properdominance t,\n                     not\
+    \ (any (inbetween p q) (pos t)) ]\n  where inbetween p q r = (p,r) `elem` (properdominance\
+    \ t)\n      && (r,q) `elem` (properdominance t)\n```\n\n### 9.2\n\n对于 (1)，假设 $p$\
+    \ 支配 $q$。那么显然，$p$ 的任何姐妹节点都不支配 $q$。由此可知，$p$ 不 c-command $q$。因此，(1) 由 $p$ c-command\
+    \ $q$ 通过对位命题得出。\n\n对于 (2)，我们再次通过对位命题进行推理。假设 $q$ 支配 $p$。那么不存在支配 $q$ 的 $p$ 的姐妹节点。因此，$p$\
+    \ 不 c-command $q$。\n\n(3) 采用同样的方法。假设支配 $p$ 的最低分支节点不支配 $q$。那么不存在支配 $q$ 的 $p$ 的姐妹节点。因此，$p$\
+    \ 不 c-command $q$。\n\n### 9.3\n\n```\nmutualcCommand :: ParseTree a b -> Rel Pos\n\
+    mutualcCommand t = [ (p,q) | (p,q) <- cCommand t,\n(q,p) `elem` cCommand t ]\n\
+    ```\n\n以下是互为 c-command 与姐妹节点关系重合的原因：\n\n假设 $p$ 和 $q$ 互为 c-command。由于 $p$ c-commands\
+    \ $q$，$p$ 有一个支配 $q$ 的姐妹节点 $r$。而且，$r$ 和 $q$ 必须是同一节点：如果 $r$ 真支配 $q$，那么 $q$ 就不可能有一个支配\
+    \ $p$ 的姐妹节点，这与 $q$ 确实有这样的姐妹节点（因为它 c-commands $p$）的事实相矛盾。因此 $r = q$，由于 $p$ 和 $r$\
+    \ 是姐妹节点，$p$ 和 $q$ 也是姐妹节点。\n\n另一个方向更加直接：如果 $p$ 和 $q$ 是姐妹节点，那么显然存在一个既是 $p$ 的姐妹节点又支配\
+    \ $q$ 的位置（即 $q$ 本身），以及一个既是 $q$ 的姐妹节点又支配 $p$ 的位置（即 $p$ 本身）。因此，$p$ 和 $q$ 互为 c-command。\n\
+    \n### 9.4\n\n在树中，位置 $p$ *紧接在前于* 位置 $q$ 是指 $p$ 在 $q$ 之前，且不存在位置 $r$ 使得 $p$ 在 $r$\
+    \ 之前且 $r$ 在 $q$ 之前。\n\n```\nimpprecedence :: ParseTree a b -> Rel Pos\nimpprecedence\
+    \ t = [ (p,q) | (p,q) <- precedence t,\n          not (any (inbetween p q) (pos\
+    \ t)) ]\n  where inbetween p q r = (p,r) `elem` (precedence t)\n          && (r,q)\
+    \ `elem` (precedence t)\n```\n\n### 9.5\n\n```\ncommand :: ParseTree a b -> Rel\
+    \ Pos\ncommand t = [ (p,q) | p <- pos t,\n          q <- pos t,\n          (p,q)\
+    \ `notElem` (dominance t),\n          (q,p) `notElem` (dominance t),\n       \
+    \   ([],p) `elem` (dominance t),\n          ([],q) `elem` (dominance t) ]\n```\n\
+    \n- 9.6\n- 9.7\n- 9.8\n- 9.9\n- 9.10\n- 9.11\n- 9.12\n- 9.13\n- 9.14\n- 9.15\n\
+    - 9.16\n\n## 第 10 章练习参考答案\n\n```\nmodule Sol1HRAS where\nimport HRAS\n```\n\n\
+    - 10.1\n- 10.2\n- 10.3\n- 10.4\n- 10.5\n\n## 第 11 章练习参考答案\n\n```\nmodule Sol1CPSS\
+    \ where\nimport CPSS\n```\n\n### 11.1\n\n两者的类型均为 ((e -> t) -> t) -> t。\n\n```\n\
+    [[__ helped Dorothy]] = λQ ⇒ (Q (Help d))\n[[Alice helped__]] = λQ ⇒ (Q (λx ⇒\
+    \ ((Help x) a)))\n```\n\n形容词的类型如下：\n\n| 值类型 | 继续类型 | 计算类型 |\n|---|---|---|\n|\
+    \ (e → t) → (e → t) | ((e → t) → (e → t)) → t | ((e → t) → (e → t)) → t → t |\n\
+    \n### 11.3\n\n为了计算 Everyone admired Goldilocks 的含义，先计算动词短语 admired Goldilocks\
+    \ 的含义。这与第 299 页 helped Dorothy 的含义计算平行，因此我们只给出结果：\n\n```\n[[admired Goldilocks]]\
+    \ = λk ↦ (k (Admire g))\n```\n\n接下来，将这个动词短语含义应用于 everyone 的含义：\n\n```\n[[admired\
+    \ Goldilocks]] [everyone]\n= λk ↦ ([everyone] (λn ↦ ([[admired Goldilocks]] (λm\
+    \ ↦ (k (m n))))))\n= λk ↦ ([everyone] (λn ↦ ((λk' ↦ (k' (Admire g))) (λm ↦ (k\
+    \ (m n))))))\nβ→ λk ↦ ([everyone] (λn ↦ (k ((Admire g) n))))\n= λk ↦ ((λk' ↦ ∀x((Person\
+    \ x) → (k' x))) (λn ↦ (k ((Admire g) n))))\nβ→ λk ↦ ∀x((Person x) → (k ((Admire\
+    \ g) x)))\n```\n\n为了计算 Goldilocks admired someone 的含义，同样先从计算动词短语含义开始：\n\n```\n\
+    [[admired]] [[someone]]\n= λk ↦ ([someone] (λn ↦ ([[admired]] (λm ↦ (k (m n))))))\n\
+    = λk ↦ ([someone] (λn ↦ ((λk' ↦ (k' Admire)) (λm ↦ (k (m n))))))\nβ→ λk ↦ ([someone]\
+    \ (λn ↦ (k (Admire n))))\n= λk ↦ ((λk' ↦ ∃x((Person x) ∧ (k' x))) (λn ↦ (k (Admire\
+    \ n))))\nβ→ λk ↦ ∃x((Person x) ∧ (k (Admire x)))\n```\n\n接下来，将这个动词短语含义应用于 Goldilocks\
+    \ 的含义（我们用 (P x) 作为 (Person x) 的缩写，用 (A x) 作为 (Admire x) 的缩写）：\n\n```\n[[[admired\
+    \ someone] [Goldilocks]]]\n= λk -> [[[Goldilocks]] (λn -> [[[admired someone]\
+    \ (λm -> (k (m n)))))]\n= λk -> [[[G]] (λn -> (λk' -> ∃x((P x) ∧ (k' (A x))) (λm\
+    \ -> (k (m n)))))]\n→ᵦ λk -> [[[G]] (λn -> ∃x((P x) ∧ (k ((A x) n))))]\n= λk ->\
+    \ ((λk' -> (k' g)) (λn -> ∃x((P x) ∧ (k ((A x) n)))))\n→ᵦ λk -> ∃x((P x) ∧ (k\
+    \ ((A x) g)))\n```\n\n### 11.6\n\n我们再次使用 (P x) 作为 (Person x) 的缩写。\n\n```\n[[[helped]\
+    \ someone]]\n= λk -> [[[helped] (λm -> [[[someone] (λn -> (k (m n)))))]]\n= λk\
+    \ -> [[[helped] (λm -> ((λk' -> ∃x((P x) ∧ (k' x))) (λn -> (k (m n)))))]\n→ᵦ λk\
+    \ -> [[[helped] (λm -> ∃x((P x) ∧ (k (m x))))]\n= λk -> ((λk' -> (k' Help)) (λm\
+    \ -> ∃x((P x) ∧ (k (m x)))))\n→ᵦ λk -> ∃x((P x) ∧ (k (Help x)))\n\n[[[helped someone]\
+    \ everyone]]\n= λk -> [[[helped someone] (λm -> [[[everyone] (λn -> (k (m n)))))]]\n\
+    = λk -> ([[h. s] (λm -> ((λk' -> ∀x((P x) -> (k' x))) (λn -> (k (m n)))))]\n→ᵦ\
+    \ λk -> ([[h. s] (λm -> ∀x((P x) -> (k (m x))))]\n= λk -> ((λk' -> ∀y((P y) ∧\
+    \ (k (Help y)))) (λm -> ∀x((P x) -> (k (m x)))))\n→ᵦ λk -> ∀y((P y) ∧ ∀x((P x)\
+    \ -> (k ((Help y) x)))))\n"
+  merge: 0
+- raw:
+  - '[PAGE 33]
+
+
+    # Solutions to Exercises from Chapter 12
+
+
+    ```
+
+    module SolDRAC where
+
+    import DRAC
+
+    ```
+
+
+    +   12.1
+
+    +   12.2
+
+    +   12.3
+
+    +   12.4
+
+    +   12.5
+
+    +   12.6
+
+    +   12.7
+
+
+    # Solutions to Exercises from Chapter 13
+
+
+    ```
+
+    module SolCAIA where
+
+    import List
+
+    import CAIA
+
+    ```
+
+
+    13.1 No, it does not. The machine counts the money before you are able to count
+    it yourself, so the machine does not know whether you know that the amount is
+    correct.
+
+
+    13.2 The fourth man learns that his cap must have the same colour as that of the
+    third man, and that the first two guys wear caps of the other colour.'
+  - '[PAGE 34]
+
+
+    +   13.3
+
+
+    +   13.4
+
+
+    +   13.5
+
+
+    +   13.6
+
+
+    +   13.7
+
+
+    13.8 The union of two equivalence relations need not itself be an equivalence
+    relation. Consider the following case:
+
+
+    \( R_a = \{(1, 1), (2, 2), (3, 3), (1, 2), (2, 1)\}, \, R_b = \{(1, 1), (2, 2),
+    (3, 3), (2, 3), (3, 2)\} \).
+
+
+    Then these two sets are equivalences, but their union is not an equivalence, for
+    \( R_a \cup R_b \) is not transitive:
+
+
+    \( R_a \cup R_b = \{(1, 1), (2, 2), (3, 3), (1, 2), (2, 1), (2, 3), (3, 2)\} \).
+
+
+    # 13.9
+
+
+    The four wise men are \( a, b, c, d \). Let \( q_i \) express that the man in
+    \( i \)-th position is wearing a *white* cap.
+
+
+    ```
+
+    q1,q2,q3,q4 :: Form
+
+    q1 = Prop (Q 1); q2 = Prop (Q 2)
+
+    q3 = Prop (Q 3); q4 = Prop (Q 4)
+
+    ```
+
+
+    Let''s picture the initial situation where the caps of the first man and the third
+    man are white. To capture the information about what each man can see we can use
+    the `computeAcc` function. Note that the propositions listed are the propositions
+    that each agent has *no* information about:'
+  - "[PAGE 35]\n\n```\ninitWise :: EpistM Integer\ninitWise =\n  Mo states\n    [a..d]\n\
+    \    valuation\n    (computeAcc a states [Q 1, Q 2, Q 3, Q 4] valuation\n    ++\n\
+    \    computeAcc b states [Q 2, Q 3, Q 4] valuation\n    ++\n    computeAcc c states\
+    \ [Q 3, Q 4] valuation\n    ++\n    computeAcc d states [Q 1, Q 2, Q 3, Q 4] valuation)\n\
+    \    [10]\n  where\n    states = [0..15]\n    valuation = zip states (powerList\
+    \ [Q 1, Q 2, Q 3, Q 4])\n```\n\nThe following caps info formula expresses that\
+    \ exactly two of the four caps are white.\n\n```\ncapsInfo :: Form\ncapsInfo =\n\
+    \  Disj [Conj [f, g, Neg h, Neg j] |\n        f <- [q1, q2, q3, q4],\n       \
+    \ g <- [q1, q2, q3, q4] \\\\ [f],\n        h <- [q1, q2, q3, q4] \\\\ [f,g],\n\
+    \        j <- [q1, q2, q3, q4] \\\\ [f,g,h],\n        f < g, h < j ]\n```\n\n\
+    This gives:\n\n```\nv&[q1,q2,-q3,-q4],&[q1,q3,-q2,-q4],\n&[q1,q4,-q2,-q3],&[q2,q3,-q1,-q4],\n\
+    &[q2,q4,-q1,-q3],&[q3,q4,-q1,-q2]]\n```\n\nUpdate of initial model with caps info:"
+  - '[PAGE 36]
+
+
+    ```
+
+    mo1 = convert (upd_pa initWise capsInfo)
+
+    ```
+
+
+    The statement that the third man (c) does know his cap colour:
+
+
+    ```
+
+    cKnows = Disj [K (Agent c) q3, K (Agent c) (Neg q3)]
+
+    ```
+
+
+    Update with the information that the third man (c) does not know his cap colour:
+
+
+    ```
+
+    mo2 = convert (upd_pa mo1 (Neg cKnows))
+
+    ```
+
+
+    Now we have to check whether b knows the colour of his cap:
+
+
+    ```
+
+    bKnows = Disj [K (Agent b) q2, K (Agent b) (Neg q2)]
+
+    ```
+
+
+    ```
+
+    test = isTrue mo2 bKnows
+
+    ```
+
+
+    Here is the answer:
+
+
+    ```
+
+    SolCAIA> test
+
+    True
+
+    ```
+
+
+    # 13.10
+
+
+    First some conventions for the representation of the basic facts. Use r1 for m,
+    r2 for a, r3 for u.
+
+
+    ```
+
+    male = Prop (R 1)
+
+    adult = Prop (R 2)
+
+    unmarried = Prop (R 3)
+
+    ```
+
+
+    Let the two agents be alice and bob. Then the initial situation is like this:'
+  - '[PAGE 37]
+
+
+    # 13.11
+
+
+    # 13.12
+
+
+    # 13.13'
+  md: "\n## Solutions to Exercises from Chapter 12\n\n```\nmodule SolDRAC where\n\
+    import DRAC\n```\n\n- 12.1\n- 12.2\n- 12.3\n- 12.4\n- 12.5\n- 12.6\n- 12.7\n\n\
+    ## Solutions to Exercises from Chapter 13\n\n```\nmodule SolCAIA where\nimport\
+    \ List\nimport CAIA\n```\n\n13.1 No, it does not. The machine counts the money\
+    \ before you are able to count it yourself, so the machine does not know whether\
+    \ you know that the amount is correct.\n\n13.2 The fourth man learns that his\
+    \ cap must have the same colour as that of the third man, and that the first two\
+    \ guys wear caps of the other colour.\n\n- 13.3\n- 13.4\n- 13.5\n- 13.6\n- 13.7\n\
+    \n13.8 The union of two equivalence relations need not itself be an equivalence\
+    \ relation. Consider the following case:\n\n\\( R_a = \\{(1, 1), (2, 2), (3, 3),\
+    \ (1, 2), (2, 1)\\}, \\, R_b = \\{(1, 1), (2, 2), (3, 3), (2, 3), (3, 2)\\} \\\
+    ).\n\nThen these two sets are equivalences, but their union is not an equivalence,\
+    \ for \\( R_a \\cup R_b \\) is not transitive:\n\n\\( R_a \\cup R_b = \\{(1, 1),\
+    \ (2, 2), (3, 3), (1, 2), (2, 1), (2, 3), (3, 2)\\} \\).\n\n### 13.9\n\nThe four\
+    \ wise men are \\( a, b, c, d \\). Let \\( q_i \\) express that the man in \\\
+    ( i \\)-th position is wearing a *white* cap.\n\n```\nq1,q2,q3,q4 :: Form\nq1\
+    \ = Prop (Q 1); q2 = Prop (Q 2)\nq3 = Prop (Q 3); q4 = Prop (Q 4)\n```\n\nLet's\
+    \ picture the initial situation where the caps of the first man and the third\
+    \ man are white. To capture the information about what each man can see we can\
+    \ use the `computeAcc` function. Note that the propositions listed are the propositions\
+    \ that each agent has *no* information about:\n\n```\ninitWise :: EpistM Integer\n\
+    initWise =\n  Mo states\n    [a..d]\n    valuation\n    (computeAcc a states [Q\
+    \ 1, Q 2, Q 3, Q 4] valuation\n    ++\n    computeAcc b states [Q 2, Q 3, Q 4]\
+    \ valuation\n    ++\n    computeAcc c states [Q 3, Q 4] valuation\n    ++\n  \
+    \  computeAcc d states [Q 1, Q 2, Q 3, Q 4] valuation)\n    [10]\n  where\n  \
+    \  states = [0..15]\n    valuation = zip states (powerList [Q 1, Q 2, Q 3, Q 4])\n\
+    ```\n\nThe following caps info formula expresses that exactly two of the four\
+    \ caps are white.\n\n```\ncapsInfo :: Form\ncapsInfo =\n  Disj [Conj [f, g, Neg\
+    \ h, Neg j] |\n        f <- [q1, q2, q3, q4],\n        g <- [q1, q2, q3, q4] \\\
+    \\ [f],\n        h <- [q1, q2, q3, q4] \\\\ [f,g],\n        j <- [q1, q2, q3,\
+    \ q4] \\\\ [f,g,h],\n        f < g, h < j ]\n```\n\nThis gives:\n\n```\nv&[q1,q2,-q3,-q4],&[q1,q3,-q2,-q4],\n\
+    &[q1,q4,-q2,-q3],&[q2,q3,-q1,-q4],\n&[q2,q4,-q1,-q3],&[q3,q4,-q1,-q2]]\n```\n\n\
+    Update of initial model with caps info:\n\n```\nmo1 = convert (upd_pa initWise\
+    \ capsInfo)\n```\n\nThe statement that the third man (c) does know his cap colour:\n\
+    \n```\ncKnows = Disj [K (Agent c) q3, K (Agent c) (Neg q3)]\n```\n\nUpdate with\
+    \ the information that the third man (c) does not know his cap colour:\n\n```\n\
+    mo2 = convert (upd_pa mo1 (Neg cKnows))\n```\n\nNow we have to check whether b\
+    \ knows the colour of his cap:\n\n```\nbKnows = Disj [K (Agent b) q2, K (Agent\
+    \ b) (Neg q2)]\n```\n\n```\ntest = isTrue mo2 bKnows\n```\n\nHere is the answer:\n\
+    \n```\nSolCAIA> test\nTrue\n```\n\n### 13.10\n\nFirst some conventions for the\
+    \ representation of the basic facts. Use r1 for m, r2 for a, r3 for u.\n\n```\n\
+    male = Prop (R 1)\nadult = Prop (R 2)\nunmarried = Prop (R 3)\n```\n\nLet the\
+    \ two agents be alice and bob. Then the initial situation is like this:\n\n###\
+    \ 13.11\n\n### 13.12\n\n### 13.13\n"
+  mdcn: "\n\n## 第 12 章习题解答\n\n```\nmodule SolDRAC where\nimport DRAC\n```\n\n- 12.1\n\
+    - 12.2\n- 12.3\n- 12.4\n- 12.5\n- 12.6\n- 12.7\n\n## 第 13 章习题解答\n\n```\nmodule\
+    \ SolCAIA where\nimport List\nimport CAIA\n```\n\n13.1 不，它不会。机器在你自己清点之前就已经清点了钱，所以机器不知道你是否知道金额是否正确。\n\
+    \n13.2 第四个人得知他的帽子必须与第三个人的帽子颜色相同，并且前两个人戴的是另一种颜色的帽子。\n\n- 13.3\n- 13.4\n- 13.5\n\
+    - 13.6\n- 13.7\n\n13.8 两个等价关系的并集不一定本身是等价关系。考虑以下情况：\n\n\\( R_a = \\{(1, 1), (2,\
+    \ 2), (3, 3), (1, 2), (2, 1)\\}, \\, R_b = \\{(1, 1), (2, 2), (3, 3), (2, 3),\
+    \ (3, 2)\\} \\).\n\n这两个集合都是等价关系，但它们的并集不是等价关系，因为 \\( R_a \\cup R_b \\) 不是传递的：\n\
+    \n\\( R_a \\cup R_b = \\{(1, 1), (2, 2), (3, 3), (1, 2), (2, 1), (2, 3), (3, 2)\\\
+    } \\).\n\n### 13.9\n\n四位智者是 \\( a, b, c, d \\)。令 \\( q_i \\) 表示第 \\( i \\) 位的人戴着\
+    \ *白色* 帽子。\n\n```\nq1,q2,q3,q4 :: Form\nq1 = Prop (Q 1); q2 = Prop (Q 2)\nq3 =\
+    \ Prop (Q 3); q4 = Prop (Q 4)\n```\n\n让我们描绘初始情况，其中第一个人和第三个人的帽子是白色的。为了捕捉每个人所能看到的信息，我们可以使用\
+    \ `computeAcc` 函数。请注意，列出的命题是每个代理 *没有* 信息的命题：\n\n```\ninitWise :: EpistM Integer\n\
+    initWise =\n  Mo states\n    [a..d]\n    valuation\n    (computeAcc a states [Q\
+    \ 1, Q 2, Q 3, Q 4] valuation\n    ++\n    computeAcc b states [Q 2, Q 3, Q 4]\
+    \ valuation\n    ++\n    computeAcc c states [Q 3, Q 4] valuation\n    ++\n  \
+    \  computeAcc d states [Q 1, Q 2, Q 3, Q 4] valuation)\n    [10]\n  where\n  \
+    \  states = [0..15]\n    valuation = zip states (powerList [Q 1, Q 2, Q 3, Q 4])\n\
+    ```\n\n以下帽子信息公式表示四顶帽子中恰好有两顶是白色的。\n\n```\ncapsInfo :: Form\ncapsInfo =\n  Disj\
+    \ [Conj [f, g, Neg h, Neg j] |\n        f <- [q1, q2, q3, q4],\n        g <- [q1,\
+    \ q2, q3, q4] \\\\ [f],\n        h <- [q1, q2, q3, q4] \\\\ [f,g],\n        j\
+    \ <- [q1, q2, q3, q4] \\\\ [f,g,h],\n        f < g, h < j ]\n```\n\n这给出：\n\n```\n\
+    v&[q1,q2,-q3,-q4],&[q1,q3,-q2,-q4],\n&[q1,q4,-q2,-q3],&[q2,q3,-q1,-q4],\n&[q2,q4,-q1,-q3],&[q3,q4,-q1,-q2]]\n\
+    ```\n\n用帽子信息更新初始模型：\n\n```\nmo1 = convert (upd_pa initWise capsInfo)\n```\n\n\
+    第三个人（c）知道他帽子颜色的陈述：\n\n```\ncKnows = Disj [K (Agent c) q3, K (Agent c) (Neg q3)]\n\
+    ```\n\n用第三个人（c）不知道他帽子颜色的信息进行更新：\n\n```\nmo2 = convert (upd_pa mo1 (Neg cKnows))\n\
+    ```\n\n现在我们需要检查 b 是否知道他帽子的颜色：\n\n```\nbKnows = Disj [K (Agent b) q2, K (Agent\
+    \ b) (Neg q2)]\n```\n\n```\ntest = isTrue mo2 bKnows\n```\n\n答案如下：\n\n```\nSolCAIA>\
+    \ test\nTrue\n```\n\n### 13.10\n\n首先是一些表示基本事实的约定。用 r1 表示 m，r2 表示 a，r3 表示 u。\n\n\
+    ```\nmale = Prop (R 1)\nadult = Prop (R 2)\nunmarried = Prop (R 3)\n```\n\n让两个代理是\
+    \ alice 和 bob。那么初始情况如下：\n\n### 13.11\n\n### 13.12\n\n### 13.13\n\n"
+  merge: 0

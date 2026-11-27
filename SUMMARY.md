@@ -2153,6 +2153,7 @@
 +   [软件测试：匠心方法，第四版](docs/software-testing-a-craftsmans-approach-fourth-edition/README.md)
 +   [软件测试：工匠的方法（第2版）](docs/software-testing-a-craftsmans-approach-second-edition/README.md)
 +   [MATLAB 编程与问题求解实用入门指南 解答手册 第二版](docs/solution-manual-matlab-a-practical-introduction-to-programmi/README.md)
++   [函数式编程 计算语义学的解决方案](docs/solutions-for-computational-semantics-with-functional-progra/README.md)
 +   [有限数学：模型与应用配套教程](docs/solutions-manual-to-accompany-finite-mathematics-models-and-/README.md)
 +   [C++ 求解偏微分方程：统一面向对象方法下的数值方法（计算科学与工程）](docs/solving-pdes-in-c-numerical-methods-in-a-unified-object-orie/README.md)
 +   [SQL：初学者简单的 SQL 编程与数据库管理，SQL 数据库学习分步指南（SQL 系列）](docs/sql-easy-sql-programming-database-management-for-beginners-y/README.md)
