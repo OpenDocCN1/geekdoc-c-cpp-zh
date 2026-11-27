@@ -2137,6 +2137,7 @@
 +   [微分方程组组与多维振动（科学技术数学与物理）](docs/simultaneous-systems-of-differential-equations-and-multi-dim/README.md)
 +   [奇异微分方程与特殊函数（科学技术数学与物理）](docs/singular-differential-equations-and-special-functions-mathem/README.md)
 +   [社交媒体与大脑：网络通信如何改变我们的思维与表达方式](docs/social-media-and-your-brain-web-based-communication-is-chang/README.md)
++   [Visual C++、MFC 和 STL 软件应用开发教程](docs/software-application-development-a-visual-c-mfc-and-stl-tuto/README.md)
 +   [软件架构 1 (计算机工程 (Wiley))](docs/software-architecture-1-computer-engineering-wiley/README.md)
 +   [软件工之道：专业主义、务实主义与自豪 (Robert C. Martin 系列)](docs/software-craftsman-the-professionalism-pragmatism-pride-robe/README.md)
 +   [软件设计示例：JavaScript 工具基础介绍](docs/software-design-by-example-a-tool-based-introduction-with-ja/README.md)
