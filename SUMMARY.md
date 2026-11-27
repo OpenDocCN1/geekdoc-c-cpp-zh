@@ -2127,6 +2127,7 @@
 +   [C++ 选编话题](docs/selected-topics-in-c/README.md)
 +   [序列决策分析与建模：Python 建模](docs/sequential-decision-analytics-and-modeling-modeling-with-pyt/README.md)
 +   [Servlet & JSP：教程指南](docs/servlet-jsp-a-tutorial-a-tutorial-series/README.md)
++   [七周七语言](docs/seven-languages-in-seven-weeks/README.md)
 +   [SharePoint 2010 六合一](docs/sharepoint-2010-six-in-one/README.md)
 +   [手把手教你做一个 C 语言编译器](docs/shoubashou-c-cmplr/README.md)
 +   [Silverlight 4：问题 - 设计 - 解决方案](docs/silverlight-4-problem---design---solution/README.md)
