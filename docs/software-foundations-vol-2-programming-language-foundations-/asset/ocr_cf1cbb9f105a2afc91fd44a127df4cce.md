@@ -1,0 +1,52 @@
++   E_Plus [in PLF.Smallstep]
++   E_Some [in PLF.PE]
+
+# F
+
++   fls [in PLF.Norm]
++   fls [in PLF.Types]
++   fls [in PLF.Sub]
++   fst [in PLF.Norm]
+
+# G
+
++   Goto [in PLF.PE]
+
+# H
+
++   Himp.CAsgn [in PLF.Hoare]
++   Himp.CAss [in PLF.Equiv]
++   Himp.Chavoc [in PLF.Hoare]
++   Himp.Chavoc [in PLF.Equiv]
++   Himp.CIf [in PLF.Hoare]
++   Himp.CIf [in PLF.Equiv]
++   Himp.CSeq [in PLF.Hoare]
++   Himp.CSeq [in PLF.Equiv]
++   Himp.CSkip [in PLF.Hoare]
++   Himp.CSkip [in PLF.Equiv]
++   Himp.CWhile [in PLF.Hoare]
++   Himp.CWhile [in PLF.Equiv]
++   Himp.CWhile [in PLF.Hoare]
++   Himp.CWhile [in PLF.Equiv]
++   Himp.E_Ass [in PLF.Equiv]
++   Himp.E_Ass [in PLF.Hoare]
++   Himp.E_Havoc [in PLF.Hoare]
++   Himp.E_IfFalse [in PLF.Hoare]
++   Himp.E_IfFalse [in PLF.Equiv]
++   Himp.E_IfTrue [in PLF.Equiv]
++   Himp.E_IfTrue [in PLF.Hoare]
++   Himp.E_Seq [in PLF.Equiv]
++   Himp.E_Seq [in PLF.Hoare]
++   Himp.E_Skip [in PLF.Hoare]
++   Himp.E_Skip [in PLF.Equiv]
++   Himp.E_WhileFalse [in PLF.Hoare]
++   Himp.E_WhileFalse [in PLF.Equiv]
++   Himp.E_WhileTrue [in PLF.Equiv]
++   Himp.E_WhileTrue [in PLF.Hoare]
++   HoareAssertAssume.CAss [in PLF.Hoare]
++   HoareAssertAssume.CAss [in PLF.Hoare]
++   HoareAssertAssume.CAss [in PLF.Hoare]
++   HoareAssertAssume.CIf [in PLF.Hoare]
++   HoareAssertAssume.CSeq [in PLF.Hoare]
++   HoareAssertAssume.CSkip [in PLF.Hoare]
++   HoareAssertAssume.CWhile [in PLF.Hoare]
