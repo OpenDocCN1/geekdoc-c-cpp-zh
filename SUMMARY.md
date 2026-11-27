@@ -2168,6 +2168,7 @@
 +   [C# SQL Server](docs/sql-server-with-c/README.md)
 +   [C 编程语言标准 (工作草案)](docs/standard-for-programming-language-c-working-draft/README.md)
 +   [C 语言标准讲义](docs/standard-lecture-with-c-programming/README.md)
++   [C++ 入门指南 简版：从控制结构到对象（第6版）](docs/starting-out-with-c-brief-from-control-structures-through-ob/README.md)
 +   [C++ 入门指南：早期对象，第 10 版](docs/starting-out-with-c-early-objects-10e/README.md)
 +   [C++ 入门指南：早期对象（第10版）](docs/starting-out-with-c-early-objects-10th-edition/README.md)
 +   [C++ 入门指南：早期对象 (第7版)](docs/starting-out-with-c-early-objects-7th-edition/README.md)

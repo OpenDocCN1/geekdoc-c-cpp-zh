@@ -1,0 +1,49 @@
+# Passing Two-Dimensional Arrays to Functions
+
+Program 7-19 demonstrates passing a two-dimensional array to a function. When a two-dimensional array is passed to a function, the parameter type must contain a size declarator for the number of columns. Here is the header for the function showArray, from Program 7-19:
+
+void showArray(int array[][COLS], int rows);
+
+COLS is a global named constant which is set to 4. The function can accept any two-dimensional integer array, as long as it consists of four columns. In the program, the contents of two separate arrays are displayed by the function.
+
+# Program 7-19
+
+```
+// This program demonstrates accepting a 2D array argument.
+#include <iostream>
+#include <iomanip>
+using namespace std;
+// Global constants
+const int COLS = 4; // Number of columns in each array
+const int TBL1_ROWS = 3; // Number of rows in table1
+const int TBL2_ROWS = 4; // Number of rows in table2
+void showArray(int [][COLS], int); // Function prototype
+int main()
+{
+   int table1[TBL1_ROWS][COLS] = {{1, 2, 3, 4},
+                                   {5, 6, 7, 8},
+                                   {9, 10, 11, 12}};
+   int table2[TBL2_ROWS][COLS] = {{10, 20, 30, 40},
+                                  {50, 60, 70, 80},
+                                  {90, 100, 110, 120},
+                                  {130, 140, 150, 160}};
+   cout << "The contents of table1 are:\n";
+   showArray(table1, TBL1_ROWS);
+   cout << "The contents of table2 are:\n";
+   showArray(table2, TBL2_ROWS);
+   return 0;
+}
+/****************************
+ * Function Definition for   *
+ * showArray                 *
+ * The first argument is a two-dimensional *
+ * int array with COLS       *
+ * columns. The second argument, rows,     *
+ * specifies the number of *
+ * rows in the array. The function displays the array's contents. *
+ ****************************/
+void showArray(int array[][COLS], int rows)
+{
+   for (int x = 0; x < rows; x++)
+   {
+```
