@@ -2147,6 +2147,7 @@
 +   [软件布道与道德修辞：数字民主中的代码正义（Routledge 修辞与传播研究）](docs/software-evangelism-and-the-rhetoric-of-morality-coding-just/README.md)
 +   [软件测试：匠人之方法，第五版](docs/software-testing-a-craftsmans-approach-fifth-edition/README.md)
 +   [软件测试：匠心方法，第四版](docs/software-testing-a-craftsmans-approach-fourth-edition/README.md)
++   [软件测试：工匠的方法（第2版）](docs/software-testing-a-craftsmans-approach-second-edition/README.md)
 +   [有限数学：模型与应用配套教程](docs/solutions-manual-to-accompany-finite-mathematics-models-and-/README.md)
 +   [C++ 求解偏微分方程：统一面向对象方法下的数值方法（计算科学与工程）](docs/solving-pdes-in-c-numerical-methods-in-a-unified-object-orie/README.md)
 +   [SQL：初学者简单的 SQL 编程与数据库管理，SQL 数据库学习分步指南（SQL 系列）](docs/sql-easy-sql-programming-database-management-for-beginners-y/README.md)

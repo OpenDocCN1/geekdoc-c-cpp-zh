@@ -1,0 +1,7 @@
+In the stub for GetPINforPAN, the tester replicates a table look-up with just a few values that will appear in test cases. In the stub for KeySensor, the tester must devise a sequence of port events that can occur once each time the KeySensor procedure is called. (Here, we provided the keystrokes to partially enter the PIN '8876', but the user hit the cancel button before the fourth digit.) In practice, the effort to develop stubs is usually quite significant. There is good reason to consider stub code as part of the software development and maintain it under configuration management.
+
+Once all the stubs for SATM main have been provided, we test the main program as if it were a stand-alone unit. We could apply any of the appropriate functional and structural techniques and look for faults. When we are convinced that the main program logic is correct, we gradually replace stubs with the actual code. Figure 13.3 shows part of the top-down integration testing sequence for the SATM decomposition in Figure 13.1. At the uppermost level, we would have stubs for the four components in the first-level decomposition. There would be four integration sessions; in each, one component would be actual (previously unit tested) code, and the other three would be stubs. Top-down integration follows a breadth-first traversal of the functional decomposition tree. Two additional integration levels are shown in Figure 13.3.
+
+![](bbox=[0.22, 0.42, 0.78, 0.86])
+
+Figure 13.3 Top-down integration.
