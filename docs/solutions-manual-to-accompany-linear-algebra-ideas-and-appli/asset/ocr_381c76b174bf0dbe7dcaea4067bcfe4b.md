@@ -1,0 +1,3 @@
+rows and without multiplying any row by a scalar. However, there are more general versions of this factorization that apply to more general matrices.
+
+Finally, in Section 3.5 we discussed how coordinates can be used to describe any n-dimensional vector space in terms of R^n. This then allows us to describe linear transformations between finite-dimensional vector spaces using matrices. This is even useful when the vector space is R^n since the proper choice of coordinates can simplify many problems.
