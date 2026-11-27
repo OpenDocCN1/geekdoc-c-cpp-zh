@@ -1,0 +1,306 @@
+
+- argument lists, 310-318
+- array versus pointer, 307
+- assignment operator, 332
+- binary operator, 332
+- built-in operators and, 335
+- candidate functions, 310-318
+- declaration matching, 308
+- declarations, 306
+- example of, 306
+- function call operator, 333
+- function versus pointer, 307
+- member access operator, 333
+- operator, 331-335
+- prohibited, 306
+- resolution, 309-329
+- best viable function, 319-332
+- contexts, 309
+- function call syntax, 311-313
+- function template, 417
+- implicit conversions and, 321-329
+- initialization, 316, 317
+- operators, 313
+- scoping ambiguity, 255
+- template, 367
+- template name, 370
+- variable functions, 318-332
+- subscripting operator, 333
+- unary operator, 332
+- user-defined literal, 334
+- using directive and, 185
+- using-declaration and, 182
+- overloads
+- floating-point, 1049
+- overrider
+- final, 257
+- own, 601
+- P_r (Legendre polynomials), 1140
+- P_r^m (associated Legendre polynomials), 1136
+- pack expansion, 356
+- pattern, 356
+- pair
+- tuple interface to, 532
+- parallel algorithm, 997
+- parallel forward progress guarantees, 17
+- param
+- random number distribution requirement, 1057
+- seed sequence requirement, 1052
+- param_type
+- random number distribution requirement, 1057
+- parameter, 3
+
+- catch clause, 3
+- function, 3
+- function-like macro, 3
+- reference, 201
+- scope of, 44
+- template, 3, 37
+- void, 205
+- parameter declaration, 37
+- parameter list
+- variable, 107, 205
+- parameter pack, 356
+- unexpanded, 357
+- parameter-declaration, 205, 1406
+- parameter-declaration-clause, 205, 1406
+- parameter-declaration-list, 205, 1406
+- parameter-type-list, 206
+- parameterized type, see template
+- parameters
+- macro, 435
+- parameters-and-qualifiers, 197, 1405
+- path equality, 1245
+- pathname, 1233
+- pattern, see pack expansion, pattern
+- period, 451
+- phases of translation, see translation, phases
+- Π (complete elliptic integrals), 1137
+- Π (incomplete elliptic integrals), 1139
+- piecewise construction, 533
+- piecewise_constant_distribution
+- interval boundaries, 1089
+- probability density function, 1089
+- weights, 1089
+- piecewise_linear_distribution
+- interval boundaries, 1091
+- probability density function, 1091
+- weights at boundaries, 1091
+- placeholder type deduction, 168
+- placement new-expression, 121
+- placement syntax
+- new, 121
+- pm-expression, 126, 1398
+- POD class, 234
+- POD struct, 234
+- POD union, 234
+- POF, 505
+- point, 78
+- point of declaration, 42
+- pointer, see also void*
+- composite pointer type, 92
+- safely-derived, 70
+- to traceable object, 70, 472
+
+- zero, 87
+- pointer literal, see literal, pointer
+- pointer past the end of, 78
+- pointer to, 78
+- pointer to member, 78, 126
+- pointer, integer representation of safely-derived, 70
+- pointer-to-interconvertible, 78
+- pointer-literal, 34, 1395
+- Poisson distributions, 1079-1083
+- poisson_distribution
+- discrete probability function, 1079
+- mean, 1079
+- pool resource classes, 633
+- pools, 633
+- population, 1017
+- POSIX, 1
+- extended regular expressions, 1286
+- regular expressions, 1286
+- postfix ++ and --
+- overloading, 334
+- postfix ++, 109
+- postfix --, 109
+- postfix-expression, 105, 1397
+- potential results, 38
+- potential scope, 41
+- potentially concurrent, 16
+- potentially evaluated, 38
+- potentially-throwing
+- exception specification, 425
+- expression, 426
+- pp-number, 23, 1391
+- pp-tokens, 431, 1411
+- precedence of operator, see operator, precedence of
+- preferred-separator, 1234
+- prefix
+- L, 29, 32
+- R, 32
+- u, 29, 32
+- u8, 29, 32
+- prefix ++ and --
+- overloading, 334
+- prefix +, 117
+- prefix --, 117
+- preprocessing directive, 430
+- conditional inclusion, 431
+- preprocessing directives, 430-442
+- error, 440
+- header inclusion, 433
+- line control, 439
+
+- macro replacement, see macro, replacement
+- null, 440
+- pragma, 440
+- source-file inclusion, 433
+- preprocessing-file, 430, 1410
+- preprocessing-op-or-punc, 26, 1392
+- preprocessing-token, 21, 1390
+- primary equivalence class, 1276
+- primary-expression, 93, 1395
+- private, see access control, private
+- probability density function
+- cauchy_distribution, 1085
+- chi_squared_distribution, 1084
+- exponential_distribution, 1079
+- extreme_value_distribution, 1082
+- fisher_f_distribution, 1086
+- gamma_distribution, 1080
+- lognormal_distribution, 1084
+- normal_distribution, 1083
+- piecewise_constant_distribution, 1089
+- piecewise_linear_distribution, 1091
+- student_t_distribution, 1087
+- uniform_real_distribution, 1074
+- weibull_distribution, 1081
+- program, 60
+- ill-formed, 2
+- start, 63-66
+- termination, 66-67
+- well-formed, 4, 9
+- program execution, 9-13
+- abstract machine, 9
+- as-if rule, see as-if rule
+- promoted arithmetic type, 336
+- promoted integral type, 336
+- promotion
+- bool to int, 86
+- default argument promotion, 107
+- floating-point, 86
+- integral, 86
+- protected, see access control, protected
+- protection, see access control, 471
+- provides storage, 7
+- prvalue, 80
+- pseudo-destructor-name, 108
+- pseudo-destructor-name, 105, 1397
+- ptr-abstract-declarator, 197, 1405
+- ptr-declarator, 196, 1404
+- ptr-operator, 197, 1405
+- ptr_diff_t, 128
+- implementation-defined type of, 128
+- public, see access control, public
+
+- punctuator, 26
+- pure-specifier, 237, 1407
+- q-char, 23, 1391
+- q-char-sequence, 23, 1391
+- qualification
+  - explicit, 53
+  - qualified-id, 95, 1396
+  - qualified-namespace-specifier, 177, 1403
+- <queue>, 935
+- r-char, 31, 1394
+- r-char-sequence, 31, 1394
+- <random>, 1059-1061
+- random number distribution
+  - bernoulli_distribution, 1075
+  - binomial_distribution, 1076
+  - cauchy_distribution, 1085
+  - chi_squared_distribution, 1084
+  - discrete_distribution, 1088
+  - exponential_distribution, 1079
+  - extreme_value_distribution, 1082
+  - fisher_f_distribution, 1086
+  - gamma_distribution, 1080
+  - geometric_distribution, 1077
+  - lognormal_distribution, 1084
+  - negative_binomial_distribution, 1078
+  - normal_distribution, 1083
+  - piecewise_constant_distribution, 1089
+  - piecewise_linear_distribution, 1091
+  - poisson_distribution, 1079
+  - requirements, 1056-1059
+  - student_t_distribution, 1087
+  - uniform_int_distribution, 1074
+  - uniform_real_distribution, 1074
+  - weibull_distribution, 1081
+- random number distributions
+  - Bernoulli, 1075-1078
+  - normal, 1083-1088
+  - Poisson, 1079-1083
+  - sampling, 1088-1093
+  - uniform, 1074-1075
+- random number engine
+  - linear_congruential_engine, 1062
+  - mersenne_twister_engine, 1063
+  - requirements, 1053-1055
+- subtract_with_carry_engine, 1064
+  - with predefined parameters, 1069-1070
+- random number engine adaptor
+  - discard_block_engine, 1066
+  - independent_bits_engine, 1067
+
+- shuffle_order_engine, 1068
+- with predefined parameters, 1069-1070
+- random number generation, 1050-1093
+  - distributions, 1073-1093
+  - engines, 1061-1069
+  - predefined engines and adaptors, 1069-1070
+  - requirements, 1050-1059
+  - synopsis, 1059-1061
+  - utilities, 1071-1073
+- random number generator, see uniform random bit generator
+- random_device
+  - implementation leeway, 1070
+- <ratio>, 693
+- raw string literal, 32
+- raw_string, 31, 1394
+- reaching scope, 100
+- ready, 1302, 1376
+- redefinition
+  - typedef, 155
+- ref-qualifier, 197, 1405
+- reference, 77
+  - assignment to, 134
+  - call by, 107
+  - forwarding, 405
+  - lvalue, 77
+  - null, 202
+  - rvalue, 77
+- sizeof, 118
+- reference collapsing, 202
+- reference-compatible, 224
+- reference-related, 224
+- references
+  - normative, 1
+- regex_iterator
+  - end-of-sequence, 1313
+- regex_token_iterator
+  - end-of-sequence, 1315
+- regex_traits
+  - specializations, 1289
+- region
+  - declarative, 36, 41
+- register storage class, 1432
+- regular expression, 1276-1320
+  - grammar, 1318
+  - matched, 1276
+  - requirements, 1277
+- regular expression traits, 1318
+  - char_class_type, 1277
+  - isctype, 1278
+  - lookup_classname, 1278, 1320

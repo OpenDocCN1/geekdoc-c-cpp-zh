@@ -1,0 +1,391 @@
+
+- uniform_int_distribution, 1074
+  - a, 1074
+  - b, 1074
+  - constructor, 1074
+- uniform_real_distribution, 1074
+  - a, 1075
+  - b, 1075
+  - constructor, 1075
+- uninitialized_copy, 599
+- uninitialized_copy_n, 599
+- uninitialized_default_construct, 598
+- uninitialized_default_construct_n, 598
+- uninitialized_fill, 599
+- uninitialized_fill_n, 600
+- uninitialized_move, 599
+- uninitialized_move_n, 599
+- uninitialized_value_construct, 598
+- uninitialized_value_construct_n, 598
+- unique, 1014
+  - forward_list, 879
+  - list, 886
+  - shared_ptr, 1456
+- unique_copy, 1015
+- unique_lock, 1356
+  - constructor, 1357, 1358
+  - destructor, 1358
+  - lock, 1359
+  - mutex, 1360
+  - operator bool, 1360
+  - operators, 1358
+  - owns_lock, 1360
+  - release, 1360
+  - swap, 1360
+  - try_lock, 1359
+  - try_lock_for, 1359
+  - try_lock_until, 1359
+  - unlock, 1360
+- unique_ptr, 603, 608, 616
+  - constructor, 604-606, 609
+  - destructor, 606
+  - get, 607
+  - get_deleter, 607
+  - operator bool, 607
+  - operator->, 610, 611
+  - operator*, 607
+  - operator=, 607
+  - operator->, 607
+  - operator<, 610, 611
+  - operator=, 611
+  - operator=, 606, 607, 609
+  - operator==, 610, 611
+  - operator>, 611
+  - operator->, 611, 612
+  - operator[], 609
+  - release, 607
+  - reset, 607, 610
+  - swap, 607
+- unitbuf, 1163
+- unlock
+  - shared_lock, 1364
+  - unique_lock, 1360
+- <unordered_map>, 914
+- unordered_map, 914, 916
+  - at, 921
+  - constructor, 920
+  - insert, 921
+  - insert_or_assign, 922
+  - operator[], 921
+  - swap, 922
+  - try_emplace, 921
+- unordered_multimap, 914, 922, 923
+  - constructor, 926
+  - insert, 926
+  - swap, 927
+- unordered_multiset, 915, 931
+  - constructor, 934
+  - swap, 935
+- <unordered_set>, 915
+- unordered_set, 915, 927
+  - constructor, 930
+  - swap, 931
+- unset
+  - ios_base, 1154
+- unshift
+  - codecvt, 792
+- unsynchronized_pool_resource, 633
+  - constructor, 635
+  - destructor, 635
+  - do_allocate, 636
+  - do_deallocate, 636
+  - do_is_equal, 636
+  - options, 635
+  - release, 635
+  - upstream_resource, 635
+- upper_bound, 1022
+- uppercase, 1162
+- upstream_resource
+  - monotonic_buffer_resource, 638
+  - synchronized_pool_resource, 635
+  - unsynchronized_pool_resource, 635
+- use_count
+  - shared_ptr, 618
+  - weak_ptr, 623
+
+- use_facet
+  - locale, 780
+- uses_allocator, 594
+  - packaged_task, 1389
+  - promise, 1377
+  - variant, 574
+- uses_allocator<tuple>, 547
+- USHRT_MAX, 484
+- <utility>, 523
+- va_arg, 504
+- va_copy, 504
+- va_end, 466, 504
+- va_list, 466, 504
+- va_start, 504
+- <valarray>, 1093
+- valarray, 1096, 1110
+  - apply, 1103
+  - constructor, 1097, 1098
+  - cshift, 1103
+  - destructor, 1098
+  - max, 1102
+  - min, 1102
+  - operator!, 1101
+  - operator=, 1104
+  - operator!=, 1103, 1104
+  - operator*=, 1101, 1102
+  - operator+=, 1101, 1103, 1104
+  - operator-=, 1101, 1102
+  - operator-=, 1101, 1103, 1104
+  - operator=, 1101, 1102
+  - operator=, 1101, 1103, 1104
+  - operator=, 1101, 1102
+  - operator=, 1103, 1104
+  - operator=, 1101, 1102
+  - operator=, 1101
+  - operator<, 1103, 1104
+  - operator<<, 1103, 1104
+  - operator<<=, 1101, 1102
+  - operator=, 1104
+  - operator=, 1098, 1099
+  - operator==, 1104
+  - operator>, 1104
+  - operator>=, 1104
+  - operator>>, 1103, 1104
+  - operator>>=, 1101, 1102
+  - operator[], 1099-1101
+  - operator^, 1103, 1104
+  - operator^=, 1101, 1102
+  - operator&, 1103, 1104
+  - operator&=, 1101, 1102
+  - operator&&, 1104
+  - operator~, 1103, 1104
+  - operator=, 1101, 1102
+  - operator~, 1101
+  - operator|, 1103, 1104
+  - operator|=, 1101, 1102
+  - operator||, 1104
+  - resize, 1103
+  - shift, 1103
+  - size, 1102
+  - sum, 1102
+  - swap, 1102, 1105
+- vector<bool>, 892
+  - flip, 894
+  - swap, 894
+- vfprintf, 1272
+- vfscanf, 1272
+- vfwprintf, 769
+- vfwscanf, 769
+- visit, 572
+- void_pointer
+  - allocator_traits, 595
+- vprintf, 1272
+- vscanf, 1272
+- vsnprintf, 1272
+- vsprintf, 1272
+- vsscanf, 1272
+- vswprintf, 769
+- vswscanf, 769
+- vwprintf, 769
+- vwscanf, 769
+- wait
+  - condition_variable, 1368, 1369
+  - condition_variable_any, 1372
+  - future, 1381
+  - shared_future, 1384
+- wait_for
+  - condition_variable, 1369, 1370
+  - condition_variable_any, 1373
+  - future, 1381
+  - shared_future, 1384
+- wait_until
+  - condition_variable, 1369, 1370
+  - condition_variable_any, 1372, 1373
+  - future, 1381
+  - shared_future, 1384
+- wbuffer_convert, 783
+  - constructor, 784
+  - destructor, 785
+  - rdbuf, 784
+  - state, 784
+  - state_type, 784
+- wcerr, 1147
+- <wchar.h>, 770
+- WCHAR_MAX, 769
+- WCHAR_MIN, 769
+- wcin, 1147
+- wclog, 1147
+- wcout, 1147
+- wcrtombs, 771
+- wcrtomb, 769, 771
+- wcscat, 769
+- wcschr, 769
+- wcscmp, 769
+- wcscoll, 769
+- wcscpy, 769
+- wcscspn, 769
+- wcsftime, 769
+- wcslen, 769
+- wcsncat, 769
+- wcsncmp, 769
+- wcsncpy, 769
+- wcspbrk, 769
+- wcsrchr, 769
+- wcstombs, 769
+- wcsspn, 769
+- wcstok, 769
+- wcstol, 769
+- wcstold, 769
+- wcstoll, 769
+- wcstoul, 744, 771
+- wcstoull, 769
+- wcstoumax, 1274
+- wcsxfrm, 769
+- wctob, 769
+- wctomb, 474, 771
+- wctrans, 768
+- wctrans_t, 768
+- wctype, 768
+- <wctype.h>, 768
+- wctype_t, 768
+- weak_from_this, 625
+- enable_shared_from_this, 625
+- weak_ptr, 616, 621, 625
+  - constructor, 622
+  - destructor, 622
+  - expired, 623
+  - lock, 623
+  - operators, 622, 623
+  - owner_before, 623
+  - reset, 623
+  - swap, 623
+  - use_count, 623
+- weakly_canonical, 1272
+- weibull_distribution, 1081
+  - a, 1082
+  - b, 1082
+  - constructor, 1082
+- WEOF, 768, 769
+- wfilebuf, 1143, 1210
+- wfstream, 1143, 1210
+- what
+  - bad_alloc, 494
+  - bad_array_new_length, 494
+  - bad_cast, 497
+  - bad_exception, 499
+  - bad_function_call, 660
+  - bad_optional_access, 558
+  - bad_typeid, 498
+  - bad_variant_access, 573
+  - bad_weak_ptr, 612
+  - exception, 499
+  - filesystem_error, 1247
+  - future_error, 1375
+  - system_error, 522
+- wide_string
+  - wstring_convert, 783
+- widen
+  - basic_ios, 1159
+  - ctype, 787
+  - ctype<char>, 790
+- width
+  - ios_base, 785, 1154
+- wifstream, 1143, 1210
+- wint_t, 768, 769
+- wios, 1148
+- wistream, 1143, 1174
+- wistringstream, 1143, 1199
+- wmemchr, 769
+- wmemcmp, 769
+- wmemcpy, 769
+- wmemmove, 769
+- wmemset, 769
+- wofstream, 1143, 1210
+- wostream, 1143, 1174
+- wstringstream, 1143, 1199
+- wprintf, 769
+- wregex, 1279
+- write
+  - basic_ostream, 1194
+- ws, 1179, 1185
+- wscanf, 769
+- wstreambuf, 1143, 1164
+- wstring
+  - operator "" s, 757
+  - path, 1240
+- wstring_convert, 781
+  - byte_string, 782
+  - constructor, 783
+  - converted, 782
+  - destructor, 783
+  - from_bytes, 782
+  - int_type, 782
+  - state, 783
+  - state_type, 783
+  - to_bytes, 783
+  - wide_string, 783
+- wstring_view
+  - operator "" sv, 767
+- wstringbuf, 1143, 1199
+- wstringstream, 1143, 1199
+- xalloc
+  - ios_base, 1155
+- xgetn
+  - basic_streambuf, 1171
+- xsputn
+  - basic_streambuf, 1172
+- yield
+  - this_thread, 1345
+- zero
+  - duration, 704
+  - duration_values, 701
+
+## Index of implementation-defined behavior
+
+The entries in this section are rough descriptions; exact specifications are at the indicated page in the general text.
+
+- #pragma, 440
+- additional execution policies supported by parallel algorithms, 715, 1000
+- additional file_type enumerators for file systems supporting additional types of file, 1248
+- additional formats for time_get::do_get_date, 810
+- additional supported forms of preprocessing directive, 431
+- algorithms for producing the standard random number distributions, 1073
+- alignment, 81
+- alignment additional values, 82
+- alignment of bit-fields within a class object, 244
+- allocation of bit-fields within a class object, 244
+- any use of an invalid pointer other than to perform indirection or deallocate, 67
+- argument values to construct basic_ios::failure, 1161
+- assignability of placeholder objects, 660
+- behavior of iostream classes when traits::pos_type is not streamspos or when traits::off_type is not streamoff, 1143
+- behavior of non-standard attributes, 190
+- bits in a byte, 6
+- choice of larger or smaller value of floating literal, 31
+- concatenation of some types of string literals, 33
+- conversions between pointers and integers, 114
+- converting characters from source character set to execution character set, 20
+- converting function pointer to object pointer and vice versa, 114
+- default configuration of a pool, 636
+- default next_buffer_size for a monotonic_buffer_resource, 637
+- default number of buckets in unordered_map, 920
+- default number of buckets in unordered_multimap, 926
+- default number of buckets in unordered_multiset, 934
+- default number of buckets in unordered_set, 930
+- defining main in freestanding environment, 63
+- definition and meaning of _STDC_, 441, 1423
+- definition and meaning of _STDC_VERSION_, 441
+- definition of NULL, 475, 1436
+- derived type for typedef, 111
+- dynamic message, 2
+- dynamic initialization of static inline variables before main, 66
+- dynamic initialization of static variables before main, 65
+- dynamic initialization of thread-local variables before entry, 66
+- effect of calling associated Laguerre polynomials with n >= 128 or m >= 128, 1136
+- effect of calling associated Legendre polynomials with l >= 128, 1136
+- effect of calling basic_filebuf::setbuf with nonzero arguments, 1215
+- effect of calling basic_filebuf::sync when a get area exists, 1216
+- effect of calling basic_streambuf::setbuf with nonzero arguments, 1204
+- effect of calling cylindrical Bessel functions of the first kind with nu >= 128, 1138
+- effect of calling cylindrical Neumann functions with nu >= 128, 1138
+- effect of calling Hermite polynomials with n >= 128, 1139
+- effect of calling ios_base::sync_with_stdio after any input or output operation on standard streams, 1154
+- effect of calling irregular modified cylindrical Bessel functions with nu >= 128, 1138
+- effect of calling Laguerre polynomials with n >= 128, 1140
+- effect of calling Legendre polynomials with l >= 128, 1140
+- effect of calling regular modified cylindrical Bessel functions with nu >= 128, 1137

@@ -1,0 +1,290 @@
+
+- conversion-function-id, 282, 1408
+- conversion-type-id, 282, 1408
+- copy
+  - class object, see constructor, copy; assignment, copy
+- copy constructor
+  - random number engine requirement, 1053
+- copy elision, see constructor, copy, elision; constructor, move, elision
+- copy-initialization, 218
+- CopyInsertable into X, 831
+- count
+  - unordered associative containers, 861
+- <setjmp.h>, 466, 503, 504
+- <csignal>, 503, 504
+- <stdalign>, 504
+- <stdarg>, 206, 466, 503, 504
+- <stdbool.h>, 503, 504
+- <stddef.h>, 118, 128
+- <stdint>, 485
+- <stdio.h>, 1146, 1147, 1213, 1272, 1273
+- <stdlib.h>, 66, 454, 474, 486, 503, 600, 771, 1036, 1093, 1135, 1439
+- <cstring>, 451, 768, 1441, 1446
+- <cmath>, 1141, 1435
+- <ctime>, 503, 712, 713, 773
+- ctor-initializer, 289, 1408
+- <ctype.h>, 767
+- <cuchar>, 466, 770
+- current instantiation, 377
+  - dependent member of the, 379
+  - member of the, 378
+- currently handled exception, see exception handling, currently handled exception
+- cv-decomposition, 85
+- cv-qualification signature, 85
+- cv-qualifier, 79
+  - top-level, 79
+- cv-qualifier, 197, 1405
+- cv-qualifier-seq, 197, 1405
+- <cwchar>, 466, 769, 771
+- <cwctype>, 466, 768
+- d-char, 31, 1395
+- d-char-sequence, 31, 1394
+- DAG
+  - multiple inheritance, 254
+  - non-virtual base class, 254
+  - virtual base class, 254
+- data member, see member, 237
+  - static, 237
+- data race, 16
+- deadlock, 445
+- deallocation function
+  - usual, 69
+- deallocation functions, 68
+- decay, see conversion, array to pointer; conversion, function to pointer
+- DECAY_COPY, 1341
+- decimal-floating-literal, 30, 1393
+- decimal-literal, 26, 1392
+- decl-specifier, 152, 1401
+- decl-specifier-seq, 152, 1401
+- declaration, 36, 150–193
+  - array, 203
+  - asm, 186
+  - bit-field, 244
+  - class name, 37
+  - constant pointer, 200
+  - composition, see composition declaration
+  - default argument, 208–211
+  - definition versus, 36
+  - ellipsis in function, 107, 205
+  - enumerator point of, 43
+  - extern, 37
+  - extern reference, 224
+  - forward, 154
+  - forward class, 235
+  - function, 36, 205
+  - local class, 249
+  - member, 236
+  - multiple, 63
+  - name, 36
+  - opaque enum, 37
+  - overloaded, 306
+  - overloaded name and friend, 270
+  - parameter, 37, 205
+  - parentheses in, 198, 200
+  - pointer, 200
+  - reference, 201
+  - static member, 37
+  - storage class, 152
+  - type, 199
+  - typedef, 37
+  - typedef as type, 155
+- declaration, 150, 1400
+- declaration hiding, see name hiding
+- declaration-seq, 150, 1400
+- declaration-statement, 147, 1400
+- declarative region, 41
+- declarator, 37, 151, 196–231
+  - array, 203
+  - function, 205–208
+  - meaning of, 199–211
+  - multidimensional array, 204
+  - pointer, 200
+  - pointer to member, 202
+  - reference, 201
+- declarator, 196, 1404
+- declarator-id, 197, 1405
+- decltype-specifier, 162, 1402
+- decomposition declaration, 151, 214
+- decrement operator
+  - overloaded, see overloading, decrement operator
+- deduction
+  - class template argument, 418
+  - class template arguments, 107, 162, 169, 317
+  - placeholder type, 168
+- deduction-guide, 418, 1409
+- default access control, see access control, default argument
+- overload resolution and, 318
+- default argument instantiation, 388
+- default constructor, see constructor, default
+  - random number distribution requirement, 1057
+  - seed sequence requirement, 1051
+- default initializers
+  - overloading and, 308
+- default member initializer, 238
+- default memory resource pointer, 633
+- default-initialization, 216
+- default-inserted, 831
+- defaulted, 213
+- DefaultInsertable into X, 831
+- deferred function, 1385
+- defined, 431
+- defined-macro-expression, 431
+- defining-type-id, 197, 1405
+- defining-type-specifier, 160, 1401
+- defining-type-specifier-seq, 160, 1402
+- definition, 36
+  - alternate, 467
+  - class, 232, 237
+  - class name as type, 234
+  - constructor, 211
+  - declaration as, 152
+  - function, 211–214
+  - deleted, 213
+  - explicitly-defaulted, 212
+  - local class, 249
+  - member function, 240
+  - namespace, 173
+  - nested class, 245
+  - pure virtual function, 262
+  - scope of class, 235
+  - static member, 243
+  - virtual function, 260
+- definitions, 1–4
+- delete, 68, 123, 286
+  - array, 123
+  - destructor and, 124, 285
+  - object, 123
+  - operator
+    - replaceable, 467
+    - overloading and, 69
+    - type of, 287
+    - undefined, 124
+- delete-expression, 123, 1398
+- deleter, 601
+- denormalized value, see number, subnormal
+- dependency-ordered before, 14
+- dependent base class, see base class, dependent member of the current instantiation, see current instantiation, dependent member of the
+- dependent name, see name, dependent
+- <deque>, 864
+- deferencing, see also indirection derivation, see inheritance
+- derived class, 251–263
+  - most, see most derived class
+- derived object
+  - most, see most derived object
+- destruction, 295–298
+  - dynamic cast and, 297
+  - member access, 295
+  - pointer to member or base, 296
+  - typeid operator, 297
+  - virtual function call, 296
+- destructor, 283, 452
+  - default, 284
+  - exception handling, see exception handling, constructors and destructors
+  - explicit call, 285
+  - implicit call, 284
+  - implicitly defined, 284
+  - non-trivial, 284
+  - program termination and, 284
+  - pure virtual, 284
+  - union, 247
+  - virtual, 284
+- diagnosable rules, 4
+- diagnostic message, see message, diagnostic
+
+- digit, 24, 1391
+- digit-sequence, 30, 1394
+- digraph, see token, alternative, 22
+- directed acyclic graph, see DAG
+- directive, preprocessing, see preprocessing directives
+- directory-separator, 1234
+- discard
+  - random number engine requirement, 1054
+- discard_block_engine
+  - generation algorithm, 1066
+  - state, 1066
+  - textual representation, 1067
+  - transition algorithm, 1066
+- discarded statement, 142
+- discarded-value expression, 91
+- discrete probability function
+  - bernoulli_distribution, 1075
+  - binomial_distribution, 1076
+  - discrete_distribution, 1088
+  - geometric_distribution, 1077
+  - negative_binomial_distribution, 1078
+  - poisson_distribution, 1079
+  - uniform_int_distribution, 1074
+- discrete_distribution
+  - discrete probability function, 1088
+  - weights, 1088
+- distribution, see random number distribution
+- dogs
+  - obliviousness to interference, 495
+- domain error, 1135
+- dominance
+  - virtual base class, 256
+- dot, 1234
+- dot operator, see operator, class member access
+- dot-dot, 1234
+- dynamic binding, see virtual function
+- dynamic initialization, 64
+- dynamic type, see type, dynamic
+- dynamic_cast, see cast, dynamic
+- E (complete elliptic integrals), 1137
+- E (incomplete elliptic integrals), 1139
+- ECMA-262, 1
+- ECMAScript, 1286, 1318
+- egrep, 1286
+- Ei (exponential integrals), 1139
+- elaborated type specifier, see class name, elaborated
+- elaborated-type-specifier, 165, 1402
+- element access functions, 998
+- elif_group, 430, 1410
+- elif_groups, 430, 1410
+- elision
+  - copy, see constructor, copy, elision; constructor, move, elision
+  - copy constructor, see constructor, copy, elision
+  - move constructor, see constructor, move, elision
+- ellipsis
+  - conversion sequence, 107, 323
+  - overload resolution and, 318
+- elliptic integrals
+  - complete Pi, 1137
+  - complete E, 1137
+  - complete K, 1136
+  - incomplete Pi, 1139
+  - incomplete E, 1139
+  - incomplete F, 1138
+- else-group, 430, 1410
+- EmplaceConstructible into X from args, 831
+- empty future object, 1380
+- empty shared_future object, 1382
+- empty_declaration, 150, 1401
+- enclosing-namespace-specifier, 173, 1403
+- encoded character type, 1226
+- encoding
+  - multibyte, 33
+- encoding-prefix, 28, 1393
+- end
+  - unordered associative containers, 861
+- end-of-file, 585
+- endf-line, 431, 1410
+- engine, see random number engine
+- engine adaptor, see random number engine adaptor
+- engines with predefined parameters
+  - default_random_engine, 1070
+  - knuth_b, 1070
+  - minstd_rand, 1069
+  - minstd_rand0, 1069
+  - mt19937, 1069
+  - mt19937_64, 1069
+  - ranlux24, 1069
+  - ranlux24_base, 1069
+  - ranlux48, 1070
+  - ranlux48_base, 1069
+- entity, 36
+  - templated, 340
+- enum, 78
+  - overloading and, 307
+  - type of, 169, 171
+  - underlying type, see type, underlying

@@ -1,0 +1,509 @@
+
+- mt19937_64, 1069
+- multimap, 903
+  - constructor, 906
+  - insert, 906
+  - operator, 906
+  - operator==, 906
+  - swap, 907
+- multimap:value_compare
+  - first_argument_type, 1451
+  - result_type, 1451
+  - second_argument_type, 1451
+- multiplies, 650
+  - first_argument_type, 1448
+  - operator(), 650
+  - result_type, 1448
+  - second_argument_type, 1448
+- multiplies<>, 650
+  - operator(), 651
+- multiset, 910
+  - constructor, 914
+  - operator=, 914
+  - operator==, 914
+  - swap, 914
+- <mutex>, 1346
+- mutex, 1348
+  - shared_lock, 1364
+  - unique_lock, 1360
+- n
+- chi_squared_distribution, 1085
+- fisher_f_distribution, 1087
+- name
+  - error_category, 515, 516
+  - locale, 779
+  - type_index, 714
+  - type_info, 497
+- NAN, 1124
+- nan, 1124
+- nanf, 1124
+- nanl, 1124
+- narrow
+  - basic_ios, 1159
+  - ctype, 787
+  - ctype<char>, 790
+- native
+  - path, 1239
+- NDEBUG, 455
+- nearbyint, 1124
+- nearbyintf, 1124
+- nearbyintl, 1124
+- negate, 651
+  - argument_type, 1148
+  - operator(), 651
+  - result_type, 1448
+- negate<>, 652
+  - operator(), 652
+- negation, 693
+- negative_binomial_distribution, 1078
+  - constructor, 1078
+  - p, 1078
+  - t, 1078
+- negative_sign
+  - moneypunct, 817
+- nested_exception, 501
+  - constructor, 502
+  - nested_ptr, 502
+  - rethrow_if_nested, 502
+  - rethrow_nested, 502
+  - throw_with_nested, 502
+- nested_ptr
+  - nested_exception, 502
+- <new>, 488
+- new
+  - operator, 467, 489, 491-493, 600
+- new_delete_resource, 632
+- new_handler, 494
+- next, 956
+- next_permutation, 1036
+- nextafter, 1124
+- nextafterf, 1124
+- nextafterl, 1124
+- nexttoward, 1124
+- nexttowardf, 1124
+- nexttowardl, 1124
+- noboolalpha, 1162
+- none
+  - bitset, 584
+- none_of, 1000
+- norm, 1049
+  - complex, 1047
+- normal_distribution, 1083
+  - constructor, 1083
+  - mean, 1083
+  - stddev, 1083
+- noshowbase, 1162
+- noshowpoint, 1162
+- noshowpos, 1162
+- noskipws, 1162
+- not1, 1452
+- not2, 1452
+- not_equal_to, 652
+  - first_argument_type, 1148
+  - operator(), 652
+  - result_type, 1448
+  - second_argument_type, 1448
+- not_equal_to<>, 652
+  - operator(), 653
+- not_fn, 657
+- nothrow, 488
+- nothrow_t, 488
+- notify_all
+  - condition_variable, 1368
+  - condition_variable_any, 1372
+- notify_all_at_thread_exit, 1367
+- notify_one
+  - condition_variable, 1368
+  - condition_variable_any, 1372
+- nouppercase, 1163
+- nouppercase, 1163
+- nth_element, 1021
+- NULL, 473-475, 712, 769, 824, 1272
+- null_memory_resource, 632
+- nullopt, 557
+- nullopt_t, 557
+- nullptr, 473, 475
+- num_get, 795
+  - do_get, 797, 799
+  - get, 797
+- num_put, 800
+  - do_put, 801, 803
+  - put, 800
+- <numeric>, 1113
+- numeric_limits, 476, 477
+  - denorm_min, 481
+  - digits, 479
+  - digits10, 479
+  - epsilon, 480
+  - float_denorm_style, 481
+  - has_denorm_loss, 481
+  - has_denorm, 480
+  - has_quiet_NaN, 480
+  - has_signaling_NaN, 481
+  - infinity, 481
+  - is_bounded, 481
+  - is_exact, 479
+  - is_iec559, 481
+  - is_integer, 479
+  - is_modulo, 482
+  - is_signed, 479
+  - lowest, 479
+  - max, 479
+  - max_digits10, 479
+  - max_exponent, 480
+  - max_exponent10, 480
+  - min, 478
+  - min_exponent, 480
+  - min_exponent10, 480
+  - quiet_NaN, 481
+  - radix, 479
+  - round_error, 480
+  - round_style, 482
+  - signaling_NaN, 481
+  - tinyness_before, 482
+  - traps, 482
+- numeric_limits<bool>, 483
+- numpunct, 803
+  - decimal_point, 804
+  - do_decimal_point, 805
+  - do_falsename, 805
+  - do_grouping, 805
+  - do_thousands_sep, 805
+  - do_truename, 805
+  - falsename, 805
+  - grouping, 804
+  - thousands_sep, 804
+  - truename, 805
+- numpunct_byname, 805
+- oct, 1163
+- off_type
+  - char_traits, 719
+- offsetof, 473, 476, 1437
+- ostream, 1143, 1210
+- once_flag, 1365
+- open
+  - basic_filebuf, 1213
+  - basic_fstream, 1222
+  - basic_ifstream, 1218
+  - basic_ofstream, 1220
+  - messages, 819
+- openmode
+  - ios_base, 1151
+- operator "" h
+  - duration, 707
+- operator "" i
+  - complex, 1050
+- operator "" if
+  - complex, 1050
+- operator "" il
+  - complex, 1049
+- operator "" min
+  - duration, 707
+- operator "" ms
+  - duration, 708
+- operator "" ns
+  - duration, 708
+- operator "" s
+  - duration, 708
+  - string, 757
+  - u16string, 757
+  - u32string, 757
+  - wstring, 757
+- operator "" sv
+  - string_view, 767
+  - u16string_view, 767
+  - u32string_view, 767
+  - wstring_view, 767
+- operator "" us
+  - duration, 708
+- operator integral
+  - atomic<integral>, 1333
+- operator type
+  - atomic, 1333
+- operator basic_string
+  - sub_match, 1297
+- operator basic_string_view
+  - basic_string, 746
+- operator bool
+  - basic_ios, 1161
+  - basic_istream::sentry, 1178
+  - basic_ostream::sentry, 1190
+  - error_code, 518
+  - error_condition, 520
+  - function, 663
+  - optional, 557
+  - shared_lock, 1364
+  - shared_ptr, 618
+  - unique_lock, 1360
+  - unique_ptr, 607
+- operator const path&
+  - directory_entry, 1252
+- operator string_type
+  - path, 1240
+- operator T*
+  - atomic<T*>, 1333
+- operator T&
+  - reference_wrapper, 649
+- operator!
+  - basic_ios, 1161
+  - valarray, 1101
+- operator=
+  - allocator, 597
+  - basic_string, 752
+  - basic_string_view, 766
+  - bitset, 584
+  - complex, 1046
+  - directory_entry, 1252
+  - duration, 706
+  - error_category, 516
+  - error_code, 521
+  - error_condition, 521
+  - function, 664
+  - istream_iterator, 971
+  - istreambuf_iterator, 974
+  - locale, 779
+  - match_results, 1307
+  - memory_resource, 629
+  - monostate, 573
+  - move_iterator, 968
+  - optional, 558-560
+  - pair, 534
+  - path, 1245
+  - polymorphic_allocator, 632
+  - queue, 938
+  - regex_iterator, 1314
+  - regex_token_iterator, 1317
+  - reverse_iterator, 960
+  - scoped_allocator_adaptor, 644
+  - shared_ptr, 619
+  - stack, 943
+  - sub_match, 1298-1301
+  - thread::id, 1343
+  - time_point, 710
+  - tuple, 546
+  - type_index, 714
+  - type_info, 496
+  - unique_ptr, 610, 611
+  - valarray, 1104
+  - variant, 571
+- operator()
+  - binary_negate, 1452
+  - bit_and, 655
+  - bit_and<>, 656
+  - bit_not, 657
+  - bit_not<>, 657
+  - bit_or, 656
+  - bit_or<>, 656
+  - bit_xor, 656
+  - bit_xor<>, 656
+  - boyer_moore_horspool_searcher, 667
+  - boyer_moore_searcher, 666
+  - default_delete, 603
+  - default_searcher, 665
+  - divides, 651
+  - divides<>, 651
+  - equal_to, 652
+  - equal_to<>, 652
+  - function, 663
+  - greater, 653
+  - greater<>, 653
+  - greater_equal, 654
+  - greater_equal<>, 654
+  - less, 653
+  - less<>, 653
+  - less_equal, 654
+  - less_equal<>, 654
+  - locale, 779
+  - logical_and, 654
+  - logical_and<>, 654
+  - logical_not, 655
+  - logical_not<>, 655
+  - logical_or, 655
+  - logical_or<>, 655
+  - minus, 650
+  - minus<>, 650
+  - modulus, 651
+  - modulus<>, 651
+  - multiplies, 650
+  - multiplies<>, 651
+  - negate, 651
+  - negate<>, 652
+  - not_equal_to, 652
+  - not_equal_to<>, 653
+  - owner_less, 624
+  - packaged_task, 1388
+  - plus, 650
+  - plus<>, 650
+  - random_device, 1071
+  - reference_wrapper, 649
+  - unary_negate, 1452
+- operator*
+  - back_insert_iterator, 962
+  - complex, 1046
+  - duration, 705
+  - front_insert_iterator, 963
+  - insert_iterator, 964
+  - istream_iterator, 970
+  - istreambuf_iterator, 974
+  - move_iterator, 967
+  - optional, 556, 557
+  - ostream_iterator, 972
+  - ostreambuf_iterator, 975
+  - raw_storage_iterator, 1454
+  - regex_iterator, 1314
+  - regex_token_iterator, 1318
+  - reverse_iterator, 958
+  - shared_ptr, 617
+  - unique_ptr, 607
+  - valarray, 1103, 1104
+- operator**
+  - complex, 1045
+  - duration, 704
+  - gslice_array, 1110
+  - indirect_array, 1112
+  - mask_array, 1111
+  - slice_array, 1107
+  - valarray, 1101, 1102
+- operator+
+  - basic_string, 750, 751
+  - complex, 1046
+  - duration, 703, 709, 710
+  - move_iterator, 968, 969
+  - reverse_iterator, 959, 961
+  - time_point, 709, 710
+  - valarray, 1101, 1103, 1104
+- operator<<
+  - atomic<integral>, 1335
+  - atomic<T*>, 1335
+  - back_insert_iterator, 962
+  - directory_iterator, 1254
+  - duration, 703, 704
+  - front_insert_iterator, 963
+  - insert_iterator, 965
+  - istream_iterator, 971
+  - istreambuf_iterator, 974
+  - move_iterator, 967
+  - ostream_iterator, 972
+  - ostreambuf_iterator, 975
+  - raw_storage_iterator, 1455
+  - recursive_directory_iterator, 1257
+  - regex_iterator, 1314
+  - regex_token_iterator, 1318
+  - reverse_iterator, 959
+- operator==
+  - atomic<integral>, 1335
+  - atomic<T*>, 1335
+  - basic_string, 738
+  - complex, 1045
+  - duration, 704
+  - gslice_array, 1110
+  - indirect_array, 1112
+  - mask_array, 1111
+  - move_iterator, 968
+  - path, 1238
+  - reverse_iterator, 959
+  - slice_array, 1107
+  - time_point, 709
+  - valarray, 1101, 1102
+- operator--
+  - complex, 1046
+  - duration, 703, 710
+  - move_iterator, 968, 969
+  - reverse_iterator, 959, 961
+  - time_point, 710
+  - valarray, 1101, 1103, 1104
+- basic_string_view, 766
+  - directory_entry, 1252
+  - duration, 706
+  - error_category, 516
+  - error_code, 520
+  - error_condition, 520
+  - monostate, 573
+  - move_iterator, 968
+  - optional, 558-560
+  - pair, 534
+  - path, 1244
+  - queue, 938
+  - reverse_iterator, 960
+  - shared_ptr, 619
+  - stack, 943
+  - sub_match, 1298, 1300, 1301
+  - thread::id, 1343
+  - time_point, 710
+  - tuple, 546
+  - type_index, 714
+  - unique_ptr, 610, 611
+  - valarray, 1104
+  - variant, 572
+- operator<=
+  - atomic<integral>, 1335
+  - atomic<T*>, 1335
+  - complex, 1045
+  - duration, 704
+  - gslice_array, 1110
+  - indirect_array, 1112
+  - mask_array, 1111
+  - move_iterator, 968
+  - reverse_iterator, 959
+  - slice_array, 1107
+  - time_point, 709
+  - valarray, 1101, 1102
+- operator<<
+  - basic_ostringstream, 1190, 1192-1194
+  - basic_string, 754
+  - basic_string_view, 766
+  - bitset, 584, 585
+  - complex, 1047
+  - error_code, 518
+  - path, 1245
+  - shared_ptr, 621
+  - sub_match, 1302
+  - thread::id, 1343
+  - valarray, 1103, 1104
+- operator->
+  - istream_iterator, 970
+  - move_iterator, 967
+  - optional, 556
+  - regex_iterator, 1314
+  - regex_token_iterator, 1318
+  - reverse_iterator, 959
+  - shared_ptr, 618
+  - unique_ptr, 607
+- operator<<
+  - bitset, 583
+  - gslice_array, 1110
+  - indirect_array, 1112
+  - mask_array, 1111
+  - slice_array, 1107
+  - valarray, 1101, 1102
+- operator<<
+  - atomic<integral>, 1335
+  - atomic<T*>, 1335
+  - duration, 704
+  - move_iterator, 967
+  - reverse_iterator, 959
+- operator/
+  - complex, 1046
+  - duration, 705
+  - path, 1244
+  - valarray, 1103, 1104
+- operator/=
+  - complex, 1045, 1046
+  - duration, 704
+  - gslice_array, 1110
+  - indirect_array, 1112
+  - mask_array, 1111
+  - path, 1237, 1238
+  - slice_array, 1107
+  - valarray, 1101, 1102
+- operator<<
+  - basic_string, 752
+- operator<=
+  - basic_string, 753
+  - basic_string_view, 766
+  - directory_entry, 1252
+  - duration, 706
+  - monostate, 573
+  - move_iterator, 968
+  - optional, 558-560
+  - pair, 535

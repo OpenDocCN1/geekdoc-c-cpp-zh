@@ -2166,6 +2166,7 @@
 +   [C# SQL Server 数据库编程：桌面级与 Web 应用](docs/sql-server-database-programming-with-c-desktop-and-web-appli/README.md)
 +   [C# 开发者的 SQL Server 精要指南](docs/sql-server-for-c-developers-succinctly/README.md)
 +   [C# SQL Server](docs/sql-server-with-c/README.md)
++   [C++ 编程语言标准](docs/standard-for-programming-language-c/README.md)
 +   [C 编程语言标准 (工作草案)](docs/standard-for-programming-language-c-working-draft/README.md)
 +   [C 语言标准讲义](docs/standard-lecture-with-c-programming/README.md)
 +   [C++ 入门指南 简版：从控制结构到对象（第6版）](docs/starting-out-with-c-brief-from-control-structures-through-ob/README.md)

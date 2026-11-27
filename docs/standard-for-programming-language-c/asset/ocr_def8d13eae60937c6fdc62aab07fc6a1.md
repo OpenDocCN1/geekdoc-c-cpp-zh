@@ -1,0 +1,1 @@
+4 A local class shall not have static data members.
