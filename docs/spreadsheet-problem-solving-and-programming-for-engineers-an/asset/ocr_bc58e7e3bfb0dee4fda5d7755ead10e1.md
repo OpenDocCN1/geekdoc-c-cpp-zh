@@ -1,0 +1,9 @@
+![](bbox=[0.135, 0.105, 0.865, 0.455])
+
+FIGURE 7.35 Solution of differential equation along with the derivative.
+
+The solutions for y and its derivative are plotted in Figure 7.35. At each step of the Euler method, there is an error between the approximate and true solutions. These errors compound as the solution proceeds. If the step size is too large, this leads to a very inaccurate solution. A way to limit this is to reduce the step size. Numerically, one can make the step size so small that the results are impacted by roundoff errors due to the precision of Excel’s number representation, and it is possible to run out of rows on the spreadsheet. These limitations are rarely encountered, however. More commonly, we want to have a step size that is small enough to ensure a representative solution. A practical approach to this is to start with a larger step size and reduce it until the solution no longer changes. Figure 7.36 shows results from such a procedure for our example differential equation.
+
+We can observe that, for our original step size of 0.1, the solution is relatively close to that of a solution with step size of 0.01. However, for the larger step sizes, the error in the solution is too great. We can use our judgment to decide if the finest step size is required. In any case, the extent of the solution of the spreadsheet is manageable. A step size less than 0.01 would not be worthwhile.
+
+As an aside, you should note that using smaller step sizes would necessitate manually extending the range of the operational rows depicted in Figure 7.34 in order to compute the desired range. Later in this book we will demonstrate how VBA macros can be designed to avoid such issues.

@@ -2158,6 +2158,7 @@
 +   [有限数学：模型与应用配套教程](docs/solutions-manual-to-accompany-finite-mathematics-models-and-/README.md)
 +   [非线性规划：理论与算法 解答手册](docs/solutions-manual-to-accompany-nonlinear-programming-theory-a/README.md)
 +   [C++ 求解偏微分方程：统一面向对象方法下的数值方法（计算科学与工程）](docs/solving-pdes-in-c-numerical-methods-in-a-unified-object-orie/README.md)
++   [工程师和科学家的电子表格问题求解与编程](docs/spreadsheet-problem-solving-and-programming-for-engineers-an/README.md)
 +   [SQL：初学者简单的 SQL 编程与数据库管理，SQL 数据库学习分步指南（SQL 系列）](docs/sql-easy-sql-programming-database-management-for-beginners-y/README.md)
 +   [C# SQL Server 数据库编程：桌面级与 Web 应用](docs/sql-server-database-programming-with-c-desktop-and-web-appli/README.md)
 +   [C# 开发者的 SQL Server 精要指南](docs/sql-server-for-c-developers-succinctly/README.md)

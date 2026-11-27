@@ -1,0 +1,13 @@
+There are limitations evident in the final contour plot, and they are related to the capabilities of Excel’s contour plotting. First, the intervals on the axes are categorical. That means that there is no difference between the 1-2 and 2-4 intervals of concentration. The plot considers all intervals equal. To adapt to that, we would have to present the data only with even intervals, and our table doesn’t allow for that. Second, the contours are plotted only with the data values. They are not interpolated and smooth, so a few slope discontinuities are observable.
+
+There is no convenient way to label the contours; rather, we must refer to the intervals in the legend. Also, the contours are colored, so the plot would not render in a useful way in B&W. Given these limitations, we can still use the plot to get a feel for the relationships and can even use it to estimate intermediate values. However, contour plots provided by other software packages, such as MATLAB® and Python Matplotlib, are superior.
+
+Creating a surface plot follows a similar procedure. Instead of choosing the Wireframe Contour plot, we choose the Wireframe 3-D Surface option. Note: For either the previous contour plot or this one, we could have chosen the options without Wireframe, and the results would be shaded plots. We have chosen the Wireframe options here, but you will explore the shaded options in problems at the end of this chapter. In Figure 2.27, the first version of the plot is illustrated on the left, and, after similar modifications, the final version is shown on the right.
+
+One lingering problem in the last plot is that the view of the surface isn’t the best. The surface view folds on itself. By selecting the interior of the plot, we can get the Format Views panel on the right and change the X and Y Rotation to 10° and 20°, respectively. The resulting plot is shown in Figure 2.28.
+
+The same issues of axis spacing are present with the surface plot as we encountered with the contour plot. Surface plots do a better job of communicating shape, but they are more difficult to read quantitatively. Also, the use of color is essential as it codes the intervals described by the legend. In the end, despite the limitations, Excel’s surface and contour plots can aid in understanding the relationships between factors and responses. When there are more than
+
+![](bbox=[0.13, 0.7, 0.88, 0.89])
+
+FIGURE 2.27 Initial and formatted surface plots.

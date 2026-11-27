@@ -1,0 +1,15 @@
+you follow the lead of the organization considering the project. There are usually established practices. The distinction between ROI and the others is that ROI doesn't consider the time value of money. It was popular decades ago when many industrial organizations were capital rich and didn't have to depend on financing for a project. So, if those circumstances exist, ROI is still valid.
+
+The NPV and IRR measures lead to the same conclusion regarding the financial viability of a project. An advantage, as previously stated, of IRR is that it provides a useful measure when considering various alternative projects of different scales to select one or more of the most attractive. The BCR measure has been popular in government organizations, while NPV and IRR are more so in the private sector. All consider the time value of money, so conclusions drawn in terms of financial viability are similar.
+
+The cash flow table and associated measures of profitability provide the basis for many explorations of the viability of proposed projects for manufacturing facilities or modifications of these. Exploring variations in sales and costs, investigating projected interest and tax rates, and incorporating more detail into the entries of the cash flow table are all important activities in providing the best information to management as they make their decisions.
+
+In certain situations, there are no opportunities for positive cash flow in ventures. This is particularly true when manufacturing changes are required to meet government regulations. In such cases, one is evaluating the project alternatives that provide the least negative NPV. In other words, it represents minimizing costs. Cash flow analysis is still viable in such situations.
+
+The financial management of organizations is a broad topic and merits treatment in entire books, academic courses, and, in fact, advanced academic degree programs. It is impossible to consider such coverage here. We have chosen to focus on the elementary concepts and calculations associated with the time value of money and the evaluation of capital projects. The reason for our choice of the latter is that it is encountered frequently by engineers and scientists. In fact, when an engineer suggests an improvement in a manufacturing process, it is common practice to accompany that with a cash flow analysis to help determine its feasibility.
+
+We do encourage the reader to broaden their knowledge of financial management via reading and additional training, whether as a student or practicing professional.
+
+# PROBLEMS
+
++   6.1 Develop a complete monthly amortization table for the purchase of real estate financed with a 30-year mortgage loan. The purchase price is $1.3 million, and a 20% down payment is required. The available interest rate is an APR of 5.6%. Enter an estimate of $5,000 for the monthly payment. Use Goal Seek to adjust the payment so that the final balance equals zero. What is the monthly payment?
