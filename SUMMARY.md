@@ -2195,6 +2195,7 @@
 +   [统计图形程序示例：使用 SAS 的有效图表](docs/statistical-graphics-procedures-by-example-effective-graphs-/README.md)
 +   [SAS 统计编程](docs/statistical-programming-in-sas-description-based-on-print-ve/README.md)
 +   [SAS/IML 软件统计编程](docs/statistical-programming-with-sasiml-software-description-bas/README.md)
++   [Scala 步骤：面向对象函数式编程 入门指南](docs/steps-in-scala-an-introduction-to-object-functional-programm/README.md)
 +   [STM32 Arm 嵌入式系统编程：C 语言与 STM32 Nucleo 使用指南](docs/stm32-arm-programming-for-embedded-systems-using-c-language-/README.md)
 +   [STM32 编程指南：从 Nucleo 板和 C/C++ 编程入门](docs/stm32-programming-guide-beginner-start-with-the-nucleo-board/README.md)
 +   [C++ 字符串：C++ 学习的第四步](docs/strings-in-c-the-fourth-step-in-c-learning/README.md)

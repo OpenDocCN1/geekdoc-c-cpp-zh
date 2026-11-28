@@ -1,0 +1,3 @@
+# Acknowledgments
+
+First of all we would like to thank Heather Bergman, a former computer science editor of CUP’s New York branch, who believed in this project. Heather has helped us during the writing of the book in every possible way! Also, we would like to thank Clare Dennison, our pre-production editor, and Jonathan Ratcliffe, our production editor. In addition, we would like to thank Michael Drig, Tony Morris, Bruno Oliveira, George Georgiou, and the anonymous reviewers for their help.
