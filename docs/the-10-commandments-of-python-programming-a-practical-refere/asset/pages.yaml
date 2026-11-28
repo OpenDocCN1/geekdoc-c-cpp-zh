@@ -1,0 +1,2934 @@
+- pgno: 0
+  md: '# # The 10 Commandments of Python Programming
+
+
+    A Practical Reference Learning Manual for Beginners !
+
+
+    ```
+
+    ```
+
+    While(!Success){
+
+    tryagain();
+
+    if(tired)
+
+    break;
+
+    }
+
+    ```
+
+    ```
+
+
+    Python Version 3 & up'
+  merge: -1
+  img_proc: true
+- pgno: 1
+  md: '# The 10 Commandments of Python Programming
+
+
+    # A Practical Reference Learning Manual for Beginners !
+
+
+    J.C. Magne Publishing
+
+
+    2022 © Copyright
+
+
+    All rights reserved.
+
+
+    This book or parts thereof may not be reproduced in any form, stored in any retrieval
+    system, or transmitted in any form by any means—electronic, mechanical, photocopy,
+    recording, or otherwise—without prior written permission of the author or publisher,
+    except as provided by United States copyright law and fair use. For permission
+    requests, write to the publisher at “Attention: Permissions Coordinator,” at jcmagnepublishing@gmail.com.
+
+
+    Under no circumstances will any blame or legal responsibility be held against
+    the publisher or author for any damages, repairs, or monetary loss due to the
+    information contained within this book, either directly or indirectly.
+
+
+    # Disclaimer Notice:
+
+
+    The information in this book is solely for educational and entertainment purposes.
+    Every effort has been made to present accurate, up-to-date, trustworthy, and comprehensive
+    information. There are no express or implied warranties. Readers acknowledge that
+    the author/publisher does not provide legal, financial, medical, or professional
+    advice. This book’s content was compiled from a variety of sources. Please seek
+    the advice of a licensed professional before attempting any of the techniques
+    described in this book.
+
+
+    By reading this document, the reader agrees that the author/publisher is not liable
+    for any losses, direct or indirect, incurred as a result of using the information
+    contained within.'
+  merge: -1
+  img_proc: true
+- pgno: 2
+  md: '# Why Use a Python Reference Learning Manual?
+
+
+    The internet is brimming with complex and difficult-to-understand programming
+    language resources. There are many good ones, but most of them are quite lengthy
+    and may not be useful to new programmers. As a result, we created simple reference
+    learning manual that cover the most important Python topics. We call them the
+    “10 Command-ments” of Python Programming. Whether you’re new to Python or need
+    a refresher, this resource will help you get up to speed as quickly as possible.
+
+
+    Even the most experienced and proficient coders struggle to remember all of a
+    programming language’s syntax, semantics, and commands. Especially if you’re new
+    to coding and have a lot of options to choose from while writing code.
+
+
+    So, what do you do when you need to look something up quickly in your code or
+    understand a command better?
+
+
+    You make use of our Python reference learning manual! This Python reference learning
+    is your one-stop resource for learning a new programming concept. Whether you’re
+    just starting out with Python or are looking for examples to use for your next
+    project, this reference learning manual has everything you need. It contains a
+    number of functions, methods, and examples that you should become acquainted with
+    before beginning to code in Python.
+
+
+    # How to effectively use this Python Reference Manual?
+
+
+    Python is a robust, versatile programming language that is best suited for data
+    science and scientific computing, but it can be used for a wide range of tasks.
+    Before diving into these, learn the fundamentals first. This Python Cheat Sheet
+    will assist you in doing so. It’s a reference book with syntax, examples, and
+    other Python-related information. When you’re comfortable with it, you’ll be able
+    to apply it to your own projects and advance your Python programming skills to
+    an expert level. The best way to learn Python is to practice. This entails writing
+    code and testing it. You can begin by using this reference manual as your go-to
+    guide.
+
+
+    # What this Book is not
+
+
+    Unlike other Python reference guides, this one does not explain how to set up
+    or install Python on your computer, nor how to configure it. Rather, it lays out
+    the 10 most important topics you need to learn and improve on in order to become
+    a proficient Python coder. This book is intended for anyone who has a beginner’s
+    level understanding of Python but wants to enhance their skills and knowledge.
+    It is a reference book with simple instructions and examples for people who need
+    to bridge the divide between theory and practice in coding. I hope you find it
+    useful.'
+  merge: -1
+  img_proc: true
+- pgno: 3
+  md: '# 01 >> DATA TYPES & VARIABLES
+
+
+    What are Data Types & Variables 5 - 6
+
+
+    01: Data Types Reference Sheet 7 - 8
+
+
+    # 02 >> VAR. FORMATTING CONVENTIONS
+
+
+    Correct Formatting Options 9 - 10
+
+
+    02: Variable Format Reference Sheet 11
+
+
+    # 03 >> PYTHON OPERATORS
+
+
+    Python Operators & Their Functions 12 - 13
+
+
+    3a: Math Operator Reference Sheet 14
+
+
+    3b: Comparison Operator Reference Sheet 15
+
+
+    3c: Assignment Operator Reference Sheet 16 - 17
+
+
+    3d: Identity & Membership Operator Reference Sheet 18
+
+
+    3e: Logical Operator Reference Sheet 19
+
+
+    # 04 >> OUTPUT FUNCTIONS
+
+
+    Print / Output Functions 19
+
+
+    4: Output Functions Reference Sheet 20
+
+
+    # 05 >> ESCAPE CHARACTERS
+
+
+    Escape Characters & their functions 21
+
+
+    5: Escape Characters Reference Sheet 22
+
+
+    # 06 >> NUMBERS & STRINGS FORMAT
+
+
+    Formatting Strings and Numbers 24 - 25
+
+
+    6a: Manipulating Strings Reference Sheet 26 - 27
+
+
+    6b: Formatting Strings Reference Sheet 28
+
+
+    6c: Formatting Numbers Reference Sheet 29
+
+
+    # 07 >> PYTHON CONTROL FLOWS
+
+
+    Control Flow Charts: If-else & For loops 30 - 31
+
+
+    7a: Control Flows Reference Sheet 32 - 33
+
+
+    # 08 >> IMPORT MODULES
+
+
+    What are import modules in Python 34
+
+
+    # 09 >> USER DEFINED FUNCTIONS
+
+
+    9: User-Defined Function Reference Sheet 35
+
+
+    # 10 >> BUILT-IN FUNCTIONS
+
+
+    10a: Built-In Functions A - D Reference Sheet 36 - 38
+
+
+    10b: Built-In Functions E - I Reference Sheet 39 - 42
+
+
+    10c: Built-In Functions J - P Reference Sheet 45 - 46
+
+
+    10d: Built-In Functions Q - Z Reference Sheet 47 - 49'
+  merge: -1
+  img_proc: true
+- pgno: 4
+  md: '# What are Numeric Data Types, Sequence Data Types, Booleans, Dictionary Data
+    Types, and Sets Data Types in Python?
+
+
+    The classification or categorization of data items is referred to as data types.
+    It represents the type of value that specifies which operations can be performed
+    on a given dataset. Because everything in Python program is an object, data types
+    are classes, and variables are instances (objects) of these classes. Figure 1.0
+    depicts the five data types and the variables that result from them.
+
+
+    ![](img/bdd1ba3c6a67f9d828f318e582ba649c_4_0.png)
+
+
+    # Numeric Data Type
+
+
+    Numeric data types are basic data types in Python. They store numbers with no
+    inherent order. You can store store different types, such as integers, floating
+    points, complexes, and so on. You can store numbers both in their native format
+    and in scientific notation. There are several built-in functions in Python to
+    work with numbers. Some of them are int (), float (), complex (), round (), hex
+    (), bin (), oct (). On the next couple of pages, we discuss the three most important
+    ones in much greater detail.
+
+
+    # Sequence Data Types
+
+
+    Python has a variety of sequence data types that are used to store collections
+    of data. The most common sequence data types are strings, tuples, and lists.
+
+
+    **Strings** are immutable sequences of characters. Strings are one of the most
+    common data types in Python. Strings can be created using single or double quotes.
+    For example, “This is a string” or ‘This is also a string.’
+
+
+    **Tuples** are also immutable sequences, but they can contain any type of data,
+    not just characters. A tuple is a value sequence that cannot be changed. Tuples
+    are used to create tuples. For instance, (‘a’, ‘b’, ‘c’) or (1, 2, 3).
+
+
+    **Lists** are mutable sequences of data, which means that you can add or remove
+    elements from a list. Lists are created using square brackets. For example, [‘a’,
+    ‘b’, ‘c’] or [1, 2, 3].
+
+
+    Each type of sequence has its own advantages and disadvantages. For example, strings
+    are very efficient for storing text data, but they cannot be changed once created.
+    Tuples are less efficient than strings for storing text data, but they can be
+    used to store heterogeneous data (data of different types). Lists are the most
+    flexible type of sequence, but they are also the least efficient in terms of memory
+    usage and performance.'
+  merge: -1
+  img_proc: true
+- pgno: 5
+  md: '# # What are Numeric Data Types, Sequence Data Types, Booleans, Dictionary
+    Data Types, and Sets Data Types in Python?
+
+
+    # ## Boolean Data Type
+
+
+    In Python, a Boolean data type has only two values: True or False. Any value in
+    Python can be converted to a Boolean value using the built-in function "bool()".
+    The bool() function accepts any Python object and returns "True" if its considered
+    true and "False" if its considered false. A few Python built-in functions that
+    return the Boolean data type are as follows: not(), and(), or(), in(), not in(),
+    is(), is not(), so that is 0. To create expressions, the Boolean data type can
+    be combined with other data types. They can, for example, be used in a "if-statement"
+    to determine whether something is true or false. This reference manual delves
+    deeper into these data types.
+
+
+    # ## Dictionary Data Type
+
+
+    Python dictionaries are similar to Python lists in that they are both data structures
+    that store values with unique keys. Unlike Python lists, which can only capture
+    one value per index, dictionaries can capture multiple values using a single index.
+    This is done using the dict() function. The first parameter passed to this function
+    is a list of (key, value) tuples. For example:
+
+
+    ```
+
+    {"name": "John", "age": 23}
+
+    ```
+
+
+    The left side of the tuple defines the key for each value. The latter side determines
+    the value itself. In this example, "name" would be the key and "John" would be
+    the corresponding value. Python offers the following built-in functions which
+    return dictionaries: dict(), set(), frozenset(), sorted(), map(), filter(), reduce().
+    To create a dictionary, use the dict() function.
+
+
+    # ## Set Data Type
+
+
+    Sets are unordered collections of distinct values. They are considered a data
+    structure as they can store and organize data in a fast, compact, and efficient
+    manner. They help you keep track of data and assign a type to specific values.
+    You can use them to store different types of information about objects or users
+    without any risk of conflicting with other variables. They make it easier for
+    programmers to read and understand code, prevent bugs, and catch logical errors
+    earlier in the process.
+
+
+    Sets are used to organize unique items so that you can compare them with each
+    other. For example, let''s say you have an array of numbers from 1 to 10, but
+    you need to know if there are any duplicates in that list. You could use sets
+    to find out if there are any duplicates by using their "union" function (which
+    combines all elements in two collections into one) or their "intersection" function
+    (which only returns elements common to both collections).'
+  merge: -1
+  img_proc: true
+- pgno: 6
+  md: '# # Python Data Types Reference Sheet
+
+
+    Python have several data types. Data types are the classification or categorization
+    of data items. It represents the type of value that specifies which operations
+    can be performed on a specific piece of data. Because everything in Python programming
+    is an object, data types are classes, and variables are instance (object) of these
+    classes. The five data types, their syntax, and their applications are listed
+    in the table below.
+
+
+    | Data Types | Variables | Syntax | Basic Meaning | Examples of Operation in Python
+    |
+
+    | :--- | :--- | :--- | :--- | :--- |
+
+    | 1. Booleans | Bool | True or False | Python Booleans are one of either true
+    or false expressions. Conditionals are often used in if statements to determine
+    what type of condition is true or false. | See Comparison Operators for a more
+    practical usages of the Booleans data type. |
+
+    | 2. Mapping | dictionary | {key: value for key, value in datapoints} | The Dictionary
+    data types store key-value pairs, whereas other data types represent only a single
+    value. In dictionaries, keys map to their associated values, making it easy to
+    retrieve values by key. | >>> dollar_price = {''Juice'': 1.52,
+
+    ''butter'': 2.02, ''chips'': 1.15}
+
+    # conversion
+
+    >>> dollar_to_yen = 144
+
+    >>> dollar_to_yen = {item: value * dollar_to_yen for item, value
+
+    in dollar_price.items()}
+
+    >>> print(dollar_price)
+
+    OUTPUT:
+
+    {''Juice'': ''218.88'', ''butter'':
+
+    ''290.88'', ''chips'': ''165.6''} |
+
+    | 3. Sets | sets | set() | An unordered collection of data types without duplicates.
+    Sets are iterable as a Python set. The elements can be distinguished, altered,
+    and unordered. | >>> var = set("LovePython")
+
+    >>> print(var)
+
+    OUTPUT:
+
+    L, v, e, P, y, t, h, n, o |'
+  merge: -1
+  img_proc: true
+- pgno: 7
+  md: '| Data Types | Variables | Syntax | Basic Meaning | Examples of Operation in
+    Python |
+
+    |---|---|---|---|---|
+
+    | 4. Numeric Data | Integers | int(value [optional]) | Integer is a numeric data
+    type that stores Integer values that can be positive, negative or zero. | # int()
+    with a floating point value >>> print("int(78.56) is ", int(78.56)) #OUTPUT: int(78.56)
+    : 785 # integer |
+
+    | 4. Numeric Data | Floating-point numbers | float([x]) | A float is a decimal
+    representation of a real number. | # for integers >>> print(float(15)) #OUTPUT:
+    >>> 15.0 # Notice the decimal value is returned |
+
+    | 4. Numeric Data | Complex Numbers | complex([real [,imag]]) | The formula for
+    a complex number is (real part x + imaginary part j). Imaginary part is optional.
+    | >>> z = complex(6, -4) >>> print(z) # real and imaginary number >>> OUTPUT:
+    (6-4j) |
+
+    | 5. Sequence Type | Strings | " or '' | Python strings are immutable data types
+    composed of characters in a dissimilar characters surrounded by single quotes,
+    double quotes, or triple quotes. | >>> single_quote_string = ''Hello'' >>> print(single_quote_string)
+    >>> double_quote_string = "Hello" >>> print(double_quote_string) >>> triple_quote_string
+    = """Hello...""" >>> print(triple_quote_string) #OUTPUT: Hello Hello Hello |
+
+    | 5. Sequence Type | List | mylist[] | Lists are similar to arrays that they collect
+    data in an orderly fashion. Lists are highly adaptable because items do not have
+    to be of the same type. | >>> Var = [9, John] >>> print (Var) #OUTPUT: >>> 9,
+    ''John'' |
+
+    | 5. Sequence Type | Tuple | mytuple() | Tuples are similar to lists, except Tuples
+    are immutable, which means they cannot be changed after they are created. | >>>
+    Tuple1 = (0, 1, 2) >>> Tuple2 = (''Great'') >>> Tuples = (Tuple1, Tuple2) >>>
+    print(Tuple2) #OUTPUT: >>> ((0, 1, 2), (''Great'')) |'
+  merge: -1
+  img_proc: true
+- pgno: 8
+  md: '# # What are the Correct Variable Formatting Options in Python?
+
+
+    When programming, you will frequently need to save data for later use. Variables
+    are excellent for storing small amounts of information relevant to the program
+    at hand. Consider a math problem with variables such as x, y, and z. At any given
+    time, these variables represent specific values. You can use those variables to
+    store the values so that the rest of the program knows what they are and where
+    to find them when they are needed again. There are several ways to format variables
+    in Python so that they are easy to read and understand in your code, rather than
+    just another set of characters in a sea of black and white text. The rules for
+    using formatting options for variables may appear strict at first glance, but
+    there’s a reason for that!
+
+
+    ![](img/bdd1ba3c6a67f9d828f318e582ba649c_8_0.png)
+
+
+    # ## Naming Conventions
+
+
+    Python has a set of guidelines for how variables should be named, known as the
+    Python naming conventions for variables. These conventions are designed to improve
+    the readability of code and make it consistent across different developers.
+
+
+    The most basic rule is that variable names can only contain letters, numbers,
+    and underscores. This helps to keep the code clean and easy to read. In addition,
+    all variable names should be lowercase. This is because Python is case-sensitive,
+    so lowercase names are less likely to cause errors. Another important rule is
+    that variables should have descriptive names. This means that they should be short
+    but informative and indicate what type of data they contain. For example, a variable
+    containing a person’s first name could be called “first_name,” while a variable
+    containing a list of dates could be called “dates.” Finally, it’s important to
+    avoid using Python keywords as variable names. Keywords are words that have a
+    special meaning in Python and cannot be used as identifiers. For example, “print”
+    is a keyword, so you shouldn’t use it as a variable name.
+
+
+    # ## Constant Variables
+
+
+    A constant value is assigned to a variable that never changes. This is different
+    from a standard variable in a few ways. Firstly, you must use a capital letter
+    to identify a constant variable. Secondly, if you attempt to modify its value,
+    the compiler will produce an error.
+
+
+    Even if the concept initially baffles you, there are several reasons why you might
+    want to use constant variables. A visual distinction is created in the code to
+    make it easier for people to find constant variables. This is especially useful
+    if you have a lot of variables in one function. You can also use constant values
+    to explain why the value of a variable never changes. You could, for example,
+    include a constant variable that indicates the player’s current level. This makes
+    it easier for people to understand what the value represents without having to
+    read the entire contents of the file.'
+  merge: -1
+  img_proc: true
+- pgno: 9
+  md: '# # What are the Correct Variable Formatting Options in Python?
+
+
+    # ## Temporary Variables
+
+
+    A temporary variable is one that exists only within the context of a single function.
+    When you want to use one value in one function and then another value in another
+    function within the same program, you’ll frequently use a temporary variable.
+    For example, you might have a function that accepts a radius and then calculates
+    the surface area of a circle. While you could use the radius from the function
+    that calculates the circumference, the two functions use different values and
+    have different purposes.
+
+
+    To avoid confusion, avoid using the same name for multiple variables within a
+    single function. Instead, use a descriptive name that makes it clear that the
+    value is only temporary. Temporary variables are only valid within the function’s
+    scope. This means that once the function is finished, the temporary variable is
+    no longer accessible. This can lead to errors, so make sure to check that temporary
+    variables are still valid before accessing them.
+
+
+    # ## Variable Names Only
+
+
+    You can define a variable that only accepts the value “nothing” or “null.” While
+    this may appear to be a pointless way to create a variable, there are a few applications
+    for it. To begin with, you can use this to make an empty variable. This is especially
+    useful if you want to assign a value to a variable but don’t have one or don’t
+    want to assign any value at all. You can also detect whether a variable has been
+    assigned a value by using a variable that contains nothing. This is helpful if
+    you want to run several tests but only want to run the first test if the variable
+    is unassigned. It’s important to note that you must assign a value to the variable
+    before you can use it; otherwise, Python will consider it an error.
+
+
+    # ## Zeroes and Ones: None and Null
+
+
+    **None** and **null** both represent the absence of a value. The main distinction
+    is that null is permitted in more situations than none. You can give a variable
+    the value “none” because Python thinks it’s a misspelling of “no.” While this
+    may appear to be a trivial distinction, it is extremely useful. The main distinction
+    between the two is that a variable can be assigned a value of “null” but not a
+    value of “none.” This means that you can’t use a variable that contains “none”
+    in certain functions. The most obvious example is the “if” statement. If you try
+    to use a variable in an “if” statement that contains “none,” you will get an error.
+
+
+    Finally, variable naming conventions, constant variables, and temporary variables
+    are all important aspects of how variables are assigned values. While, technically,
+    any name can be used for a variable, adhering to naming conventions can help make
+    your code more readable. The following page contains a summary cheat sheet guide
+    for using variables in Python.'
+  merge: -1
+  img_proc: true
+- pgno: 10
+  md: '# # Python Variable Formatting Conventions Reference Sheet
+
+
+    In Python, variables are containers for storing data values of almost any type.
+    When working with variables in Python, there are a few dos and don’ts to keep
+    in mind.
+
+
+    +   - Before using a variable, it must first be assigned data. This may appear
+    to be a no-brainer, but it is a common blunder. You will receive an error if you
+    attempt to use a variable before assigning it a value.
+
+    +   - Second, give your variables meaningful names. This makes your code easier
+    to read and understand for both you and others.
+
+    +   - Third, ensure that you understand the data type with which you are working.
+    Python is a dynamically typed language, which means that the data type of a variable
+    does not need to be explicitly declared. However, this also means that it is easy
+    to use the incorrect data type by accident. If you’re working with numbers, for
+    example, you might try to use a string method on them, which will result in an
+    error.
+
+    +   - Fourth, avoid using Python keywords in variable names. Python has a set
+    of reserved keywords for specific purposes. You will receive an error if you use
+    one of these names as a variable name.
+
+    +   - Finally, special characters should not be used in variable names. This includes
+    symbols such as @, #, &, $. While these characters can technically be used, it
+    is best to avoid them to avoid potential errors.
+
+
+    | Rules for Using Variables | Don''ts Examples | Do''s Examples |
+
+    |---|---|---|
+
+    | Must be one word | >>> my_var = ''Powerful''
+
+    >>> My_Var = ''Powerful''
+
+    >>> MY_VAR = ''Powerful'' | >>> var = ''Powerful''
+
+    >>> my_var = ''Powerful'' |
+
+    | It can use only letters, numbers, and the underscore (_) characters | >>> %$@var
+    = ''Powerful'' | >>> var3 = ''Powerful''
+
+    >>> my_var_3 = ''Powerful'' |
+
+    | It cannot begin with a number. | >>> 20_var = ''Powerful''
+
+    >>> 20 var = ''Powerful'' | >>> var_20 = ''Powerful'' |
+
+    | Avoid starting variable names with underscore (_). | >>> var = ''Powerful''
+
+    >>> var = ''Powerful''
+
+    >>> VAR = ''Powerful'' | >>> var = ''Powerful'' |
+
+    | Upper- and lower-case letters are treated as two different variable names, and
+    variables with two different variables. | >>> Var = ''Powerful''
+
+    # Is different from:
+
+    >>> var = ''Powerful''
+
+    # Or
+
+    >>> VAR = ''Powerful''
+
+    >>> Var = ''Powerful'' | Keep all cases the same for variable names. |'
+  merge: -1
+  img_proc: true
+- pgno: 11
+  md: '# What are Python''s Operators and what do they do?
+
+
+    Operators are special characters or words in any programming language that instruct
+    the computer to perform a specific mathematical or logical operation. These operators
+    are frequently used in conditional statements to control the flow of execution
+    based on the comparison result.
+
+
+    ![](img/bdd1ba3c6a67f9d828f318e582ba649c_11_0.png)
+
+
+    # Arithmetic Operators
+
+
+    The arithmetic operators, which represent numerical values, are used to perform
+    mathematical operations on one or more numbers. There are five commonly used arithmetic
+    operators in the Python programming language. The addition operator is used to
+    combine (add) two numbers together. The subtraction operator is the operation
+    of subtracting one number from another. Use the multiplication operator to multiply
+    two numbers together. Use the division operator to divide one number by another.
+    The modulo operator determines the remainder of a division.
+
+
+    # Assignment Operators
+
+
+    Assignment operators are used to assign a value to a variable or an expression.
+    The assignment operators are used for both arithmetic and non-arithmetic expressions.
+    For example, in an arithmetic expression, the assignment operator does not change
+    the value of the expression. In a non-arithmetic expression, the assignment operator
+    changes the value of the expression. The expression x = x + 1; will not change
+    the value of x, it will overwrite x with the new value of x + 1.
+
+
+    In a nonarithmetic expression, however, the variable''s value will change. Assume
+    x = "Sam"; the variable x is now a string. The variable Sam" would be doubled
+    if we used the expression x = x * 2 or (x *= 2). That is, the variable x in the
+    expression would now be "SamSam''.
+
+
+    # Bitwise Operators
+
+
+    The bitwise operators are used to manipulate bits. Bitwise operators operate on
+    1-bit, 2-bit, or 4-bit numbers. Integers and floating-point numbers can both be
+    used with bitwise operators. Strings can also be used with bitwise operators,
+    but the results are not very meaningful. For example, bitwise operators can be
+    used to toggle specific bits in a value, extract a specific bit from a value,
+    or set a specific bit to a specific value. These operators can be used on single
+    bits or groups of bits. They are especially useful when you have a value that
+    represents some type of data and you only want to extract or manipulate a subset
+    of that data. The bitwise operators are: And (&), And-Not (&~), Or (|), Or-Exclusive-Or
+    (|~), Xor (^), Negate (+), Sign (-). More on bitwise functions will be covered
+    later in this book.'
+  merge: -1
+  img_proc: true
+- pgno: 12
+  md: '# Logical Operators
+
+
+    Logical operators are used in Boolean logic. The logical operators are used to
+    determine whether the Boolean value of a given expression is true or false. In
+    the Python programming language, the three most common logical operators are "and",
+    "not", and "or". Logical operators are used to combine multiple conditions into
+    a single test. If both conditions are true, the "and" operator returns true, whereas
+    the "or" operator returns true if either condition is true. The "not operator"
+    inverts the Boolean value of a condition, so if a condition is initially True,
+    it will be evaluated as False after applying the not operator.
+
+
+    # Comparison Operators
+
+
+    In Python, comparison operators are used to compare values. The most common operators
+    are the greater than (>) and less than (<) operators. Depending on the outcome
+    of the comparison, these operators will return a Boolean True or False value.
+
+
+    The equal to (==) operator is also common and will return true if both sides of
+    the equation have the same value. The not equal to (!=) operator returns true
+    if the two sides have different values.
+
+
+    There are also the greater than and equal to (>=) and less than and equal to (<=)
+    operators. These operators compare two values and return a Boolean result based
+    on whether or not the left-hand side is greater than or equal to (>=), or less
+    than or equal to (<=), the right-hand side, respectively.
+
+
+    # Identity & Membership Operators
+
+
+    Python supports the "is" and "is not" operators in addition to the standard comparison
+    operators. The is/is not operators are known as membership and identity operators,
+    and they return a Boolean value during a logical operation. The "is" operator
+    is used to determine whether two variables refer to the same object, whereas the
+    "is not" operator is used to determine whether two variables refer to different
+    objects. When programming in Python, membership operators and identity operators
+    allow you to check variables against strict criteria before inserting them into
+    your program, allowing it to run more efficiently.'
+  merge: -1
+  img_proc: true
+- pgno: 13
+  md: '# # Python Math Operators Reference Sheet
+
+
+    Operators are used to perform operations on variables and values. Operators are
+    the foundation of any programming language. In Python, there are a variety of
+    different operators that we can use. It is important to remember the operator
+    precedence when coding in Python. Just like the order of operations in math, P.E.M.D.A.S.,
+    Python also follows a similar format when it comes to order of precedence. For
+    example, for the following expression:
+
+
+    ```
+
+    Var x = (4**2) * 2 - 6
+
+    Var x = 58
+
+    ```
+
+
+    +   1. Eliminate the parenthesis by multiplying the values within it to get **8**.
+
+    +   2. Find the exponential value of **8** raised to the **2nd** power, which
+    gives us **64**.
+
+    +   3. Then subtract the resulting value from **6** to get a final answer of **58**.
+
+
+    | Operators | Syntax | Basic Meaning | Examples of Operation in Python |
+
+    | :--- | :--- | :--- | :--- |
+
+    | ** Exponent | x**y (x to the power of y) | Exponential function, its left argument
+    is the base, its right argument is the exponent. | >> 2 ** 4 # OUTPUT: >> 16 |
+
+    | % Modulus/Remainder | x % y (remainder of X/Y) | Returns the remainder of a
+    number(dividend) that is not completely divisible by another number(divisor).
+    | >> 22 % 5 # OUTPUT: >> 2 |
+
+    | // Integer division | x // y | Return an integer value of a result(dividend),
+    but not the remainder. It performs division that does not round up the quotient
+    nor does not round up or round down the image value. | >> 20 // 7 # OUTPUT: >>
+    2 |
+
+    | / Division | x / y | Return the image value and its fractional parts of a number(dividend)
+    that is divided by another number(divisor). | >> 20 / 7 # OUTPUT: >> 2.8 |
+
+    | * Multiplication | x * y | Return the multiplication value of a variable expressions
+    | >> 3 * 4.5 # OUTPUT: >> 13.5 |
+
+    | - Subtraction | x - y | Subtract right operand from the left | >> 5 - 2 # OUTPUT:
+    >> 3 |
+
+    | + Addition | x + y | Add two operands | >> 2 + 2 # OUTPUT: >> 4 |'
+  merge: -1
+  img_proc: true
+- pgno: 14
+  md: '# Python Comparison Operators Reference Sheet
+
+
+    Comparisons are an essential component of any program. Almost every program you
+    write will involve some sort of value comparison. When working with data, comparing
+    the values of different variables to see if they are equal, smaller than another
+    value, larger than another value, or somewhere in between is useful. Comparison
+    operators assist you in accomplishing this.
+
+
+    The Python relational operator compares the values of two operands and returns
+    True or False based on whether the condition is met. We have six of these, including
+    limited to: less than, greater than, less than or equal to, greater than or equal
+    to, equal to, and not equal to.
+
+
+    | Operators | Basic Meaning | Examples of Operation in Python |
+
+    |---|---|---|
+
+    | > Greater Than | Greater than an operator, denoted by >, checks if the left
+    value is greater than the one on the right. | `>>> 6 > 3`<br>`# OUTPUT:`<br>`>>
+    True` |
+
+    | < Less Than | It checks whether the value on the left is less than the value
+    on the right. | `>>> 3 < 6 or >>> 4 < 4`<br>`# OUTPUT:`<br>`>> True # OUTPUT:`<br>`False`
+    |
+
+    | <= Less Than or Equal To | Returns True only if the value on the left is either
+    less than or equal to that on the right of the operator. | `>>> a = 2`<br>`>>>
+    c = a >= 2`<br>`# OUTPUT:`<br>`>> True` |
+
+    | >= Greater Than or Equal To | This operator returns True only if the value on
+    the left is greater than or equal to that on the right. | `>>> 3.14 > pi`<br>`#
+    OUTPUT:`<br>`>> False` |
+
+    | == Equal To | The equal to operator returns True if the values on either side
+    of the operator are equal. | `>>> 6 == 6`<br>`# OUTPUT:`<br>`>> False` |
+
+    | != Not Equal To | Returns True if the values on either side of the operator
+    are unequal. | `>>> 3 != 3.0`<br>`# OUTPUT:`<br>`>> False` |'
+  merge: -1
+  img_proc: true
+- pgno: 15
+  md: '# # Python Assignment Operators Reference Sheet
+
+
+    The operators we learned about so far can only deal with a single variable at
+    a time. When we need to use the same variable in multiple places, we need to assign
+    it to another variable for reuse. This is what an assignment operator does. Because
+    they bind values to variables once and for all, assignment operators are also
+    known as assignment operators or binding operators. For example, if we have a
+    variable called x with a value of 5, we can use the assignment operator (=) to
+    change the value of x and leave the variable with that new value rather than directly
+    changing the value of x from 5 to 10. This not only makes your code more readable
+    and organized, but it also aids in avoiding errors.
+
+
+    | Operators | Syntax | Translates to | Basic Meaning |
+
+    | :--- | :--- | :--- | :--- |
+
+    | = Assign | a = 7 b = 2 | >>> a = 7 >>> b = 2 | assigns the value of 7 assign
+    to the value of 2 |
+
+    | += Add & Assign | a += b | >>> a = 7 >>> b = 2 >>> a += b >>> a 9 | Adds 2 to
+    the letter a. Then assigns the new value to the expression on the left (a). |
+
+    | -= Subtract & Assign | a -= b | >>> a = 9 >>> b = 2 >>> a -= b >>> a 7 | Subtracts
+    2 from letter a. Then assigns the new value to the the expression on the left
+    (a). |
+
+    | *= Multiply & Assign | a *= b | >>> a = 7 >>> b = 2 >>> a *= b >>> a 14 | Multiplies
+    the 2 to the letter a. Then assigns the new value to the expression on the left
+    (a). |
+
+    | /= Divide & Assign | a /= b | >>> a = 7 >>> b = 2 >>> a /= b >>> a 3.5 | Divides
+    the value on the left by the one on the right. Then assigns it to the expression
+    on the left. |
+
+    | %= Modulus & Assign | a %= b | >>> a = 7 >>> b = 2 >>> a %= b >>> a 1 | Returns
+    the remainder of dividing the left-hand operand by right-hand operand. Then assigns
+    it to the expression on the left. |
+
+    | //= Floor-Divide & Assign | a //= b | >>> a = 7 >>> b = 2 >>> a //= b >>> a
+    3 | Divides the value on the left by the one on the right and returns the integer
+    figure. Then it assigns it to the expression on the left. |
+
+    | **= Exponent & Assign | a **= b | >>> a = 7 >>> b = 2 >>> a **= b >>> a 49 |
+    Exponentiate(power) value using operands and assign value to left operand |
+
+    | &= Bitwise AND Assign * | a &= b | >>> a = 6 >>> b = 2 >>> a &= b >>> a 2 |
+    Performs Bitwise AND on operands and assign value to left operand |
+
+    | |= Bitwise OR Assign * | a |= b | >>> a = 6 >>> b = 2 >>> a |= b >>> a 6 | Performs
+    Bitwise OR on operands and assign value to left operand |
+
+    | ^= Binary XOR Assign | a ^= b | >>> a = 6 >>> b = 2 >>> a ^= b >>> a 4 | Performs
+    Bitwise XOR on operands and assign value to left operand |
+
+    | >>= Binary Right-Shift & Assign | a >>= b | >>> a = 6 >>> b = 2 >>> a >>= b
+    >>> a 1 | Performs Bitwise right shift on operands and assign value to left operand
+    |
+
+    | <<= Binary Left-Shift & Assign | a <<= b | >>> a = 6 >>> b = 2 >>> a <<= b >>>
+    a 24 | Performs Bitwise left shift on operands and assign value to left operand
+    |'
+  merge: -1
+  img_proc: true
+- pgno: 16
+  md: '# Python Bitwise Operators Reference Sheet
+
+
+    In programming languages, bitwise operations are a set of functions that perform
+    specific bitwise operations on a set of variables. Bitwise operations are used
+    to perform mathematical operations between two binary numbers, such as logical
+    AND and OR, or to perform simple computations such as subtraction. The bitwise
+    operators supported by Python are ‘&’, ‘|’, ‘^’, and ‘~’
+
+
+    | Operators | Syntax | Basic Meaning | Examples of Operation in Python |
+
+    |---|---|---|---|
+
+    | & Bitwise AND | a & b | Returns 1 if both the bits are 1 else returns False
+    or 0 | >>> a = 10
+
+    >>> b = 11
+
+    >>> a & B
+
+    >>> print(a)
+
+    # OUTPUT:
+
+    >>> 10 #value of 1010 is 10 |
+
+    | | Bitwise OR | x | 2 | Returns 1 if one of the bit is 1 else returns False or
+    0 | >>> a = 10
+
+    >>> b = 11
+
+    >>> a | B
+
+    >>> print(a)
+
+    # OUTPUT:
+
+    >>> 11 #value of 1011 is 11 |
+
+    | ^ Bitwise XOR | x ^ 2 | Returns 1 if one of the bit is 1 and the other is 0
+    else returns False or 0 | >>> a = 10
+
+    >>> b = 11
+
+    >>> a ^ B
+
+    >>> print(a)
+
+    # OUTPUT:
+
+    >>> 1 #value of 0001 is 1 |
+
+    | ~ Bitwise Not | x ~ 2 | Returns one''s complement of the number. | >>> a = 10
+
+    >>> ~a
+
+    >>> -a
+
+    >>> ~a
+
+    >>> print(a)
+
+    # OUTPUT:
+
+    >>> -11 #value of ~1011 is ~11, which is the Inversion of 10. |'
+  merge: -1
+  img_proc: true
+- pgno: 17
+  md: '# # Python Identity and Membership Operators Reference Sheet
+
+
+    There are some specific Python language operators, such as identity operators
+    or membership operators, as well. They are illustrated below.
+
+
+    # ## Identity Operators
+
+
+    An identity operator is the "is" and "is not" function in Python. It is used to
+    determine whether two values (or variables) are in the same part of the memory.
+    Two variables that are equivalent do not necessarily mean that they are identical.
+
+
+    # ## Membership Operators
+
+
+    Membership operators, such as in and not in, are used to determine whether a value
+    or variable is part of a sequence (string, list, tuple, set, or dictionary).
+
+
+    | Operators | Operation | Basic Meaning | Examples of Operation in Python |
+
+    | :--- | :--- | :--- | :--- |
+
+    | Identity operator | is | Returns True if the operands are identical (refer to
+    the same object) | >>> x = 7 >>> y = 7 >>> print (x is not y) # OUTPUT: False
+    # Because x does equal y |
+
+    | Identity operator | is not | Returns True if the operands are not identical
+    (do not refer to the same object) | |
+
+    | Membership Operator | in | True if value/variable is found in the sequence |
+    >>> x = "Hi Thomas" >>> y = {''1'':''a'',''2'':''b''} >>> print (''H'' in x) #
+    OUTPUT: True |
+
+    | Membership Operator | not in | True if value/variable is not found in the sequence
+    | # >>> there is the string H in variable X |'
+  merge: -1
+  img_proc: true
+- pgno: 18
+  md: '# Python Logical Operators Reference Sheet
+
+
+    Python is a dynamic programming language that has built-in support for Boolean
+    logic. Boolean logic is a branch of computer science that deals with propositions
+    or statements that can be true or false.
+
+
+    You will learn about Python logical operators and how to use them in this cheat
+    sheet. We can use these operators to combine various conditions in your code and
+    perform specific actions based on those conditions. Logic operators are used to
+    test the truthiness or conditions of a statement. They all have different usages
+    and meanings, which we will go over here.
+
+
+    | Operators | Syntax | Basic Meaning | Examples of Operation in Python |
+
+    |---|---|---|---|
+
+    | and | A and B | True only if both the operands are true | >>> a = True
+
+    >>> b = False
+
+    >>> print(''a and b are'', a and b) |
+
+    | or | A or B | True if EITHER of the operands is true | >>> print(''a or b is'',
+    a or b)
+
+    >>> print(''not a is'', not a) |
+
+    | not | Not A | If operand is true False (Complements the operand) | # OUTPUT:
+
+    # a and b are False
+
+    # a or b is True
+
+    # not a is False |
+
+
+    # The truth table for "and," "or," and "not" operators
+
+
+    | A | B | A and B |
+
+    |---|---|---|
+
+    | True | True | True |
+
+    | True | False | False |
+
+    | False | True | False |
+
+    | False | False | False |
+
+
+    | A | B | A or B |
+
+    |---|---|---|
+
+    | True | True | True |
+
+    | True | False | True |
+
+    | False | True | True |
+
+    | False | False | False |
+
+
+    | A | Not A |
+
+    |---|---|
+
+    | True | True |
+
+    | True | False |'
+  merge: -1
+  img_proc: true
+- pgno: 19
+  md: '# # What are the Print and Output Functions?
+
+    And Why do we need them?
+
+
+    Python has a number of functions that can be used to output data from your program.
+    These functions are known as output functions, and they are used to print information
+    on the screen, format data, accept user input, and determine the length of a string.
+
+
+    # ## Python print() function
+
+
+    The print function is the most common output function in Python. It takes in a
+    variable and prints it out to the screen, whether that variable is a string, a
+    number, or another variable. If you want to print an entire list of numbers or
+    strings, you can use multiple print functions with different arguments.
+
+
+    Python also has a special syntax for printing variables as text. To do this, we
+    surround the variable with quotes and add a comma after it. This is known as “string
+    Interpolation.” For example: `print("Hello world.")`
+
+
+    # ## Python input() function
+
+
+    An input function is a function that reads data from the user. It can be used
+    to read numbers, text, or any other type of information that a user wants to enter
+    into a program. The input function can be used in two ways:
+
+
+    When writing code, you can use the input function to prompt the user for input.
+    This will pause your program until you press ENTER or RETURN.
+
+
+    ```
+
+    >>> input()< enter your name here >>>>
+
+    ```
+
+
+    The first line of code will prompt the user with “Enter your name here”. The second
+    line will store the value they enter into their name variable. This allows you
+    to use this value later in your program by calling it with the call operator ().
+
+
+    You can also use the input() function in an expression with another variable.
+    For example: x = 10 + input(“Press enter to continue…”)
+
+
+    ![](img/bdd1ba3c6a67f9d828f318e582ba649c_19_0.png)'
+  merge: -1
+  img_proc: true
+- pgno: 20
+  md: '# What are the Print and Output Functions? And Why Do we need them?
+
+
+    # The format() Function
+
+
+    The format function, as the name suggests, is a function that helps format the
+    output of any variable. The format function can be used to convert data types,
+    change string case, print numbers and more. Some of these functionalities are
+    also available in other programming languages, but the Python implementation is
+    one of the best in this regard. For example, if you have a number that you want
+    to display in red when it is less than 0, you would do:
+
+
+    ```
+
+    >>> mynumber = -1
+
+    >>> print("I: {0}".format(mynumber))
+
+    >>> print("I:")
+
+    ```
+
+
+    This will print "I: " on the screen because mynumber is equal to -1 and {} is
+    the format string for displaying numbers (in this case). Multiple variables can
+    also be used in your format string, separated by commas:
+
+
+    ```
+
+    >>> mynumber = -1
+
+    >>> print("{}, {}, {}".format(mynumber, "#", ":"))
+
+    ```
+
+
+    The format function in Python is used as a parameter to another function. It takes
+    a string as an argument and returns another string with the same arguments. Another
+    way to look at it is that the format function converts a value into a string.
+    The string is then passed to another function or program as an argument. The format
+    function can be used to perform a variety of tasks, such as creating data type
+    labels, inserting indentation in code, and converting values from one type to
+    another.
+
+
+    The method used to convert the value is determined by the type of object passed
+    as an argument. If you enter a number or string object, the original value will
+    be displayed. If you supply a tuple object, each element will be displayed in
+    an ordered list; If you supply an int object, then the integer value of the int.
+    object will be displayed in its place; if you supply an object whose type implements
+    __format__(), that function will be called. More on format function will be covered
+    later in this reference learning manual.'
+  merge: -1
+  img_proc: true
+- pgno: 21
+  md: '# # Python Output Functions Reference Sheet
+
+
+    Print is a useful feature that allows you to display text on the screen. Python
+    includes a few built-in output functions from which to choose. The `print()` function
+    is the most basic, simply printing a string to the console or output. This is
+    beneficial for debugging. Another is the `str()` function, which returns an object’s
+    string representation. This is useful when you want to convert an int to a string.
+    The third function is `len()`, which formats a string based on rules that you
+    specify. It can insert blank spaces to tabs and add new fields such as width and
+    precision. Python has a plethora of other print functions. More information about
+    them can be found in the documentation linked below.
+
+
+    | Operators | Syntax | Basic Meaning | Examples of Operation in Python |
+
+    |---|---|---|---|
+
+    | Print() | print("objects,...") | Output text | >>> message_print = ''Python
+    is awesome''
+
+    >>> print(message_print)
+
+    >>> OUTPUT:
+
+    >>> Python is awesome |
+
+    | Str() | str(object...) | Change any object to a string | >>> str(29)
+
+    >>> OUTPUT:
+
+    >>> ''29'' # 29 is now a string |
+
+    | Len() | len()
+
+    S can be :
+
+    • sequence - string,
+
+    tuple, list, bytes,
+
+    range
+
+    • collection -
+
+    dictionary, set,
+
+    frozen set | The function returns an integer value representing the number of
+    items in a string, list, or dictionary. | >>> newList = [''paul'', ''john'', ''lisa'']
+
+    >>> print(newList, ''length is '', len(newList))
+
+    >>> OUTPUT:
+
+    >>> [''paul'', ''john'', ''lisa''] length is 3 |
+
+    | Format() | format(value,
+
+    format_spec...) | The format specifier specifies the given value and format. The
+    format value should be formatted according to format_spec. | >>> number = 23
+
+    >>> # Foramt the integer to binary
+
+    >>> binary_number = format(value, ''b'')
+
+    >>> print(binary_number)
+
+    >>> OUTPUT:
+
+    >>> 101101 |
+
+    | Input() | input(prompt)
+
+    • prompt (Optional) is a string which is written to standard output without trailing
+    newline. | The input gets a line from the user and returns it as a string. | >>>
+    favorite_color = input(''favorite color: '')
+
+    >>> print(''Your favorite color is'', favorite_color)
+
+    >>> OUTPUT:
+
+    >>> favorite color: blue
+
+    >>> Your favorite color is blue |'
+  merge: -1
+  img_proc: true
+- pgno: 22
+  md: '# How to Use Escape Characters and Why They Are Important?
+
+
+    Escape characters are used to alter the default behavior of some Python operations.
+    They always start with a backslash (\\ ) and represent a single character, such
+    as a newline or a quote. A common example of their use is in strings. If a string
+    contains a backslash character, it is replaced with the characters following the
+    backslash when the string is printed. In this post, we''ll explain what escape
+    characters are and how they are used.
+
+
+    ![](img/bdd1ba3c6a67f9d828f318e582ba649c_22_0.png)
+
+
+    # Why use Escape Characters?
+
+
+    When some characters are used in a string, they have a special meaning. But what
+    if you want to insert that character in the string without invoking its special
+    meaning?
+
+
+    Let us use a simple example to illustrate this. To define a string, we use single
+    or double quotes. Assume we define a string using single quotes. The first single
+    quote marks the beginning of the string, and the second marks the end of the string.
+    Consider the case where we only want one quote in our string. What should we do?
+    If we put a single quote in the middle of the string, Python will assume that
+    this is a string. If we put a single quote in the middle of a string, Python will
+    think it is the end of the string, which it is not. To insert these types of illegal
+    characters, we need to use a special character such as backslash.
+
+
+    The backslash "\\" is a special character in Python strings, also known as the
+    "escape" character. It is used to represent certain whitespace characters, such
+    as "\\t" for a tab, "\\n" for a new line, and "\\r" for a carriage return.
+
+
+    # How are Escape Characters Used?
+
+
+    Escape characters are used to change the way Python interprets the characters
+    that follow them. For example, if you want to tell Python that a letter is part
+    of a string and not an operator, you would use an escape character. The most common
+    escape character is the backslash (\\ ) character, which is used for several different
+    things: For example, \\ is an escape character that means "backslash". In Python,
+    these characters are:
+
+
+    +   \\t - Tab character
+
+    +   \\n - Newline character
+
+    +   \\v - Return (Enter) key
+
+    +   \\\\ - Backslash
+
+
+    These are just some examples of how escape characters can be used in Python. The
+    cheat sheet on the next page highlights some more of the common uses of escape
+    functions.'
+  merge: -1
+  img_proc: true
+- pgno: 23
+  md: '# # Python Escape Characters Reference Sheet
+
+
+    In Python, escape characters are special characters with a specific meaning or
+    interpretation that are used to alter the normal functionality of characters or
+    strings. In Python, escape characters allow us to insert non-printable characters,
+    special symbols, or reserved keywords into strings without ambiguity or misinterpretation.
+    They are used to get away from or remove the special meaning of certain characters.
+
+
+    Assume you have a variable ''name'' that you want to use as a part of another
+    variable. This new variable, however, should not be treated as ''name'', but rather
+    as another string such as ''first name'' or ''last name''. In this case, you need
+    to escape the special character ''name'' with some other character like ^, \,
+    /, etc., so that Python interprets it accordingly and not as an individual character.
+    This Cheat Sheet will show you how to use escape characters in Python.
+
+
+    | Syntax | Basic Meaning | Examples of Operation in Python |
+
+    |---|---|---|
+
+    | `\''` | Escape Single Quotes | `# Escaping single quotes
+
+    >>> print(''It\''s "This Cheat Sheet"\''s great!'')
+
+    # OUTPUT:
+
+    # I said, ''This Cheat Sheet\''s great.''` |
+
+    | `\"` | Escape Double Quotes | `# Escaping double quotes
+
+    >>> print("It''s ''"This Cheat Sheet''"s great!")
+
+    # OUTPUT:
+
+    # I said, "This Cheat Sheet''s great."` |
+
+    | `\t` | Insert Tab spaces | `# Letters = Easy\\t1234\\tPython
+
+    >>> print(letters)
+
+    # OUTPUT:
+
+    # Easy 1234 Python
+
+    # default tab-size is 8` |
+
+    | `\n` | New Line (Line Break) | `# print("This\\nis\\name example")
+
+    # OUTPUT:
+
+    # This Is
+
+    # name example` |
+
+    | `\\` | Insert a Backslash | `# print("I \\\\ Love \\\\ Python")
+
+    # OUTPUT:
+
+    # I \\ Love \\ Python` |
+
+    | `\b` | Backspace takes cursor one position backward | |
+
+    | `"r" or "^r"` | Raw String to ignore escape sequence | `# print(r"This \\is\\another
+    example")
+
+    >>> This is another example` |'
+  merge: -1
+  img_proc: true
+- pgno: 24
+  md: '# # Python: String and Number Formatting and Manipulation
+
+
+    The two data types that are most frequently used in programming are strings and
+    integers. Strings and numbers will be used, whether you''re developing a calculator
+    or a video game. As a result, understanding how to format text and numbers for
+    readability is critical. As programmers, we appreciate order and consistency.
+    We dislike garbage characters, unnecessary code and by-products of code, so that
+    it is easily understood by others, we increase the likelihood that other programmers
+    will comprehend what your code performs in the future! Let''s now begin learning
+    about Python''s text and integer formatting capabilities!
+
+
+    ![](img/bdd1ba3c6a67f9d828f318e582ba649c_24_0.png)
+
+
+    # ## How to Format Strings
+
+
+    If you are interested in data science and you have decided to learn Python, then
+    you will need to learn how to analyze and manipulate strings. In most cases, manipulating
+    strings is required as a string is one of the mediums through which you can input
+    any data that you wish to work upon in Python. The simplest way to create a string
+    is by enclosing characters between matching single quotes , double quotes , or
+    triple quotes. Strings can also be created using triple quotes , but this approach
+    needs to be used with caution as there are some cases where strings can become
+    escaped, which can be fatal for a Python script. The cheat sheet on the next few
+    pages lists some examples of the most common ways to format a string in Python.
+
+
+    # ## How to Manipulate Strings in Python
+
+
+    Strings are one of the most common data types in Python. They are immutable, meaning
+    they cannot be modified after they have been created. Strings can be created by
+    using single or double quotes around a sequence of characters. Each character
+    has an individual index, starting at 0 and incrementing by 1 each time a new character
+    is added to the string. For example, "Hello" has an index of 0 for ''H'', index
+    of 1 for ''e'', index of 2 for ''l'', index of 3 for ''l'', index of 4 for ''o''
+    and 5 for the last character ''l''. The different ways strings can be manipulated
+    in Python are shown below.
+
+
+    +   1. **Concatenation** - This simply means joining two strings with the + operator
+    like this: ''Hello'' + ''World'', which will give you HelloWorld as your output.
+
+    +   2. **Slicing** - You can extract substrings from your original string by slicing
+    it with brackets like this: myString[4:8], which will give you myString[4] (which
+    is Hello) and myString[5] (which is World) as output.
+
+    +   3. **Replacing specific characters** - You can replace any character inside
+    your string with another character by using the replace() method like this: myString.replace(''a'',''b'')'
+  merge: -1
+  img_proc: true
+- pgno: 25
+  md: '# How to Format Numbers in Python
+
+
+    Formatting numbers in Python is useful for many reasons. For example, if you want
+    to display a number on a web page, you may want it to be formatted as currency.
+    Or if you are creating a program that calculates statistics about a set of data,
+    you may want the output to be in a specific format. Numbers are formatted in Python
+    to make them more readable. For example, the number 967654321 can be formatted
+    to read as “nine hundred sixty seven million, five hundred forty-three thousand,
+    three hundred twenty one” or “9.676543e+09”. In Python, you can format numbers
+    in a variety of ways. To do this, you use the format() function. This function
+    allows you to set the number of decimals, the sign (positive or negative), and
+    the thousand separators. The syntax for the format() function is as follows:
+
+
+    ```
+
+    "Hello {0}, the amount you owe is {1:8.2f}".format("Mark",1899.784)
+
+    "Hello Mark, the amount you owe is 1899.78."
+
+    ```
+
+
+    Argument 0 in this case is the text “Mark” while Argument 1 is the float 1899.784.
+    The template string is “Hello 0”, your balance is “1:8.3f”. The arguments should
+    be inserted inside the curly braces, which are only placeholders. In the aforementioned
+    example, the placeholders “0” and “1:8.3f” stand in for “Mark” and “1899.784”,
+    respectively. The format() parameters are positional arguments because the template
+    string refers to them as 0 and 1. Python internally transforms them to numbers,
+    but they can both also be referred to without numbers. Internally, “Mark” is substituted
+    to “0” because it is the 0th parameter. The format code “0” doesn’t execute any
+    additional actions because it doesn’t contain any other format codes.
+
+
+    This is not the case for Argument 1, 1899.784. Here, “1:8.2f” substitutes 1899.784
+    in its place and performs the operation 8.2f. The “f” indicates that a float number
+    is being used in the format. The width or padding that the number (1899.784) must
+    have is specified in the space before the “.” (8) in the format. In this instance,
+    1899.784 has a minimum of 8 spaces assigned to it, including the “.”. In the absence
+    of an alignment choice, it is placed to the right of the open slots. (It is aligned
+    to the left for strings). The section after the “.” (2) truncates the decimal
+    part (784) up to the specified number. The number 784 is terminated after 2 positions.
+    The remaining number (4) is rounded off, yielding 78.
+
+
+    # Conclusion
+
+
+    Strings and numbers are two of the most commonly used data types in programming.
+    Strings can be formatted in a variety of ways, whereas integers are primarily
+    formatted using the format() method. Proper formatting is required to make strings
+    and numbers easier to understand. Remember that Python has a plethora of formatting
+    options for both strings and numbers. These are just a few of the most common
+    approaches.'
+  merge: -1
+  img_proc: true
+- pgno: 26
+  md: '# # Python Manipulating Strings Reference Sheet
+
+
+    Strings are immutable in Python, which means you can’t change their contents.
+    This also implies that if you want to manipulate strings, you must find another
+    method. The functions available for manipulating strings are determined by what
+    you require from the string. You can reverse them, split them with a delimiter,
+    or add prefixes and suffixes to them. This article describes various methods for
+    manipulating strings in Python, such as finding substrings, removing characters,
+    adding characters, and changing cases within a string. Do not be concerned if
+    you are unfamiliar with programming or coding terminology. We’ve compiled a list
+    of string manipulation functions and how they’re commonly used.
+
+
+    | Operators | Syntax | Basic Meaning | Examples of Operation in Python |
+
+    | :--- | :--- | :--- | :--- |
+
+    | [ ] [:] | Mylist[] | Returns the individual item and subsequence in a list.
+    | `# Accessing first and second words in list
+
+    >> list = [ ''spam'', ''egg'', ''bacon'', ''lobster'']
+
+    >> print(list[0:2])
+
+    [''spam'', ''egg'']` |
+
+    | Slice() | slice(start, stop, step) | Returns a sliced object containing only
+    elements in the specified range. | `# Get slice object to slice the phrase ''Python
+    Cheat''
+
+    >> phrase = ''Python Cheat Sheet is awesome''
+
+    >> print(phrase[0:6])
+
+    Python
+
+    >> print(phrase[sliced_phrase])
+
+    # OUTPUT:
+
+    Python Cheat` |
+
+    | upper() lower() | string.upper() string.lower() | Returns upper case and lower
+    case string for the given string | `# Convert lower and upper cases
+
+    >> example = "make this uppercase"
+
+    >> print(example.upper())
+
+    MAKE THIS UPPERCASE
+
+    >> print(example.lower())
+
+    make this lowercase
+
+    >> MAKE THIS UPPERCASE!
+
+    >> make this lowercase` |
+
+    | isupper() islower() | string.isupper() string.islower() | Returns True or False
+    depending on whether all the letters in the string are uppercase or lowercase.
+    | `>> string = ''FOR EXAMPLE''
+
+    * print(string.isupper())
+
+    True
+
+    >> print(string.islower())
+
+    False
+
+    # OUTPUT:
+
+    >> True
+
+    >> False` |
+
+    | startswith() endswith() | str.endswith() [start,end] | Returns True if a string
+    contains the specified value starting at beginning or ending suffix. Otherwise,
+    return False. | `>> message = ''love me some Python''
+
+    >> Check if the message ends with fun
+
+    >> print(message.endswith(''fun''))
+
+    >> print(message.startswith(''love''))
+
+    # OUTPUT:
+
+    >> True
+
+    >> True` |'
+  merge: -1
+  img_proc: true
+- pgno: 27
+  md: '| Operators | Syntax | Basic Meaning | Example Expression in Python |
+
+    | :--- | :--- | :--- | :--- |
+
+    | join() | string.join(iterable) | This method joins all the elements of an iterable
+    (list, tuple, string) | ```
+
+    >>> elem1 = "sam"
+
+    >>> elem2 = "1234"
+
+    # each element of e2 is separated by e1
+
+    >>> print(elem1.join(elem2))
+
+    1sam2sam3sam4
+
+    # OUTPUT: 1 join element 2: 1sam2sam3sam4 ``` |
+
+    | Split() | str.split(separator, maxsplit) | Splits a string at the specified
+    separator and returns a list of strings. | ```
+
+    >>> phrase = "I Love Python"
+
+    >>> print(phrase.split())
+
+    [''I'', ''Love'', ''Python'']
+
+    >>> eggs = "Eggs, Waffle, Bread"
+
+    >>> eggs.split(", ")
+
+    [''Eggs'', ''Waffle'', ''Bread'']
+
+    # OUTPUT: [''I'', ''Love'', ''Python'']
+
+    >>> print(List.split('',''))
+
+    >>> [''Eggs'', '' Waffle'', '' Bread''] ``` |
+
+    | rjust() [ljust()] | string.justwidth[, fillchar)]
+
+    * width = width of the given string.
+
+    * Fillchar = character to fill the remaining width of the with. | Right or left
+    text alignment justify. | ```
+
+    >>> name = ''cat''
+
+    >>> eggs = 6
+
+    >>> filchar = ''/''
+
+    # Print right justified string
+
+    >>> print("{name:rjust(10, filchar)}"
+
+    # OUTPUT: //////cat
+
+    # Notice 3 slash works are added to fill in the missing 3 spaces to account for
+    width 4 ``` |
+
+    | strip() [rstrip() [lstrip()]] | string.strip([chars]) | Remove any white space.
+    | ```
+
+    >>> message = '' This cheat Sheet is awesome ''
+
+    >>> remove leading and trailing whitespace
+
+    >>> print("Message:", message.strip())
+
+    # OUTPUT: This cheat Sheet is awesome ``` |
+
+    | Concatenate | Using + | | ```
+
+    >>> ''Mark'' + ''Smith''
+
+    # OUTPUT:
+
+    >>> ''MarkSmith'' ``` |
+
+    | Concatenate | Using 2 string literal together | Join two or more strings into
+    one. | ```
+
+    >>> ''Mark'' ''Smith''
+
+    # OUTPUT:
+
+    >>> ''MarkSmith'' ``` |
+
+    | Concatenate | Using Parenthesis | | ```
+
+    >>> s = (''John''
+
+    ... ''Smith'')
+
+    # OUTPUT:
+
+    >>> Mark Smith ``` |
+
+    | Replicate | Using the multiplication sign | Duplicate a string using the given
+    quantity | ```
+
+    >>> ''Cheat Sheet'' * 3
+
+    # OUTPUT:
+
+    >>> ''CheatSheetCheatSheetCheatSheet'' ``` |'
+  merge: -1
+  img_proc: true
+- pgno: 28
+  md: '# # Python Formatting Strings Reference Sheet
+
+
+    When working with strings in Python, you must understand how to format them. You
+    may need to display numbers in a specific format or add special characters such
+    as quotation marks, apostrophes, dashes, and so on. In this case, formatting strings
+    are crucial. String formatting is also known as string interpolation or string
+    formatting.
+
+
+    Strings are character sequences in Python. The word "cat", for example, is a string
+    made up of three characters: c, a, and t. Strings can be formatted to change how
+    they appear visually. To do so, we must use double quotes around the formatting
+    codes. This Cheat Sheet will show you how to format strings in Python using special
+    characters.
+
+
+    | Operators | Syntax | Basic Meaning | Example Expression in Python |
+
+    | :--- | :--- | :--- | :--- |
+
+    | str.format() | str.format() | Pass the object into the format() function for
+    string interpolation. | `>>> name = "Cheat Sheet"`
+
+    `>>> print("Hello, {1}".format(name))`
+
+    `# OUTPUT:`
+
+    `>>> Hello, Cheat Sheet` |
+
+    | f-string Formatted string literals | f''string {expression}'' | Provide a minimal
+    syntax for embedding expressions inside string literals. | `# f'' stores the values
+    of both the phrase and declare variables`
+
+    `>>> phrase = "Python Cheat Sheet"`
+
+    `>>> declare = "Awesome"`
+
+    `>>> print(f''This {phrase} is {declare}!'')`
+
+    `# OUTPUT:`
+
+    `>>> This Python Cheat Sheet is Awesome!` |
+
+    | expandtabs() | | Replaces characters with whitespace (tab). | `>>> str = "love\t12345\tpython"`
+
+    `>>> tabsize is set to 2:`
+
+    `>>> print("Tabsize 2:", str.expandtabs(2))`
+
+    `# OUTPUT:`
+
+    `>>> Tabsize 2: love 12345 python`
+
+    `>>> tabsize is set to 4:`
+
+    `>>> print("Tabsize 4:", str.expandtabs(4))`
+
+    `# OUTPUT:`
+
+    `>>> Tabsize 2: love 12345 python`
+
+    `>>> Tabsize 4: love 12345 python` |'
+  merge: -1
+  img_proc: true
+- pgno: 29
+  md: '# # Python Formatting Numbers Reference Sheet
+
+
+    When it comes to data and statistics, numbers are crucial. In a program, numbers
+    can take on a variety of shapes and meanings. There are several ways to format
+    numbers in Python to make them more readable. The “format” function in Python
+    can be used to format numbers. The format function allows you to customize how
+    a number appears in the output. You can use it to display a specific number of
+    digits to the left of the decimal point, or to display the number in scientific
+    notation or exponential format. Continue reading this to learn how to use the
+    “format” function.
+
+
+    | Operators | Basic Meaning | Example Expression in Python |
+
+    |---|---|---|
+
+    | `{:.2f}` | Format float 2 decimal places (Precision operator) | `>>> print(''{:.2f}''.format(3.14259))`<br>`>>>
+    3.14 # OUTPUT` |
+
+    | `{:+.1f}` | Format float with positive sign | `>>> print(''{:+.1f}''.format(3.14259))`<br>`>>>
+    +3.1 # OUTPUT` |
+
+    | `{:-.3f}` | Format float with negative sign | `>>> print(''{:-.3f}''.format(-3.14259))`<br>`>>>
+    -3.143 # OUTPUT` |
+
+    | `{:0f}` | Format float to integer (precision operator) | `>>> print(''{:0f}''.format(6.5))`<br>`>>>
+    6 # OUTPUT` |
+
+    | `{:0>2d}` | Pad number with zeros (left padding, width 2) | `>>> print(''{:0>2d}''.format(3))`<br>`>>>
+    03 # OUTPUT` |
+
+    | `{:x<4d}` | Pad number with x''s (right padding, width 4) | `>>> print(''{:x<4d}''.format(3))`<br>`>>>
+    3xxx # OUTPUT` |
+
+    | `{:,}` | Number format with comma separator | `>>> print(''{:,}''.format(13589965))`<br>`>>>
+    13,589,865 # OUTPUT` |
+
+    | `{:.2%}` | Format percentage | `>>> print(''{:.2%}''.format(29))`<br>`>>> 25.00%
+    # OUTPUT` |
+
+    | `{:.2e}` | Exponent notation, with specified number of digits after decimal.
+    | `>>> print(''{:.2e}''.format(3563))`<br>`>>> 3.60e+03 # OUTPUT` |
+
+    | `{:11d}` | Right-aligned (default, width 10) | `>>> print(''{:11d}''.format(156))`<br>`>>>
+    156 # OUTPUT` |
+
+    | `{:<11d}` | Left-aligned (width 10) | `>>> print(''{:<11d}''.format(156))`<br>`>>>
+    156 # OUTPUT` |
+
+    | `{:^11d}` | Center aligned (width 10) | `>>> print(''{:^11d}''.format(156))`<br>`>>>
+    156 # OUTPUT` |'
+  merge: -1
+  img_proc: true
+- pgno: 30
+  md: '# Py. If, Elif, Else Flow Chart in Python
+
+
+    The conditional statements **if**, **else**, and **elif** are used to control
+    code execution in Python. These statements can be used in a variety of ways, but
+    their primary purpose is to validate conditions prior to running different sections
+    of a larger program. Choosing which code to run based on these conditions can
+    help you save time while also giving you more control over how your program runs.
+    As a result, they''re found in a wide range of programming languages.
+
+
+    The "**if**" statement is commonly used to determine whether a condition is true
+    or false. If the condition is true, execution proceeds to the next statements;
+    if the condition is false, execution terminates with the first statement after
+    the "**if**". The "**elif**" statement enables you to test multiple conditions
+    at the same time. The "**else**" statement is used to execute one of several code
+    blocks when no other condition is met. It is typically used following an **if/else**
+    or **elif/else** pair. The "**else**" statement should be followed by a colon
+    (.).
+
+
+    The "**if**" statements are the most basic of Python''s conditional statements
+    and should be used whenever you only want to execute one section of code based
+    on a single condition. The **if/else/elif** constructs, on the other hand, are
+    more complex because they require you to check multiple conditions sequentially
+    before deciding what code to run. As a result, when you need more complex behavior
+    than can be expressed with an "**if**" alone, it is recommended that you combine
+    an "**if**" with an **elif** or **else** statement. The flow chart below explains
+    the conventional **if**-statement.
+
+
+    # if...elif...else expression Flow-Chart in Python
+
+
+    ![](img/bdd1ba3c6a67f9d828f318e582ba649c_30_0.png)
+
+
+    Figure 2.0 - (Visualized Conditional Flow Chart'
+  merge: -1
+  img_proc: true
+- pgno: 31
+  md: '# For - Loop Flow Chart in Python
+
+
+    If you''re used to conditional statements in other programming languages, you''ll
+    recognize a basic for-loop in Python. The for-loop is used to iterate through
+    a list of values one by one. In its most basic form, the code looks like this:
+
+
+    ```
+
+    >>> for (target) in range (iterator):
+
+    ... block of code
+
+    ```
+
+
+    The first value is assigned to the variable “iteration,” the second to the variable
+    “value,” and so on. So, the operation looks like this:
+
+
+    ```
+
+    >>> for i in range(10):
+
+    ... print(i)
+
+    ```
+
+
+    The syntax appears to be straightforward, but there are some subtle differences
+    when compared to conditional statements in other programming languages. A for
+    loop compares the current value of a variable to a given condition rather than
+    comparing two variables and evaluating the result. If the condition is met, the
+    iteration number is increased by one. However, if the condition is false, the
+    iteration remains at 0. Please keep in mind that this does not always imply that
+    iteration will be zero! It simply means that there are no more values to iterate
+    over, the iteration will end and the value will be reset to zero. This can be
+    useful when attempting to simulate an infinite loop without actually creating
+    one.
+
+
+    To exit the loop prematurely, use the break statement. Assume you want to know
+    how many times each number appears in a list. You can accomplish this by constructing
+    a simple loop:
+
+
+    ```
+
+    >>> for x in [1, 2, 3, 4, 5]:
+
+    ... # Perform some action on x
+
+    ... # Determine whether x is already at the end.
+
+    ... if x == 4: break
+
+    ... print(x)
+
+    ```
+
+
+    This example outputs: 1 2 3 4. Even though the value was 5, Python would have
+    counted four times. This is due to the break statement being set to the value
+    4. The loop is terminated when the value of 4 is reached. The following two pages
+    are cheat sheets that go into greater detail about how to use for-loop conditional
+    statements in Python.
+
+
+    ![](img/bdd1ba3c6a67f9d828f318e582ba649c_31_0.png)
+
+
+    Figure 3.9 - For Loop Conditional Flow Chart with Python Function'
+  merge: -1
+  img_proc: true
+- pgno: 32
+  md: '# # Python Control Flow Reference Sheet
+
+
+    In Python, control flow is the logic that determines which tasks your program
+    must complete and in what order. Control flow statements direct program execution
+    by testing conditions or changing the order of execution. Control flow statements,
+    control keywords, and branching statements are other names for these. Control
+    Flow Statements allow us to alter the normal sequence of code execution. They
+    cause the program to jump to different locations during execution based on the
+    fulfillment of a certain condition. Python provides the following control flow
+    statements.
+
+
+    | Operators | Syntax | Basic Meaning | Example Expression in Python |
+
+    | :--- | :--- | :--- | :--- |
+
+    | `if... statement` | `if test expression: Body of if` | Evaluate the test expression
+    and will execute the body of if only if the test expression is True. | `>>> num
+    = 5
+
+    >>> if num > 0:
+
+    ...     print(num, "is a positive number.")
+
+    ...     print("Good job!")
+
+    ...
+
+    # Output:
+
+    5 is a positive number.
+
+    Good job!` |
+
+    | `if...else statement` | `if test expression: Body of if
+
+    else: Body of else` | The test expression is evaluated, and either body of if
+    or body of else is executed. If test expression is True, body of if is executed
+    but if test expression is False, body of else is executed. | `>>> num = -5
+
+    >>> if num >= 0:
+
+    ...     print("Positive or Zero")
+
+    ... else:
+
+    ...     print("Negative number")
+
+    ...
+
+    # Output:
+
+    Negative number` |
+
+    | `if...elif...else Statement` | `if test expression: Body of if
+
+    elif test expression: Body of elif
+
+    else: Body of else` | In an if...elif...else, if looks for conditions. It executes
+    the block of code immediately following the first condition that is found true.
+    If all conditions are false, the body of else is executed. | `>>> num = 5.2
+
+    >>> if num > 0:
+
+    ...     print("Positive number")
+
+    ... elif num == 0:
+
+    ...     print("Zero")
+
+    ... else:
+
+    ...     print("Negative number")
+
+    ...
+
+    # Output:
+
+    -5.2 is a negative number.` |
+
+    | `for...in` | `for val in sequence: Body of for` | Each time the `for` loop runs,
+    the item in the sequence is assigned to the iterating variable. The loop continues
+    until we reach the last item in the sequence. The body of for loop is indented
+    and is run for each item in the sequence. | `>>> numbs = [6, 5, 3, 8, 2, 5, 11]
+
+    >>> val = 0
+
+    >>> for val in numbs:
+
+    ...     sum = sum + val
+
+    ...
+
+    >>> print("The sum is", sum)
+
+    ...
+
+    # Output:
+
+    The sum is 35` |
+
+    | `range()` | `range(val)
+
+    range(start, stop[, step])
+
+    list(range(val))` | The range function can be used to generate a sequence of numbers.
+    The range function can take one, two or three arguments:
+
+    start: starting number of the sequence.
+
+    stop: generate numbers up to, but not including this number.
+
+    step: difference between each number in the sequence.
+
+    If no step is specified, the default is 1. | `>>> print(range(5))
+
+    >>> print(list(range(5)))
+
+    >>> print(list(range(1, 5)))
+
+    >>> print(list(range(0, 10, 2)))
+
+    ...
+
+    # Output:
+
+    range(0, 5)
+
+    [0, 1, 2, 3, 4]
+
+    [1, 2, 3, 4]
+
+    [0, 2, 4, 6, 8]
+
+    >>> 2, 5, 11, 14
+
+    # every 3 steps` |'
+  merge: -1
+  img_proc: true
+- pgno: 33
+  md: '# --- Control Flow Reference Sheet Continued
+
+
+    | Operator | Syntax | Basic Meaning | Example Expression in Python |
+
+    | :--- | :--- | :--- | :--- |
+
+    | `for...range(...)` | `for val in range of sequence length: loop body` | In Python,
+    we can iterate through numbers using the range() function. It generates numbers
+    starting from 0 by default and increments the sequence index by 1 (by default)
+    using len(). | `>>> food = ["pizza", "soup", "burger"]`
+
+    `>>> for i in range(len(food)):`
+
+    `>>>     print("I like", food[i])`
+
+    `# OUTPUT:`
+
+    `>>> I like pizza`
+
+    `>>> I like soup`
+
+    `>>> I like burgers` |
+
+    | `for...else()` | `for val in sequence: loop body else: body of else` | A for
+    loop can be used with an else block. The else block executes if the for loop iterates
+    through all items in the sequence. If the loop''s item sequence is empty, the
+    else part is executed. | `>>> digits = [0, 1, 2]`
+
+    `>>> for i in digits:`
+
+    `>>>     print(i)`
+
+    `>>> else:`
+
+    `>>>     print("That is all the items.")`
+
+    `# OUTPUT:`
+
+    `>>> 0`
+
+    `>>> 1`
+
+    `>>> 2`
+
+    `>>> That is all the items.` |
+
+    | `for...else...break` | `for val in sequence: loop body break loop body else:
+    body of else` | The for-else statement and the break keyword can be used together
+    to search for an item in a sequence only if the break statement has not executed.
+    | `>>> name = "John''s"`
+
+    `>>> marks = {"John": 85, "Sam": 44}`
+
+    `>>> for student in marks:`
+
+    `>>>     if student == name:`
+
+    `>>>         print(marks[student])`
+
+    `>>>         break`
+
+    `>>> else:`
+
+    `>>>     print("No entry with that name found.")`
+
+    `# OUTPUT:`
+
+    `>>> No entry with that name is found.` |'
+  merge: -1
+  img_proc: true
+- pgno: 34
+  md: '# A simple guide to Import Modules in Python
+
+
+    # What are Python Modules?
+
+
+    Python is a versatile programming and scripting language. You can import modules
+    into Python scripts to keep your code organized. You''ll be able to access functions
+    and variables from the module without having to do hours of copy-and-paste work
+    every time you need that information in your script. We''ll show you how to import
+    Python modules. We''ll also show you how modules are used so you know when to
+    use them and when not to.
+
+
+    ![](img/bdd1ba3c6a67f9d828f318e582ba649c_34_0.png)
+
+
+    Python code is typically stored in files ending in ".py". When you import a module,
+    the Python interpreter looks for it in the location where the input file was executed.
+    If the directory does not exist, it searches through the shell''s directories.
+    When a module is found, Python reads and executes its contents. When you import
+    a module, your program gains access to its functions and variables.
+
+
+    # Using modules in your program
+
+
+    The "import" statement is the most common way to access a Python module. The "import"
+    statement allows you to import a single module or multiple modules. When importing
+    a module, the name of the module must be specified. For example, to import the
+    math module, you would type :
+
+
+    ```
+
+    >>> import math
+
+    ```
+
+
+    Once imported, you can access the functions, classes, and variables of the module
+    by typing "math." followed by the name of the function, class, or variable you
+    want to use. For example, if you only wanted to use the square root ( sqrt ) function
+    from the math module, you would use the following statement: from math import
+    sqrt . To use the "sqrt" function from the "math" module, you would type :
+
+
+    ```
+
+    >>> result = math.sqrt(4)
+
+    >>> print(result) # 2
+
+    ```
+
+
+    This would give you access to just that one function from the math module. You
+    can also use the "from" keyword to import all of the contents of a module. For
+    example, if you wanted to import all of the contents of the math module, you would
+    use this statement: from math import *.
+
+
+    In conclusion, Python import modules are an excellent way to extend the functionality
+    of your programs. Modules allow you to add support for new features and libraries,
+    making your programs more powerful and flexible. If you''re not sure which module
+    to use, there are numerous online resources that can assist you in locating the
+    best one for your needs.'
+  merge: -1
+  img_proc: true
+- pgno: 35
+  md: '# # Python User-Defined Functions Reference Sheet
+
+
+    User-defined functions are blocks of code that a programmer can use repeatedly.
+    They accept arguments, return values, and can even capture (bind) local variables.
+    Depending on the context, user-defined functions are also known as “user-defined
+    methods” or “user-defined operators.”
+
+
+    Python’s user-defined functions are very similar to those in other programming
+    languages. They enable you to create your own customized operations that can be
+    used multiple times with different inputs. When working on a large program with
+    many repetitive tasks, user-defined functions come in handy. You can use user-defined
+    functions to divide the monotonous code into smaller chunks, which you can then
+    reuse throughout your program. User-defined functions are also referred to as
+    “methods.” They are basically blocks of code that can be called from anywhere
+    inside our Python script file.
+
+
+    | Operators | Basic Meaning | Example Expression in Python |
+
+    | :--- | :--- | :--- |
+
+    | def function naming convention “snake_case” “docstring” statement(s) | In Python,
+    the def keyword denotes the start of a function definition. Python function names
+    should be in lowercase naming convention for better readability. Multi-word function
+    names are used as parameters naming convention for better readability. “snake_case”
+    naming convention follows them (). A colon (:) indicates the end of a header statement.
+    Docstring can be desired, a docstring can be used to describe what the function
+    does. Then, if desired, a return statement is used. | >>> def salute(name):
+
+    ...     """
+
+    ...     This function salutes
+
+    ...     the person passed in as
+
+    ...     parameter
+
+    ...     """
+
+    >>> print("Hello, " + name + ", Good day!") |
+
+    | Calling a function | Once defined, we can call a function from another program
+    or function directly. To call a function, we simply enter the required function
+    name along with the required parameters. | >>> def salute(name):
+
+    ...     """
+
+    ...     This function salutes
+
+    ...     the person passed in as
+
+    ...     parameter
+
+    ...     """
+
+    >>> print("Hello, " + name + ", Good day!")
+
+    >>> salute(''Mike'')
+
+    # OUTPUT
+
+    >>> Hello, Mike, Good day! |'
+  merge: -1
+  img_proc: true
+- pgno: 36
+  md: '# Python Built-in Functions Reference Sheets
+
+
+    Built-in functions are those that are included with the Python installation. They
+    are short snippets of code that perform a specific action or task and can be executed
+    directly without the need for an external function or procedure to be created
+    first. Many Python built-in functions are specifically designed for common tasks
+    such as string manipulation, list handling, and mathematical operations. In this
+    cheat sheet, we will look at some of the more important built-in Python functions.
+
+
+    | Operators (syntax) | Basic Meaning | Example Expression in Python |
+
+    | :--- | :--- | :--- |
+
+    | abs() | Return the absolute value of a number. | >>> abs(-1)
+
+    # OUTPUT:
+
+    >> 1 |
+
+    | aiter() | Return an asynchronous iterator for an asynchronous iterable. | >>>
+    async def aiter(iterable):
+
+    ...     async for element in aiter(iterable):
+
+    ...         if element:
+
+    ...             return True
+
+    ...     return False |
+
+    | all() | Return True if all elements of the iterable are true. | >>> all([True,
+    True, True])
+
+    OUTPUT:
+
+    True
+
+    >>> all([True, False, False])
+
+    OUTPUT:
+
+    False |
+
+    | any() | Return True if any element of the iterable is true. | >>> any([False,
+    False, False])
+
+    OUTPUT:
+
+    False
+
+    >>> any([0, True, False])
+
+    OUTPUT:
+
+    True
+
+    >>> True |
+
+    | ascii() | Return a string with a printable representation of an object. | >>>
+    ascii(''A'')
+
+    OUTPUT:
+
+    >> ''A'' |
+
+    | bin() | Convert an integer number to a binary string. | >>> bin(100)
+
+    OUTPUT:
+
+    >> ''0b1100100'' |
+
+    | bool() | Return a Boolean value. | >>> bool(0)
+
+    OUTPUT:
+
+    False
+
+    >>> bool(1)
+
+    OUTPUT:
+
+    True |'
+  merge: -1
+  img_proc: true
+- pgno: 37
+  md: '| Operators (Syntax) | Basic Meaning | Example Expression in Python |
+
+    | :--- | :--- | :--- |
+
+    | breakpoint() | Opens the console debugger for the Python debugger. | # Old way,
+    debugger needed to be imported<br>>> import pdb<br>>> pdb.set_trace()<br># New
+    way, debugger can be called inside script.<br>>> breakpoint(argument, keywords)
+    |
+
+    | bytearray() | The function produces an object called a bytearray, which is an
+    array of the bytes sent in. | >>> arr_size = 3<br>>> arr_size2 = 4<br>>> arr =
+    bytearray(arr_size)<br>>> arr1 = bytearray(arr_size2)<br>>> print(arr1)<br># OUTPUT:<br>>>
+    bytearray(b''\x00\x00\x00'')<br>>> bytearray(b''\x00\x00\x00\x00'') |
+
+    | bytes() | The function returns an immutable object similar with the initial
+    size and data specified. | >>> arr_size = 3<br>>> arr_size2 = 4<br>>> arr1 = bytes(arr_size)<br>>>
+    arr2 = bytes(arr_size2)<br>>> print(arr1)<br># OUTPUT:<br>>> b''\x00\x00\x00\x00''<br>>>
+    b''\x00\x00\x00\x00\x00'' |
+
+    | callable() | The object that is the sole argument to the callable() method returns
+    True if the object appears callable, values, returns True if the object seems
+    callable, False otherwise. | >>> class Name:<br>>> def call(self):<br>>> print("Print
+    Something")<br>>> print(callable(Name))<br># OUTPUT:<br>>> True # function ''Name''
+    is callable |
+
+    | chr() | The chr() method converts an integer to its Unicode character and returns
+    it. | >>> print(chr(99))<br># OUTPUT:<br>>> 2<br>>> print(chr(55))<br># OUTPUT:<br>>>
+    7 |'
+  merge: -1
+  img_proc: true
+- pgno: 38
+  md: '| Operators (syntax) | Basic Meaning | Example Expression in Python |
+
+    | :--- | :--- | :--- |
+
+    | classmethod() | Transform a method into a class method. | >>> class Student:
+
+    ...     score = 0
+
+    ...     def calculate_score(self, obtained_score):
+
+    ...         score = obtained_score
+
+    ...         print(''Obtained Final Score:'', score)
+
+    ...
+
+    >>> Student.calculate_score() # class method
+
+    >>> student1 = Student.calculate_score
+
+    >>> student1(79)
+
+    # OUTPUT:
+
+    >>> Obtained Final Score: 79 |
+
+    | compile() | Compile the source into a code or AST object. | >>> codeString =
+    ''a = 10''
+
+    >>> bIn85 = b''adda+b\nprint("summation =",add)''
+
+    >>> codeObj = compile(codeString, ''astring'', ''exec'')
+
+    >>> exec(codeObj)
+
+    # OUTPUT:
+
+    >>> 87 |
+
+    | complex()
+
+    complex(real,
+
+    imag) | Return a complex number with the value real + imag*1j; Or it can convert
+    a string or number to a complex number. | >>> z = complex(2, -8)
+
+    >>> print(z)
+
+    # OUTPUT:
+
+    >>> (2-8j) |
+
+    | delattr(object, name) | Deletes the named attribute, provided the object allows
+    it. | >>> class values:
+
+    ...     a = 7
+
+    ...     b = 7
+
+    >>> point = values()
+
+    >>> print(''a = '', point.a) # OUTPUT: 7
+
+    >>> print(''b = '', point.b)
+
+    >>> delattr(values, ''b'') # Deleting attribute b
+
+    >>> print(''a = '', point.a) # OUTPUT: 7
+
+    >>> print(''b = '', point.b) # error message |
+
+    | dict()
+
+    dict(**kwarg)
+
+    dict(mapping, **kwarg)
+
+    dict(iterable, **kwarg) | Create a new dictionary. | >>> numbers = dict(x=2, y=3)
+
+    >>> type(numbers) # numbers
+
+    # OUTPUT:
+
+    >>> numbers = {''x'': 2, ''y'': 1}
+
+    >>> class ''dict'' |'
+  merge: -1
+  img_proc: true
+- pgno: 39
+  md: '| Operators (syntax) | Basic Meaning | Example Expression in Python |
+
+    | :--- | :--- | :--- |
+
+    | dir()<br>dir(object) | Return the list of names in the current local scope |
+    >>> class Student:<br>...     def __init__(self, name, grade):<br>...         self.name
+    = name<br>...         self.grade = grade<br>>> student = Student(''Jane'', ''A'')<br>>>
+    print(dir(student))<br># OUTPUT:<br>>> [''age'', ''grade'', ''name''] |
+
+    | divmod()<br>divmod(number1, number2) | Return a pair of numbers (quotient and
+    remainder) consisting of their integer quotient and remainder | >>> result = divmod(12,
+    3)<br>>> print(''Quotient and Remainder = '', result)<br># OUTPUT:<br>Quotient
+    and Remainder = (4, 0) |
+
+    | enumerate()<br>enumerate(iterable, start=0) | Return an enumerate object. |
+    >>> languages = [''French'', ''English'', ''Spanish'']<br>>> enumerateLang = enumerate(languages)<br>>>
+    print(list(enumerateLang))<br># OUTPUT:<br>[(0, ''French''), (1, ''English''),
+    (2, ''Spanish'')] |
+
+    | eval()<br>eval(expression, globals=None, locals=None) | Evaluates the expression
+    and executes it. | >>> number = 4.5<br>>> eval performs the multiplication passed
+    as argument<br>>> number_square = eval(''number * number'')<br>>> print(numberSquare)<br>#
+    OUTPUT:<br>20.25 |
+
+    | exec()<br>exec(object, globals, locals) | This function supports dynamic execution
+    of Python code. | >>> multiply = ''a = 8\nb=12\nprint("times ", a*b)''<br>>> exec(multiply)<br>#
+    OUTPUT:<br>times = 96 |
+
+    | filter()<br>filter(function, iterable) | Construct an iterator from elements
+    of an iterable for which a function returns true | >>> all_numbers = [11, 12,
+    13, 14, 15, 16, 17, 18]<br>>> def check_even(number):<br>...     if number % 2
+    == 0:<br>...         return True<br>...     return False<br>>> filter_elements
+    = filter(check_even, all_numbers)<br>>> EvenNumbers_iterator = filter(check_even,
+    all_numbers)<br>>> print(list(EvenNumbers_iterator))<br># OUTPUT:<br>>> [12, 14,
+    16, 18] |'
+  merge: -1
+  img_proc: true
+- pgno: 40
+  md: '| Operators (syntax) | Basic Meaning | Example Expression in Python |
+
+    | :--- | :--- | :--- |
+
+    | `float([x])`<br>optional(x: number or string) | Return a floating-point number
+    constructed from a number or string ''x''. | `>>> division = 75/4`<br>`>>> # convert
+    int to float`<br>`>>> float_val = float(division)`<br>`>>> print(float_val)`<br><br>`###
+    OUTPUT:`<br>`### 18.75` |
+
+    | `format(value[, format_spec])`<br>value: value needs to be formatted<br>format_spec:
+    how the value should be formatted. | Convert a value to a "formatted" representation.
+    | `# Format integer value by adding "$" and ","`<br>`>>> print(format(1458, "$#,*"))`<br><br>`###
+    OUTPUT:`<br>`### $1,458` |
+
+    | `frozenset([iterable])` | Returns an frozenset object initialized with elements
+    from the given iterable | `# random dictionary`<br>`>>> random_dic = {"City":
+    "Miami", "Race": "Multi Racial", "Population": 50000}`<br>`>>> fset = frozenset(demography)`<br>`>>>
+    print("The frozen set is: ", fset)`<br><br>`### OUTPUT:`<br>`### The frozen set
+    is: frozenset({{''City'', ''Race'', ''Population''}})` |
+
+    | `getattr(object, name[, default])`<br>object: object whose named attribute''s
+    value is to be returned.<br>name - string that contains the attribute''s name.<br>default
+    (Optional) - value to be returned if the named attribute is not found | Return
+    the value of the named attribute of object. | `>>> class Human:`<br>`... species
+    = ''sapiens''`<br>`... def __init__(self, name):`<br>`... self.name = name`<br>`>>>
+    person = Human(''genus'')`<br>`>>> genus = getattr(person, ''genus'')`<br>`>>>
+    species = getattr(person, ''species'')`<br>`>>> print(species)`<br><br>`# OUTPUT:`<br>`###
+    Homo sapiens` |
+
+    | `globals()` | Return the dictionary implementing the current global table. |
+    `>>> height = 7`<br>`>>> globals()["height"] = 5`<br>`>>> print("The height is:
+    ", height)`<br><br>`### OUTPUT:`<br>`### The height is: 5` |'
+  merge: -1
+  img_proc: true
+- pgno: 41
+  md: '| Operators (Syntax) | Basic Meaning | Example Expression in Python |
+
+    | :--- | :--- | :--- |
+
+    | `hasattr(object, name)` | True if the string is the name of one of the object''s
+    attributes. | `>>> type shoes:<br>>> brand = "Nike"<br>>> style = "Low top"<br>>>
+    shoe = {"brand": brand, "style": style}<br>>> print("The shoe type has brand:",
+    hasattr(shoe, "brand"))<br>>> print("The shoe type has color:", hasattr(shoe,
+    "color"))<br><br>OUTPUT:<br>>> The shoe class has brand: True<br>>> The shoe class
+    has color: False` |
+
+    | `hash(object)` | Return the hash value of the object. | `# hash for integer
+    unchanged<br>>> print("Hash for 25 is:", hash(25))<br># hash for decimal<br>>>
+    print("Hash for 3.145 is:", hash(3.145))<br><br># OUTPUT:<br>Hash for 25 is: 25<br>Hash
+    for 3.145 is: 3350898992387958211` |
+
+    | `hex(object)` | Convert an integer number to a lowercase hexadecimal string.
+    | `>>> value = 85<br>>> print(value, ''in hex is'', hex(value))<br><br># OUTPUT:<br>>>
+    85 in hex = 0x55` |
+
+    | `id(object)` | Return the unique identity or "identity" of an object. | `>>>
+    print("value of 3 = ", id(3))<br>>> a = 3<br>>> print("value of a =", id(a))<br>>>
+    print("value of b =", id(b))<br><br># OUTPUT:<br>>> value of 3 = 9789956<br>>>
+    value of a = 9789956<br>>> value of b = 7798966<br>>> value of b = 7798966` |
+
+    | `import() as import name of module you want to call.` | Imports code from one
+    module to another program. | `# to import a standard math module<br>>> import
+    math as m<br>>> print("What is the value of pi:", m.pi)<br><br># OUTPUT:<br>>>
+    What is the value of pi: 3.141592653589793` |
+
+    | `input()` | This function takes an input and converts it into a string. | `>>>
+    age = input(''Enter your age: '')<br><br># OUTPUT:<br>>> Enter your age: 18<br>>>
+    18` |'
+  merge: -1
+  img_proc: true
+- pgno: 42
+  md: '| Operators (syntax) | Basic Meaning | Example Expression in Python |
+
+    | :--- | :--- | :--- |
+
+    | `int(value[, base])` | Converts any Python number or a number to integer | `#
+    int() with an integer value >>> print("int(456) is: ", int(456)) >>> print("int
+    with a floating point value >>> print("int(456.87) is: ", int(456.87)) >>> print("int()
+    with a numeric string value >>> print("int("456") is: ", int("456")) # OUTPUT:
+    >>> int(456) is: 456 >>> int(456.87) is: 456 >>> int("456") is: 456` |
+
+    | `isinstance(object, classinfo)` | Return True if the object argument is an instance
+    of a class. | `# OUTPUT: >>> number: 12.5 >>> result = isinstance(number, List)
+    >>> result = isinstance(number, int) >>> print("number: ", "instance of List?",
+    result) >>> print("number: ", "instance of float?", result) >>> print("number:
+    ", "instance of float?", result) # OUTPUT: >>> 12.5 instance of List? False >>>
+    12.5 instance of int? False >>> 12.5 instance of float? True` |
+
+    | `issubclass(class, classinfo)` | Return True if class argument is a subclass
+    of classinfo (second argument can be a tuple of class argument) | `# class Polygon:
+    ... def shape(self): ... class Triangle(Polygon): ... def shape(self): ... print("Triangle
+    a polygon?", issubclass(Triangle, Polygon)) print("Triangle a list?", issubclass(Triangle,
+    list)) # OUTPUT: >>> Triangle a polygon? True >>> Triangle a list? False` |
+
+    | `iter(object[, sentinel])` | Return an iterator object. | `# List of shoes brands
+    >>> shoes = ["Nike", "Adidas", "Puma"] >>> shoes_iter = iter(shoes) >>> print(next(shoes_iter))
+    # print first item in list >>> print(next(shoes_iter)) # print second item in
+    list >>> print(next(shoes_iter)) # print third item in list # OUTPUT: >>> Nike
+    >>> Adidas >>> Puma` |'
+  merge: -1
+  img_proc: true
+- pgno: 43
+  md: '| Operators (Syntax) | Basic Meaning | Example Expression in Python |
+
+    | :--- | :--- | :--- |
+
+    | `len()` | Return the length (the number of items) of an object. | `>>> shoes
+    = [''Nike'', ''Adidas'', ''Puma'']<br># Compute the length of string characters
+    in shoes list<br>>> length = len(shoes)<br>>> print("The number of types of shoes:
+    ", length)<br># OUTPUT:<br># The number of types of shoes: 3 |
+
+    | `list()` | Rather than being a function, list is actually a type. list copies
+    sequence type. | `>>> name = ''Roberts''<br>>> name_list = list(name) # convert
+    string to list<br>>> print(name_list)<br>>> print(type(name_list)) # check type
+    of text_list<br># OUTPUT:<br># [''R'', ''o'', ''b'', ''e'', ''r'', ''t'', ''s'']<br>#
+    <class ''list''> |
+
+    | `locals()` | Update and return a dictionary representing the current local symbol
+    table. | `>>> def LocalsName():<br>>>     name = ''John''<br>>>     print(name)<br>>>     locals()[name]
+    = ''Mike'';<br>>>     print(name)<br>>> localsName()<br># OUTPUT:<br># John<br>#
+    John |
+
+    | `map(function, iterable, ...)` | Return an iterator that applies function to
+    every item of iterable, yielding the results. | `>>> def solve_square(n):<br>>>     return
+    n ** 2<br>>> values = [1, 2, 3, 4, 5]<br>>> result = map(solve_square, values)<br>>>
+    print(result)<br># converting map object to set<br>>> result_square = set(result)<br>>>
+    print(result_square)<br># OUTPUT:<br># <map object at 0x7fd6d8dd090><br># {1,
+    4, 9, 16, 25} |
+
+    | `max(iterable, *[, key, default])<br>max(arg1, arg2, *args[, key])` | Return
+    the largest item in an iterable or the largest of two or more arguments. | `>>>
+    number_set = {10, 10, 8, 18, 18, 22}<br>>> print("The largest number value is:",
+    max(number_set))<br>>> print("The largest number value is:", largest_number)<br>#
+    OUTPUT:<br># The largest number value is: 22 |'
+  merge: -1
+  img_proc: true
+- pgno: 44
+  md: '# # 10: Commandment – Built-in Functions Cheat Sheet
+
+
+    | Operators (Syntax) | Basic Meaning | Example Expression in Python |
+
+    |---|---|---|
+
+    | min() max(iterable, *iterables[, key, default]) | Return the smallest item in
+    an iterable. | >>> number_set = [10, 10, 8, 10, 10, 22]
+
+    >>> smallest_number = min(number_set);
+
+    >>> print("The smallest number value is: ", smallest_number)
+
+    # OUTPUT:
+
+    >>> The smallest number value is: 8 |
+
+    | next() next(iterator[, default]) | Retrieve the next item from the iterator.
+    | >>> sports = [''football'', ''basketball'', ''baseball'',]
+
+    >>> comp_list = [''cricket'', ''baseball'']
+
+    >>> iterator_sports = iter(sports)
+
+    >>> next returns first element
+
+    >>> print(iterator_sports)
+
+    >>> print(sports[1])
+
+    >>> next returns second element
+
+    >>> print(next(iterator_sports))
+
+    >>> print(sports[2])
+
+    # OUTPUT:
+
+    >>> Football
+
+    >>> Basketball |
+
+    | object() object() o does not accept any parameters. | Return a featureless object.
+    | >>> run_object = object()
+
+    >>> print(type(run_object))
+
+    # OUTPUT:
+
+    >>> class ''object''> |
+
+    | oct() oct(x) X = integer number (binary, decimal or hexadecimal) | Convert an
+    integer number to string. | >>> print("octal of decimal oct(8) is :", oct(8))
+
+    >>> print("octal of binary oct(0b100) is :", oct(0b100))
+
+    >>> print("octal of hexadecimal oct(0xB) is :", oct(0xB))
+
+    # OUTPUT:
+
+    >>> octal of decimal oct(8) is: 0o10
+
+    >>> octal of binary oct(0b100) is: 0o15
+
+    >>> octal of hexadecimal oct(0xB) is: 0o13 |
+
+    | open() open(file, mode=''r'') ''r'' = Open a file for reading.
+
+    ''w'' = Open a file for writing.
+
+    ''x'' = Open a file for exclusive creation.
+
+    ''a'' = Open a file for appending at the end of the file without truncating it.
+
+    ''t'' = Open in text mode.
+
+    ''b'' = Open in binary mode.
+
+    ''+'' = Open a file for updating (reading and writing) | Open file and return
+    a corresponding file object. | # opens the file in reading node
+
+    >>> f = open("file_path", mode=''r'')
+
+    # OUTPUT:
+
+    >>> Will open the path file. |'
+  merge: -1
+  img_proc: true
+- pgno: 45
+  md: '| Operators (Syntax) | Basic Meaning | Example Expression in Python |
+
+    | :--- | :--- | :--- |
+
+    | `ord()`<br>`chr(i)` | Return an integer representing the Unicode code of a character.
+    | `>>> print(ord("9")) # OUTPUT: 57`<br>`>>> print(ord("M")) # OUTPUT: 72`<br>`>>>
+    print(ord("?")) # OUTPUT: 37` |
+
+    | `pow()`<br>`pow(number, power, modulus [optional])` | Return base to the power
+    exp | `>>> print(pow(2, 3)) # returns 2^2`<br>`>>> print(pow(2, 3, 3)) # returns
+    2^2%3`<br>`>>> print(pow(2, -3)) # returns 0.125`<br>`>>> print(pow(2, -3, 3))
+    # returns 0.5^3`<br>`OUTPUT:`<br>`>>>`<br>`>>>`<br>`>>>`<br>`>>>`<br>`8`<br>`0.125`<br>`-0.125`
+    |
+
+    | `print()` | Print objects to the text stream file. | `>>> statement = "Python
+    is easy to learn"`<br>`>>> print(statement)`<br>`OUTPUT:`<br>`>>> Python is easy
+    to learn` |
+
+    | `property()`<br>`property(fget=None, fset=None, fdel=None, doc=None)` [doc-string]
+    | Return a property attribute.<br>`fget (optional)` - Function for getting the
+    attribute value. Defaults to None.<br>`fset (optional)` - Function for setting
+    the attribute value. Defaults to None.<br>`fdel (optional)` - Function for deleting
+    the attribute value. Defaults to None.<br>`doc (optional)` - A string containing
+    the documentation (docstring) for the attribute. | `>>> Class Food:`<br>`>>>     def
+    __init__(self, food):`<br>`>>>         self.food = food`<br>`>>>     def get_food(self):`<br>`>>>         return
+    self.food`<br>`>>>     def set_food(self, food):`<br>`>>>         self.food =
+    self.food + '' + '' + name)`<br>`>>>     def del_food(self):`<br>`>>>         del
+    self.food`<br>`>>>     food = property(get_food, set_food, del_food, ''doc string
+    for food'')`<br>`>>> del self.food`<br>`# Set property to use get_food, set_food,
+    and del_food methods`<br>`>>> food.property = property(get_food, set_food, del_food,
+    ''doc string for food'')`<br>`>>> p = Food(''pizza'')`<br>`>>> p.food = ''burger''`<br>`>>>
+    p.food = ''burger''`<br>`>>> del p.food`<br>`# OUTPUT:`<br>`>>> Getting food`<br>`>>>
+    Setting name to burger`<br>`>>> Deleting food` |'
+  merge: -1
+  img_proc: true
+- pgno: 46
+  md: '| Operators (Syntax) | Basic Meaning | Example Expression in Python |
+
+    | :--- | :--- | :--- |
+
+    | repr()<br>repr(obj) | Return a string containing a printable representation
+    of an object. | >>> name = "John"<br>>> print(repr(name))<br># OUTPUT:<br>''John''
+    |
+
+    | reversed()<br>reversed(sequence_object)<br>sequence_object - an iterable object
+    (tuple, string, list, range, etc.) | Return a reverse iterator. | >>> seq_name
+    = ''Michael''<br># reverse of a name<br>>> print(list(reversed(seq_name)))<br>>>
+    seq_name == range(5, 9)<br>>> reverse_seq = range(range(9, 5, -1))<br>>> print(list(reversed(seq_range)))<br>#
+    OUTPUT:<br>>> [''e'', ''l'', ''a'', ''c'', ''i'', ''h'', ''M'']<br>>> [''k'',
+    ''7'', ''6'', ''5''] |
+
+    | round()<br>round(number[, ndigits])<br>number - the number to be rounded up
+    | Return number rounded to ndigits precision after the decimal point.<br>If ndigits
+    is omitted or None, the function defaults to 0. | >>> number = 19.28<br>>> rounded_number
+    = round(number)<br>>> round(19.28 to the nearest integer<br># print(rounded_number)<br>#
+    OUTPUT:<br>19 |
+
+    | set()<br>set(iterable) | Return a new set object. | >>> print(set(''Python''))<br>#
+    OUTPUT:<br>>> {''e'', ''r'', ''w'', ''y'', ''t'', ''o'', ''p''} |
+
+    | slice()<br>slice(stop)<br>slice(start, stop[, step])<br>start (optional) - Starting
+    integer where the slicing of the object starts. Defaults to None if not provided.<br>stop
+    - Integer until where the slicing of the object starts.<br>step (optional) - Integer
+    value which determines the increment between each index for slicing. Defaults
+    to None if not provided. | Return a sliced object representing a set of indices.
+    | >>> text = ''Michael_Jackson''<br># get slice object to slice Michael<br>>>
+    sliced_text = slice(7)<br>>> print(text[sliced_text])<br># OUTPUT:<br>Michael
+    |'
+  merge: -1
+  img_proc: true
+- pgno: 47
+  md: '| Operators (Syntax) | Basic Meaning | Example Expression in Python |
+
+    | :--- | :--- | :--- |
+
+    | `sorted()` sorted(iterable, key=None, reverse=False) | | `>>> values = [4, 2,
+    12, 5, 7, 1]`<br>`>>> sorted_values = sorted(values)`<br>`>>> print(sorted_values)`<br>`>>>
+    OUTPUT:`<br>`>>> [1, 2, 4, 5, 7, 12]` |
+
+    | `reversed()` Return an iterator that accesses the given sequence in the reverse
+    order. | Return a new sorted list from the items in iterable. | |
+
+    | `key (Optional)` - A function that serves as a key for the sort comparison.
+    Defaults to None. | | |
+
+    | `staticmethod()` staticmethod(function) | Transforms a method into a static
+    method. | `>>> class Multiply:`<br>`>>> def multiplyNumbers(x, y):`<br>`>>> return
+    x * y`<br>`>>> Multiply.multiplyNumbers = staticmethod(Multiply.multiplyNumbers)`<br>`>>>
+    print('
+  merge: -1
+  img_proc: true
+- pgno: 48
+  md: "| Operators (Syntax) | Basic Meaning | Example Expression in Python |\n| :---\
+    \ | :--- | :--- |\n| super() | Returns a proxy object that allows you to access\
+    \ methods of the base class. | >>> class animal(object):\n>>> def __init__(self,\
+    \ animalName):\n>>> print(animalName, 'is a domesticated animal.')\n>>> class\
+    \ horse(animal):\n>>> def __init__(self):\n>>> print('horse has strong legs.')\n\
+    >>> super().__init__('horse')\n>>> \n>>> # OUTPUT:\n>>> horse has strong legs.\n\
+    >>> horse is a domesticated animal. |\n| tuple() | Rather than being a function,\
+    \ an is sequence type | >>> creating tuple from a list\n>>> tup1 = tuple([5, 4,\
+    \ 3])\n>>> print(tup2 ' , tup2)\n>>> print(tup2 ' , tup2)\n>>> \n>>> # creating\
+    \ a tuple from a string\n>>> tup1 = tuple('Michael')\n>>> print(tup1 , tup2) |\n\
+    | type() | Returns the type of an object. | >>> alpha_list = ['a', 'b', 'c']\n\
+    >>> type(alpha_list)\n... >>> alphabetnumeric_dict = {'A': 'one', 'B': 'two'}\n\
+    >>> type(alphanumeric_dict)\n... # OUTPUT:\n>>> class 'list'\n>>> class 'dict'\
+    \ |\n| vars() | | >>> class players:\n>>> def __init__(players_Jordan = 1, Kareem\
+    \ = 2):\n>>> players_Jordan = Jordan\n>>> players_Kareem = Kareem\n>>> NBAplayers\
+    \ = players()\n>>> returns __dict__ of the NBAplayers object\n# print(vars(NBAplayers)\n\
+    ... # OUTPUT:\n>>> {'Jordan': 1, 'Kareem': 2} |\n| object() | returns the ...\
+    \ object instance, or a ... attribute of the given object. | |\n| zip() | Takes\
+    \ iterables (can be zero or more), aggregates them in tuple, and returns it. |\
+    \ >>> people = ['John', 'Lisa', 'Mark']\n>>> heights = [4.5, 3.8, 5.6]\n>>> result\
+    \ = zip(people, height)\n>>> print(result)\n>>> print(result_list)\n# OUTPUT:\n\
+    >>> [('John', 4.5), ('Lisa', 3.8), ('Mark', 5.6)] |"
+  merge: -1
+  img_proc: true
