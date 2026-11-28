@@ -2211,6 +2211,7 @@
 +   [T-SQL 基础（开发者参考）](docs/t-sql-fundamentals-developer-reference/README.md)
 +   [T-SQL 查询（开发者参考）](docs/t-sql-querying-developer-reference/README.md)
 +   [教师讲网页设计：专业资质且经验丰富的教师讲解网页设计：HTML 和 CSS](docs/teacher-presents-web-design-professionally-qualified-and-exp/README.md)
++   [应对移动数据爆炸的技术](docs/techniques-for-surviving-the-mobile-data-explosion/README.md)
 +   [C++ 模板元编程与设计：通过泛型编程技术解锁现代 C++ 的力量](docs/template-metaprogramming-and-design-with-c-unlock-the-power-/README.md)
 +   [文本挖掘与分析：使用 SAS 的实用方法、示例与案例研究](docs/text-mining-and-analysis-practical-methods-examples-and-case/README.md)
 +   [C++ 编程入门指南](docs/textbook-of-programming-in-c/README.md)

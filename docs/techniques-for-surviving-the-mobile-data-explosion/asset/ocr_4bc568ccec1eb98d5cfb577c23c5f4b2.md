@@ -1,0 +1,9 @@
+# 10.6 GENERAL APPLICATION DEVELOPMENT CONSIDERATIONS
+
+While the previous few sections considered issues that are unique for mobile applications, we must keep in mind that mobile applications are software applications after all. Therefore, all the general principles and best practices that are applicable to development of software in general are applicable to development of mobile applications.
+
+Several of these best practices and principles are described in various books [48,49]. Most of these software practices are developed for large teams that are working on a big project. Mobile application teams tend to be much smaller. Nevertheless, several of these practices in software engineering are worth following even for the typically smaller team sizes.
+
+Some of the practices worth following are maintaining software version control system, and following a set of well-defined processes for tracking requirements and changes. Software version control systems allow one to keep track of changes, and identify the cause of any problems arising in the program. Defining and following a well-structured testing process, with automation of regression testing, is always useful for validating the performance of an application. Good software development practices, for example, providing adequate documentation in code, and structuring the code into well-defined modules and following known patterns in code-design, are always desirable, regardless of the team size.
+
+Following good software engineering practices will always be beneficial for code development, whether for mobile applications, for their server-based counterpart, or for general software systems.

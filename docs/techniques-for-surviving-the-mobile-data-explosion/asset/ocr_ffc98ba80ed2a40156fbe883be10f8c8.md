@@ -1,0 +1,13 @@
+the applications that run on the Smartphones of their employees, may want to standardize on the set of applications that run on the phone, and may want to track and manage the way their employees use their handheld devices. These considerations are generally not present in the case of consumers.
+
+Within the ecosystem, an entity may have more than one role. The manufacturer of a server may also have the role of an enterprise. A standard setting organization may have multiple premises and use mobile data services like an enterprise. An application service provider might also be the manufacturer of an operating system. Sometimes, different roles are played by different divisions within a company, and sometimes the difference may not be very sharply defined.
+
+As mobile data and mobile applications keep growing, each of the different players in the ecosystem would have a different set of roles and responsibilities. Each player would be impacted in a different manner, and the approaches they would use to address this growth in mobile data would also be different.
+
+# 2.3 MOBILE DATA GROWTH
+
+Since much of this book deals with the issue of mobile data growth, it is worth looking at the nature of mobile data growth and the drivers behind the growth of mobile data. Several companies [1,2] study the characteristics of users of mobile as well as fixed access networks, and by combining the results of those studies, we can get an understanding of the nature of mobile data and its growth.
+
+To a large extent, the growth in mobile data has been caused by the uptake of Smartphones and tablets and by users switching to these devices instead of using their laptops or personal computers. In 2011, sites that were originally intended for users accessing the Internet via personal computers had about two thirds of their users accessing them from mobile devices [3]. Social networking sites have more than a third of their users accessing them from mobile devices, and the trend is similar for almost all other sites.
+
+Another major change resulting in an increase of user data has been the shifts in type of applications popular among different users. Several studies [4,5] track usage patterns among Internet users regularly. According to the data collected by several such studies, the predominant application on the Internet around 2000 was web browsing. On the other hand, the predominant application on the Internet in 2011 was real-time entertainment such as watching movies streamed from online services. The amount of data downloaded by a user when watching a half-hour of a streaming video is significantly larger than that of the same user surfing the web for the same
