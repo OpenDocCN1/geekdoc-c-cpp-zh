@@ -1,0 +1,356 @@
+level_changes:
+- line: 176
+  before: 2
+  after: 1
+- line: 771
+  before: 2
+  after: 1
+- line: 773
+  before: 3
+  after: 2
+- line: 4002
+  before: 2
+  after: 1
+- line: 6779
+  before: 2
+  after: 1
+- line: 6781
+  before: 3
+  after: 2
+- line: 12499
+  before: 2
+  after: 1
+- line: 12501
+  before: 3
+  after: 2
+- line: 13764
+  before: 2
+  after: 1
+- line: 13766
+  before: 3
+  after: 2
+- line: 8001
+  before: 1
+  after: 2
+- line: 10233
+  before: 1
+  after: 2
+- line: 8048
+  before: 1
+  after: 2
+text_changes:
+- line: 396
+  before: 12 ■ 第 3 章 Hello World：你的第一个 C# 程序
+  after: 第 3 章 Hello World：你的第一个 C# 程序
+- line: 464
+  before: 14 ■ 第 3 章 Hello World：你的第一个 C# 程序
+  after: 第 3 章 Hello World：你的第一个 C# 程序
+- line: 661
+  before: 4 注释
+  after: 第 4 章 注释
+- line: 792
+  before: '5'
+  after: 第 5 章
+- line: 2174
+  before: 10 决策
+  after: 第 10 章 决策
+- line: 3827
+  before: 第16章 值类型与引用类型
+  after: 第 16 章 值类型与引用类型
+- line: 8048
+  before: 31 模式匹配
+  after: 第 31 章 模式匹配
+- line: 13609
+  before: 338 第 48 章 调试你的代码
+  after: 第 48 章 调试你的代码
+- line: 14228
+  before: 358 术语表
+  after: 术语表
+- line: 14310
+  before: '**浮点数类型**'
+  after: 浮点数类型
+- line: 14314
+  before: '**框架类库**'
+  after: 框架类库
+- line: 14318
+  before: '**完全限定名称**'
+  after: 完全限定名称
+- line: 14322
+  before: '**函数**'
+  after: 函数
+- line: 14326
+  before: '**垃圾回收**'
+  after: 垃圾回收
+- line: 14330
+  before: '**泛型变体**'
+  after: 泛型变体
+- line: 14334
+  before: '**泛型**'
+  after: 泛型
+- line: 14338
+  before: '**全局命名空间**'
+  after: 全局命名空间
+- line: 14342
+  before: '**堆**'
+  after: 堆
+- line: 14346
+  before: '**十六进制**'
+  after: 十六进制
+- line: 14350
+  before: '**十六进制字面量**'
+  after: 十六进制字面量
+- line: 14354
+  before: '**IDE**'
+  after: IDE
+- line: 14358
+  before: '**IL**'
+  after: IL
+- line: 14362
+  before: '**隐式**'
+  after: 隐式
+- line: 14366
+  before: '**递增**'
+  after: 递增
+- line: 14370
+  before: '**索引器**'
+  after: 索引器
+- line: 14374
+  before: '**推断**'
+  after: 推断
+- line: 14378
+  before: '**继承**'
+  after: 继承
+- line: 14382
+  before: '**实例**'
+  after: 实例
+- line: 14386
+  before: '**接口**'
+  after: 接口
+- line: 14390
+  before: '**整数除法**'
+  after: 整数除法
+- line: 14394
+  before: '**整数类型**'
+  after: 整数类型
+- line: 14398
+  before: '**集成开发环境**'
+  after: 集成开发环境
+- line: 14402
+  before: '**IntelliSense**'
+  after: IntelliSense
+- line: 14406
+  before: '**内部**'
+  after: 内部
+- line: 14410
+  before: '**不变性**'
+  after: 不变性
+- line: 14414
+  before: '**不可变性**'
+  after: 不可变性
+- line: 14418
+  before: '**隐式类型局部变量**'
+  after: 隐式类型局部变量
+- line: 14422
+  before: '**实例变量**'
+  after: 实例变量
+- line: 14426
+  before: '**迭代器**'
+  after: 迭代器
+- line: 14430
+  before: '**交错数组**'
+  after: 交错数组
+- line: 14438
+  before: '**Java**'
+  after: Java
+- line: 14442
+  before: '**JIT 编译器**'
+  after: JIT 编译器
+- line: 14446
+  before: '**即时编译器**'
+  after: 即时编译器
+- line: 14450
+  before: '**关键字**'
+  after: 关键字
+- line: 14454
+  before: '**Lambda 表达式**'
+  after: Lambda 表达式
+- line: 14458
+  before: '**语言集成查询**'
+  after: 语言集成查询
+- line: 14462
+  before: '**左结合性**'
+  after: 左结合性
+- line: 14466
+  before: '**LINQ**'
+  after: LINQ
+- line: 14470
+  before: '**字面量**'
+  after: 字面量
+- line: 14474
+  before: '**局部函数**'
+  after: 局部函数
+- line: 14478
+  before: '**局部变量**'
+  after: 局部变量
+- line: 14482
+  before: '**循环**'
+  after: 循环
+- line: 14486
+  before: '**托管内存**'
+  after: 托管内存
+- line: 14490
+  before: '**成员**'
+  after: 成员
+- line: 14494
+  before: '**内存屏障**'
+  after: 内存屏障
+- line: 14498
+  before: '**方法**'
+  after: 方法
+- line: 14502
+  before: '**方法体**'
+  after: 方法体
+- line: 14506
+  before: '**方法调用**'
+  after: 方法调用
+- line: 14510
+  before: '**方法调用语法**'
+  after: 方法调用语法
+- line: 14514
+  before: '**方法实现**'
+  after: 方法实现
+- line: 14518
+  before: '**方法签名**'
+  after: 方法签名
+- line: 14522
+  before: '**互斥体**'
+  after: 互斥体
+- line: 14526
+  before: '**互斥**'
+  after: 互斥
+- line: 14530
+  before: '**命名参数**'
+  after: 命名参数
+- line: 14534
+  before: '**命名空间**'
+  after: 命名空间
+- line: 14538
+  before: '**名称冲突**'
+  after: 名称冲突
+- line: 14542
+  before: '**名称隐藏**'
+  after: 名称隐藏
+- line: 14546
+  before: '**NaN**'
+  after: NaN
+- line: 14550
+  before: '**嵌套**'
+  after: 嵌套
+- line: 14554
+  before: '**NuGet 包管理器**'
+  after: NuGet 包管理器
+- line: 14558
+  before: '**空引用**'
+  after: 空引用
+- line: 14562
+  before: '**可空类型**'
+  after: 可空类型
+- line: 14566
+  before: '**对象**'
+  after: 对象
+- line: 14570
+  before: '**面向对象编程**'
+  after: 面向对象编程
+- line: 14574
+  before: '**运算符**'
+  after: 运算符
+- line: 14578
+  before: '**运算符结合性**'
+  after: 运算符结合性
+- line: 14827
+  before: '**类型转换**'
+  after: 类型转换
+- line: 14831
+  before: '**类型推断**'
+  after: 类型推断
+- line: 14835
+  before: '**类型安全**'
+  after: 类型安全
+- line: 14839
+  before: '**一元运算符**'
+  after: 一元运算符
+- line: 14843
+  before: '**非检查上下文**'
+  after: 非检查上下文
+- line: 14847
+  before: '**下溢**'
+  after: 下溢
+- line: 14851
+  before: '**通用 Windows 平台**'
+  after: 通用 Windows 平台
+- line: 14855
+  before: '**不安全代码**'
+  after: 不安全代码
+- line: 14859
+  before: '**不安全上下文**'
+  after: 不安全上下文
+- line: 14863
+  before: '**无符号类型**'
+  after: 无符号类型
+- line: 14867
+  before: '**用户定义转换**'
+  after: 用户定义转换
+- line: 14871
+  before: '**using 指令**'
+  after: using 指令
+- line: 14875
+  before: '**using 语句**'
+  after: using 语句
+- line: 14879
+  before: '**值语义**'
+  after: 值语义
+- line: 14883
+  before: '**值类型**'
+  after: 值类型
+- line: 14887
+  before: '**ValueTuple**'
+  after: ValueTuple
+- line: 14891
+  before: '**变量**'
+  after: 变量
+- line: 14895
+  before: '**虚拟机**'
+  after: 虚拟机
+- line: 14899
+  before: '**虚方法**'
+  after: 虚方法
+- line: 14903
+  before: '**Visual Basic.NET**'
+  after: Visual Basic.NET
+- line: 14907
+  before: '**Visual C++**'
+  after: Visual C++
+- line: 14911
+  before: '**Visual Studio**'
+  after: Visual Studio
+- line: 14915
+  before: '**Visual Studio 2017 社区版**'
+  after: Visual Studio 2017 社区版
+- line: 14919
+  before: '**Visual Studio 2017 专业版**'
+  after: Visual Studio 2017 专业版
+- line: 14923
+  before: '**volatile 字段**'
+  after: volatile 字段
+- line: 14927
+  before: '**Windows 窗体**'
+  after: Windows 窗体
+- line: 14931
+  before: '**Windows Presentation Foundation**'
+  after: Windows Presentation Foundation
+- line: 14935
+  before: '**Xamarin**'
+  after: Xamarin
+- line: 14939
+  before: '**XML 文档注释**'
+  after: XML 文档注释
