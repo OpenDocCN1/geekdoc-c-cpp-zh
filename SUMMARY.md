@@ -2258,6 +2258,7 @@
 +   [慈悲之书：唤醒内心的指南](docs/the-compassion-book-teachings-for-awakening-the-heart/README.md)
 +   [Mac OS X El Capitan 初学者指南：（适用于 Macbook, Macbook Air, Macbook Pro, iMac, Mac Pro 和 Mac Mini）](docs/the-complete-beginners-guide-to-mac-os-x-el-capitan-for-macb/README.md)
 +   [C++ 编程完整指南](docs/the-complete-c-programming-guide/README.md)
++   [C 语言编程完全指南：概念、代码与项目](docs/the-complete-guide-to-c-programming-concepts-code-and-projec/README.md)
 +   [游戏音频完全指南：作曲家、音乐人、音效设计师及游戏开发者必备](docs/the-complete-guide-to-game-audio-for-composers-musicians-sou/README.md)
 +   [Android 应用开发入门指南：学习创建畅销 Android 应用的秘密与技能](docs/the-complete-idiots-guide-to-android-app-development-learn-t/README.md)
 +   [iPad 和 iPhone App 开发入门指南：将你的酷炫创意变为下一个热门 App](docs/the-complete-idiots-guide-to-ipad-and-iphone-app-development/README.md)

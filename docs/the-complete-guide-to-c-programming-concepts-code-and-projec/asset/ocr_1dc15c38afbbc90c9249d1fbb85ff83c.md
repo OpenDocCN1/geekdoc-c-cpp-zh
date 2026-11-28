@@ -1,0 +1,1 @@
+As a beginner project, it also serves as an introduction to game development and lays the foundation for building more complex games in the future. By adding enhancements such as an AI opponent, GUI, or multiplayer support, you can continue to improve and expand upon this project.
