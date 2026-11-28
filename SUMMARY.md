@@ -2239,6 +2239,7 @@
 +   [C++ 语言，第 4 版](docs/the-c-programming-language-4th-edition/README.md)
 +   [C++程序设计语言 第4版 练习](docs/the-c-programming-language-4th-edition---exercises/README.md)
 +   [C 语言语言，ANSI C](docs/the-c-programming-language-ansi-c/README.md)
++   [C# 编程语言（C# 4.0 覆盖版）（第4版）（Microsoft Windows 开发系列）](docs/the-c-programming-language-covering-c-40-4th-edition-microso/README.md)
 +   [C++ 语言，第四版（Jason Arnold's Library）](docs/the-c-programming-language-fourth-edition-jason-arnolds-libr/README.md)
 +   [C程序语言：第二版](docs/the-c-programming-language-second-edition/README.md)
 +   [C 程序设计语言：终极初学者指南](docs/the-c-programming-language-the-ultimate-beginners-guide/README.md)
