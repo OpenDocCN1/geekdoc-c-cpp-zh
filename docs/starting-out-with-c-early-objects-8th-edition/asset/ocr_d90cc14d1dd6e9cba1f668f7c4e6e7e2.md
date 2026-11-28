@@ -1,0 +1,11 @@
+# starting out with >>>
+
+# C++
+
+# EARLY OBJECTS
+
+# EIGHTH EDITION
+
+![](bbox=[0.095, 0.44, 0.905, 0.87])
+
+TONY GADDIS · JUDY WALTERS · GODFREY MUGANDA

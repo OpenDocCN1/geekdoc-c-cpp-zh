@@ -2173,6 +2173,7 @@
 +   [C++ 入门指南：早期对象，第 10 版](docs/starting-out-with-c-early-objects-10e/README.md)
 +   [C++ 入门指南：早期对象（第10版）](docs/starting-out-with-c-early-objects-10th-edition/README.md)
 +   [C++ 入门指南：早期对象 (第7版)](docs/starting-out-with-c-early-objects-7th-edition/README.md)
++   [C++ 入门指南：早期对象 (第8版)](docs/starting-out-with-c-early-objects-8th-edition/README.md)
 +   [C++ 入门指南：早期对象，全球版](docs/starting-out-with-c-early-objects-global-edition/README.md)
 +   [C++ 入门指南：从控制结构到对象](docs/starting-out-with-c-from-control-structures-through-objects/README.md)
 +   [C++ 入门指南：从控制结构到对象，附录 O：奇数复习题答案](docs/starting-out-with-c-from-control-structures-through-objects-/README.md)
