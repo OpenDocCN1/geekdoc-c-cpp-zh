@@ -2187,6 +2187,7 @@
 +   [Visual C# 2012 入门指南 (附 CD-Rom) (第3版)](docs/starting-out-with-visual-c-2012-with-cd-rom-3rd-edition/README.md)
 +   [Visual C# 2012 入门指南](docs/starting-out-with-visual-c-2012-with-cd-rom-global-edition/README.md)
 +   [Visual C# 入门指南（第4版）](docs/starting-out-with-visual-c-4th-edition/README.md)
++   [Visual C# 入门指南 全球版](docs/starting-out-with-visual-c-global-edition/README.md)
 +   [Stata 编程：参考手册：第 11 版](docs/stata-programming-reference-manual-release-11/README.md)
 +   [C++ 与 R 统计计算：设计与性能](docs/statistical-computing-in-c-and-r-design-and-performance-chap/README.md)
 +   [SAS 统计图形：图形模板语言和统计图形过程入门指南](docs/statistical-graphics-in-sas-an-introduction-to-the-graph-tem/README.md)
