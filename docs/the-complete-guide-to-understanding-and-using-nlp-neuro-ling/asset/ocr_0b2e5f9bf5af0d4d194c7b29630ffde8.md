@@ -1,0 +1,7 @@
++   • **Internal versus external:** People with an internal motivation filter ideas, values, and standards through their own individual standards. As you might expect, people with external motivation derive their feedback from external sources.
+
++   • **Options versus procedures:** The difference here is between actively seeking options and acting by the book. The short definition of this program might sound like the difference between possibility and process.
+
++   • **Global versus detail:** Like the word suggests, people who operate from global metaprograms prefer the big picture. These kinds of people look for the overall view and work from there, believing the details can be filled in once the general overview has been established. The opposite kind of metaprogram, detail, is motivated by smaller bits of information.
+
++   • **Introvert versus extrovert:** The terms have a slightly different connotation with NLP where the focus is not on the difference between having a shy or outgoing personality. Instead, the focus is on how your metaprogram leads you to restore your emotional energy. People who operate from an introvert metaprogram feel restored by alone time. Extroverts find their energy in the company of others.

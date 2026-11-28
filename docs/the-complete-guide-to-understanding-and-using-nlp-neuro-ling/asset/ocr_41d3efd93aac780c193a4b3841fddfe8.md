@@ -1,0 +1,7 @@
+her everything you see. Now, ask him or her to describe what he or she saw. How do the pictures compare?
+
+# Auditory submodalities may include pitch or volume
+
+Remember hearing a soft drink commercial at the height of summer. You probably remember the sound of ice cubes clinking in the glass, the sound of the fizzy drink being poured over the ice cubes, and finally a refreshed sounding “ahhhh.” You probably also heard words like ice cold, refreshing, and thirst quenching. Each of the words and sounds was designed to create appeal and interest in the drink. On hearing the sounds, many listeners probably imagined themselves enjoying an ice-cold drink and felt a sudden desire to enjoy the advertised drink because familiar sounds were associated with the pleasant experience of enjoying a cold drink on a hot summer day. Stepping into that remembered experience, assuming it was positive, created a desire to actually have the experience.
+
+You need not be an advertiser to successfully fine tune the auditory modality. Practice now with your favorite song, ocean waves, or chirping birds. Hear the sounds first at high and then low volume. Now, close and far away; change the pitch as you continue listening. Introduce a competing sound or imagine the sound is muffled. How did your experience of the sound change with fine tuning?

@@ -1,0 +1,7 @@
+tools in today's dynamic work environment is important for professionals of all levels. The value of applying NLP strategies is in the flexibility they offer for a variety of situations.
+
+# NLP for business communication
+
+NLP helps you become more self-aware. What difference does being self-aware make? It makes a pretty big one, actually. Self-awareness is what you have when you notice how you impact others and how people respond to you. Self-awareness is also about being in tune with yourself, knowing if your current state is most useful, knowing what emotional resources you need for a given situation, and understanding how things going on around you impact you.
+
+Many people without self-awareness in business often seem insensitive. Perhaps they are forceful but not responsive; they do not notice things like morale, cooperation, creativity, or productivity breaking down around them. In fact, many managers often fail to realize how much they rely on stoking fear in employees rather than building rapport with them. Instead, managers would do well to place less emphasis on evaluating performance and more on establishing chemistry and connection. Employees are more likely to perform better and remain in jobs longer when they feel liked and appreciated. Chemistry, another word for rapport, is important for making all employees good ones with outstanding performance. Self-awareness is important for creating rapport.

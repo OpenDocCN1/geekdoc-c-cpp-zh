@@ -1,0 +1,9 @@
+understanding and managing your own behavior and enjoying better relationships.
+
+# # Why NLP Is Not More Popular
+
+NLP training organizations have hurt themselves and the NLP field in an important way. They have had a long-time pattern of trying to “be all things to all people,” which is a turn off to corporate buyers and many individuals. NLP is applicable across many disciplines. A doctor or dentist can use it to help with pain and stress management during surgical procedures. A teacher can use it to create rapport in the classroom or to understand why a student may struggle with the coursework. Behavioral health professionals can utilize it to understand clients better and to help them make lasting behavioral changes. Business people can use it in a variety of ways. It is even used in spiritual circles. Put a teacher, a dentist, a corporate executive, a shaman, and a psychologist in the same study group — and well, you have to admit, that would look a little suspect to a corporate leader being asked to sign off on an educational reimbursement expense. Whether consciously or unconsciously, buyers ask, “With so many disparate professions mixed in the same class, will I truly get something that I can bring back to my environment?” The answer is yes, but it is not obvious.
+
+In addition, the name is off-putting: neuro-linguistic programming. Some people think, “No, thank you. I do not want to be programmed.” And the pattern names, such as “Core Transformation” and “Six-step Reframing” might be perfect for a psychotherapist but not for a corporate executive.
+
+It takes a leap of faith to fork out money for this training. NLP should be wildly popular. If people truly understood its benefits, NLP would be required education in many professions.

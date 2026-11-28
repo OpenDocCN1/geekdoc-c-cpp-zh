@@ -1,0 +1,7 @@
+sions because they use different metaprograms or rules for how that information is assigned meaning. Consider the following example: Susan and Lucy attend a knitting class where the instructor describes and demonstrates several kinds of stitches. Susan takes in each description and demonstration, she feels excited about all the possible stitches, and she chooses one she can begin working on. Lucy has a different experience. In fact, Lucy feels so overwhelmed by all the possible stitches that she cannot make a choice at all. In this example, both Susan and Lucy “see” what is possible, but each has different rules or metaprograms for how to think about and respond to so many choices.
+
+Metaprograms are to people what software programs are to computers. The programs use a set of rules to analyze data and drive actions. Recall the discussion about “away from versus toward” motivation direction? The “toward or away from” motivation direction is a strategy one chooses based on the information as processed in the metaprogram.
+
+# Mental Processes
+
+Your subconscious mind always takes in and sends out information. Your metaprogram determines how that information is used. The subconscious mind stores everything you are not consciously aware of. Some kinds of information, such as background noise, moves easily from your subconscious to your conscious mind; other information does not surface in your conscious awareness. Sometimes you only know this information is there because of how it
