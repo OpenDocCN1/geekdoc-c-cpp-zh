@@ -1,0 +1,12 @@
+# # BAYESIAN ESTIMATION AND TESTING
+
+Beginning with SAS 9.2, PROC LIFEREG can do a Bayesian analysis for any of the models discussed in this chapter. In a Bayesian analysis, the parameters of the model are treated as random variables rather than as fixed characteristics of the population. A prior distribution must be specified for these parameters. This is a probability distribution that incorporates any previous knowledge or beliefs about the parameters. The goal of the analysis is to produce the posterior distribution of the parameters. The posterior distribution is obtained by using Bayes’ theorem to combine the likelihood function of the data with the prior distribution. Once you have the posterior distribution for a particular parameter, the mean or median of that distribution can be used as a point estimate of the parameter, and appropriate percentiles of the distribution can be used as interval estimates. For a useful primer on Bayesian analysis in SAS, see the SAS/STAT 9.2 User’s Guide, “Introduction to Bayesian Analysis Procedures.”
+
++   A Bayesian approach has several attractions that are relevant here:
++   - Inferences are exact, in the sense that they do not rely on large-sample approximations, and thus may be more accurate for small samples.
++   - Information from prior research studies can be readily incorporated into the analysis.
++   - Comparison of non-nested models can be accomplished in a systematic framework.
+
+These advantages come with a major computational cost. The Markov Chain Monte Carlo (MCMC) methods used by PROC LIFEREG to simulate the posterior distribution are very intensive. For example, it took only about a tenth of a second on my laptop to estimate the log-normal model reported in Output 4.1. By contrast, a Bayesian analysis (with the default non-informative prior distributions) took more than 5 minutes.
+
+The other potential disadvantage of a Bayesian approach is the difficulty in coming up with suitable prior distributions for the parameters of the model. The default is to use non-informative priors that embody little or no information about the parameters. PROC LIFEREG uses uniform (constant) priors for the coefficients and a “just informative” gamma prior for the scale parameter. But if you use these defaults, results typically don’t differ much from conventional maximum likelihood estimation. In fact, for the exponential model (which has the scale parameter fixed at 1), the maximum likelihood estimator for the coefficients is simply the mode of

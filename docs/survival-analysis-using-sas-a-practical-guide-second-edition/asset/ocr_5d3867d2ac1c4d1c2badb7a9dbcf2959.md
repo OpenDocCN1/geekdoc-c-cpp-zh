@@ -1,0 +1,11 @@
+# PREFACE
+
+When the first edition of Survival Analysis Using SAS was published in 1995, my goal was to provide an accessible, data-based introduction to methods of survival analysis, one that focused on methods available in SAS and that also used SAS for the examples. The success of that book confirmed my belief that statistical methods are most effectively taught by showing researchers how to implement them with familiar software using real data.
+
+Of course, the downside of a software-based statistics text is that the software often changes more rapidly than the statistical methodology. In the 15 years that the first edition of the book has been in print, there have been so many changes to the features and syntax of SAS procedures for survival analysis that a new edition has been long overdue. Indeed, I have been working on this second edition for several years, but got partially sidetracked by a four-year term as department chair. So, it's a great relief that I no longer have to warn potential readers about out-of-date SAS code.
+
+Although the basic structure and content of the book remain the same, there are numerous small changes and several large changes. One global change is that all the figures use ODS Graphics. Here are the other major changes and additions:
+
++   Chapter 3, “Estimating and Comparing Survival Curves with PROC LIFETEST.” This chapter documents some major enhancements to the STRATA statement, which now offers several alternative tests for comparing survivor functions. It also allows for pairwise comparisons and for adjustment of p-values for multiple comparisons. In the first edition, I demonstrated the use of a macro called SMOOTH, which I had written to produce smoothed graphs of hazard function. That macro is no longer necessary, however, because the PLOTS option (combined with ODS Graphics) can now produce smoothed hazard functions using a variety of methods.
+
++   Chapter 4, “Estimating Parametric Regression Models with PROC LIFEREG.” This chapter now includes a section on the PROBPLOT command, which offers graphical methods to evaluate the fit of each model. The last section
