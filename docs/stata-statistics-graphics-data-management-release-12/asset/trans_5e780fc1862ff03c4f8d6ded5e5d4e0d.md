@@ -1,0 +1,223 @@
+
+
+- 特征根, [M-5] eigensystem()
+- _chardt() 函数, [M-5] chardt()
+- chideg() 函数, [M-5] chideg()
+- chi2() 函数, [M-5] chi2()
+- chi2tail() 函数, [M-5] chi2tail()
+- chns() 函数, [M-5] chns()
+- Choi, M.-D., [M-5] Hilbert
+- Cholesky A=L... [M-5] cholesky()
+- Cholesky 分解, [M-5] cholesky()
+- _cholesky() 函数, [M-5] cholesky()
+- cholesky() 函数, [M-5] cholesky()
+- _cholinv() 函数, [M-5] cholinv()
+- cholinv() 函数, [M-5] cholinv()
+- cholsolve() 函数, [M-5] cholsolve()
+- 类, [M-2] class
+- 类, 保存, [M-6] Glossary
+- classify() 函数, [M-5] class
+- 清除, [M-3] mata clear
+- clock() 函数, [M-5] date()
+- clock() 函数, [M-5] date()
+- c(log) 函数, [M-5] log()
+- c(log) 函数, [M-5] log()
+- c(old) 函数, [M-5] do()
+- c(old) 函数, [M-5] do()
+- c(old) 函数, [M-5] date()
+- c(old) 函数, [M-5] date()
+- _collate() 函数, [M-5] sort()
+- colmax() 函数, [M-5] minmax()
+- colmissing() 函数, [M-5] minmax()
+- colmin() 函数, [M-5] minmax()
+- colminmax() 函数, [M-5] minmax()
+- colmissing() 函数, [M-5] missing()
+- colmissing() 函数, [M-5] missing()
+- colnonmissing() 函数, [M-5] missing()
+- 冒号运算符, [M-2] op_colon, [M-6] Glossary
+- colsc() 函数, [M-5] row()
+- colsof() 函数, [M-5] matelib()
+- colshape() 函数, [M-5] rowshape()
+- colsum() 函数, [M-5] sum()
+- 列连接运算符, [M-2] op_join
+- 矩阵列, 选择, [M-5] select()
+- 列优先顺序, [M-6] Glossary
+- columns() 函数, [M-5] columns(), [M-6] Glossary
+- 组合函数, [M-5] combinatorial() 函数, [M-5] comb()
+- 注释, [M-2] comments
+- 交换矩阵, [M-5] knmatrix()
+- 复数, [M-2] declarations, [M-6] Glossary
+- conj() 函数, [M-5] conj()
+- 条件数, [M-5] cond(), [M-6] Glossary
+- 条件数, 行和列, [M-5] ...
+- 一致性, [M-2] void, [M-6] Glossary, 另请参见 c-conformability, p-conformability, 和 r-conformability
+- _cond() 函数, [M-5] cond()
+- conj() 函数, [M-5] conj()
+- 共轭, [M-5] conj(), [M-6] Glossary
+- 共轭转置, [M-2] op_transpose, [M-5] conj(), [M-6] Glossary
+- 常量, [M-2] class
+- 容器, [M-5] asarray()
+- convalue() 函数, [M-5] fft()
+- copysource, [M-1] source
+- Corr() 函数, [M-5] fft()
+- _corr() 函数, [M-5] corr()
+- corr() 函数, [M-5] corr()
+- corr() 函数, [M-5] corr() mean(), [M-5] fft()
+- correlation() 函数, [M-5] mean()
+- cos() 函数, [M-5] sin()
+- cosh() 函数, [M-5] sin()
+- cremat() 函数, [M-5] indexexternal()
+- cross() 函数, [M-5] cross()
+- cross() 函数, [M-5] cross(), [M-5] crossdev(), [M-5] spcross()
+- crossdev() 函数, [M-5] crossdev()
+- 三次自然样条, [M-5] spline3()
+- cypernuate() 函数, [M-5] cypernuate()
+- cypernuatesetup() 函数, [M-5] cypernuate()
+
+## D
+
+- 数据矩阵, [M-5] st_data(), [M-5] st_view(), [M-6] Glossary
+- 数据已更改, [M-5] st_updaten()
+- date() 函数, [M-5] date()
+- date() 函数, [M-5] date()
+- 日期函数, [M-5] date()
+- david 函数, [M-5] date()
+- Davison, W. C., [M-5] optimizer()
+- Davison-Fletcher-Powell 方法, [M-5] moptimize(), [M-5] optimize()
+- day() 函数, [M-5] date()
+- dcorr() 函数, [M-5] correlations(), [M-6] Glossary
+- 分解, [M-5] cholesky(), [M-5] fullsvd(), [M-5] gessenberg(), [M-5] schurd(), [M-5] hessenberg(), [M-5] lud(), [M-5] qrd(), [M-5] schurd(), [M-5] svd()
+- decrement() 函数, [M-5] fft()
+- decrement() 函数, [M-5] op_increment
+- 递减, [M-6] Glossary
+- 删除, [M-5] unlink()
+- #delimit, [M-2] semicolons
+- Demmel, J., [M-1] LAPACK, [M-5] lapack()
+- 密度函数, [M-5] normal()
+- 导数, [M-6] Glossary
+- 解引用, [M-2] ftof, [M-2] pointers
+- _deriv() 函数, [M-5] deriv()
+- deriv() 函数, [M-5] deriv()
+- 导数, [M-5] deriv()
+- deriv_init() 函数, [M-5] deriv()
+- deriv_init_*() 函数, [M-5] deriv()
+- deriv_query() 函数, [M-5] deriv()
+- deriv_setup() 函数, [M-5] deriv()
+- 描述, [M-3] mata describe
+- 描述矩阵, [M-5] descriptmatrix(), [M-5] k()
+- designmatrix() 函数, [M-5] designmatrix()
+- destroy() 类函数, [M-2] class
+- 析构函数, [M-2] class
+- det() 函数, [M-5] det()
+- 矩阵行列式, [M-5] det()
+- detriangular() 函数, [M-5] det()
+- 偏差交叉积, [M-5] crossdev(), [M-5] Glossary
+- dgammapda() 函数, [M-5] normal()
+- dgammapdada() 函数, [M-5] normal()
+- dgammapdadd() 函数, [M-5] normal()
+- dgammapdrd() 函数, [M-5] normal()
+- dgammapdrdd() 函数, [M-5] normal()
+- dhas() 函数, [M-5] date()
+- _dlag() 函数, [M-5] dlag()
+- dlag() 函数, [M-5] dlag()
+- diag() 函数, [M-5] diag()
+- diagcnt() 函数, [M-5] diagcnt()
+- diagonal() [M-5] diagonal(), [M-6] Glossary
+- diagonal() 函数, [M-5] diagonal()
+- 对角矩阵, [M-5] diag(), [M-5] diag(), [M-5] Glossary, [M-5] ediagonal(), [M-6] Glossary
+- 字典, [M-5] asarray()
+- 微分, [M-5] deriv()
+- dgamma() 函数, [M-5] factorial()
+- dir() 函数, [M-5] dir()
+- 目录 [M-5] chdir(), [M-5] dir(), [M-5] mkdir()
+- direxists() 函数, [M-5] direxists()
+- direxternal() 函数, [M-5] direxternal()
+- 显示
+  - 作为错误, [M-5] display(), [M-5] errprintf()
+  - 作为文本, 作为结果, 等等, [M-5] display()
+- display() 函数, [M-5] display()
+- display(format) 函数, [M-5] display()
+- displayflush() 函数, [M-5] displayflush()
+- displayfunctions() 函数, [M-5] normal()
+- 除法, [M-2] op_arith, [M-2] op_colon
+- Matrix() 函数, [M-5] Dmatrix
+- do ... while, [M-2] do, [M-2] continue, [M-2] break
+- doc() 函数, [M-5] date()
+- doc*() 函数, [M-5] date()
+- docf() 函数, [M-5] date()
+- dofn() 函数, [M-5] date()
+- dof() 函数, [M-5] date()
+- dofn() 函数, [M-5] date()
+- dof() 函数, [M-5] date()
+- dofn() 函数, [M-5] date()
+- dof() 函数, [M-5] date()
+- DoF() 函数, [M-5] date()
+- DoF() J. J., [M-5] LAPACK, [M-5] lapack()
+- doy() 函数, [M-5] date()
+- doy() 函数, [M-5] date()
+- 删除, [M-5] mata drop
+- dsign() 函数, [M-5] dsign(), [M-5] sign()
+- Du Croz, J., [M-1] LAPACK, [M-5] lapack()
+- dunntestpost() 函数, [M-5] normal()
+- 复制矩阵, [M-5] Dmatrix()
+- 二元运算, [M-2] syntax, [M-6] Glossary
+
+## E
+
+- e() 函数, [M-5] e()
+- _edmissing() 函数, [M-5] edmissing()
+- edmissing() 函数, [M-5] edmissing()
+- _editoin() 函数, [M-5] editoin()
+- _editoin() 函数, [M-5] editoin()
+- _editoint() 函数, [M-5] editoint()
+- _editoint() 函数, [M-5] editoint()
+- _editoinzero() 函数, [M-5] editoinzero()
+- _editozero() 函数, [M-5] editozero()
+- _editozero() 函数, [M-5] editozero()
+- _editozerol() 函数, [M-5] editozero()
+- editozero() 函数, [M-5] editozero()
+- editozero() 函数, [M-5] editozero()
+- editozero() 函数, [M-5] editozero()
+- editozero() 函数, [M-5] editozero()
+- editozero() 函数, [M-5] editozero()
+- editozero() 函数, [M-5] editozero()
+- editozero() 函数, [M-5] editozero()
+- _eigen() 函数, [M-5] eigensystem()
+- _eigensystem() 函数, [M-5] eigensystem()
+- _eigensystem() 函数, [M-5] eigensystem()
+- eigenvalues() 函数, [M-5] eigensystem()
+- [M-5] eigensystem() 函数, [M-5] eigensystemselect()
+- eigensystemselect() 函数, [M-5] eigensystemselect()
+- eigenvalues(), [M-5] eigensystem(), [M-6] Glossary
+- eigenvalues() 函数, [M-5] eigensystem()
+- _eigenvalues() 函数, [M-5] eigensystem()
+- 特征向量, [M-5] eigensystem(), [M-6] Glossary
+- 消元矩阵, [M-5] Lmatrix
+- 元素类型, [M-2] declarations, [M-6] Glossary
+- eLtype() 函数, [M-5] eltype
+- 结束, [M-2] function
+- _epolon() 函数, [M-5] epolon(), [M-6] Glossary
+- _epolon() 函数, [M-5] epolon()
+- equilibration(), [M-5] equilr()
+- _equilr() 函数, [M-5] equilr()
+- _equilrc() 函数, [M-5] equilrc()
+- 错误, [M-2] errors
+- error() 函数, [M-5] error()
+- error() 函数, [M-5] error()
+- errprintf() 函数, [M-5] errprintf()
+- exit() 函数, [M-5] exit()
+- exp Mata, [M-5] Glossary
+- exp() 函数, [M-5] exp()
+- exp() 函数, [M-5] exp()
+- 幂运算, [M-5] exp, [M-5] matexpsym()
+- 表达式, [M-2] exp
+- 外部, [M-2] declarations
+- 外部, [M-2] declarations, [M-5] indexexternal(), [M-5] indexexternal(), [M-5] direxternal(), [M-6] Glossary
+- external() 函数, [M-5] external()
+- 提取对角线, [M-5] diagonal(), [M-5] diag()
+
+## F
+
+- F() 函数, [M-5] normal()
+- factorial() 函数, [M-5] factorial()
+
