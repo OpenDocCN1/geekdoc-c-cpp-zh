@@ -1,0 +1,360 @@
+
+- local variables, functions, 66-68
+- logical operators
+  - AND, 56
+  - NOT, 56-57
+  - OR, 56-57
+  - relational precedence, 57-58
+- long lines of code, 402
+- looping, 81
+- loops
+  - breaking out of, 83-84
+  - continuing to the next, 84-85
+  - do-while loops, 85-86
+  - for loops, 86-88
+    - advanced, 88
+    - C++, 338
+  - nested loops, 89-90
+  - while loops, 81-83
+- low-level design, simulating alarm systems, 346
+
+## M
+
+- machine language, 15
+- main() function, 23-25, 63
+- Mammal1.cpp, 235
+- Mammal2.cpp, 237-238
+- Mammal3.cpp, 239-240
+- Mammal4.cpp, 241-243
+
+- Mammal5.cpp, 246
+- Mammal6.cpp, 247
+- Mammal7.cpp, 249-250
+- Mammal8.cpp, 254-255
+- Mammal9.cpp, 255-257
+- Mammal10.cpp, 259-260
+- Mammal11.cpp, 261-263
+- Mammal12.cpp, 269-270
+- Mammal13.cpp, 271-272
+- manipulating data with pointers, 143-144
+- mathematical operators, 46
+- member data
+  - classes as, 129, 132-133
+  - heap, 158-159
+- member functions
+  - arrays of pointers to, 325-326
+  - const, 125-126, 163-164
+  - implementing, 116-118
+  - overloaded, 201-203
+  - pointers to, 322-325
+- member variables, 113-114
+- private versus public access, 115
+- MemberPointer.cpp, 322-325
+- members, 112
+- memory, 137
+  - heap, 146-148
+  - avoiding memory leaks, 150-151
+  - delete keyword, 148-150
+  - new keyword, 148
+  - heap. See heap
+  - multidimensional arrays, 103
+  - stack, 146-148
+  - avoiding memory leaks, 150-151
+  - delete keyword, 148-150
+  - new keyword, 148
+  - storing variables in, 30-31
+- memory leaks, avoiding, 150-151
+- message format, PostMaster, 353
+- methods
+  - base class method, hiding, 247-249
+  - base method, calling, 249-250
+  - virtual methods, implementing polymorphism, 253-257
+- MinGW, 7
+- mistakes, 390
+- modulus operator, 46
+- Morissette, Alanis, 229
+- Motto.cpp, 10, 19
+  - source code, 21-22
+- MFunction.cpp, 325-326
+
+- multidimensional arrays, 101-102
+  - initializing, 102-103
+  - memory, 103
+- MultTable program, 87
+- MultTable.cpp, 87
+
+## N
+
+- naming animals, 59
+- Nawrocki, Tom, 40
+- negative numbers, 59
+- nested loops, 89-90
+- new keyword, 148
+- NewGrader program, 55
+- NewGrader.cpp, 54
+- NewRectangle.cpp, 36
+- NewTricycle.cpp, 120
+- No. 1 pencils, 77
+- nodes, 289
+  - inserting, 297
+- non-pointers, 141
+- non-rooted hierarchies versus rooted hierarchies, 354-356
+- NOT operator, 56-57
+- NULL, 159
+- null pointer constants, 332-333
+- null pointers, 148, 174
+- null references, 174
+- numbers
+  - base 10, 410-412
+  - base 2, 412
+  - binary numbers, 412-414
+    - base 2, 412
+    - bits, 413
+    - bytes, 413
+    - gigabytes, 413
+  - hexadecimal numbers, 414-417
+  - KB, 413
+  - nybbles, 413
+  - nybbles, 413
+
+## O
+
+- object code, 16
+- object-oriented programming (OOP), 18, 122
+  - encapsulation, 18
+  - inheritance and reuse, 18
+  - polymorphism, 19
+- ObjectRef.cpp, 186-187
+- objects
+  - creating, 118-119
+  - creating on heap, 155
+  - defining, 114
+  - deleting, 118-119
+  - deleting from heap, 155-157
+  - initializing, 205
+  - linked lists as, 299-300
+  - on the heap, returning references to, 194-196
+  - references, 174
+  - returning references to, 193-194
+- Ohio College of Clowning Arts, 197
+- OOP (object-oriented programming), 18, 122
+  - encapsulation, 18
+  - inheritance and reuse, 18
+  - polymorphism, 19
+- operator overloading, 215-217
+  - addition operator, 220-222
+  - limitations, 222
+  - operator=(), 223-225
+  - postfix operator, 219-220
+  - writing increment methods, 217-218
+  - operator++() member function, 219
+  - operator=(), 223-225
+- operators, 45
+  - addition operator, overloading, 220-222
+  - assignment operators, 46
+  - combining, 47
+  - conversion operators, 225-227
+    - int(), 227-228
+  - decrement, 47
+  - dynamic cast, 273
+  - equality (==), 225
+  - increment, 47
+  - indirection operator, 142
+  - indirection (*), 142
+  - logical operators
+    - AND, 56
+    - NOT, 56-57
+    - OR, 56-57
+    - relational precedence, 57-58
+  - mathematical operators, 46
+  - pointers, 142
+  - postfix, 48-49
+    - overloading, 219-220
+  - precedence, 49-51
+  - prefix, 48-49
+  - relational, 51-52
+- OR operator, 56-57
+- organizing class declarations and function definitions, 126
+- overloaded member functions, 201-203
+  - default values, 210
+
+- overloading
+  - functions, 74-75
+  - inline functions, 75-76
+  - operators. See operator overloading
+  - versus overriding, 247
+- overriding
+  - functions, inheritance, 245-247
+  - versus overloading, 247
+
+## P-Q
+
+- parameterized List objects, declaring (templates), 374, 381
+- parameters, functions, 69-70
+  - default, 72-74
+- ParamList.cpp, 375-381
+- parentheses (), 51, 59, 157
+- passing
+  - arguments to base constructors, 241-245
+  - const pointers, 188-190
+  - function arguments by reference, 174-176
+  - passing by references, 185-188
+  - passing pointers to functions, 319-322
+- Path, editing, 8
+- peaks array, 97
+- pencils, No. 1, 77
+- photography, red eyes, 165
+- Pointer.cpp, 143
+- PointerCheck.cpp, 144
+- pointers, 137-140, 143
+  - accessing data members, 157-158
+  - addresses, 144-146
+  - const, 162-164
+    - passing, 188-190
+  - dangling pointers, 161-162
+  - to functions, 314-317
+    - arrays, 317-319
+  - indirection operators, 142
+  - manipulating data, 143-144
+  - to member functions, 322-325
+    - arrays, 325-326
+  - null, 148, 174
+  - owner of, 196
+  - passing to functions, 319-322
+  - reasons for using, 146
+  - references as alternatives, 191-192
+  - storing addresses, 140-142
+  - storing memory addresses, 161
+  - stray, 161-162
+  - swap(), 176-177
+  - this, 160-161
+  - typedefed with pointers to functions, 322
+  - when to use, 192
+  - wild, 141
+- PointerSwap.cpp, 176
+- PolyException.cpp, 397-400
+- polymorphism
+  - catching exceptions, 397-400
+  - implementing with virtual methods, 253-257
+  - object-oriented programming, 19
+  - virtual methods, 257
+- postfix operators, 48-49
+  - overloading, 219-220
+- PostMaster, 351
+  - 80/80 rule, 358-359
+  - APIs, 359-361
+  - design considerations, 361-362
+  - designing
+    - interfaces, 356-358
+  - PostMasterMessage class, 359
+  - dividing projects up, 352-353
+  - driver programs, 362-368
+  - initial class design, 353-354
+  - message format, 353
+  - programming in large groups, 361
+  - prototypes, building, 358
+  - rooted hierarchies versus non-rooted, 354-356
+- PostMaster Professional, 351
+- PostMasterMessage class, designing, 359
+- PostMasterMessage.cpp, 360-361
+- precedence, operators, 49-51
+- prefix operators, 48-49
+- preprocessor directives, 20-21
+- private versus protected, 236-238
+- private access versus public access, 115-116
+- problem space, 346
+- problems with single inheritance, 269-273
+- professional-quality code, writing
+  - access, 405
+  - braces, 401-402
+  - class definitions, 406
+  - comments, 404-405
+  - const, 406
+  - identifier names, 403-404
+  - include files, 406
+  - long lines, 402
+  - program text, 403
+  - spelling and capitalization of names, 404
+  - switch statements, 402
+- program text, code, 403
+- programming large groups, PostMaster, 361
+- programming languages, machine language, 15
+- programming styles, 16-18
+- programming
+  - build/buy question, 356
+  - creating, 10-11
+  - high-level, 346
+- protected versus private, 236-238
+- prototypes, building for PostMaster, 358
+- public access versus private access, 115-116
+
+- Reference.cpp, 170
+- Reference2.cpp, 171
+- references, 169
+  - address of operators, 171-173
+  - as alternatives to pointers, 191-192
+  - catching exceptions, 397-400
+  - creating, 170-171
+  - determining what can be referenced, 173-174
+  - implementing swap(), 177-178
+  - null references, 174
+  - passing by, 185-188
+  - passing function arguments, 174-176
+  - returning multiple values, 179-181
+  - returning to objects, 193-194
+  - returning to objects on the heap, 194-196
+  - returning values, 181-182
+  - when to use, 192
+- ReferenceSwap.cpp, 177
+- RefPasser.cpp, 191-192
+- relational operators, 51-52
+- relational precedence, 57-58
+- requirements, simulating alarm systems, 345
+
+- responsibilities, delegation of (linked lists), 291
+- return statements, 24
+- returning
+  - references to objects, 193-194
+  - references to objects on the heap, 194-196
+  - values by reference, 181-182
+- returning values from functions, 70-72
+- ReturnPointer program, 181
+- ReturnPointer.cpp, 179
+- ReturnRef.cpp, 193-194
+- ReturnReference.cpp, 181
+- returnType, 217
+- reuse, object-oriented programming, 18
+- rooted hierarchies versus non-rooted hierarchies, 354-356
+- Rudolph the Red-Nosed Reindeer, 265
+- runtime binding, 257
+
+## S
+
+- semicolon, 44
+- setSpeed() function, 125
+- shallow copies, 206
+- Shape.cpp, 273-275
+
+- Shape2.cpp, 277-280
+- signatures, 24
+  - functions, 245
+- signed short integers, 33
+- signed variables, 32
+- Silbo Gomero, 285
+- SimpleEvent.cpp, 348-350
+- simulations, 344
+- simulating alarm systems, 344
+  - adding more classes, 348
+  - analysis and requirements, 345
+  - conceptualization, 345
+  - designing classes, 347-348
+  - event loops, 348-350
+  - high-level and low-level design, 346
+- single inheritance, problems with, 269-273
+- singly linked lists, 290
+- sizeof(), 30
+- Sizer.cpp, 31
+- slash-star (/* ) comments, 22, 26
+- slicing virtual member functions, 259-261
+- solution space, 346
+- someFunc(), 265
