@@ -2252,6 +2252,7 @@
 +   [CERT Oracle Java 安全编码标准](docs/the-cert-oracle-secure-coding-standard-for-java/README.md)
 +   [聊天机器人谜团（Power Coders）](docs/the-chat-bot-mystery-power-coders/README.md)
 +   [快乐化学练习册：利用脑科学、营养学和正念心理学精髓克服抑郁（Harbinger 自助练习册系列）](docs/the-chemistry-of-joy-workbook-overcoming-depression-using-th/README.md)
++   [整洁程序员：专业程序员的行为准则](docs/the-clean-coder-a-code-of-conduct-for-professional-programme/README.md)
 +   [慈悲之书：唤醒内心的指南](docs/the-compassion-book-teachings-for-awakening-the-heart/README.md)
 +   [Mac OS X El Capitan 初学者指南：（适用于 Macbook, Macbook Air, Macbook Pro, iMac, Mac Pro 和 Mac Mini）](docs/the-complete-beginners-guide-to-mac-os-x-el-capitan-for-macb/README.md)
 +   [C++ 编程完整指南](docs/the-complete-c-programming-guide/README.md)
