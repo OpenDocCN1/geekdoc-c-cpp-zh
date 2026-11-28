@@ -2202,6 +2202,7 @@
 +   [结构钢设计：国际版](docs/structural-steel-design-international-edition/README.md)
 +   [C++ 结构化编程](docs/structured-programming-with-c/README.md)
 +   [C# 与 .Net Framework 编程学习指南](docs/studyguide-for-computing-with-c-and-the-net-framework-by-git/README.md)
++   [时变产能单机调度问题的迷因遗传编程代理模型应用](docs/surrogate-model-for-memetic-genetic-programming-with-applica/README.md)
 +   [SAS 生存分析实用指南（第二版）](docs/survival-analysis-using-sas-a-practical-guide-second-edition/README.md)
 +   [SwiftUI 入门指南（第2版）](docs/swiftui-apprentice-2nd-edition/README.md)
 +   [C 与 Unix 系统编程](docs/system-programming-with-c-and-unix/README.md)
