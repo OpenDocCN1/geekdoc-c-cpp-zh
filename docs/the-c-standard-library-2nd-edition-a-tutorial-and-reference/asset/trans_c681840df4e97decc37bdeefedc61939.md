@@ -1,0 +1,460 @@
+
+
+- algorithm (continued)
+  - mismatch() 546
+  - modifying 217, 509, 557, 568
+  - move() 561
+  - move_backward() 561
+  - multiple ranges 207
+  - mutating 511, 583
+  - next_permutation() 587
+  - none_of() 555
+  - nonmodifying 507, 524
+  - nth_element() 602
+  - numeric 515, 623
+  - overview 505
+  - partial_sort() 514, 599
+  - partial_sort_copy() 600
+  - partial_sum() 627, 630
+  - partition 592
+  - partition_copy() 594
+  - partition_point() 552
+  - pop_heap() 605, 606, 644
+  - prev_permutation() 587
+  - push_heap() 605, 606, 644
+  - random_shuffle() 589
+  - range predicates 550
+  - ranges 203
+  - relative to absolute values 516, 627
+  - remove() 575
+  - remove_copy() 577
+  - remove_copy_if() 577
+  - remove_if() 483, 575
+  - removing duplicates 578
+  - removing elements 218, 511, 575
+  - replace() 571
+  - replace_copy() 573
+  - replace_copy_if() 573
+  - replace_if() 571
+  - result 479
+  - reverse() 200, 583
+  - reverse_copy() 583
+  - rotate() 584
+  - rotate_copy() 585
+  - search() 534, 684
+  - searching elements 507, 528
+  - search_n() 531
+  - search_n_if() 533
+  - set_difference() 618
+  - set_intersection() 617
+  - set_symmetric_difference() 619
+  - set_union() 616
+  - shuffle() 589, 908
+  - sort() 200, 228, 512, 596
+  - sorted-ranges 608
+  - sort_heap() 514, 605, 606
+  - sorting 511, 596
+  - stable_partition() 592
+  - stable_sort() 514, 596
+  - suffix_copy 507
+  - suffix_if 507
+  - swap_ranges() 566
+  - transform() 225, 240, 563, 564, 684
+  - union elements 616
+  - unique 578
+  - unique_copy() 580
+  - unordered comparison 544
+  - upper_bound() 611
+  - user-defined 308, 468
+  - versus member functions 223
+- <algorithm> 59, 134, 136, 200, 505
+- algo_stuff.hpp 517
+- aliasing constructor
+  - for shared_ptrs 95
+- alias template 27, 1024
+- aligned_storage trait 131
+- aligned_union trait 131
+- alignment of trait 131
+- allocate()
+  - for allocators 1024
+- allocate_shared()
+  - for shared_ptrs 93
+- allocator 57, 1023
+  - ==, != 1024
+  - allocate() 1024
+  - construct() 1024
+  - deallocate() 1024
+  - default 57
+  - destroy() 1024
+  - get_allocator() 1024
+  - user-defined 1024
+- uses_allocator trait 128
+- value_type 1026
+
+- allocator_arg 977
+- allocator_type
+  - for containers 430
+  - for strings 715
+- all_of()
+  - algorithm 555
+- alnum
+  - for ctype_base 894
+- alpha
+  - for ctype_base 894
+- already_connected 46
+- always_noconv()
+  - for codecvt facets 898
+- amortized complexity 10
+- antisymmetric 315
+- any_of()
+  - algorithm 555
+- app stream flag 796
+  - for string streams 806
+- append()
+  - for strings 674, 702, 703
+- arg()
+  - for complex 931, 938
+- argc 37, 797
+- argument-dependent lookup 677, 812
+- argument_list_too_long 46
+- argument_out_of_domain 46
+- argv 37, 797
+- array
+  - ++, -- for iterators 440
+  - and range-based for loops 18
+  - associative 185, 343, 374
+  - as STL container 261, 267, 270, 278, 386
+  - see array
+  - see vector
+  - begin() and end() 257, 386
+  - fill() 407
+  - traits 130
+- array 171, 261, 268
+  - see container
+  - = 265
+  - ==, != 264
+  - <, <=, >, >= 264
+  - [] 265
+  - as C-style array 267
+  - at() 265
+  - back() 265
+  - begin() 266
+  - cbegin() 266
+  - cend() 266
+  - constructor 263, 264
+  - continuity of elements 267
+  - crbegin() 266
+  - crend() 266
+  - data() 267
+  - destructor 263
+  - element access 265
+  - empty() 264
+  - end() 266
+  - exception handling 268
+  - fill() 265
+  - front() 265
+  - get() 268
+  - header file 261
+  - initialization 262
+  - iterators 266
+  - max_size() 264
+  - move semantics 263
+  - rbegin() 266
+  - rend() 266
+  - size() 264
+  - swap() 263, 265
+  - tuple interface 268
+  - zero sized 263
+- <array> 261
+- ASCII 851
+- asctime() 154, 158
+- as-if rule 983
+- asin()
+  - for complex 935, 940
+  - global function 941
+- asinh()
+  - for complex 935, 940
+  - global function 941
+- assign()
+  - for char_traits 854
+  - for containers 407
+  - for deques 287
+  - for forward lists 303
+  - for lists 293
+  - for strings 673, 700, 701
+  - for vectors 274
+
+- assignable 244
+- assignment
+  - see = 21
+  - move semantics 21
+- associative array 185
+  - with map 343, 346
+  - with unordered map 185, 374
+- associative container 167, 177
+  - modifying access 221
+  - order of duplicates 180
+  - sorting criterion 232, 393
+  - terminology 168
+  - unordered
+    - see unordered container
+- user-defined inserter 471
+- async() 946, 947, 974
+  - and exceptions 951
+  - arguments 958
+  - launch policy 951, 974
+  - polling 954
+- async launch policy 951, 974
+- at()
+  - for arrays 265, 408
+  - for containers 408
+  - for deques 286, 408
+  - for maps 186, 343, 408
+  - for strings 671, 699
+  - for unordered maps 186, 374, 408
+  - for vectors 274, 408
+- atan()
+  - for complex 935, 940
+  - global function 941
+- atan2()
+  - global function 941
+- atanh()
+  - for complex 935, 940
+  - global function 941
+- ate stream flag 796
+- atexit() 162
+  - for string streams 806
+- concurrency 56
+- atomic
+  - &=, |=, ^= 1016
+  - ++, -- 1016
+  - +=, -= 1016
+  - CAS operations 1018
+  - compare_exchange_strong() 1016
+  - compare_exchange_weak() 1016
+  - exchange() 1016
+  - fetch_add() 1016
+  - fetch_and() 1016
+  - fetch_or() 1016
+  - fetch_sub() 1016
+  - fetch_xor() 1016
+  - for shared_ptrs 96
+  - is_lock_free() 1016
+  - load() 1012, 1016
+  - low-level interface 1019
+  - memory order 1016, 1020
+  - store() 1012, 1016
+  - versus mutexes 1012
+- <atomic> 1013, 1016
+- atomic_bool 1019
+- atomic_exchange() 1013
+  - for shared_ptrs 97
+- atomic_init() 1019
+- atomic_int 1019
+- atomic_is_lock_free() 1013
+  - for shared_ptrs 97
+- atomic_load() 1012
+  - for shared_ptrs 97
+- atomics 1012
+- atomic_store() 1013
+  - for shared_ptrs 97
+- at_quick_exit() 162
+- concurrency 56
+- atto ratio unit 142
+- auto 14, 192
+- auto_ptr 113
+- awk regex grammar 733, 739
+
+### B
+
+- back()
+  - for arrays 265
+  - for containers 409
+  - for deques 286
+  - for lists 293
+  - for queues 648
+  - for strings 671, 699
+  - for vectors 274
+- back_inserter 211, 212, 455
+
+- backward compatibility 9
+- bad()
+  - for streams 759
+- bad_address 46
+- bad_alloc 41, 43
+- bad_array_new_length 41
+- badbit 758
+- bad_cast 41, 42, 43
+- bad_exception 41, 42
+- bad_file_descriptor 46
+- bad_function_call 41, 44, 133
+- bad_message 46
+- bad_typeid 41, 42
+- bad_weak_ptr 41, 44, 89
+- base() 452
+- basefield 785
+- basic_regex grammar 733, 739
+- basic_filebuf 791, 824
+- basic_fstream 791
+- basic_ifstream 791
+- basic_ios 748
+- basic_istream 748
+  - see input stream
+- basic_istringstream 802
+- basic_ofstream 791
+- basic_ostream 748
+  - see output stream
+- basic_ostringstream 802
+- basic_regex<> 719
+- basic_streambuf 748, 832
+  - see input buffer, output buffer
+- basic_string 655
+  - see string
+- basic_stringbuf 802
+- basic_stringstream 802
+- before_begin()
+  - for forward lists 304, 307, 312, 423
+- beg stream position 800
+- begin()
+  - as global function 386
+  - for arrays 266
+  - for buckets 374, 380, 429
+  - for containers 189, 256, 410
+  - for C-style arrays 257, 386
+  - for deques 286
+  - for forward lists 304
+  - for initializer lists 18
+  - for lists 294
+  - for maps and multimaps 337
+  - for match results 723
+  - for sets and multisets 321
+  - for strings 684, 714
+  - for unordered containers 369, 429
+  - for vectors 276
+- bernoulli_distribution 917, 921
+- bibliography 1031
+- bidirectional iterator 198, 437
+  - advance() 441
+  - distance() 445
+  - next() 443
+  - prev() 443
+- bidirectional_iterator_tag 466
+- Big-O notation 10
+- binary stream flag 796
+- binary_function 497
+- binary numeric representation 652
+- binary predicate 228
+- binary_search()
+  - algorithm 608
+- bind() 242, 487, 488, 496
+  - and pointers 493
+  - and references 491
+  - for data members 494
+  - versus lambdas 499
+- bind_dist() 243, 497
+- bind2nd() 241, 243, 497, 525
+- binder 241, 487
+  - deprecated 497
+- binomial_distribution 917, 922
+- bit_and<> 486
+- bitfield
+  - and concurrency 982
+  - bitfield with dynamic size 281
+    - see vector<bool>
+  - bitfield with static size 650
+    - see bitset
+- bit_or<> 486
+- bitset 650, 651
+  - << 652
+
+- bitset (continued)
+  - binary numeric representation 652
+  - header file 650
+  - to_string() 652
+  - to_ullong() 652
+- <bitset> 650
+- bit_xor<> 486
+- blank
+  - for ctype_base 894
+- bool
+  - input 781
+  - I/O 755
+  - numeric limits 116
+  - output 781
+- bool()
+  - for exceptions 49
+  - for streams 760
+  - for unique_ptrs 100, 111
+  - for shared_ptrs 94
+- boolalpha manipulator 781
+- boolalpha stream flag 781
+- Boolean conditions
+  - in loops 760
+  - of streams 760
+- Boolean vector 281
+- broken_pipe 46
+- broken_promise 47
+- bucket() 374
+  - for unordered containers 429
+- bucket_count() 374
+  - for unordered containers 362, 380, 429
+- bucket interface 429
+  - for unordered containers 374
+- bucket_size() 374
+  - for unordered containers 429
+- byte order mark 851
+
+### C
+
+- "C" locale 861
+- C++
+  - C++03 7, 193, 202
+  - C++0x 7
+  - C++11 7
+  - C++98 7, 193, 202
+- __cplusplus 9
+  - history 7
+  - TR1 7
+- callable object 54, 958
+- callback
+  - for streams 817
+- call_once() 1000
+- capacity()
+  - for strings 427, 670, 696
+  - for vectors 270, 273, 427
+- capture group
+  - for regular expressions 719
+- capture of lambdas 28, 29
+- carry 261
+- case-insensitive search 732
+- CAS operations
+  - for atomics 1018
+- catalog
+  - for message_base 905
+- category
+  - of container iterators 410
+  - of iterators 198, 433, 469
+- category()
+  - for exceptions 49
+- cauchy_distribution 917, 923
+- cbefore_begin()
+  - for forward lists 304, 423
+- cbegin() 192
+  - for arrays 266
+  - for buckets 374, 429
+  - for containers 256, 410
+  - for deques 286
+  - for forward lists 304
+  - for lists 294
+  - for maps and multimaps 337
+  - for match results 723
+  - for sets and multisets 321
+  - for strings 684, 714
+  - for unordered containers 369, 429
+  - for vectors 276
+- <ctype> 896
+- ceil()
+  - global function 941
+- cend() 192
+  - for arrays 266
+

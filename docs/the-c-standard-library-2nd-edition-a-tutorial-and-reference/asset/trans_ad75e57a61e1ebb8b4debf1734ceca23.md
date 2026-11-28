@@ -1,0 +1,447 @@
+
+事件 817
+事件回调 817
+exa 比率单位 142
+示例代码
+  辅助函数 517
+- 异常 41
+  - bad_alloc 41
+  - bad_array_new_length 41
+  - bad_cast 41
+  - bad_exception 41
+  - bad_function_call 41, 133
+  - bad_typeid 41
+  - bad_weak_ptr 41
+  - 类 41
+  - code() 48
+  - current_exception() 52, 971
+  - 派生 54
+  - domain_error 41
+  - error_category 49
+  - error_code 48, 49
+  - exception_ptr 971
+  - failure 41, 45, 763
+  - 用于正则表达式 735
+  - future_error 41, 45
+  - 头文件 44
+  - invalid_argument 41
+  - ios_base::failure 41, 45, 763
+  - length_error 41
+  - logic_error 41
+  - 成员 44
+  - noexcept 24
+  - out_of_range 41
+  - overflow_error 41
+  - range_error 41
+  - rethrow_exception() 52, 971
+  - runtime_error 41
+  - 安全 248
+  - 规范 24, 25, 42
+  - system_error 41, 45
+  - underflow_error 41
+  - 用户定义 53, 635
+  - what() 45, 52
+- 异常 41
+- 参见异常
+
+- <exception> 41, 42, 971
+- 异常处理 41
+  - 用于数组 268
+  - 用于双端队列 288
+  - 用于前向列表 311
+  - 用于列表 296
+  - 用于映射和多重映射 345
+  - 用于集合和多重集合 325
+  - 用于无序容器 375
+  - 用于向量 278
+  - 在 STL 中 248
+  - unique_ptr 98
+- exception_ptr 52, 971
+- exceptions()
+  - 用于流 762
+- exchange()
+  - 用于原子类型 1016
+- executable_format_error 46
+- _Exit() 162
+- exit() 162
+- EXIT_FAILURE 162
+- EXIT_SUCCESS 162
+- exp()
+  - 用于复数 935, 939
+  - 全局函数 941
+- exploded()
+  - 用于 shared_ptr 97
+- explicit
+  - 和初始化列表 16, 72
+- exponential_distribution 917, 922
+- 扩展正则表达式语法 733, 739
+- 扩展 STL 250
+- 扩展特性 131
+- 提取器
+  - 用于流 745, 753
+- extreme_value_distribution 917, 923
+
+### F
+- fabs()
+  - 全局函数 941
+- facet 864, 869
+  - 类别 865
+  - codecvt 897
+  - codecvt_base 898
+  - collate 904
+  - ctype 891
+    - 用于字符分类 891
+    - 用于字符编码转换 897
+    - 用于日期格式化 884
+    - 用于国际化消息 905
+    - 用于货币格式化 874
+    - 用于数值格式化 870
+    - 用于字符串排序 904
+    - 用于时间格式化 884
+  - id 869
+  - messages 905
+  - money_base 877
+  - money_get 881
+  - moneypunct 874
+  - money_put 879
+  - num_get 873
+  - numpunct 870
+  - num_put 871
+  - 概述 865
+  - time_get 887
+  - time_put 884
+- fail()
+  - 用于流 759
+- failbit 758
+- failed()
+  - 用于 ostreambuf_iterator 829
+- failure 41, 45, 763
+- filename()
+  - 用于 numpunct 方面 870
+- false_type 125, 142
+- femto 比率单位 142
+- fetch_add()
+  - 用于原子类型 1016
+- fetch_and()
+  - 用于原子类型 1016
+- fetch_or()
+  - 用于原子类型 1016
+- fetch_sub()
+  - 用于原子类型 1016
+- fetch_xor()
+  - 用于原子类型 1016
+- 字段宽度 781
+- 文件
+  - 访问 791, 793
+  - 打开 791
+  - 定位 799
+  - 读写 824
+- filebuf 791, 824
+- 文件描述符 801, 835
+- file_exists 46
+- filename_too_long 46
+- 文件流 791
+  - 作为返回值 795
+  - 类层次结构 791
+  - 构造函数 794
+  - 移动语义 795
+- file_too_large 46
+- fill()
+  - 算法 568
+  - 用于数组 265, 407
+  - 用于流 782
+- 填充字符 781
+- fill_n()
+  - 算法 568
+- 过滤器 761, 772
+- find()
+  - 算法 200, 528
+  - 查找子串 205
+  - 用于 char_traits 689, 854
+  - 用于容器 405
+  - 用于映射和多重映射 335
+  - 用于多重集合 327
+  - 用于集合 325
+  - 用于集合和多重集合 319
+  - 用于字符串 708, 709
+  - 用于无序容器 368, 373
+  - 用于无序集合 375
+  - 用于无序集合和多重集合 377
+  - 返回值 205
+- find_before() 308
+- find_before_if() 308
+- find_end()
+  - 算法 537
+- find_first_not_of()
+  - 用于字符串 709, 710
+- find_first_of()
+  - 算法 538
+  - 用于字符串 709, 710
+- find_if()
+  - 算法 226, 350, 528
+- find_if_not()
+  - 算法 528
+- 查找算法 507, 528
+- find_last_not_of()
+  - 用于字符串 710, 711
+- find_last_of()
+  - 用于字符串 710, 711
+- 查找限制 529
+- first
+  - 用于 pair 61
+- first_type
+  - 用于 pair 60
+- fisher_f_distribution 917, 924
+- fixed 操纵符 788
+- fixed 流标志 787
+- 标志
+  - 用于流 934
+- flags()
+  - 用于流 779, 780
+- flip()
+  - 用于 vector<bool>::reference 281, 282
+- float
+  - I/O 格式 787
+  - 数值极限 116
+- float_denorm_style 119
+- floatfield 787
+- <float.h> 115, 116
+- float_round_style 119
+- floor()
+  - 全局函数 941
+- flush() 947
+  - 用于输出流 771
+- flush 操纵符 746, 774, 846
+- fmod()
+  - 全局函数 941
+- for 193
+- 基于范围 17
+- for_each() 519
+  - 算法 482
+  - 和映射 345
+  - 返回值 482
+  - 与 transform() 对比 509
+- format_default 正则常量 733
+- format_first_only 正则常量 730, 733
+- 格式标志 779
+- format_no_copy 正则常量 730, 733
+- format_sed 正则常量 730, 733
+- 格式化 I/O 779
+- 格式化
+  - bool 格式化 755, 781
+  - 浮点值格式化 787
+- 正向迭代器 198, 436
+  - advance() 441
+  - distance() 445
+  - next 443
+  - 向前步进 441
+- forward_iterator_tag 466
+- forward_list 175, 300, 312
+  - 参见容器
+  - = 303
+  - ==, != 303
+  - <, <=, >, >= 303
+  - assign() 303
+  - before_begin() 304, 307, 312, 423
+  - begin() 304
+  - cbefore_begin() 304, 423
+  - cbegin() 304
+  - cend() 304
+  - clear() 306
+  - 构造函数 302
+  - 析构函数 302
+  - 元素访问 304
+  - emplace_after() 306, 424
+  - emplace_front() 306
+  - empty() 303
+  - end() 304
+  - erase_after() 306, 312, 425
+  - 异常处理 311
+  - front() 304
+  - 头文件 300
+  - insert_after() 306, 312, 423, 424
+  - 迭代器 304
+  - max_size() 303
+  - merge() 310, 312
+  - pop_front() 306
+  - push_front() 306, 312
+  - remove() 305, 306
+  - remove_if() 305, 306
+  - resize() 306
+  - reserve() 310
+  - size() 301
+  - sort() 310, 312
+  - 特殊成员函数 420
+  - splice_after() 309, 310, 425, 426
+  - swap() 303
+  - unique() 310, 312
+  - 有效列表 300
+- <forward_list> 300
+- fpos 799
+- frac_digits()
+  - 用于 moneypunct 方面 874
+- 分数运算 140
+- freeze() 808, 809
+- frexp()
+  - 全局函数 941
+- from_bytes() 用于 wstring_convert<> 901
+- from_time_t()
+  - 用于 system_clock 158
+- front()
+  - 用于数组 265
+  - 用于容器适配器 648
+  - 用于容器 409
+  - 用于双端队列 286
+  - 用于前向列表 304
+  - 用于列表 293
+  - 用于字符串 671, 699
+  - 用于向量 274
+- front_inserter() 211, 212, 455, 457
+- fstream 791
+  - 参见文件流
+- <fstream> 791
+- 函数
+  - 作为参数 224
+  - 作为排序标准 228
+- 函数 31, 133
+- 函数适配器 241, 487
+  - 参见函数对象
+  - 已弃用 497
+- <functional> 44, 66, 70, 132, 133, 240, 356, 364, 486, 505
+- 函数组合 243, 487
+- function_not_supported 46
+- 函数对象 233, 351, 475
+  - 作为排序标准 476
+  - bind() 487, 496
+  - bind1st() 497
+  - bind2nd() 497
+  - bit_and<>() 486
+  - bit_or<>() 486
+  - bit_xor<>() 486
+  - 按引用 480
+  - divides<>() 486
+  - equal_to<>() 486
+  - greater<>() 486
+  - greater_equal<>() 486
+  - 头文件 486
+  - less<>() 486
+  - less_equal<>() 486
+  - logical_and<>() 486
+  - logical_not<>() 486
+  - logical_or<>() 486
+  - mem_fn() 487
+  - mem_fun() 497
+  - mem_fun_ref() 497
+  - minus<>() 486
+  - modulus<>() 486
+  - multiplies<>() 486
+  - negate<>() 486
+  - not1() 487, 497
+  - not2() 487, 497
+  - not_equal_to<>() 486
+  - plus<>() 486
+  - 预定义 239, 486
+  - ptr_fun() 497
+  - 状态 478, 485
+  - 用户定义 495
+  - 与 lambda 表达式对比 483, 500, 504
+- 函数模板 27
+- 函数对象 233, 475
+  - 参见函数对象
+- future 947, 975
+  - 构造函数 975
+  - 析构函数 975
+  - 错误类别 50
+  - get() 947, 975
+  - share() 975
+  - shared 960, 976
+  - valid() 975
+  - wait() 953, 975
+  - wait_for() 953, 975
+  - wait_until() 953, 975
+- <future> 43, 950, 970, 972
+- future_already_retrieved 47
+- future_category() 50
+- future_errc 45
+- future_error 41, 43, 45
+  - code 48
+  - 错误代码 47
+- future_status 954
+- future 与 shared_future 对比 963
+
+### G
+- gamma_distribution 917, 922
+- gcount()
+  - 用于输入流 769
+- 通用插入迭代器 458
+- generate()
+  - 算法 478, 569
+- generate_header 900
+- generate_n()
+  - 算法 478, 569
+- 通用
+  - 错误类别 50
+- generic_category() 50
+- geometric_distribution 917, 922
+- get()
+  - 用于 reference_wrapper 391
+  - 用于 shared_ptr 94
+  - 用于数组 268
+  - 用于 future 947, 975
+  - 用于输入流 768, 772, 793
+  - 用于 messages 方面 905
+  - 用于 money_get 方面 881
+  - 用于 num_get 方面 873
+  - 用于 pair 61
+  - 用于 shared future 976
+  - 用于 time_get 方面 888
+  - 用于 tuple 74
+  - 用于 unique_ptr 111
+- get_allocator() 1024
+  - 用于容器 430
+  - 用于字符串 715
+- get_buffer 839
+  - 迭代器 830
+- get_date()
+  - 用于 time_get 方面 888
+- get_deleter()
+  - 用于 shared_ptr 94
+  - 用于 unique_ptr 111
+- getenv()
+  - 并发 56
+- getfuture()
+  - 用于 packaged_task 972
+  - 用于 packaged_task 977
+  - 用于 promise 971, 977
+- get_id()
+  - 用于 this_thread 981
+  - 用于线程 967, 979
+- getline()
+  - 用于输入流 769
+  - 用于字符串 677, 713
+- getloc() 688
+  - 用于流缓冲区 827, 833
+  - 用于流 790
+- get_money() 882
+- get_monthname()
+  - 用于 time_get 方面 888
+- get_temporary_buffer() 1029
+- get_time() 757, 890
+- get_weekday()
+  - 用于 time_get 方面 888
+- get_year()
+  - 用于 time_get 方面 888
+- giga 比率单位 142
+- global()
+  - 用于 locale 864, 868
+- gmtime() 158
+- good() 762
+  - 用于流 759
+- goodbit 758
+- gptr()
+  - 用于输入缓冲区 839
+- 语法
+  - 用于正则表达式 738, 739
+- graph
+  - 用于 ctype_base 894
+- greater<>() 325, 486, 525

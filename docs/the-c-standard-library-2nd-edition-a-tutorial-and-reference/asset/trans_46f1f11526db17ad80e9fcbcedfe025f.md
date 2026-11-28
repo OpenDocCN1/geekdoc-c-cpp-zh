@@ -1,0 +1,454 @@
+
+
+- const_reference 693
+- const_reverse_iterator 694
+- 构造函数 687, 694, 695
+- 将索引转换为迭代器 687
+- 转换为char* 669, 700
+- 将迭代器复制到索引 687
+- copy() 669, 700
+- crbegin() 714
+- crend() 714
+- c_str() 669, 700
+- data() 669, 700
+- 析构函数 696
+- difference_type 693
+- empty() 670, 696
+- 编码前缀 24
+- end() 684, 714
+- erase() 675, 687, 705
+- find() 708, 709
+- find_first_not_of() 709, 710
+- find_first_of() 709, 710
+- find_last_not_of() 710, 711
+- find_last_of() 710, 711
+- front() 671, 699
+- get_allocator() 715
+- getline() 677, 713
+- 头文件 663
+- 输入 677, 712, 755, 783
+- insert() 675, 703, 704, 705
+- 国际化 689
+- 迭代器 694
+- 迭代器 684
+- length() 670, 696
+- 字面量 23, 655
+- 区域设置依赖的排序 904
+- 区域设置依赖的比较 673
+- 小写字符 684
+- max_size() 670, 696
+- 移动语义 676
+- npos 658, 680, 694
+- NULL 668
+- 数值转换 681, 713
+- 输出 677, 712
+- 指针 693
+- pop_back() 675, 705
+- push_back() 674, 703
+
+- 原始字符串字面量 23, 719
+- rbegin() 714
+- 重新分配 670
+- 引用 693
+- 引用计数 692
+- 正则表达式 717
+- rend() 714
+- replace() 675, 687, 706, 707, 708
+- reserve() 670, 672, 697
+- resize() 676, 706
+- reverse() 687
+- reverse_iterator 694
+- rfind() 708, 709
+- 搜索函数 678
+- shrink_to_fit() 670, 697
+- size() 670, 696
+- size_type 680, 693
+- 排序条件 351
+- std() 682, 713
+- stof() 682, 713
+- stoi() 682, 713
+- stol() 682, 713
+- stold() 682, 713
+- stoll() 682, 713
+- stoul() 682, 713
+- stoull() 682, 713
+- str() 811
+- 字符串流 802
+- substr() 676, 711
+- 子字符串 676
+- swap() 674, 702
+- 标记化 727
+- to_string() 682, 713
+- to_wstring() 682, 713
+- traits_type 693
+- 大写字符 684
+- value_type 693
+- <string> 683, 854
+- stringbuf 802
+- <string.h> 163, 855
+- 字符串流 802
+- app和ate 806
+- 类层次结构 802
+- 移动语义 806
+- str() 804
+
+- stringstream 802
+  - 参见字符串流
+- 字符串终止字符
+  - 国际化的 857
+- strlen() 855
+- strstream 807
+  - <strstream> 807
+  - strstreambuf 807
+- tm结构 158
+- student_t_distribution 917, 924
+- sub_match
+  - 对于正则表达式 720
+- 下标运算符
+  - 参见[]
+- substr()
+  - 对于字符串 676, 711
+- substring_with_carry_engine 915
+- 后缀
+  - 对于匹配结果 720, 722
+- sungetc()
+  - 对于输入缓冲区 827, 839
+- swap() 136
+  - 对于shared_ptr 93, 97
+  - 对于数组 263, 265
+  - 对于容器适配器 649
+  - 对于容器 250, 255, 258, 407
+  - 对于双端队列 287
+  - 对于前向列表 303
+  - 对于列表 293
+  - 对于映射和多重映射 336
+  - 对于打包任务 977
+  - 对于对 61
+  - 对于promise 977
+  - 对于集合和多重集 321
+  - 对于字符串 674, 702
+  - 对于元组 71
+  - 对于unique_ptr 111
+  - 对于无序容器 368
+  - 对于向量 271, 274
+
+- 交换
+  - 迭代器值 446
+  - 值 136
+- 交换元素 566
+- swap_ranges()
+  - 算法 566
+
+- 符号
+  - 货币模式 878
+- sync()
+  - 对于输出缓冲区 839
+- 线程同步 982
+- sync_with_stdio()
+  - 对于流 845
+- 系统
+  - 错误类别 50
+  - system_category() 50
+- system_clock 149
+  - 持续时间 149
+  - from_time_t() 158
+  - is_steady 149
+  - now() 149, 152
+  - 周期 149
+  - rep 149
+  - time_point 149
+  - to_time_t() 152, 158
+- system_error 41, 43, 45
+  - code() 48
+  - 错误条件 45
+  - <system_error> 44
+
+## T
+- table()
+  - 对于ctype Facet 895
+- table_size
+  - 对于ctype Facet 895
+- 标签
+  - 对于迭代器 466
+- tan()
+  - 对于复数 935, 940
+  - 全局函数 941
+- tanh()
+  - 对于复数 935, 940
+  - 全局函数 941
+- tellg()
+  - 对于流 799
+- tellp()
+  - 对于流 799
+- 模板
+  - >> 13
+  - 别名 27, 1024
+  - 构造函数 36
+  - 拷贝构造函数 62
+  - 默认参数 33
+  - 函数 27
+  - 成员模板 34
+  - 嵌套类 37
+  - 非类型参数 33
+  - typedef 27, 1024
+  - typename 34
+  - 可变参数 26, 68
+  - 零初始化 37
+- 四元比率单位 142
+- terminate() 162
+- 文本文件忙 47
+- this_thread 981
+  - get_id() 981
+  - sleep_for() 947, 981
+  - sleep_until() 981
+  - yield() 955, 981
+- thousands_sep()
+  - 对于moneypunct Facet 874
+  - 对于numpunct Facet 870
+- 线程 964, 979
+  - 构造函数 979
+  - 析构函数 979
+  - detach() 979
+  - 分离的 967
+  - get_id() 967, 979
+  - hardware_concurrency() 980
+  - ID 967, 979
+  - join() 979
+  - joinable() 979
+  - native_handle() 979
+- 线程 967, 981
+- 线程 945, 979
+  - 参见并发, 线程
+  - 同步 982
+- tie()
+  - 对于对 67
+  - 对于流 819
+  - 对于元组 70, 71, 72
+- 时间
+  - 与time_point的转换 158
+  - time() 158
+  - 时间区域设置类别 884
+
+- time_base 889
+  - dateorder 889
+  - dmy 889
+  - mdy 889
+  - no_order 889
+  - ymd 889
+  - ydm 889
+- timed_mutex 994, 998
+- 超时 47
+- time_get Facet 887
+  - date_order() 888
+  - get() 888
+  - get_date() 888
+  - get_monthname() 888
+  - get_weekday() 888
+  - get_year() 888
+- <time.h> 157
+- 超时的future状态 954
+- time_point 143, 152
+  - +, -= 155
+  - +=, -= 155
+  - ==, != 155
+  - <, <=, >, >= 155
+  - 构造函数 155
+  - 与日历时间的转换 158
+  - 当前时间 150
+  - 纪元 152
+  - 对于时钟 149
+  - max() 155
+  - min() 155
+- time_point_cast 155
+  - 对于时间点 155
+- time_since_epoch() 155
+- time_put Facet 884
+  - put() 884
+- 计时器 160, 947, 981
+  - 对于锁 994
+- time_since_epoch()
+  - 对于时间点 155
+- time_t 158, 886
+- tininess_before
+  - 对于数值限制 118
+- tm结构 158, 886
+- to_bytes() for wstring_convert<> 901
+
+- to_char_type()
+  - 对于char_traits 854
+- to_int_type()
+  - 对于char_traits 854
+- 标记迭代器
+  - 对于正则表达式 727
+- tolower()
+  - 对于ctype Facet 891
+- 打开的文件过多 47
+- 系统中打开的文件过多 47
+- 链接过多 47
+- 符号链接层数过多 47
+- top()
+  - 对于容器适配器 648
+- to_string() 652
+  - 对于字符串 682, 713
+- to_time_t() 757
+  - 对于时钟 153
+  - 对于system_clock 152, 158
+- to_ullong() 652
+- toupper() 684, 833, 896
+  - 对于ctype Facet 891
+- to_wstring()
+  - 对于字符串 682, 713
+- TR1 7
+  - 命名空间 39
+- 特性
+  - 对于字符 689, 853
+  - 对于迭代器 466
+  - 对于类型 122
+  - 参见类型特性
+- traits_type
+  - 对于字符串 693
+- 事务安全 248
+- transform()
+  - 算法 225, 240, 563, 564, 684
+  - 对于collate Facet 904
+  - 与for_each()相比 509
+- 传递性 315
+- 陷阱
+  - 对于数值限制 118
+- truename()
+  - 对于numpunct Facet 870
+- true_type 125, 142
+- 截断流标志 796
+
+- try_lock
+  - 对于unique_locks 1000
+- try_lock()
+  - 对于unique_locks 1000
+  - 对于互斥量 994, 998
+  - 多个锁 995
+  - 伪失败 994
+- try_lock_for() 994
+  - 对于unique_locks 1000
+  - 对于互斥量 160, 998
+- try_lock_until() 994
+  - 对于unique_locks 1000
+  - 对于互斥量 160, 998
+- try_to_lock 996
+- 元组 806
+  - 和数组 268
+  - 和初始化列表 72
+- 元组 68
+  - = 71
+  - ==, != 71
+  - <, <=, >, >= 71
+  - 和pair 75
+  - 构造函数 69, 71
+  - 析构函数 71
+  - get() 74
+  - ignore 72
+  - I/O 74
+- make_tuple() 69, 70, 71
+- 输出 74
+- swap() 71
+- tie() 70, 71, 72
+- tuple_cat() 73
+- tuple_element 73
+- tuple_size 73
+- tuple<> 66, 68
+- tuple_cat()
+  - 对于元组 73
+- tuple_element
+  - 对于对 62
+  - 对于元组 73
+- tuple_interface
+  - 对于数组 268
+- tuple_size
+  - 对于对 62
+  - 对于元组 73
+
+- 类型
+  - auto 14
+  - 推导 14
+  - lambda的 31
+  - 关系特性 128
+- integral_constant的类型 125
+  - 对于比率 140
+- typedef
+  - 对于模板 27, 1024
+- typedef 42
+- <typeinfo> 42
+- typename 34, 380
+- 类型特性 122
+  - common_type 124
+  - 谓词 125
+  - 类型修饰符 129
+  - 类型关系 128
+- <type_traits> 122, 125
+
+## U
+- u16string 655, 664
+  - 参见string
+- u32string 655, 664
+  - 参见string
+- UCS-2 UCS-4 851
+- uflow()
+  - 对于输入缓冲区 839
+- unary_function 497
+- 一元谓词 226
+- underflow()
+  - 对于输入缓冲区 839
+- underflow_error 41, 43
+- underlying_type特性 131
+- unexpected() 42
+- unget()
+  - 对于输入流 770
+- 统一初始化 15
+- uniform_int_distribution 908, 917, 921, 947
+- uniform_real_distribution 908, 917, 921
+- uninitialized_copy() 1027, 1028
+
+- uninitialized_copy() 1027
+- uninitialized_fill() 1027
+- uninitialized_fill_n() 1027, 1028
+- 并集 616
+- unique()
+  - 算法 578
+  - 对于shared_ptr 94
+  - 对于前向列表 310, 312
+  - 对于列表 297, 298, 421
+- unique_copy()
+  - 算法 580
+- unique_future 975
+- unique_lock 996, 1000
+  - 对于条件变量 1004
+- 唯一指针
+  - 参见unique_ptr
+- unique_ptr 98, 822
+  - * 111
+  - -> 111
+  - = 102, 111
+  - ==, != 111
+  - <, <=, >, >= 111
+  - [] 111
+  - 和数组 105
+  - 作为成员 103
+  - bool() 100, 111
+  - 比较器 112
+  - 构造函数 111
+  - 删除器 107
+  - 析构函数 111
+  - get() 111
+  - get_deleter() 111
+  - 初始化 100
+  - 所有权转移 101
+  - 性能 114
+  - release() 100, 111
+  - reset() 111
+  - swap() 111
+- unitbuf 846
+- unitbuf操纵符 789
+- unitbuf流标志 789
+- unlock()
+  - 对于unique_locks 1000
+  - 对于互斥量 989, 998
+

@@ -1,0 +1,450 @@
+
+
+- greater_equal<>() 486
+- 贪心 725, 733
+- grep 正则语法 733, 739
+- grouping()
+  - 针对 moneypunct facets 874
+  - 针对 numpunct facets 870
+
+## H
+
+- 半开区间 189, 203
+- 半写入的数据 985
+- 先行发生关系 1016
+- 硬失败 758
+- hardware_concurrency() 980
+- has_denorm
+  - 针对 numeric limits 118, 119
+- has_denorm_loss
+  - 针对 numeric limits 118
+- has_facet() 867
+- hash()
+  - 针对 collate facets 904
+- hasher
+  - 针对 unordered containers 399
+- hash_function
+  - 作为 lambda 379
+  - 针对 unordered containers 363, 377
+- hash_function()
+  - 针对 unordered containers 362, 427
+- 哈希策略 382
+- hash_map 355
+- hash_multimap 355
+- hash_multiset 355
+- hash_set 355
+- hash_table 355
+- has_infinity
+  - 针对 numeric limits 117
+- has_quiet_NaN
+  - 针对 numeric limits 117
+- has_signaling_NaN
+  - 针对 numeric limits 118
+- has_virtual_destructor 特性 127
+- 头文件 40
+  - "algostuff.hpp" 517
+  - <algorithm> 59, 134, 136, 200, 505
+  - <array> 261
+  - <atomic> 1013, 1016
+  - <bitset> 650
+  - <ctype> 896
+  - <cerrno> 45
+  - <cfloat> 115, 116
+  - <chrono> 143, 153
+  - <climits> 115, 116
+  - <cmath> 941
+  - <codecvt> 900
+  - <complex> 925
+  - <condition_variable> 1003, 1004, 1009
+  - <cstddef> 14, 161
+  - <cstdio> 82
+  - <cstdlib> 162, 941
+  - <cstring> 163, 855
+  - <ctime> 157, 884
+  - <ctype.h> 896
+  - <deque> 283
+  - <errno.h> 45
+  - <exception> 41, 42, 971
+  - 扩展 40
+  - <float.h> 115, 116
+  - 针对 priority_queues 641
+  - 针对 shared_ptrs 78
+  - 针对 algorithms 505
+  - 针对 arrays 261
+  - 针对 bitsets 650
+  - 针对 complex 925
+  - 针对 deques 283
+  - 针对 exceptions 44
+  - 针对 forward lists 300
+  - 针对 function objects 486
+  - 针对 I/O 752
+  - 针对 lists 290
+  - 针对 maps and multimaps 331
+  - 针对 queues 638
+  - 针对 sets and multisets 314
+  - 针对 stacks 632
+  - 针对 streams 752
+  - 针对 strings 663
+  - 针对 unordered containers 356
+  - 针对 vectors 270
+  - <forward_list> 300
+  - <fstream> 791
+- <functional> 44, 66, 70, 132, 133, 240, 356, 364, 486, 505
+- <future> 43, 950, 970, 972
+- <iomanip> 774, 882, 890
+- <ios> 44, 767
+- <iosfwd> 752
+- <iostream> 752, 844
+- <iostream.h> 41
+- <istream> 752
+- <iterator> 257, 386, 433, 828
+- <limits> 116
+- <limits.h> 115, 116
+- <list> 290
+- <locale> 866
+- <map> 331
+- <memory> 44, 76, 78
+- <mutex> 1001, 1004
+- <new> 43
+- <numeric> 505, 623
+- <ostream> 752
+- <queue> 638, 641
+- <random> 908, 909
+- <ratio> 140
+- <regex> 718
+- <set> 314
+- <sstream> 803
+- <stack> 632
+- "Stack.hpp" 635
+- <stdexef.h> 161
+- <stdexcept> 43, 44
+- <stdlib.h> 162
+- <streambuf> 752
+- <string> 663, 854
+- <string.h> 163, 855
+- <strstream> 807
+- <system_error> 44
+- <thread> 967, 981
+- <time.h> 157
+- <tuple> 66, 68
+- <typeinfo> 42
+- <type_traits> 122, 125
+- <unordered_map> 356
+- <unordered_set> 356
+- <utility> 20, 60, 136, 138
+- <vector> 270
+- 堆算法 604
+- 堆排序 512, 604
+- hecto 比率单位 142
+- hex 操纵符 785
+- hex 流标志 785
+- 十六进制数值表示 785
+- hexfloat 操纵符 788
+- high_resolution_clock 149
+  - duration 149
+  - is_steady 149
+  - now() 149
+  - period 149
+  - rep 149
+  - time_point 149
+- C++ 的历史 7
+- 主机不可达 46
+- 小时
+  - 针对 durations 145
+
+## I
+
+- i18n
+  - 参见 国际化
+- icase 正则常量 733
+  - 针对 正则表达式 732
+- id
+  - 针对 threads 967, 979
+- 标识符已移除 46
+- ifstream 791, 793
+  - 参见 文件流和输入流
+- ignore
+  - 针对 pairs 67
+  - 针对 tuples 72
+- ignore()
+  - 针对 input streams 770, 777, 927
+- 非法字节序列 46
+- img()
+  - 针对 complex 931, 937
+- imbue() 860, 934
+  - 针对 streams 790, 860
+- imbue_event 817
+- in()
+  - 针对 codecvt facets 898
+- 输入流标志 796
+- 不适当的 I/O 控制操作 46
+- in_avail()
+  - 针对 input buffers 827
+- 包含文件
+  - 参见 头文件
+- includes() 609
+  - 算法 916
+- independent_bits_engine 916
+- 索引运算符
+  - 参见 []
+- infinity()
+  - 针对 numeric limits 117
+- 初始化
+  - 通过输入流 257
+  - 默认初始化 37
+    - 针对 arrays 262
+    - 列表 15
+  - 缩窄 15
+  - 容器的初始化 254
+  - 统一 15
+  - 值初始化 15
+  - 零初始化 37
+- initializer_list 15, 18
+  - 与 arrays 262
+  - 与 C-style arrays 172
+  - 与 explicit 72
+  - 与 基于范围的 for 循环 18
+  - begin() 和 end() 18
+  - explicit 16
+  - 针对 容器 256
+  - 针对 tuples 72
+- inner_product()
+  - 算法 625
+- inplace_merge()
+  - 算法 622
+- 输入 743
+  - 参见 stream, input stream
+  - 与 并发 56
+  - 二进制数值表示 652
+  - 字段宽度 783
+  - 十六进制数值表示 785
+  - 逐行 677
+  - 数值基数 785
+  - 八进制数值表示 785
+  - 地址的输入 756
+  - bool 的输入 755, 781
+  - char 的输入 755
+  - char* 的输入 755
+  - complex 的输入 927, 933, 938
+  - 数值类型的输入 755
+  - 循环中对象的输入 761
+  - 字符串的输入 677, 712, 783
+  - void* 的输入 756
+  - wchar_t 的输入 755
+  - operator>> 754
+  - 重定向 822
+  - 跳过输入 465
+  - 标准函数 768
+- 输入缓冲区 839
+  - eback() 839
+  - egptr() 839
+  - gptr() 839
+  - in_avail() 827
+  - 迭代器 830
+  - pbackfail() 840
+  - sbumpec() 827, 839
+  - sgetc() 840, 841
+  - sgetc() 827, 839
+  - snextc() 827
+  - sputbackc() 827, 839
+  - sungetc() 827, 839
+  - uflow() 839
+  - underflow() 839
+  - xsgetn() 840
+- 输入迭代器 198, 435
+  - advance() 441
+  - distance() 445
+  - next() 443
+  - 向前步进 441
+- input_iterator_tag 466
+- 输入流 772
+  - 缓冲区迭代器 828
+  - 缓冲区 826
+  - gcount() 769
+  - get() 768
+  - getline() 769
+  - ignore() 770, 777, 927
+  - 迭代器 212, 462
+  - 成员函数 768
+  - peek() 770
+  - putback() 770
+  - read() 769
+  - readsome() 769
+  - 哨兵 772
+  - unget() 770
+- insert()
+  - 由 inserters 调用 455
+  - 针对 容器 411, 413, 416, 417
+  - 针对 deques 287
+  - 针对 lists 295
+  - 针对 maps and multimaps 340, 341
+  - 针对 multisets 327
+  - 针对 sets 325
+  - 针对 sets and multisets 322, 323, 324
+  - 针对 strings 675, 703, 704, 705
+  - 针对 unordered containers 370, 371, 372, 382
+  - 针对 unordered sets 375
+  - 针对 unordered sets and multisets 377
+  - 针对 vectors 277
+- insert_after()
+  - 针对 forward lists 306, 312, 423, 424
+- INSERT_ELEMENTS() 517
+- 插入迭代器 212, 454, 455, 458
+  - 针对 streams 745, 753
+  - 用户定义 471
+- 插入器 212
+- 插入迭代器 210, 454
+- int
+  - 输入 755
+  - numeric limits 116
+- integral_constant 125
+- 整型 127
+- internal 操纵符 783
+- internal 流标志 782
+- 国际化 849
+  - 字符集 851
+  - EOF 的国际化 854
+  - I/O 的国际化 790
+  - 特殊字符的国际化 857
+- 中断 46
+- 交集 617
+- intmax_t 140
+- 内省排序 514
+- 侵入式方法 385
+- int_type
+  - 针对 char_traits 854
+- invalid_argument 41, 43, 46
+- invalid_seek 46
+- 侵入式方法 385
+- I/O 743, 746, 772
+  - 参见 输入，输出，和 流
+  - 与 并发 56, 752
+  - 类层次结构 748
+  - 文件访问 791
+  - 过滤器框架 761, 772
+  - 针对 complex 927, 933, 938
+  - 格式化 779
+  - 针对 tuples 74
+  - 头文件 752
+  - 国际化 790
+  - 操纵符 746, 774
+  - 运算符 753
+  - 运算符重载 810
+  - 重定向标准流 822
+  - 用户定义 810
+  - 用户定义的流缓冲区 832
+- io_errc 45
+- io_error 46
+- <iomanip> 774, 882, 890
+- ios 750
+  - 参见 stream
+- <ios> 44, 767
+- ios_base 748
+  - 参见 stream
+- ios_base::failure 41, 44, 45, 763
+  - code() 48
+  - 错误代码 47
+- <iosfwd> 752
+- iostream 751
+  - 参见 stream, input stream, output stream
+  - 与 并发 56
+  - 错误类别 50
+- <iostream> 752, 844
+- iostream_category() 50
+- <iostream> 41
+- iostream_withassign 751
+- iota()
+  - 算法 571
+- ipfx() 772
+- 非自反的 315
+- is()
+  - 针对 ctype facets 891
+- is_abstract 特性 127
+- 是目录 46
+- isalnum() 896
+- isalpha() 896
+- is_arithmetic 特性 126
+- is_array 特性 126
+- is_assignable 特性 128
+- is_base_of 特性 128
+- isblank() 896
+- is_bounded
+  - 针对 numeric limits 117
+- is_class 特性 126
+- iscntrl() 896
+- is_compound 特性 126
+- is_const 特性 126
+- is_constructible 特性 128
+- is_convertible 特性 128
+- is_copy_assignable 特性 127
+- is_copy_constructible 特性 127
+- is_default_constructible 特性 127
+- is_destructible 特性 127
+- isdigit() 896
+- is_empty 特性 127
+- is_enum 特性 126
+- is_exact
+  - 针对 numeric limits 117
+- is_floating_point 特性 126
+- is_function 特性 126
+- is_fundamental 特性 126
+- isf() 772
+- isgraph() 896
+- is_heap()
+  - 算法 554
+- is_heap_until()
+  - 算法 554
+- is_iec559
+  - 针对 numeric limits 117
+- is_integer
+  - 针对 numeric limits 117
+- is_integral 特性 126
+- is_literal_type 特性 126
+- is_lock_free()
+  - 针对 atomics 1016
+- islower() 896
+- is_lvalue_reference 特性 126
+- is_member_function_pointer 特性 126
+- is_member_object_pointer 特性 126
+- is_member_pointer 特性 126
+- is_modulo
+  - 针对 numeric limits 117
+- is_move_assignable 特性 127
+- is_move_constructible 特性 127
+- is_nothrow_assignable 128
+- is_nothrow_constructible 128
+- is_nothrow_copy_assignable 127
+- is_nothrow_copy_constructible 127
+- is_nothrow_default_constructible 127
+- is_nothrow_destructible 127
+- is_nothrow_move_assignable 127
+- is_nothrow_move_constructible 127
+- is_object 特性 126
+- ISO-Latin-1 851
+- is_open()
+  - 针对 streams 798
+- is_partitioned()
+  - 算法 552
+- is_permutation()
+  - 算法 544
+- is_pod 特性 126
+- is_pointer 特性 126
+- is_polymorphic 特性 127
+- isprint() 896
+- ispunct() 896
+- is_reference 特性 126
+- is_rvalue_reference 特性 126
+- is_same 特性 128
+- is_scalar 特性 126
+- is_signed
+  - 针对 numeric limits 117
+- is_signed 特性 126
+- is_sorted()
+  - 算法 550
+- is_sorted_until()
+  - 算法 550
+- isspace() 688, 896
+- is_specialized
+  - 针对 numeric limits 117
+- is_standard_layout 特性 126
+

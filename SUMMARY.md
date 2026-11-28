@@ -2246,6 +2246,7 @@
 +   [C++ 语言](docs/the-c-programming-lenguage/README.md)
 +   [C# 编程黄书：从原理开始学习 C# 编程](docs/the-c-programming-yellow-book-learn-to-program-in-c-from-fir/README.md)
 +   [C++ 标准库](docs/the-c-standard-library/README.md)
++   [C++ 标准库 第2版：教程与参考](docs/the-c-standard-library-2nd-edition-a-tutorial-and-reference/README.md)
 +   [C++ 标准库：第四版包含 C++23](docs/the-c-standard-library-fourth-edition-includes-c23/README.md)
 +   [C# 类型系统](docs/the-c-type-system/README.md)
 +   [珠穆朗玛峰的召唤：世界最高峰的历史、科学与未来](docs/the-call-of-everest-the-history-science-and-future-of-the-wo/README.md)
