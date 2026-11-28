@@ -2265,6 +2265,7 @@
 +   [NLP 理解与使用完整指南：神经语言程序学简单解释](docs/the-complete-guide-to-understanding-and-using-nlp-neuro-ling/README.md)
 +   [Android 应用开发入门指南：学习创建畅销 Android 应用的秘密与技能](docs/the-complete-idiots-guide-to-android-app-development-learn-t/README.md)
 +   [iPad 和 iPhone App 开发入门指南：将你的酷炫创意变为下一个热门 App](docs/the-complete-idiots-guide-to-ipad-and-iphone-app-development/README.md)
++   [Python & C++ 完整手册](docs/the-complete-python-c-manual/README.md)
 +   [Python 与 C++ 完全手册 - 第 9 版 2022](docs/the-complete-python-c-manual---9th-edition-2022/README.md)
 +   [Python 与 C++ 完全手册 - 2020年10月](docs/the-complete-python-c-manual---october-2020/README.md)
 +   [软件开发人员职业指南：如何学习下一门编程语言、攻克编程面试并获得梦想的编程工作](docs/the-complete-software-developers-career-guide-how-to-learn-y/README.md)
