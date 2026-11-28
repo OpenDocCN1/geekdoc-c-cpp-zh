@@ -2174,6 +2174,7 @@
 +   [C++ 入门指南：早期对象（第10版）](docs/starting-out-with-c-early-objects-10th-edition/README.md)
 +   [C++ 入门指南：早期对象 (第7版)](docs/starting-out-with-c-early-objects-7th-edition/README.md)
 +   [C++ 入门指南：早期对象 (第8版)](docs/starting-out-with-c-early-objects-8th-edition/README.md)
++   [C++ 入门指南：早期对象 (第9版)](docs/starting-out-with-c-early-objects-9th-edition/README.md)
 +   [C++ 入门指南：早期对象，全球版](docs/starting-out-with-c-early-objects-global-edition/README.md)
 +   [C++ 早期对象 入门指南 及 Pearson eText MyProgrammingLab 访问卡包（第8版）](docs/starting-out-with-c-early-objects-plus-myprogramminglab-with/README.md)
 +   [C++ 入门指南：从控制结构到对象](docs/starting-out-with-c-from-control-structures-through-objects/README.md)
