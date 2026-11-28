@@ -1,0 +1,10 @@
+![](bbox=[0.05, 0.08, 0.65, 0.32])
+
+Figure 6.3
+Choosing between open source and proprietary software
+
+when the price p is positive, the “P program” line shifts downward and \(\bar{t}\) increases: fewer users purchase the proprietary program and more purchase the open source program. Therefore the developer of the proprietary software faces a trade-off between increasing his profit per unit sold, which is equal to the price, and increasing the number of these units. This is represented graphically on the figure by the gray rectangle: the profit is proportional to the price, which is equal to the distance between v and v − p, multiplied by the proportion of users who choose this program, which is equal to the distance between \(\bar{t}\) and 1 on the horizontal axis.⁶
+
+In appendix 6.1 we show that this leads the developer to choose a price that is proportional to the slope of the benefit lines: the more the users are attached to their preferred program, the higher the price the developer can charge without losing too many clients. This increase in price decreases the number of buyers. In the special case we consider, where the allocation of taste parameters is uniform, these two effects cancel each other out and the proprietary software firm sets the optimal price \(\bar{t}\) at \(\frac{3}{4}\). At this price 25 percent of consumers buy the proprietary program and the other 75 buy open source. However, recall that the socially efficient allocation would have the market split equally between open source and proprietary software. Thus the market generates overuse of open source software.
+
+6. We are assuming that the taste parameter is uniformly distributed between zero and one. This means that tastes are not bunched at any particular point. This assumption is not needed for the model to generate the main policy conclusion we focus on here.

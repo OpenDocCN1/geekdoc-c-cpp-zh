@@ -1,0 +1,13 @@
+ing systems, and between open source software for operating systems and applications. To put this another way, there is an “operating system synergy” that links open source and proprietary activity, and an “open source” synergy that links operating systems and applications. Interestingly we do not find any evidence of synergy between open source and proprietary applications (i.e., no “applications synergy”).
+
+The evidence presented in table 4.3 uses all firms in the survey sample, pooling data from the different countries. But our examination of similar tables for individual countries, which we do not discuss here in detail, indicates that similar patterns hold at the more disaggregated level (where there is more noise in the data due to smaller sample sizes). This finding that the diversification patterns are broadly similar across countries is noteworthy because it suggests that the synergies revealed in these tables are cost-related synergies, rather than being driven by demand constraints, which we would expect to be more specific to individual countries.
+
+Thus far we have examined diversification in software focus and license type. There is clear evidence that there are systematic forces (synergies) at work, as firms tend to combine some activities but not others. As we discussed earlier, software firms also adopt a variety of business models in their software development and marketing, and we turn next to whether there is any evidence of synergies among these business strategies.
+
+# Comingling Business Models
+
+The survey asks software firms about the pattern of diversification of their software development activities in five distinct areas of operation: separate (packaged) software, customized software, software bundled in their own marketed hardware, software sold to other firms for bundling in their hardware, and software support services. Companies in the survey report in which of these five areas they operate. Table 4.4 summarizes the pattern of diversification.
+
+Since the manner of interpretation will be clear by now, we simply summarize the key findings that emerge from this table. Overall, the table reveals that there are some synergies among business models, but they are weaker than those we found for license type and software focus.17 The first finding is that the development of separate (packaged) software and customized software are substitutes rather than
+
+17. As before, the formal statistical test strongly rejects independence between the rows and columns in the table (i.e., no synergies among business models).

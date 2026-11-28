@@ -1,0 +1,13 @@
+ferent from the rest: Kenya, Singapore, and South Africa. Software developers in Kenya have a significantly higher probability of engaging in open source than other countries, while the opposite is true for Singapore and South Africa. This finding shows that open source development activity is not, as some have claimed, a phenomenon particularly associated with, or concentrated in, developing countries. This is also what we found in chapter 2, looking at the per capita contributions to open source projects by individual developers.
+
+The second finding is that large firms are significantly more likely to engage in some open source activity than either small- or medium-sized companies, but at the same time the large firms are less likely to specialize in open source. This is what we would expect to find if there is a fixed “entry” cost of engaging in open source development. It is more likely that large firms will be able to cover the entry cost and thus to do some open source, without the need to specialize in order to do so.
+
+The third finding is that the decision to develop open source is related to the set of software business models the firm adopts. In particular, companies that work on customized software, bundled software, and (to a lesser extent) support services are significantly more likely to engage in some open source than pure software developers. This fact suggests that there may be some kind of cost savings or other advantages—“synergies” for short—that make it attractive to combine open source with particular business models. We will investigate this idea in more detail in the next sections.
+
+# A Closer Look at Diversification in Software Development
+
+The evidence we presented in the previous section shows clearly that software firms typically mix open source and proprietary activities, and that the decision to commingle is affected by characteristics of the software firm. But what are the underlying economic forces that influence how firms choose to combine different development activities, including mixing between open source and proprietary software? In the next subsection we first briefly discuss these economic factors and then turn to a more detailed examination of the patterns of diversification in software development.
+
+# Economic Forces Shaping Diversification by Software Firms
+
+The decision of software firms to diversify and the pattern of that diversification are driven by two main factors—cost synergies and

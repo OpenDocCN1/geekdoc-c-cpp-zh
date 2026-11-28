@@ -1,0 +1,13 @@
+# Ongoing Challenges
+
+At the same time the movement has faced a number of challenges. We will highlight three of these here: the proliferation of projects, frequently in competing variations, the patenting of software, and the development of products for high-end users.
+
+One issue that has emerged in a number of open source projects is the potential for programs splintering into various variants. In some cases passionate disputes over product design have led to the splintering of open source projects into different variants. Examples of such splintering are the Berkeley Unix program and Sendmail during the late 1980s.
+
+More generally, most open source projects struggle to get a “critical mass” of contributors. Most projects have only a very small number of contributors: for instance, the analysis of tens of thousands of projects on SourceForge alluded to above suggests that the mean project only has three developers registered to write code for the project. It appears the distribution of contributors, and the number of contributions they make, is very skewed: a small number of projects account for the overwhelming amount of activity.
+
+Thus the inherently entrepreneurial nature of the open source process can make the successful management of a project a daunting challenging. For the typical founder of an open source project, the experience is very different from that of Linus Torvalds, where the world beat a path to his project soon after he announced Linux’s creation. Rather, it is a struggle to get the attention of programmers and users alike.
+
+A second challenge, which instead has sprung up largely from outside the industry, is software patents.6 This issue was first brought to the community’s attention with the litigation launched by the SCO Group, which holds to (at least partial) rights to UNIX (acquired from Novell, who in turn had purchased them from AT&T). Beginning in 2003, the firm initiated a series of lawsuits against, among others, AutoZone, DaimlerChrysler, IBM, and Novell, alleging that they were violating SCO’s intellectual property by contributing to or using
+
+6. In this section we will avoid discussing the highly contentious and unsettled question of the economic impact of software patents more generally: for more on this topic, see, for instance, Bessen and Hunt (2003), Caillaud (2003), Graham and Mowery (2003), Hahn and Wallsten (2003), and Noel and Schankerman (2006).
