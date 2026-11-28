@@ -1,0 +1,7 @@
+# Q5. What is the Roslyn compiler and how can I use it?
+
+Ever since its first public preview in 2011, Roslyn has been known as the code name for the next generation C# compiler. Although, the project had started internally at Microsoft a couple of years earlier. Even before its first final release in Visual Studio 2015, it was evident that Roslyn was much more than just a new compiler. At that time, it also got a new official name: .NET Compiler Platform. Nevertheless, the word Roslyn is still a part of developer vocabularies and will probably remain in use for quite some time.
+
+Microsoft decided to rewrite the C# and Visual Basic compilers from scratch, because their code base became a challenge to maintain, and adding new features became unfeasible. However, they did not want to just improve the code, but also to make the compiler useful in other scenarios as well: diagnostics, static analysis, source code transformation, etc. In order to achieve that, they created a compiler that not only converts source code into binaries, but also acts as a service, providing a public API for understanding the code.
+
+Roslyn APIs reflect the pipeline architecture of a traditional compiler, giving access to

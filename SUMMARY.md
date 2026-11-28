@@ -2220,6 +2220,7 @@
 +   [文本挖掘与分析：使用 SAS 的实用方法、示例与案例研究](docs/text-mining-and-analysis-practical-methods-examples-and-case/README.md)
 +   [C++ 编程入门指南](docs/textbook-of-programming-in-c/README.md)
 +   [Python 编程十诫：初学者实用参考学习手册](docs/the-10-commandments-of-python-programming-a-practical-refere/README.md)
++   [C# 与 .NET 绝对精彩书](docs/the-absolutely-awesome-book-on-c-and-net/README.md)
 +   [敏捷软件测试员：敏捷世界中的软件测试：修订 7 版](docs/the-agile-software-tester-software-testing-in-the-agile-worl/README.md)
 +   [API 生命周期：管理 API 生命周期的敏捷流程](docs/the-api-lifecycle-an-agile-process-for-managing-the-life-of-/README.md)
 +   [音频编程入门指南](docs/the-audio-programming-book-the-mit-press/README.md)
