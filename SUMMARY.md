@@ -2250,6 +2250,7 @@
 +   [C# 类型系统](docs/the-c-type-system/README.md)
 +   [珠穆朗玛峰的召唤：世界最高峰的历史、科学与未来](docs/the-call-of-everest-the-history-science-and-future-of-the-wo/README.md)
 +   [CERT Oracle Java 安全编码标准](docs/the-cert-oracle-secure-coding-standard-for-java/README.md)
++   [CERT® Oracle® Java 安全编码标准](docs/the-cert-oracle-secure-coding-standard-for-java-sei-series-i/README.md)
 +   [聊天机器人谜团（Power Coders）](docs/the-chat-bot-mystery-power-coders/README.md)
 +   [快乐化学练习册：利用脑科学、营养学和正念心理学精髓克服抑郁（Harbinger 自助练习册系列）](docs/the-chemistry-of-joy-workbook-overcoming-depression-using-th/README.md)
 +   [整洁程序员：专业程序员的行为准则](docs/the-clean-coder-a-code-of-conduct-for-professional-programme/README.md)
