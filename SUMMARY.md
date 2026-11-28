@@ -2234,6 +2234,7 @@
 +   [C# 玩家指南：C# 6.0、Visual Studio 2015 和 .NET 4.6 使用指南](docs/the-c-players-guide-using-c-60-and-visual-studio-2015-and-ne/README.md)
 +   [C 语言编程指南：今天成为程序员](docs/the-c-programming-book-be-a-programmer-today/README.md)
 +   [C++ 语言，第 4 版](docs/the-c-programming-language-4th-edition/README.md)
++   [C++程序设计语言 第4版 练习](docs/the-c-programming-language-4th-edition---exercises/README.md)
 +   [C 语言语言，ANSI C](docs/the-c-programming-language-ansi-c/README.md)
 +   [C++ 语言，第四版（Jason Arnold's Library）](docs/the-c-programming-language-fourth-edition-jason-arnolds-libr/README.md)
 +   [C程序语言：第二版](docs/the-c-programming-language-second-edition/README.md)
