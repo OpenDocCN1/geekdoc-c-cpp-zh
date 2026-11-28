@@ -1,0 +1,1 @@
+Classes and objects are fundamental concepts in object-oriented programming, enabling us to create reusable and modular code.

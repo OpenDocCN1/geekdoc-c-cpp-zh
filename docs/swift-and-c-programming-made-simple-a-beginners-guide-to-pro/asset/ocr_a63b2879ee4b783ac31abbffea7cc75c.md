@@ -1,0 +1,3 @@
+objects, which allow us to organize code around entities with their own state and behavior. We discussed class declaration and definition, creating objects, accessing class members, and the concepts of constructors and destructors. We also explored encapsulation and data hiding, inheritance, and polymorphism.
+
+OOP promotes code reusability, modularity, and extensibility, allowing for the creation of complex programs by breaking them down into manageable, reusable components. By understanding and applying OOP concepts, you can design and implement well-structured, scalable, and maintainable code.
