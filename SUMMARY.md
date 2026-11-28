@@ -2215,6 +2215,7 @@
 +   [T-SQL 查询（开发者参考）](docs/t-sql-querying-developer-reference/README.md)
 +   [24小时自学 C++](docs/teach-yourself-c-in-24-hours/README.md)
 +   [教师讲网页设计：专业资质且经验丰富的教师讲解网页设计：HTML 和 CSS](docs/teacher-presents-web-design-professionally-qualified-and-exp/README.md)
++   [技术数学 第4版](docs/technical-mathematics-4th-edition/README.md)
 +   [应对移动数据爆炸的技术](docs/techniques-for-surviving-the-mobile-data-explosion/README.md)
 +   [C++ 模板元编程与设计：通过泛型编程技术解锁现代 C++ 的力量](docs/template-metaprogramming-and-design-with-c-unlock-the-power-/README.md)
 +   [ASP.NET MVC 测试驱动：涵盖 ASP.NET MVC 2 版](docs/test-drive-aspnet-mvc-covers-aspnet-mvc-version-2/README.md)
