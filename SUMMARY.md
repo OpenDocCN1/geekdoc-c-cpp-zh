@@ -2189,6 +2189,7 @@
 +   [Visual C# 入门指南（第4版）](docs/starting-out-with-visual-c-4th-edition/README.md)
 +   [Stata 编程：参考手册：第 11 版](docs/stata-programming-reference-manual-release-11/README.md)
 +   [C++ 与 R 统计计算：设计与性能](docs/statistical-computing-in-c-and-r-design-and-performance-chap/README.md)
++   [SAS 统计图形：图形模板语言和统计图形过程入门指南](docs/statistical-graphics-in-sas-an-introduction-to-the-graph-tem/README.md)
 +   [统计图形程序示例：使用 SAS 的有效图表](docs/statistical-graphics-procedures-by-example-effective-graphs-/README.md)
 +   [SAS 统计编程](docs/statistical-programming-in-sas-description-based-on-print-ve/README.md)
 +   [SAS/IML 软件统计编程](docs/statistical-programming-with-sasiml-software-description-bas/README.md)
