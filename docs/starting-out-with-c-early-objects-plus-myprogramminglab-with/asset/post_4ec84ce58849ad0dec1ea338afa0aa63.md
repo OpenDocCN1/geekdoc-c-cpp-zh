@@ -1,0 +1,509 @@
+
+### C
+- class function, 289
+- each header file, 89, 131
+- COBOL, 10
+- code reuse, 323
+- combined assignment operators, 105-107
+- comments, 65-67
+  - defined, 65
+  - multi-line, 66-67
+  - single line, 66-67
+  - using / *, 66
+  - using //, 66-67
+- compact disc (CD), 6
+- comparisons
+  - characters, 200-202
+  - pointers, 650-652
+  - strings, 202-204
+  - structure variables, 456
+- compilation, 11-12
+  - dynamic binding and, 944
+  - prestant, 112
+  - static binding and, 944
+- compile-time errors, 21
+- complying, 11, 12, 21
+- complexity, 621-627
+  - asymptotic, 623-627
+  - order, 625
+  - classes, 626
+  - measurement, 623-625
+  - time, 627
+  - worst-case, 623-625
+- composition
+  - aggregation and, 755
+  - class, 752-757
+  - class relationship, 475-476
+  - defined, 755
+  - inheritance versus, 950-955
+  - object, 442-446
+- compound operators. See combined assignment operators
+- computational problems, 620-621
+- computer
+  - hardware, 3-6
+  - software, 2, 6-7
+  - systems, 3-7
+  - uses of, 1
+- concatenation operator (+), 124
+- conditional execution, 161
+- conditional expression, 207-210
+- conditional loop, 566
+- conditional operator (? :), 207-210
+- console
+  - defined, 31
+  - input, 77
+  - operating system functions, 484
+  - output, 31
+- const keyword, 101, 102, 659, 698-709
+- const parameters, 721
+- const pointers, 659-661
+- constant functions, 438
+  - member functions, 695, 698-700
+- constant pointers
+  - to constants, 660-661
+  - defined, 659
+  - initializing, 660
+- constant reference parameters, 438-439
+- constant time, 627
+- constant variable. See named constant
+- constants
+  - See also literals; string literals
+  - address, passing, 658
+  - characters, 54-56
+  - constant pointers to, 660-661
+  - defined, 38
+  - floating-point, 50-51
+  - global, 359-361
+  - hexadecimal, 48
+  - integer, 40, 47
+  - named, 99-104
+  - octal, 48
+  - pointers, 657-659
+  - string, 44-56
+- constructors, 423-429, 457
+  - default, 768-771
+  - convert, 733, 749-752
+  - copy, 713-722
+  - default, 426, 428-429
+  - defined, 425
+  - designating in UML, 423
+  - as inline function, 424
+  - overloading, 426-428
+  - parameter adapter, 1081
+- containers. See also Standard Template Library (STL)
+  - associative, 557, 1001-1002
+  - defined, 557, 1000
+  - deque, 1001, 1094-1095
+  - list, 1095
+  - queue, 1095-1096
+  - sequential, 557, 1000-1001
+  - stack, 1080-1082
+  - vector, 1001, 1003-1005
+- contain statement, 282-283
+- control structures
+  - branching. See decision structures
+  - looping. See loops
+- control unit, 4
+- controllable, 245-246
+- conversion
+  - algebraic expression to C++, 87-88
+  - data type, 91-97
+  - floating-point to integer, 51-52, 93
+  - number to string, 40
+  - string/numeric functions, 807-810
+  - type conversion operators, 746-748
+- convert constructor, 733, 749-752
+  - C-strings, and, 752
+  - defined, 749
+  - examples, 749-750
+  - invocation, 749
+  - uses, 751-752
+- cookies, 285
+- copy constructor, 713-722
+- count algorithm, STL, 1006
+- count-controlled loop, 266
+- counter, 258-260
+  - defined, 258
+  - for loop, 267-268, 269
+- cout object, 31-34
+- end of file, 446-451
+- CPU (central processing unit), 4, 8
+- Crazy AI's Computer Emporium case study, 229
+- Creating Abstract Array Data Type case study
+  - part 1, 580
+  - part 2, 627
+- estdLib header file, 133, 383
+- C-strings, 125-130, 204, 530, 789-794
+  - arguments, passing, 794
+  - arguments, passing with pointers, 814-816
+  - defined, 125
+  - defined as array, 792
+  - functions, writing, 811-816
+  - library functions, 794-805
+  - memory allocation, 127-129
+  - pointers to char, 793-794
+  - reading line of input, 129-130
+  - sentinel value, 126
+  - storage, 530
+  - termination, 530
+  - value assignment to, 102
+- C-style type cast expressions, 95-96
+- endl header file, 134
+- cursor, positioning on screen, 484-487
+
+### D
+- dangling pointer, 664
+- data abstraction, 408
+- data hiding, 410
+- data types
+  - abstract, 407-408
+  - bool, 58
+  - char, 52-56
+  - char, 44
+  - conversion, 91-97
+  - defined, 43
+  - demoted values, 92
+  - double, 49, 50
+  - enumerated, 219-222
+  - float, 49, 50
+  - floating-point, 44, 49-52
+  - string, 288
+- ifstream, 288-289
+- istr, 45
+- integer, 43-48
+- long, 45
+- long double, 49, 50
+- numeric, 43-48
+- ofstream, 288-289
+- promoted values, 92
+- ranking, 92
+- selecting, 44-45
+- short, 44-45
+- size of, 44, 45, 59
+- string class used as, 56-58
+- unsigned int, 45
+- unsigned long, 45
+- unsigned short, 44-45
+- debugging, 302-304
+  - hand tracing, 136-137
+  - validating output results, 222-224
+- declaration, 30-31, 51, 114
+- decision structures
+  - defined, 161
+  - if statement, 160-167
+  - if/else statement, 169-170
+  - if/else if statement, 174-180
+  - nested, 183-186
+  - switch statement, 210-217
+- decision statement
+  - class, 412
+  - structure, 453
+  - union, 465
+- dec manipulator, 842
+- decode, 628-631
+- decrement operator (--), 252-258
+- default
+  - constructor, 253
+  - postfix mode, 254-256
+  - prefix mode, 254-256
+- decryption, 955-958
+- default arguments, 363-368
+- #define directive, 101-103
+- delete operator, 665, 664-666
+- Demerits
+  - data structure, 627
+  - case study
+    - deque ADT, 1094
+    - deque, 1083-1084
+- dereferencing a pointer, 641
+- derived class, 476, 758-762
+  - constructors, 768
+  - destructors, 768
+  - objects, 760-762
+  - overriding base class member functions, 775
+  - pointer, 934-937
+- descending order, 605, 610
+- deserializing an object, 882
+- design
+  - object-oriented, 474-483
+  - program, 18-22
+  - top-down, 20, 22
+- deck-checking, 21-22
+- destructor, 429-430
+  - base class, 768
+  - defined, 429
+  - derived class, 768
+  - designing in UML, 429
+  - inheritance and, 758
+  - tilde character (~), 429
+- digital versatile disc (DVD), 6
+- direct access file. See random access files
+- directives. See preprocessor directives
+- direct recursion, 305
+- disk drive, 5
+- divide and conquer approach, 323
+- divide by zero error, 213, 343-344, 971-974
+- division operator (/), 62, 63, 86. See also integer division
+- documentation, 42, 66, 100, 221, 327. See also comments
+- dot operator (.), 415, 454
+- double data type, 49, 50
+- double precision data type, 49
+- double slash (//), 28, 30
+- do-while loop, 260-265. See also loops
+  - defined, 260
+  - flowchart, 260
+  - format, 260
+  - iteration, 261
+  - with menus, 263-265
+  - as post test loop, 261
+  - termination, 260
+  - uninitialized, 277
+  - while loop versus, 261
+- driver, 385-387
+- dummy function, 384
+- dummy parameter, 735
+- DVD (digital versatile disc), 6
+- dynamic memory, 661-666
+  - of class objects, 670, 671-672
+  - defined, 661-662
+  - throwing an exception, 663
+
+### E
+- element. See arrays
+- else, 170
+  - trailing, 179-180
+- empty member function
+  - list container, 1053
+  - stack container, 1081
+  - string class, 809
+  - vector class, 565-566, 567, 1004
+- encapsulation, 409
+- encode, 628-631
+- encryption, 955-958
+- #endif directive, 447
+- endl stream manipulator, 33-34, 40, 842
+- end of file (EOF), 297-298
+- E notation, 49, 50, 51
+- enumerated data types, 219-222
+  - declaration, 219
+  - defined, 219
+  - purposes of, 221
+  - symbolic names, 220, 221
+  - values, 221
+- enumeration algorithm, 920-922
+- equal to operator (==), 156, 166, 247
+  - overloading, 731
+- error
+  - buffer overrun, 128
+  - compiler, 11, 21
+  - compiler warning, 21
+  - file, 21, 300
+  - logic, 21, 22
+  - round-off, 309
+  - run-time, 21
+  - state bits, 845-848
+  - syntax, 11, 67
+- escape sequences, 34-36
+- exceptions, 971-983
+  - bad_alloc, 963, 981
+  - bad_cast, 973, 982-983
+  - classes, 974-976
+  - default action, 663
+  - defined, 663, 971
+  - handling, 972-978
+  - multiple, 976-978
+  - object-oriented programming with
+    - class, 974-976
+  - overflow, 1072, 1090
+  - overthrowing, 982-983
+  - throwing, 972
+  - try block, 973, 982
+  - uncaught, 974
+  - underflow, 1072, 1090
+  - uninitialized stack, 981-982
+- executable code, 111
+- executable file, 11
+  - creation, 21
+- exhaustive algorithm, 920-922
+- exit function, 382-383
+- expressions
+  - algebraic, 87-88
+  - Boolean, 58, 156
+  - bookkeeping, 210-211
+  - conditional, 207-210
+  - defined, 84
+  - initialization, 266, 269
+  - mathematical, 84-90. See also arithmetic operators
+  - relational, 156, 157
+  - test, 266
+  - type casts, 93-95
+  - updates, 266, 269
+
+### F
+- facet_test function, 906–907
+- false condition
+  - internal representation, 157
+- false keyword, 58, 157
+- fetch/decode/execute cycle, 4
+- Fibonacci numbers, 909
+- Fibonacci sequence, 909–910
+- field
+  - defined, 865
+  - key, 602
+- fields
+  - defined, 109
+  - for input, 129
+  - for output, 109–111
+- flush. See also setw manipulator
+- file access methods
+  - random, 286
+  - sequential, 286
+- file error flags
+  - ios::badbit, 845
+  - ios::eofbit, 845
+  - ios::failbit, 845
+  - ios::goodbit, 845
+  - ios::hardfail, 845
+- file open modes
+  - ios::app, 840
+  - ios::ate, 840
+  - ios::binary, 840
+  - ios::in, 840, 876
+  - ios::out, 840, 876
+  - ios::trunc, 840
+- file positioning modes
+  - ios::beg, 857, 871
+  - ios::cur, 857, 871
+  - ios::end, 857, 871
+- files
+  - access methods. See file access methods
+  - binary. See binary files
+  - buffer, 289
+  - class implementation, 446, 452
+  - class specification, 446, 452
+  - closing, 489
+  - copy, 446–451
+  - end of, detection, 297–298
+  - error flags. See file error flags
+  - executable, 11, 21
+  - .h, 446–451
+  - header. See header files
+  - input, 281, 284
+  - ios flags, 840, 845
+  - ios flags, 28, 36
+  - multi-file projects, 446–451
+  - naming, 287, 300–301
+  - open errors, testing for, 299–300
+  - open modes, 839–840. See also file open modes
+  - opening, 288–289
+  - output, 285
+  - passing to functions, 375–376
+  - positioning flags. See file positioning modes
+  - positioning modes. See file positioning modes
+  - processing, loops and, 295–297
+  - purpose of, 284
+  - random access. See random access files
+  - reading, 285–286, 293–295
+  - read position, 294–295
+  - rewinding, 857–859
+  - sequential access, 286
+  - source, 11
+  - stream object, 287–289
+  - text. See text files
+  - types of, 286
+  - unformatted, 285, 290–292
+- file seek operations, 871
+- file stream classes, 838
+  - error flags, 839, 845–846
+- file stream objects, 287–289. See also istream class; ostream class
+- fill characters
+- find algorithm, STL, 1006
+- fixed manipulator, 114–117, 842
+- fixed-point notation, 114
+- flags, 167–168
+  - bit, 845
+  - file open modes, 840
+  - file positioning modes, 840
+- float
+  - state that act as, 845
+  - state bits, 6
+- floating point
+  - float data type, 49, 50
+- floating-point
+  - arguments, 88
+  - constants, 50–51
+  - data types, 49–52
+  - output, 114–115
+  - representations, 49
+  - value assignment, to integer variables, 51–52
+- floating-point numbers, 17
+  - comparing, 172–173
+  - defined, 49
+  - field width, 111
+- floppy disk drive, 6
+- flowchart
+  - decision structure, 161
+  - defined, 20
+  - do-while loop, 260
+  - if statement, 162
+  - if/else statement, 169
+  - if/else if statement, 175
+  - for loop, 267
+  - nested if statements, 184
+  - while loop, 244
+- flush manipulator, 842, 844
+- for each algorithm, STL, 1006, 1013
+- for loop, 266–272. See also loops
+  - counters, 267–269
+  - defined, 266
+  - event sequence, 267
+  - example of, 267
+  - expressions, omitting, 271
+  - flowchart, 267
+  - format of, 266
+  - header, 266
+  - initialization expression, 266–267, 269–271
+  - as pretest loop, 268
+  - test expression, 266
+  - update expression, 266–267, 269–271
+  - usage decision, 277
+  - user-defined, 270
+  - user-supplied, 335
+- formal parameters, 335
+- formatting
+  - defined, 108
+  - number to string conversion, 861
+  - output, 108–118
+- FORTRAN, 10
+- friend classes, 711
+- friend functions, 707–711
+  - declaration, 707
+  - defined, 707
+  - list, 707
+- front. STL member function
+  - deque container, 1094
+  - list container, 1053
+  - queue container, 1095
+  - vector container, 1004
+- fstream class, 837–839
+  - constructor, 840
+  - getline function, 850, 853
+  - member functions, 856
+  - open member function, 838
+- fstream header file, 288
+- function call, 325–331. See also functions
+  - arguments, 334–339
+  - defined, 324
+  - syntax, 339
+  - value-returning function, 346–349
+- function definition, 332–334
+  - defined, 332
+  - main function and, 332
+  - parameters, 338
+  - placement, 333
+  - value-returning function, 346
+- function notation, 96
+- functions. See also individual functions
+  - arguments, 334, 338–339
+  - body of, 324
+  - 375, 335–344

@@ -1,0 +1,13 @@
+# 15.6 Tying It All Together: Let's Move It
+
+Video game programmers often have to maintain a collection of figures that are simultaneously moving in various directions on the screen. Let's devise a solution to a simplified version of this problem. We will maintain a collection of geometric shapes and simultaneously animate those shapes. The functions used to directly access the screen and manage the timer are peculiar to Microsoft Windows, but the principles used are very general and are applicable to all operating systems.
+
+We begin with a class that represents a shape that is able to move in any of eight different directions, with each direction being specified by a pair of integer (X, Y) coordinates. Upward or downward motion is indicated by a Y component of ±1, and likewise, motion in a left or rightward direction is indicated by an X component of ±1. A value of 0 for an X or Y coordinate indicates lack of motion in that direction. Thus, a value of (0, 1) for (X, Y) indicates motion straight up, a value of (-1, 0) indicates motion to the left, and (1, 1) is motion that is simultaneously downward and to the right. The Shape class can be seen in lines 13–23 of the ShapeAnimator.h file.
+
+The Shape class has a move() function that is pure virtual. This is because a shape is moved by erasing it at its current position and redrawing it at a new position, and it is not possible to know how to draw a shape without knowing what type of shape it is.
+
+Our solution for representing the different shapes will use the five classes Shape, ComplexShape, SimpleShape, Box, and Tent. These classes form the inheritance hierarchy shown in Figure 15-2.
+
+![](bbox=[0.1, 0.54, 0.9, 0.75])
+
+The simpleShape class represents objects that can be drawn at a given position in a specified color. Accordingly, it has member variables for representing position and color and member functions for setting and accessing those values. The simpleShape class appears in lines 26–44 of the ShapeAnimator.h file. Notice that the simpleShape class is still abstract because it provides no implementation for the draw() method. The class does implement the move() method, though. This is because the move() method works the same way for all subclasses of SimpleShape: erase the shape at its current position, compute its new position, and draw the shape at the new position. The draw() method, however, works differently for each concrete subclass that implements it. Because draw() is virtual, the move() method will always call the appropriate version of draw(), even when the call to draw() is through a pointer to the abstract class Shape.
