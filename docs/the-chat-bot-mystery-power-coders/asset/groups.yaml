@@ -1,0 +1,2548 @@
+- raw:
+  - '[PAGE 0]
+
+
+    # # POWER CODERS
+
+
+    # ## THE CHATBOT MYSTERY
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_0_0.png)
+
+
+    C.R. MCKAY
+
+
+    ILLUSTRATED BY JOEL GENNARI'
+  - '[PAGE 1]
+
+
+    Digitized by the Internet Archive in 2022 with funding from Kahle/Austin Foundation'
+  - '[PAGE 2]
+
+
+    <!-- no content -->'
+  - '[PAGE 3]
+
+
+    <!-- no content -->'
+  - '[PAGE 4]
+
+
+    # # POWER CODERS
+
+
+    # ## THE CHATBOT MYSTERY
+
+
+    C.A. MCKAY
+
+
+    ILLUSTRATED BY JOEL GENNARI
+
+
+    PowerKiDS press.
+
+
+    New York'
+  - '[PAGE 5]
+
+
+    Published in 2019 by The Rosen Publishing Group, Inc. 29 East 21st Street, New
+    York, NY 10010
+
+
+    Copyright © 2019 by The Rosen Publishing Group, Inc.
+
+
+    All rights reserved. No part of this book may be reproduced in any form without
+    permission in writing from the publisher, except by a reviewer.
+
+
+    First Edition
+
+
+    Illustrator: Joel Gennari Interior layout: Tanya Dellaccio Managing Editor: Nathalie
+    Beullens-Maoui Editorial Director: Greg Roza
+
+
+    Library of Congress Cataloging-in-Publication Data Names: McKay, C. R. Title:
+    The chatbot mystery / C. R. McKay. Description: New York : PowerKids Press, [2019]
+    | Series: Power Coders | Identifiers: LCCN 2017060371| ISBN 9781538340097 (library
+    bound) | ISBN 9781538340103 [pbk.] | ISBN 9781538340110 (6 pack) Subjects: | CYAC:
+    Application software--Fiction. | Computer programming--Fiction. | Friendship--Fiction.
+    Classification: LCC PZ7.1 .M43543 Ch 2018 | DDC [Fic]--dc23 LC record available
+    at https://lccn.loc.gov/2017060371
+
+
+    Manufactured in the United States of America
+
+
+    CPSIA Compliance Information: Batch CS18PK. For Further Information contact Rosen
+    Publishing, New York, New York at 1-800-237-9932'
+  - '[PAGE 6]
+
+
+    # # CONTENTS
+
+
+    +   - Getting Ready for App Fest . 4
+
+    +   - What''s Up with Peter?... 7
+
+    +   - At App Fest . . . . . . . 13
+
+    +   - Whose Fault Is It? . . . 25
+
+    +   - Mystery Solved . . . . . 28'
+  - '[PAGE 7]
+
+
+    # NEWTON HIGH SCHOOL
+
+
+    SO...IF SOMEONE ASKS A ''WHO'' QUESTION, THE CHATBOT WILL KNOW IT SHOULD ANSWER
+    WITH A PERSON.
+
+
+    IF SOMEONE ASKS A ''WHEN'' QUESTION, THE ANSWER SHOULD BE A TIME.
+
+
+    | Types of Questions | Topics |
+
+    | :--- | :--- |
+
+    | What -> answer with a thing | Treat |
+
+    | Who -> answer with a person | Weather |
+
+    | When -> answer with time | Basketball |
+
+    | Where -> answer with a place | Color |
+
+
+    RIGHT. AND THE CHATBOT SHOULD ALSO PICK UP ON THE TOPIC OF THE QUESTION. LIKE
+    WEATHER OR TREAT. SO YOUR ''WHAT IS TREAT?'' FAVORITE TREAT? SHOULD BE ANSWERED
+    WITH ''BACON!''
+
+
+    WOOF!
+
+
+    DON''T SAY THE ''B'' WORD! IT SETS JACK OFF!'
+  - '[PAGE 8]
+
+
+    > NOT EXACTLY, PRINCIPAL GORDON. BUT HE''S OUR INSPIRATION!
+
+
+    > HEY CODERS! IS JACK LEARNING PROGRAMMING TOO?
+
+
+    > WE ARE DESIGNING A CHATBOT BASED ON JACK FOR THE YOUTH APP FEST.
+
+
+    > AND IF WE WIN APP FEST, WE GET $2,000 FOR NEW COMPUTERS.
+
+
+    > WOW! WHAT DO YOU CALL THIS CHATBOT?'
+  - '[PAGE 9]
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_9_0.png)
+
+
+    IT''S CALLED JACK THE DOG BOT.
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_9_1.png)
+
+
+    TOMMY ALWAYS MISSES JACK WHILE WE''RE IN SCHOOL.
+
+
+    IT''S HIS WAY OF "TALKING" TO JACK.
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_9_2.png)
+
+
+    A PERSON MESSAGES THE BOT.
+
+
+    WE PROGRAM THE BOT TO RESPOND THE WAY A TALKING DOG MIGHT.
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_9_3.png)
+
+
+    I GOTTA ADMIT... IT''S PRETTY HILARIOUS.'
+  - '[PAGE 10]
+
+
+    GOOD LUCK, CODERS!
+
+    I DID A TON OF RESEARCH LAST NIGHT ON CHATBOTS.
+
+
+    DID THEY KNOW THEY''RE A KIND OF ARTIFICIAL INTELLIGENCE?
+
+    YA DON''T SAY.
+
+
+    AND THE FATHER OF A.I. WAS ALAN TURING.
+
+
+    HMM.
+
+    THEY EVEN HAVE A TEST NAMED AFTER HIM - THE TURING TEST.
+
+
+    IF AN A.I. PASSES THE TEST,
+
+    IT IS INTELLIGENCE COMPARABLE TO A HUMAN.
+
+
+    TO PROVE THAT,
+
+    IT HAS TO FOOL A JUDGE INTO THINKING IT''S HUMAN.
+
+    BUT SO FAR,
+
+    NO CHATBOT HAS PASSED.'
+  - '[PAGE 11]
+
+
+    ARE YOU EVEN LISTENING TO ME?
+
+
+    UH...
+
+
+    YEAH...
+
+
+    TURING. A.I. CHATBOTS.
+
+
+    ANYWAY, I GOTTA GO.'
+  - '[PAGE 12]
+
+
+    PETER, HOW CAN A BOY ''LOOK'' LIKE A GIRL?
+
+
+    I''M NOT TALKING ABOUT CLOTHES, PETER.
+
+
+    THEN WHAT IS IT, MAY?
+
+
+    I MAY BE A GIRL,
+
+
+    BUT I''M NOT A GIRL.
+
+
+    IT''S NOT JUST YOU.
+
+
+    WELL, IT''S BETTER TO BE IN THE GAME FOR POST.
+
+
+    YOU NEED THESE COMPUTERS!'
+  - '[PAGE 13]
+
+
+    # THE NEXT DAY
+
+
+    | NAME | RESPONSE |
+
+    | --- | --- |
+
+    | MOOD | APP! HI! I LOVE YOU! |
+
+    | WHATS UP? | TWO PANTS |
+
+    | WHAT''S YOUR NAME? | MY NAME IS JACK THE DOG! |
+
+    | HOW ARE YOU? | |
+
+
+    > SORRY I''M LATE!
+
+
+    > AT LEAST I BEAT PETER.
+
+
+    > HE WASN''T IN HOMEROOM. I''LL CALL HIM.'
+  - '[PAGE 14]
+
+
+    | input | response |
+
+    |---|---|
+
+    | hello! | Arf! Hi! I love you! |
+
+    | what''s up | Two paws! |
+
+    | what''s your name? | My name is Jack the Dog! |
+
+    | how are you? | |
+
+
+    OKAY, SO WHEN PEOPLE ASK "WHAT''S UP?" THE RESPONSE WOULD BE "TWO PAWS!"
+
+
+    THAT IS SUPER CORNY, DUDE. BUT... I KINDA LOVE IT.
+
+
+    MEGA-WEIRD.
+
+
+    WHAT''S UP? AND DON''T SAY "TWO PAWS."
+
+
+    APPARENTLY PETER IS HOME WITH A COLD, HE SAYS HE''LL BE OUT TOMORROW TOO, WHICH
+    MEANS...
+
+
+    | put | |
+
+    |---|---|
+
+    | ello! | |
+
+    | what''s | |
+
+    | whats | |
+
+    | how are | |
+
+
+    hello! what''s up? how are
+
+
+    NO APP FEST!'
+  - '[PAGE 15]
+
+
+    THAT''S NOT EVEN THE WEIRD PART.
+
+    HE SAYS HE HASN''T BEEN GETTING MY TEXTS.
+
+    AND INSTEAD, I SHOULD MESSAGE HIM ON WHATSMESSAGE.
+
+    HE SAID HE''LL USE IT DURING THE COMPETITION AND WE SHOULD MESSAGE HIM.
+
+
+    THAT IS SOMEWHAT WEIRD, BUT NOT MEGA-WEIRD.
+
+    I HAVE HIGH STANDARDS FOR WEIRD.
+
+
+    WHAT''S WEIRD IS THAT HE JUST CHANGED HIS USERNAME.
+
+    GUESS HE''S NOW IDENTIKIN.
+
+    LIKE, HE DOESN''T EVEN HAVE A TWIN.
+
+
+    INPUT
+
+    RESPONSE
+
+    HELLO!
+
+    HI! I LOVE YOU!
+
+    WHAT''S...
+
+    PAWS!
+
+    WHAT''S YOU...
+
+    NAME IS JACK...
+
+    HOW ARE Y...
+
+
+    YOU KNOW PETER.
+
+    IT''S PROBABLY SOME REFERENCE TO THOSE SCIENCE FICTION BOOKS HE READS.
+
+    PROBABLY SOME CYBORG...
+
+    I''LL ADD HIM.
+
+
+    ME TOO.
+
+    FINE.'
+  - '[PAGE 16]
+
+
+    First Annual Youth App Tech Fest
+
+
+    Uhh... Every coder shop has at least four people.
+
+
+    Me too! I mean, he talked to me all night on VintageMessage. It really made me
+    feel better.
+
+
+    But we have a dog! We''ll be fine. And Peter is starting by. He even gave me a
+    pet talk last night.
+
+
+    I asked him how he was feeling, and he said ''fine.'' How are you? I can''t remember
+    the last time he asked!'
+  - '[PAGE 17]
+
+
+    YOU READY TO WIN, JACK-IN-THE-BOX?
+
+
+    OF COURSE WE''LL WIN. WHO DOESN''T WANT TO CHAT WITH A DOG ALL DAY. THAT''S, LIKE,
+    FREE THERAPY.
+
+
+    HA! PETER JUST TOLD ME THE FUNNIEST JOKE.
+
+
+    I''M GLAD WE HAVE "FUNNY PETER" BACK.
+
+    BUT WE NEED TO HAVE A TEAM HUDDLE.
+
+    WE''VE ONLY GOT FIFTEEN MINUTES.'
+  - '[PAGE 18]
+
+
+    WE NEED A GAME PLAN.
+
+    MS. JONES''S COLLABORATION IS KEY WITH THE JUDGES.
+
+    REAL PROGRAMMERS WORK TOGETHER TO FINISH BIG PROJECTS, LIKE MAJOR APPS.
+
+
+    LET''S TAKE TURNS WHEN WE PRESENT.
+
+    PLAY TO OUR INDIVIDUAL STRENGTHS.
+
+
+    COLLABORATE GOOD TIMES, COME ON!
+
+
+    GRACE, YOU DID MOST OF THE ARTWORK FOR THE POSTER BOARD.
+
+    WHY DON''T YOU TALK ABOUT THE APP''S DESIGN?
+
+
+    GOT IT!
+
+    NAH, YOU DID ALL THE A.I. RESEARCH, SO YOU SHOULD TALK ABOUT THE APP''S BACKGROUND.
+
+
+    NO PROB.
+
+    AND TOMMY AND PETER MADE UP THE RESPONSES.
+
+    TOMMY, I GUESS IT''S UP TO YOU TO PRESENT THAT PART.'
+  - '[PAGE 19]
+
+
+    WE''RE UP NEXT. I''M FREAKING OUT RIGHT NOW.
+
+
+    I JUST KEEP OVERTHINKING THE RESPONSES. LIKE PETER HAD THIS REALLY FUNNY "HOW
+    ARE YOU?" RESPONSE TO... BUT NOW I CAN''T REMEMBER IT...
+
+
+    WAS IT "AWFULLY WELL"?
+
+
+    NO, IT WAS WAY FUNNIER THAN THAT -- I''LL MESSAGE HIM.
+
+
+    What was the joke my pal remember?
+
+    Are you okay with that text?
+
+
+    HE BETTER RESPOND FAST.'
+  - '[PAGE 20]
+
+
+    > HE JUST "RESPONDED" ARE DOGS YOUR FAVORITE ANIMAL?
+
+
+    > THIS IS NOT THE TIME FOR 20 QUESTIONS, DUDE.
+
+
+    > AND HE KNOWS DOGS ARE YOUR FAVORITE...
+
+
+    > ARE DOGS YOUR FAVORITE ANIMAL?
+
+
+    > THIS DOESN''T MAKE ANY SENSE. LOOK.
+
+
+    > ARE DOGS YOUR FAVORITE ANIMAL?
+
+    > WHAT KIND OF JOKES DO YOU LIKE?'
+  - '[PAGE 21]
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_21_0.png)
+
+
+    NEXT UP, THE POWER CODERS FROM NEWTON HIGH SCHOOL!
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_21_1.png)
+
+
+    DO YOU EVER WISH YOU COULD TALK TO YOUR DOG ALL DAY LONG?
+
+
+    WE''RE THE POWER CODERS.
+
+
+    AND OUR APP IS CALLED JACK THE DOG BOT!
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_21_2.png)
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_21_3.png)
+
+
+    WITH THIS APP, YOUR DOG IS IN YOUR PHONE ALL DAY LONG!
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_21_4.png)
+
+
+    Y-YEAH. SO THIS APP ALLOWS PEOPLE TO CONNECT WITH JACK THE DOG ANYWHERE. WE RESPOND
+    TO COMMON QUESTIONS AND COMMENTS. FOR EXAMPLE, IF SOMEONE WERE TO ASK ''WHAT''S
+    UP,'' JACK THE DOG WOULD SAY, ''THAT''S FINE.'' AND IF YOU WERE TO ASK ''HOW ARE
+    YOU,'' JACK THE DOG WOULD SAY...
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_21_5.png)
+
+
+    HE WOULD SAY...'
+  md: '
+
+    ## POWER CODERS
+
+
+    ## THE CHATBOT MYSTERY
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_0_0.png)
+
+
+    C.R. MCKAY
+
+
+    ILLUSTRATED BY JOEL GENNARI
+
+
+    Digitized by the Internet Archive in 2022 with funding from Kahle/Austin Foundation
+
+
+    ## POWER CODERS
+
+
+    ## THE CHATBOT MYSTERY
+
+
+    C.R. MCKAY
+
+
+    ILLUSTRATED BY JOEL GENNARI
+
+
+    PowerKids Press.
+
+
+    New York
+
+
+    Published in 2019 by The Rosen Publishing Group, Inc. 29 East 21st Street, New
+    York, NY 10010
+
+
+    Copyright © 2019 by The Rosen Publishing Group, Inc.
+
+
+    All rights reserved. No part of this book may be reproduced in any form without
+    permission in writing from the publisher, except by a reviewer.
+
+
+    First Edition
+
+
+    Illustrator: Joel Gennari Interior layout: Tanya Dellaccio Managing Editor: Nathalie
+    Beullens-Maoui Editorial Director: Greg Roza
+
+
+    Library of Congress Cataloging-in-Publication Data Names: McKay, C. R. Title:
+    The chatbot mystery / C. R. McKay. Description: New York : PowerKids Press, [2019]
+    | Series: Power Coders | Identifiers: LCCN 2017060371| ISBN 9781538340097 (library
+    bound) | ISBN 9781538340103 [pbk.] | ISBN 9781538340110 (6 pack) Subjects: | CYAC:
+    Application software--Fiction. | Computer programming--Fiction. | Friendship--Fiction.
+    Classification: LCC PZ7.1 .M43543 Ch 2018 | DDC [Fic]--dc23 LC record available
+    at https://lccn.loc.gov/2017060371
+
+
+    Manufactured in the United States of America
+
+
+    CPSIA Compliance Information: Batch CS18PK. For Further Information contact Rosen
+    Publishing, New York, New York at 1-800-237-9932
+
+
+    ## CONTENTS
+
+
+    - Getting Ready for App Fest . 4
+
+    - What''s Up with Peter?... 7
+
+    - At App Fest . . . . . . 13
+
+    - Whose Fault Is It? . . . 25
+
+    - Mystery Solved . . . . . 28
+
+
+    ## NEWTON HIGH SCHOOL
+
+
+    SO...IF SOMEONE ASKS A ''WHO'' QUESTION, THE CHATBOT WILL KNOW IT SHOULD ANSWER
+    WITH A PERSON.
+
+
+    IF SOMEONE ASKS A ''WHEN'' QUESTION, THE ANSWER SHOULD BE A TIME.
+
+
+    | Types of Questions | Topics |
+
+    | :--- | :--- |
+
+    | What -> answer with a thing | Treat |
+
+    | Who -> answer with a person | Weather |
+
+    | When -> answer with time | Basketball |
+
+    | Where -> answer with a place | Color |
+
+
+    RIGHT. AND THE CHATBOT SHOULD ALSO PICK UP ON THE TOPIC OF THE QUESTION. LIKE
+    WEATHER OR TREAT. SO YOUR ''WHAT IS TREAT?'' FAVORITE TREAT? SHOULD BE ANSWERED
+    WITH ''BACON!''
+
+
+    WOOF!
+
+
+    DON''T SAY THE ''B'' WORD! IT SETS JACK OFF!
+
+
+    > NOT EXACTLY, PRINCIPAL GORDON. BUT HE''S OUR INSPIRATION!
+
+
+    > HEY CODERS! IS JACK LEARNING PROGRAMMING TOO?
+
+
+    > WE ARE DESIGNING A CHATBOT BASED ON JACK FOR THE YOUTH APP FEST.
+
+
+    > AND IF WE WIN APP FEST, WE GET $2,000 FOR NEW COMPUTERS.
+
+
+    > WOW! WHAT DO YOU CALL THIS CHATBOT?
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_9_0.png)
+
+
+    IT''S CALLED JACK THE DOG BOT.
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_9_1.png)
+
+
+    TOMMY ALWAYS MISSES JACK WHILE WE''RE IN SCHOOL.
+
+
+    IT''S HIS WAY OF "TALKING" TO JACK.
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_9_2.png)
+
+
+    A PERSON MESSAGES THE BOT.
+
+
+    WE PROGRAM THE BOT TO RESPOND THE WAY A TALKING DOG MIGHT.
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_9_3.png)
+
+
+    I GOTTA ADMIT... IT''S PRETTY HILARIOUS.
+
+
+    GOOD LUCK, CODERS!
+
+    I DID A TON OF RESEARCH LAST NIGHT ON CHATBOTS.
+
+
+    DID THEY KNOW THEY''RE A KIND OF ARTIFICIAL INTELLIGENCE?
+
+    YA DON''T SAY.
+
+
+    AND THE FATHER OF A.I. WAS ALAN TURING.
+
+
+    HMM.
+
+    THEY EVEN HAVE A TEST NAMED AFTER HIM - THE TURING TEST.
+
+
+    IF AN A.I. PASSES THE TEST,
+
+    IT IS INTELLIGENCE COMPARABLE TO A HUMAN.
+
+
+    TO PROVE THAT,
+
+    IT HAS TO FOOL A JUDGE INTO THINKING IT''S HUMAN.
+
+    BUT SO FAR,
+
+    NO CHATBOT HAS PASSED.
+
+
+    ARE YOU EVEN LISTENING TO ME?
+
+
+    UH...
+
+
+    YEAH...
+
+
+    TURING. A.I. CHATBOTS.
+
+
+    ANYWAY, I GOTTA GO.
+
+
+    PETER, HOW CAN A BOY ''LOOK'' LIKE A GIRL?
+
+
+    I''M NOT TALKING ABOUT CLOTHES, PETER.
+
+
+    THEN WHAT IS IT, MAY?
+
+
+    I MAY BE A GIRL,
+
+
+    BUT I''M NOT A GIRL.
+
+
+    IT''S NOT JUST YOU.
+
+
+    WELL, IT''S BETTER TO BE IN THE GAME FOR POST.
+
+
+    YOU NEED THESE COMPUTERS!
+
+
+    ## THE NEXT DAY
+
+
+    | NAME | RESPONSE |
+
+    | --- | --- |
+
+    | MOOD | APP! HI! I LOVE YOU! |
+
+    | WHAT''S UP? | TWO PAWS |
+
+    | WHAT''S YOUR NAME? | MY NAME IS JACK THE DOG! |
+
+    | HOW ARE YOU? | |
+
+
+    > SORRY I''M LATE!
+
+
+    > AT LEAST I BEAT PETER.
+
+
+    > HE WASN''T IN HOMEROOM. I''LL CALL HIM.
+
+
+    | input | response |
+
+    |---|---|
+
+    | hello! | Arf! Hi! I love you! |
+
+    | what''s up | Two paws! |
+
+    | what''s your name? | My name is Jack the Dog! |
+
+    | how are you? | |
+
+
+    OKAY, SO WHEN PEOPLE ASK "WHAT''S UP?" THE RESPONSE WOULD BE "TWO PAWS!"
+
+
+    THAT IS SUPER CORNY, DUDE. BUT... I KINDA LOVE IT.
+
+
+    MEGA-WEIRD.
+
+
+    WHAT''S UP? AND DON''T SAY "TWO PAWS."
+
+
+    APPARENTLY PETER IS HOME WITH A COLD, HE SAYS HE''LL BE OUT TOMORROW TOO, WHICH
+    MEANS...
+
+
+    | put | |
+
+    |---|---|
+
+    | ello! | |
+
+    | what''s | |
+
+    | whats | |
+
+    | how are | |
+
+
+    hello! what''s up? how are
+
+
+    NO APP FEST!
+
+
+    THAT''S NOT EVEN THE WEIRD PART.
+
+    HE SAYS HE HASN''T BEEN GETTING MY TEXTS.
+
+    AND INSTEAD, I SHOULD MESSAGE HIM ON WHATSMESSAGE.
+
+    HE SAID HE''LL USE IT DURING THE COMPETITION AND WE SHOULD MESSAGE HIM.
+
+
+    THAT IS SOMEWHAT WEIRD, BUT NOT MEGA-WEIRD.
+
+    I HAVE HIGH STANDARDS FOR WEIRD.
+
+
+    WHAT''S WEIRD IS THAT HE JUST CHANGED HIS USERNAME.
+
+    GUESS HE''S NOW IDENTIKIN.
+
+    LIKE, HE DOESN''T EVEN HAVE A TWIN.
+
+
+    | INPUT | RESPONSE |
+
+    | --- | --- |
+
+    | HELLO! | HI! I LOVE YOU! |
+
+    | WHAT''S... | PAWS! |
+
+    | WHAT''S YOU... | NAME IS JACK... |
+
+    | HOW ARE Y... | |
+
+
+    YOU KNOW PETER.
+
+    IT''S PROBABLY SOME REFERENCE TO THOSE SCIENCE FICTION BOOKS HE READS.
+
+    PROBABLY SOME CYBORG...
+
+    I''LL ADD HIM.
+
+
+    ME TOO.
+
+    FINE.
+
+
+    First Annual Youth App Tech Fest
+
+
+    Uhh... Every coder shop has at least four people.
+
+
+    Me too! I mean, he talked to me all night on VintageMessage. It really made me
+    feel better.
+
+
+    But we have a dog! We''ll be fine. And Peter is stopping by. He even gave me a
+    pet talk last night.
+
+
+    I asked him how he was feeling, and he said ''fine.'' How are you? I can''t remember
+    the last time he asked!
+
+
+    YOU READY TO WIN, JACK-IN-THE-BOX?
+
+
+    OF COURSE WE''LL WIN. WHO DOESN''T WANT TO CHAT WITH A DOG ALL DAY. THAT''S, LIKE,
+    FREE THERAPY.
+
+
+    HA! PETER JUST TOLD ME THE FUNNIEST JOKE.
+
+
+    I''M GLAD WE HAVE "FUNNY PETER" BACK.
+
+    BUT WE NEED TO HAVE A TEAM HUDDLE.
+
+    WE''VE ONLY GOT FIFTEEN MINUTES.
+
+
+    WE NEED A GAME PLAN.
+
+    MS. JONES''S COLLABORATION IS KEY WITH THE JUDGES.
+
+    REAL PROGRAMMERS WORK TOGETHER TO FINISH BIG PROJECTS, LIKE MAJOR APPS.
+
+
+    LET''S TAKE TURNS WHEN WE PRESENT.
+
+    PLAY TO OUR INDIVIDUAL STRENGTHS.
+
+
+    COLLABORATE GOOD TIMES, COME ON!
+
+
+    GRACE, YOU DID MOST OF THE ARTWORK FOR THE POSTER BOARD.
+
+    WHY DON''T YOU TALK ABOUT THE APP''S DESIGN?
+
+
+    GOT IT!
+
+    NAH, YOU DID ALL THE A.I. RESEARCH, SO YOU SHOULD TALK ABOUT THE APP''S BACKGROUND.
+
+
+    NO PROB.
+
+    AND TOMMY AND PETER MADE UP THE RESPONSES.
+
+    TOMMY, I GUESS IT''S UP TO YOU TO PRESENT THAT PART.
+
+
+    WE''RE UP NEXT. I''M FREAKING OUT RIGHT NOW.
+
+
+    I JUST KEEP OVERTHINKING THE RESPONSES. LIKE PETER HAD THIS REALLY FUNNY "HOW
+    ARE YOU?" RESPONSE TO... BUT NOW I CAN''T REMEMBER IT...
+
+
+    WAS IT "AWFULLY WELL"?
+
+
+    NO, IT WAS WAY FUNNIER THAN THAT -- I''LL MESSAGE HIM.
+
+
+    What was the joke my pal remember?
+
+    Are you okay with that text?
+
+
+    HE BETTER RESPOND FAST.
+
+
+    > HE JUST "RESPONDED" ARE DOGS YOUR FAVORITE ANIMAL?
+
+
+    > THIS IS NOT THE TIME FOR 20 QUESTIONS, DUDE.
+
+
+    > AND HE KNOWS DOGS ARE YOUR FAVORITE...
+
+
+    > ARE DOGS YOUR FAVORITE ANIMAL?
+
+
+    > THIS DOESN''T MAKE ANY SENSE. LOOK.
+
+
+    > ARE DOGS YOUR FAVORITE ANIMAL?
+
+    > WHAT KIND OF JOKES DO YOU LIKE?
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_21_0.png)
+
+
+    NEXT UP, THE POWER CODERS FROM NEWTON HIGH SCHOOL!
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_21_1.png)
+
+
+    DO YOU EVER WISH YOU COULD TALK TO YOUR DOG ALL DAY LONG?
+
+
+    WE''RE THE POWER CODERS.
+
+
+    AND OUR APP IS CALLED JACK THE DOG BOT!
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_21_2.png)
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_21_3.png)
+
+
+    WITH THIS APP, YOUR DOG IS IN YOUR PHONE ALL DAY LONG!
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_21_4.png)
+
+
+    Y-YEAH. SO THIS APP ALLOWS PEOPLE TO CONNECT WITH JACK THE DOG ANYWHERE. WE RESPOND
+    TO COMMON QUESTIONS AND COMMENTS. FOR EXAMPLE, IF SOMEONE WERE TO ASK ''WHAT''S
+    UP,'' JACK THE DOG WOULD SAY, ''THAT''S FINE.'' AND IF YOU WERE TO ASK ''HOW ARE
+    YOU,'' JACK THE DOG WOULD SAY...
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_21_5.png)
+
+
+    HE WOULD SAY...
+
+    '
+  mdcn: '
+
+
+    ## 代码少年
+
+
+    ## 聊天机器人之谜
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_0_0.png)
+
+
+    C.R. 麦凯
+
+
+    乔尔·根纳里插图
+
+
+    2022年由互联网档案馆数字化，Kahle/Austin基金会提供资助
+
+
+    ## 代码少年
+
+
+    ## 聊天机器人之谜
+
+
+    C.R. 麦凯
+
+
+    乔尔·根纳里插图
+
+
+    PowerKids出版社。
+
+
+    纽约
+
+
+    2019年由Rosen Publishing Group, Inc.出版，地址：纽约市东21街29号，纽约，NY 10010
+
+
+    版权所有 © 2019 Rosen Publishing Group, Inc.
+
+
+    版权所有。未经出版商书面许可，本书任何部分不得以任何形式复制，书评人除外。
+
+
+    第一版
+
+
+    插图：Joel Gennari 内部排版：Tanya Dellaccio 总编辑：Nathalie Beullens-Maoui 编辑总监：Greg Roza
+
+
+    美国国会图书馆图书在版编目数据 姓名：McKay, C. R. 书名：聊天机器人之谜 / C. R. 麦凯。描述：纽约：PowerKids出版社，[2019]
+    | 系列：代码少年 | 标识号：LCCN 2017060371 | ISBN 9781538340097（精装） | ISBN 9781538340103
+    [平装] | ISBN 9781538340110（6册装）主题：| CYAC：应用软件--小说。| 计算机编程--小说。| 友谊--小说。分类：LCC PZ7.1
+    .M43543 Ch 2018 | DDC [Fic]--dc23 LC记录可在 https://lccn.loc.gov/2017060371 查阅
+
+
+    美国制造
+
+
+    CPSIA合规信息：批次 CS18PK。如需更多信息，请联系纽约罗森出版公司，电话 1-800-237-9932
+
+
+    ## 目次
+
+
+    - 应用节准备中 . 4
+
+    - 彼得怎么了？... 7
+
+    - 在应用节上 . . . . . . 13
+
+    - 谁的错？. . . 25
+
+    - 谜团解开 . . . . . 28
+
+
+    ## 纽顿高中
+
+
+    所以……如果有人问“谁”的问题，聊天机器人就会知道应该用一个人来回答。
+
+
+    如果有人问“什么时候”的问题，答案应该是一个时间。
+
+
+    | 问题类型 | 主题 |
+
+    | :--- | :--- |
+
+    | What -> 用事物回答 | 点心 |
+
+    | Who -> 用人回答 | 天气 |
+
+    | When -> 用时间回答 | 篮球 |
+
+    | Where -> 用地点回答 | 颜色 |
+
+
+    对。聊天机器人还应该捕捉问题的主题。比如天气或点心。所以你的“什么是点心？最喜欢的点心？”应该用“培根！”来回答。
+
+
+    汪汪！
+
+
+    不要说“B”字词！这会让杰克发火！
+
+
+    > 不完全是，戈登校长。但他是我们的灵感！
+
+
+    > 嘿，编码者们！杰克也在学编程吗？
+
+
+    > 我们正在为青少年应用节设计一个基于杰克的聊天机器人。
+
+
+    > 如果我们赢得应用节，我们将获得2000美元用于购买新电脑。
+
+
+    > 哇！你们给这个聊天机器人起什么名字？
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_9_0.png)
+
+
+    它叫做杰克狗机器人。
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_9_1.png)
+
+
+    我们在学校时，汤米总是想念杰克。
+
+
+    这是他“和杰克说话”的方式。
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_9_2.png)
+
+
+    有人给机器人发消息。
+
+
+    我们编程让机器人像一只会说话的狗那样回应。
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_9_3.png)
+
+
+    我得承认……这挺好笑的。
+
+
+    祝好运，编码者们！
+
+
+    昨晚我对聊天机器人做了大量研究。
+
+
+    它们知道自己是一种人工智能吗？
+
+
+    你不说我也知道。
+
+
+    人工智能之父是艾伦·图灵。
+
+
+    嗯。
+
+
+    他们甚至有一个以他命名的测试——图灵测试。
+
+
+    如果一个人工智能通过了测试，
+
+
+    它的智能可与人类相比。
+
+
+    要证明这一点，
+
+
+    它必须骗过评委，让对方以为它是人类。
+
+
+    但到目前为止，
+
+
+    还没有聊天机器人通过。
+
+
+    你在听我说话吗？
+
+
+    嗯……
+
+
+    是啊……
+
+
+    图灵。人工智能聊天机器人。
+
+
+    反正，我得走了。
+
+
+    彼得，一个男孩怎么可能“看起来”像个女孩？
+
+
+    我不是在说衣服，彼得。
+
+
+    那是什么，梅？
+
+
+    我可能是个女孩，
+
+
+    但我不是女孩。
+
+
+    不只是你。
+
+
+    咳，还是待在游戏里发帖比较好。
+
+
+    你需要这些电脑！
+
+
+    ## 第二天
+
+
+    | 名称 | 回复 |
+
+    | --- | --- |
+
+    | 心情 | APP！嗨！我爱你！ |
+
+    | 最近怎么样？ | 两只爪子 |
+
+    | 你叫什么名字？ | 我叫杰克狗！ |
+
+    | 你好吗？ | |
+
+
+    > 抱歉我迟到了！
+
+
+    > 至少我比彼得早到。
+
+
+    > 他不在班级。我会给他打电话。
+
+
+    | 输入 | 回复 |
+
+    |---|---|
+
+    | hello! | Arf！嗨！我爱你！ |
+
+    | what''s up | 两只爪子！ |
+
+    | what''s your name? | 我叫杰克狗！ |
+
+    | how are you? | |
+
+
+    好吧，所以当人们问“最近怎么样？”时，回复应该是“两只爪子！”
+
+
+    这太土了，老兄。但……我有点喜欢。
+
+
+    超级奇怪。
+
+
+    最近怎么样？别说“两只爪子。”
+
+
+    看来彼得在家感冒了，他说他明天也不会出来，这意味着……
+
+
+    | 输入 | |
+
+    |---|---|
+
+    | ello! | |
+
+    | what''s | |
+
+    | whats | |
+
+    | how are | |
+
+
+    hello! 最近怎么样？你好吗
+
+
+    没有应用节了！
+
+
+    这还不是最奇怪的部分。
+
+
+    他说他收不到我的短信。
+
+
+    反而，我应该在WhatsMessage上给他发消息。
+
+
+    他说比赛期间会用它，我们应该给他发消息。
+
+
+    这有点奇怪，但不算超级奇怪。
+
+
+    我对“奇怪”的标准很高。
+
+
+    奇怪的是，他刚刚改了用户名。
+
+
+    猜他现在叫Identikin。
+
+
+    就像，他甚至没有双胞胎兄弟。
+
+
+    | 输入 | 回复 |
+
+    | --- | --- |
+
+    | HELLO! | 嗨！我爱你！ |
+
+    | WHAT''S... | 爪子！ |
+
+    | WHAT''S YOU... | 名字是杰克…… |
+
+    | HOW ARE Y... |  |
+
+
+    你了解彼得。
+
+
+    这大概是他读过的那些科幻书里的梗。
+
+
+    可能是某种赛博格……
+
+
+    我会加他。
+
+
+    我也是。
+
+
+    好吧。
+
+
+    第一届青少年应用科技节
+
+
+    嗯……每个编程小组至少有四个人。
+
+
+    我也是！我是说，他昨晚在VintageMessage上跟我聊了一整夜。这真的让我感觉好多了。
+
+
+    但我们有一只狗！我们会没事的。彼得也会过来。他昨晚甚至给我做了宠物打气谈话。
+
+
+    我问他感觉怎么样，他说“还好。”你好吗？我记不清上次他关心我是什么时候了！
+
+
+    准备好赢了吗，杰克盒子？
+
+
+    我们当然会赢。谁不想整天和狗聊天呢。那就像免费心理治疗一样。
+
+
+    哈！彼得刚刚讲了个最好笑的笑话。
+
+
+    很高兴我们又有“搞笑彼得”了。
+
+
+    但我们需要开个团队简短会议。
+
+
+    我们只有十五分钟了。
+
+
+    我们需要一个方案。
+
+
+    琼斯老师与评委的合作至关重要。
+
+
+    真正的程序员会合作完成大型项目，比如重要的应用程序。
+
+
+    我们展示时轮流发言。
+
+
+    发挥各自的优势。
+
+
+    合作，美好时光，加油！
+
+
+    格蕾丝，海报板上的大部分美术作品都是你做的。
+
+
+    你为什么不谈谈这个应用的设计呢？
+
+
+    明白了！
+
+
+    不，你做了所有人工智能研究，所以你应该谈谈这个应用的背景。
+
+
+    没问题。
+
+
+    汤米和彼得编造了回复内容。
+
+
+    汤米，我想那部分该由你来展示。
+
+
+    轮到我们了。我现在紧张极了。
+
+
+    我一直在过度思考回复。就像彼得有个真的很好笑的“你好吗？”回复……但现在我想不起来了……
+
+
+    是“糟糕地好吗”吗？
+
+
+    不，那比这好笑多了——我会给他发消息。
+
+
+    我朋友还记得那个笑话是什么吗？
+
+
+    你能接受那条短信吗？
+
+
+    他最好快点回复。
+
+
+    > 他刚刚“回复”了：狗是你最喜欢的动物吗？
+
+
+    > 现在不是玩二十个问题的时候，老兄。
+
+
+    > 而且他知道狗是你最喜欢的……
+
+
+    > 狗是你最喜欢的动物吗？
+
+
+    > 这完全说不通。看。
+
+
+    > 狗是你最喜欢的动物吗？
+
+
+    > 你喜欢什么样的笑话？
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_21_0.png)
+
+
+    接下来出场的是纽顿高中的代码少年！
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_21_1.png)
+
+
+    你有没有希望能整天和你的狗说话？
+
+
+    我们是代码少年。
+
+
+    我们的应用叫做杰克狗机器人！
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_21_2.png)
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_21_3.png)
+
+
+    有了这个应用，你的狗整天都在你手机里！
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_21_4.png)
+
+
+    嗯……是的。所以这个应用让人们随时随地与杰克狗联系。我们会回应常见的问题和评论。例如，如果有人问“最近怎么样，”杰克狗会说“没关系。”如果你问“你好吗，”杰克狗会说……
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_21_5.png)
+
+
+    他会说……
+
+
+    '
+  merge: -1
+- raw:
+  - '[PAGE 22]
+
+
+    > I''M DOING A-RE-FULLY WELL!
+
+
+    POWER CODER
+
+
+    POWER CODER
+
+
+    CLICK'
+  - '[PAGE 23]
+
+
+    CHATBOTS ARE NOTHING NEW.
+
+
+    THE FIRST "CHATTERBOT" WAS CREATED IN 1966. HER NAME WAS ELIZA.
+
+
+    TODAY THERE ARE TENS OF THOUSANDS OF BOTS USED ON MESSAGE APPS.
+
+
+    OURS WILL BE SET APART BY ITS ABILITY TO SIMULATE TALKING TO AN ANIMAL.
+
+
+    WELL... WHAT WE IMAGINE TALKING TO JACK THE DOG WOULD BE LIKE.'
+  - '[PAGE 24]
+
+
+    THIS IS ALL ABOUT CREATING A FUN USER EXPERIENCE.
+
+
+    WE''VE CREATED A FUNNY DOG CARTOON FOR THE THUMBNAIL.
+
+
+    IF THE USER PRESSES A "GIF" BUTTON, JACK SENDS HILARIOUS DOG GIFS.
+
+
+    # Jack
+
+
+    a Bot
+
+
+    AND WHO DOESN''T LOVE HILARIOUS GIFS?
+
+
+    WE''LL LET JACK HAVE THE FINAL WORD.
+
+
+    WE HOPE HE MAKES YOUR DAY JUST LIKE OUR CHATBOT WILL!
+
+
+    WOOF!
+
+
+    THANK YOU, POWER CODERS. NEXT UP, WE HAVE-'
+  - '[PAGE 25]
+
+
+    I BLEW IT!
+
+
+    IF THERE WERE AN AWARD FOR CLAMMING UP, YOU''D-
+
+
+    NOT HELPING, GRACE.
+
+
+    LISTEN, TOMMY. I THINK YOU DID FINE.
+
+
+    WHAT HAPPENS HAPPENS.'
+  - '[PAGE 26]
+
+
+    IT''S JUST-
+
+
+    I WAS WAITING FOR PETER TO ANSWER ME.
+
+
+    AND HE WOULDN''T GIVE ME A STRAIGHT ANSWER!
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_26_0.png)
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_26_1.png)
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_26_2.png)
+
+
+    PETER''S THE JOKER OF THE GROUP. WE NEEDED HIM TODAY.
+
+
+    WHEN ONE PART OF A TEAM IS LOST, SO IS THE SKILL THEY BRING TO THE TEAM.
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_26_3.png)
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_26_4.png)
+
+
+    UGH!
+
+
+    AND HE''S JUST MESSAGING ME AS IF NOTHING IS WRONG.
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_26_5.png)
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_26_6.png)'
+  - '[PAGE 27]
+
+
+    NOW IT''S TIME TO ANNOUNCE THE WINNER OF THE FIRST ANNUAL YOUTH APP FEST.
+
+
+    IN FIRST PLACE-
+
+
+    THE PRINCE VALLEY PROGRAMMERS!'
+  - '[PAGE 28]
+
+
+    > IT''S ALL MY FAULT.
+
+
+    > I''LL TELL YOU WHOSE FAULT IT IS...
+
+
+    > SOMETHING ISN''T RIGHT.
+
+
+    > WHAT DO YOU MEAN?
+
+
+    > THIS THING WITH PETER IS FISHER THAN A SUSHI BAR.
+
+
+    > AND I''M GOING TO FIGURE IT OUT.'
+  - '[PAGE 29]
+
+
+    > PETER ARNOLD ADLER, I WANT ANSWERS.
+
+
+    > YOU OUR SCHOOL WELL LAST YEAR WITH STREP THROAT. YET YOU SKIP APP FEST FOR A
+    COLD?
+
+
+    > FINE, WE''LL TALK ABOUT IT TOMORROW. BUT I JUST WANT YOU TO KNOW THAT YOU COST
+    US NEW COMPUTERS.
+
+
+    # THE NEXT DAY:
+
+
+    > WELL, YOU RECOVER QUICKLY.
+
+
+    > I KNEW IT. YOU''RE NOT EVEN SICK.
+
+
+    > COME ON, GUYS...LET''S JUST HEAR HIM OUT.'
+  - '[PAGE 30]
+
+
+    > > I WAS TRYING TO DO TWO THINGS AT ONCE.
+
+
+    > > WHAT THINGS?
+
+
+    > > TO HELP YOU..
+
+
+    > > AND TO DISTRACT MYSELF FROM COURT.
+
+
+    > > COURT?'
+  - '[PAGE 31]
+
+
+    IT''S MY PARENTS. THEY''RE GETTING A DIVORCE.
+
+
+    MY MOM WANTS FULL CUSTODY AND...
+
+
+    IT GOT UGLY.
+
+
+    I COULDN''T THINK LAST WEEK.
+
+
+    I WAS SO WORRIED I WOULDN''T EVER SEE MY DAD.
+
+
+    BUT I WANTED TO HELP MAKE THE BOT TOO.
+
+
+    PETER, I HAD NO IDEA...
+
+
+    THAT SUCKS, DUDE. I''M SORRY. WHY DIDN''T YOU CALL US OR AT LEAST TELL US ON WHATSMESSAGE
+    YESTERDAY?'
+  - '[PAGE 32]
+
+
+    YOU WEREN''T TALKING TO ME ON WHATSMESSAGE...
+
+
+    I AM SO CONFUSED RIGHT NOW. WHERE WE BEING CATFISHED?!
+
+
+    NO... NO ONE WAS TALKING TO YOU.
+
+
+    WELL, NO HUMAN.
+
+
+    CYBORG?!?
+
+
+    NO, GUYS...
+
+
+    IT WAS A CHATBOT.'
+  - '[PAGE 33]
+
+
+    I FOUND IT WHILE RESEARCHING FOR OUR APP.
+
+
+    IT''S A NEW BOT ON ''WHATSMESSAGE'' THAT HAS CONVERSATIONS WITH PEOPLE.
+
+
+    IDENTIKAL TWIN.
+
+
+    YOU CAN EVEN PROGRAM A FEW THINGS THAT YOU''D SAY AND IT MIMICS THOSE RESPONSES.
+
+
+    YOU''RE TELLING ME I WAS TALKING TO A BOT?
+
+
+    I TOLD IT MY DEEPEST FEARS!
+
+
+    I WAS BOUNCING ARTISTIC IDEAS OFF A BOT?
+
+
+    WELL YOU FOOLED US, PETER.
+
+    WE THOUGHT WE WERE TALKING TO YOU.'
+  - '[PAGE 34]
+
+
+    I KNOW.
+
+    I SHOULD HAVE TOLD YOU GUYS WHAT WAS GOING ON.
+
+    WE WOULD HAVE LISTENED!
+
+
+    MAYBE NOT BETTER THAN IDENTICALWIN.
+
+    BUT WE WOULD HAVE TRIED!
+
+
+    I KNOW... I''M SORRY... I WON''T DO THAT AGAIN.
+
+
+    GOOD. BECAUSE TURNS OUT WE NEED YOUR JUDGMENT TO WIN COMPETITIONS. WITHOUT YOU,
+    I HAD NO FUNNY RESPONSES. LIKE, WHAT''S A GOOD RESPONSE TO "HOW ARE YOU?"
+
+
+    HMMM...
+
+
+    I''M DOGGONE GOOD!'
+  - '[PAGE 35]
+
+
+    WE''VE GOT ONE YEAR TO CREATE JACK THE DOG BOT 2.0.
+
+    ANY IDEAS?
+
+
+    JACK SHOULDN''T JUST BE FUNNY. HE SHOULD BE... LIKE A GOOD FRIEND.
+
+
+    HE SHOULD ASK QUESTIONS ABOUT THE USER AND REMEMBER THE ANSWERS.
+
+
+    HE SHOULD SAY THINGS TO CHEER THEM UP WHEN THEY''RE SAD!
+
+
+    WOW. SOUNDS LIKE YOU GUYS HAVE THIS ALL FIGURED OUT.
+
+
+    GUESS I CAN LEAVE NOW...
+
+
+    KIDDING!
+
+
+    HA HA HA HA HA HA HA HA HA'
+  - '[PAGE 36]
+
+
+    <!-- no content -->'
+  - '[PAGE 37]
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_37_0.png)
+
+
+    # TITLES IN THIS SERIES
+
+
+    +   - THE CHATBOT MYSTERY
+
+    +   - A PECULIAR SEQUENCE OF EVENTS
+
+    +   - THE SECRET OF THE FIVE BUGS
+
+    +   - THE SIMULATED FRIEND'
+  md: '
+
+    > I''M DOING A-RE-FULLY WELL!
+
+
+    POWER CODER
+
+
+    POWER CODER
+
+
+    CLICK
+
+
+    CHATBOTS ARE NOTHING NEW.
+
+
+    THE FIRST "CHATTERBOT" WAS CREATED IN 1966. HER NAME WAS ELIZA.
+
+
+    TODAY THERE ARE TENS OF THOUSANDS OF BOTS USED ON MESSAGE APPS.
+
+
+    OURS WILL BE SET APART BY ITS ABILITY TO SIMULATE TALKING TO AN ANIMAL.
+
+
+    WELL... WHAT WE IMAGINE TALKING TO JACK THE DOG WOULD BE LIKE.
+
+
+    THIS IS ALL ABOUT CREATING A FUN USER EXPERIENCE.
+
+
+    WE''VE CREATED A FUNNY DOG CARTOON FOR THE THUMBNAIL.
+
+
+    IF THE USER PRESSES A "GIF" BUTTON, JACK SENDS HILARIOUS DOG GIFS.
+
+
+    ## Jack
+
+
+    a Bot
+
+
+    AND WHO DOESN''T LOVE HILARIOUS GIFS?
+
+
+    WE''LL LET JACK HAVE THE FINAL WORD.
+
+
+    WE HOPE HE MAKES YOUR DAY JUST LIKE OUR CHATBOT WILL!
+
+
+    WOOF!
+
+
+    THANK YOU, POWER CODERS. NEXT UP, WE HAVE-
+
+
+    I BLEW IT!
+
+
+    IF THERE WERE AN AWARD FOR CLAMMING UP, YOU''D-
+
+
+    NOT HELPING, GRACE.
+
+
+    LISTEN, TOMMY. I THINK YOU DID FINE.
+
+
+    WHAT HAPPENS HAPPENS.
+
+
+    IT''S JUST-
+
+
+    I WAS WAITING FOR PETER TO ANSWER ME.
+
+
+    AND HE WOULDN''T GIVE ME A STRAIGHT ANSWER!
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_26_0.png)
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_26_1.png)
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_26_2.png)
+
+
+    PETER''S THE JOKER OF THE GROUP. WE NEEDED HIM TODAY.
+
+
+    WHEN ONE PART OF A TEAM IS LOST, SO IS THE SKILL THEY BRING TO THE TEAM.
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_26_3.png)
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_26_4.png)
+
+
+    UGH!
+
+
+    AND HE''S JUST MESSAGING ME AS IF NOTHING IS WRONG.
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_26_5.png)
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_26_6.png)
+
+
+    NOW IT''S TIME TO ANNOUNCE THE WINNER OF THE FIRST ANNUAL YOUTH APP FEST.
+
+
+    IN FIRST PLACE-
+
+
+    THE PRINCE VALLEY PROGRAMMERS!
+
+
+    > IT''S ALL MY FAULT.
+
+
+    > I''LL TELL YOU WHOSE FAULT IT IS...
+
+
+    > SOMETHING ISN''T RIGHT.
+
+
+    > WHAT DO YOU MEAN?
+
+
+    > THIS THING WITH PETER IS FISHIER THAN A SUSHI BAR.
+
+
+    > AND I''M GOING TO FIGURE IT OUT.
+
+
+    > PETER ARNOLD ADLER, I WANT ANSWERS.
+
+
+    > YOU OUR SCHOOL WELL LAST YEAR WITH STREP THROAT. YET YOU SKIP APP FEST FOR A
+    COLD?
+
+
+    > FINE, WE''LL TALK ABOUT IT TOMORROW. BUT I JUST WANT YOU TO KNOW THAT YOU COST
+    US NEW COMPUTERS.
+
+
+    ## THE NEXT DAY:
+
+
+    > WELL, YOU RECOVER QUICKLY.
+
+
+    > I KNEW IT. YOU''RE NOT EVEN SICK.
+
+
+    > COME ON, GUYS...LET''S JUST HEAR HIM OUT.
+
+
+    > > I WAS TRYING TO DO TWO THINGS AT ONCE.
+
+
+    > > WHAT THINGS?
+
+
+    > > TO HELP YOU...
+
+
+    > > AND TO DISTRACT MYSELF FROM COURT.
+
+
+    > > COURT?
+
+
+    IT''S MY PARENTS. THEY''RE GETTING A DIVORCE.
+
+
+    MY MOM WANTS FULL CUSTODY AND...
+
+
+    IT GOT UGLY.
+
+
+    I COULDN''T THINK LAST WEEK.
+
+
+    I WAS SO WORRIED I WOULDN''T EVER SEE MY DAD.
+
+
+    BUT I WANTED TO HELP MAKE THE BOT TOO.
+
+
+    PETER, I HAD NO IDEA...
+
+
+    THAT SUCKS, DUDE. I''M SORRY. WHY DIDN''T YOU CALL US OR AT LEAST TELL US ON WHATSMESSAGE
+    YESTERDAY?
+
+
+    YOU WEREN''T TALKING TO ME ON WHATSMESSAGE...
+
+
+    I AM SO CONFUSED RIGHT NOW. WERE WE BEING CATFISHED?!
+
+
+    NO... NO ONE WAS TALKING TO YOU.
+
+
+    WELL, NO HUMAN.
+
+
+    CYBORG?!?
+
+
+    NO, GUYS...
+
+
+    IT WAS A CHATBOT.
+
+
+    I FOUND IT WHILE RESEARCHING FOR OUR APP.
+
+
+    IT''S A NEW BOT ON ''WHATSMESSAGE'' THAT HAS CONVERSATIONS WITH PEOPLE.
+
+
+    IDENTICAL TWIN.
+
+
+    YOU CAN EVEN PROGRAM A FEW THINGS THAT YOU''D SAY AND IT MIMICS THOSE RESPONSES.
+
+
+    YOU''RE TELLING ME I WAS TALKING TO A BOT?
+
+
+    I TOLD IT MY DEEPEST FEARS!
+
+
+    I WAS BOUNCING ARTISTIC IDEAS OFF A BOT?
+
+
+    WELL YOU FOOLED US, PETER.
+
+
+    WE THOUGHT WE WERE TALKING TO YOU.
+
+
+    I KNOW.
+
+
+    I SHOULD HAVE TOLD YOU GUYS WHAT WAS GOING ON.
+
+
+    WE WOULD HAVE LISTENED!
+
+
+    MAYBE NOT BETTER THAN IDENTICAL TWIN.
+
+
+    BUT WE WOULD HAVE TRIED!
+
+
+    I KNOW... I''M SORRY... I WON''T DO THAT AGAIN.
+
+
+    GOOD. BECAUSE TURNS OUT WE NEED YOUR JUDGMENT TO WIN COMPETITIONS. WITHOUT YOU,
+    I HAD NO FUNNY RESPONSES. LIKE, WHAT''S A GOOD RESPONSE TO "HOW ARE YOU?"
+
+
+    HMMM...
+
+
+    I''M DOGGONE GOOD!
+
+
+    WE''VE GOT ONE YEAR TO CREATE JACK THE DOG BOT 2.0.
+
+
+    ANY IDEAS?
+
+
+    JACK SHOULDN''T JUST BE FUNNY. HE SHOULD BE... LIKE A GOOD FRIEND.
+
+
+    HE SHOULD ASK QUESTIONS ABOUT THE USER AND REMEMBER THE ANSWERS.
+
+
+    HE SHOULD SAY THINGS TO CHEER THEM UP WHEN THEY''RE SAD!
+
+
+    WOW. SOUNDS LIKE YOU GUYS HAVE THIS ALL FIGURED OUT.
+
+
+    GUESS I CAN LEAVE NOW...
+
+
+    KIDDING!
+
+
+    HA HA HA HA HA HA HA HA HA
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_37_0.png)
+
+
+    ## TITLES IN THIS SERIES
+
+
+    - THE CHATBOT MYSTERY
+
+    - A PECULIAR SEQUENCE OF EVENTS
+
+    - THE SECRET OF THE FIVE BUGS
+
+    - THE SIMULATED FRIEND
+
+    '
+  mdcn: '
+
+    > 我过得好极了！
+
+
+    强力编码者
+
+
+    强力编码者
+
+
+    点击
+
+
+    聊天机器人并非新事物。
+
+
+    第一个“聊天机器人”创建于1966年。它的名字叫伊丽莎。
+
+
+    如今，消息应用上有成千上万的机器人在使用。
+
+
+    我们的与众不同之处在于它能模拟与动物对话的能力。
+
+
+    嗯……这就是我们想象与杰克这只狗对话的样子。
+
+
+    这一切都是为了创造有趣的用户体验。
+
+
+    我们为缩略图创作了一只搞笑的狗卡通。
+
+
+    如果用户点击“GIF”按钮，杰克会发送搞笑的狗GIF。
+
+
+    ## 杰克
+
+
+    一个机器人
+
+
+    谁不喜欢搞笑的GIF呢？
+
+
+    我们让杰克有最后发言权。
+
+
+    希望他能像我们的聊天机器人一样让你的一天变得美好！
+
+
+    汪汪！
+
+
+    谢谢，强力编码者。接下来，我们有—
+
+
+    我搞砸了！
+
+
+    如果有“沉默寡言奖”，你非—
+
+
+    没帮上忙，格蕾丝。
+
+
+    听着，汤米。我觉得你表现得不错。
+
+
+    发生了就发生了。
+
+
+    只是—
+
+
+    我一直在等彼得回答我。
+
+
+    他就是不给我一个明确的回答！
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_26_0.png)
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_26_1.png)
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_26_2.png)
+
+
+    彼得是团队里的开心果。我们今天本需要他。
+
+
+    当团队失去一部分人，他们带来的技能也随之流失。
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_26_3.png)
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_26_4.png)
+
+
+    唉！
+
+
+    他还像没事人一样给我发消息。
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_26_5.png)
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_26_6.png)
+
+
+    现在是公布第一届青少年应用节获奖者的时候了。
+
+
+    第一名—
+
+
+    王子谷程序员队！
+
+
+    > 都是我的错。
+
+
+    > 我来告诉你是谁的错……
+
+
+    > 有点不对劲。
+
+
+    > 你什么意思？
+
+
+    > 这件事关于彼得，比寿司店还可疑。
+
+
+    > 我要查个水落石出。
+
+
+    > 彼得·阿诺德·阿德勒，我要答案。
+
+
+    > 去年你患链球菌性咽喉炎时还来上学，可现在为了感冒就缺席应用节？
+
+
+    > 好吧，我们明天再谈。但我只想让你知道，你让我们失去了新电脑。
+
+
+    ## 第二天：
+
+
+    > 嗯，你恢复得真快。
+
+
+    > 我就知道。你根本没生病。
+
+
+    > 来吧，伙计们……我们就听他把话说完。
+
+
+    > > 我当时想同时做两件事。
+
+
+    > > 什么事？
+
+
+    > > 为了帮你……
+
+
+    > > 还要让自己分心，不去想法庭的事。
+
+
+    > > 法庭？
+
+
+    是我父母。他们要离婚了。
+
+
+    我妈妈想要全监护权，而且……
+
+
+    情况变得很糟糕。
+
+
+    上周我根本无法思考。
+
+
+    我非常担心再也见不到我爸爸。
+
+
+    但我也想帮忙做机器人。
+
+
+    彼得，我完全不知道……
+
+
+    真倒霉，老兄。对不起。你昨天为什么不给我们打电话，或者至少在WhatsMessage上告诉我们？
+
+
+    你昨天在WhatsMessage上也没跟我说话……
+
+
+    我现在太困惑了。我们是不是被“猫钓”了？！
+
+
+    不……没有人跟你说话。
+
+
+    嗯，没有人类。
+
+
+    赛博格？！
+
+
+    不，伙计们……
+
+
+    是个聊天机器人。
+
+
+    我在为我们的应用做研究时发现了它。
+
+
+    这是WhatsMessage上一个新机器人，可以和人们对话。
+
+
+    一模一样的双胞胎。
+
+
+    你甚至可以编程设置几句你会说的话，它会模仿这些回答。
+
+
+    你是说我一直在跟机器人说话？
+
+
+    我把我最深的恐惧都告诉它了！
+
+
+    我一直在跟机器人交流艺术创意？
+
+
+    你把我们骗了，彼得。
+
+
+    我们以为在跟你说话。
+
+
+    我知道。
+
+
+    我本该告诉你们发生了什么。
+
+
+    我们会听的！
+
+
+    也许不如一模一样的双胞胎好。
+
+
+    但我们会尝试的！
+
+
+    我知道……对不起……我不会再那样做了。
+
+
+    好。因为结果证明我们需要你的判断力来赢得比赛。没有你，我就没有幽默的回答。比如，“你好吗？”的好回答是什么？
+
+
+    嗯……
+
+
+    我棒极了！
+
+
+    我们有一年时间来创建杰克狗机器人2.0。
+
+
+    有什么想法？
+
+
+    杰克不应该只是好笑。他应该……像个好朋友。
+
+
+    他应该询问用户的问题并记住答案。
+
+
+    当他们难过时，他应该说些话让他们开心起来！
+
+
+    哇。听起来你们都想好了。
+
+
+    看来我现在可以走了……
+
+
+    开玩笑的！
+
+
+    哈哈哈哈哈哈哈哈
+
+
+    ![](img/030f2543a8df8c8752fa12f80455e511_37_0.png)
+
+
+    ## 本系列标题
+
+
+    - 聊天机器人之谜
+
+    - 一系列离奇事件
+
+    - 五个漏洞的秘密
+
+    - 模拟朋友
+
+    '
+  merge: 1
