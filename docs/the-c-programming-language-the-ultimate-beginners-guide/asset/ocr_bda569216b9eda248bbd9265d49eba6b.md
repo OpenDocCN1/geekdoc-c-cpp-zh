@@ -1,0 +1,1 @@
+The width argument in the %s placeholder, sets the width to twenty characters. This placeholder is ideal for displaying lists and tables. Many more placeholder width, precision, padding, and other options are available. The documentation for the printf function lists the variety, plus a few examples.

@@ -2236,6 +2236,7 @@
 +   [C 语言语言，ANSI C](docs/the-c-programming-language-ansi-c/README.md)
 +   [C++ 语言，第四版（Jason Arnold's Library）](docs/the-c-programming-language-fourth-edition-jason-arnolds-libr/README.md)
 +   [C程序语言：第二版](docs/the-c-programming-language-second-edition/README.md)
++   [C 程序设计语言：终极初学者指南](docs/the-c-programming-language-the-ultimate-beginners-guide/README.md)
 +   [C++ 语言](docs/the-c-programming-lenguage/README.md)
 +   [C# 编程黄书：从原理开始学习 C# 编程](docs/the-c-programming-yellow-book-learn-to-program-in-c-from-fir/README.md)
 +   [C++ 标准库](docs/the-c-standard-library/README.md)

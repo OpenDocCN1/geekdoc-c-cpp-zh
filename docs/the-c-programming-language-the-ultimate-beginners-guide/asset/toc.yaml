@@ -1,0 +1,68 @@
+level_changes:
+- line: 98
+  before: 2
+  after: 3
+- line: 177
+  before: 2
+  after: 3
+- line: 194
+  before: 2
+  after: 3
+- line: 200
+  before: 2
+  after: 3
+- line: 211
+  before: 2
+  after: 3
+- line: 217
+  before: 2
+  after: 3
+- line: 410
+  before: 2
+  after: 3
+- line: 1418
+  before: 1
+  after: 3
+- line: 1995
+  before: 2
+  after: 3
+- line: 2210
+  before: 2
+  after: 3
+- line: 2321
+  before: 2
+  after: 3
+- line: 2367
+  before: 2
+  after: 3
+- line: 3046
+  before: 2
+  after: 3
+- line: 3126
+  before: 2
+  after: 3
+- line: 3951
+  before: 2
+  after: 3
+- line: 4641
+  before: 2
+  after: 3
+- line: 4672
+  before: 2
+  after: 3
+- line: 4942
+  before: 2
+  after: 3
+- line: 5169
+  before: 2
+  after: 3
+text_changes:
+- line: 1793
+  before: Switch/Else 语句
+  after: Switch 语句
+- line: 2321
+  before: '*For* 关键字'
+  after: For 关键字
+- line: 3454
+  before: Strstr / 字符串字符串
+  after: Strstr / 字符串查找
