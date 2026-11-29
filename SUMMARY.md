@@ -2328,6 +2328,7 @@
 +   [Robert C. Martin 整洁代码合集](docs/the-robert-c-martin-clean-code-collection/README.md)
 +   [罗伯特·C·马丁整洁代码合集](docs/the-robert-c-martin-clean-code-collection-collection/README.md)
 +   [罗伯特 C. Martin 洁净代码集（合集）（Robert C. Martin 系列）](docs/the-robert-c-martin-clean-code-collection-collection-robert-/README.md)
++   [C++ 入门指南](docs/the-rooks-guide-to-c/README.md)
 +   [Rust 编程语言（第 2 版）](docs/the-rust-programming-language-2nd-edition/README.md)
 +   [SAS 程序员员 PROC REPORT 秘籍：从基础到高级的报告技术](docs/the-sas-programmers-proc-report-handbook-basic-to-advanced-r/README.md)
 +   [SAS 程序员 PROC REPORT 秘籍：ODS 伴侣](docs/the-sas-programmers-proc-report-handbook-ods-companion/README.md)
