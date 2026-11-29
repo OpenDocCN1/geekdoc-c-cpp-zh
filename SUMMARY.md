@@ -2303,6 +2303,7 @@
 +   [Java EE 架构师手册（第二版）：如何成为成功的 Java EE 应用架构师](docs/the-java-ee-architects-handbook-second-edition-how-to-be-a-s/README.md)
 +   [JavaScript 编程语言](docs/the-javascript-programming-language/README.md)
 +   [SQL 语言（第 2 版）](docs/the-language-of-sql-2nd-edition/README.md)
++   [SQL 语言（学习）](docs/the-language-of-sql-learning/README.md)
 +   [图书员编程语言入门指南：LITA 指南](docs/the-librarians-introduction-to-programming-languages-a-lita-/README.md)
 +   [Linux 编程接口：Linux 和 UNIX 系统编程手册](docs/the-linux-programming-interface-a-linux-und-unix-system-prog/README.md)
 +   [冒险游戏编程入门指南：用 C#（及语言）编写复古文本冒险游戏](docs/the-little-book-of-adventure-game-programming-program-retro-/README.md)

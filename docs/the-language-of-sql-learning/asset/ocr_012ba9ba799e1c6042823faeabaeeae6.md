@@ -1,0 +1,9 @@
+an attribute of the Tests table and the grade was in the Grades table. By putting both the Grade and TotalPoints in a single table in this star schema design, we can more easily sum grades and compute averages (Grade divided by the TotalPoints) for any set of data.
+
+Certainly, this is only a brief introduction to the subject of designing databases for data warehouse applications. However, it illustrates the point that there are many different ways to design a database, and the best way often relates to the type of software that will be used with the data.
+
+# # Looking Ahead
+
+This chapter covered the *principles* of database design. We discussed the basics of the normalization process, showing how a database with a single table can be converted into a more flexible structure with multiple tables, related by additional key columns. We also emphasized that database design is not merely a technical exercise. Attention must be paid to the organizational realities and to considerations as to how the data will be accessed and utilized. Finally, we briefly described the star schema as an alternative to conventional normalized design, in an effort to emphasize that there is often more than one feasible approach.
+
+In our final chapter, “Strategies for Displaying Data,” we’ll discuss some interesting possibilities for using spreadsheets to complement our knowledge of SQL. In our quest to sharpen our SQL skills, we must not forget that there is a world out there beyond SQL. We should not expend efforts on SQL when the underlying objective can be accomplished more effectively through other means.
