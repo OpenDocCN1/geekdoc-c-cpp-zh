@@ -1,0 +1,1599 @@
+- raw:
+  - '[PAGE 0]
+
+
+    ![](img/2252c6b4d01fde58fb8d4fa50d883cd4_0_0.png)
+
+
+    ![](img/2252c6b4d01fde58fb8d4fa50d883cd4_0_1.png)
+
+
+    # POWER CODERS
+
+
+    THE SECRET OF THE FIVE BUGS
+
+
+    ![](img/2252c6b4d01fde58fb8d4fa50d883cd4_0_2.png)
+
+
+    C.A. MCMAY
+
+
+    ILLUSTRATED BY JOEL Gennari'
+  - '[PAGE 1]
+
+
+    Digitized by the Internet Archive
+
+    in 2022 with funding from
+
+    Kahle/Austin Foundation'
+  - '[PAGE 2]
+
+
+    <!-- no content -->'
+  - '[PAGE 3]
+
+
+    <!-- no content -->'
+  - "[PAGE 4]\n\n# # POWER CODERS\n\n# ## THE SECRET OF THE FIVE BUGS\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_4_0.png)\n\
+    \nC.A. MCKAY\n\nILLUSTRATED BY JOEL GENNARI\n\nSHOREWOOD-TROY LIBRARY  \n650 DEERWOOD\
+    \ DRIVE  \nSHOREWOOD, IL 60404\n\nPowerKiDS press.\n\nNew York"
+  - '[PAGE 5]
+
+
+    Published in 2019 by The Rosen Publishing Group, Inc.
+
+    29 East 21st Street, New York, NY 10010
+
+
+    Copyright © 2019 by The Rosen Publishing Group, Inc.
+
+
+    All rights reserved. No part of this book may be reproduced in any form without
+    permission in writing from the publisher, except by a reviewer.
+
+
+    First Edition
+
+
+    Illustrator: Joel Gennari
+
+    Interior layout: Tanya Dellaccio
+
+    Managing Editor: Nathalie Beullens-Maoui
+
+    Editorial Director: Greg Roza
+
+
+    # Cataloging-in-Publication Data
+
+
+    Names: McKay, C. R.
+
+
+    Title: The secret of the five bugs / C. R. McKay.
+
+
+    Description: New York : PowerKids Press, 2019. | Series: Power coders
+
+
+    Identifiers: LCCN ISBN 9781538340141 (pbk.) | ISBN 9781538340134 (library bound)
+    | ISBN 9781538340158 (6 pack)
+
+
+    Subjects: LCSH: Computer programming--Juvenile fiction. | Computer science--Juvenile
+    fiction. | Insects--Juvenile fiction.
+
+
+    Classification: LCC PZ7.1.M43543 Se 2019 | DDC [E]--dc23
+
+
+    Manufactured in the United States of America
+
+
+    CPSIA Compliance Information: Batch CS18PK. For further information contact Rosen
+    Publishing, New York, New York at 1-800-237-9932'
+  - '[PAGE 6]
+
+
+    # # CONTENTS
+
+
+    +   The Big Bug Exhibit . . . . 4
+
+
+    +   The Bug Problem . . . . . 7
+
+
+    +   Connect the Dots . . . . . 15
+
+
+    +   Find the Bugs . . . . . . 19
+
+
+    +   Check the Code . . . . . 26'
+  - '[PAGE 7]
+
+
+    # G.W. Carver Museum
+
+
+    # THE BIG BUG EXHIBIT
+
+
+    IT''S SO COOL THAT YOUR DAD''S GIVING US A TOUR OF HIS MUSEUM.
+
+
+    # THE BIG BUG EXHIBIT
+
+
+    PERKS OF BEING THE CURATOR''S DAUGHTER.
+
+
+    ANOTHER PERK IS KNOWING WAY TOO MANY FACTS ABOUT BUGS RIGHT NOW.
+
+
+    THE BIG BUG EXHIBIT HOLDS SOME OF THE RAREST BUG SPECIMENS ON EARTH...
+
+
+    HOW ABOUT DUNG BEETLES?
+
+
+    THOSE AREN''T RARE, PETER. JEEZ.'
+  - '[PAGE 8]
+
+
+    AND THANKS TO EARHART ADLER. WE HAVE SOME OF THE MOST VALUABLE MOTH SPECIMENS
+    IN THE WORLD.
+
+
+    WHO''S EARHART ADLER?
+
+
+    WHAT''S AN ENTO-
+
+
+    ONLY LIKE. ONE OF THE MOST FAMOUS ENTOMOLOGISTS IN THE WORLD. EVER.
+
+
+    BUG SCIENTIST. PETER. BUG SCIENTIST. ENOUGH WITH THE QUESTIONS.
+
+
+    WELL. DON''T YOU KNOW EVERYTHING-'
+  - '[PAGE 9]
+
+
+    DR. ADLER
+
+    IS HERE TODAY
+
+    TO GIVE A SPEECH
+
+    FOR THE OPENING-
+
+    NIGHT GALA.
+
+
+    WITH ANY LUCK,
+
+    THIS COULD BE
+
+    A BIG BREAK
+
+    FOR OUR MUSEUM.
+
+
+    I HEAR A
+
+    NATIONAL NEWS
+
+    TEAM MIGHT BE
+
+    COMING!
+
+
+    NOT LIKE
+
+    MY JOB IS
+
+    ON THE LINE
+
+    OR ANYTHING...
+
+
+    IT''LL BE
+
+    GREAT, DAD.
+
+    I''LL BE THERE
+
+    FOR THE OPENING,
+
+    RIGHT AFTER
+
+    POWER CODERS.
+
+    MS. JONES
+
+    IS TEACHING US
+
+    HOW TO DEBUG
+
+    OUR CLASS
+
+    WEBSITE.
+
+
+    ON A
+
+    SATURDAY.
+
+
+    I LIKE CODING
+
+    AS MUCH AS
+
+    THE NEXT PERSON,
+
+    BUT SATURDAYS
+
+    ARE NOT FOR
+
+    SITTING IN SCHOOL.
+
+
+    YOU MIGHT
+
+    LIKE TO MEET
+
+    DR. ADLER''S SON!
+
+
+    HE''S A
+
+    BIG-TIME
+
+    SOFTWARE ENGINEER.
+
+
+    I''LL SEE
+
+    YOU SOON,
+
+    GR-'
+  - '[PAGE 10]
+
+
+    MR. CHEN! THEY''RE GONE!
+
+
+    WHAT''S GONE, EMILY?
+
+
+    THE BUGS! WE JUST DID FINAL COUNTS. WE HAD 100 THIS MORNING AND ONLY 95 NOW.
+
+
+    HOW CAN WE SAY ''COME SEE 100 OF THE WORLD''S RAREST BUGS'' WHEN FIVE ARE MISSING?!
+
+
+    DR. ADLER WILL HAVE A FIT. HE CANNOT FIND OUT.
+
+
+    EMILY, MAKE SURE NO ONE HEARS ABOUT THIS.
+
+
+    NOT DR. ADLER. NOT HIS SON. AND NOT THE PRESS.
+
+
+    IT''S GOING TO BE OKAY, DAD.
+
+
+    WE''LL FIX-
+
+
+    THIS MIGHT BE ONE PROBLEM YOU CAN''T FIX, GRACE.'
+  - '[PAGE 11]
+
+
+    ![](img/2252c6b4d01fde58fb8d4fa50d883cd4_11_0.png)
+
+
+    WE''RE GOING TO BE LATE FOR POWER CODERS.
+
+
+    I CAN''T JUST LEAVE. MY DAD''S JOB IS ON THE LINE.
+
+
+    I DON''T KNOW WHAT TO DO.
+
+
+    ![](img/2252c6b4d01fde58fb8d4fa50d883cd4_11_1.png)
+
+
+    WHAT ARE YOU SAYING, TOMMY?
+
+
+    REMEMBER, MS. JONES SAID, "THERE''S NO PROBLEM TOO BIG TO FIX. YOU JUST NEED TO
+    BREAK IT DOWN."'
+  - '[PAGE 12]
+
+
+    MS. JONES ALWAYS SAYS WE SHOULD FIND REAL WAYS TO APPLY OUR SKILLS.
+
+    WHAT IF WE SOLVED A PROBLEM AND SOLVED THE PROBLEM?
+
+
+    YOU''D DO THAT FOR ME?
+
+
+    WE''RE IN THIS TOGETHER.
+
+
+    # THE BIG BUG EXHIBIT
+
+
+    AND IT''S A LOT BETTER THAN SITTING IN SCHOOL ON A SATURDAY.
+
+
+    I''LL LET MS. JONES KNOW.
+
+
+    LET''S FIND THOSE DUNG BEETLES!'
+  - '[PAGE 13]
+
+
+    REPTILE EXHIBIT
+
+
+    OKAY, WE NEED A PLAN.
+
+
+    OUR PROBLEM IS... FIVE BUGS ARE MISSING.
+
+
+    FIVE LITTLE BUGS IN THIS HUGE MUSEUM.
+
+
+    BREAK IT DOWN. I''LL CHECK THE BUG EXHIBIT FOR CLUES.
+
+
+    I''LL CHECK THE OTHER EXHIBITS. THAT T-REX LOOKS VERY SNEAKY.
+
+
+    AND GRACE AND I WILL ROUND UP SUSPECTS.'
+  - '[PAGE 14]
+
+
+    ![](img/2252c6b4d01fde58fb8d4fa50d883cd4_14_0.png)
+
+
+    THIS BETTER WORK GUYS.
+
+
+    IT''S TWO HOURS UNTIL THE GALA.
+
+
+    IF WE WORK AT THE SAME TIME, WE CAN GET IT DONE FASTER, RIGHT? LET''S GO!'
+  - '[PAGE 15]
+
+
+    OKAY, THE ONLY PEOPLE IN THE EXHIBIT TODAY HAVE BEEN MY DAD, EMILY, DR. ADLER
+    AND HIS SON...
+
+
+    I''LL PULL UP THE MUSEUM STAFF PAGE.
+
+
+    FRANK THE SECURITY GUARD, OWEN THE JANITOR...
+
+
+    WHOA, GRACE, YOU''VE GOTTA SEE THIS.'
+  - '[PAGE 16]
+
+
+    SOMEONE HERE HAS GOT A SECRET.
+
+
+    AND WE''RE GOING TO FIGURE IT OUT.
+
+
+    I WENT TO THE MUSEUM''S WEBSITE AND THIS IS WHAT CAME UP...
+
+
+    http://www.sciencemuseum.org.uk
+
+
+    ROSALEENUS
+
+
+    IT JUST SAYS "ROSALEENUS."
+
+
+    THE WHOLE WEBPAGE IS WIPED OUT.
+
+
+    EXCEPT THAT ONE WORD.'
+  - '[PAGE 17]
+
+
+    ![](img/2252c6b4d01fde58fb8d4fa50d883cd4_17_0.png)
+
+
+    AAAHHHHHHH!!!
+
+
+    ![](img/2252c6b4d01fde58fb8d4fa50d883cd4_17_1.png)
+
+
+    TH AT BIG B UG E XHIBIT ARE BUGS
+
+
+    BIG BU G E XHIBIT RE BUGS
+
+
+    THE BIG BU G E XHIBIT BUGS THAT WAS A CLOSE ONE.
+
+
+    BINGO.
+
+
+    14'
+  - '[PAGE 18]
+
+
+    GUYS, WE FOUND SOMETHING REALLY WEIRD ON THE MUSEUM WEBSITE.
+
+
+    I FOUND A CLUE. TOO.
+
+
+    OKAY, LET''S COMBINE WHAT WE KNOW.
+
+
+    MAYBE WE CAN CONNECT SOME DOTS.
+
+
+    I WAS ALMOST EATEN BY A PREHISTORIC ANIMAL.
+
+
+    THANKS FOR ASKING.'
+  - '[PAGE 19]
+
+
+    IT MIGHT BE NOTHING, BUT...
+
+    ALL THE BUGS THAT ARE MISSING ARE MOTHS.
+
+
+    +   - 5 missing bugs
+
+    +   - Moths
+
+    +   - "Blue-eyed Beauties"
+
+
+    AND THEY ARE ALL THE SAME SPECIES—
+
+    BLUE-EYED BEAUTIES.
+
+
+    AND WE FOUND A MAJOR BUG IN THE MUSEUM WEBSITE.
+
+
+    DO YOU THINK IT WAS AN ACCIDENT?
+
+
+    NO WAY.
+
+    THIS LOOKS TOTALLY INTENTIONAL.
+
+
+    I''M TALKING NEXT LEVEL HACKING.
+
+
+    BUT WHO WOULD HACK A SCIENCE MUSEUM WEBSITE?
+
+
+    THAT''S SO RANDOM.
+
+
+    ![](img/2252c6b4d01fde58fb8d4fa50d883cd4_19_0.png)'
+  - '[PAGE 20]
+
+
+    **WHAT''S
+
+    THAT SOUND?**
+
+
+    **IT SOUNDS
+
+    LIKE PEOPLE
+
+    ARE TRYING TO
+
+    BREAK IN!**
+
+
+    **IT SOUNDS
+
+    LIKE DINOSAURS
+
+    ARE TRYING TO
+
+    BREAK IN!**
+
+
+    **WORSE...**
+
+    **REPORTERS.**
+
+
+    **OH NO.**
+
+
+    ![](img/2252c6b4d01fde58fb8d4fa50d883cd4_20_0.png)
+
+
+    ![](img/2252c6b4d01fde58fb8d4fa50d883cd4_20_1.png)
+
+
+    ![](img/2252c6b4d01fde58fb8d4fa50d883cd4_20_2.png)
+
+
+    ![](img/2252c6b4d01fde58fb8d4fa50d883cd4_20_3.png)
+
+
+    ![](img/2252c6b4d01fde58fb8d4fa50d883cd4_20_4.png)
+
+
+    ![](img/2252c6b4d01fde58fb8d4fa50d883cd4_20_5.png)
+
+
+    17'
+  - '[PAGE 21]
+
+
+    I DON''T CARE IF YOU''VE LOOKED THERE-LOOK AGAIN!
+
+
+    WHAT ARE YOU KIDS STILL DOING HERE?
+
+
+    WE''RE NOT LEAVING UNTIL WE FIND THOSE BUGS, DAD.
+
+
+    I WISH YOU COULD, GRACIE-GIRL.
+
+
+    WHAT ARE THOSE REPORTERS DOING HERE?
+
+
+    THEY WERE SUPPOSED TO COVER THE OPENING-NIGHT GALA. I JUST DON''T THINK THEY''D
+    BE HERE SO SOON AND SO... FRENZIED.
+
+
+    MAYBE THEY SAW THE HACKED WEBSITE AND THINK THERE''S A STORY.
+
+
+    HACKED WEBSITE?! I''LL CHECK IT MYSELF, THEN! THIS IS GETTING WORSE BY THE MINUTE!'
+  - '[PAGE 22]
+
+
+    WE NEED TO
+
+    FIND THOSE BUGS.
+
+
+    I''VE
+
+    NEVER SEEN
+
+    MY DAD SO
+
+    WORRIED.
+
+
+    GUYS,
+
+    I REALLY
+
+    THINK HE''S
+
+    GOING TO LOSE
+
+    HIS JOB.
+
+
+    HE WON''T.
+
+
+    HOW
+
+    DO YOU KNOW
+
+    THAT?
+
+
+    IT WOULDN''T
+
+    BE THE FIRST TIME
+
+    A PROGRAMMER
+
+    FOUND SOME MOTHS.
+
+    RIGHT?
+
+
+    WHAT
+
+    DO YOU
+
+    MEAN?
+
+
+    GRACE HOPPER-
+
+    FAMED COMPUTER
+
+    SCIENTIST AND MY
+
+    PERSONAL HERO-
+
+    USED THE WORD
+
+    "BUG" WHEN
+
+    HER TEAM FOUND
+
+    AN ACTUAL MOTH
+
+    IN A
+
+    MALFUNCTIONING
+
+    COMPUTER.
+
+
+    MAYBE
+
+    THIS IS A PROBLEM
+
+    THAT CAN ONLY BE
+
+    SOLVED BY A TEAM
+
+    OF CODERS.'
+  - '[PAGE 23]
+
+
+    LET''S DEBUG. WE KNOW WHAT THE PROBLEM IS.
+
+
+    LET''S WORK BACKWARD USING WHAT WE KNOW.
+
+
+    MISSING MOTHS. THE SAME SPECIES. A HACKED WEBSITE...
+
+
+    I''VE GONE OVER EVERYTHING.
+
+
+    WE STILL HAVE NO REAL SUSPECTS.
+
+
+    OPEN UP!
+
+
+    WHAT''S ROSALEENUS?
+
+
+    WAIT.
+
+
+    WE SHOULD JUST GIVE UP NOW. GO HOME. AND EAT CUPCAKES.
+
+
+    NO MOTIVES.'
+  - '[PAGE 24]
+
+
+    I HELPED MY DAD WRITE UP THE EXHIBIT LABELS.
+
+
+    SPECIES HAVE TWO NAMES-
+
+
+    THE LATIN NAME AND THE ENGLISH NAME.
+
+
+    WHAT''S THE LATIN NAME FOR BLUE-EYED BEAUTIES?
+
+
+    BLUEEYEDENUS BEAUTONTUS?
+
+
+    HOLD ON. LET ME CHECK.
+
+
+    HOLY GRACE HOPPER. LOOK AT THIS.'
+  md: "\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_0_0.png)\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_0_1.png)\n\
+    \n# POWER CODERS\n\nTHE SECRET OF THE FIVE BUGS\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_0_2.png)\n\
+    \nC.A. MCKAY\n\nILLUSTRATED BY JOEL GENNARI\n\nDigitized by the Internet Archive\n\
+    in 2022 with funding from\nKahle/Austin Foundation\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_4_0.png)\n\
+    \nSHOREWOOD-TROY LIBRARY  \n650 DEERWOOD DRIVE  \nSHOREWOOD, IL 60404\n\nPowerKids\
+    \ Press.\nNew York\n\nPublished in 2019 by The Rosen Publishing Group, Inc.\n\
+    29 East 21st Street, New York, NY 10010\n\nCopyright © 2019 by The Rosen Publishing\
+    \ Group, Inc.\n\nAll rights reserved. No part of this book may be reproduced in\
+    \ any form without permission in writing from the publisher, except by a reviewer.\n\
+    \nFirst Edition\n\nIllustrator: Joel Gennari\nInterior layout: Tanya Dellaccio\n\
+    Managing Editor: Nathalie Beullens-Maoui\nEditorial Director: Greg Roza\n\n# Cataloging-in-Publication\
+    \ Data\n\nNames: McKay, C. R.\n\nTitle: The secret of the five bugs / C. R. McKay.\n\
+    \nDescription: New York : PowerKids Press, 2019. | Series: Power coders\n\nIdentifiers:\
+    \ LCCN ISBN 9781538340141 (pbk.) | ISBN 9781538340134 (library bound) | ISBN 9781538340158\
+    \ (6 pack)\n\nSubjects: LCSH: Computer programming--Juvenile fiction. | Computer\
+    \ science--Juvenile fiction. | Insects--Juvenile fiction.\n\nClassification: LCC\
+    \ PZ7.1.M43543 Se 2019 | DDC [E]--dc23\n\nManufactured in the United States of\
+    \ America\n\nCPSIA Compliance Information: Batch CS18PK. For further information\
+    \ contact Rosen Publishing, New York, New York at 1-800-237-9932\n\n# CONTENTS\n\
+    \n- The Big Bug Exhibit . . . . 4\n- The Bug Problem . . . . . 7\n- Connect the\
+    \ Dots . . . . . 15\n- Find the Bugs . . . . . . 19\n- Check the Code . . . .\
+    \ . 26\n\n# THE BIG BUG EXHIBIT\n\nIT'S SO COOL THAT YOUR DAD'S GIVING US A TOUR\
+    \ OF HIS MUSEUM.\n\nPERKS OF BEING THE CURATOR'S DAUGHTER.\n\nANOTHER PERK IS\
+    \ KNOWING WAY TOO MANY FACTS ABOUT BUGS RIGHT NOW.\n\nTHE BIG BUG EXHIBIT HOLDS\
+    \ SOME OF THE RAREST BUG SPECIMENS ON EARTH...\n\nHOW ABOUT DUNG BEETLES?\n\n\
+    THOSE AREN'T RARE, PETER. JEEZ.\n\nAND THANKS TO EARHART ADLER, WE HAVE SOME OF\
+    \ THE MOST VALUABLE MOTH SPECIMENS IN THE WORLD.\n\nWHO'S EARHART ADLER?\n\nWHAT'S\
+    \ AN ENTOMOLOGIST?\n\nONLY LIKE, ONE OF THE MOST FAMOUS ENTOMOLOGISTS IN THE WORLD.\
+    \ EVER.\n\nBUG SCIENTIST. PETER. BUG SCIENTIST. ENOUGH WITH THE QUESTIONS.\n\n\
+    WELL. DON'T YOU KNOW EVERYTHING—\n\nDR. ADLER IS HERE TODAY TO GIVE A SPEECH FOR\
+    \ THE OPENING-NIGHT GALA.\n\nWITH ANY LUCK, THIS COULD BE A BIG BREAK FOR OUR\
+    \ MUSEUM.\n\nI HEAR A NATIONAL NEWS TEAM MIGHT BE COMING!\n\nNOT LIKE MY JOB IS\
+    \ ON THE LINE OR ANYTHING...\n\nIT'LL BE GREAT, DAD. I'LL BE THERE FOR THE OPENING,\
+    \ RIGHT AFTER POWER CODERS. MS. JONES IS TEACHING US HOW TO DEBUG OUR CLASS WEBSITE.\n\
+    \nON A SATURDAY.\n\nI LIKE CODING AS MUCH AS THE NEXT PERSON, BUT SATURDAYS ARE\
+    \ NOT FOR SITTING IN SCHOOL.\n\nYOU MIGHT LIKE TO MEET DR. ADLER'S SON! HE'S A\
+    \ BIG-TIME SOFTWARE ENGINEER.\n\nI'LL SEE YOU SOON, GR—\n\nMR. CHEN! THEY'RE GONE!\n\
+    \nWHAT'S GONE, EMILY?\n\nTHE BUGS! WE JUST DID FINAL COUNTS. WE HAD 100 THIS MORNING\
+    \ AND ONLY 95 NOW.\n\nHOW CAN WE SAY 'COME SEE 100 OF THE WORLD'S RAREST BUGS'\
+    \ WHEN FIVE ARE MISSING?!\n\nDR. ADLER WILL HAVE A FIT. HE CANNOT FIND OUT.\n\n\
+    EMILY, MAKE SURE NO ONE HEARS ABOUT THIS.\n\nNOT DR. ADLER. NOT HIS SON. AND NOT\
+    \ THE PRESS.\n\nIT'S GOING TO BE OKAY, DAD. WE'LL FIX—\n\nTHIS MIGHT BE ONE PROBLEM\
+    \ YOU CAN'T FIX, GRACE.\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_11_0.png)\n\
+    \nWE'RE GOING TO BE LATE FOR POWER CODERS.\n\nI CAN'T JUST LEAVE. MY DAD'S JOB\
+    \ IS ON THE LINE.\n\nI DON'T KNOW WHAT TO DO.\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_11_1.png)\n\
+    \nWHAT ARE YOU SAYING, TOMMY?\n\nREMEMBER, MS. JONES SAID, \"THERE'S NO PROBLEM\
+    \ TOO BIG TO FIX. YOU JUST NEED TO BREAK IT DOWN.\"\n\nMS. JONES ALWAYS SAYS WE\
+    \ SHOULD FIND REAL WAYS TO APPLY OUR SKILLS. WHAT IF WE SOLVED A PROBLEM AND SOLVED\
+    \ THE PROBLEM?\n\nYOU'D DO THAT FOR ME?\n\nWE'RE IN THIS TOGETHER.\n\nAND IT'S\
+    \ A LOT BETTER THAN SITTING IN SCHOOL ON A SATURDAY.\n\nI'LL LET MS. JONES KNOW.\n\
+    \nLET'S FIND THOSE DUNG BEETLES!\n\nREPTILE EXHIBIT\n\nOKAY, WE NEED A PLAN.\n\
+    \nOUR PROBLEM IS... FIVE BUGS ARE MISSING.\n\nFIVE LITTLE BUGS IN THIS HUGE MUSEUM.\n\
+    \nBREAK IT DOWN. I'LL CHECK THE BUG EXHIBIT FOR CLUES.\n\nI'LL CHECK THE OTHER\
+    \ EXHIBITS. THAT T-REX LOOKS VERY SNEAKY.\n\nAND GRACE AND I WILL ROUND UP SUSPECTS.\n\
+    \n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_14_0.png)\n\nTHIS BETTER WORK GUYS.\n\
+    \nIT'S TWO HOURS UNTIL THE GALA.\n\nIF WE WORK AT THE SAME TIME, WE CAN GET IT\
+    \ DONE FASTER, RIGHT? LET'S GO!\n\nOKAY, THE ONLY PEOPLE IN THE EXHIBIT TODAY\
+    \ HAVE BEEN MY DAD, EMILY, DR. ADLER AND HIS SON...\n\nI'LL PULL UP THE MUSEUM\
+    \ STAFF PAGE.\n\nFRANK THE SECURITY GUARD, OWEN THE JANITOR...\n\nWHOA, GRACE,\
+    \ YOU'VE GOTTA SEE THIS.\n\nSOMEONE HERE HAS GOT A SECRET.\n\nAND WE'RE GOING\
+    \ TO FIGURE IT OUT.\n\nI WENT TO THE MUSEUM'S WEBSITE AND THIS IS WHAT CAME UP...\n\
+    \nhttp://www.sciencemuseum.org.uk\n\nROSALEENUS\n\nIT JUST SAYS \"ROSALEENUS.\"\
+    \n\nTHE WHOLE WEBPAGE IS WIPED OUT. EXCEPT THAT ONE WORD.\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_17_0.png)\n\
+    \nAAAHHHHHHH!!!\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_17_1.png)\n\nTHAT\
+    \ BIG BUG EXHIBIT ARE BUGS\n\nBIG BUG EXHIBIT RE BUGS\n\nTHE BIG BUG EXHIBIT BUGS\
+    \ THAT WAS A CLOSE ONE.\n\nBINGO.\n\n14\n\nGUYS, WE FOUND SOMETHING REALLY WEIRD\
+    \ ON THE MUSEUM WEBSITE.\n\nI FOUND A CLUE, TOO.\n\nOKAY, LET'S COMBINE WHAT WE\
+    \ KNOW.\n\nMAYBE WE CAN CONNECT SOME DOTS.\n\nI WAS ALMOST EATEN BY A PREHISTORIC\
+    \ ANIMAL.\n\nTHANKS FOR ASKING.\n\nIT MIGHT BE NOTHING, BUT... ALL THE BUGS THAT\
+    \ ARE MISSING ARE MOTHS.\n\n- 5 missing bugs\n- Moths\n- \"Blue-eyed Beauties\"\
+    \n\nAND THEY ARE ALL THE SAME SPECIES—BLUE-EYED BEAUTIES.\n\nAND WE FOUND A MAJOR\
+    \ BUG IN THE MUSEUM WEBSITE.\n\nDO YOU THINK IT WAS AN ACCIDENT?\n\nNO WAY. THIS\
+    \ LOOKS TOTALLY INTENTIONAL.\n\nI'M TALKING NEXT LEVEL HACKING.\n\nBUT WHO WOULD\
+    \ HACK A SCIENCE MUSEUM WEBSITE?\n\nTHAT'S SO RANDOM.\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_19_0.png)\n\
+    \nWHAT'S THAT SOUND?\n\nIT SOUNDS LIKE PEOPLE ARE TRYING TO BREAK IN!\n\nIT SOUNDS\
+    \ LIKE DINOSAURS ARE TRYING TO BREAK IN!\n\nWORSE... REPORTERS.\n\nOH NO.\n\n\
+    ![](img/2252c6b4d01fde58fb8d4fa50d883cd4_20_0.png)\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_20_1.png)\n\
+    \n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_20_2.png)\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_20_3.png)\n\
+    \n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_20_4.png)\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_20_5.png)\n\
+    \n17\n\nI DON'T CARE IF YOU'VE LOOKED THERE—LOOK AGAIN!\n\nWHAT ARE YOU KIDS STILL\
+    \ DOING HERE?\n\nWE'RE NOT LEAVING UNTIL WE FIND THOSE BUGS, DAD.\n\nI WISH YOU\
+    \ COULD, GRACIE-GIRL.\n\nWHAT ARE THOSE REPORTERS DOING HERE?\n\nTHEY WERE SUPPOSED\
+    \ TO COVER THE OPENING-NIGHT GALA. I JUST DON'T THINK THEY'D BE HERE SO SOON AND\
+    \ SO... FRENZIED.\n\nMAYBE THEY SAW THE HACKED WEBSITE AND THINK THERE'S A STORY.\n\
+    \nHACKED WEBSITE?! I'LL CHECK IT MYSELF, THEN! THIS IS GETTING WORSE BY THE MINUTE!\n\
+    \nWE NEED TO FIND THOSE BUGS.\n\nI'VE NEVER SEEN MY DAD SO WORRIED.\n\nGUYS, I\
+    \ REALLY THINK HE'S GOING TO LOSE HIS JOB.\n\nHE WON'T.\n\nHOW DO YOU KNOW THAT?\n\
+    \nIT WOULDN'T BE THE FIRST TIME A PROGRAMMER FOUND SOME MOTHS, RIGHT?\n\nWHAT\
+    \ DO YOU MEAN?\n\nGRACE HOPPER—FAMED COMPUTER SCIENTIST AND MY PERSONAL HERO—USED\
+    \ THE WORD \"BUG\" WHEN HER TEAM FOUND AN ACTUAL MOTH IN A MALFUNCTIONING COMPUTER.\n\
+    \nMAYBE THIS IS A PROBLEM THAT CAN ONLY BE SOLVED BY A TEAM OF CODERS.\n\nLET'S\
+    \ DEBUG. WE KNOW WHAT THE PROBLEM IS.\n\nLET'S WORK BACKWARD USING WHAT WE KNOW.\n\
+    \nMISSING MOTHS. THE SAME SPECIES. A HACKED WEBSITE...\n\nI'VE GONE OVER EVERYTHING.\n\
+    \nWE STILL HAVE NO REAL SUSPECTS.\n\nOPEN UP!\n\nWHAT'S ROSALEENUS?\n\nWAIT.\n\
+    \nWE SHOULD JUST GIVE UP NOW. GO HOME. AND EAT CUPCAKES.\n\nNO MOTIVES.\n\nI HELPED\
+    \ MY DAD WRITE UP THE EXHIBIT LABELS.\n\nSPECIES HAVE TWO NAMES—THE LATIN NAME\
+    \ AND THE ENGLISH NAME.\n\nWHAT'S THE LATIN NAME FOR BLUE-EYED BEAUTIES?\n\nBLUEEYEDENUS\
+    \ BEAUTONTUS?\n\nHOLD ON. LET ME CHECK.\n\nHOLY GRACE HOPPER. LOOK AT THIS.\n"
+  mdcn: "\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_0_0.png)\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_0_1.png)\n\
+    \n# 编程小达人\n\n五只虫子的秘密\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_0_2.png)\n\n\
+    C.A. MCKAY\n\n乔尔·詹纳里 插画\n\n由互联网档案馆数字化\n于2022年，由\nKahle/Austin基金会资助\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_4_0.png)\n\
+    \n肖尔伍德-特洛伊图书馆  \n650 Deerwood Drive  \n伊利诺伊州肖尔伍德 60404\n\nPowerKids Press。\n纽约\n\
+    \n2019年由The Rosen Publishing Group, Inc.出版。\n纽约州纽约市东21街29号，NY 10010\n\n版权所有 ©\
+    \ 2019 The Rosen Publishing Group, Inc.\n\n保留所有权利。未经出版商书面许可，不得以任何形式复制本书任何部分，书评者除外。\n\
+    \n第一版\n\n插画师：乔尔·詹纳里\n内文排版：坦雅·德拉乔\n执行编辑：娜塔莉·伯伦斯-毛伊\n编辑总监：格雷格·罗扎\n\n# 出版编目数据\n\n\
+    姓名：McKay, C. R.\n\n书名：五只虫子的秘密 / C. R. McKay.\n\n描述：纽约：PowerKids Press，2019。| 系列：编程小达人\n\
+    \n标识符：LCCN ISBN 9781538340141（平装）| ISBN 9781538340134（图书馆精装）| ISBN 9781538340158（6册装）\n\
+    \n主题：LCSH：计算机编程--少年小说。| 计算机科学--少年小说。| 昆虫--少年小说。\n\n分类：LCC PZ7.1.M43543 Se 2019\
+    \ | DDC [E]--dc23\n\n美国制造\n\nCPSIA合规信息：批次CS18PK。如需进一步信息，请联系纽约州纽约市Rosen Publishing，电话1-800-237-9932\n\
+    \n# 目录\n\n- 大虫子展 . . . . 4\n- 虫子问题 . . . . . 7\n- 连点成线 . . . . . 15\n- 寻找虫子 .\
+    \ . . . . 19\n- 检查代码 . . . . . 26\n\n# 大虫子展\n\n你爸爸带我们参观他的博物馆，真是太酷了。\n\n当馆长女儿的福利。\n\
+    \n另一个福利是现在知道太多关于虫子的知识了。\n\n大虫子展里有地球上最稀有的虫子标本……\n\n屎壳郎怎么样？\n\n那些不稀有，彼得。天哪。\n\n\
+    多亏了厄尔哈特·阿德勒，我们才有世界上最珍贵的一些飞蛾标本。\n\n厄尔哈特·阿德勒是谁？\n\n昆虫学家是干什么的？\n\n只不过是，有史以来世界上最著名的昆虫学家之一。\n\
+    \n虫子科学家。彼得。虫子科学家。别问那么多了。\n\n好吧。你不是什么都知道吗——\n\n阿德勒博士今天来为开幕之夜庆典致辞。\n\n运气好的话，这能让我们博物馆大翻身。\n\
+    \n我听说全国新闻团队可能会来！\n\n又不是我的工作岌岌可危什么的……\n\n会很棒的，爸爸。编程小达人结束后我就去参加开幕式。琼斯老师正在教我们调试班级网站。\n\
+    \n在星期六。\n\n我跟大家一样喜欢编程，但星期六不该坐在学校里。\n\n你可能会想见见阿德勒博士的儿子！他可是个大腕软件工程师。\n\n回头见，格——\n\
+    \n陈先生！它们不见了！\n\n什么不见了，艾米莉？\n\n虫子！我们刚做了最终清点。早上还有100只，现在只有95只。\n\n少了五只，我们怎么能说“来看世界上最稀有的100只虫子”？！\n\
+    \n阿德勒博士会气炸的。他绝不能知道。\n\n艾米莉，别让任何人听到这件事。\n\n别让阿德勒博士知道。别让他儿子知道。也别让媒体知道。\n\n会没事的，爸爸。我们会解决——\n\
+    \n这可能是你解决不了的问题，格蕾丝。\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_11_0.png)\n\n\
+    我们编程小达人要迟到了。\n\n我不能就这么走。我爸爸的工作岌岌可危。\n\n我不知道该怎么办。\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_11_1.png)\n\
+    \n你在说什么，汤米？\n\n记住，琼斯老师说过：“没有大到无法解决的问题。你只需要把它分解。”\n\n琼斯老师总说我们要找到真正能应用技能的方法。如果我们解决一个问题，并且真的把这个问题解决了呢？\n\
+    \n你愿意为我这么做？\n\n我们一起扛。\n\n而且这比星期六坐在学校里强多了。\n\n我会告诉琼斯老师。\n\n我们去找那些屎壳郎吧！\n\n爬行动物展\n\
+    \n好，我们需要一个计划。\n\n我们的问题是……五只虫子不见了。\n\n在这个巨大的博物馆里，五只小虫子。\n\n把它分解。我去虫子展找线索。\n\n我去检查其他展区。那只霸王龙看起来很鬼祟。\n\
+    \n格蕾丝和我会去排查嫌疑人。\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_14_0.png)\n\n伙计们，这最好有用。\n\
+    \n离庆典还有两个小时。\n\n如果我们同时开工，就能更快搞定，对吧？走！\n\n好，今天在展区的人只有我爸爸、艾米莉、阿德勒博士和他儿子……\n\n我来调出博物馆员工页面。\n\
+    \n保安弗兰克，清洁工欧文……\n\n哇，格蕾丝，你得看看这个。\n\n这里有人藏着秘密。\n\n我们要把它查出来。\n\n我打开博物馆网站，出现了这个……\n\
+    \nhttp://www.sciencemuseum.org.uk\n\nROSALEENUS\n\n上面只写着“ROSALEENUS”。\n\n整个网页都被清空了。只剩下那个词。\n\
+    \n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_17_0.png)\n\n啊啊啊啊啊！！！\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_17_1.png)\n\
+    \n那个大虫子展是虫子\n\n大虫子展 关于虫子\n\n大虫子展虫子 刚才好险。\n\n找到了。\n\n14\n\n伙计们，我们在博物馆网站上发现了非常奇怪的东西。\n\
+    \n我也找到了一条线索。\n\n好，我们把已知信息汇总起来。\n\n也许我们能连点成线。\n\n我差点被一只史前动物吃掉。\n\n谢谢关心。\n\n也许没什么，但是……所有失踪的虫子都是飞蛾。\n\
+    \n- 5只失踪的虫子\n- 飞蛾\n- “蓝眼美女”\n\n而且它们都是同一物种——蓝眼美女。\n\n而且我们在博物馆网站上发现了一个重大漏洞。\n\n\
+    你觉得这是意外吗？\n\n不可能。这看起来完全是故意的。\n\n我说的是顶级黑客攻击。\n\n但谁会黑科学博物馆的网站？\n\n太离奇了。\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_19_0.png)\n\
+    \n那是什么声音？\n\n听起来像有人想闯进来！\n\n听起来像恐龙想闯进来！\n\n更糟……记者。\n\n哦不。\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_20_0.png)\n\
+    \n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_20_1.png)\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_20_2.png)\n\
+    \n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_20_3.png)\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_20_4.png)\n\
+    \n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_20_5.png)\n\n17\n\n我不管你们有没有看过那里——再看一遍！\n\
+    \n你们这些孩子还在这儿干什么？\n\n找不到那些虫子我们就不走，爸爸。\n\n我希望你们能，格蕾西宝贝。\n\n那些记者在这儿干什么？\n\n他们本来应该报道开幕之夜庆典。我只是没想到他们会这么快来，还这么……疯狂。\n\
+    \n也许他们看到了被黑的网站，觉得有新闻可挖。\n\n被黑的网站？！那我自己去查！情况每分钟都在恶化！\n\n我们得找到那些虫子。\n\n我从没见过我爸爸这么担心。\n\
+    \n伙计们，我真的觉得他要失业了。\n\n他不会。\n\n你怎么知道？\n\n程序员发现一些飞蛾也不是第一次了，对吧？\n\n你什么意思？\n\n格蕾丝·霍珀——著名计算机科学家，也是我的个人英雄——在她的团队在一台故障计算机里发现一只真正的飞蛾时，用了“bug”这个词。\n\
+    \n也许这是一个只有程序员团队才能解决的问题。\n\n我们来调试。我们知道问题是什么。\n\n我们用已知信息倒推。\n\n失踪的飞蛾。同一物种。被黑的网站……\n\
+    \n我把所有事情都过了一遍。\n\n我们还是没有真正的嫌疑人。\n\n开门！\n\nROSALEENUS是什么？\n\n等等。\n\n我们现在就该放弃。回家。吃纸杯蛋糕。\n\
+    \n没有动机。\n\n我帮我爸爸写了展品标签。\n\n物种有两个名字——拉丁名和英文名。\n\n蓝眼美女的拉丁名是什么？\n\nBLUEEYEDENUS BEAUTONTUS？\n\
+    \n等等。我查一下。\n\n天哪，格蕾丝·霍珀。看这个。\n\n"
+  merge: -1
+- raw:
+  - '[PAGE 25]
+
+
+    LEPIDOPTERA
+
+    ROSALIA. WAIT.
+
+
+    THE WORD
+
+    ON THE
+
+    WEBSITE. ROSALEENUS.
+
+
+    THEY''RE
+
+    CLOSE BUT...
+
+
+    WE NEED
+
+    TO GET BACK
+
+    INTO THE BUG
+
+    EXHIBIT.
+
+
+    I''LL
+
+    DISTRACT THE
+
+    SECURITY GUARD!'
+  - '[PAGE 26]
+
+
+    ![](img/2252c6b4d01fde58fb8d4fa50d883cd4_26_0.png)
+
+
+    > > HEY!
+
+    > > WHERE''S THE
+
+    > > SPACE EXHIBIT?
+
+
+    > > BLAST OFF!!!
+
+
+    SECURITY
+
+
+    SECURITY
+
+
+    > > NO ONE''S
+
+    > > SUPPOSED TO
+
+    > > BE IN HERE.'
+  - '[PAGE 27]
+
+
+    > > I THINK
+
+    > > I''VE FOUND
+
+    > > OUR BUG.
+
+    > > BLUE-EYED
+
+    > > BEAUTIES.
+
+    > > LEPIDOPTERA
+
+    > > ROSALEEENUS.
+
+
+    > > AND IT''S
+
+    > > SUPPOSED TO
+
+    > > BE ROSALIA?
+
+
+    > > THAT''S
+
+    > > A MAJOR
+
+    > > TYPO.
+
+
+    > > MS. JONES
+
+    > > ALWAYS SAYS ONE
+
+    > > MISSPELLING CAN
+
+    > > RUIN A WHOLE
+
+    > > PIECE OF CODE.
+
+
+    > > I THOUGHT
+
+    > > I''D CHECKED ALL
+
+    > > THE LABELS BEFORE
+
+    > > WE PRINTED
+
+    > > THEM BUT I
+
+    > > MUST HAVE
+
+    > > OVERLOOKED IT.
+
+
+    > > IT SAYS
+
+    > > HERE THAT
+
+    > > EAHART ADLER
+
+    > > NAMED THIS MOTH
+
+    > > AFTER HIS WIFE,
+
+    > > ROSALIA.
+
+
+    > > OH MAN,
+
+    > > HE HAD TO BE
+
+    > > SERIOUSLY ANGRY
+
+    > > WHEN HE SAW
+
+    > > THAT TYPO.
+
+
+    > > I HAVE AN IDEA.
+
+
+    > > TOMMY,
+
+    > > GO FIND DR. ADLER
+
+    > > BEFORE HE LEAVES
+
+    > > WITH THE MOTHS.
+
+    > > NAYA AND I
+
+    > > ARE GOING TO
+
+    > > DEBUG THE
+
+    > > WEBSITE.'
+  - '[PAGE 28]
+
+
+    I JUST WANTED TO SEE THE MOON ROCKS, DUDE.
+
+
+    # TRAVEL THROUGH SPACE
+
+
+    WAIT! FRANK, WE NEED TO SEE THE SECURITY FOOTAGE.
+
+
+    SECURITY
+
+
+    # SECURITY OFFICE
+
+
+    HOLD ON... BACK UP A LITTLE. THAT''S HIM!'
+  - '[PAGE 29]
+
+
+    ![](img/2252c6b4d01fde58fb8d4fa50d883cd4_29_0.png)
+
+
+    > DAD, I NEED THE PASSWORD FOR THE MUSEUM''S WEBSITE.
+
+
+    > I THINK I CAN FIX IT.
+
+
+    > IT''S "SCIENCE."
+
+
+    > THAT''S YOUR PASSWORD? NO WONDER YOU GOT HACKED.
+
+
+    ![](img/2252c6b4d01fde58fb8d4fa50d883cd4_29_1.png)
+
+
+    ```
+
+    ```
+
+    var name = document.getElementById(''Lepidoptera Rosaleenus'')
+
+    Var name = document.getElementById(''Lepidoptera Rosaleenus'')
+
+    If (name!="Rosalia") {
+
+    Document.write("Rosalia")
+
+    }
+
+    If (name!="Rosalia") {
+
+    Document.write("Rosalia")
+
+    }
+
+    ```
+
+    ```
+
+
+    > AHA! LOOK AT THIS CODE!
+
+
+    > AHA! BASICALLY IF THE NAME IS NOT ROSALIA THEN THE CODE WILL REPLACE THE HTML
+    WITH ROSALEENUS.
+
+
+    > WE FOUND OUR BUG.
+
+
+    ![](img/2252c6b4d01fde58fb8d4fa50d883cd4_29_2.png)
+
+
+    > NOW LET''S FIX IT.
+
+
+    ```
+
+    ```(''Lepidoptera Rosaleenus'')```
+
+    ```
+
+
+    ```
+
+    ```(''Lepidoptera '')```
+
+    ```
+
+
+    ```
+
+    ```(''Lepidoptera Rosalia'')```
+
+    ```'
+  - '[PAGE 30]
+
+
+    ![](img/2252c6b4d01fde58fb8d4fa50d883cd4_30_0.png)
+
+
+    ![](img/2252c6b4d01fde58fb8d4fa50d883cd4_30_1.png)
+
+
+    ![](img/2252c6b4d01fde58fb8d4fa50d883cd4_30_2.png)
+
+
+    MUSEUM
+
+    EMPLOYEE ENTRANCE
+
+
+    AUTHORIZED
+
+    PERSONNEL
+
+    ONLY
+
+
+    ![](img/2252c6b4d01fde58fb8d4fa50d883cd4_30_3.png)
+
+
+    > > DR. ADLER! STOP!
+
+
+    ![](img/2252c6b4d01fde58fb8d4fa50d883cd4_30_4.png)
+
+
+    > > WHAT''S THE MEANING OF THIS?
+
+
+    > > HOW DO YOU KIDS KNOW MY NAME?
+
+
+    ![](img/2252c6b4d01fde58fb8d4fa50d883cd4_30_5.png)
+
+
+    ORIZED
+
+    ONNEL
+
+    ONLY
+
+
+    > > DR. ADLER, WE KNOW YOU TOOK THE MOTHS BACK.
+
+
+    > > AND WE KNOW WHY YOU DID IT.
+
+
+    > > IT WAS ALL A TYPO.'
+  - '[PAGE 31]
+
+
+    IT WAS
+
+    MY FAULT. I SPELLED
+
+    YOUR MOTH''S
+
+    NAME WRONG.
+
+
+    IT WAS
+
+    ROSALIA, NOT
+
+    ROSALEENUS.
+
+
+    YOU
+
+    PROBABLY THINK
+
+    I''M SOME OLD
+
+    CRAZY SCIENTIST
+
+    WHO FLEW OFF
+
+    THE HANDLE.
+
+    DON''T YOU?
+
+
+    MAYBE
+
+    A LITTLE.
+
+
+    PETER!
+
+
+    ROSALIA
+
+    CAME WITH ME
+
+    ON ALL MY
+
+    EXPEDITIONS.
+
+    WE HAD
+
+    SOME WILD
+
+    ADVENTURES.
+
+    THE
+
+    RAIN FORESTS
+
+    OF PERU,
+
+    THE MOUNTAINS
+
+    OF NEPAL,
+
+    THE JUNGLES OF
+
+    MADAGASCAR—
+
+
+    DAD.'
+  - '[PAGE 32]
+
+
+    THIS MOTH
+
+    IS THE RAREST
+
+    IN THE WORLD,
+
+    AS SHE WAS.
+
+    ITS BRIGHT
+
+    BLUE WINGS
+
+    ARE THE EXACT
+
+    SHADE OF HER
+
+    BRIGHT BLUE
+
+    EYES.
+
+
+    THESE
+
+    FIVE MOTHS
+
+    ARE ALL I
+
+    HAVE LEFT OF
+
+    MY ROSALIA.
+
+    SHE DIED
+
+    LAST SPRING.
+
+    AND
+
+    WHEN I SAW
+
+    HER NAME
+
+    SPELLED
+
+    WRONG...
+
+
+    ![](img/2252c6b4d01fde58fb8d4fa50d883cd4_32_0.png)
+
+
+    I''M SO SORRY,
+
+    DR. ADLER.
+
+    I KNOW
+
+    HOW ONE
+
+    MISSPELLING
+
+    CAN RUIN
+
+    A CODE.
+
+    NOW
+
+    I KNOW
+
+    IT CAN RUIN
+
+    A LEGACY,
+
+    TOO.
+
+
+    DR. ADLER,
+
+    THIS BUG EXHIBIT
+
+    MIGHT BE MY
+
+    DAD''S LEGACY.
+
+    WITHOUT IT,
+
+    HIS CAREER
+
+    WILL BE RUINED.
+
+    PLEASE
+
+    HELP ME
+
+    FIX THIS.'
+  - '[PAGE 33]
+
+
+    > I''LL BRING THE MOTHS BACK ON ONE CONDITION.
+
+
+    > ANYTHING!
+
+
+    > YOU FIX THE LABEL ON THE EXHIBIT.
+
+    > SPELLING MATTERS.
+
+
+    > I''D LIKE TO DO MORE THAN THAT...
+
+    > CAN I WRITE AN ARTICLE ABOUT ROSALIA FOR THE SCIENCE MUSEUM WEBSITE?
+
+    > I THINK EVERYONE SHOULD KNOW HER STORY.
+
+
+    MUSEUM EMPLOYEE ENTRANCE
+
+    AUTHORIZED PERSONNEL ONLY
+
+
+    > ALREADY FIXED!
+
+    > WE FIGURED OUT THE BUG.
+
+
+    > THAT WOULD BE...
+
+
+    > OH NO!
+
+    > I FORGOT ABOUT THE WEBSITE.
+
+    > I''LL HAVE IT FIXED IMMEDIATELY.'
+  - '[PAGE 34]
+
+
+    EXIT
+
+
+    HOW DID
+
+    YOU HACK
+
+    INTO IT?
+
+
+    THAT TOOK
+
+    SOME EXPERT
+
+    SKILLS.
+
+
+    THAT WAS
+
+    MY DOING.
+
+
+    NO WAY.
+
+
+    I HAD
+
+    TO DO SOMETHING
+
+    TO HELP MY
+
+    FATHER...
+
+    I''M A
+
+    SOFTWARE ENGINEER
+
+    BY DAY,
+
+    AND A HACKER
+
+    ONLY WHEN
+
+    PROVOKED.
+
+
+    WHOA,
+
+    DUDE!
+
+
+    TEACH ME
+
+    YOUR WAYS.
+
+
+    STICK TO
+
+    THE LAWFUL SIDE
+
+    OF CODING,
+
+    KID.'
+  - '[PAGE 35]
+
+
+    THE BIG BUG EXHIBIT
+
+
+    YOU SAVED THE DAY, GRACIE-GIRL. AND MY JOB.
+
+
+    I COULDN''T HAVE DONE IT WITHOUT MY TEAM.
+
+
+    POWER CODERS FOR THE WIN!
+
+
+    FEEL FREE TO STICK AROUND AND CHECK OUT SOME BUGS.
+
+
+    I THINK I''VE SEEN ENOUGH BUGS TODAY.
+
+
+    BUT THANKS, DAD.
+
+
+    CELEBRATION CUPCAKES?
+
+
+    CELEBRATION CUPCAKES.'
+  - '[PAGE 36]
+
+
+    <!-- no content -->'
+  - '[PAGE 37]
+
+
+    <!-- no content -->'
+  - '[PAGE 38]
+
+
+    <!-- no content -->'
+  - '[PAGE 39]
+
+
+    # TITLES IN THIS SERIES
+
+
+    +   - THE CHATBOT MYSTERY
+
+    +   - A PECULIAR SEQUENCE OF EVENTS
+
+    +   - THE SECRET OF THE FIVE BUGS
+
+    +   - THE SIMULATED FRIEND'
+  md: "\nLEPIDOPTERA\n\nROSALIA. WAIT.\n\nTHE WORD ON THE WEBSITE. ROSALEENUS.\n\n\
+    THEY'RE CLOSE BUT...\n\nWE NEED TO GET BACK INTO THE BUG EXHIBIT.\n\nI'LL DISTRACT\
+    \ THE SECURITY GUARD!\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_26_0.png)\n\n\
+    HEY! WHERE'S THE SPACE EXHIBIT?\n\nBLAST OFF!!!\n\nSECURITY\n\nSECURITY\n\nNO\
+    \ ONE'S SUPPOSED TO BE IN HERE.\n\nI THINK I'VE FOUND OUR BUG. BLUE-EYED BEAUTIES.\
+    \ LEPIDOPTERA ROSALEENUS.\n\nAND IT'S SUPPOSED TO BE ROSALIA?\n\nTHAT'S A MAJOR\
+    \ TYPO.\n\nMS. JONES ALWAYS SAYS ONE MISSPELLING CAN RUIN A WHOLE PIECE OF CODE.\n\
+    \nI THOUGHT I'D CHECKED ALL THE LABELS BEFORE WE PRINTED THEM BUT I MUST HAVE\
+    \ OVERLOOKED IT.\n\nIT SAYS HERE THAT DR. ADLER NAMED THIS MOTH AFTER HIS WIFE,\
+    \ ROSALIA.\n\nOH MAN, HE HAD TO BE SERIOUSLY ANGRY WHEN HE SAW THAT TYPO.\n\n\
+    I HAVE AN IDEA.\n\nTOMMY, GO FIND DR. ADLER BEFORE HE LEAVES WITH THE MOTHS. NAYA\
+    \ AND I ARE GOING TO DEBUG THE WEBSITE.\n\nI JUST WANTED TO SEE THE MOON ROCKS,\
+    \ DUDE.\n\n## TRAVEL THROUGH SPACE\n\nWAIT! FRANK, WE NEED TO SEE THE SECURITY\
+    \ FOOTAGE.\n\nSECURITY\n\n## SECURITY OFFICE\n\nHOLD ON... BACK UP A LITTLE. THAT'S\
+    \ HIM!\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_29_0.png)\n\nDAD, I NEED THE\
+    \ PASSWORD FOR THE MUSEUM'S WEBSITE.\n\nI THINK I CAN FIX IT.\n\nIT'S \"SCIENCE.\"\
+    \n\nTHAT'S YOUR PASSWORD? NO WONDER YOU GOT HACKED.\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_29_1.png)\n\
+    \n```\nvar name = document.getElementById('Lepidoptera Rosaleenus')\nvar name\
+    \ = document.getElementById('Lepidoptera Rosaleenus')\nif (name != \"Rosalia\"\
+    ) {\n  document.write(\"Rosaleenus\")\n}\nif (name != \"Rosalia\") {\n  document.write(\"\
+    Rosaleenus\")\n}\n```\n\nAHA! LOOK AT THIS CODE!\n\nAHA! BASICALLY IF THE NAME\
+    \ IS NOT ROSALIA THEN THE CODE WILL REPLACE THE HTML WITH ROSALEENUS.\n\nWE FOUND\
+    \ OUR BUG.\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_29_2.png)\n\nNOW LET'S\
+    \ FIX IT.\n\n```\n('Lepidoptera Rosaleenus')\n```\n\n```\n('Lepidoptera ')\n```\n\
+    \n```\n('Lepidoptera Rosalia')\n```\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_30_0.png)\n\
+    \n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_30_1.png)\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_30_2.png)\n\
+    \nMUSEUM EMPLOYEE ENTRANCE\n\nAUTHORIZED PERSONNEL ONLY\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_30_3.png)\n\
+    \nDR. ADLER! STOP!\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_30_4.png)\n\nWHAT'S\
+    \ THE MEANING OF THIS?\n\nHOW DO YOU KIDS KNOW MY NAME?\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_30_5.png)\n\
+    \nAUTHORIZED PERSONNEL ONLY\n\nDR. ADLER, WE KNOW YOU TOOK THE MOTHS BACK.\n\n\
+    AND WE KNOW WHY YOU DID IT.\n\nIT WAS ALL A TYPO.\n\nIT WAS MY FAULT. I SPELLED\
+    \ YOUR MOTH'S NAME WRONG.\n\nIT WAS ROSALIA, NOT ROSALEENUS.\n\nYOU PROBABLY THINK\
+    \ I'M SOME OLD CRAZY SCIENTIST WHO FLEW OFF THE HANDLE. DON'T YOU?\n\nMAYBE A\
+    \ LITTLE.\n\nPETER!\n\nROSALIA CAME WITH ME ON ALL MY EXPEDITIONS. WE HAD SOME\
+    \ WILD ADVENTURES. THE RAIN FORESTS OF PERU, THE MOUNTAINS OF NEPAL, THE JUNGLES\
+    \ OF MADAGASCAR—\n\nDAD.\n\nTHIS MOTH IS THE RAREST IN THE WORLD, AS SHE WAS.\
+    \ ITS BRIGHT BLUE WINGS ARE THE EXACT SHADE OF HER BRIGHT BLUE EYES.\n\nTHESE\
+    \ FIVE MOTHS ARE ALL I HAVE LEFT OF MY ROSALIA. SHE DIED LAST SPRING. AND WHEN\
+    \ I SAW HER NAME SPELLED WRONG...\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_32_0.png)\n\
+    \nI'M SO SORRY, DR. ADLER. I KNOW HOW ONE MISSPELLING CAN RUIN A CODE. NOW I KNOW\
+    \ IT CAN RUIN A LEGACY, TOO.\n\nDR. ADLER, THIS BUG EXHIBIT MIGHT BE MY DAD'S\
+    \ LEGACY. WITHOUT IT, HIS CAREER WILL BE RUINED. PLEASE HELP ME FIX THIS.\n\n\
+    I'LL BRING THE MOTHS BACK ON ONE CONDITION.\n\nANYTHING!\n\nYOU FIX THE LABEL\
+    \ ON THE EXHIBIT. SPELLING MATTERS.\n\nI'D LIKE TO DO MORE THAN THAT... CAN I\
+    \ WRITE AN ARTICLE ABOUT ROSALIA FOR THE SCIENCE MUSEUM WEBSITE? I THINK EVERYONE\
+    \ SHOULD KNOW HER STORY.\n\nMUSEUM EMPLOYEE ENTRANCE\n\nAUTHORIZED PERSONNEL ONLY\n\
+    \nALREADY FIXED! WE FIGURED OUT THE BUG.\n\nTHAT WOULD BE...\n\nOH NO! I FORGOT\
+    \ ABOUT THE WEBSITE. I'LL HAVE IT FIXED IMMEDIATELY.\n\nEXIT\n\nHOW DID YOU HACK\
+    \ INTO IT?\n\nTHAT TOOK SOME EXPERT SKILLS.\n\nTHAT WAS MY DOING.\n\nNO WAY.\n\
+    \nI HAD TO DO SOMETHING TO HELP MY FATHER... I'M A SOFTWARE ENGINEER BY DAY, AND\
+    \ A HACKER ONLY WHEN PROVOKED.\n\nWHOA, DUDE!\n\nTEACH ME YOUR WAYS.\n\nSTICK\
+    \ TO THE LAWFUL SIDE OF CODING, KID.\n\n## THE BIG BUG EXHIBIT\n\nYOU SAVED THE\
+    \ DAY, GRACIE-GIRL. AND MY JOB.\n\nI COULDN'T HAVE DONE IT WITHOUT MY TEAM.\n\n\
+    POWER CODERS FOR THE WIN!\n\nFEEL FREE TO STICK AROUND AND CHECK OUT SOME BUGS.\n\
+    \nI THINK I'VE SEEN ENOUGH BUGS TODAY.\n\nBUT THANKS, DAD.\n\nCELEBRATION CUPCAKES?\n\
+    \nCELEBRATION CUPCAKES.\n\n## TITLES IN THIS SERIES\n\n- THE CHATBOT MYSTERY\n\
+    - A PECULIAR SEQUENCE OF EVENTS\n- THE SECRET OF THE FIVE BUGS\n- THE SIMULATED\
+    \ FRIEND\n"
+  mdcn: "\n\n鳞翅目\n\nRosalia。等等。\n\n网站上的词是 Rosaleenus。\n\n它们很接近，但是……\n\n我们得回到昆虫展区。\n\
+    \n我去引开保安！\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_26_0.png)\n\n嘿！太空展区在哪儿？\n\
+    \n发射！！！\n\n保安\n\n保安\n\n这里不该有人进来。\n\n我想我找到我们的错误了。蓝眼美人。鳞翅目 Rosaleenus。\n\n而它本来应该是\
+    \ Rosalia？\n\n那是个重大拼写错误。\n\n琼斯老师总说，一个拼写错误就能毁掉整段代码。\n\n我以为打印前已经检查过所有标签了，但我一定漏看了。\n\
+    \n这里写着，阿德勒博士以他妻子 Rosalia 的名字给这种蛾命名。\n\n天哪，他看到那个拼写错误时一定气坏了。\n\n我有个主意。\n\nTommy，趁阿德勒博士带着蛾子离开前去找他。Naya\
+    \ 和我要调试网站。\n\n我只是想看看月球岩石，老兄。\n\n## 太空旅行\n\n等等！Frank，我们需要看监控录像。\n\n保安\n\n## 安保办公室\n\
+    \n等一下……往回倒一点。就是他！\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_29_0.png)\n\n爸爸，我需要博物馆网站的密码。\n\
+    \n我想我能修好。\n\n是“SCIENCE”。\n\n这就是你的密码？难怪你被黑了。\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_29_1.png)\n\
+    \n```\nvar name = document.getElementById('Lepidoptera Rosaleenus')\nvar name\
+    \ = document.getElementById('Lepidoptera Rosaleenus')\nif (name != \"Rosalia\"\
+    ) {\n  document.write(\"Rosaleenus\")\n}\nif (name != \"Rosalia\") {\n  document.write(\"\
+    Rosaleenus\")\n}\n```\n\n啊哈！看看这段代码！\n\n啊哈！基本上，如果名字不是 Rosalia，代码就会把 HTML 替换成 Rosaleenus。\n\
+    \n我们找到错误了。\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_29_2.png)\n\n现在我们来修好它。\n\
+    \n```\n('Lepidoptera Rosaleenus')\n```\n\n```\n('Lepidoptera ')\n```\n\n```\n\
+    ('Lepidoptera Rosalia')\n```\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_30_0.png)\n\
+    \n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_30_1.png)\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_30_2.png)\n\
+    \n博物馆员工入口\n\n仅限授权人员进入\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_30_3.png)\n\n\
+    阿德勒博士！停下！\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_30_4.png)\n\n这是怎么回事？\n\n\
+    你们这些孩子怎么知道我的名字？\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_30_5.png)\n\n仅限授权人员进入\n\
+    \n阿德勒博士，我们知道你把蛾子拿回去了。\n\n我们也知道你为什么要这么做。\n\n全都是因为一个拼写错误。\n\n是我的错。我把你蛾子的名字拼错了。\n\
+    \n是 Rosalia，不是 Rosaleenus。\n\n你大概觉得我是个发了疯的老科学家，对吧？\n\n也许有一点吧。\n\nPeter！\n\nRosalia\
+    \ 陪我参加了所有考察。我们有过一些疯狂的冒险。秘鲁的雨林、尼泊尔的山脉、马达加斯加的丛林——\n\n爸爸。\n\n这种蛾是世界上最稀有的，她也是。它明亮的蓝色翅膀，和她明亮的蓝眼睛是同一种颜色。\n\
+    \n这五只蛾是我 Rosalia 留下的全部。她去年春天去世了。当我看到她的名字被拼错时……\n\n![](img/2252c6b4d01fde58fb8d4fa50d883cd4_32_0.png)\n\
+    \n阿德勒博士，我非常抱歉。我知道一个拼写错误能毁掉一段代码。现在我知道，它也能毁掉一份传承。\n\n阿德勒博士，这个昆虫展可能是我爸爸的传承。没有它，他的职业生涯就毁了。请帮我修好这件事。\n\
+    \n我会把蛾子带回来，但有一个条件。\n\n什么都行！\n\n你把展板上的标签修好。拼写很重要。\n\n我还想多做一点……我能为科学博物馆网站写一篇关于 Rosalia\
+    \ 的文章吗？我觉得每个人都应该知道她的故事。\n\n博物馆员工入口\n\n仅限授权人员进入\n\n已经修好了！我们找出了那个错误。\n\n那会是……\n\n\
+    哦不！我把网站给忘了。我会马上修好。\n\n出口\n\n你是怎么黑进去的？\n\n那可是需要专业技术的。\n\n那是我干的。\n\n不会吧。\n\n我得做点什么帮我爸爸……我白天是软件工程师，只有被激怒时才是黑客。\n\
+    \n哇，老兄！\n\n教教我你的招数吧。\n\n要站在合法编程的那一边，孩子。\n\n## 大型昆虫展\n\n你拯救了这一天，Gracie 小姑娘。还有我的工作。\n\
+    \n没有我的团队，我不可能做到。\n\n编程高手，胜利！\n\n尽管留下来看看这些昆虫吧。\n\n我觉得我今天已经看够昆虫了。\n\n不过还是谢谢你，爸爸。\n\
+    \n庆祝纸杯蛋糕？\n\n庆祝纸杯蛋糕。\n\n## 本系列标题\n\n- 聊天机器人之谜\n- 一连串离奇事件\n- 五只昆虫的秘密\n- 模拟朋友\n\n"
+  merge: 0

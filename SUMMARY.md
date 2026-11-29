@@ -2334,6 +2334,7 @@
 +   [SAS 程序员员 PROC REPORT 秘籍：从基础到高级的报告技术](docs/the-sas-programmers-proc-report-handbook-basic-to-advanced-r/README.md)
 +   [SAS 程序员 PROC REPORT 秘籍：ODS 伴侣](docs/the-sas-programmers-proc-report-handbook-ods-companion/README.md)
 +   [Mac 游戏秘史](docs/the-secret-history-of-mac-gaming/README.md)
++   [五个 Bug 的秘密（强力程序员）](docs/the-secret-of-the-five-bugs-power-coders/README.md)
 +   [软件工匠：专业主义、实用主义与自豪感（Robert C. Martin 系列）](docs/the-software-craftsman-professionalism-pragmatism-pride-robe/README.md)
 +   [双重截断数据的统计分析：R 语言应用（Wiley 概率与统计系列）](docs/the-statistical-analysis-of-doubly-truncated-data-with-appli/README.md)
 +   [复杂度类理论](docs/theory-of-complexity-classes/README.md)
