@@ -1,0 +1,3 @@
+# NORMAL FLOAT AUTO REAL RADIAN MP
+
+![](bbox=[0.23, 0.13, 0.76, 0.39])

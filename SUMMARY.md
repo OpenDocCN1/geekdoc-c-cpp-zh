@@ -2346,6 +2346,7 @@
 +   [像程序员一样思考：创意问题解决入门指南](docs/think-like-a-programmer-an-introduction-to-creative-problem-/README.md)
 +   [C++ 编程思想 第1部分](docs/thinking-c-part-i/README.md)
 +   [这土地是我们的土地：移民宣言](docs/this-land-is-our-land-an-immigrants-manifesto/README.md)
++   [Texas Instruments Ti-84 Plus CE 图形及 Python 编程计算器用户指南](docs/ti-84-plus-ce-texas-instruments-graphing-python-programming-/README.md)
 +   [永恒之旅：穿越世界传奇之地的旅行](docs/timeless-journeys-travels-to-the-worlds-legendary-places/README.md)
 +   [C++ 入门指南](docs/tour-of-c-a/README.md)
 +   [C++ 入门指南 (C++ 深度解析系列)](docs/tour-of-c-a-c-in-depth-series/README.md)

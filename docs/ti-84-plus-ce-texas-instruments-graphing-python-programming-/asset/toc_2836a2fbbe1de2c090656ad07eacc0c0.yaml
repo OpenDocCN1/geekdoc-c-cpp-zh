@@ -1,0 +1,137 @@
+level_changes:
+- line: 66
+  before: 2
+  after: 3
+- line: 82
+  before: 2
+  after: 3
+- line: 84
+  before: 3
+  after: 4
+- line: 92
+  before: 3
+  after: 4
+- line: 103
+  before: 2
+  after: 3
+- line: 113
+  before: 3
+  after: 4
+- line: 208
+  before: 2
+  after: 3
+- line: 226
+  before: 2
+  after: 3
+- line: 240
+  before: 2
+  after: 3
+- line: 252
+  before: 2
+  after: 3
+- line: 267
+  before: 2
+  after: 3
+- line: 281
+  before: 2
+  after: 3
+- line: 293
+  before: 2
+  after: 3
+- line: 339
+  before: 2
+  after: 3
+- line: 378
+  before: 2
+  after: 3
+- line: 422
+  before: 2
+  after: 3
+- line: 442
+  before: 2
+  after: 3
+- line: 481
+  before: 2
+  after: 3
+- line: 512
+  before: 2
+  after: 3
+- line: 524
+  before: 2
+  after: 3
+- line: 554
+  before: 2
+  after: 3
+- line: 564
+  before: 2
+  after: 3
+- line: 572
+  before: 2
+  after: 3
+- line: 582
+  before: 2
+  after: 3
+- line: 588
+  before: 2
+  after: 3
+- line: 602
+  before: 2
+  after: 3
+- line: 612
+  before: 2
+  after: 3
+- line: 722
+  before: 2
+  after: 3
+- line: 784
+  before: 2
+  after: 3
+- line: 827
+  before: 2
+  after: 3
+- line: 851
+  before: 2
+  after: 3
+- line: 876
+  before: 1
+  after: 3
+- line: 886
+  before: 1
+  after: 3
+- line: 908
+  before: 1
+  after: 3
+- line: 991
+  before: 2
+  after: 3
+- line: 1027
+  before: 2
+  after: 3
+- line: 1048
+  before: 2
+  after: 3
+- line: 1086
+  before: 2
+  after: 3
+- line: 1112
+  before: 2
+  after: 3
+- line: 1170
+  before: 2
+  after: 3
+text_changes:
+- line: 0
+  before: Texas Instruments Ti-84 Plus CE 图形及 Python 编程计算器用户指南
+  after: Texas Instruments TI-84 Plus CE 图形及 Python 编程计算器用户指南
+- line: 18
+  before: What's New in the TI-84 plus CE Graphing Calculator?
+  after: What's New in the TI-84 Plus CE Graphing Calculator?
+- line: 28
+  before: Accessories for the TI-84 plus CE Graphing Calculator
+  after: Accessories for the TI-84 Plus CE Graphing Calculator
+- line: 66
+  before: TI-84 plus CE 图形计算器的组件
+  after: TI-84 Plus CE 图形计算器的组件
+- line: 82
+  before: TI-84 plus CE 图形计算器的功能
+  after: TI-84 Plus CE 图形计算器的功能

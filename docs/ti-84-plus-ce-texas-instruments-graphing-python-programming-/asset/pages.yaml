@@ -1,0 +1,3297 @@
+- pgno: 0
+  md: '# # TI-84 PLUS CE
+
+
+    # ## TEXAS INSTRUMENTS GRAPHING & PYTHON PROGRAMMING CALCULATOR USER GUIDE
+
+
+    A Quick Reference Guide to Master the Ti-84 Plus CE For Scientific Calculations
+    & Python Programming
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_0_0.png)
+
+
+    Robert C. Hendricks'
+  merge: -1
+  img_proc: true
+- pgno: 1
+  md: '# # Ti-84 Plus CE
+
+
+    Texas Instruments
+
+
+    Graphing & Python Programming Calculator
+
+
+    # # User Guide
+
+
+    A Quick Reference Guide to Master the Ti-84 plus CE for Scientific Calculations
+    and Python Programming
+
+
+    Robert C. Hendrix'
+  merge: -1
+  img_proc: true
+- pgno: 2
+  md: '# Copyright
+
+
+    This publication is designed to provide accurate and authoritative information
+    in regards to the subject matter covered. It is sold with the understanding that
+    the publisher is not engaged in rendering legal, accounting or other professional
+    service. If legal advice or other expert assistance is required, kindly sought
+    the services of a competent professional.
+
+
+    © 2022 Robert C. Hendrix
+
+
+    Published by Gilob Publishers
+
+
+    All rights reserved. The text of this publication, or any part thereof, may not
+    be reproduced in any form whatsoever without the written permission from the publisher.
+
+
+    Printed in the United States of America'
+  merge: -1
+  img_proc: true
+- pgno: 3
+  md: '# Table of Contents
+
+
+    # Copyright
+
+
+    +   Table of Contents
+
+
+    # CHAPTER ONE
+
+
+    # THE TI-84 PLUS CE GRAPHING CALCULATOR
+
+
+    +   What''s New in the TI-84 plus CE Graphing Calculator?
+
+    +   Accessories for the TI-84 plus CE Graphing Calculator
+
+    +   How to Charge the Calculator
+
+    +   Components of TI-84 plus CE Graphing Calculator
+
+    +   Features of the TI-84 plus CE Graphing Calculator
+
+    +   Arithmetic
+
+    +   Editing and Inserting
+
+    +   Trigonometric Functions
+
+    +   Menus and Functions
+
+
+    # CHAPTER TWO
+
+
+    # GRAPHING WITH THE TI-84 PLUS CE CALCULATOR
+
+
+    +   Intersection
+
+    +   Graph Format
+
+    +   Troubleshooting Tips
+
+    +   Variables
+
+    +   Lists
+
+    +   Matrices
+
+    +   Parametric Graphing
+
+    +   Polar Graphing
+
+    +   Sequence Graphing
+
+    +   Drawing on the Graph Screen
+
+    +   Finding Mean, Median, Mode
+
+    +   Normal Distribution – Area Under a Curve'
+  merge: -1
+  img_proc: true
+- pgno: 4
+  md: '+   How to Carry Out Combination
+
+
+    +   Constructing Maclaurin Polynomials
+
+
+    +   Analyzing Functions Using Graphical Information
+
+
+    +   Linear Regression
+
+
+    # CHAPTER THREE
+
+
+    # PYTHON PROGRAMMING WITH THE TI-84 PLUS CE GRAPHING CALCULATOR
+
+
+    +   Getting Started
+
+
+    +   TI-Basic vs. Python App
+
+
+    +   Coding and Programming on TI-84 Plus CE
+
+
+    +   Updating the TI-84 Plus CE Operating System
+
+
+    +   How to Open the Python App on the TI-84 Calculator
+
+
+    +   How Python Interacts with the Calculator
+
+
+    +   Transferring Files
+
+
+    +   Running HELLO in the Python App
+
+
+    # CHAPTER FOUR
+
+
+    # RUNNING PYTHON PROGRAMS ON TI-84 PLUS CE
+
+
+    +   Quadratic Formula App
+
+
+    +   Programming Exponents
+
+
+    +   Running PIDART
+
+
+    +   Heads or Tail Program
+
+
+    # CHAPTER FIVE
+
+
+    # BUILT-IN APPLICATIONS
+
+
+    +   Cabri Jr. App
+
+
+    +   Using the app
+
+
+    +   CellSheet App
+
+
+    +   Using the CellSheet App
+
+
+    +   Inequality Graphing App
+
+
+    +   Using the App
+
+
+    +   The TI Innovator Hub App'
+  merge: -1
+  img_proc: true
+- pgno: 5
+  md: '+   - Using the Hub
+
+    +   - Conic Graphing App
+
+    +   - Using the Conic Graphing App
+
+    +   - Transformation Graphing App
+
+    +   - Using the App
+
+    +   - Polynomial Root Finder
+
+    +   - Simultaneous Equation Solver
+
+    +   - Periodic Table App
+
+    +   - Using the app
+
+    +   - **ABOUT THE AUTHOR**'
+  merge: -1
+  img_proc: true
+- pgno: 6
+  md: '# # CHAPTER ONE
+
+    # THE TI-84 PLUS CE GRAPHING CALCULATOR
+
+
+    The functions of the Ti-84 plus CE Graphing Calculator are inexhaustible and when
+    it comes to python programming, it is a calculator that takes arithmetic and coding
+    to the next level. In this day and age – the digital age – it is important for
+    students to be able to work with the technologies at their disposal to perform
+    successfully in their TE crafts.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_6_0.png)
+
+
+    The TI-84 Plus CE color graphing calculator has a high-resolution screen and preloaded
+    programs, giving you the tools you need to quickly answer a range of equations
+    and problems. With the addition of Python to the TI-84 plus CE graphing calculator,
+    programming becomes easy to learn, with students'
+  merge: -1
+  img_proc: true
+- pgno: 7
+  md: 'utilizing the same tool they use in their math and science classes.
+
+
+    We will take a brief rundown on Python programming and how the TI-84 plus CE Graphing
+    Calculator is changing the face of coding for beginners and experienced programmers.
+    As one of the world''s most rapidly expanding programming languages, Python is
+    not just popular among software engineers, but also among mathematicians, data
+    analysts, scientists, accountants, network engineers, and even students.'
+  merge: -1
+  img_proc: true
+- pgno: 8
+  md: '# # What''s New in the TI-84 plus CE Graphing Calculator?
+
+
+    The Ti-84 plus CE Graphing Calculator packaging is custom-made by TI. On the back
+    of the box, statistics about the best calculator for your programming is best
+    for you. The TI-84 is accepted on school testing like SAT.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_8_0.png)
+
+
+    The TI-84 plus CE is a more modern take on the older calculator, with some of
+    the old models having non-HD screens. In addition, the TI-84 plus CE has a faster
+    processor (said to be at least two times faster) than the previous models which
+    were not fast enough to compensate for the screen.
+
+
+    On the Ti-84, you can change the colors of each line and the type of lines that
+    they are. The calculator graphs faster, particularly when you turn off detect
+    asymptotes.'
+  merge: -1
+  img_proc: true
+- pgno: 9
+  md: '# Accessories for the TI-84 plus CE Graphing Calculator
+
+
+    With accessories for the TI-84 Plus CE Python Edition graphing calculator, you
+    can increase the capabilities of your graphing calculator and create a more personalized
+    learning experience.
+
+
+    # TI-84 Plus CE Charging Station
+
+
+    The TI-84 Plus CE Charging Station is responsible for the provision of storage
+    and charging for the TI-84 Plus CE calculators. According to Texas Instrument,
+    the charging station can restore the power of up to 10 calculators. Additionally,
+    the charging station also allows you to store your calculator while they charge.
+    Note that the TI-84 Plus CE Charging Station is only exclusive to the TI-84 Plus
+    CE calculator. Other versions such as the TI-84 Plus, TI-84 Plus Silver Edition,
+    and the TI-84 Plus C Silver Edition are not compatible with the TI-84 Plus CE
+    Charging Station.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_9_0.png)
+
+
+    # TI Rechargeable Battery
+
+
+    When you purchase the TI-84 Plus CE graphing calculator, you are also handed a
+    TI-invented rechargeable battery. It is important to note that only the TI online
+    store and instructional product dealers are authorized to sell the TI rechargeable
+    battery. On a single charge, the TI rechargeable battery'
+  merge: -1
+  img_proc: true
+- pgno: 10
+  md: 'should last up to two weeks of usual use. The battery is designed to last up
+    to five days of routine use in the classroom on a single charge. To charge the
+    handheld, use the USB cord or the TI power adapter.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_10_0.png)
+
+
+    # The Software Application
+
+
+    The TI-84 Plus CE Python Edition graphing calculator and your computer can be
+    connected using the TI Connect™ CE software. With the software, your TI-84 Plus
+    CE graphing calculator can transfer data, update its operating system, download
+    calculator software applications and load programs and images.'
+  merge: -1
+  img_proc: true
+- pgno: 11
+  md: '![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_11_0.png)
+
+
+    # CBR™ 2 Motion Sensor
+
+
+    To evaluate real-world motion data, such as distance, velocity, and acceleration,
+    you can employ the use of the CBR™ 2 motion sensor. The motion sensor can be connected
+    to the TI-84 Plus CE graphing calculator to facilitate the aforementioned.
+
+
+    # TI-SmartView™ CE-T emulator software
+
+
+    The TI-SmartView™ CE-T emulator software works in conjunction with the TI-84 Plus
+    CE-T Python Edition graphing calculator and allows you to project a representation
+    of the calculator''s display. It is not only an excellent demonstration tool for
+    python programming, but it is also ideal for math and scientific workings.'
+  merge: -1
+  img_proc: true
+- pgno: 12
+  md: '# # How to Charge the Calculator
+
+
+    The TI-84 Plus CE has a Li-ion battery that lasts up to two weeks, comparable
+    to the one in your mobile device. For optimal performance, Texas Instruments (TI)
+    advises charging your battery for at least four hours. During the recharging process,
+    a LED light on the right side of your calculator illuminates. Your calculator
+    is charging if the color is amber, and it is fully charged if the color is green.'
+  merge: -1
+  img_proc: true
+- pgno: 13
+  md: '# Components of TI-84 plus CE Graphing Calculator
+
+
+    In the TI-84 plus CE Graphing Calculator pack, you would notice the calculator
+    comes with two vital cables for functionality - a link cable and a USB cable.
+    The USB cable allows you to connect the calculator to your computer and to charge
+    it. It is recommended that you use a TI wall charger rather than a computer or
+    other adapter that is suitable for the calculator. The Ti-84 plus CE has a protective
+    front cover that can either be put separately or be put behind the calculator.
+
+
+    The TI-84 plus CE has a grid of 50 keys on the front, which has a description
+    written on each key, describing what it does. In addition, it has small symbols
+    above each key, which shows other operations that the keys can perform. For example,
+    the 2nd key is blue and the On key has the blue word Off above it. What this means
+    is that if you press 2nd and then On, the calculator will be turned off. In the
+    same vein, the X above the Store Key means that if you press Alpha and then Store,
+    you will get the character X on the screen
+
+
+    To power the calculator, use the On button in the bottom left-hand corner. On
+    initial start-up, you will notice a welcome message detailing a little bit of
+    information on the calculator. You can choose to dismiss the message for future
+    times by pressing 1 or continue by pressing 2. Once the message is dismissed,
+    it takes you to the Home screen.
+
+
+    When you turn on your calculator, the first screen you encounter is the Home screen.
+    This is the screen where you evaluate equations and run instructions when using
+    the calculator. The Home screen is also where you return to after completing a
+    task. This may include entering a matrix in the Matrix editor or data in the Stat
+    List editor.
+
+
+    At the top of the Home screen is the status bar which shows various modes the
+    Ti-84 plus CE calculator is in. For instance, you can have floating point answers
+    which means that your numbers will have as many decimal points as possible. Likewise,
+    the calculator can be in real mode, which means you cannot deal with imaginary
+    numbers. In Radian mode, you will get answers in radians instead of degrees.'
+  merge: -1
+  img_proc: true
+- pgno: 14
+  md: '![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_14_0.png)
+
+
+    To charge your calculator, simply plug a mini USB cable into the USB port on the
+    side of the calculator. When you do so, the LED will light up orange indicating
+    that the calculator is charging. When it is done charging, the light will turn
+    green. In addition, on the front of the calculator in the status area, there is
+    a small battery icon that shows the amount of charge currently in the calculator''s
+    battery. If the battery becomes low, you will receive a warning message indicating
+    that you need to charge the calculator.'
+  merge: -1
+  img_proc: true
+- pgno: 15
+  md: '# Features of the TI-84 plus CE Graphing Calculator
+
+
+    # Arithmetic
+
+
+    The Home screen is where you will perform most of the mathematical operations
+    on your calculator. Like a regular four function calculator, the Ti-84 plus CE
+    graphing calculator can perform basic arithmetic. For example, you can press the
+    + key and then 3 in order to compute the sum of 4 and 5. In order to complete
+    this computation, you need to press the enter key which is equivalent to the =
+    key on simpler calculators. As you would notice, the answer 9 will be displayed
+    on the screen.
+
+
+    Similarly, you could perform multiplication. For example: 7 * 12 > Enter yields
+    the answer 84. The calculator also has division, subtraction, exponentiation,
+    and other arithmetic operations. For instance, if you want to know what 3 cubed
+    is, press 3 then the Exponent Key and then 3 again. On the screen, you would see
+    a small 3 appear on the upper right of 3 indicating that 3 is being cube – 3^3
+    Next, press enter to get the result of 3^3 which is 27.
+
+
+    This fancy exponent 3 is called Math Print and it is a special feature of the
+    newer Ti-84 family calculators. However, it can be a little confusing. For example,
+    if you want to cube 3 and then add 1, the apparent answer would be 28. However,
+    if you computed 3 to the 3rd + 1, you would get 3 to the 3 + 1 or 3 to the 4th,
+    which is not the answer that is apparent. If you want 3 X 3 + 1, you would have
+    to input 3 X 3 (noticing the small cursor that flashes at the top which indicates
+    that you are still typing an exponent. If you right arrow key, the cursor will
+    turn large again indicating that you can now add 1 to the exponent, resulting
+    in the expected answer of 28. The Ti-84 plus CE can also use exponents to group
+    terms. The two parenthesis keys are used for grouping.'
+  merge: -1
+  img_proc: true
+- pgno: 16
+  md: '# # Editing and Inserting
+
+
+    On the Ti-84 plus CE calculator, you can edit equations you have previously entered
+    on the calculator. For example, if you had computed the sum of 2.45 + 3.12 and
+    gotten 5.57, and you want to edit the equation, you can follow these two steps:
+
+
+    +   - First, you can press the arrow up key to go to your previous computation.
+    Once you press enter, it will paste the equation onto a new line and you can edit
+    it before you compute the sum again.
+
+    +   - On the other hand, you can press 2nd and then enter (because the word entry
+    is written above the enter key). To edit the previous equation, you would need
+    to insert a new character.
+
+
+    Above the Delete key is the word Intz for insert. If you press 2nd and then delete,
+    the cursor will change into an underscore, which indicates that you can now insert
+    characters. Similarly, if you want to delete a number from the equation, press
+    2nd > enter to get the previous equation and move the cursor (with the arrow keys)
+    over to the number that you want to delete. Press enter again to compute your
+    answer.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_16_0.png)'
+  merge: -1
+  img_proc: true
+- pgno: 17
+  md: '# Trigonometric Functions
+
+
+    The Ti-84 plus CE calculator can perform Sine, Cosine and Tangent, as well the
+    negative 1 (Sin⁻¹), or Arcsine, Arccosine and Arctangent, with the **2nd** button.
+    At the top of the screen, the calculator shows the status area, including what
+    angle mode you are currently in.
+
+
+    If it is set to Radian, the calculator will assume that you are dealing with radian
+    angles. For example, if you take the Cosine of 90 and then close parenthesis >
+    **enter**, the calculator will reveal a number that does not correspond to the
+    Cosine of 90 degrees but the Cosine of 90 radians. If you instead compute the
+    Cosine of Pi (**2nd** > **Exponent**), you will get negative 1 (-1) because the
+    Cosine of Pi radians or 180 degrees is negative 1.
+
+
+    If you want to deal in degrees instead of radians, you will have to go to the
+    mode menu (which you can access by pressing the **mode** key). If you move the
+    flashing cursor over to degree and press **enter**, degree will turn from black
+    text on a white background to white text on a black background, indicating that
+    it is now selected. On the screen, you will notice that there is a range of different
+    options available in the mode menu to set how math and displays graphs.
+
+
+    If you press **2nd** > **mode** which corresponds to quit, you will be reverted
+    to the Home screen (with the status area displaying degree instead of radian).
+    When you repeat the computation of Cosine of 90, you will get the answer of 0
+    (because the Cosine of 90 degrees is 0). Similarly, you can try the Cosine of
+    180 degrees and get the result of negative 1 (-1).'
+  merge: -1
+  img_proc: true
+- pgno: 18
+  md: '# # Menus and Functions
+
+
+    The Ti-84 plus CE graphing calculator contains many math functions. To ascertain
+    this, if you press the math key, you will be presented with five separate menus
+    that include various math functions that you can use.
+
+
+    +   - The **math tab** contains various things including the minimum and maximum
+    of functions, derivatives, integrals, cubic roots, extra roots and other options.
+
+    +   - The **numeric menu** allows you to take the absolute value of a number,
+    round a number, and find the integral or fractional parts of a number.
+
+    +   - The **complex tab** deals with various functions available for complex numbers.
+
+    +   - The **probability tab** allows you to generate random numbers or test permutations
+    and combinations.
+
+    +   - The **fractional menu** allows you to convert numbers between fractions
+    and decimals.
+
+
+    In addition, the Ti-84 plus CE calculator has context menus that are available
+    on the Home screen. You can access these with the f1, f2, f3, f4 and f5 keys.
+    Since these are written in green, you will need to press the **Alpha key** before
+    you can select one of them. For example, if you press **Alpha > f1**, the FRAC
+    menu (Fraction menu) comes up. This displays four different options dealing with
+    fractions. If you press the right arrow key, the calculator moves you to the FUNC
+    menu (Function menu) which has some of the other functions available in the math
+    menu, including the absolute value of a number, the derivative of a function at
+    a point and a logarithm.
+
+
+    From the matrix tab, you can choose a template to be able to enter a 2x2 matrix,
+    for example. In addition, in the Y-VAR menu, you can select one of the functions
+    available in your current graphing mode.'
+  merge: -1
+  img_proc: true
+- pgno: 19
+  md: <!-- no content -->
+  merge: -1
+  img_proc: true
+- pgno: 20
+  md: '# CHAPTER TWO GRAPHING WITH THE TI-84 PLUS CE CALCULATOR
+
+
+    To access the graph tools on your Ti-84 Plus CE calculator, the five keys at the
+    very top of the keyboard are to be used.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_20_0.png)
+
+
+    +   - The Y= key takes you to a menu where you can enter equations to graph.
+
+
+    +   - The Window key allows you to alter the bounds of the screen.
+
+
+    +   - The Zoom key allows you to zoom in and out of graphs as well as reset to
+    a standard zoom setting.
+
+
+    +   - The Trace key is stationed to examine points along the graph.
+
+
+    +   - The Graph key shows you a graph of all the equations that you have entered.'
+  merge: -1
+  img_proc: true
+- pgno: 21
+  md: 'When you press the Y= key it brings you to a screen full of Y= props. Each
+    of these allows you to enter a different equation to graph. For instance, if you
+    do not see y1, y2, y3, etc., on your Y= screen, press mode down to function, ensuring
+    that function is in white text on a black background – which inadvertently means
+    that it is enabled. If one of the other options like parametric, polar or sequential
+    is highlighted, the function will appear black on a white background, meaning
+    it is not enabled. Move your cursor over to function and press enter to select
+    that option, then return to Y=.
+
+
+    Let''s work a simple y=x equation:
+
+
+    Here, you can get the x variable by pressing the [X,T,θ,n] key which is directly
+    under mode. Regardless of which mode you are in, pressing the [X,T,θ,n] key will
+    type the independent variable for that particular graphing mode. In function mode,
+    the variable is x.
+
+
+    To graph this equation, press the graph and the calculator will graph the line.
+    Once this is done, you will notice that the calculator draws a blue line going
+    through the origin with a slope. To examine the exact points on the graph, simply
+    press trace.
+
+
+    The trace key when activated shows a flashing cursor on the line as well as the
+    x and y coordinates of the cursor at the bottom of the screen. If you press the
+    left and right arrow keys, the cursor will move along the line and the x and y
+    coordinates (shown at the bottom of the screen) will be updated to show the current
+    coordinates of the cursor.
+
+
+    Additionally, if you were to enter a second equation, you could use the up and
+    down arrows to switch between the graphs you had grafted and view the coordinates
+    of points on each line.'
+  merge: -1
+  img_proc: true
+- pgno: 22
+  md: '# # Intersection
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_22_0.png)
+
+
+    The steps outlined below will teach you how to find an intersection between equations:
+
+
+    To enter a second equation, go down to y2 (for this equation, a parabola will
+    be used). For instance, we can do x² + 3x + 1. Note that to enter the x, you are
+    going to use the [X,T,θ,n] key, while the remaining characters are inputted with
+    their original keys. Once you press the graph, the calculator will draw the second
+    line that you have requested – a parabola. From the graph, you will notice that
+    the two graphs intersect at a point. You can find that point of intersection using
+    the calculate tools on your TI-84 Plus CE graphing calculator.
+
+
+    Calculate allows you to examine different characteristics of graph including the
+    value at a point, where it crosses the x-axis or the zeros, minimums and maximums,
+    intersections with other graphs, the derivative at a point or the slope and the
+    area under the curve from one bound to another bound or the integral.
+
+
+    To find the intersection of the lines from the equations given, move the cursor
+    down to intersect and press ENTER. Here, the calculator will inquire which two
+    graphed functions you want to find the intersection of. Press the ENTER to determine
+    the each graphed function. The calculator will then ask for an estimate. Move
+    the cursor to where you estimate the point of intersection and press ENTER. Next,
+    the calculator will come up with an'
+  merge: -1
+  img_proc: true
+- pgno: 23
+  md: approximation of what the point of intersection is. For the given equation,
+    the point of intersection is x=-1; y=-1.
+  merge: -1
+  img_proc: true
+- pgno: 24
+  md: '# Graph Format
+
+
+    On the TI-84 Plus CE calculator, one of the things you can do as regards graphing,
+    is to alter the format of the graph. When you press 2nd > zoom to activate the
+    **format** key, you will get a ton of options as to how you can format the graph.
+    Here, you can display graph coordinates in rectangular or polar form, turn coordinates
+    on and off, or display a grid behind the graph. In addition, you can use one of
+    the many images that the calculator includes for background, particularly to find
+    equations of objects and images.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_24_0.png)
+
+
+    Additionally, if you press the **window** key, you are afforded the opportunity
+    to set the minimum and maximum x, the minimum and maximum y, and the distance
+    between the tick marks – x scale and y scale on the x and y axes. Focusing on
+    the point of intersection (x=-1; y=-1), we can set x minimum to negative 3 and
+    x maximum to 1 and set the y scale to 0.5.'
+  merge: -1
+  img_proc: true
+- pgno: 25
+  md: '# Troubleshooting Tips
+
+
+    Per adventure you want to graph a function but for some reason you had accidentally
+    turned on one of the plots at the top of the screen, when you press **graph**
+    you might get an invalid dimension error. What this means is that you accidentally
+    instructed the calculator to display a statistics plot, but you happen to find
+    any lists that contain data for the calculator to display. To fix this, move the
+    cursor to the plot that is a white text on a black background and press **enter**
+    to disable it.
+
+
+    In addition, if you want to interrupt graphing in the process, you can press the
+    **On** key and the calculator will be put to a halt. Other tools you might find
+    useful are the table in **2nd > graph**, which shows a list of x and y coordinates
+    in each of the points in the graphs that you have displayed. You can also activate
+    the styles options for changing the styles of lines. If you move the cursor all
+    the way to the left in the **y=** menu and press **ENTER**, you will have the
+    option to change the line type or colors.'
+  merge: -1
+  img_proc: true
+- pgno: 26
+  md: '# # Variables
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_26_0.png)
+
+
+    Just like in algebra, variables are single letters that store numbers. You can
+    think of variables as a container with a value inside. On the Ti-84 plus CE calculator,
+    the X key prints the x variable. In order to put a number into a variable, you
+    use the store key at the lower left of your calculator. For example, if you want
+    to put the value 3 into x, you will press 3 > store > x. Here, the calculator
+    prints [3 → x] indicating that it is going to store the number 3 into x. This
+    way, whenever you want to add the number 3 into a variable you can use x.
+
+
+    The Ti-84 plus CE graphing calculator has 27 variables: A through Z and θ. Each
+    of these variables can be seen in green text, above the keys on your calculator.
+    To access any of these variables, press alpha and any button with green over it.
+
+
+    For example: If you want to find the volume of a box that has a Width of 3, a
+    Height of 4 and a Length of 5. Since the width is 3, you can store 3 into the
+    variable W for Width. Next, store 4 into the variable H for Height, and 5 into
+    the variable L for Length. Note that after each store statement, you must press
+    ENTER to instruct the calculator to complete the store. To calculate the volume
+    of this box, simply compute [alpha] W x H x L. When you press enter, the calculator
+    will multiply W x H x L to give you the volume of the box which in this case is
+    60. In addition, the Ti-84 plus CE calculator can also perform implicit multiplication.'
+  merge: -1
+  img_proc: true
+- pgno: 27
+  md: <!-- no content -->
+  merge: -1
+  img_proc: true
+- pgno: 28
+  md: '# Lists
+
+
+    If variables are single containers that store numbers, then the list can be considered
+    as a series of buckets, each of which holds one number. For example, the TI-84
+    plus CE calculator can have lists named L1, L2, L3, L4, L5, and l6. If you have
+    not dealt with stats plots on your calculator, you can get them by pressing 2nd
+    and the key corresponding to L1 through L6.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_28_0.png)
+
+
+    The first step here is to find out how big your lists are. For instance, if you
+    want to make your list three elements long, type 3 > store > list name (L1). If
+    the corresponding list holds a series of numbers, you can set the length of the
+    list using the dim or dimension command. To get to the dim command, press 2nd
+    > stats for the list menu. Move the cursor over to the ops menu and press the
+    down arrow twice ⇣ to get to dim and press enter again. Next, specify the list
+    that you want to set the dimension. In this case, 3 > store > dim > L1. The calculator
+    will print out 3 confirming that it set the length of L1 to 3.
+
+
+    The next step you are going to take is to put some contents into the list. In
+    this example, L1 will be used to store dimensions of the box equation cited in
+    **Variables** – with dimensions 3, 4, and 5. There are two ways that you can do
+    this:
+
+
+    +   1. Store to each element of L1 individually: 3 > store > L1 > (1). This'
+  merge: -1
+  img_proc: true
+- pgno: 29
+  md: 'tells the calculator to store 3 into the first element of L1. When you press
+    enter, the calculator confirms that it has stored 3 into the first element of
+    L1. Next, store 4 into the second element of L1 (2) and 5 into the third element
+    of L1 (3). If this is done accurately, L1 will contain 3, 4, and 5. If you press
+    2nd > 1 >enter, the calculator printouts 3, 4, and 5 as expected.
+
+
+    +   2. Alternatively, you can explicitly enter all of the items in the list. The
+    calculator displays the list contents in curly braces (which must be used to enter
+    a list for the calculator to store). For example, you could store a 6 X 8 X 10
+    box. To store this, press 2nd > ( > 6 > , > 8 > , > 10 > ). The result is a list
+    three elements long. Here, L1 is 6, L1 (2) is 8, and L1 (3) is 10. Moving forward,
+    you can store directly to L1 without having to specify an element number afterwards.
+    When you press ENTER, the calculator then confirms that L1 contains 6, 8, and
+    10.
+
+
+    Another thing you can do on the Ti-84 plus CE calculator is use one of the several
+    commands available in the list menu (2nd > stat) to perform math on the list.
+    You can find the minimum value, the maximum value, the mean value which is average
+    of all the items in the list, the median, the sum, the product of every element
+    in the list, the standard deviation and the variance of all of the items in the
+    list. To find the value of a 6 X 8 X 10 box (with its dimension stored in the
+    list) for example, use the product or prod of L1. This will multiply every element
+    in L1 and return that product. The result here is 480.'
+  merge: -1
+  img_proc: true
+- pgno: 30
+  md: '# Matrices
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_30_0.png)
+
+
+    If a list is a series of buckets that can contain values or a one-dimensional
+    set of numbers, then a matrix is a two-dimensional set of numbers. If you press
+    2nd > x-1 with the matrix written above it, you will get to the matrix menu –
+    which includes options such as names, math and edit.
+
+
+    Since the matrix has a height (a number of rows) and a width (a number of columns),
+    you can set your matrix - {A} for example - to your desired rows and columns (three
+    rows and two columns in this example). Press enter to make that take effect.
+
+
+    In the matrix editor, you can edit the values of each of the elements in the matrix.
+    For example, the items in the matrix can be 0, 1, and 0 in the first column, and
+    2, 0, and 3 in the second column. To use this in the Home screen, press 2nd >
+    x-1 for matrix, you will get the matrix menu. In the names option for the matrix,
+    press enter to paste the name of the matrix {A} to the Home screen. Next, the
+    calculator will print out the numbers that were computed in the matrix.
+
+
+    Just like lists, you can also access single elements of the matrix. For example,
+    you can access row 2; column 1. To do this, press 2nd > x-1 (matrix), select the
+    name of the matrix {A}, and in parenthesis, put the row and column of the element
+    that you want. Next, press enter to get the value of the matrix. However, unlike
+    lists, you cannot define matrices with your preferred names.'
+  merge: -1
+  img_proc: true
+- pgno: 31
+  md: 'If you scroll through the names tab on the matrix menu, you will see that there
+    are only 10 matrices – A through J. These are the only matrices that are available.
+    On the TI-84 Plus CE you can only have up to 400 elements in a matrix. This means
+    that you can have a 40 X 10 matrix but not a 40 X 11 matrix.
+
+
+    To easily enter matrices on the Home screen, press alpha > f3 (zoom). This will
+    bring up a context menu on the Home screen that allows you to enter a matrix of
+    any given size from 1 * 1 up to 6 * 6.
+
+
+    Additionally, similar to lists, you can do math on matrices. To find these operations
+    press 2nd > x-1 (matrix) to go to the matrix menu, go over to the math tab and
+    you will see different operations for working with matrices. These operations
+    include determinant, transpose and many other options for manipulating matrices.'
+  merge: -1
+  img_proc: true
+- pgno: 32
+  md: '# Parametric Graphing
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_32_0.png)
+
+
+    To set your calculator in the parametric mode, start by pressing **mode**, then
+    move the cursor down to function > metric and press the enter key. Parametric
+    will automatically be activated and turned into white text on a black background,
+    indicating that it has been selected. Additionally, when you enter the **y=**
+    menu with the **y=** key, you will see that instead of y1 and y2, you will have
+    the x1t, y1t, x2t, y2t, among others. The aforementioned function pairs allow
+    you define x and y functions for a parametric function, in terms of the independent
+    variable t.
+
+
+    For example, to graph a unit circle, first go to mode and ensure that you are
+    in the radian mode. Note that if you are in the degree mode, this example will
+    not function accurately. Go back to **y=** and enter **cos(t)** (typing with the
+    **X,T,θ,n** key, that will type a T in parametric mode), and enter **sin(t)**.
+    Next, when you hit the **graph** key, you will get a circle at the origin with
+    radius 1 – which is the unit circle. If you want to expand the circle, simply
+    press **2nd > delete** to get insert and add 8 before the cosine and sine. This
+    will make each of your x and y coordinates eight times larger, which would give
+    you a circle of radius 8.
+
+
+    The circle may look oblong because the graph screen is estimated 20 units wide
+    along the x-axis and 20 units tall along the y-axis. The x-axis is however longer
+    in pixels. You can correct this by going to **zoom**, choosing 5 (zoom square)
+    and pressing **enter**. The oblong circle will automatically be'
+  merge: -1
+  img_proc: true
+- pgno: 33
+  md: 'transformed to a round circle.
+
+
+    A more complicated example of parametric graphing would be something called a
+    Lissajous curve. In order to graph this, go to y=, clear out any equations that
+    you have in x1t and y1t and then type **8*sin(5*t)** for x1t and **8*cos(3*t)**
+    for y1t. Next, press **graph** and you will get the Lissajous curve.
+
+
+    One additional skill you may want to know with parametric graphing is how you
+    can change the values you want for T. In addition to changing Xmin Xmax Ymin and
+    Ymax on the TI-84 while graphing, you can also change T as evident in the windows
+    menu. If you want more details on your graph, you can shrink the Tstep. Although
+    the graph would take longer, it will have more details embedded. The curves would
+    be sharper and not made of long line segments.'
+  merge: -1
+  img_proc: true
+- pgno: 34
+  md: '# Polar Graphing
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_34_0.png)
+
+
+    The next type you might want to graph is a polar function. To switch into polar
+    mode, press **mode**, move down to the line that has function parametric and seek
+    on it – C for sequential – and press enter on polar (it would turn once again
+    into white text on the back black background indicating that polar has been selected.
+    Press y= and the menu will change as usual.
+
+
+    In this mode, R1=, R2= and R3=. These are functions for the radius R in terms
+    of sum angle θ. Next, press the X,T,θ,n key and you will get a θ instead of either
+    X or T. In light of this, polar graphing allows you to graph functions that depict
+    R as the independent variable and θ is the independent variable.
+
+
+    To create a simple spiral, you can do θ/π (you can type π by pressing 2nd > the
+    exponent key ^). When you graph this, you will see a very small spiral on the
+    graph screen. In the same vein, you can experiment with the values for θ, whereas
+    in parametric mode experiment with T in order to change what the spiral looks
+    like.
+
+
+    Since the independent variable is θ, you can plug in more values for it. Here,
+    you would have θ going from to 2π. If you change this to 8π and press enter, the
+    calculator will compute what 8π is and replace it. When you graph, you will get
+    a much larger portion of the spiral because the calculator is not only testing
+    values of θ from 0 to 2π, it is testing values from 0 to 8π.'
+  merge: -1
+  img_proc: true
+- pgno: 35
+  md: '# Sequence Graphing
+
+
+    Another graphing mode you might want to explore is sequence graphing. To switch
+    to the sequence mode on your TI-84, press mode and move to the function parametric
+    polar SEC line, move the cursor to SEC and press enter. Once this is done, the
+    sequence will become selected. Next, go to y= and it will have changed once more
+    into a new form for the sequence mode.
+
+
+    As you progress, you would notice that you can only enter as many as three sequence
+    functions simultaneously, but because they are more complex functions, the calculator
+    has to spend more time computing each one. Sequences are especially good for exploring
+    recursive functions, one where the value of any term in the sequence is dependent
+    on all of the previous terms in the sequence. In our example, we will be graphing
+    out a simple sequence that will help in determining the squares of the numbers.
+
+
+    First, begin with nMin=1, which means that the minimum term in sequence being
+    graphed is 1. Each subsequent term in the sequence can either be a number or it
+    can be based on the previous term in the sequence. For this example where squares
+    is computing, all you need to type in is n² and that will take the sequence item
+    number n² and set that to be your Y value on the x-axis.
+
+
+    If you press graph, you will see something that goes off on top of the screen.
+    This occurs because you are graphing 0 to 10 on the x-axis and you want to determine
+    what the y values will be. Since you are computing squares, it is certain that
+    the result is at the very top of 0 to 10 y range. What you can do next is change
+    your widow. If nMin is 1 and nMax is 10, you can change the Xmin (the value of
+    nMin graphed on those axes) to 0, the maximum value to 10 and then pick some good
+    y-bounds.
+
+
+    Since it is evident here that if you start with nMin=1 and 1² is 1, the lowest
+    you can possibly have on your y-axis is 1. In addition, it is clear that the nMax
+    is 10 and you are squaring N – 10² = 100. You can then move on to set 100 as your
+    Ymax. The window on display should show more of the function that you are graphing.
+    If you press graph you will see that that is the case – N is plugged in for n=1,
+    n=2, n=3 and so on. Consequently, you will have values ranging from 1²=1, 2²=4,
+    4²=16, all the way up to 10²=100.'
+  merge: -1
+  img_proc: true
+- pgno: 36
+  md: '# Drawing on the Graph Screen
+
+
+    In order to draw on the graph screen, you can use the tools that are found in
+    **2nd > prgm** (which is the draw menu). In this mode, you can do things like
+    clear the screen, draw lines, draw horizontal and vertical lines, draw a tangent
+    to a curve or to a line, draw a function, shade an area, draw circles and texts.
+
+
+    In addition, you can turn points and pixels on the graph screen. This is particularly
+    used if you are writing a program and you want to either mark up a graph or create
+    a game on the graph screen.
+
+
+    For example, to do a circle, the calculator will ask what the center of the circle
+    should be. Next, move ask the circle to where you want it and press **enter**.
+    In turn, the calculator will ask for the radius. Do this by moving your cursor
+    out to a point where you want it to be on the radius of the circle and press **enter**.
+    The calculator will draw a circle of that radius.
+
+
+    You can also go to **Style**, choose a different color for your circle (light
+    blue for instance) and press **enter**. Next, draw an additional circle, picking
+    the center and a radius. Another thing you can do is return to the draw menu by
+    hitting **2nd > prgm** and go down to the line. Also, you could select a color
+    and a style (if you want to change colors) and connect the centers of the circles
+    with a line segment. As you draw the line segment, the calculator will depict
+    what it is going to look like on the graph. Press **enter** to make it permanent.
+
+
+    Additionally, you can also select actual specific points for the drawing features.
+    For instance, if you want to draw a horizontal line, you can specify that you
+    want to draw the line at exactly – 5 (negative 5) by going to **2nd > draw** from
+    the Home screen. Next, select horizontal and type in – 5. When you press **enter**,
+    you will see that the horizontal line is drawn at – 5.
+
+
+    As with many of the menus on your calculator, you can find information about each
+    of these commands by going to the command and pressing +. The calculator will
+    then tell you that after the horizontal, it is expecting at least a y-value and
+    then a color and a line style, optionally for the horizontal line.'
+  merge: -1
+  img_proc: true
+- pgno: 37
+  md: '# Finding Mean, Median, Mode
+
+
+    To get started, press the Start button and type in your list in the first option
+    – EDIT > enter. Here, the next step would be to type in all of your values in
+    L1. There are two things that could go wrong here if not computed correctly. First,
+    if you do not have L1 or L2. If this scenario plays out, go to 2nd > Mode > Stat
+    and then to the fifth option Setup editor, which gives you access to L1 and L2.
+    The second problem you could encounter is that there is already values typed in
+    the table. Here, you can clear the list by pressing the up arrow key, selecting
+    the list name and press Clear > enter.
+
+
+    Once you have typed in all your values, you can press 2nd > Mode. To find the
+    actual mean, median and mode of your values, press Stat again and then the right
+    arrow key to go to CALC and go to the first option on the list: 1-Var Stats. For
+    the list, type in the name of the list where you typed in your values. For example,
+    to type in L1, press the 2nd key and then 1. The same applies to the L2 list (2nd
+    > 2). Next, for the frequency list (a list that contains the number of times each
+    value occurs), you can input the values if need be.
+
+
+    Once you press Calculate, the calculator will press all of your values. X bar
+    x̄ gives you the mean, and you also have the results for the sum or variances,
+    the number of values in the data (n), the minimum, maximum, the median and the
+    quartiles. In most cases, the calculator may not outrightly give the result for
+    the mode. To get the mode, go back to Stat and go to the second option: Sort Ascending.
+    Next, sort the list in ascending order to find the numbers that occur several
+    times, which in turn leads you to the mode. Press Sort AC > enter and type in
+    the name of the list that you want to sort in descending order, then enter. When
+    you go back to Stat > EDIT, you will see that L1 is sorted in ascending order
+    and then you can determine the mode.'
+  merge: -1
+  img_proc: true
+- pgno: 38
+  md: '![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_38_0.png)
+
+
+    In addition, if you have a list that has a number of occurrences for each value,
+    go back to Stat, select EDIT and clear out the list to input the values with their
+    frequencies. Type in the values in L1 and the number of occurrences (frequency)
+    into L2 and press 2nd > mode key. Go back to stat > calc > 1-Var Stats. Next,
+    type the name of the frequency list (which in this case is L2) and go back to
+    Calculate and hit enter. Once this is done, the calculator will reveal the statistics
+    for your values.'
+  merge: -1
+  img_proc: true
+- pgno: 39
+  md: '# Normal Distribution – Area Under a Curve
+
+
+    The first here is to go to Y= and click onr 2nd > vars to pull up the distributions.
+    You can do a T-Distribution or Chi Square, but do a normal distribution, click
+    on normalpdf from among the list.
+
+
+    ```
+
+    NORMAL FLOAT AUTO REAL RADIAN MP
+
+    DISTR DRAW
+
+    1:normalPdf(
+
+    2:normalcdf(
+
+    3:invNorm(
+
+    4:invT(
+
+    5:tPdf(
+
+    6:tcdf(
+
+    7:X²pdf(
+
+    8:X²cdf(
+
+    9:F Pdf(
+
+    ```
+
+
+    Once in, leave the values at 0, 0 and a standard deviation of 1. This will plug
+    some numbers in the Y=. Next, go to windows and go from -4 to 4 and make the x-scale
+    1. For your Y-value, make it -0.1 at Ymin and 0.5 at Ymax.'
+  merge: -1
+  img_proc: true
+- pgno: 40
+  md: '```
+
+    NORMAL FLOAT AUTO REAL RADIAN MP
+
+    WINDOW
+
+    Xmin=-4
+
+    Xmax=4
+
+    Xscl=1
+
+    Ymin=■0.1
+
+    Ymax=0.5
+
+    Yscl=1
+
+    Xres=1
+
+    △X=0.03030303030303
+
+    TraceStep=0.060606060606,
+
+    ```
+
+
+    When you hit graph, it graphs a normal distribution. To find the area under the
+    curve, you can do this in two ways. First, you can do a cumulative distribution
+    graph. Alternative, you can hit 2nd > prgm and calculate the area under the curve
+    using draw. To do this, press 2nd > trace and select ∫f(x)dx to integrate based
+    on the z-score.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_40_0.png)
+
+
+    Since the standard deviation is 1 and 0 was the x-value, you have a normal distribution
+    and the z-score should be what was inputted. In other words, if you use the empirical
+    rule where you evaluate from -1 to 1, then based on this rule, you should get
+    about 68%. This means that the area of the curve is 0.68 – 6.'
+  merge: -1
+  img_proc: true
+- pgno: 41
+  md: '![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_41_0.png)
+
+
+    On the other hand, in order to get rid of the area under the curve, you could
+    hit 2nd > prgm for draw and then clear the drawing by selecting, ClrDraw. With
+    the empirical rule in mind, if you press 2nd > trace > ∫f(x)dx and you go from
+    -2 to 2, it gives you 95% or 0.95 under the area of the curve. In the same vein,
+    if you hit 2nd > trace > ∫f(x)dx and go from -3 to 3, it gives 0.997 under the
+    area of the curve. This is how you find distribution based on standard deviation.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_41_1.png)'
+  merge: -1
+  img_proc: true
+- pgno: 42
+  md: '# # How to Carry Out Combination
+
+
+    A combination is an arrangement of objects in which the order does not matter.
+    Note that the formula for combination is factorial divided by (n-r) factorial
+    multiplied by r factorial. Where n is the total number of objects, r is the number
+    of those objects that you want in a group. In combination, the order does not
+    matter in the group. This formula is given as: nCr = n! / ((n – r)! r!)
+
+
+    \(_nC_r = \frac{n!}{r!(n-r)!}\)
+
+
+    Take a look at this example:
+
+
+    You are in a restaurant for lunch. They have a lunch special where you can choose
+    any 3 items of the 5 items listed on the lunch special. The 5 items are chicken,
+    rice, tuna, small house salad and French fries. How many different lunch plates
+    can you make when choosing 3 of the 5 food items?
+
+
+    From the problem given, the combination is 5C3 = 5! / ((5 – 3)! 3!).
+
+
+    To solve this combination problem with the TI-84 Plus CE Graphing Calculator,
+    press the math key. Once the screen pops up, use the right arrow key and select
+    PROB, which stands for probability. Next, use the down arrow key and go to number
+    3 for nCr and press the enter key.'
+  merge: -1
+  img_proc: true
+- pgno: 43
+  md: '```
+
+    NORMAL FLOAT AUTO REAL DEGREE MP
+
+    MATH NUM CMPLX PROB FRAC
+
+    1:rand
+
+    2:nPr
+
+    3:nCr
+
+    4:!
+
+    5:randInt(
+
+    6:randNorm(
+
+    7:randBin(
+
+    8:randIntNoRep(
+
+    ```
+
+
+    On the calculator, you will see the combination notation with C and a small blank
+    square before and after it. This represents the combination formula nCr – with
+    the n variable before the capital C and the r variable after the capital C. Remember
+    in the problem, n is equal to 5 and r is equal to 3. Next, press 5 on the calculator
+    and use the right arrow key to move over to the r variable spot and enter 3. Press
+    the enter key for the calculator to determine the solution for the combination.
+    This gives a result of 10, which means that there are 10 possible lunch combinations
+    you can make when choosing any 3 of the 5 food items in the menu.
+
+
+    ```
+
+    NORMAL FLOAT AUTO REAL DEGREE MP
+
+    5 nCr 3
+
+    .................... 10
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 44
+  md: '# Constructing Maclaurin Polynomials
+
+
+    2021 BC 2 For time t >= 0 a particle P moves in the xy-plane with position (x1(t),
+    y1(t)) and velocity vector [(t-1) * e^(t^2), sin(t^(1.25))]. At time t = 0 the
+    particle''s position is (-2,5).
+
+
+    a) Find the particle''s speed at time t=1.2. Find the acceleration vector of the
+    particle at time t=1.2.
+
+
+    To solve the problem above, set the calculator''s mode to parametric from function
+    and return to the y=. Leave X1 and Y1 for position functions and use X2 and Y2
+    for velocity components.
+
+
+    For X2T, enter the given X component of the velocity that was given in the problem,
+    which is the quantity of (T-1)*e^T2. Next, turn to the Y coordinate of the velocity:
+    sin(T^1.25). Once you have entered the Y component of the velocity, move to answer
+    the questions posed in part A of the problem.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_44_0.png)
+
+
+    In the problem, the first question thrown was what the speed of the particle is'
+  merge: -1
+  img_proc: true
+- pgno: 45
+  md: 'at time equals 1.2. First, you would need to find the length of the velocity
+    vector, which would be the square root of the sum of the squares of its components,
+    evaluated at 1.2. In the parametric, hit X2T – retrieve X2T, evaluated at 1.2
+    and raised to the second power. Next, retrieve Y2T – the Y component of the velocity
+    – and evaluate it at 1.2 and square the value. The result gives the speed or magnitude
+    of the velocity of 1.271488247 as equated below.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_45_0.png)
+
+
+    The problem also wants you to identify the acceleration vector. Similar to the
+    velocity vector, you are going to provide the acceleration vector in two components.
+    To do this, use X3 and Y3 to take the derivatives of the X and Y components of
+    the velocity vector. Pull up the derivative from the math venue – derivative with
+    respect to T. Next, retrieve X2T and it will give you the derivative function
+    for the acceleration. In the same vein, do this for the Y component (the Y component
+    of the acceleration will be the derivative of the Y component of the velocity).
+    Retrieve Y2T and differentiate with respect to T.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_45_1.png)
+
+
+    When you return to the calculator screen, evaluate those two components that'
+  merge: -1
+  img_proc: true
+- pgno: 46
+  md: 'were just defined at 1.2 to answer that question about acceleration. X₃ₜ evaluated
+    at 1.2 will give you the X component of the acceleration. From the parametric
+    Y variables menu, retrieve Y₃ₜ and evaluate it at 1.2, which will give you the
+    Y component of your acceleration.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_46_0.png)
+
+
+    Part B of the problem queries the total distance traveled by the particle over
+    the time interval 0 to 1.2. To solve this, you will need an integral. Pull up
+    the fnInt( - which gives a nice integral template - by pressing the math key and
+    then selecting the option. Integrate from 0 to 1.2, and a speed function which
+    would be the speed value from up top by copying and pasting. Edit this and enter
+    a general speed function as your integrand by replacing the 1.2 – the specific
+    value used in the initial part – with T. Once you have integrated with respect
+    to T over the interval from o to 1.2, press enter. You will get a value that represents
+    the total distance traveled by the particle over that time interval.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_46_1.png)
+
+
+    In Part C of the problem, you are asked to find the coordinates of the point which
+    particle is farthest to the left and why there is no such point where it is'
+  merge: -1
+  img_proc: true
+- pgno: 47
+  md: 'furthest to the right. Since you have gotten that position of negative 2,5
+    and a velocity vector, you are going to use that to create position functions
+    for this particle.
+
+
+    Go to the y= menu, and fill the X1T and Y1T positions. For X1T enter the initial
+    coordinate at time 0, which is negative 2 and add on an integral that will represent
+    the change in the x-coordinate – over the time interval from 0 to T. Integrate
+    from 0 to T the X component of the velocity. To do this, you will need to go to
+    the Y variables to pick off the parametric X component of velocity, which is X2.
+    Next, integrate that with respect to T. This will give you the x-coordinate of
+    your position at time T.
+
+
+    For the y-coordinate, you will need the initial y-coordinate at time 0 which is
+    5. Add on the net change in the y-coordinate of the position by integrating the
+    y-coordinate of the velocity, over the time interval from 0 to T. Next, retrieve
+    Y2T from your parametric variables menu, and integrate with respect to T. This
+    will give you the coordinate position functions for your particle.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_47_0.png)
+
+
+    The next step is to turn off or deselect X2 Y2 X3T because you are required to
+    graph the position of the particle. Starting at time Tmin=0, go ahead and graph
+    to Tmax=2. Once this is done, you will get your particle. When you hit trace,
+    the cursor will move along, visualizing the motion of the particle.'
+  merge: -1
+  img_proc: true
+- pgno: 48
+  md: '![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_48_0.png)
+
+
+    Go back to the y= menu and review the velocity function. Considering left and
+    right (the x-coordinate), you will notice that you got the factor of T-1 and a
+    factor of e^T2. T-1 will be negative when T has a value of less than one and it
+    will be positive when T has a value greater than one. The e^T2 will always be
+    positive. This means that the x-coordinate or X component of velocity is exactly
+    0 at 1, and that will represent the leftmost point of the position of your particle.
+    Evaluate X1T at 1 to get the x-coordinate of the position and retrieve the y-coordinate.
+    Once you calculate Y1T at 1, you will have the coordinates of the left most position.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_48_1.png)'
+  merge: -1
+  img_proc: true
+- pgno: 49
+  md: '# Analyzing Functions Using Graphical Information
+
+
+    To begin, go to the stat editor by pressing the stat button, and this will put
+    the calculator in a spreadsheet-like environment, which displays the lists. In
+    the built-in list, hit insert on the L1 editor, and name your list. The tabular
+    data that is presented has some time data and corresponding values of the derivative
+    of y, where y is the vertical position of a particle moving.
+
+
+    Name the first list time and go ahead to enter the time data (0, 2, 6, 8, 10,
+    & 12). Next, go back up into the header (up to L1) and hit insert again. Enter
+    the corresponding values of y prime (the derivative of y). Name the list (YDER
+    as shown in the example) for y derivative, and press enter. Enter the corresponding
+    y prime values for the YDER list.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_49_0.png)
+
+
+    Next, plot the derivatives as points. Use the stat plot > plot 1, turn it on for
+    graphing and plot the points. For the X list, enter for TIME and enter YDER for
+    the Y list. To mark the points, leave it as a simple dot. Once this is done, you
+    will get the plot in ordered pairs of times and y derivative values. If you turn
+    trace, you can trace the values.'
+  merge: -1
+  img_proc: true
+- pgno: 50
+  md: '![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_50_0.png)
+
+
+    For example, to get the approximation for the acceleration of y=4, do an average
+    rate of change between TIME=2 and TIME=6. Go to the **draw** menu and pull up
+    a line. Next, enter in the two ordered pairs (2, 8; 6, -2), over the interval
+    that you will use to approximate the acceleration at TIME=4. This draws a line
+    segment, which allows you to determine the slope. Note that the ordered pairs
+    are in the order x1, y1, x2 & x2. This equation demands that you do y2-y1 (-2-8)
+    divided by 2-x1 (6-2), and press **enter** to run the calculation. The result
+    give you -2.5.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_50_1.png)
+
+
+    Next, calculate the average acceleration over the entire time interval that was
+    given. This would mean connecting the point from 0, 4 to 12, -5. If you **draw**
+    the line, it connects the first data point to the last data point. This means
+    that the average acceleration would be the slope of that line segment. In the
+    calculator, enter -5-4 (the difference in the y derivative values) divided by
+    12-0, and press **enter** to calculate. The result gives -0.75 as the average
+    acceleration over the entire time interval. Next, hit **2nd > prgm (draw)** to'
+  merge: -1
+  img_proc: true
+- pgno: 51
+  md: '# ClrDraw.
+
+
+    ```
+
+    NORMAL FLOAT AUTO REAL RADIAN MP
+
+    Line(2,8,6,-2)                  Done
+
+    (-2-8)/(6-2)                    -2.5
+
+    Line(0,4,12,-5)                 Done
+
+    (-5-4)/(12)                     -0.75
+
+    ClrDraw
+
+    ```
+
+
+    If you go back to the plot, you will notice that you get the original plot. Next,
+    approximate the definite integral over 0 – 12 of y prime, using a midpoint Riemann
+    sum with three equal subintervals. To do this, illustrate the rectangles that
+    correspond to that. Go back to the draw menu and call up a line. Draw a series
+    of horizontal line segments. The first segment is going to go from TIME=0 to TIME=4.
+    Next, use 8 as the y value (which is the value at y prime at the midpoint 2).
+    For the second line segment from 4 – 8, you would want a y value of -2. Pull up
+    a line and go from 4, -2 to 8, -2. This will give you a horizontal line segment,
+    corresponding to the relevant side of the midpoint rectangle. For the final subinterval,
+    pull up a line command and go from 8, -1 to 12, -1. This will draw the last horizontal
+    line segment.
+
+
+    ```
+
+    NORMAL FLOAT AUTO REAL RADIAN MP
+
+    Line(0,8,4,8)                   Done
+
+    Line(4,-2,8,-2)                 Done
+
+    Line(8,-1,12,-1)
+
+    ```
+
+
+    The main lesson here is that you can use the line command to illustrate a visual
+    idea. In the graph below, you can see that what you are doing for the Riemann
+    sum is add up the signed areas corresponding to the three'
+  merge: -1
+  img_proc: true
+- pgno: 52
+  md: 'rectangles.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_52_0.png)
+
+
+    Next, calculate the rectangles. The first rectangle has a height of 8 multiplied
+    by the subinterval length of 4; the second rectangle is a height of -2, multiplied
+    by the same subinterval length of 4; and the last rectangle has a height of -1
+    multiplied by the subinterval length of 4. The equation is: 8*4+(-2)*4+(-1)*4.
+    The final result gives 20.
+
+
+    ```
+
+    NORMAL FLOAT AUTO REAL RADIAN MP
+
+    Line(0,8,4,8)                 Done
+
+    Line(4,-2,8,-2)               Done
+
+    Line(8,-1,12,-1)              Done
+
+    8*4+(-2)*4+(-1)*4             20
+
+    ■
+
+    ```
+
+
+    For the final illustration, go to stat plot and change the type of plot from just
+    points to connected line segments. To do this, go back to your graph where you
+    already have the straight line segments connecting your data points. The graph
+    gives you a continuous graph depicting y prime. Since y prime is continuous and
+    changes sign three times, it is =0, at least three times.'
+  merge: -1
+  img_proc: true
+- pgno: 53
+  md: '![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_53_0.png)'
+  merge: -1
+  img_proc: true
+- pgno: 54
+  md: '# Linear Regression
+
+
+    To do a linear regression, begin by pressing the **stat** button and select **EDIT**
+    > **Edit**. Next, you are going to enter some data in the list to do a linear
+    regression. For instance, you can enter 1 – 4 in L1 for the x variables and plug
+    in the corresponding y variables (6, 10, 16, & 18).
+
+
+    | L1 | L2 | L3 | L4 | L5 |
+
+    |---|---|---|---|---|
+
+    | 1 | 6 | ---- | ---- | ---- |
+
+    | 2 | 10 | | | |
+
+    | 3 | 16 | | | |
+
+    | 4 | 18 | | | |
+
+    | ---- | ---- | | | |
+
+
+    If you want to plot without an additional graph, ensure that your Y= is cleared
+    out. Next, go to the stat plot by pressing 2nd > y=. Turn the first plot on by
+    hitting **enter**, select your preference for the type and x & y lists, as well
+    as the mark and color. Next, press the **zoom** button and select **ZoomStat**
+    from the list. What this does is give you a plot. You would notice that the line
+    seemingly depicts a linear regression or a small snippet of a quadratic regression.'
+  merge: -1
+  img_proc: true
+- pgno: 55
+  md: '![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_55_0.png)
+
+
+    To find the linear regression, go back to stat > CALC. Next, select **LinReg(a+bx)**
+    for linear regression from the list. By default, it is on L1 & L2, but you can
+    assign any list number that you want. Click on the **vars** button and go to **Y-VARS**
+    > **Function**. Next, store the equation in Y₁ and hit **Calculate**. If the **stat
+    diagnostics** is turned on, you will get r and r² values.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_55_1.png)
+
+
+    ```
+
+    LinReg
+
+    y=ax+b
+
+    a=4.2
+
+    b=2
+
+    r²=0.9692307692
+
+    r=0.984495185
+
+    ```
+
+
+    When you hit **graph**, you will get the linear regression of the equation.'
+  merge: -1
+  img_proc: true
+- pgno: 56
+  md: '# NORMAL FLOAT AUTO REAL RADIAN MP
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_56_0.png)'
+  merge: -1
+  img_proc: true
+- pgno: 57
+  md: '# CHAPTER THREE
+
+    PYTHON PROGRAMMING WITH
+
+    THE TI-84 PLUS CE GRAPHING
+
+    CALCULATOR
+
+
+    The TI-84 Plus CE Graphing Calculator python edition is specially designed for
+    python programmers who are keen on taking their python programs up the notch.
+    With the TI-84 Plus CE Python edition, you can write, edit and run python programs
+    with ease.
+
+
+    Python is an astronomical change for the TI-84 Plus CE python edition. If you
+    are running python, the entire calculator is devoted to python only. There is
+    nothing else you can do on the python app, except running python codes with the
+    calculator. The python programming on the TI-84 plus CE is only exclusive to python.
+    When you are working with python, you cannot use the calculator as a calculator
+    anymore – you are just writing python programs.
+
+
+    This chapter runs through the basics of python programming with the TI-84 Plus
+    CE Graphing Calculator, with some coding demonstrations and how you can use the
+    calculator effectively for the purpose.'
+  merge: -1
+  img_proc: true
+- pgno: 58
+  md: '# Getting Started
+
+
+    Before you get started, it is important to learn the python environment. To access
+    the python environment press the **prgm** and select **Python App**. Once you
+    do this, the Python App becomes active and this is indicated by the python symbol
+    next to the battery icon. When in, the file manager is displayed, showing the
+    python files that are stored in RAM in your calculator. As you add programs, their
+    file names will be added to the shortlist alphabetically.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_58_0.png)
+
+
+    At the bottom of the screen, you will see some commands, which are run off the
+    key on the graphing row of your handheld (the TI-84 plus CE calculator). If you
+    want to open and begin a new program, select **New** by pressing the **zoom**
+    button on your calculator.
+
+
+    When you open a new program for creation, the calculator informs you of the rules
+    for naming your program. In the example below, the program is named **FIRST**.
+    You can use **2nd > alpha** and press **alpha** again to get capital letters (repeat
+    the same progression to turn off the A-lock). When you have typed the name of
+    the program, select **Ok** at the bottom of the screen by pressing the **graph**
+    button.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_58_1.png)'
+  merge: -1
+  img_proc: true
+- pgno: 59
+  md: 'Once you have created a new program, you will be proceeded to the Program Editor
+    for Python (notice that the cursor sits on the program line one). Moving forward,
+    you are going to employ the use of commands to create your program. The first
+    key at the bottom of the screen Fns... (Functions) is where you are going to find
+    the python commands. To access the key, press y= on your calculator.
+
+
+    The Functions key opens up several menu command options. As you move across, you
+    have the Control Structures (Ctl), Operations (Ops), Lists (List), Types (Type),
+    Input/Output (I/O), and Python Modules (Modul).
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_59_0.png)
+
+
+    In our first example we will be printing the Hello World program. To start with,
+    go to I/O and select print( ) by pressing enter. Once you have the print statement
+    on the editor, put ("Hello, world") in quotations because it is a string. To do
+    this, press 2nd > alpha to use A-lock, then press + to get your quotations. If
+    you want the Hello to be capitalized, press alpha again (repeat for lower letters).
+    Take off the A-lock to use the comma. Put the calculator back on A-lock to include
+    a space and the world. Next, include your quotations.'
+  merge: -1
+  img_proc: true
+- pgno: 60
+  md: '![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_60_0.png)
+
+
+    Once the program is completed, arrow over outside of the parentheses and press
+    **enter**. The next course of action to take is to run the program. At the bottom
+    of the screen, there is a **Run** key, which can be activated by the **trace**
+    button on the calculator. When you hit the **trace** button, it opens up the Python
+    Shell and runs your program.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_60_1.png)'
+  merge: -1
+  img_proc: true
+- pgno: 61
+  md: '# TI-Basic vs. Python App
+
+
+    When you hit the **prgm** bottom on the TI-84 Plus CE, the calculator will present
+    two options for coding: TI-Basic and the **Python App**.
+
+
+    TI-Basic is a BASIC-like language added to the TI-84 Plus CE graphing calculator
+    and referred to as TI’s only extensive programming capacity. Though the moniker
+    “TI-BASIC” has been used frequently to depict the calculator’s programming language,
+    the term differs from practically all regular BASIC implementations, at times
+    following suit with other languages like PILOT. The ability to develop programs
+    in TI-BASIC is built-in to any TI calculator, making it the most convenient way
+    to program.
+
+
+    On the other hand, the Python app on the TI-84 Plus CE python graphing calculator
+    allows you to edit and run a good number of python programs. In addition, the
+    python app allows you to employ broad programming skills rather than specialized
+    ones. The python programs’ interpreter runs in this TI-Python environment, independent
+    from the CE OS calculations. Calculations in this python version may differ from
+    those in previous versions due to the number type storage.
+
+
+    The python app consists of three big workspaces: The editor, which is used for
+    writing your programs; the shell, which is used to run your programs; and the
+    file manager, which is used to manage the files that you have in your calculator.'
+  merge: -1
+  img_proc: true
+- pgno: 62
+  md: '# Coding and Programing on TI-84 Plus CE
+
+
+    Before getting started to code and program on the TI-84 Plus CE Python Graphing
+    Calculator, it is important that you check the operating system on the calculator
+    as well as the SmartView Software and the TI Connect CE.
+
+
+    On the handheld, press On and select number 2 to continue. Next, press 2nd > +
+    to check the memory and hit number 1 for the about. If you got the latest TI-84
+    Plus CE Python Graphing Calculator, you should be updated to 5.60.
+
+
+    On the TI Connect CE software, scroll to the Help option and check for upgrades
+    and notifications. If you are updated accurately, there should be no notifications.
+    In the same vein, on the TI SmartView CE, for the TI-84 plus family, go over to
+    the Help option, and check for upgrades and notifications.'
+  merge: -1
+  img_proc: true
+- pgno: 63
+  md: '# Updating the TI-84 Plus CE Operating System
+
+
+    On the TI official website, click on **Downloads > TI-84 Plus CE Apps and Updates**.
+    Next, click **on Update Now**. You can choose to update your graphing calculator
+    as well as your TI SmartView CE.
+
+
+    Download whichever version you need for your computer (Windows or Mac OS). TI
+    allows you to download/update the operating system for your handheld and the SmartView.
+
+
+    The TI SmartView is the emulator that you can use when you are projecting your
+    work. In addition, the operating system must be updated on each of the calculators.
+    On the other hand, the TI Connect CE software is how you will send the file to
+    the calculator. The Connect CE software can also be used to create a program and
+    send it to a calculator.
+
+
+    When you click on the icon to view the calculator''s explorer workspace, go to
+    **Actions** to send the operating system bundle to the calculator. Locate the
+    file that you just downloaded, to go **All Connected Calculators** and send. Once
+    this is done, the installation procedure will begin.'
+  merge: -1
+  img_proc: true
+- pgno: 64
+  md: '# How to Open the Python App on the TI-84 Calculator
+
+
+    After you have hit the **prgm** key, click on the **Python App** from the options
+    given and begin a new document, with a preferred name of your choosing. Note that
+    the name for your file can be up to eight characters. It can be anything from
+    A through Z, and you can make use of numbers as well as the underscore key (_).
+    To get to the _ key, press 2nd > - on the calculator.
+
+
+    There are also menus on the bottom of the screen, which allow you to facilitate
+    programming easily without typing at all times. Everything on the menu python
+    app is menu driven, except in cases where you would want to have variable names.
+    Variables are not pre-built in the menus.'
+  merge: -1
+  img_proc: true
+- pgno: 65
+  md: '# # How Python Interacts with the Calculator
+
+
+    The Ti-84 Plus CE Python Graphing Calculator is phenomenally powerful but it is
+    also limited in memory. It is therefore pertinent to note that not all your python
+    programs are going to fit in your calculator. When you press the menu key, you
+    would notice that your python files or programs are stored as app variables.
+
+
+    In the Memory Management/Delete tool > AppVars, the ones that have a PY on the
+    right section of the screen, are your python files. On the other hand, the ones
+    that have an asterisk * next to them on the left hand side, are stored in the
+    archive memory. The programs without the asterisk * are stored in your RAM. Note
+    that the programs in RAM show up in python in the file manager, while the ones
+    that are in the archive do not appear in the file manager.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_65_0.png)
+
+
+    In the python editor, you are limited to about 100 files or 50K of RAM and you
+    may run out of space if used out of bound. If you find yourself running out of
+    memory, simply archive some of your python files. To achieve a file, press the
+    enter key in the file manager to move it from RAM to ARC (archive). If you repeat
+    the enter key, it goes from archive back to RAM.'
+  merge: -1
+  img_proc: true
+- pgno: 66
+  md: 'Consequently, as you transfer a file from ARC to RAM, the numbers on the screen
+    change.
+
+
+    The archive feature is powerful to use, even when you are coding in python. This
+    is because the number of programs and the amount of space that are available for
+    programs are limited.'
+  merge: -1
+  img_proc: true
+- pgno: 67
+  md: '# Transferring Files
+
+
+    Both the TI Connect and the TI SmartView both have the explorer that allows you
+    to see the files that are stored in your calculator and transfer them between
+    the calculator and the computer. In the explorer, click on the name > column and
+    locate the appvar python.
+
+
+    If you drag a file from the explorer to the desktop, you get an 8xv file, which
+    is a TI-84 app variable. If you right-click the file and choose send to computer,
+    you can change the file from an appvar python to a plain python file. Next, save
+    the file.
+
+
+    On your desktop, you would then have a py file rather than an 8xv file. The py
+    file is readable by any text editor because it is a plain text file. The file
+    can then be opened with Word, Notepad, via text edit on Mac OS, or any other program
+    that can read text files. More so, if you have a python installation on your computer,
+    you can open it up in your python world.
+
+
+    Without any modification, you can take a program from the TI-84 python world and
+    run it right on your desktop in a separate python environment. This is mostly
+    possible if the file does not utilize any special ti modules, except random modules,
+    which is a critical part of python. In addition, this gives you more power to
+    take work from the TI-84 world and use it in any space.'
+  merge: -1
+  img_proc: true
+- pgno: 68
+  md: '# # Running HELLO in the Python App
+
+
+    In the getting started section, you were shown how the Hello World program was
+    run and printed, which is particularly the first traditional language that is
+    usually done when a new language is learnt. In the editor, you can edit the Hello
+    program to do whatever you want it to do. The first information that you should
+    know regarding this program, is how to get information from the user.
+
+
+    The next step you would want to take is to make a variable name. Next, enter a
+    name as input from the user. To do this, you would need the = sign. Hit the window
+    button and go to the tools key to choose = and paste. To get input from the user,
+    type the word input manually or press the I/O option to add input(). Next, ask
+    the user to enter their name, as shown below:
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_68_0.png)
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_68_1.png)
+
+
+    Once you run the code and type in a name and hit enter, the program responds.
+    Note that the first variable that was stored is stored as a string.'
+  merge: -1
+  img_proc: true
+- pgno: 69
+  md: '![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_69_0.png)
+
+
+    The next data type that you are going to want to create are floats and integers.
+    In addition, you can also add math to the code as shown in the editor. If you
+    have not played with strings in python, an interesting scenario could play out.
+    For instance, in the shell, if you type in 5, it is going to ask for a name. If
+    you hit a number and store it as a string, it does not do mathematical operations
+    on it. If you hit 3*a (string), for example, python will write the string three
+    times. If you run the code and type your whole name in the shell, it will print
+    the name three times. This is because when you add multiplication onto string,
+    python will repeat it.'
+  merge: -1
+  img_proc: true
+- pgno: 70
+  md: '![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_70_0.png)
+
+
+    In this example, you could make this an inch or a float. To do this, arrow back
+    in front and go back to functions to Type. You could make this an integer value
+    (a positive or negative number) or a float (with decimal values). For integers,
+    select int(), and for floats, select float(). Once an integer or a float is inputted,
+    if you run the number in the shell (5 for instance), it gives you the result (15).
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_70_1.png)
+
+
+    The next important bit you should know about the Hello program on the TI-84 is
+    how to read an error line, or what to do if there is an error in the code.'
+  merge: -1
+  img_proc: true
+- pgno: 71
+  md: 'For instance, if you meant to type 3*a- (a value), and you forget to add the
+    value, when you run your code, it will give you a traceback error, telling you
+    it has an invalid syntax. Each time you run your code, and you get a runtime error
+    or a syntax error, when you run it, python will tell you where it is located,
+    giving you the line number. In the editor, the line number is where the cursor
+    is domicile. This is particularly helpful for beginners – python ensures that
+    you locate the error in your line by telling you what line has an error.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_71_0.png)
+
+
+    Furthermore, we will be running a project with this code. For example, you can
+    calculate the area for a rectangle. To begin, change the **a** in the line one
+    to **b** to represent the base of the rectangle. Next, change the variable to
+    `base`. When you hit the **zoom** button to get to the **Tools** menu, you can
+    copy and paste a line, instead of rewriting the line in the editor. Copy and paste
+    line one in line too and change the `base` to `height`. To insert the next line,
+    cursor over to line three and hit **enter**.
+
+
+    Next, do the math operation and recycle the area variable. To get the = sign,
+    hit the **window** button and go to the menu that has all of the letters in it.
+    Alternatively, you could hit the **test** button (2nd > **math**) that has all
+    sorts of symbols. If you are going to store, the **test** button option is the
+    most preferred because it has a tool tip-off on the side. In some cases, programmers
+    tend to forget when to use the = and = =, and they often misconstrue both. If
+    you want to store a value, you should use the =. If you want to test equality,
+    the = = is the most likely option. To see if an operation is not equal, you could
+    use the !=. Next, type a=b*h. You could just print the value or have some'
+  merge: -1
+  img_proc: true
+- pgno: 72
+  md: 'descriptive output. To do the latter, hit the **window** to go to the menu
+    that has all the letters and use the quotes. This is done to label the result:
+    “area”, for example and then add the variable that was stored – “area”, a as shown
+    below.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_72_0.png)
+
+
+    By having the result labelled, python will print a nice label in the shell. Note
+    that there should be a space break between the area and the variable. If you run
+    the code (base of 5, and height of 7), it will give you a labeled result of 35.0
+    as the area. Note that in the example, the result is given as a float. This is
+    because the code was written to store the integers as a float hence the preceding
+    decimal.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_72_1.png)'
+  merge: -1
+  img_proc: true
+- pgno: 73
+  md: <!-- no content -->
+  merge: -1
+  img_proc: true
+- pgno: 74
+  md: '# CHAPTER FOUR
+
+
+    # RUNNING PYTHON PROGRAMS
+
+
+    # ON TI-84 PLUS CE
+
+
+    # Python: Dice Rolling Simulator
+
+
+    In this initial example, you will be working on Random Dice.
+
+
+    To get started, go to the module key to the function keys. Here, it is necessary
+    for random dice to have a library import. To do this, scroll to the random...
+    and click from random import. What this does, is that it opens up a variety of
+    commands for you. Next, go back to the functions and over to the modules and random
+    key. You will notice that inside the random library, you are granted access to
+    a function called random () and uniform (min, max) which is going to pick from
+    a uniform distribution.
+
+
+    More importantly, particular for this program, you can have random integers or
+    randint (min, max). Note that the random integers can be built into pre-mode,
+    where if a variable is needed it can be inputted. In this case, this can be named
+    sum. For the dice rolling simulator, you would need a random integer (from 1 to
+    6, for example) or if you can do odd shaped dice, depending on how you want your
+    dice to look like. Next, add up another random integer. To add this, hit the function
+    button, go back to Modul > random, select randint and type the random integers
+    (1, 6). This will effectively give you a random dice.
+
+
+    The next step to take here is to print the program to your screen. To perform
+    the next function, hit the menu option. The option to print to your screen is
+    the I/O (Input/Output). With the arrow keys, arrow over to the I/O option and
+    select print (). Once this is done, you can then print the sum. Note that you
+    can decide to use the keypad and type in “sum”. However, there is a menu option
+    that makes this progression easier. When you press 2nd > window, you would have
+    the arrow keys activated which allows you to type in the variables on screen.
+    The windows also allow you to find free built-in tools. Next, select Paste.'
+  merge: -1
+  img_proc: true
+- pgno: 75
+  md: 'The result: In three lines of code, you would have imported a library that
+    allows you to have random features and a sum that will do random integers from
+    1 – 6. The next step will be to print and run the codes. To run, press the **trace**
+    button to activate the **Run** option. You will notice that your first sum could
+    be a 10. If you go back and hit **edit** and run again, you would have another
+    sum – say a 9. Additionally, you can run this action repeatedly using **loops**.
+    Right above the menu, hit **Fns > Ctl**. Select the range for the loop and decide
+    on the number of times you want the loop to happen – up to a 100 dice rolls (5
+    for example). It is important to note that python needs everything indented to
+    run a loop – the indentation piece is key. To use the indented, press the **Tools**
+    option and select **Indent**. Next, hit Run and you will have 5 dice rolled all
+    at once.
+
+
+    # Additional Notes:
+
+
+    In the python world, the lists are designated by square brackets [ ]. The first
+    statement in the Dice program creates an empty list. The square brackets can be
+    located on the **alpha** key, and are also found on the list key. The list is
+    the python functions that are applicable to lists and not the TI-84 menu. The
+    square brackets are also on the keypad when you hit **2nd > X** and **2nd > -**
+    for the left bracket and the right bracket.
+
+
+    Secondly, the statement after the print statement “**L.append(sum)**” adds an
+    element to the list **l** and the value of the variable sum is appended to the
+    list **l**.
+
+
+    In addition, the store list command stores the list **l** into the TI-4 list L1.
+    This command stores the list L into the list L1 in the calculator. If there was
+    a capital L, it would create a named list L1, which is different from the list
+    L sub 1.
+
+
+    In the **Modul** option, there are several different modules to work with: **math**
+    module, **random** module, **time** module, and the four different **ti** modules
+    which include **system**, **plotlib**, **hub** and **rover**. Math, random and
+    time are python standard modules, which come included with all python implementations
+    in the world. On the other hand, the ti modules are TI created and are included
+    in the package.
+
+
+    On the **ti system**, there is an import statement which allows you to use the
+    functions that are cited on the list - to import the module into your code.'
+  merge: -1
+  img_proc: true
+- pgno: 76
+  md: 'Python is lightweight to begin with but it uses a modular system to add value
+    to your program by importing utilities from other modules. The store list command
+    on the module contains the name of the TI-84 list that you want to use – it can
+    be a number from 1 -6 or a named list. The var, on the other hand, is the name
+    of the variable that you using in your python program.
+
+
+    ```
+
+    EDITOR: DICEE
+
+    ti_system module
+
+
+    ti_system
+
+    1:from ti_system import *
+
+    2:var=recall_list("name") 1-6
+
+    3:store_list("name",var) 1-6
+
+    4:var=recall_Req()
+
+    5:while not escape(): [clear]
+
+    6:if escape():break [clear]
+
+    7:disp_at(row,"text","align") >
+
+    8:disp_clr() clear text screen
+
+    9:disp_wait() [clear]
+
+    0:disp_cursor() 0=off 1=on
+
+
+    Esc Modul
+
+    ```
+
+
+    When you select the store command by pressing enter, it pastes the command store
+    list into your code wherever your cursor happens to be at the time. In this case
+    for example, the store list stores the command to the TI-84 in the list L1. Once
+    you press run, python generates the hundred numbers and it stores the list in
+    the TI-84. When you quit the python program and go to the stat editor, you would
+    notice that the list editor contains the numbers that were displayed from the
+    python program. You can also set up a stat plot for the list and graph. This inadvertently
+    means that you can transfer data from the python world to the TI-84 world and
+    work with the data in your code.'
+  merge: -1
+  img_proc: true
+- pgno: 77
+  md: '![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_77_0.png)
+
+
+    The TI-84 can generate more than five thousand numbers. This is also effective
+    in python where there is no upper limit to the number or size of numbers of integers
+    that have no upper bound. However, in the TI world, it is not the most efficient
+    because it stores each sum in the list. In the dice example, it is going to be
+    about a 100 values in the list. If you try to go up to 200 lists and run the code,
+    it gives you 200 numbers but with an error message – a runtime error which depicts
+    that the list length is greater than 100. This means that from the python to the
+    TI-84 or vice versa, you are only allowed to store a list of 100 elements or less.
+
+
+    ```
+
+    from ti_system import *
+
+    from random import *
+
+    l=[]
+
+    for i in range(0):
+
+    ... sum=randint(1,6)+randint(1,6)
+
+    ... print(sum)
+
+    ... l.append(sum)
+
+    store_list("1",l)
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 78
+  md: '# Quadratic Formula App
+
+
+    For the Quadratic Formula App, some of the input you might need in Python is Input
+    a, b and c. For the TI BASIC, Prompt is usually used in the place of Input.
+
+
+    For example, if you run the alpha > A, you would need to assign it a value. The
+    test feature (2nd > math) will have lots of options to test it. For instance,
+    the = is responsible for assigning a value, while the == is used in this case
+    where an “if” statement is needed. In this example, the = value will be used.
+
+
+    The next step to take is to input the value from the user. When you input an information
+    here in Python, it does not realize if the values will be numbers – this is where
+    prompt/input is essential. You should inform the calculator if you want floats
+    (for decimals) or integers (for non-decimals). To do this, hit the menu button
+    > Type. Next, you are going to decide if your values (a, b and c) are going to
+    be integers or float values. If integers are selected while the calculator is
+    not prompted, it will truncate.
+
+
+    In the Type menu, select float. Next, go back to the menu options via the Fns...
+    tab, select the I/O option and hit input ( ). As a quick prompt, you could possibly
+    enter a. However, depending on the amount of typing you want and how descriptive
+    you want the input to be, it might be useful to employ the use of the tool pad
+    using the arrow keys. Enter the indented phrase “enter a”. Next, hit the Paste
+    option. In addition, if you want to display something on the screen and you want
+    it to be a bunch of characters; it has to be in single or double quotes. If you
+    want to add a space before the a value is entered, you can do that by pressing
+    alpha > 0.
+
+
+    Additionally, the line can be retyped, but you can take the easier route by using
+    the copy and paste option. To do this, hit the Tools menu and copy the line by
+    hitting Copy Line. Once it is copied, return to the Tools menu and hit Paste Line
+    Below to paste the line. Next change or edit the values of the line to follow
+    a, b and c. Next, run the code to ensure there are no errors.'
+  merge: -1
+  img_proc: true
+- pgno: 79
+  md: '![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_79_0.png)
+
+
+    Consequently, you would need a formula for storing, an import math statement,
+    an “if” statement or a discriminant. Firstly, input the “if” statements. To do
+    this, go to the menu options and hit CtI. Using discriminant you are going to
+    have three options in this case –1, 2, or 0 real roots. Next, scroll down and
+    select “if .. elif .. else”. Note that “elif” is the shortened hands for “else
+    if”.
+
+
+    When writing these codes, you would notice that the colors change as the progression
+    continues – three colors. The red color is used for math calculations; the green
+    color is used for the string; and the blue color is used for the built-in functions.
+
+
+    Next, type in the discriminant. Before you type in your discriminant, it is pertinent
+    to note that when you hit the square button on your calculator, Python does not
+    use the carrot symbol (^) for squared, instead it uses (**2). The carrot symbol
+    is not the same as the squaring function. If you use the carrot symbol, Python
+    is going to run some bitwise operations.
+
+
+    Type in the discriminant: If b**2-4*a*c>0:
+
+
+    Note that if you put “a” and “c” together, Python will not realize that they are
+    two separate variables. On the greater symbol can be inputted using the test button
+    or via the alphabet keys as displayed (a A #). Next, print that there are two
+    real zeros as shown below:'
+  merge: -1
+  img_proc: true
+- pgno: 80
+  md: "```\na=float(input(\"enter a \"))\nb=float(input(\"enter b \"))\nc=float(input(\"\
+    enter c \"))\n\nif b**2-4*a*c>0:\n    print(\"two real roots\",\nelif :\n    ...\n\
+    else:\n    ...\n```\n\nNext, print the elif statement. You can retype the print\
+    \ codes, or use the copy and paste line followed by the usual editing. In addition\
+    \ to the print, you can decide to change variables to value: one to 1 for example.\
+    \ Next, print the else statement; as shown below:\n\n```\na=float(input(\"enter\
+    \ a \"))\nb=float(input(\"enter b \"))\nc=float(input(\"enter c \"))\n\nif b**2-4*a*c>0:\n\
+    \    print(\"two real roots\")\nelif :\n    print(\"1 real root\")\nelse:\n  \
+    \  print(\"2imaginary roots\")\n```\n\nFinally, move to run the codes. If there\
+    \ is an error with your codes, python will reveal an error message. In most cases,\
+    \ you will be met with the Syntax Error message, stating that you have entered\
+    \ an invalid syntax.\n\nTo correct this, go back to the editor. In the image above,\
+    \ notice that the formula was not typed in the elif and else statement. Additionally,\
+    \ if you hit = in your statement it is going to assign the value 0 to that expression\
+    \ which inadvertently may not work out. In your if statements, you should use\
+    \ == which will verify if they are equivalent or their programming values equals\
+    \ an equivalent of the same verbiage. These are often common errors that occur\
+    \ due to haste. Ensure you correct the syntax error."
+  merge: -1
+  img_proc: true
+- pgno: 81
+  md: '![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_81_0.png)
+
+
+    Additionally, if you want to run the codes into a loop similar to that of the
+    dice program, scroll the menu options > Ctrl and add a “for” statement. You can
+    run the loop as much as you want – 5 times in the illustration given. Next, ensure
+    that the statement is indented. Go to Tools > Indent.
+
+
+    There are a host of things you can do with the quadratic formula using Python.
+    This could be taken up a notch with use of functions. For instance, you could
+    have them typed in and not have to deal with the prompts.'
+  merge: -1
+  img_proc: true
+- pgno: 82
+  md: '# Programming Exponents
+
+
+    To work with exponents in python programming, the first step to take is to press
+    the **prgm** button. The programming window pops up and you have the choice to
+    program in TI-Basic or Python. Press the **Python App**. On the bottom of the
+    screen are options you have. These options correspond with the graph keys on the
+    TI-84 Plus CE calculator.
+
+
+    Create a new program by pressing **New** (the **zoom** button). When the window
+    pops up, name it **Exponent** – press the **alpha** button to initiate the letters.
+    Note that the name of your program can only be 8 characters long and should not
+    begin with a number. Press **Ok** (with the **graph** button).
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_82_0.png)
+
+
+    To begin with the program, the first line of code is to import the math module
+    so that you can use the math operators in python. Go to functions by pressing
+    the y= button, move over to the **Modul** tab by pressing the right arrow key.
+    Next, press **1** for math and select **from math import \***. Once imported,
+    go to the “a A #” tab by pressing the **window** button. This allows you to enter
+    the different symbols into the program. Select a value by hovering the cursor
+    over it and clicking **Select** with the **trace** button. In the editor, select
+    x= and send to the editor by pressing **Paste** (with the **graph** key).'
+  merge: -1
+  img_proc: true
+- pgno: 83
+  md: '![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_83_0.png)
+
+
+    In the next line of code, you would want to add the y=. Press the window button,
+    select y= and paste into the program. Next, include z=x^y in the program. However,
+    in program programming, this is substituted with **. Hence, the equation would
+    be z=x**y. Using the window button, input the values in the program by pressing
+    Paste. Next, press the enter button to go down to your next line of code.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_83_1.png)
+
+
+    You would want to get a result when you run the program, hence the next line of
+    code will be print(z). To do this, go to functions (Fns...) by pressing'
+  merge: -1
+  img_proc: true
+- pgno: 84
+  md: 'the y= button. Next, go to the Input/Output (I/O) menu by pressing the right
+    arrow button. Select print() to place in the program. In between the parentheses,
+    input the z. Once down, move the cursor to get out of the parentheses. Since the
+    program is complete, you can find answer 5³. Enter 5 for x and 3 for y. If the
+    program is ready to run, press the trace button to run the program.
+
+
+    ```
+
+    EDITOR: EXPONENT
+
+    PROGRAM LINE 0002
+
+    from math import *
+
+    x=5
+
+    y=
+
+    z=x***y
+
+    print(z)
+
+    ```
+
+
+    Once you run the program, you will get the result: 125.
+
+
+    ```
+
+    PYTHON SHELL
+
+    >>> # Shell Reinitialized
+
+    >>> # Running EXPONENT
+
+    >>> from EXPONENT import *
+
+    125
+
+    >>> |
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 85
+  md: '# Running PIDART
+
+
+    The PIDARTS program uses a utility called the ti plot lib. In addition, “import
+    ti plot list as plt” is another way of running an import command. More importantly,
+    any of the functions that are in that library, must be preceded by the name plc.
+    This is a convention that carries over from the real python world and a utility
+    known as matplotlib in the python development world.
+
+
+    ```
+
+    from ti_system import *
+
+    from random import *
+
+    import ti_plotlib as plt
+
+
+    plt.ls()
+
+    plt.window(-2,2,-1.5,1.5)
+
+    plt.axes("axes")
+
+
+    try:
+
+    l=recall_list("DARTS")
+
+    hits=l[0]
+
+    ```
+
+
+    In the code example above, the plt.axes turns on the axes and recalls the list
+    from the TI-84 if there is one; otherwise, it starts out from the beginning. This
+    means that if the list does not exist, it starts out with zeros as the number
+    of hits for the number of totals. In the while not escape loop, it adds one to
+    the total number of darts, picks the random number for the next dart (x and y)
+    which are going to be from negative 1 to 1 (in decimal form and not integer form).
+    This works like radiant (lower bound and upper bound), but instead of choosing
+    integers, it selects decimals or real numbers.
+
+
+    Furthermore, in PIDARTS, the color is set up. For example, if x squared plus y
+    squared is equals to one “x*x+y*y<=1:”, then it is an answer to a hit variable
+    which changes the color to red: “hits+=1”. Notice that in the code'
+  merge: -1
+  img_proc: true
+- pgno: 86
+  md: 'example, it is given as 255 * 255 * 255 to the third possible colors in the
+    python world. This is a lot different and better than the 16 colors on the other
+    side of the TI-84, which only allows red, black, green, blue, among others. However,
+    in python, you have about 16 million colors to select from. Next, the last statement
+    puts the PIDARTS dot on the screen – plt.plot. The plt.plot library is used for
+    plotting points. The while not escape allows you to run the program until you
+    hit the escape key. However, note that when working on python, there is no escape
+    key except for the clear key, which acts in the stead.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_86_0.png)'
+  merge: -1
+  img_proc: true
+- pgno: 87
+  md: '# # Heads or Tail Program
+
+
+    In this program, you are going to do a probability simulation and the initial
+    stage and then flip a coin, and count the number of heads that are tossed in a
+    certain number of tosses. To begin, name the program **HEADS**. Note that you
+    are allowed to name a program with up to 8 characters. The first character must
+    be an A – Z, while the remaining characters can be A – Z and/or 0 – 9. An important
+    thing about putting the file name first is to ensure that your file is saved as
+    you type. This means that you do not have to save the document on the go, as it
+    is automatically saved for you.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_87_0.png)
+
+
+    To kick-off this program, select the **Types** option as the bottom of the screen
+    using the **zoom** key. Once this is selected you will see a number of options
+    including **Blank Program**; **Math Calculations**; **Random Simulation**; **Plotting**
+    (python system can do graphical plotting); **Data Sharing** (share a python data
+    with the calculator’s files and vice versa); **Hub Project** (the TI innovator
+    hub); **Rover** (using the TI innovator rover system – the robotic system); **TI
+    STEM Project Helpers** (utility files for working with the STEM projects that
+    are available on the TI website).
+
+
+    For this program, you are going to run a **Random Simulation** from the list.
+    Once it is selected, python will depict **Random Simulation** above **Types**
+    at the bottom of the screen, instead of optional. Next, press the **enter** key
+    to get into the program editor.'
+  merge: -1
+  img_proc: true
+- pgno: 88
+  md: '![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_88_0.png)
+
+
+    In the program editor, the cursor begins on the third line. To kick-off, toss
+    a coin a certain number of times. This should be written as a function, which
+    will allow the user to enter the number of tosses when they execute the function.
+    Functions are a powerful idea in python because they can be used to return a value.
+    For example, you could return x² and it would produce the value of x² or some
+    other functions that you choose to write. Alternatively, they can be used as subroutines
+    within your program and execute a whole lot of python code from within that function.
+    In addition, it sometimes does have to return anything; it can do the work repeatedly.
+
+
+    Press Fns... using the y= button to go to the functions menu. The first submenu
+    on the screen is the function submenu, which allows you to define a function.
+    The second menu is the return statement. When you define a function, notice the
+    indentation on the next line. First, you have to name the function in the editor.
+    Use the A-lock (2nd > alpha) and types in heads. Next, inside the parentheses
+    of the functions, supply an argument. To do this, type n (this represents the
+    number of tosses that are going to be indicated).
+
+
+    **Side note:** Notice that when you type in your codes, everything in python is
+    indicated as lower case. When you have uppercase characters as well if you press
+    the alpha key. The cursor will blink with a capital letter “A” instead of a lowercase
+    “a” and you can use capital letters. However, more often than not, you are not
+    going to use capital letters when writing your codes in python. This is because
+    lowercase letters work just as well and the TI-84 python edition supports the
+    lowercase letters.
+
+
+    In the next line, toss the coin as many times. To do this, use a “for loop” by'
+  merge: -1
+  img_proc: true
+- pgno: 89
+  md: 'pressing the functions key (y=) and go over to the control menu (Ctl). Next,
+    use one of the several different variations of the “for loop”. An important feature
+    of the “for loop” in python is that the range argument must be an integer. In
+    this case, you use range (n). Note that n has to be an integer – you cannot put
+    in a decimal value or a floating point number. For example, if you want to go
+    from 2.3 to 5.7, you cannot do that in python, you would have to use a “while
+    loop” instead of a “for loop”. Alternatively, you can write an expression that
+    will convert 23 to 37 and then multiply the value by 10 each time. The range function
+    is limited to only integers and it will produce the same for you.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_89_0.png)
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_89_1.png)
+
+
+    Next, since you have the random number file imported, you are going to use the
+    random number generator. Note that python is very lightweight – little included
+    in the core language. This means that randint, uniform, or the random number generator
+    itself are not part of the core python, but are part of a standard library. Moving
+    forward, press the math button to select a module. On the math menu (Modul), you
+    would see the modules that come with your python system. The first three are standard
+    python modules. Math contains math functions including π and e. Random are number
+    generators, while time includes time functions. The last four are TI provided
+    special modules that work specifically for the TI-84. They include the ti_system,
+    ti_plotlib, ti_hub, and ti_rover. Note that all of these modules or any of them
+    must be imported into your code and that is usually done at the top of the program.
+    The random import means you now have access to the random number functions that
+    are in the random module.'
+  merge: -1
+  img_proc: true
+- pgno: 90
+  md: "```\n```\n# Random Simulation\nfrom random import *\ndef heads(n):\n    for\
+    \ i in range(n):\n        _...\n```\n```\n\nIn the editor, count the number of\
+    \ heads, potentially without using an “if” statement. Next, press alpha > s for\
+    \ sum and the store key for =. Press alpha > s again > + and a random integer\
+    \ (either 0 or 1). Note that 0 depicts a tail, while 1 is for a head. To get the\
+    \ random integer function (randint) press the math key, review the random module\
+    \ that was previously imported and select random() from the menu. Random is going\
+    \ to generate a random number from 0 to 1 and will not take any argument. Uniform,\
+    \ on the other hand, is a random decimal from a lower bound to an upper bound\
+    \ (min to max). Randint is a random integer between min and max. Select randint\
+    \ and add a 1. Note that when randint is selected, the comma will be provided\
+    \ for.\n\n```\n```\n# Random Simulation\nfrom random import *\ndef heads(n):\n\
+    \    for i in range(n):\n        s=s+randint(0,1)\n```\n```"
+  merge: -1
+  img_proc: true
+- pgno: 91
+  md: 'Notice that the “for loop” is indented an extra two spaces, so the function
+    is defined as two spaces indented. The “for loop” is also indented two more spaces
+    but you would want to back out of the “for loop” so you can use the return statement
+    for the function. Delete two of the dummy spaces in the last line and invoke the
+    return statement from the dummy menu. Press the functions key and on the function
+    menu, select return and press alpha > s.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_91_0.png)
+
+
+    When you hit the Run key, you would notice that nothing happens in the shell.
+    This is because the operation was defined as a function but was not executed.
+    Next, press the vars button and you will see the function heads( ) is listed on
+    the screen. This is the only variable or function that is defined. When you press
+    the enter key to select that function, and put in 10 as the argument of the function
+    and press the enter key, you will get an error message as shown below.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_91_1.png)
+
+
+    Once the error message appears, do not let it discourage it. Error messages'
+  merge: -1
+  img_proc: true
+- pgno: 92
+  md: "are common in programming and it is up to you to decipher what they mean. For\
+    \ this example, the error message is: NameError: local variable referenced before\
+    \ assignment. Furthermore, it shows that the error occurred on line 6. Go back\
+    \ to the editor, and review the line. To not confuse you, the line you are currently\
+    \ in, is indicated at the top of the screen. The error in this case is that the\
+    \ value for s was not initialized. To correct this, locate the function and allow\
+    \ s to start out as 0.\n\n```\n# Random Simulation\nfrom random import *\ndef\
+    \ heads(n):\n    s=0\n    for i in range(n):\n        s=s+randint(0,1)\n    return\
+    \ s\n```\n\nNext, run the program again and press the vars key to find the function.\
+    \ Select heads and input 10. Out of 10 pluses, you will get 2 heads. To rerun\
+    \ this program, press the up arrow key and try a different number (In this case,\
+    \ change from 10 to 100). Toss the coin 100 times and press the enter key. The\
+    \ result will be 51 heads. If you toss the coin 1000 times, you will get 494 heads.\
+    \ If you toss the coin a million times, you will get 500722 heads. To show how\
+    \ efficient this is, you will notice that it takes about a second to generate\
+    \ a million coin tosses and count the number of heads. The reason this program\
+    \ works so fast is that it performs a “for loop” and accumulates the random integers\
+    \ that are 0s or 1s. This allows it to count the number of heads and tails – since\
+    \ the probability is the same."
+  merge: -1
+  img_proc: true
+- pgno: 93
+  md: '```
+
+    >>> # Running HEADS
+
+    >>> from HEADS import *
+
+    >>> heads(10)
+
+    2
+
+    >>> heads(100)
+
+    51
+
+    >>> heads(1000)
+
+    494
+
+    >>> heads(1000000)
+
+    500722
+
+    >>> |
+
+    ```
+
+
+    The idea of defining a function and returning a value is a powerful tool for python.
+    You can write more functions in this program by starting over at the beginning.
+    Press the functions key, define another function (dice for example). Use a return
+    statement by hitting the functions key, select return and use a random number
+    from 1 – 6. Next, hit the math key or the modules that are available and select
+    random > randint (min,max), and type 1 and 6 as the min and max respectively.
+
+
+    When you run the program and press the vars key, you will get two functions defined:
+    dice and heads - each one has its own peculiar role. If you select dice - without
+    any argument in the function - and press enter, it produces the value of 2. If
+    you hit the up arrow and rerun it, it will generate a random number from 1 – 6.
+    With this program, you can build a dice simulation around this simple function.'
+  merge: -1
+  img_proc: true
+- pgno: 94
+  md: '```
+
+    >>> # Running HEADS
+
+    >>> from HEADS import *
+
+    >>> dice()
+
+    2
+
+    >>> dice()
+
+    5
+
+    >>> dice()
+
+    3
+
+    >>> dice()
+
+    5
+
+    >>> |
+
+    ```'
+  merge: -1
+  img_proc: true
+- pgno: 95
+  md: '# # CHAPTER FIVE
+
+    # BUILT-IN APPLICATIONS'
+  merge: -1
+  img_proc: true
+- pgno: 96
+  md: '# Cabri Jr. App
+
+
+    The Cabri Jr. App allows you to draw, transform, manipulate, measure, name and
+    erase all your geometrical constructions, as many times as you want. With the
+    app, you can transfer your Cabri Jr figure files from your calculator into your
+    computer and export your Cabri Geometry II Plus figure files from your computer
+    to your calculator. Cabri Jr is preloaded in graphing calculators such as the
+    TI-84 Plus CE Graphing Calculator.'
+  merge: -1
+  img_proc: true
+- pgno: 97
+  md: '# # Using the app
+
+
+    To use the app, select **Cabri Jr** from one of the apps in the app menu. The
+    F1 menu shows on the screen after you start Cabri Jr. Only the F1 menu appears
+    if the calculator has never utilized the app before, or if you started a new file
+    the previous time you used the calculator but exited before finishing it. If the
+    F1 menu appears, press it **enter**.
+
+
+    Press **2nd > mode** or **y= > 8** to exit Cabri Jr. from the F1 menu. Your work
+    will appear on the screen as you leave it the next time you launch Cabri Jr.'
+  merge: -1
+  img_proc: true
+- pgno: 98
+  md: '# CellSheet App
+
+
+    With the TI-84 Plus graphing calculator having incredible power, the CellSheet
+    application comes in as one of the apps that syncs the capabilities of spreadsheet
+    with that of the graphing calculator. An advantage of the Cellsheet app on the
+    TI-84 is that it can be beneficial to students involved in other subjects excluding
+    math or arithmetic. Subjects like science, business, social studies, can benefit
+    from the CellSheet application.
+
+
+    The CellSheet app allows you to work with formulas, variables, functions, integers,
+    numbers, text and numeric strings. There are about 999 rows and 26 columns in
+    each spreadsheet. Only the amount of RAM on your TI-84 Plus calculator limits
+    the quantity of data you can input. However, because the TI-84 Plus CE has a higher
+    operating system, you can optimize the performance of the application on the calculator
+    and use it without a hitch.'
+  merge: -1
+  img_proc: true
+- pgno: 99
+  md: '# Using the CellSheet App
+
+
+    The CellSheet app, when launched, has a built-in help App that gives you basic
+    instructions on how to use it. When you launch the application (by pressing the
+    apps button > CelSheet), the help screen appears automatically. From the main
+    spreadsheet screen, select Menu by pressing the graph key, then Help. To return
+    to the main spreadsheet screen, press any key to exit the help screen.
+
+
+    To kick-start the application, select CellSheet after pressing the graph key.
+    Once this is done, the information screen appears on the screen. To continue,
+    press any key. The help screen for CellSheet appears. You can quit the app by
+    pressing the 2nd key from the spreadsheet screen. Select the CellSheet Menu and
+    hit Quit CellSheet.
+
+
+    +   To input a value in a cell, press enter after adding the value. For numeric
+    string or text, hit alpha and enter the text. Press the enter key once you are
+    done.
+
+
+    +   The CellSheet app also allows you to create a formula. To do this press the
+    sto key or + and enter the intended formula. Press enter to affirm the formula.
+
+
+    +   Variables can also be utilized in a spreadsheet. From the calculator''s Home
+    screen, store a value to a variable. Next, launch the application and open the
+    spreadsheet file. Place the cursor in a cell and type the variable in that cell.
+    Ensure that you do not use quotation marks for the variable and press enter. Once
+    this is done, the value of the variable will appear in the cell.
+
+
+    +   To navigate the spreadsheet with ease, press alpha > down arrow key to page
+    down by 6 rows, and the up arrow key to page up by 6 rows. To jump to a specific
+    cell, select Menu, select Edit > Go To Cell, and then enter the cell address.
+
+
+    +   CellSheet also allows you to switch between the spreadsheet and a graph. To
+    do this, press Menu > Charts and select the chart you want'
+  merge: -1
+  img_proc: true
+- pgno: 100
+  md: 'displayed. Press 2nd > mode (quit) to go back to the spreadsheet.
+
+
+    +   Insert a new row by pressing the left arrow key as required to select a row.
+    To insert a row above the selected row, hit 2nd > del (ins). In the same vein,
+    insert a new column by pressing the up arrow key as required to select the column.
+    To insert a column to the left of the selected column, press 2nd > del (ins).'
+  merge: -1
+  img_proc: true
+- pgno: 101
+  md: '# Inequality Graphing App
+
+
+    The Inequality Graphing App adds new functionality for graphing equations and
+    inequalities and analyzing their relationships. With the app, you can enter inequalities
+    with the use of relation symbols, graph them and shade their intersection.'
+  merge: -1
+  img_proc: true
+- pgno: 102
+  md: '# Using the App
+
+
+    To begin, start by pressing the apps key on your TI-84 Plus CE; you will Inequalz
+    listed among the apps. If you do not see Inequalz app listed, press the alpha
+    key > x² (I) and the calculator will jump to the alphabet.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_102_0.png)
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_102_1.png)
+
+
+    Once you select the app, you will be met with a title page. Press any key. This
+    will take you to the y= screen where there are new features – X2; Plot1; Plot2;
+    Plot3; QUIT-APP. The first feature to point out is the x=. When you hit X2, it
+    changes the operations to x=. You can also click on QUIT-APP, to exit the Inequality
+    Graphing App.
+
+
+    # Graphing Y=
+
+
+    In Y1, you can put in an equation like (2X+1 for example). When you put in this
+    equation, press the arrow key to ensure that you have selected the entire Y1.
+    This means that you can change the style of your graph. When you press enter,
+    it takes you to a pop-up screen which allows you to select your colors by using
+    the left or right arrow keys. In addition, you can navigate to y=, where you can
+    select the < or > options. When you select <, the style box will be dotted and
+    shaded. Press enter.'
+  merge: -1
+  img_proc: true
+- pgno: 103
+  md: '![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_103_0.png)
+
+
+    Next, press the zoom key > 6, you will see the result of the inequality where
+    2X+1 has been shaded.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_103_1.png)
+
+
+    If you wish to change or edit what you currently have graphed, you can simply
+    go back to y=. In Y2, enter -X+2 for example, and select the left arrow to select
+    all of Y2. Press enter and choose ≥ (right arrow until you find this symbol).
+    Press enter on the OK tab. When you graph this system of inequality, you will
+    see the dashed line for the strictly <, the solid line for ≥, and where both sections
+    are shaded.'
+  merge: -1
+  img_proc: true
+- pgno: 104
+  md: '![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_104_0.png)
+
+
+    Additionally, when you press 2nd > trace, the Calculate will have a menu off to
+    the right called Inequality. In the Inequality menu, when you select the **Point
+    of Interest Trace**, it identifies the key point for the inequalities graphed
+    (the point of intersection).
+
+
+    # Graphing X=
+
+
+    In the x= feature (x,), press enter while highlighting x=. Once hit, the screen
+    changes to X1 through X2.. To graph an equation (X1=5 for example). When you press
+    **graph**, a vertical line appears at X=5. If you want to plot an inequality with
+    this, select the entire X1 with the left arrow and press enter. As seen in the
+    y=, you can cycle through your options and then select **Ok**. When graph, you
+    see a value ≤5.'
+  merge: -1
+  img_proc: true
+- pgno: 105
+  md: '# NORMAL FLOAT AUTO REAL DEGREE MP
+
+    INEQUALITY MENU: [2nd] [CALC]
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_105_0.png)'
+  merge: -1
+  img_proc: true
+- pgno: 106
+  md: '# The TI Innovator Hub App
+
+
+    The TI Innovator Hub comes in a protective case. On all four sides of the hub,
+    there are some variety of ports as well as some cables.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_106_0.png)
+
+
+    To get the hub started, ensure that your TI-84 Plus CE graphing calculator operating
+    system is up-to-date. Press 2nd > + to open the memory menu. Next, press About
+    to open the system specification. To run the hub efficiently, it is important
+    that you have the TI-84 Plus CE operating system version 5.2 or higher.
+
+
+    Next, confirm that the hub app is installed. Press 2nd > + to open the memory
+    menu, and select mem management Put on the screen, scroll down to Apps. In the
+    list of installed apps, search for Hub. If your operating system is up-to-date
+    and the hub app is installed, you are ready to start coding. If you need to update
+    the operating system or install the app, refer to the system requirement in the
+    TI guide.
+
+
+    When your calculator is ready, use the Mini A to Mini B USB cable that comes with
+    the TI innovator hub to connect the devices. Insert the connector labeled B into
+    the TI innovator hub and the A connector into the calculator.'
+  merge: -1
+  img_proc: true
+- pgno: 107
+  md: Once you turn on the calculator, and the LED on the TI innovator glow green,
+    you are ready to start coding. If you do not get the green light, check if the
+    calculator is turned on, or disconnect and reconnect the cable. Duly ensure that
+    the A connector is in the A port on the calculator and the B connector is in the
+    B port on the hub – the ends are not reversible.
+  merge: -1
+  img_proc: true
+- pgno: 108
+  md: '# # Using the Hub
+
+
+    +   - If you enter something that you need to change, press the **del** key to
+    remove it. If you press the **clear** key, it will delete the entire line of code.
+
+
+    +   - Build your code using the commands in the hub menu. To this by pressing
+    the **prgm** key and the right arrow key to select **HUB**. This saves time and
+    helps ensure that you are using the correct command spelling and syntax.
+
+
+    +   - If the hub beeps, that means you have sent a command it does not understand.
+    Ensure that you look over your code to locate the error.
+
+
+    +   - To stop your program when it is running, press the **On** key.'
+  merge: -1
+  img_proc: true
+- pgno: 109
+  md: '# Conic Graphing App
+
+
+    Conic Graphing is a freeware application for the TI-84 Plus CE graphing calculator
+    that allows you to graph the four main conic sections. Conic equations can take
+    the form of function, parametric, or polar equations. Degenerate situations of
+    conic sections where the plane crosses through the vertex, resulting in a point,
+    line, or two intersecting lines are not addressed by Conic Graphing.
+
+
+    The orbits of planets and other astronomical bodies are one of the more prevalent
+    applications of conics. Comets have highly elliptical orbits, whereas planets
+    have tight orbits that are practically round.'
+  merge: -1
+  img_proc: true
+- pgno: 110
+  md: '# # Using the Conic Graphing App
+
+
+    Begin by pressing the **apps** key. You should see in your apps menu the conics
+    app listed. Select the conics app and in the app, you will see four main options:
+    Circle, Ellipse, Hyperbola and Parabola.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_110_0.png)
+
+
+    For example, if you select **Circle**, you will see the center radius form and
+    the standard form. On the far right hand side, you have the ability to change
+    the color by pressing the left or right arrows. If you select the center radius
+    form, you get to choose the H, K and R values down below. For example, put in
+    2, 3, and 4 as the values.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_110_1.png)
+
+
+    When you press **graph** associated with the graph key, you will see the circle
+    centered at 2, 3 and has a radius of 4. When you press **trace**, you will have
+    the ability to trace the circumference of the circle to pull any data values that
+    might be of interest for your graph. To turn it off, simply press the **clear**
+    key.'
+  merge: -1
+  img_proc: true
+- pgno: 111
+  md: '![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_111_0.png)
+
+
+    As another example, if you select Ellipse, you will see that it has some similarities
+    with Circle but the A² and B² are changed in the formulas. In the example depicted
+    below, you will notice that one ellipse is stretched horizontally, while the other
+    ellipse is stretched vertically.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_111_1.png)
+
+
+    If you select the first ellipse, you will notice that A, B, H, and K are variables
+    that you can change in the equation. If you follow this example from inception,
+    you will also notice that H and K already have values in place. This is because
+    both variables have been previously used in the circle'
+  merge: -1
+  img_proc: true
+- pgno: 112
+  md: 'equations. For example, enter 3 for A, 2 for B, 1 for H, and 3 for K.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_112_0.png)
+
+
+    When you hit ESC, the image of the ellipse will be given. The center will be at
+    1, 2, and it is stretched 3 units from the center point in the X direction and
+    2 units from the center in the Y direction. You can get out of the graph screen
+    by pressing y=, you are taken to your ellipse formula where you can change the
+    values. Pressing y= again takes you back to the ellipse menu and repeatedly to
+    the conics menu.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_112_1.png)
+
+
+    Lastly, the Hyperbola and Parabola features are very similar. For example,'
+  merge: -1
+  img_proc: true
+- pgno: 113
+  md: if you select Hyperbola, you would see the difference in formula and the change
+    in how the graph should appear. On the other hand, Parabola contains a slight
+    difference in the formulas and how the graph will be affected.
+  merge: -1
+  img_proc: true
+- pgno: 114
+  md: '# # Transformation Graphing App
+
+
+    Transformation Graphing App enhances the o function mode and lets you observe
+    the effects of changing coefficient values without leaving the graph screen. You
+    can manipulate up to four coefficients on the graph using Transformation Graphing:
+    A, B, C, and D. The value in memory is used by all other coefficients as a constant.
+    You can use play styles, play/pause, play, and quick play to step through a function''s
+    transformation or animation the transition. You can manually input functions or
+    paste them using the color/line style spinner dialog.'
+  merge: -1
+  img_proc: true
+- pgno: 115
+  md: '# Using the App
+
+
+    To begin, press Apps, locate Transform among the listed apps and press enter.
+    Once the app is launched, press any key to begin. When you go y=, you will notice
+    that it is different from what we have seen in the Inequality Graphing App.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_115_0.png)
+
+
+    For example, on Y1 type in X^2 + C and graph that using zoom > 6. In the graph,
+    you can press the right arrow to increase the value of C and the left arrow to
+    decrease the value of C. In addition, you can use the letters A, B, C, and D as
+    your parameters.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_115_1.png)
+
+
+    Let''s try another equation: Go back to y= and clear the initial equation. Type
+    in A*X^2. Next, go to the Home screen and store 1 into A. When you go back to
+    the y=, it is going to graph Y1=1*X^2. As previously done, you can increase the
+    value using right arrow key and decrease it using the left arrow key.'
+  merge: -1
+  img_proc: true
+- pgno: 116
+  md: '![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_116_0.png)
+
+
+    Additionally, you can try out the horizontal transformation. For example: (X-B)².
+    Next, go to the Home screen and store 0 into B, beginning at the same spot. When
+    you press graph, you get Y=X². Increase by pressing the right arrow key, and the
+    left arrow key to decrease.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_116_1.png)
+
+
+    You can also type in more than one parameter. For example, in Y₁ you can go with
+    A*(X-B)²+C. In Y₂ you can do X². Once this is graphed, you will see that all values
+    are -3.'
+  merge: -1
+  img_proc: true
+- pgno: 117
+  md: '![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_117_0.png)
+
+
+    # **Polynomial Root Finder and Simultaneous Equation Editor App**
+
+
+    With a simple and intuitive interface, the Polynomial Root Finder software calculates
+    the roots (zeros) of polynomials of degree 1 through 30. You can save solutions
+    in lists, change lists in the app, and graph the polynomial. Solutions are computed
+    numerically solely because the application makes use of the operating system''s
+    eigenvalue routines.
+
+
+    Furthermore, the application program that solves systems of linear equations at
+    the same time. You can import matrices containing linear system coefficients to
+    see if a system has a single solution, an unlimited number of solutions, or no
+    solution.
+
+
+    # **Using the app**
+
+
+    To use the Polynomial Root Finder and Simultaneous Equation Solver App, start
+    by pressing the apps key on the calculator. Next, locate the app tagged PlySmlt2
+    and select it. Once the app launches, you will see a variety of options.'
+  merge: -1
+  img_proc: true
+- pgno: 118
+  md: '# MAIN MENU
+
+
+    +   1. POLYNOMIAL ROOT FINDER
+
+    +   2. SIMULTANEOUS EQN SOLVER
+
+    +   3. ABOUT
+
+    +   4. POLY ROOT FINDER HELP
+
+    +   5. SIMULT EQN SOLVER HELP
+
+    +   6. QUIT APP'
+  merge: -1
+  img_proc: true
+- pgno: 119
+  md: '# Polynomial Root Finder
+
+
+    First, we will look at the **Polynomial Root Finder**. Once selected, it read
+    **Poly Root Finder Mode** at the top. You can as well set up the mode setting
+    for your root finder. For example, we can solve this problem: Determine all the
+    zeros of m(x)=x²-4x+3. To begin, the order on the poly root is 2 and nothing else
+    needs to change. Select **Next** (which is associated with the **graph** key),
+    and input your values. Input 1x² and when you press the right arrow key, it takes
+    you to the sign (which is – in this case). Next, press the right arrow and input
+    4 > **enter** > + > **enter** > 3. When you press **enter**, it mirrors what is
+    in the problem. When you hit **Solve** (using the **graph** key), it provides
+    the solution: 1 & 3.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_119_0.png)
+
+
+    As shown above, at the bottom of the screen, there are five options. These options
+    align with the top five graphing keys.
+
+
+    +   - **Main** takes you to the main menu for the app.
+
+    +   - **Mode** allows you to change the settings for the app.
+
+    +   - **Coefficient** allows you to change the values you typed in.
+
+    +   - **Store** allows you to save your coefficients to a list or store the'
+  merge: -1
+  img_proc: true
+- pgno: 120
+  md: 'polynomial that you typed in to Y=. It also allows you to see the connection
+    to the solution and the graph of it.
+
+
+    +   F<>D (Fractions to Decimal; Decimal to Fractions) allows you to convert from
+    fraction to decimal or vice versa if your solution has any of the two.
+
+
+    In our next example, we will look at the following problem: The zeros of the function
+    p(x)=x^2-2x-24R.
+
+
+    To solve this, select Coefficient (pressing the zoom key), input 1x^2- 2x- 24=0.
+    When you press enter, it mirrors the problem. Once you select Solve (the graph
+    button), you will get the solution of x1=4 and x2=6. Next, using the Store feature,
+    store the polynomial to the Y=. Once selected, it will indicate that the polynomial
+    has been stored to Y1. Next, select Y= (quit) and press it again to take you to
+    the menu. When you go to Y=, you will see the equation typed in.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_120_0.png)
+
+
+    If you change the window to allow the Ymin to be at least -26 and graph it, you
+    will see that -4 has an x-intercept and a positive 6. The x-intercept connects
+    the zeros with the equation.'
+  merge: -1
+  img_proc: true
+- pgno: 121
+  md: '# NORMAL FLOAT AUTO REAL DEGREE HP
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_121_0.png)'
+  merge: -1
+  img_proc: true
+- pgno: 122
+  md: '# # Simultaneous Equation Solver
+
+
+    For the Simultaneous Equation Solver, we will solve the following problem:
+
+
+    3x - y = 7
+
+    2x + 3y = 12
+
+
+    To solve this, select the Simultaneous Equation Solver from the menu. From the
+    problem, the number of equations is 2, while the number of unknowns is 2. Note
+    that none of the other mode settings needs to be changed. Select Next and enter
+    in the values.
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_122_0.png)
+
+
+    Once you have entered your values, select Solve by pressing the graph key and
+    the solution will be provided: x = 3; y = 2.'
+  merge: -1
+  img_proc: true
+- pgno: 123
+  md: '# Periodic Table App
+
+
+    The Periodic Table App on the TI-84 Plus CE allows you to examine and explore
+    the Periodic Table of Elements. On the TI-84 Plus CE, you can locate property
+    data and helpful information about the elements that have been identified. In
+    addition, can sort the elements alphabetically by atomic number, by name, or by
+    symbol.
+
+
+    The app also allows you to sort elements into groups based on their region (noble
+    gases, halogens, etc.) and block (p-, d-, s-, and f-). Property data can be exported
+    to lists for additional study. To demonstrate the periodic character of the elements,
+    graph the major attributes (atomic radii, electronegativities, etc.) against the
+    atomic number.'
+  merge: -1
+  img_proc: true
+- pgno: 124
+  md: '# Using the app
+
+
+    To begin with the periodic table app, you are first guided by some vital keys
+    on the screen. To assist you in navigating and doing various tasks, options appear
+    at the bottom of the screen. Press the **graph** key just below it to select one
+    of these alternatives. For instance, to select **TBL**, press the **trace** button
+    associated with it.
+
+
+    To select a specified element in the app, use any of the arrow keys to locate
+    the element and press **enter**. To examine the properties of any of the elements,
+    use either the up or down arrow keys to navigate. You can also select graph properties,
+    highlight regions, export properties and show the expanded table on the app.
+
+
+    Additionally, you can explore how atomic radius relates to each element by using
+    the left or right arrow keys (note that one of the "soft keys" alters the element
+    symbol). The elements that occupy the lower points of each zone are represented
+    in this graph, which is patterned to illustrate distinct regions.'
+  merge: -1
+  img_proc: true
+- pgno: 125
+  md: '# # ABOUT THE AUTHOR
+
+
+    ![](img/ccb16c155c6eaab44a8fa1b2f7d66d19_125_0.png)
+
+
+    Robert C. Hendrix is a Professional Applied and Computational Mathematician who
+    has over the years established himself as one of the best in the field. With decades
+    of experience, Robert has driven the computational revolution and mentored a number
+    of successful professionals in the field.
+
+
+    Robert holds a Master''s Degree in Applied Mathematics from the University of
+    Southern California, Los Angeles, California. He is happily married with four
+    kids.'
+  merge: -1
+  img_proc: true
