@@ -2342,6 +2342,7 @@
 +   [龟兔赛跑：寓言（通过读者剧场培养流畅度）](docs/the-tortoise-and-the-hare-fables-building-fluency-through-re/README.md)
 +   [复杂度类理论](docs/theory-of-complexity-classes/README.md)
 +   [C++ 编程理论、实践与技术](docs/theory-practice-and-techniques-in-programming-with-c/README.md)
++   [像程序员一样思考](docs/think-like-a-programmer-2012-by-v-anton-spraul/README.md)
 +   [像程序员一样思考：创意问题解决入门指南](docs/think-like-a-programmer-an-introduction-to-creative-problem-/README.md)
 +   [C++ 编程思想 第1部分](docs/thinking-c-part-i/README.md)
 +   [这土地是我们的土地：移民宣言](docs/this-land-is-our-land-an-immigrants-manifesto/README.md)

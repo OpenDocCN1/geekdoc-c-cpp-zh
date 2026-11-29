@@ -1,0 +1,14 @@
+of a function remains on the stack until that function ends. So when the first call is made to stackOverflow from main, an activation record is placed on the runtime stack that cannot be removed until that first function call ends. This will never happen because the function makes a second call to stackOverflow, placing another activation record on the stack, which then makes a third call, and so on. These activation records stack up until the stack runs out of room. On my system, count is around 4,900 when the program bombs. My development environment, Visual Studio, defaults to a 1MB stack allocation, which means that each of these function calls, even without any local variables or parameters, creates an activation record of over 200 bytes.
+
+# Lifetime
+
+The lifetime of a variable is the time span between allocation and deallocation. With a stack-based variable, meaning either a local variable or a parameter, the lifetime is handled implicitly. The variable is allocated when the function is called and deallocated when the function ends. With a heap-based variable, meaning a variable dynamically allocated using new, the lifetime is in our hands. Managing the lifetime of dynamically allocated variables is the bane of every C++ programmer. The most obvious issue is the dreaded memory leak, a situation in which memory is allocated from the heap but never deallocated and not referenced by any pointer. Here's a simple example:
+
+```
+int *intPtr = new int;
+intPtr = NULL;
+```
+
+In this code, we declare a pointer to an integer ①, initializing it by allocating an integer from the heap. Then in the second line, we set our integer pointer to NULL ② (which is simply an alias for the number zero). The integer we allocated with new still exists, however. It sits, lonely and forlorn, in its place in the heap, awaiting a deallocation that can never come. We cannot deallocate the integer because to deallocate a block of memory, we use delete followed by a pointer to the block, and we no longer have a pointer to the block. If we tried to follow the code above with delete intPtr, we would get an error because intPtr is zero.
+
+Sometimes, instead of memory that never gets deallocated, we have the opposite problem, attempting to deallocate the same memory twice, which produces a runtime error. This might seem like an easy problem to avoid: Just don't call delete twice on the same variable. What makes this situation tricky is that we may have multiple variables pointing to the same memory. If multiple variables point to the same memory and we call delete on any of those variables, we have effectively deallocated the memory for all of the variables. If we don't explicitly clear the variables to NULL, they will be known as dangling references, and calling delete on any of them will produce a runtime error.
