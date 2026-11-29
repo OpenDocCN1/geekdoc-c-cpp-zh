@@ -1,0 +1,346 @@
+
+- Cooper, Jeremy, 193, 195
+- copyright notices, 218
+- CPU flag, 437, 520
+- CPU instructions
+  - sets, 286
+  - undocumented, 110
+- CPU registers, 440
+- cpu_data function, 394
+- crashes, restarting after, 52–53
+- CRC16 value, 220
+- crc16.cpp file, 220
+- Create as array option, 126
+- Create C File option, File menu, 500
+- Create EXE File command, 360, 365
+- Create EXE File option, File menu, 542
+- create function, 296
+- Create function tails loader option, Kernel Options, 115
+- Create name anyway option, for named locations, 105
+- Create Segment command, 353
+- Create Structure/Union dialog, 143, 152
+- Create union checkbox, Create Structure/Union dialog, 143
+- CREATE_BACKUPS option, 202
+- create_filename_cmt function, 363
+- create_func_frame function, 401
+- CreateArray function, 260, 301
+- createImportLabel function, 553–554
+- createNetnode function, 332
+- createThread function, 471
+- CRITICAL_SECTION object, 121
+- Cross References option, View menu, 477
+- cross-references (xrefs), 168–176
+  - code cross-references, 169–171
+  - data cross-references, 171–173
+  - display window, 174
+  - enumerating, using API, 311–314
+  - for function calls, 175–176
+  - graphs for, 180–185
+  - lists of, 173–175
+  - navigational purposes, 81
+  - subview, opening, 174
+  - text, moving over, 173
+- Cross-References tab, 172, 187
+- cryptographic library, OpenSSL, 215–216, 229
+- C-style strings, 71, 122
+- C-style union, 143
+- CTRL-B hotkey, 100
+- CTRL-ENTER hotkey, 83
+- CTRL-F1 hotkey, 203
+- CTRL-F4 hotkey, 191
+- CTRL-Q hotkey, 204
+- CTRL-T hotkey, 99
+- CTRL-X hotkey, 174
+- current instruction location, 386
+- current position indicator, 54
+- custom cross-reference graphs, 183
+- custom data
+  - formats, 474
+  - data types, 474
+- custom_ana code, 408
+- custom_enum code, 408
+- custom_mnem code, 408
+- custom_out code, 408
+- custom_outop code, 408
+- customizing, 201–210
+  - colors, 207–208
+  - configuration files, 201–207
+  - toolbars, 208–210
+- cya instruction, 408
+- Cygwin environment, 17
+
+## D
+
+- D command, 144
+- D hotkey, 120, 122
+- d_out function, 394, 398, 401
+- dashed line break, 171
+- data
+  - converting to code, 119–120
+  - specifying sizes for, 121–122
+- data bytes, distinguishing from code bytes, 48
+- data carousel, 121–122
+- DATA class, 308
+- data cross-references, 168
+- data displays, 55
+- Data Format menu, Hex window, 67
+- data storage, in netnodes, 297–301
+- data structures. See also datatypes
+  - arrays, 130–135
+  - IDA structures, 142–146
+  - importing new, 149–151
+  - and TIL files, 154–156
+  - using standard structures, 151–154
+  - using structure templates, 146–149
+- DATA XREF, 169
+- database events, 321
+- Database Restore dialog, 52–53
+- dataflow analysis, 481
+- DataRescue, 32
+- datatype setup dialog, 121
+- datatypes. See also data structures
+  - custom, 474
+  - Hex-Rays, 501
+  - for SDK, 302–303
+  - toggling through, 122
+- db (1 byte of storage), 97
+- dbg_notification_t enum, 536
+- dbg_step_until_ret notification, 537
+- dbg_trace notification, 537
+- ddg.hpp, for API, 291
+- dd (4 bytes of storage), 97
+- dead listings, 79
+- debug binaries, vs. release binaries, 428–430
+- DEBUG flag, 330
+- debug registers, 440
+- debugger, 513–580
+  - automating with plug-ins, 536–538
+  - detecting, 452–453
+  - displays, reasons for disassembly, 7
+  - displays in, 518–521
+  - handling exceptions with, 561–568
+  - and IDA databases, 541–543
+  - IdaStealth plug-in for, 560–561
+  - instruction pointer warning, 549
+  - launching, 514–518
+  - preventing, 453–454
+  - process control with, 521–530
+    - breakpoints, 522–526
+    - stack traces, 528–529
+    - tracing, 526–528
+    - watches, 529–530
+  - process options dialog, 571–572
+  - remote debugging with, 569–574
+    - attaching to remote process, 573–574
+    - exception handling during, 574
+    - using Hex-Rays debugging server, 570–573
+    - using scripts and plug-ins during, 574
+  - selection dialog, 515–516
+  - sessions, MyNav, 508
+  - setup dialog, 545–546, 562–563, 574
+  - scripting for, 530–535
+  - using Bochs, 574–580
+    - Appcall feature for, 578–580
+    - disk image mode for, 577
+    - IDB mode for, 575–576
+    - PE mode for, 576–577
+  - using with obfuscated code, 543–560
+    - decryption and decompression loops, 546–550
+    - hiding debugger, 555–560
+    - import table reconstruction, 550–555
+    - launching process, 545–546
+    - overview, 540–541
+  - warning message, 518
+- Debugger menu
+  - Attach option, 514, 518, 573
+  - Attach to Process option, 516, 574
+  - Breakpoint List option, 523
+  - Debugger Option command, 562
+  - Function Tracing option, 526
+  - Instruction Tracing option, 526
+  - Pause Process option, 516
+  - Process Options command, 571
+  - Refresh memory command, 579
+  - Run option, 516
+  - Run to Cursor option, 516
+  - Select debugger option, 548
+  - Stack Trace command, 528–529
+  - Start Process option, 516, 518
+  - Switch Debugger menu, 516
+  - Take Memory Snapshot command, 542
+  - Terminate Process option, 517
+  - Watch List option, 530
+- DECISION problem, Problems Window, 77
+- declarations, in IDA text view, 65
+- decoding function, Burneye, 456–459, 465
+- decompiler editing options, Hex-Rays, 501
+- decompilers, 5
+- dedicated frame pointer, 91
+- .def files, 403
+- Default checkbox, Save Disassembly Desktop dialog, 209
+- Default offset column, 136
+- DEFAULT_FILE_FILTER option, 206
+- DEFCON 18, Capture the Flag network, 496
+- Deflate (Pack database) option, 52
+- delBtp function, 531
+- deltas, 392
+- Demangled Names, Options menu, 162
+- Denial of Service attack, 168
+- de-obfuscation of binaries, static, 454–472
+  - script-oriented, 455–460
+  - x86emu emulation-oriented, and anti-debugging, 471–472
+  - de-obfuscation using, 465–470
+  - features of, 470–471
+  - initialization of, 462
+  - operation of, 463–465
+- de-obfuscation stub, 411–442, 446
+- destination buffer (dest), 273
+- destructor table, 492
+- destructors, 160–161
+- detecting debuggers, 452–453
+  - instrumentation, 451–452
+  - virtualization, 449–451
+- DIF files, generating, 244
+- directory layout overview, 38
+  - for SDK, 287–289
+  - sig directory, 39
+  - til directory, 40
+- Directory option, debugger process options dialog, 572
+- disassembler analysis tool, 454
+- disassembly, 3–14
+  - anti-static analysis techniques, 434–437
+  - first-generation languages, 4
+  - fourth-generation languages, 4
+  - how performed, 7–14
+    - basic algorithm, for, 8–9
+    - linear sweep disassembly, 9–10
+    - recursive descent disassembly, 11–14
+  - overview, 5
+  - reasons for, 6–7
+  - second-generation languages, 4
+  - theory of, 4
+  - third-generation languages, 4
+- disassembly line display options, 109
+- disassembly line parts, 109
+- disassembly location, jumping to, 82
+- Disassembly tab color selection dialog, 208
+- Options menu, 109
+- disassembly view IDA desktop, 55
+- synchronizing with hex view, 67
+- disassembly window, 60–65
+  - IDA graph view in, 61–64
+  - IDA text view in, 64–65
+- disassembly window scroll bar, 82
+- disclosure, of vulnerability, 483
+- disclosure event, 483
+- discovery event, 483
+- disk image mode, for Bochs, 577
+- diskio.hpp file, 359, 362
+- dispatcher functions, 305
+- Display at startup checkbox, 44
+- Display Disassembly Line Parts section, Disassembly tab, 110
+- display format, selecting, 96
+- Display Graphs option, 487
+- Display indexes option, 126
+- Display only defined strings option, Strings window, 71
+- display options, disassembly line, 109
+- DISPLAY_COMMAND_LINE option, 204, 206, 251
+- DISPLAY_PATCH_SUBMENU option, 204, 206
+- displays, 59–77
+  - context-sensitive menu actions in, 60
+  - in debugger, 518–521
+  - principal, 60–66
+    - disassembly window, 60–65
+    - Functions window, 66
+    - Output window, 66
+  - secondary, 66–70
+    - Enums window, 70
+    - Exports window, 68
+    - Hex View window, 67–68
+    - Imports window, 68–69
+    - Structures window, 69
+  - tertiary, 70–77
+    - Function Calls window, 76
+    - Names window, 72–74
+    - Problems window, 76–77
+    - Segments window, 74
+    - Signatures window, 74–75
+    - Strings window, 70–72
+    - Type Libraries window, 75
+  - and undo, 59
+- DisplayWelcome value, 44
+- distorm utility, 28
+- divide-by-zero error, 440
+- DLL (Dynamic Link Library), 462
+- dll2idt.exe parser, 231
+- dmBits field, 385
+- Dfirst function, 268
+- DfirstB function, 268
+- Dnext function, 268
+- DnextB function, 268
+- Do not display this dialog box again option, 207
+- Does not return attribute, 117
+- Don't pack database option, 51
+- DON'T SAVE database option, 52
+- dos.library (MS-DOS EXE loader), 45
+- dostruct function, 369
+- DOT language, 176
+- dotty tool, 176
+- double word, See 4 bytes of storage (dd)
+- double-click navigation, 80–81, 185
+- double-clicking
+  - cross-reference address, 173
+  - in Function Calls Window, 76
+  - function chunks, 115
+  - hexadecimal values, 81
+  - listed scripts, 250
+  - in Names window, 72
+  - in Output window, 81
+  - in Segments window, 74
+  - strings in Strings window, 70
+  - structure names, 146
+  - symbol names, 175
+- download page, Hex-Rays, 499
+- DR0-3 registers, 523
+- DR0-7 registers, 523
+- dt_xxx values, 388
+- dummy names, 102, 104, 128, 214
+- Dump Embedded PE option, File menu, 471
+- Dump option, File menu, 470
+- Dump Typeinfo to IDC File command, 155
+- dumpbin utility, 25
+- dup2 function, 498
+- dw (2 bytes of storage), 97
+- Dword function, 262, 269, 456
+- dynamic analysis, of malware, 6
+- Dynamic Link Library (DLL), 462
+- dynamic linking, 22
+- dynamic memory allocation function, 134
+- dynamic_cast operator, 163
+- dynamically computed target addresses, anti-static analysis techniques, 437–444
+
+## E
+
+- -e command-line argument, 28
+- e_lfanew field, 350
+- EAX register, 89, 94, 436, 439, 559–560
+- EBP (extended base pointer) register, 91, 439, 451
+- ebc.py, 411
+- ebx register, 552
+- Edit Breakpoint option, 523
+- Edit Exceptions button, Debugger Setup dialog, 562
+- Edit menu, Plugins menu, 485, 508
+- editing imported functions, 230
+- EIP instruction pointer, 462
+- Element width attribute, 126
+- ELF binaries, 17
+- ELF encryption tool, Burneye, 455–458
+- ELF libraries, 219
+- ELF-specific parsing, 24
+- empty structure definition, 143
+- emu function, 390–391
+- emu.cpp file, 391
+- Emulate menu, Switch Thread option, 471
+- emulation, advantage of over debugging, 461
+- emulators, 390–394, See also x86emu emulator, de-obfuscation of binaries using
+- Enabled checkbox, Breakpoint Settings dialog, 524

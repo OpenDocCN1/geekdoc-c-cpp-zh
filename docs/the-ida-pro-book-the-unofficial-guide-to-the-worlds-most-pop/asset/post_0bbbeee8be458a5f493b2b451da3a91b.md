@@ -1,0 +1,356 @@
+
+## F
+
+- EnableTracing function, 533
+- enabling line prefixes, 63
+- End address attribute, 116
+- ENTRY symbol, 575
+- entry.hpp, for API, 291
+- Enumerate Heap option, View menu, 471
+- enumerated datatype, C enum, 70
+- enumerating
+  - cross-references, 311–314
+  - functions, 310
+  - single stack frame, 490
+  - structure members, 311
+- Enums window, 70
+- env array, 422
+- epilogue, of functions, 85
+- Erdelyi, Gergely, 250, 280
+- error handling, in IDC language, 258–259
+- error messages, 258
+- error strings, 218
+- Esc key, 60, 82
+- ESI register, 457
+- ESP-based stack frame, 90–92
+- etc directory, for SDK, 288
+- event notification, for plug-ins, 321–322
+- exact matches binary searches, 493
+- exception confirmation dialog, 564–565
+- Exception Editing dialog, 563
+- exception handlers, 438–440, 472, 565
+- Exception Handling dialog, 564
+- exceptions
+  - handling during remote debugging, 574
+  - handling with debugger, 561–568
+- Exceptions dialog, 562–563
+- exceptions.fg file, 563, 574
+- EXE files, generating, 243–244
+- exec_request_t function, 286
+- execstack command, 38
+- executable files
+  - Exports window, 68
+  - using strings on, 28
+- executable statements, grouping, 83
+- execute_sync function, 286
+- execution
+  - of plug-ins, 322–324
+  - of scripts, 250–251
+- execution control commands, 522
+- execution traces, 526
+- exe.sig file, 421
+- exit function, 422
+- Expand Struct Type option, Edit menu, 145
+- expanding collapsed structures, 153
+- exploit-development, 6, 488–495
+  - finding useful virtual addresses, 494–495
+  - locating instruction sequences, 492–494
+  - stack frame breakdown, 488–492
+- export entry, 231
+- export ordinal number, 68
+- Exports window, 68, 545
+- expressions, in IDC language, 253
+- expr.hpp file, 292, 331
+- extended base pointer (EBP) register, 91, 439, 451
+- extending IDC, with plug-ins, 331–333
+- extern keyword, 252
+- extern section, 477–478
+- external (global) symbols, 20
+- external mode graphs, 177
+- external-style graph, 176
+- extract_address function, 401
+- f argument, 129
+- f_LOWER type, 410
+- F2 hotkey, 523
+- F12 hotkey, 177
+- fake interrupt descriptor table, 462
+- Falliere, Nicolas, 453, 555–558
+- far addresses, 169
+- Far function attribute, 117
+- Fast Library Acquisition for Identification and Recognition (FLAIR), 216–217, 583
+- Fast Library Identification and Recognition Technology (FLIRT) signatures. *See* FLIRT signatures
+- fastcall calling convention, 157
+- fastcall convention for x86, 87–88
+- fastcall modifier, 88
+- fclose function, 265
+- feature field, 381
+- FF_XX constants, 307
+- fgetc function, 265
+- field names, 135
+- file classification, 16–20
+  - file, 16–18
+  - PE Tools, 18–19
+  - PEiD, 19–20
+- File column, FLIRT signature selection, 214
+- file command, 16
+- File dialog, 45
+- file extensions, 16
+- file loading, 45–48
+- File menu
+  - Create C File option, 500
+  - Create EXE File option, 542
+  - Dump Embedded PE option, 471
+  - Dump option, 470
+  - Script File option, 554
+- File offset value, 239
+- File Open dialog, 44
+- File Save dialog, 365
+- FILE stream pointer, 365
+- FILE type, 359
+- file utility, 16–18, 218–219
+- FILE_EXTENSIONS option, 205–206
+- FileBase function, 364–365
+- FileAlignment field, 352
+- FileAlignment value, 352
+- fileformatname parameter, 359, 362, 365
+- filelength function, 265
+- file-loading dialog, 358
+- FileMonClass class, 452
+- filename pattern, 205
+- FILEREG PATCHABLE, 364
+- Find all occurrences checkbox, Text Search dialog, 99
+- FindBinary function, 269, 493
+- FindCode function, 269, 272
+- FindData function, 269
+- FindText function, 269
+- FindWindow function, 452
+- FindXXX functions, 269
+- first_from function, 313
+- first_to function, 313
+- first-generation languages, 4
+- fix_proc utility, 404
+- fixed-length instructions, 9
+- f1_cf type cross-references, 273
+- flag field, 385
+- flags field, for plug-ins, 317
+- flags field for loaders, 359
+- FLAIR (Fast Library Acquisition for Identification and Recognition), 216–217, 583
+- flair directory, 216
+- flair57.zip version, 216
+- Flake, Halvar, 481
+- flat memory model, 117
+- FLIRT (Fast Library Identification and Recognition Technology) signatures, 211–225
+  - applying, 212–216
+  - creating signature files, 216–225
+  - creating pattern files, 219–221
+  - static libraries for, 217–219
+  - overview, 212
+  - startup signatures, 224–225
+- flowcharts, 177–178
+- flowchart-style graph, graph view, 55
+- flows, 62
+- Follow system keyboard layout option, Preferences dialog, 196
+- Follow TCP Stream command, 496
+- -font-fname-pointer compiler option, 91
+- Font command, 57
+- Font menu, 519
+- foo function, 12
+- footer subroutine, 82
+- footer function, 401
+- fopen function, 265
+- for loops, 254
+- forking existing projects, CollabREate, 505
+- form argument, 338
+- form parameter, 305
+- form function, 264
+- formal parameter names, 228
+- format strings, 305, 492
+- formatting
+  - constants, options for, 112
+  - global variables, as structures, 149
+  - instruction operands, 112–113
+  - stack-allocated structures, 148
+- formch_t function, 339
+- forward navigation button, 83
+- fourth-generation languages, 4
+- fprintf function, 265, 490–492
+- fpro.h, for API, 292
+- fputc function, 265
+- frame pointer, 84, 118
+- Frame pointer delta attribute, 117
+- frame.hpp, 292, 306
+- free_tli function, 369
+- FreeBSD application, 213, 224, 422, 498
+- freeware versions, of IDA, 33
+- from address, in cross-references, 168
+- frregs field, 311
+- frsize field, 311
+- FS register, 439
+- full-line comments, 108
+- func_t (funcs.hpp), datatypes for SDK, 302, 308, 310
+- FuncItems generator, 283
+- funcs control block, 310
+- funcs.hpp, 292, 310
+- function call
+  - graphs, 76, 169, 178
+  - instructions, 12
+  - tree, 76
+- Function Calls window, 76
+- function comments, 108
+- Function editing dialog, 116
+- function parameters, 83, 85
+- function tails, 115
+- Function Tracing option, Debugger menu, 526
+- functions, 113–119
+  - attributes for, 115–118
+  - augmenting information for, 228–233
+  - calling, 84–85
+  - chunks of, 114–115
+  - compiling, 89
+  - creating new, 114
+  - deleting, 114
+  - emulated by x86emu, 467
+  - enumerating, using API, 310
+  - in IDC language
+    - code cross-reference, 267
+    - data cross-reference, 268
+    - database manipulation, 268–269
+    - database search, 269–270
+    - dealing with functions, 266–267
+    - disassembly line components, 270
+    - file input/output, 264–265
+    - manipulating database
+      - names, 266
+      - reading and modifying data, 262–263
+      - string-manipulation, 264
+    - for user interaction, 263–264
+  - oriented control flow graph, 185
+  - overloading C++, 162
+  - overview of, 83
+  - for SDK, 304–309
+  - signatures for, 229
+  - stack pointer adjustments, 118–119
+  - tracing, 526
+  - types, setting, 129
+  - undefine, 119
+- Functions data display, 55
+- Functions list generator, 282
+- Functions menu, 471
+- Functions window, 56, 60, 66, 82, 175, 443
+- fuzzing technique, 6
+
+## G
+
+- G hotkey, 82, 207
+- g++ compiler, GNU, 86, 156
+- g++ versions, 163
+- Gaobot worm, 19
+- Gas (GNU Assembler), 9
+- gcc compiler, GNU, 86
+- GCC tags, 219
+- gdb (GNU Debugger), 454, 517
+- GDB Configuration dialog, 572–573
+- gdb sessions, 569
+- gdb_server, 569, 572–573
+- gdbserver component, GNU Debugger, 517
+- GDL (Graph Description Language), 176, 193
+- gdl.hpp, for API, 292
+- General dialog, 60, 123
+- General Registers view, 519–520
+- General Registers window, 520, 525
+- general-purpose searches, 98
+- Generate serial names option, 124
+- generating signatures, 39
+- get prefix, 262
+- get byte function, 304
+- get first cref from function, 309
+- get first cref to function, 309
+- get first dref from function, 309
+- get first dref to function, 309
+- get frame function, 306
+- get frame_ret_size function, 401
+- get func function, 306
+- get func_name function, 306
+- get func_qty function, 306
+- get long function, 304
+- get next_func function, 306
+- get many_bytes function, 304
+- get member function, 307
+- get member_by_name function, 307
+- get name function, 306
+- get name_ea function, 306
+- get next_area function, 310
+- get next_cref_from function, 309
+- get next_cref_to function, 309
+- get next_dref_from function, 309
+- get next_dref_to function, 309
+- get original_byte function, 304
+- get original_long function, 304
+- get original_word function, 304
+- get original_XXX functions, 304
+- get_reg_val function, 538
+- get_screen_ea function, 305
+- get_segm_by_name function, 307
+- get_segm_name function, 308
+- get_struc function, 307
+- get_struc_id function, 307
+- get_true_segm_name function, 308
+- get_word function, 304
+- GetArrayElement function, 301
+- GetBptAttr function, 531
+- GetBptEa function, 531
+- GetBptQty function, 531
+- GetCommandLine function, 426–427
+- GetCommandLineA function, 552
+- GetDebuggerEvent function, 532–533, 538, 556
+- GetDisasm function, 270
+- GetEntryPointQty function, 275
+- GetEnvironmentStrings function, 427
+- GetEnvVXX function, 533–535
+- GetFrameLvarSize function, 490
+- GetFrameRegsSize function, 490
+- getFuncAddr function, 479
+- GetFunctionAttr function, 266, 272
+- GetFunctionFlags function, 277
+- GetFunctionName function, 266
+- GetInputFile function, 275
+- getline function, 334
+- getmargins library function, 425
+- GetMemberName function, 482
+- GetMemberOffset function, 271
+- GetMemberSize function, 482–483
+- GetMenu function, 270
+- GetModuleHandleA function, 444
+- GetOpnd function, 270
+- getn_area function, 310
+- getn_func function, 306
+- getnseg function, 308
+- getopcode.c program, 493
+- GetOperandValue function, 270
+- GetOpType function, 270
+- GetProcAddress function, 445–446, 448, 468–469, 550, 552, 554
+- GetRegValue function, 525, 530
+- getseg function, 307, 363
+- GetStrucSize, 271
+- Gigapede, 541
+- gl_comm variable, 397
+- global (external) symbols, 20
+- global array, 534
+- global offset table (GOT), 274, 492, 494–495
+- global persistent arrays, 259
+- global variables, formatting as structures, 149
+- globally allocated arrays, 131–132
+- globally allocated structures, 137
+- gnome-terminal, Gnome, 193
+- GNU Assembler (Gas), 9
+- GNU binutils tool suite, 24
+- GNU compilers, 86, 136, 156
+- GNU Debugger (gdb), 454, 517
+- GNU linker, 404
+- Go button, 45
+- GOT (global offset table), 274, 492, 494–495
+- got section, 477–478, 495
+- goto statements, 502
+- graph components, 168
+- Graph Description Language (GDL), 176, 193
+- graph mode, 185

@@ -1,0 +1,340 @@
+
+
+- Qt 命名空间，342–343
+- Qt 移植版，176
+- Qt 套接字类，504
+- QuickEdit 模式，191
+- QuickUnpack，442
+- 退出动作，205
+- qxImageGraph 视图，176
+- qWord 字段，140
+
+## R
+
+- r 值，98
+- 单选按钮，339–340
+- RCE 论坛，35、499
+- .rdata 节，355、419
+- rdtsc 指令，471–472
+- 读取交叉引用，172
+- read 函数，POSIX，363
+- readelf 工具，24
+- readlong 函数，265
+- readshort 函数，265
+- README 文件，tilib 工具，156
+- readme.txt 文件
+  - FLAIR，219
+  - Idsutils，231
+  - SDK，287、380
+- readstr 函数，265
+- 读写跟踪，526
+- realcvt 函数，401
+- 重排块，在反汇编窗口中，64
+- 反汇编的原因
+  - 编译器验证，7
+  - 调试显示，7
+  - 恶意软件分析，6
+  - 软件互操作性，7
+  - 漏洞分析，6–7
+- Rebase Program 菜单选项，351
+- Recent Scripts 菜单选项，250
+- Recent Scripts 窗口，250
+- 恢复源代码，5
+- 递归下降算法，13
+- 递归下降反汇编，11–14
+  - 条件分支指令，11
+  - 函数调用指令，12
+  - 返回指令，12–14
+  - 顺序流指令，11
+  - 无条件分支指令，11
+- Recursive 选项，183
+- recvfrom 函数，498
+- Red Hat 发行版，219
+- 重定义过程，436
+- 被引用的变量，栈帧视图，97
+- 引用，在 C++ 中，165–166
+- Refresh memory 命令，Debugger 菜单，579
+- reg.cpp 文件，383
+- 寄存器名，命名，105
+- 寄存器重命名对话框，105
+- 注册表键，Windows，45
+- RegNames 数组，383
+- RegOpenKey 函数，127、228–229
+- 常规注释，107
+- 正则表达式，POSIX 风格，99
+- 关系，推导类之间的关系，165
+- 相对虚拟地址（RVA），351–352
+- release 二进制文件，与 debug 二进制文件对比，428–430
+- 远程调试器配置对话框，573–574
+- 远程调试，569–574
+  - 附加到远程进程，573–574
+  - 期间的异常处理，574
+  - 使用 Hex-Rays 调试服务器，570–573
+  - 期间使用脚本和插件，574
+- Remove Function Tail 选项，115
+- remove 选项（@graph），194
+- Rename and Set Type 选项，502
+- Rename 选项，上下文相关菜单，102
+- 重命名
+  - 导入表条目，553
+  - 位置，104–105
+- renimp.idc 脚本，552–554
+- 重新打开，IDA 数据库文件，52–53
+- REP 前缀，527
+- 修复选项，Database Repair 对话框，53
+- 可重复注释，107–108
+- 报告错误，58
+- request_COMMAND 函数，536
+- res->num 字段，332
+- res->set_string，333
+- Research & Resources 论坛，Hex-Rays，288
+- Reset Desktop 命令，57
+- Reset desktop 选项，Windows 菜单，209
+- 重启 IDA，崩溃之后，52–53
+- 恢复
+  - 隐藏的消息，44
+  - 从加壳数据中，53
+- ResumeProcess 宏，533
+- RET 指令，87
+- ret 指令，91、129
+- RET N 变体，117
+- 返回指令，12–14
+- return 语句，255–256、466、537
+- 逆向工程程序，5
+- RFirst 函数，267
+- RFirstB 函数，267
+- 右键单击选项
+  - 常量，112
+  - 数据项，121
+  - 以及名称更改，102
+  - 在 Segments 窗口中，74
+  - 在 Signatures 窗口中，75
+  - 在 Type Libraries 窗口中，75
+- 右移运算符（>>），253、458
+- RISC 风格架构，387
+- Rnext 函数，267
+- RnextB 函数，267
+- Roberts，J. C.，221
+- Rolles，Rolf，378、473
+- ROM 映像，29、348
+- RTCX，428
+- RtlUserThreadStart 函数，546
+- RTTI（运行时类型识别）
+  - 实现
+    - 在 C++ 中，163–164
+  - 编译器差异，420
+- RTTICompleteObjectLocator 结构，164
+- 规则，在调试环境中处理恶意软件，543
+- Run 按钮
+  - 异常确认对话框，565
+  - x86emu 模拟器对话框，464
+- Run 命令，521
+- run 函数，333、536
+- run 成员，用于插件，317
+- Run 选项，Debugger 菜单，516
+- Run to Cursor 按钮
+  - 工具栏按钮，522
+  - x86emu 模拟器对话框，463、466
+- Run to Cursor 命令，在 Burneye 中，467
+- Run to Cursor 选项，Debugger 菜单，516
+- Run Until Return 按钮，工具栏按钮，522
+- run_requests 函数，536–537
+- 运行时错误，258
+- 运行时类型识别实现。参见 RTTI 实现
+- RunTo 函数，532
+- Rutkowska，Joanna，451
+- RVA（相对虚拟地址），351–352
+
+## S
+
+- -s 选项（IDA），197
+- Sabanal，Paul Vincent，165
+- 保护密钥文件，34
+- 沙箱环境，443
+- Save Database 对话框，51
+- Save Desktop 命令，57
+- Save Desktop 选项，Windows 菜单，519
+- Save Disassembly Desktop 对话框，209
+- 保存文件函数，360、365
+- Saved registers 属性，116
+- savefile 函数，265
+- ScreenEA 函数，263、272
+- 脚本取消对话框，258
+- 脚本去混淆二进制文件，455–460
+- 脚本输入对话框，251
+- Script File 选项，File 菜单，554
+- 基于脚本的行为，576
+- 脚本编写，249–284
+  - 将 IDC 脚本与热键关联，261
+  - 用于调试器，530–535
+  - 执行，250–251
+  - IDAPython，280–281
+  - IDAPython 示例，282–284
+  - IDC 示例，270–280
+    - 模拟汇编语言行为，278–280
+    - 枚举交叉引用，272–274
+    - 枚举导出函数，275
+    - 枚举函数，270–271
+    - 枚举指令，271–272
+    - 查找并标记函数参数，275–277
+  - IDC 函数，261–270
+    - 代码交叉引用，267
+    - 数据交叉引用，268
+    - 数据库操作，268–269
+    - 数据库搜索，269–270
+    - 处理函数，266–267
+    - 反汇编行组件，270
+    - 文件输入/输出，264–265
+    - 操作数据库名称，266
+    - 读取和修改数据，262–263
+    - 字符串操作，264
+    - 用于用户交互，263–264
+  - IDC 语言，251–260
+    - 其中的错误处理，258–259
+    - 表达式，253
+    - 函数，254–256
+    - 对象，256–257
+    - 其中的持久数据存储，259–260
+    - 程序，257–258
+    - 语句，254
+    - 变量，252–253
+  - 加载器，373–375
+  - 插件，344–346
+  - 处理器模块，411–412
+  - 在远程调试期间使用，574
+  - 脚本函数，Hex-Rays，532
+- SDK（软件开发工具包），285–314
+  - API（应用程序编程接口），289–314
+    - 头文件，290–294
+    - 使用它的迭代技术，310–314
+    - netnode，294–301
+    - SDK 数据类型，302–303
+    - SDK 函数，304
+  - 配置构建环境，289
+  - 使用它创建加载器模块，358–360
+  - 使用它创建处理器模块，380–403
+    - 分析器，385–390
+    - 模拟器，390–394
+    - LPH 结构的初始化，381–385
+    - 输出器，394–399
+    - 处理器通知，399–401
+    - processor_t 成员，401–403
+    - processor_t 结构，380–381
+  - 目录布局
+    - bin 目录，287
+    - etc 目录，288
+    - include 目录，288
+    - ldr 目录，288
+    - lib 目录，288
+    - module 目录，288
+    - plug-ins 目录，288
+    - 顶级目录，288–289
+  - 函数，587
+  - IDC 语言交叉引用，585–608
+  - 实现，IDC 函数，586–608
+  - 安装，287
+  - 支持，Hex-Rays，58
+- sdk 目录，36
+- sdk_versions.h 文件，293
+- 搜索功能，Search 菜单，82
+- SEARCH_DOWN 标志，270
+- search.hpp，用于 API，293
+- 第二代语言，4
+- section:address 部分，110
+- SectionAlignment 字段，352
+- SectionAlignment 值，352
+- SecureCRT，193
+- segend 函数，401
+- Segment Configuration 对话框，464
+- segment_t（segment.hpp），SDK 的数据类型，293、302
+- 段创建对话框，353
+- 分段地址，169
+- segment.hpp 文件，293、307、353
+- Segments 按钮，x86emu 模拟器对话框，464
+- Segments 窗口，74、543
+- segstart 函数，401
+- SEH（结构化异常处理）
+  - 过程，472
+  - Chain 插件，566
+  - 异常，Windows，565
+  - 处理程序，565–566
+- Select a debugger 对话框，516
+- Select Command 对话框，CollabRate，505
+- Select Debugger 选项，Debugger 菜单，515–516、548
+- SELinux，38
+- 信号量，438
+- 分号（;）热键，107
+- 分号前缀，用于 IDA 注释，107–108
+- Sequence of Bytes 选项，99、493
+- 顺序流指令，11
+- Set Breakpoint 对话框，463
+- Set Function Type 命令，128、579
+- Set Import Address Save Point 选项，470
+- Set Match 对话框
+  - PatchDiff2，486
+  - Propagate 选项，487
+- Set Match 功能，PatchDiff2，486
+- Set Match 选项，487
+- Set Memory 按钮，x86emu 模拟器对话框，464–465
+- Set Memory Values 对话框，465
+- Set node color to default 选项，186
+- Set specific options 按钮，572
+- Set Video Mode 菜单选项，Window 菜单，191
+- `set_idc_func_ex` 函数，331
+- `set_idp_options` 函数，401
+- `set_name` 函数，306
+- `set_processor_type` 函数，410
+- `set_reg_val` 函数，538
+- `set_segm_addressing` 函数，363
+- `SetArrayLong` 函数，301
+- `SetArrayString` 函数，301
+- `SetBptAttr` 函数，531
+- `SetBptCmd` 函数，531、554
+- `SetRegExpValue` 函数，531
+- 设置函数类型，129
+- Setup Data Types 对话框，Options 菜单，121、144
+- Setup long names 按钮，163
+- Setup 选项，Strings 窗口，458
+- Setup short names 按钮，163
+- Setup Strings 窗口，70–71
+- 共享库，516
+- 共享 `TIL` 文件，155–156
+- shell 脚本（`#!/bin/sh`），16
+- shellcode，29、495–498
+- SHIFT+下箭头，243
+- SHIFT+上箭头，243
+- Shiva ELF 混淆工具，453
+- Shiva 进程，454
+- *Shiva* 程序，434–435、437、442
+- shnames 数据成员，401
+- `SHOW_SP` 选项，202
+- `show_max_sp` box 函数，323
+- `SHOW_XREFS` 选项，202
+- `shl` 指令，458
+- `shr` 指令，458
+- Shrink Struct Type 选项，Edit 菜单，145
+- `sidt` 指令，451
+- Siemens C166 微控制器应用，349
+- `.sig` 目录，39
+- `.sig` 文件，214
+- signmake 文档文件，221
+- signmake.exe 工具，FLAIR，221
+- signmake.txt 文件，222
+- 签名选择对话框，214
+- 签名选择，FLIRT，214
+- 签名
+  - 函数类型，229
+  - 生成，39
+- Signatures 窗口，74–75
+- Signatures 窗口，74–75
+- Signed elements 选项，126
+- 有符号移位，458
+- 简单算术指令，11
+- Simple 文件格式，373
+- simpleton 加载器，361–366
+- 单纯形法，230
+- Simplified Wrapper Interface Generator（SWIG），IDAPython，503
+- Sirmabus，420、506
+- size 字段，386
+- size 参数，307
+

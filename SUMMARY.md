@@ -2298,6 +2298,7 @@
 +   [MPEG 应用手册：标准实践指南](docs/the-handbook-of-mpeg-applications-standards-in-practice/README.md)
 +   [快乐陷阱 [电子资源]：停止挣扎，开始生活](docs/the-happiness-trap-electronic-resource-stop-struggling-start/README.md)
 +   [Heston 模型及其在 Matlab 和 C# 中的扩展，附网站](docs/the-heston-model-and-its-extensions-in-matlab-and-c-website/README.md)
++   [IDA Pro 非官方指南：世界上最受欢迎的反汇编器（第二版）](docs/the-ida-pro-book-the-unofficial-guide-to-the-worlds-most-pop/README.md)
 +   [数据型公司：如何构建云端数据栈以探索与理解数据](docs/the-informed-company-how-to-build-a-cloud-based-data-stack-t/README.md)
 +   [教学设计知识库：理论、研究与实践 Rita C. Richey、James D. Klein 等著 ｜ 销售方：Amazon.com Services LLC ｜ 2010年10月18日](docs/the-instructional-design-knowledge-base-theory-research-and-/README.md)
 +   [我们的互：大数据时代我们知得多却理解得更少](docs/the-internet-of-us-knowing-more-and-understanding-less-in-th/README.md)

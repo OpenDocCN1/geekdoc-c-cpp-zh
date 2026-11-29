@@ -1,0 +1,356 @@
+
+## F
+
+-   EnableTracing 函数，533
+-   启用行前缀，63
+-   结束地址属性，116
+-   ENTRY 符号，575
+-   entry.hpp，用于 API，291
+-   枚举堆选项，视图菜单，471
+-   枚举数据类型，C enum，70
+-   枚举
+    -   交叉引用，311–314
+    -   函数，310
+    -   单个栈帧，490
+    -   结构成员，311
+-   枚举窗口，70
+-   env 数组，422
+-   函数尾声，85
+-   Erdelyi, Gergely，250，280
+-   错误处理，在 IDC 语言中，258–259
+-   错误消息，258
+-   错误字符串，218
+-   Esc 键，60，82
+-   ESI 寄存器，457
+-   基于 ESP 的栈帧，90–92
+-   etc 目录，用于 SDK，288
+-   事件通知，用于插件，321–322
+-   精确匹配二分查找，493
+-   异常确认对话框，564–565
+-   异常编辑对话框，563
+-   异常处理程序，438–440，472，565
+-   异常处理对话框，564
+-   异常
+    -   远程调试期间的处理，574
+    -   使用调试器处理，561–568
+-   异常对话框，562–563
+-   exceptions.fg 文件，563，574
+-   EXE 文件，生成，243–244
+-   exec_request_t 函数，286
+-   execstack 命令，38
+-   可执行文件
+    -   导出窗口，68
+    -   使用 strings 处理，28
+-   可执行语句，分组，83
+-   execute_sync 函数，286
+-   执行
+    -   插件的执行，322–324
+    -   脚本的执行，250–251
+-   执行控制命令，522
+-   执行跟踪，526
+-   exe.sig 文件，421
+-   exit 函数，422
+-   展开结构类型选项，编辑菜单，145
+-   展开折叠的结构，153
+-   漏洞利用开发，6，488–495
+    -   查找有用的虚拟地址，494–495
+    -   定位指令序列，492–494
+    -   栈帧分解，488–492
+-   导出条目，231
+-   导出序号，68
+-   导出窗口，68，545
+-   表达式，在 IDC 语言中，253
+-   expr.hpp 文件，292，331
+-   扩展基址指针（EBP）寄存器，91，439，451
+-   扩展 IDC，使用插件，331–333
+-   extern 关键字，252
+-   extern 段，477–478
+-   外部（全局）符号，20
+-   外部模式图，177
+-   外部样式图，176
+-   extract_address 函数，401
+-   f 参数，129
+-   f_LOWER 类型，410
+-   F2 快捷键，523
+-   F12 快捷键，177
+-   伪造的中断描述符表，462
+-   Falliere, Nicolas，453，555–558
+-   远地址，169
+-   Far 函数属性，117
+-   FLAIR（Fast Library Acquisition for Identification and Recognition，用于识别和辨认的快速库获取），216–217，583
+-   FLIRT（Fast Library Identification and Recognition Technology，快速库识别与辨认技术）签名。*参见* FLIRT 签名
+-   fastcall 调用约定，157
+-   x86 的 fastcall 约定，87–88
+-   fastcall 修饰符，88
+-   fclose 函数，265
+-   feature 字段，381
+-   FF_XX 常量，307
+-   fgetc 函数，265
+-   字段名，135
+-   文件分类，16–20
+    -   file，16–18
+    -   PE Tools，18–19
+    -   PEiD，19–20
+-   File 列，FLIRT 签名选择，214
+-   file 命令，16
+-   文件对话框，45
+-   文件扩展名，16
+-   文件加载，45–48
+-   文件菜单
+    -   创建 C 文件选项，500
+    -   创建 EXE 文件选项，542
+    -   转储嵌入 PE 选项，471
+    -   转储选项，470
+    -   脚本文件选项，554
+-   文件偏移值，239
+-   文件打开对话框，44
+-   文件保存对话框，365
+-   FILE 流指针，365
+-   FILE 类型，359
+-   file 实用程序，16–18，218–219
+-   FILE_EXTENSIONS 选项，205–206
+-   FileBase 函数，364–365
+-   FileAlignment 字段，352
+-   FileAlignment 值，352
+-   fileformatname 参数，359，362，365
+-   filelength 函数，265
+-   文件加载对话框，358
+-   FileMonClass 类，452
+-   文件名模式，205
+-   FILEREG PATCHABLE，364
+-   查找所有出现复选框，文本搜索对话框，99
+-   FindBinary 函数，269，493
+-   FindCode 函数，269，272
+-   FindData 函数，269
+-   FindText 函数，269
+-   FindWindow 函数，452
+-   FindXXX 函数，269
+-   first_from 函数，313
+-   first_to 函数，313
+-   第一代语言，4
+-   fix_proc 实用程序，404
+-   定长指令，9
+-   f1_cf 类型交叉引用，273
+-   flag 字段，385
+-   flags 字段，用于插件，317
+-   加载器的 flags 字段，359
+-   FLAIR（Fast Library Acquisition for Identification and Recognition，用于识别和辨认的快速库获取），216–217，583
+-   flair 目录，216
+-   flair57.zip 版本，216
+-   Flake, Halvar，481
+-   平坦内存模型，117
+-   FLIRT（Fast Library Identification and Recognition Technology，快速库识别与辨认技术）签名，211–225
+    -   应用，212–216
+    -   创建签名文件，216–225
+    -   创建模式文件，219–221
+    -   静态库，217–219
+    -   概述，212
+    -   启动签名，224–225
+-   流程图，177–178
+-   流程图样式图，图视图，55
+-   流，62
+-   跟随系统键盘布局选项，首选项对话框，196
+-   跟随 TCP 流命令，496
+-   -font-fname-pointer 编译器选项，91
+-   字体命令，57
+-   字体菜单，519
+-   foo 函数，12
+-   尾部子程序，82
+-   尾部函数，401
+-   fopen 函数，265
+-   for 循环，254
+-   分叉现有项目，CollabREate，505
+-   form 参数，338
+-   form 参数，305
+-   form 函数，264
+-   形式参数名，228
+-   格式字符串，305，492
+-   格式化
+    -   常量的选项，112
+    -   全局变量，作为结构，149
+    -   指令操作数，112–113
+    -   栈分配结构，148
+-   formch_t 函数，339
+-   向前导航按钮，83
+-   第四代语言，4
+-   fprintf 函数，265，490–492
+-   fpro.h，用于 API，292
+-   fputc 函数，265
+-   帧指针，84，118
+-   帧指针增量属性，117
+-   frame.hpp，292，306
+-   free_tli 函数，369
+-   FreeBSD 应用程序，213，224，422，498
+-   IDA 的免费版本，33
+-   源地址，交叉引用中，168
+-   frregs 字段，311
+-   frsize 字段，311
+-   FS 寄存器，439
+-   整行注释，108
+-   func_t (funcs.hpp)，SDK 的数据类型，302，308，310
+-   FuncItems 生成器，283
+-   funcs 控制块，310
+-   funcs.hpp，292，310
+-   函数调用
+    -   图，76，169，178
+    -   指令，12
+    -   树，76
+-   函数调用窗口，76
+-   函数注释，108
+-   函数编辑对话框，116
+-   函数参数，83，85
+-   函数尾部，115
+-   函数跟踪选项，调试器菜单，526
+-   函数，113–119
+    -   属性，115–118
+    -   增强信息，228–233
+    -   调用，84–85
+    -   块，114–115
+    -   编译，89
+    -   创建新函数，114
+    -   删除，114
+    -   由 x86emu 模拟，467
+    -   枚举，使用 API，310
+    -   在 IDC 语言中
+        -   代码交叉引用，267
+        -   数据交叉引用，268
+        -   数据库操作，268–269
+        -   数据库搜索，269–270
+        -   处理函数，266–267
+        -   反汇编行组件，270
+        -   文件输入/输出，264–265
+        -   操作数据库
+            -   名称，266
+            -   读取和修改数据，262–263
+            -   字符串操作，264
+        -   用于用户交互，263–264
+    -   有向控制流图，185
+    -   C++ 重载，162
+    -   概述，83
+    -   用于 SDK，304–309
+    -   签名，229
+    -   栈指针调整，118–119
+    -   跟踪，526
+    -   类型，设置，129
+    -   取消定义，119
+-   函数数据显示，55
+-   函数列表生成器，282
+-   函数菜单，471
+-   函数窗口，56，60，66，82，175，443
+-   模糊测试技术，6
+
+## G
+
+-   G 快捷键，82，207
+-   g++ 编译器，GNU，86，156
+-   g++ 版本，163
+-   Gaobot 蠕虫，19
+-   Gas（GNU 汇编器），9
+-   gcc 编译器，GNU，86
+-   GCC 标签，219
+-   gdb（GNU 调试器），454，517
+-   GDB 配置对话框，572–573
+-   gdb 会话，569
+-   gdb_server，569，572–573
+-   gdbserver 组件，GNU 调试器，517
+-   GDL（Graph Description Language，图描述语言），176，193
+-   gdl.hpp，用于 API，292
+-   常规对话框，60，123
+-   通用寄存器视图，519–520
+-   通用寄存器窗口，520，525
+-   通用搜索，98
+-   生成序列名称选项，124
+-   生成签名，39
+-   get 前缀，262
+-   get byte 函数，304
+-   get first cref from 函数，309
+-   get first cref to 函数，309
+-   get first dref from 函数，309
+-   get first dref to 函数，309
+-   get frame 函数，306
+-   get frame_ret_size 函数，401
+-   get func 函数，306
+-   get func_name 函数，306
+-   get func_qty 函数，306
+-   get long 函数，304
+-   get next_func 函数，306
+-   get many_bytes 函数，304
+-   get member 函数，307
+-   get member_by_name 函数，307
+-   get name 函数，306
+-   get name_ea 函数，306
+-   get next_area 函数，310
+-   get next_cref_from 函数，309
+-   get next_cref_to 函数，309
+-   get next_dref_from 函数，309
+-   get next_dref_to 函数，309
+-   get original_byte 函数，304
+-   get original_long 函数，304
+-   get original_word 函数，304
+-   get original_XXX 函数，304
+-   get_reg_val 函数，538
+-   get_screen_ea 函数，305
+-   get_segm_by_name 函数，307
+-   get_segm_name 函数，308
+-   get_struc 函数，307
+-   get_struc_id 函数，307
+-   get_true_segm_name 函数，308
+-   get_word 函数，304
+-   GetArrayElement 函数，301
+-   GetBptAttr 函数，531
+-   GetBptEa 函数，531
+-   GetBptQty 函数，531
+-   GetCommandLine 函数，426–427
+-   GetCommandLineA 函数，552
+-   GetDebuggerEvent 函数，532–533，538，556
+-   GetDisasm 函数，270
+-   GetEntryPointQty 函数，275
+-   GetEnvironmentStrings 函数，427
+-   GetEnvVXX 函数，533–535
+-   GetFrameLvarSize 函数，490
+-   GetFrameRegsSize 函数，490
+-   getFuncAddr 函数，479
+-   GetFunctionAttr 函数，266，272
+-   GetFunctionFlags 函数，277
+-   GetFunctionName 函数，266
+-   GetInputFile 函数，275
+-   getline 函数，334
+-   getmargins 库函数，425
+-   GetMemberName 函数，482
+-   GetMemberOffset 函数，271
+-   GetMemberSize 函数，482–483
+-   GetMenu 函数，270
+-   GetModuleHandleA 函数，444
+-   GetOpnd 函数，270
+-   getn_area 函数，310
+-   getn_func 函数，306
+-   getnseg 函数，308
+-   getopcode.c 程序，493
+-   GetOperandValue 函数，270
+-   GetOpType 函数，270
+-   GetProcAddress 函数，445–446，448，468–469，550，552，554
+-   GetRegValue 函数，525，530
+-   getseg 函数，307，363
+-   GetStrucSize，271
+-   Gigapede，541
+-   gl_comm 变量，397
+-   全局（外部）符号，20
+-   全局数组，534
+-   全局偏移表（GOT），274，492，494–495
+-   全局持久数组，259
+-   全局变量，格式化为结构，149
+-   全局分配的数组，131–132
+-   全局分配的结构，137
+-   gnome-terminal，Gnome，193
+-   GNU 汇编器（Gas），9
+-   GNU binutils 工具套件，24
+-   GNU 编译器，86，136，156
+-   GNU 调试器（gdb），454，517
+-   GNU 链接器，404
+-   Go 按钮，45
+-   GOT（全局偏移表），274，492，494–495
+-   got 段，477–478，495
+-   goto 语句，502
+-   图组件，168
+-   Graph Description Language（GDL，图描述语言），176，193
+-   图模式，185
