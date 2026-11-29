@@ -1,0 +1,17 @@
+messages, respectively (SOAP documents embedded within HTTP messages are sometimes referred to as _SOAP messages_). SOAP 1.1 also specifies that a SOAPAction HTTP header field (described in Section 9.4) must be present in any HTTP request message carrying a SOAP document, although it is not required that a value be specified in this header field. If a value is specified, it must be either a syntactically valid URI or the empty string.
+
+# 9.6.6 Java Support for SOAP
+
+Java has support for creating and manipulating SOAP documents through SAAJ, the SOAP with Attachments API for Java™ technology. This API is included with JWSDP 1.3; you can browse the Javadoc documentation of the API by browsing to the docs/api folder of your JWSDP 1.3 installation directory. The `javax.xml.soap` package is a good starting point for learning about these capabilities. Given the description of the SOAP vocabulary and usage contained in this section, you should not have much difficulty in learning to use SAAJ if needed. But given how much can be done with higher-level technologies, it’s quite possible that you’ll never need to write code at the SOAP level. So I won’t go into the details of SAAJ here.
+
+# 9.7 Related Technologies
+
+There are many other technologies related to web services in addition to those discussed in this chapter. I’ll briefly mention a few of them here.
+
+First, I have chosen to cover web services as provided by JWSDP 1.3, because the focus of JWSDP is on web technologies. However, versions of the Sun J2EE™ platform can also be used to develop web services and include many features that would be useful in large-scale web-oriented systems. Another alternative for building Java web services is Apache Axis (http://ws.apache.org/axis/), an open-source implementation of JAX-RPC, which has its own collection of high-level web service creation tools. In addition, there are several commercial systems available for developing Java-based web applications and services. The IBM® WebSphere® and BEA® WebLogic® development platforms are two of the more popular such products at the time of this writing.
+
+Like JWSDK and the other Java-oriented technologies, Microsoft .NET allows developers to construct web services code using either high-level tools or lower-level APIs (or some combination). At a low level, APIs in the System.Web and System.Xml.NET namespaces provide the necessary communication and data manipulation facilities to create and read SOAP messages as well as communicate them via HTTP. At a higher level, the ASP.NET WebMethods framework provides tools for automatically generating a WSDL document and server-side SOAP serialization classes from, say, a C# class definition. On the client side, the .NET command-line tool `wsdl.exe` can be used much like `wscompile` to generate a proxy object and supporting data-related objects from a WSDL document.
+
+Web services can also be created using PHP as the underlying development platform. The PHP Extension and Application Repository (PEAR) (http://pear.php.net/) contains a SOAP package that provides both high-level web services tools—such as a method for parsing a WSDL and creating a proxy object—and a low-level SOAP API for PHP scripts.
+
+All of the technologies mentioned thus far are alternative implementations of concepts covered in this chapter. A concept not covered previously is that of a registry for web

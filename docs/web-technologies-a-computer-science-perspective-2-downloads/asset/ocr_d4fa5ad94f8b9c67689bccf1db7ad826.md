@@ -1,0 +1,9 @@
+have done with previous web applications, I simply placed a single WAR file in webapps to represent this application. This is why we created CurrencyConverter in a different directory.
+
+Once you have successfully followed these steps, start your Tomcat server if it isn't already running, and browse to http://localhost:8080/converter/currency/. If you see a page similar to the one shown in Figure 9.9, congratulations: you've created and installed your first web service! If not, you may need to use the Tomcat manager application to manually deploy your service (automatic deployment is an option that may or may not be enabled in your server). Manually deploying your web service is just like deploying a web application as described in Section 8.3.2, except that you type the name of the WAR file (converter.war) in the “War or Directory URL” text box rather than typing a base document directory name.
+
+Before moving on to writing a client for this web service, a final note. Unlike standard Java methods, in which objects are passed by reference, if a method in the service endpoint interface has a parameter that is an object, this object is in effect passed by value from the client to the server. Thus, anything that your server software does with such an object, including setting the values of public instance variables, will have no impact on the copy of the object on the client machine. This makes sense when you consider that the client’s parameter data is being converted to an XML document to be sent to the server. In any case, you should keep in mind when designing a web service that information can only be sent to the client via an operation’s return value and not through any object-valued parameters it may have.
+
+![](bbox=[0.085, 0.555, 0.915, 0.865])
+
+FIGURE 9.9 Status page for currency converter web service.

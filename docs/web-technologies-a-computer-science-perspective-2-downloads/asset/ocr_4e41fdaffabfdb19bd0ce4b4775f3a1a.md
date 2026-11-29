@@ -1,0 +1,15 @@
+# 3.12 References
+
+The primary reference for the material covered in this chapter is the CSS2 recommendation [W3C-CSS2-0], and I have also consulted a version of the CSS 2.1 candidate recommendation [W3C-CSS2-1] for guidance on which aspects of CSS2 seem most likely to find widespread support by browsers. The W3C home page for CSS, http://www.w3.org/Style/CSS/, contains links to all CSS recommendations as well as to CSS-related development software, books, tutorials, discussion groups, and other resources, including a CSS validator. Preliminary versions of CSS3 are also available at this site.
+
+As mentioned earlier in Section 3.3, versions of Internet Explorer prior to IE6 did not fully support even CSS1, and IE6 also does not follow the CSS recommendation unless you use an appropriate document type declaration in your HTML document. See http://msdn.microsoft.com/library/en-us/dn/ie60/html/cssenhancements.asp for information on CSS in pre-IE6 versions of Internet Explorer as well as for details of how to turn on CSS-compliance in IE6. http://www.mozilla.org/catalog/web-developer/css/ is Mozilla's documentation for CSS developers, which contains few details on Mozilla's support for CSS2 at the time of this writing (but see the next paragraph for other ways to learn about Mozilla's CSS support).
+
+Going forward, as new browsers continue to emerge and older browsers become more rare, you will want to periodically acquaint yourself with emerging browser CSS capabilities. A preliminary set of CSS2 tests (and other helpful CSS information compiled by Eric Meyer, who has written extensively about CSS) is currently available at http://www.meyerweb.com/eric/css/. Presumably, a final CSS2 suite will eventually be available at the W3C site (a CSS1 suite is already available there). You can run such tests on various browsers yourself or rely on the results of tests performed by others. For example, as I wrote this chapter, I referred to the results of tests run by Christopher Hester (http://www.designdetector.com/articles/CSS2TestsSuiteFailures.php) for information about CSS2 support (and lack thereof) in Mozilla and IE6. While this resource may or may not be up to date when you read this, a bit of Web searching for “CSS test suites” should provide the information you need.
+
+# Exercises
+
+3.1. Practice writing simple style rules. In the following exercises, make use of the following declarations (one per line): background-color: silver ; font-size: larger ; These will be referred to as “the background declaration” and “the text declaration,” respectively.
+
++   (a) Write CSS style rules that apply the background declaration to div elements and the text declaration to strong elements.
++   (b) Write a single style rule that applies both the background and text declarations to both p and em elements.
++   (c) Write a single style rule that applies the background declaration to HTML elements having a value of Nevada for their id attributes as well as to elements belonging to the shiny class.

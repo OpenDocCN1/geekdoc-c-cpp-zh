@@ -1,0 +1,7 @@
+# # Web Technologies
+
+A COMPUTER SCIENCE PERSPECTIVE
+
+![](bbox=[0.0, 0.24, 1.0, 0.88])
+
+JEFFREY C. JACKSON
