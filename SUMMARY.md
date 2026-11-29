@@ -2372,6 +2372,7 @@
 +   [JavaScript Promises 入门指南](docs/understanding-javascript-promises/README.md)
 +   [C 指针理解指南（第3版）](docs/understanding-pointers-in-c-3rd-ed/README.md)
 +   [Swift 入门指南：针对 C 和 C++ 程序员，尽可能少学习 Object-C，Swift 2](docs/understanding-swift-for-c-and-c-programmers-while-having-to-/README.md)
++   [Unity 5 从零到精通（中级）：Unity C# 编写你的第一个游戏分步指南（第3卷）](docs/unity-5-from-zero-to-proficiency-intermediate-a-step-by-step/README.md)
 +   [Unity 游戏教程：使用 C# 从零开始制作 4 个完整的 Unity 游戏，第 3 版](docs/unity-games-by-tutorials-make-4-complete-unity-games-from-sc/README.md)
 +   [通用代数：基础与选题 (Chapman & Hall 纯数学与应用数学系列)](docs/universal-algebra-fundamentals-and-selected-topics-chapman-h/README.md)
 +   [加拿大电力系统低碳转型的环境影响揭示：多区域随机优化驱动的投入产出模型](docs/unveiling-environmental-implications-of-canadian-electricity/README.md)

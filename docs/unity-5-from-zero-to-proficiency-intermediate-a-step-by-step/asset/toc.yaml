@@ -1,0 +1,35 @@
+level_changes:
+- line: 196
+  before: 2
+  after: 1
+- line: 1600
+  before: 2
+  after: 1
+- line: 2467
+  before: 2
+  after: 1
+- line: 2479
+  before: 3
+  after: 2
+- line: 2496
+  before: 3
+  after: 2
+- line: 3491
+  before: 2
+  after: 1
+- line: 4772
+  before: 2
+  after: 1
+- line: 4784
+  before: 3
+  after: 2
+- line: 4800
+  before: 3
+  after: 2
+- line: 6517
+  before: 2
+  after: 1
+- line: 7041
+  before: 2
+  after: 1
+text_changes: []
