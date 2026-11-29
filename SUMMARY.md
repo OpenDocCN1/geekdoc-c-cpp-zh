@@ -2301,6 +2301,7 @@
 +   [我们的互：大数据时代我们知得多却理解得更少](docs/the-internet-of-us-knowing-more-and-understanding-less-in-th/README.md)
 +   [iOS 6 开发者秘籍：[高级 iOS 6 开发者秘籍配套读；iOS 6、新 Objective-C 特性及更多]](docs/the-ios-6-developers-cookbook-companion-to-the-advanced-ios-/README.md)
 +   [Java EE 架构师手册（第二版）：如何成为成功的 Java EE 应用架构师](docs/the-java-ee-architects-handbook-second-edition-how-to-be-a-s/README.md)
++   [JavaScript 编程语言](docs/the-javascript-programming-language/README.md)
 +   [SQL 语言（第 2 版）](docs/the-language-of-sql-2nd-edition/README.md)
 +   [图书员编程语言入门指南：LITA 指南](docs/the-librarians-introduction-to-programming-languages-a-lita-/README.md)
 +   [Linux 编程接口：Linux 和 UNIX 系统编程手册](docs/the-linux-programming-interface-a-linux-und-unix-system-prog/README.md)
