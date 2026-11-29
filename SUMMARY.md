@@ -2351,6 +2351,7 @@
 +   [TIBCO 架构基础](docs/tibco-architecture-fundamentals-includes-index/README.md)
 +   [永恒之旅：穿越世界传奇之地的旅行](docs/timeless-journeys-travels-to-the-worlds-legendary-places/README.md)
 +   [C 语言编程技巧与窍门（第2版）](docs/tips-and-tricks-on-c-programming---2nd-e/README.md)
++   [并行和分布式计算专题：在本科课程中引入并发](docs/topics-in-parallel-and-distributed-computing-introducing-con/README.md)
 +   [C++ 入门指南](docs/tour-of-c-a/README.md)
 +   [C++ 入门指南 (C++ 深度解析系列)](docs/tour-of-c-a-c-in-depth-series/README.md)
 +   [结合软计算与统计学迈向高级数据分析](docs/towards-advanced-data-analysis-by-combining-soft-computing-a/README.md)

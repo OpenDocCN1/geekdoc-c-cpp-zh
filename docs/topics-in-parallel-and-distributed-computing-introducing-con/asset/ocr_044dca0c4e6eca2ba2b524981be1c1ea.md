@@ -1,0 +1,11 @@
+For the value of `finish`, the author used 2,000,000. Adopters of this module should choose a value that is appropriate for the machines with which they are working. The fastest version should take a measurable amount of time, and the sequential version should take at least a couple of seconds. Students are used to instant feedback from their programs and so are strongly motivated to speed this program up so they do not have to wait. (When this example has been used with larger values of `finish`, some students require reassurance that the initial program is correct because they thought it was in an infinite loop and killed it before completion.)
+
+# 4.2.3 STEP-BY-STEP PARALLELIZATION
+
+Now we step through the process of parallelizing this program. As described above, this is intended as a discovery process, either during a lecture or in a laboratory. Thus, the first versions are incorrect; subsequent versions correct the bugs and then tune the performance.
+
+# Creating multiple threads
+
+The first step is creating multiple threads. The main part of this is to move the `nextCand` loop shown in Figure 4.1 into a function for a thread to run. Each thread will run this function for a different range of candidate numbers. To do this, the thread function needs to know the endpoints of the range of candidate numbers to check. This is simplest in C++, where the endpoints can be passed as a pair of integer arguments. These arguments, along with the thread function, are passed to the constructor for `std::thread`. In C, thread functions take only a single argument, so the endpoints must be placed in a `struct`. A pointer to this `struct` is then passed to the `pthread_create` function, which creates a thread. In Java, threads are represented by `Thread` objects. The thread body is specified via a `Runnable` object passed to the constructor, and the range endpoints must be stored as attributes of the `Runnable` object.
+
+In all three implementations, the threads must be able to increase the count of primes found, which we store in a variable `pCount`. As a first cut toward updating `pCount`, we make it a shared variable which each thread increments as primes are found.3 Sketches of the code are shown in Figures 4.2 (C), 4.3 (C++), and 4.4 (Java).

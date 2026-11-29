@@ -1,0 +1,7 @@
+Here are three well-known, popular alternatives to shared memory. As is common in computer science, no option is “clearly better.” Different models are best suited to different problems, and any model can be abused to produce incorrect or unnecessarily complicated software. One can also build abstractions using one model on top of another model, or use multiple models in the same program. These are really different perspectives on how to describe parallel/concurrent programs.
+
+**Message passing** is the natural alternative to shared memory. In this model, we have explicit threads, but they do not share objects. To communicate, there is a separate notion of a *message*, which sends a copy of some data to its recipient. Since each thread has its own objects, we do not have to worry about other threads wrongly updating fields. But we do have to keep track of different copies of things being produced by messages. When processors are far apart, message passing is likely a more natural fit, just like when you send e-mail and a copy of the message is sent to the recipient. Here is a visual interpretation of message passing:
+
+![](bbox=[0.263, 0.386, 0.663, 0.803])
+
+**Dataflow** provides more structure than having “a bunch of threads that communicate with each other however they want.” Instead, the programmer uses primitives to create a DAG. A node in the graph performs some computation using inputs that arrive on its incoming edges. This data is provided by other nodes along their outgoing
