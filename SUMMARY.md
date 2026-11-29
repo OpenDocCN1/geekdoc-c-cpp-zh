@@ -2389,6 +2389,7 @@
 +   [Visual C# 2010 编程指南 第4版(1-29).pdf](docs/visual-c-2010-how-to-program-4th-edition1-29pdf/README.md)
 +   [Visual C# 2014 编程指南全球版](docs/visual-c-2014-how-to-program-global-edition/README.md)
 +   [青少年的 Visual C# 游戏编程](docs/visual-c-game-programming-for-teens-includes-index/README.md)
++   [Visual C# 编程指南（第六版）](docs/visual-c-how-to-program-global-edition-sixth-edition/README.md)
 +   [Visual C++.NET 开发者指南](docs/visual-c-rnet-developers-guide/README.md)
 +   [Visual Studio 2010 和 .NET 4 六合一：Visual Studio, .NET, ASP.NET, VB.NET, C# 和 F#](docs/visual-studio-2010-and-net-4-six-in-one-visual-studio-net-as/README.md)
 +   [Visual Studio Code：Web 开发者的端到端编辑与调试工具](docs/visual-studio-code-end-to-end-editing-and-debugging-tools-fo/README.md)

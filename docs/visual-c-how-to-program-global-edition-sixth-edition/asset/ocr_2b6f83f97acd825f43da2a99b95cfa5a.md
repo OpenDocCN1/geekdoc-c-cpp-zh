@@ -1,0 +1,45 @@
+> **Error-Prevention Tip 3.1**
+> 
+> When the compiler reports an error, the error may not be in the line indicated by the error message. First, check the line for which the error was reported. If that line does not contain syntax errors, check several preceding lines.
+
+Line 2
+
+```
+// Text-displaying app.
+```
+
+is a single-line comment that describes the purpose of the app.
+
+# 3.2.2 using Directive
+
+Line 3
+
+```
+using System;
+```
+
+is a using directive that tells the compiler where to look for a class that's used in this app. A great strength of Visual C# is its rich set of predefined classes that you can reuse rather than “reinventing the wheel.” These classes are organized under namespaces—named collections of related classes. Collectively, .NET’s predefined namespaces are known as .NET Framework Class Library. Each using directive identifies a namespace containing classes that a C# app should be able to use. The using directive in line 3 indicates that this example intends to use classes from the System namespace, which contains the predefined Console class (discussed shortly) used in line 10, and many other useful classes.
+
+> **Error-Prevention Tip 3.2**
+> 
+> Forgetting to include a using directive for a namespace that contains a class used in your app typically results in a compilation error, containing a message such as “The name ‘Console’ does not exist in the current context.” When this occurs, check that you provided the proper using directives and that the names in them are spelled correctly, including proper use of uppercase and lowercase letters. In the editor, when you hover over an error’s red squiggly line, Visual Studio displays a box containing the link “Show potential fixes.” If a using directive is missing, one potential fix shown is to add the using directive to your code—simply click that fix to have Visual Studio edit your code.
+
+For each new .NET class we use, we indicate the namespace in which it’s located. This information is important, because it helps you locate descriptions of each class in the .NET documentation. A Web-based version of this documentation can be found at
+
+```
+https://msdn.microsoft.com/library/w0x762c2
+```
+
+This can also be accessed via the Help menu. You can click the name of any .NET class or method, then press the F1 key to get more information. Finally, you can learn about the contents of a given namespace by going to
+
+```
+https://msdn.microsoft.com/namespace
+```
+
+So
+
+```
+https://msdn.microsoft.com/System
+```
+
+takes you to namespace System's documentation.

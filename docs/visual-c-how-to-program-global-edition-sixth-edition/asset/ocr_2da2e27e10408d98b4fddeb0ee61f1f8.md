@@ -1,0 +1,50 @@
+```
+new Employee("Ashley", "Green", 7600M),
+new Employee("Matthew", "Indigo", 3587.5M),
+new Employee("James", "Indigo", 4700.77M),
+new Employee("Luke", "Indigo", 6200M),
+new Employee("Jason", "Blue", 3200M),
+new Employee("Wendy", "Brown", 4236.4M);
+
+// display all employees
+Console.WriteLine("Original array:");
+foreach (var element in employees)
+{
+    Console.WriteLine(element);
+}
+
+// filter a range of salaries using && in a LINQ query
+var from4Kto6K =
+from e in employees
+where (e.MonthlySalary >= 4000M) && (e.MonthlySalary <= 6000M)
+select e;
+
+// display employees making between 4000 and 6000 per month
+Console.WriteLine("\nEmployees earning in the range" +
+    $"${4000:C}-{6000:C} per month:");
+foreach (var element in between4Kand6K)
+{
+    Console.WriteLine(element);
+}
+
+// order the employees by last name, then first name with LINQ
+var nameSorted =
+from e in employees
+orderby e.LastName, e.FirstName
+select e;
+
+// header
+Console.WriteLine("\nFirst employee when sorted by name:");
+// attempt to display the first result of the above LINQ query
+if (nameSorted.Any())
+    Console.WriteLine(nameSorted.First());
+else
+{
+    Console.WriteLine("not found");
+}
+
+// use LINQ to select employee last names
+var lastNames =
+from e in employees
+select e.LastName;
+```
