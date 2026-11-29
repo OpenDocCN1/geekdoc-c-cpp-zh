@@ -1,0 +1,503 @@
+level_changes:
+- line: 142
+  before: 2
+  after: 4
+- line: 214
+  before: 2
+  after: 4
+- line: 253
+  before: 2
+  after: 3
+- line: 271
+  before: 2
+  after: 3
+- line: 447
+  before: 2
+  after: 3
+- line: 528
+  before: 2
+  after: 4
+- line: 589
+  before: 2
+  after: 4
+- line: 651
+  before: 2
+  after: 3
+- line: 653
+  before: 2
+  after: 4
+- line: 703
+  before: 2
+  after: 4
+- line: 862
+  before: 2
+  after: 4
+- line: 907
+  before: 2
+  after: 4
+- line: 1015
+  before: 2
+  after: 4
+- line: 1046
+  before: 3
+  after: 4
+- line: 1081
+  before: 3
+  after: 4
+- line: 1156
+  before: 3
+  after: 4
+- line: 1176
+  before: 2
+  after: 3
+- line: 1178
+  before: 3
+  after: 4
+- line: 1604
+  before: 3
+  after: 4
+- line: 1669
+  before: 2
+  after: 3
+- line: 1842
+  before: 2
+  after: 3
+- line: 1991
+  before: 2
+  after: 3
+- line: 2013
+  before: 2
+  after: 4
+- line: 2042
+  before: 2
+  after: 4
+- line: 2058
+  before: 2
+  after: 4
+- line: 2116
+  before: 2
+  after: 3
+- line: 2167
+  before: 2
+  after: 3
+- line: 2219
+  before: 2
+  after: 3
+- line: 2251
+  before: 2
+  after: 3
+- line: 3284
+  before: 2
+  after: 3
+- line: 3325
+  before: 2
+  after: 3
+- line: 3537
+  before: 2
+  after: 3
+- line: 3857
+  before: 2
+  after: 3
+- line: 4086
+  before: 2
+  after: 3
+- line: 4307
+  before: 2
+  after: 3
+- line: 4645
+  before: 2
+  after: 3
+- line: 4868
+  before: 2
+  after: 3
+- line: 5810
+  before: 2
+  after: 3
+- line: 7047
+  before: 2
+  after: 3
+- line: 7745
+  before: 2
+  after: 3
+- line: 7788
+  before: 2
+  after: 3
+- line: 7901
+  before: 2
+  after: 3
+- line: 7995
+  before: 2
+  after: 4
+- line: 8110
+  before: 2
+  after: 3
+- line: 8148
+  before: 2
+  after: 3
+- line: 8289
+  before: 2
+  after: 3
+- line: 8349
+  before: 2
+  after: 4
+- line: 8376
+  before: 2
+  after: 4
+- line: 8401
+  before: 2
+  after: 4
+- line: 8419
+  before: 2
+  after: 4
+- line: 8429
+  before: 2
+  after: 3
+- line: 8613
+  before: 2
+  after: 3
+- line: 8709
+  before: 2
+  after: 3
+- line: 8861
+  before: 2
+  after: 3
+- line: 10688
+  before: 2
+  after: 3
+- line: 12029
+  before: 2
+  after: 3
+- line: 12195
+  before: 2
+  after: 3
+- line: 15062
+  before: 2
+  after: 3
+- line: 15290
+  before: 2
+  after: 3
+- line: 15311
+  before: 2
+  after: 3
+- line: 15577
+  before: 2
+  after: 3
+- line: 16042
+  before: 2
+  after: 4
+- line: 16149
+  before: 2
+  after: 3
+- line: 16576
+  before: 2
+  after: 4
+- line: 16954
+  before: 2
+  after: 3
+- line: 17167
+  before: 2
+  after: 3
+- line: 17654
+  before: 2
+  after: 4
+- line: 17695
+  before: 2
+  after: 4
+- line: 18137
+  before: 2
+  after: 3
+- line: 18330
+  before: 2
+  after: 3
+- line: 18540
+  before: 2
+  after: 4
+- line: 18570
+  before: 2
+  after: 4
+- line: 18631
+  before: 2
+  after: 4
+- line: 18800
+  before: 2
+  after: 4
+- line: 19209
+  before: 2
+  after: 3
+- line: 19418
+  before: 2
+  after: 3
+- line: 19625
+  before: 2
+  after: 3
+- line: 19958
+  before: 2
+  after: 4
+- line: 20034
+  before: 2
+  after: 4
+- line: 20221
+  before: 2
+  after: 4
+- line: 20344
+  before: 2
+  after: 3
+- line: 20500
+  before: 2
+  after: 4
+- line: 20555
+  before: 2
+  after: 4
+- line: 20731
+  before: 2
+  after: 4
+- line: 21103
+  before: 2
+  after: 3
+- line: 21142
+  before: 2
+  after: 4
+- line: 21253
+  before: 2
+  after: 4
+- line: 21409
+  before: 2
+  after: 4
+- line: 21720
+  before: 2
+  after: 4
+- line: 22092
+  before: 2
+  after: 4
+- line: 22421
+  before: 2
+  after: 3
+- line: 22455
+  before: 3
+  after: 4
+- line: 22524
+  before: 2
+  after: 4
+- line: 22623
+  before: 2
+  after: 4
+- line: 22643
+  before: 2
+  after: 3
+- line: 22645
+  before: 2
+  after: 4
+- line: 22679
+  before: 2
+  after: 4
+- line: 23553
+  before: 2
+  after: 3
+- line: 23603
+  before: 2
+  after: 3
+- line: 24111
+  before: 2
+  after: 3
+- line: 24714
+  before: 2
+  after: 3
+- line: 24966
+  before: 2
+  after: 3
+- line: 25140
+  before: 2
+  after: 3
+- line: 25657
+  before: 2
+  after: 3
+- line: 25699
+  before: 2
+  after: 3
+- line: 25736
+  before: 2
+  after: 3
+- line: 25750
+  before: 2
+  after: 3
+- line: 25794
+  before: 2
+  after: 3
+- line: 25844
+  before: 2
+  after: 3
+- line: 25848
+  before: 2
+  after: 3
+- line: 25854
+  before: 2
+  after: 3
+- line: 25908
+  before: 2
+  after: 3
+- line: 26240
+  before: 2
+  after: 3
+- line: 26252
+  before: 2
+  after: 3
+- line: 26270
+  before: 2
+  after: 3
+- line: 26305
+  before: 2
+  after: 3
+- line: 26309
+  before: 2
+  after: 3
+text_changes:
+- line: 3823
+  before: 4.5.5 Mouse Moving
+  after: 4.5.5 鼠标移动
+- line: 3857
+  before: 4.6 Anytime Messages
+  after: 4.6 随时消息
+- line: 3861
+  before: 4.6.1 Introduction
+  after: 4.6.1 简介
+- line: 3897
+  before: 4.6.2 Sending Messages
+  after: 4.6.2 发送消息
+- line: 3917
+  before: 'Practical Learning: Sending Messages'
+  after: 实践学习：发送消息
+- line: 3939
+  before: 'Chapter 5: The Document/View Architecture'
+  after: 第 5 章：文档/视图架构
+- line: 3954
+  before: 5.1 Overview of the Document/View Architecture
+  after: 5.1 文档/视图架构概述
+- line: 3958
+  before: 5.1.1 Introduction
+  after: 5.1.1 简介
+- line: 3970
+  before: 5.1.2 The View
+  after: 5.1.2 视图
+- line: 3982
+  before: 5.1.3 The Document
+  after: 5.1.3 文档
+- line: 3994
+  before: 5.1.4 The Frame
+  after: 5.1.4 框架
+- line: 4006
+  before: 5.1.5 The Document/View Approach
+  after: 5.1.5 文档/视图方法
+- line: 6133
+  before: 实用学习：加载位图
+  after: 实践学习：加载位图
+- line: 11060
+  before: 实用学习：禁用控件
+  after: 实践学习：禁用控件
+- line: 11109
+  before: 实用学习：为控件添加边框
+  after: 实践学习：为控件添加边框
+- line: 11213
+  before: 实用学习：右对齐文本
+  after: 实践学习：右对齐文本
+- line: 11279
+  before: 实用学习：扩展控件的边框
+  after: 实践学习：扩展控件的边框
+- line: 11476
+  before: 实用学习：完成控件
+  after: 实践学习：完成控件
+- line: 11509
+  before: 实用学习：创建应用程序
+  after: 实践学习：创建应用程序
+- line: 11563
+  before: 实用学习：创建对话框
+  after: 实践学习：创建对话框
+- line: 11609
+  before: 实用学习：设置对话框尺寸
+  after: 实践学习：设置对话框尺寸
+- line: 12156
+  before: 实用学习：向现有应用程序添加对话框
+  after: 实践学习：向现有应用程序添加对话框
+- line: 12232
+  before: 实用学习：创建属性页
+  after: 实践学习：创建属性页
+- line: 13318
+  before: 实用学习：调整控件大小
+  after: 实践学习：调整控件大小
+- line: 13354
+  before: 实用学习：移动控件
+  after: 实践学习：移动控件
+- line: 13375
+  before: 实用学习：控制制表顺序
+  after: 实践学习：控制制表顺序
+- line: 13403
+  before: 实用学习：介绍控件变量
+  after: 实践学习：介绍控件变量
+- line: 15679
+  before: 实用学习：操作属性表按钮
+  after: 实践学习：操作属性表按钮
+- line: 16576
+  before: 实用学习：创建编辑框
+  after: 实践学习：创建编辑框
+- line: 16819
+  before: 实用学习：配置编辑框
+  after: 实践学习：配置编辑框
+- line: 18246
+  before: 实用学习：使用 UpDown 控件
+  after: 实践学习：使用 UpDown 控件
+- line: 18288
+  before: 实用学习：配置 UpDown 控件
+  after: 实践学习：配置 UpDown 控件
+- line: 18346
+  before: 实用学习：介绍滑块
+  after: 实践学习：介绍滑块
+- line: 20399
+  before: 实用学习：介绍单选按钮
+  after: 实践学习：介绍单选按钮
+- line: 20458
+  before: 实用学习：创建单选按钮
+  after: 实践学习：创建单选按钮
+- line: 16042
+  before: 15.5.2 Wizard Buttons
+  after: 15.5.2 向导按钮
+- line: 16103
+  before: 'Practical Learning: Implementing Wizard Buttons'
+  after: 实践学习：实现向导按钮
+- line: 16149
+  before: 15.6 Bitmap Buttons
+  after: 15.6 位图按钮
+- line: 23967
+  before: 21.3.5 Views Transition
+  after: 21.3.5 视图转换
+- line: 24017
+  before: 21.3.6 List Control and Icons
+  after: 21.3.6 列表控件和图标
+- line: 8856
+  before: 'Chapter 10: Characteristics of a Window''s Frame'
+  after: 第 10 章：窗口框架特征
+- line: 8861
+  before: 10.1 Introduction to Win32 Library
+  after: 10.1 Win32 库简介
+- line: 8863
+  before: 10.1.1 Overview
+  after: 10.1.1 概述
+- line: 8880
+  before: 'Practical Learning: Exploring the Win32 Library'
+  after: 实践学习：探索 Win32 库
+- line: 9652
+  before: 'Practical Learning: Naming a Window Class'
+  after: 实践学习：命名窗口类
+- line: 9686
+  before: 10.2.3 The Window Name
+  after: 10.2.3 窗口名称
+- line: 9720
+  before: 'Practical Learning: Setting the Window Name'
+  after: 实践学习：设置窗口名称
+- line: 9755
+  before: 10.2.4 Windows Styles
+  after: 10.2.4 窗口样式
+- line: 9786
+  before: 'Practical Learning: Creating an Overlapped Window'
+  after: 实践学习：创建重叠窗口
+- line: 9808
+  before: 10.2.5 Window's Location and Size
+  after: 10.2.5 窗口位置和大小

@@ -2389,6 +2389,7 @@
 +   [Visual C# 2010 编程指南 第4版(1-29).pdf](docs/visual-c-2010-how-to-program-4th-edition1-29pdf/README.md)
 +   [Visual C# 2012 秘籍 [500 即用解决方案；语言、技术、OOP、GUI 和 Web 编程；开发 Windows 应用商店应用]](docs/visual-c-2012---kochbuch-500-sofort-einsatzbereite-lösungen-/README.md)
 +   [Visual C# 2014 编程指南全球版](docs/visual-c-2014-how-to-program-global-edition/README.md)
++   [Visual C++ 与 MFC 编程](docs/visual-c-and-mfc-programming/README.md)
 +   [青少年的 Visual C# 游戏编程](docs/visual-c-game-programming-for-teens-includes-index/README.md)
 +   [Visual C# 编程指南（第六版）](docs/visual-c-how-to-program-global-edition-sixth-edition/README.md)
 +   [Visual C++.NET 开发者指南](docs/visual-c-rnet-developers-guide/README.md)
