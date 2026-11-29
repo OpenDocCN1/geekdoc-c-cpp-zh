@@ -1,0 +1,53 @@
+level_changes:
+- line: 429
+  before: 2
+  after: 3
+- line: 1380
+  before: 2
+  after: 3
+- line: 1396
+  before: 2
+  after: 3
+- line: 1444
+  before: 2
+  after: 3
+- line: 7832
+  before: 2
+  after: 3
+- line: 8771
+  before: 2
+  after: 3
+- line: 8831
+  before: 2
+  after: 3
+- line: 9980
+  before: 2
+  after: 3
+- line: 10477
+  before: 2
+  after: 3
+- line: 10606
+  before: 2
+  after: 3
+- line: 10916
+  before: 2
+  after: 3
+- line: 10920
+  before: 2
+  after: 3
+text_changes:
+- line: 3779
+  before: 我无法在测试架中运行此方法
+  after: 我无法在测试框架中运行此方法
+- line: 5673
+  before: JUnit的架构是什么？
+  after: JUnit的框架是什么？
+- line: 6479
+  before: '启发法 #2：寻找隐藏的方法'
+  after: '启发式 #2：寻找隐藏的方法'
+- line: 6491
+  before: '启发法 #3：寻找可能改变的决策'
+  after: '启发式 #3：寻找可能改变的决策'
+- line: 6499
+  before: '启发法 #4：寻找内部关系'
+  after: '启发式 #4：寻找内部关系'

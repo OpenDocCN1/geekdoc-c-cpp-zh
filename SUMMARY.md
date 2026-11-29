@@ -2417,6 +2417,7 @@
 +   [渗透测试中的无线侦察](docs/wireless-reconnaissance-in-penetration-testing-c/README.md)
 +   [工作 祈祷 代码：当工作在硅谷成为宗教](docs/work-pray-code-when-work-becomes-religion-in-silicon-valley/README.md)
 +   [C++ 语言标准 N4788 工作草案](docs/working-draft-standard-for-programming-language-c-n4788/README.md)
++   [遗留代码 高效工作 第一版](docs/working-effectively-with-legacy-code-first-edition/README.md)
 +   [WPF 程序员参考指南：CA 2010 和 .NET 4 的 Windows Presentation Foundation](docs/wpf-programmers-reference-windows-presentation-foundation-wi/README.md)
 +   [编写 C 编译器：从零构建真实的编程语言指南](docs/writing-a-c-compiler-build-a-real-programming-language-from-/README.md)
 +   [编写有效的业务规则：实用方法指南](docs/writing-effective-business-rules-a-practical-method/README.md)
