@@ -1,0 +1,7 @@
+# # THE COMPUTER BOYS TAKE OVER
+
+# ## COMPUTERS, PROGRAMMERS, AND THE POLITICS OF TECHNICAL EXPERTISE
+
+# ### NATHAN ENSMENGER
+
+Like all great social and technological developments, the “computer revolution” of the twentieth century didn’t just happen. People—not impersonal processes—made it happen. In The Computer Boys Take Over, Nathan Ensmenger describes the emergence of the technical specialists—computer programmers, systems analysts, and data processing managers—who helped transform the electronic digital computer from a scientific curiosity into the most powerful and ubiquitous technology of the modern era. They did so not as inventors from the traditional mold, but as the developers of the “software” (broadly defined to include programs, procedures, and practices) that integrated the novel technology of electronic computing into existing social, political, and technological networks. As mediators between the technical system (the computer) and its social environment (existing structures and practices), these specialists became a focus for opposition to the use of new information technologies. To many of their contemporaries, it seemed the “computer boys” were taking over, not just in the corporate setting, but also in government, politics, and society in general. Ensmenger follows the rise of the computer boys as they struggled to establish a role for themselves within traditional

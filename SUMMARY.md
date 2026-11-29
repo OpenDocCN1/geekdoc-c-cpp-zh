@@ -2270,6 +2270,7 @@
 +   [Python 与 C++ 完全手册 - 第 9 版 2022](docs/the-complete-python-c-manual---9th-edition-2022/README.md)
 +   [Python 与 C++ 完全手册 - 2020年10月](docs/the-complete-python-c-manual---october-2020/README.md)
 +   [软件开发人员职业指南：如何学习下一门编程语言、攻克编程面试并获得梦想的编程工作](docs/the-complete-software-developers-career-guide-how-to-learn-y/README.md)
++   [计算机男孩接管：计算机、程序员与技术专业知识政治（计算史）](docs/the-computer-boys-take-over-computers-programmers-and-the-po/README.md)
 +   [算法宪法：真值校验、编程与公式化（深度技术）](docs/the-constitution-of-algorithms-ground-truthing-programming-f/README.md)
 +   [iOS 6 核心开发者秘籍 (第4版) (开发者库)](docs/the-core-ios-6-developers-cookbook-4th-edition-developers-li/README.md)
 +   [iOS 6 核心开发者秘籍：程序员核心食方 (开发者库)](docs/the-core-ios-6-developers-cookbook-core-recipes-for-programm/README.md)

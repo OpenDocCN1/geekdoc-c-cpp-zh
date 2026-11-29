@@ -1,0 +1,13 @@
+help-wanted fare. Promising the usual “exciting new jobs” in a “new and dynamic field,” they sought out candidates for a series of positions in programming research. That particularly promising candidates might be those who “enjoy algebra, geometry and other logical operations” was also not remarkable, given the context. What caught the eye of the “Talk of the Town” columnists, however, was the curious addition of an appeal to candidates who enjoyed “musical composition and arrangement,” liked “chess, bridge or anagrams,” or simply possessed “a lively imagination.”² Struck by the incongruity between these seemingly different pools of potential applicants, one technical and the other artistic, the columnists themselves “made bold to apply” to the IBM manager in charge of programmer recruitment. “Not that we wanted a programming job, we told him; we just wondered if anyone else did.”³
+
+The IBM manager they spoke to was Robert W. Bemer, a “fast-talking, sandy-haired man of about thirty-five,” who by virtue of his eight-years experience was already considered, in the fast-paced world of electronic computing, “an old man with a long beard.” It was from Bemer that they learned of the fifteen thousand existing computer programmers. An experienced programmer himself, Bemer nevertheless confessed astonishment at the unforeseen explosion into being of a programming profession, which even to him seemed to have “happened overnight.” And for the immediate future, at least, it appeared inevitable
+
+# Are YOU the man to command electronic giants?
+
+From the most recent advance of electronic digital computers has come a demand for men who can perform logical operations on these giant computers, to perform logical operations for a variety of tasks in business, science and government. The men who can do this are called programmers. Because there is a new and dynamic field, there are no rigid qualifications. Do you enjoy algebra, geometry or other logical operations? Do you like to play chess or bridge? Do you have an orderly mind that enjoys each new problem as a challenge? ... finally, do you have a lively imagination?
+
+If you do, you can qualify. You will receive training, at full pay, in one of the world's most advanced laboratories... International Business Machines Corporation, Data Processing Machines Division, Dept. 205, International Business Machines Corp., Research Laboratory, Poughkeepsie, N. Y.
+
+![](bbox=[0.25, 0.84, 0.5, 0.89])
+
+Figure 3.1 IBM Advertisement, New York Times, May 31, 1969.
