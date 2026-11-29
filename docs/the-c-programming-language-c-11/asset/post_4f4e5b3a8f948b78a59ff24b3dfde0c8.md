@@ -1,0 +1,434 @@
+
+- atan2() 1163
+  - valarray 1170
+- atoi()
+  - and destructor 444
+  - and exception 352
+- atomic operation 1196, 1198
+- atomic type 1200
+- <atomic> 865
+- atomic_exchange_weak() 1204
+- atomic_flag
+  - ATOMIC_FLAG_INIT 1205
+  - clear() 1205
+  - constructor 1205
+  - ATOMIC_FLAG_INIT 1205
+- atomic_init() atomic_flag 1205
+- atomic_init() 1204
+- atomic_is_lock_free() 1204
+- atomic_load() 1204
+- atomic_signal_fence() 1206
+- atomic_store() 1204
+- atomic_thread_fence() 1204
+- atomic<T>
+  - [=] 1203
+  - == 1203
+  - = 1200
+  - != 1203
+  - -- 1203
+  - ++ 1203
+  - += 1203
+  - &= 1203
+- compare_exchange_strong() 1200
+- compare_exchange_weak() 1200
+- constructor 1200
+- exchange() 1200
+- fetch_add() 1203
+- fetch_and() 1203
+- fetch_or() 1203
+- fetch_sub() 1203
+- fetch_xor() 1203
+- is_lock_free() 1200
+- load() 1200
+- store() 1200
+- AT&T Bell Laboratories 25
+- atoi 1018
+- attribute 314
+- auto 163
+  - = 42
+  - [1] 289
+- decltype 163
+- use of 160, 163
+- automatic
+  - object 167
+  - storage 167
+- auto_ptr deprecated 1270
+- avoiding data race 1197
+- awk, regex 1057
+
+- axiom 713
+- B
+- b, backspace 143
+- b, file mode 1254
+- \B, regex 1055
+- b, regex 1055
+- back()
+  - container 900
+  - of queue 922
+  - string 1041
+- back_inserter() 103, 963
+- back_insert_iterator() 963
+- backslash \ 413
+- back_inserter() 393
+- bad_alloc 283
+  - new throws 868
+- bad_cast 1119
+  - dynamic_cast throws 868
+- bad_typeid throws 868
+- basic
+  - and derived class 66
+  - and class destructor 486
+  - class 578-579
+  - class, abstract 598
+  - class, access control and 605
+  - class lookup 756
+  - class, override from virtual 638
+  - class, pure virtual 581
+  - class, repeated 630
+  - class, template 756
+  - class, virtual 632
+  - conversion derived to 580
+  - copy of 409
+  - copy of virtual 510
+  - initializer 502
+  - layout, virtual 633
+  - optimization, empty 804
+  - private 693
+  - protected 605, 618
+  - replicated vs virtual 636
+  - type 153
+- Basic example 813
+- basic
+  - guarantee 353
+  - guarantees, standard library 868
+  - ios_base failure 4
+- basic_regex 1057
+- basic_regex 1056-1057
+- basic_string 1036
+  - contiguously 887
+- basic_stringstream 1044
+- basic_string<char>, string 887
+- basic_string<char16_t>, u16string 887
+
+- basic_string<charT>, string 887
+- basic_string<wchar_t>, wstring 887
+- before() 483
+- begin 90, 831, 954
+  - begin iterator 899
+  - match_results 1060
+  - nonmember 964
+  - string 1044
+  - valarray 1170
+- basic_streambuf 920
+- beginner, book for 37
+- behavior, undefined 136
+- Bell Laboratories, AT&T 25
+- benchmark example 721
+- Bernoulli distribution 1187
+- bernoulli_distribution 1187
+- Bessel 1164
+- beta() 1164
+- bidirectional iterator 32
+- bidirectional_iterator_tag 955
+- Bidirectional_iterator_tag 716
+- bidirectional_iterator_tag 956
+- big-O notation 894
+- binder 949
+- binary_search() 530
+- bind() 967
+  - and overloading 968
+- bind1st() deprecated 967
+- binders 967
+- binding 967
+  - name 746
+  - strength, operator 257
+- binomial_distribution 1187
+- bit
+  - field and bitwise logical operators 275
+  - fields and concurrency 1194
+  - order, bisel 978
+  - operator, vector<bool> 982
+  - pattern 145
+  - position 978
+  - reference 978
+  - set 978
+- bitand 258
+- bit_and 266
+- bit field 213
+- ::bitset 977
+- promotion 267
+- bit_or 966
+- bitxor 258
+- bits
+  - in char 1161
+  - in float 1161
+  - in int 1161
+- bitset 887, 977
+  - ~ 979
+  - << 979
+  - & 979
+  - <= 979
+  - [] 979
+  - &= 979
+  - |= 980
+  - >> 979
+  - >= 979
+  - == 979
+  - = 979
+  - | 980
+  - bits 980
+  - and bit-field 977
+  - and enum 977
+  - and set 977
+  - and vector<bool> 977
+  - any() 980
+  - binder 978
+  - constructor 978
+  - count() 980
+  - flip() 979
+  - hash of 915, 980
+  - iterator 979
+  - none() 980
+  - operation 979
+  - output 979
+  - reset() 979
+  - set() 979
+  - size() 980
+  - test() 980
+  - throws invalid_argument 868
+  - throwing out-of-range 868
+  - throws overflow_error 868
+  - to_string() 980
+  - to_ulong() 980
+  - to_ullong() 980
+- bitset 863
+- bitwise
+  - and operator 274
+  - complement operator 274
+  - exclusive or operator 274
+  - logical operators 274
+  - logical operators, bit field 275
+  - or operator 274
+- bit_xor 966
+- bitxor 1054
+- BLAS 1172
+- Blixe, Karen 2
+- block 227, 1210
+  - {} 157
+  - as function body, try 98, 371
+  - body 35, 344
+  - function 39, 307
+  - loop 233
+
+- book
+  - for beginner 37
+  - organization of 4
+  - structure of 4
+- _Bool 1278
+- bool 40, 139
+  - conversion to 269
+  - encode_code 875
+  - hash 915
+  - nullptr 140
+  - promotion 267
+  - shared_ptr conversion to 992
+  - unique_lock 1227
+  - uninitialized 987
+- bottom-up construction 486
+- branch, declaration on 229
+- break 231, 236, 244, 252
+  - case and 230
+  - goto and 252
+- broken_promise 883
+- bucket
+  - local 919
+  - unordered_map 920
+- bucket(), unordered_map 920
+- bucket_count(), unordered_map 920
+- bucket_size(), unordered_map 920
+- buffer memory 1005
+- Buffer 665, 724
+- buffer
+  - array, T[n] 887
+  - feature vs. technique 17
+  - type 47, 139
+  - type, constructor for 301, 494
+  - type, move of 516
+  - type, user-defined operator and 532
+- by value, return 517
+- byname facet 1124
+- byte 150
+
+- function call, difference from 1274
+- function definition, difference from 1274
+- lambda 416
+- initialization goto, difference from 1276
+- int implicit conversion from 1272
+- jump past initialization, difference from 1276
+- linkage to 428
+- locale 1114
+- message from 1275
+- programmer 19
+- sizeof, difference from 1273
+- struct name, difference from 1276
+- struct scope, difference from 1273, 1276
+- variable, difference from 1275
+- with Classes 22
+- with Classes language features 23
+- with Classes standard library 25
+- C# 20
+- c file 425
+- C file 425
+- %+ format 1256
+- C++
+  - and embedded systems 31
+  - and infrastructure 10, 30
+  - and libraries 31
+  - and operating systems 30
+  - and science 31
+  - and Web 30
+  - ANSI 25
+  - C and 9, 19
+  - compatibility, C and 1271
+  - design aims 12
+  - detail 9
+  - earliest 12
+  - feature summary 1277
+  - general-purpose language 9
+  - history 9
+  - ideal 1
+  - ISO 25, 135
+  - large program and 16
+  - learning 17, 1271
+  - learning C and 18
+  - memory 23
+  - programmer 19
+  - pronunciation 23
+  - pure 8
+  - standardization 25
+  - teaching 17
+  - timeline 22
+  - tour of 37
+  - use of 9, 30
+- C++-style backward support, C-style vs. 1192
+- C++0x 25
+- C++0x, C++11 23, 27
+- C++11 27
+  - aims 27
+
+## 1292 Index
+
+- C++0x 23, 27
+- C++98 28
+  - facilities, use of 8
+  - language features 28
+  - standard library 29
+- C++98 25
+- C++11 28
+  - language features 26
+  - standard library 26
+- C11 1271
+- C89 and C99
+  - 14, 1271
+- C99, C89 and
+  - 14, 1271
+- cache memory 1193
+- cache example 462
+- calculator example 242, 399–400, 431
+- call
+  - `()` function 315
+  - by reference 191, 316
+  - by value 316
+  - function 315
+  - of constructor 487
+  - of destructor 487
+  - of destructor, explicit 285
+  - operator `()` 80, 550
+- callback 290, 615, 971
+- callC() example 350
+- call_from_C() example 350
+- call_once() 403
+  - once_flag 1230
+- can't use system_error 868
+- exception 349
+- capacity() 898
+- container 898
+  - string 1040
+- capture
+  - and argument 295
+  - lambda 293
+- list 81
+  - list, lambda 293
+- cargo return 143
+- [[carries_dependency]] 1200
+- CAS, compare-and-swap 1202
+- case, declaration in 232
+- case and break 230
+- <cassert> 864
+- assert() 873
+- cast
+  - C-style 302
+  - deprecated C-style 1271
+  - function-style 303
+  - named 301
+- catalog, message 1149
+- catch all 369
+- catch 367
+  - all 370
+- clause 55, 344
+- every exception 98
+- throw and 344
+- catch(...) 98
+- category, facet 1124–1125
+- category, facet 1113
+- cauchy_distribution 1188
+- cbegin()
+  - iterator 899
+  - match_results 1060
+  - string 1044
+  - unordered_map 920
+- .cc file 425
+- <complex> 866
+- <cstdint> 864, 1034
+- ceil() 1163
+- cend()
+  - iterator 899
+  - match_results 1060
+  - string 1044
+  - unordered_map 920
+- centi 1018
+- cerr 91
+- <cerrno> 864
+- POSIX 880
+- <cfloat> floating-point environment 866
+- <cfloat> 865, 1163
+- change, incremental 1179
+- char 40, 140, 144, 150
+  - bits in 1161
+  - character type 141
+  - range of 141
+  - signed 140, 142
+  - sizeof 150
+- char*, specialization of 736
+- char, unsigned 140, 142
+- char16_t 140
+- char32_t 140
+- character
+  - $ 155
+  - \escape 143
+  - `%` format 1255
+  - underscore 155
+- classification 1033, 1142, 1154
+- code conversion 1146
+- encoding, multibyte 1146
+- in name 155
+- integer value 141
+- literal 143
+- mask 1142
+- name, universal 144
+- name, U, universal 179
+- promotion 267
+- representation, converting 1146
+- set 137
+- set, ASCII 143
+- set, large 144

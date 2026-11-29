@@ -1,0 +1,443 @@
+
+
+- operator new 和 556
+- size()
+- array 976
+- bitset 980
+- container 989
+- forward_list 907
+- match_results 1060
+- string 1040
+- valarray 1169
+- size_t 40, 149
+- sized 813
+- sizeof
+  - char 150
+  - 与 C 的差异 1273
+  - double 150
+  - enum 223
+  - enum class 222
+  - float 150
+  - int 150
+  - long 150
+  - long double 150
+  - long long 150
+  - short 259
+  - sizeof 150
+  - sizeof() 124
+  - size_t 83, 150, 259, 865
+- size_type 896
+- sleep 210
+- sleep_for(), this_thread 1217
+- sleep_until(), this_thread 1217
+- slice
+  - slice, 泛化 175
+  - slice, Mask 172
+  - slice_array 833, 841, 846
+  - slice_array 1174
+  - Slice_iter 示例 1173
+- slicing 513
+  - 赋值和 513
+  - 初始化和 513
+- smallest int 1161
+- 智能指针 112, 552, 554
+- smatch 1060
+- sort, 稳定 1043
+- sort() 102, 942
+  - Container 124
+  - Estd 411
+  - 示例 973, 333, 684
+  - list 907
+  - sort() 948
+- 源
+  - 代码, 模板 695
+  - 文件 419
+- 空间, 节省 213
+- 空间, regex 1054
+- 特殊
+  - 字符 143
+  - 函数, 数学 1164
+- 运算符 549
+  - 特例化 742
+  - <=> 882
+  - 和 char* 736
+  - 和 重载 737-738
+  - 和 void* 730
+  - 完整 731
+  - 常量 735
+  - explicit 692
+  - 函数 736
+  - 生成 742
+  - hash 915
+  - 实现 733, 734
+  - iostream 733
+  - 命名空间和 736
+  - 顺序 736
+  - 部分 732
+  - 模式 722
+  - 模板 721, 71, 730
+  - 使用 743
+  - 用户 742
+  - 用户定义 730
+  - 特例化, 更多 736
+- 特例化
+  - 部分 708
+  - throw 367
+- 特例化, 更多 53
+- splice(), list 907
+- splice, after(), forward_list 908
+- split() 示例 394
+- sqrt() 1163
+- valarray 1170
+- srand() 189
+- sregex_iterator 1067
+- sregex_token_iterator 1068
+- <sstream> 254, 864
+- 稳定排序 947
+- stable_partition 940
+- stable_sort() 942
+- 栈
+  - 分配, delete 525
+  - 来自 167
+  - 操作 900
+  - Tuple 和 804
+  - 展开 364, 865
+- 栈 887
+  - 实现 920, 922
+  - 溢出 922
+  - pop() 的 920
+  - push() 的 920
+  - top() 的 920
+  - 下溢出 922
+- <stack> 863
+- 标准
+  - 货币符号 1136
+  - facet 1124
+  - 保证 135
+  - 头文件必须包含 866
+  - 类内 424
+  - ISO 135
+  - 布局类型 211
+  - 库 6, 88, 111, 416
+  - 库, 添加到 866
+  - 库算法 109
+  - 库容器 868
+  - 库, 带类的 C 29
+  - 库, C++-11 29
+  - 库, C++-98 26
+  - 库容器 101
+  - 库设计 861
+  - 库设施 860-861
+  - 库异常 868
+  - 库设施 88, 860
+  - 库头文件 89, 428, 863
+  - 库 ISO 38
+  - 库组织 863
+  - 库资源泄漏 868
+  - 库 std 89, 863
+  - 数学函数 1163
+  - 指针 267
+  - 与自制相比 859
+- 标准化, C++ 25
+- 启动, 程序 441
+- 启动/停止 483
+- start()
+  - 不可变 512
+  - lambda 296
+  - 移动后 507
+  - std:: 111
+  - 有效 353
+  - 值和 510
+- 语句 225
+  - break 表达式 252
+  - break 227
+  - 复合 252
+  - 受控 233
+  - 声明 227
+  - do 236, 250
+  - 空 226
+  - for 45, 235
+  - goto 237
+  - if 43, 228
+  - 迭代 233
+  - 循环 252
+  - 范围 for 45, 233, 965
+  - 作用域 157
+  - 选择 228
+  - switch 226
+  - switch 43, 230
+  - while 44, 236
+- state_type
+- char_traits 1035
+- mbstate_t 1035
+- 静态
+  - 对象 161
+  - 存储 167
+  - 类型检查 13
+- 静态 423
+  - 函数 307
+  - 局部 314
+  - 成员 467, 557
+  - 成员函数 467, 571
+  - 成员初始化 506
+  - 成员模板 676
+  - 成员, 数据 314
+- static_assert 131, 360
+  - 和 概念 709
+  - 断言 57
+  - static_assert() 873
+- static_cast 298, 301, 334
+  - 和 move() 194
+- std 39
+  - 命名空间 89
+  - 标准库 89, 863
+- <stdarg.h> 322, 865
+- <stdlib.h> 1278
+- STDC 340
+- STDC_HOSTED 340
+- STDC_MBTOWC_NEQ_WC 340
+- STDCPP_STRICT_POINTER_SAFETY 340
+- STDCPP_THREADS 340
+- <stddef.h> 865
+- <stdint.h> 864
+- <stdlib.h> 416, 428, 864
+- <stdlib.h> 863-865, 1164
+- steady_clock 1016
+- STL 26
+  - 算法 927
+  - 迭代器 954
+  - 序列 954
+- stod(), string 1042
+- stold(), string 1042
+- Storable 示例 632
+- Storable 632
+- 存储 167
+  - 自动 167
+  - 类 167
+  - 自由 167
+  - raii 1065
+  - 静态 167
+  - 临时 167
+- 存储
+  - 动态 63
+- free 63, 167, 277
+- 堆 277
+- 存储
+  - store(), atomic<T> 1200
+  - store(), string 1042
+- stoul(), string 1042
+- str()
+  - match_results 1060
+  - sub_match 1058
+- strcpy() 复制, copy 277
+- strlen 862
+- 流 883
+- Streamable 716
+- <streambuf> 864
+- string_view 1035
+- streambufs, pos_type 1035
+- 严格弱序 891
+- stride() 1172
+- 字符串
+  - . 和 const 177
+  - const, C 风格 176
+  - 参数, 模板 724
+  - 字符 862
+  - 比较 1126
+  - 比较, 使用的区域设置 1118
+  - 复制, strcpy() 277
+  - C 风格 46, 175
+  - 格式化 1255
+  - 初始化, 由数组 176
+  - 字面量 177
+  - 字面量 * 39, 176
+  - 字面量 不可变 176
+  - 字面量, 原始 128, 176
+  - 字面量, 用户 176
+  - 区域设置 1116
+  - 换行, 原始 178
+  - 优化, 短 561, 563-564
+  - 顺序 1128
+  - 大小 318
+- String
+  - 示例 668, 568
+  - 表示 563
+- 字符串
+  - >> 1040
+  - >> 1042
+  - >>= 1040
+  - [] 1041
+  - == 1039
+  - == 1040
+  - <= 1040
+  - <= 1042
+  - < 1042
+  - + 1041
+  - += 1041
+  - != 1040
+  - 算法和 1044
+  - append() 1044
+  - assign() 1044
+  - at() 1041
+  - back() 1044
+  - basic_string<char> 887
+  - begin() 1044
+  - capacity() 1040
+  - cbegin() 1044
+  - cend() 1044
+  - char 561
+  - clear() 1040
+  - compare() 1048
+  - compare() 1039
+  - copy() 1041
+  - c_rbegin() 1044
+  - c_rend() 1044
+  - c_str() 1041
+  - data() 1041
+  - deque 1039
+  - empty() 1040
+  - end() 1044
+  - erase() 1044
+  - find_first_not_of() 1047
+  - find_first_of() 1047
+  - find_last_not_of() 1047
+  - find_last_of() 1047
+  - front() 1041
+  - get_allocator() 1040
+  - getline() 1042
+  - 哈希 915
+  - insert() 1044
+  - IO 1042
+  - 迭代器 1044
+  - length() 1040
+  - 本地 127
+  - max_size() 1040
+  - 数值转换 1042
+  - 输出 93
+  - pop_back() 1041
+  - push_back() 1041
+  - rbegin() 1044
+  - rend() 1044
+  - replace() 1045
+  - 表示 890
+  - reserve() 1040
+  - resize() 1040
+  - rfind() 1046
+  - shrink_to_fit() 1040
+  - size() 1040
+  - size_type 1042
+  - ssize() 1042
+  - stoi() 1042
+  - stold() 1042
+- stoll() 1042
+- stoull() 1042
+- stoul() 1042
+- substr() 1048
+- swap() 1041
+- 抛出 length_error 868
+- 抛出 out_of_range 868
+- basic_string() 1042
+- to_wstring()
+- <string> 90, 864, 1035-1036
+- <string.h> 864
+- String_numput 示例 1311
+- string_traits 353
+- Stringbuf 1065
+- 结构体 47, 201
+  - 聚合 202
+  - 和 union 206, 454
+  - 初始化器 207
+  - 类和 454
+  - 数据 454
+  - 初始化器 202
+  - 布局 202
+  - 成员 202
+  - 名称声明 205
+  - 名称, 与 C 的差异 1276
+  - 命名空间 205
+  - 命名空间, 与 C 的差异 1273, 1276
+  - union 215
+- 结构 202
+  - 初始化 202
+  - 逻辑程序 420
+  - 成员 4
+  - 操作 203
+  - 物理程序 419-420
+  - 大小 203
+- strtod() 1188
+- 风格 10
+- 子数组 1168, 1172, 1174-1175
+- 子类 578-579
+- 超类和 66
+- 子类
+  - $' 1061
+- sub_match
+  - > 1058
+  - >= 1058
+  - == 1058
+  - <= 1058
+  - < 1058
+  - != 1058
+  - compare() 1058
+  - length() 1058
+  - str() 1058
+  - 子匹配, 匹配和 1060
+- 子对象, 异常和 357
+- 下标
+  - 匹配结果 1060
+  - Matrix 833
+  - operator [] 174
+  - operator [] 50
+- 下标
+  - 容器 183
+  - 容器 900
+  - map 910
+  - 用户定义 550
+  - valarray 1168
+- 子字符串
+  - 匹配结果 1041
+  - valarray 的子字符串 1168
+- 子字符串化
+  - 失败 691
+  - 格式 1061
+  - 下标失败 800
+- substr(), string 1048
+- 减法, 指针 182
+- subtract_with_carry_engine 1183
+- 后缀
+  - $' 1061
+  - 和 823
+  - _copy 938
+  - F 147
+  - f 147
+  - first 130
+  - I 147
+  - L 147
+  - 字面量 147, 558
+  - LL 147
+  - ll 147
+  - 返回类型 308
+  - u 147
+  - U 147
+  - match_results 1060
+- sum() 701
+- valarray 1169
+- 超类 578-579
+  - 和 子类 66
+- 支持
+  - ADT 39
+  - ADT 15
+  - swap() 195, 382, 738, 942, 1029
+  - 和 复制 514
+  - 和 移动 516
+  - 和 noexcept 516
+  - array 974
+  - 容器 902
+  - match_results 1060
+  - 移动 515
+  - packaged_task 1238
+  - pair 983
+  - promise 1237
+  - shared_ptr 992
+  - 字符串 1041
+

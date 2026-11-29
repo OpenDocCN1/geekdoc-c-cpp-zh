@@ -1,0 +1,444 @@
+
+参考 190
+
+## M
+
+- m, m_s ... 823
+- ->m.shared_ptr ... 992
+- _m vs. m ... 823
+- 马基雅维利，尼科洛 ... 448
+- 机器，语言人士和 ... 9
+- 宏 ... 336
+  - 替代 ... 338
+  - 与 C 的区别 ... 1275
+  - 预定义 ... 340
+  - 模板和 ... 749
+- 魔法 ... 51, 1018
+- 幅值 ... 39, 252, 441, 442
+  - 和初始化 ... 442
+  - 作为参数 ... 253
+  - argy argc ... 253
+  - 异常 ... 98
+- main ... 437
+- make_error_code() ... 875
+- make_exception_ptr() ... 870
+- make_heap() ... 948
+- make_iterator() ... 964
+- make_pair() ... 1021
+  - make_pair(), pair ... 984
+- make_ready_at_exit(), packaged_task ... 1238
+- make_shared(), shared_ptr ... 992
+- make_signed() ... 1024
+- make_tuple ... 817
+- make_tuple() ... 127, 808
+  - make_tuple(), tuple ... 985
+- make_unsigned() ... 1024
+- malloc() ... 13, 76, 112
+- 管理器对象 ... 280
+- 尾数，大小 ... 1161
+- 手册 ... 330
+  - 重载解析 ... 3
+- map ... 910, 909
+  - [] ... 910
+  - at() ... 910
+  - const ... 910
+  - emplace() ... 910
+  - emplace_hint() ... 910
+  - find() ... 910
+  - insert() ... 910
+  - key_comp() ... 910
+  - lower_bound() ... 910
+  - 操作 ... 893, 910
+  - 有序 ... 886
+  - 表示 ... 889
+  - size() ... 910
+  - upper_bound() ... 910
+  - value_comp() ... 910
+- <map> ... 863
+- mapped_type: 值 ... 100
+- mapped_type ... 896
+- mapped_type ... 879
+- map_reduce() ... 249
+- Marian ... 153
+- markcount(), regex ... 1057
+- 掩码 ... 1142
+- 掩码 ... 142
+- S& ... 1061
+- (? lazy ... 1056
+- 标志 ... 1063
+- 贪婪 ... 1053, 1056
+- 懒惰 ... 1053, 1056
+- match_any ... 1062
+- match_continuous ... 1062
+- 匹配和子匹配 ... 1060
+- match_flags ... 1062
+- match_flags_type ... 1062
+- match_not_bow ... 1062
+- match_not_eol ... 1062
+- match_not_ow ... 1062
+- match_not_ow ... 1062
+- match_prev_avail ... 1062
+- match_results ... 1059
+  - [] ... 1060
+  - = ... 1060
+  - == ... 1060
+  - begin() ... 1060
+  - cbegin() ... 1060
+  - cend() ... 1060
+  - 构造函数 ... 1060
+  - 析构函数 ... 1060
+  - empty() ... 1060
+  - end() ... 1060
+  - get_allocator() ... 1060
+  - highlight() ... 1060
+  - maxsize() ... 1060
+  - position() ... 1060
+  - prefix() ... 1060
+  - ready() ... 1060
+  - size() ... 1060
+  - str() ... 1060
+  - subscribe ... 1060
+  - suffix() ... 1060
+  - swap() ... 1060
+- max ... 128
+  - 函数 ... 128
+- 函数，标准 ... 1163
+- 函数：valarray ... 1170
+- 函数：valarray ... 1170
+- 函数对象 ... 1164
+- 特殊函数 ... 1164
+- <math.h> ... 865, 1163
+- Matrix ... 842
+  - {} ... 832
+  - [] 833
+  - * 839-636
+  - += 836
+  - -= 836
+  - () 833, 846
+  - = 832
+  - {} 初始化 843
+  - 和 Vector 846
+  - apply() 837
+  - 算术 836
+  - column() 833, 846
+  - 示例 827
+  - （续）850
+  - 实现 840
+  - 线性方程 849
+  - 主元 851
+  - 引用 830
+  - row() 833, 846
+  - slice() 833, 841, 846
+  - 下标 833
+  - 模板 e 831
+  - 用途 832
+  - Matrix 类 848
+  - Matrix_ref 示例 842
+- Max Munch 258
+- max() 950, 1161
+  - duration 1012
+  - time_point 1014
+  - valarray 1169
+- max_bucket_count(), unordered_map 920
+- max_element() 950
+- max_size() 1061
+- max_exponent 1161
+- max_length(), codecvt 1148
+- max_load_factor(), unordered_map 919
+- max_size(), allocator 997
+- max_size() 容器 898
+- match_results 1060
+- max_size(), string 1040
+- mbstate_t ... 1124
+- 含义 1035
+- C++ 23
+  - 运算符，预定义 531
+  - 默认运算符 519
+- mem_fn() 函数 5
+- mega 1018
+- 成员
+  - 成员指针 607
+  - ->* 成员指针 607
+  - -> 成员指针 607
+  - 访问 466
+  - 访问 . 48
+  - 访问运算符 . 202
+  - 访问运算符 -> 202
+  - 别名，模板 676
+  - 和非成员运算符 535
+  - 赋值必须是 531
+  - 类 48
+  - 类 469
+  - 类模板 675
+  - const 506
+  - 类的构造函数 500
+  - 构造函数，基和 486
+  - enum 506
+  - 异常和 357
+  - 初始化 532, 574
+  - 函数 451, 473
+  - 函数，const 461
+  - 函数，inline 460
+  - 函数，static 607
+  - 函数，static 467, 571
+  - 函数，模板 676
+  - 初始化，默认 501
+  - 初始化，异常和 371
+  - 初始化，顺序 501
+  - 初始化，顺序 495
+  - 初始化，static 506
+  - 初始化器 500-501
+  - 初始化器，类内 459
+  - 初始化列表 744
+  - inline，lambda 和 296
+  - nullptr，指向成员的指针 607
+  - 基类的，private 581
+  - 派生类的 581
+  - operator() 557
+  - operator() 必须是 531
+  - operator-> 必须是 531
+  - operator= 必须是 531
+  - operator[] 531
+  - operator[] 可以是 557
+  - 指向成员的指针 607, 609
+  - private 类 453
+  - protected 603-604
+  - public 类 453
+  - static 467, 557
+  - struct 202
+  - 模板 670
+  - 模板数据 675
+  - 模板 static 675
+  - 模板 static 678
+  - 类型 469
+  - 类型，模板 677
+  - typedef，模板 676
+  - 类型，容器 896
+  - using 215
+  - using 和 593
+  - using，模板 676
+  - void *，指向成员的指针 607
+- 逐成员
+  - 复制 453, 482, 519
+  - 默认 519
+  - __init_subclass__ 489
+  - 移动 519
+- memcpy() 210
+- mem_fn() 969
+- mem_fun() 已弃用 967
+- mem_fun_ref() 已弃用 967
+- 内存
+  - 访问时间 195
+  - 缓冲区 1005
+  - 缓存 1195
+  - 清理 777
+  - 位置 1193
+  - 管理，用户定义示例 561
+  - 模型 1193
+  - 模型，宽松 1199
+  - 顺序 995
+  - 表示 379
+  - 未初始化 1005
+- <memory> 112, 863, 1005
+  - unique_ptr 987
+- memmove() 969
+- 合并
+  - list 907
+- mersenne_twister_engine 1183
+- 消息
+  - 目录 1149
+  - 区分语言环境 1149
+  - 队列 922
+- message_category 877
+- 消息
+  - error_code 875
+- messages 1150
+  - close() 1150
+  - facet 1150
+  - get() 1150
+  - open() 1150
+- messages_base 1149
+- 元编程 779
+  - 和编程 781
+  - 工具 779
+  - 何时使用 794
+- 方法 586
+- micro 1018
+- microseconds_duration 1012
+- millis 1018
+- milliseconds_duration 1012
+- min() 950, 1011
+  - duration 1012
+  - time_point 1014
+- min_element() 1169
+- min_exponent() 950
+- min_exponent10 1161
+- minmax() 950
+- minmax_element() 950
+- minstd_rand 1184
+- minstd_rand0 1184
+- 减运算符 40
+- 减 - 966
+- 减，duration 1012
+- mismatch() 954
+- 混合 - delete 与 ... 对比 525
+- 混合算术 536
+- mixin 639
+- MKS 单位 819
+- mod() 1193
+- modf() 1163
+- 可修改值 165
+- modf_locale 1118
+- 修改算法 935
+- 取模
+  - 后面 585
+  - 锁和 585
+  - 模块和接口 399
+  - 取模运算符 % 40
+  - 取模 % 966
+- 货币
+  - 格式 1134-1135
+  - 金额，输入 1138
+  - 金额，输出 1137
+  - 金额，标点 1135
+- monetary_fraction_digits() 1137
+- Money_example 1134
+- money_base 1135
+- money_get
+  - 和 >> 1139
+  - facet 1138
+  - get() 1138
+- money_punct_frac_digits() 1135
+- moneypunct
+  - curr_symbol() 1136
+  - decimal_point() 1136
+  - frac_digits() 1135
+- moneypunct
+  - grouping() 1136
+  - negative_sign() 1136
+  - neg_format() 1136
+  - pattern 1136
+  - pos_format() 1136
+  - positive_sign() 1136
+  - thousands_sep() 1136
+- money_put
+  - 和 << 1138
+  - facet 1137
+  - put() 1138
+- money_put 1138
+- Moveable 716
+- 移动
+  - 和 throw 507
+  - 赋值 75, 482, 515
+  - 通过复制 516
+  - 通过 swap() 515
+  - 构造函数 75, 482, 515
+  - 复制 507
+  - 迭代器 964
+  - 逐成员 519
+  - 内置类型 516
+  - swap() 和 516
+- move() 95, 516, 936, 1028
+  - char_traits 1035
+  - static_cast 和 194
+  - swap() 和 516
+- move_backward() 506
+- 移动构造函数 907
+- move_if_noexcept() 1028
+- mt19937 1184
+- mt19937_64 1184
+- mudflap 通过 347
+- 多字节字符 714
+- 多字节字符编码 1146
+- 多维
+  - 数组 1172, 1175
+  - 数组，传递 185
+- multimap
+  - 错误处理 350
+  - 编程 779
+  - multimap 操作 893
+  - multimap 有序 886
+- 多线程
+  - 参数，重载解析 329
+  - 头文件 435
+  - 实现类 624
+  - include 24, 583, 624
+  - 继承，访问控制和 606
+  - 继承歧义解析 627
+  - 实例化 744
+  - 接口 624
+  - 锁 1228
+  - 实例化点 752
+- 乘数 * 966
+- 乘法运算符 * 40
+- multi_self 操作 893
+- mutex 886
+- 必须包含，标准头文件 866
+- 可变性
+  - 通过间接 463
+  - mutable 463
+- mutex 296
+  - 获取 1220
+  - 和条件变量 1219
+  - 释放 1220
+- mutex 117
+  - 和死锁 1223
+  - 和 recursive_mutex 1221
+  - 构造函数 1221
+  - 析构函数 1221
+  - 错误 1221
+  - lock() 1221
+  - native_handle() 1221
+  - 抛出 system_error 868
+  - try_lock() 1221
+  - unlock() 1221
+- mutex(), unique_lock 和 1227
+- c_mutex 117, 806
+- 互相引用 571
+- My_messages 示例 1150
+- My_money_io 示例 1137
+- My_punct 示例 1129
+
+## N
+
+- \n 39
+- %\n 格式 1256
+- \n 换行 143
+- =n() error_code 875
+- makel
+- delete 64
+- new 155
+- 名称
+  - 绑定 746
+  - 模板中的字符 745
+  - 选择 390
+  - 类 155
+  - 冲突 390
+  - 结构体声明 205
+  - 依赖 746
+  - 消歧义 205
+  - 隐藏 157
+  - 引导 1145
+  - 局部 1114-1115
+  - 长命名空间 406
+  - 查找错误 674
+  - 查找，命名空间 395, 533
+  - 命名空间 392
+  - 模板和 997
+  - 类型，模板和 748
+  - 类型，typename 和 747
+  - 限定 589
+  - 遮蔽 158
+  - 短 406
+  - 字符串，语言环境 1116
+  - 模板和依赖 748
+  - 模板参数，局部 748
+  - typename 和依赖 747
+  - type() error_category 877
+- 命名空间
+  - cast 301
+  - lambda 297
+  - 名称，
+  - 函数参数 308
+  - 保留 155
+  - 命名空间
