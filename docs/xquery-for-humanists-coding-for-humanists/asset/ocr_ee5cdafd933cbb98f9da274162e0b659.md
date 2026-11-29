@@ -1,0 +1,11 @@
++   3. Take any TEI `<head>` element and return its string value. This is sufficient if your headings are unadorned text, but if they contain any italic text or other features, you will probably want to add special rules for turning, say, a TEI `<emph>` element into an HTML `<em>` element.
+
++   4. Take any other TEI elements, and pass them recursively through the `local:toc()` function for further processing. Without this, your function might miss some levels of the table of contents, because it would stop at the first `<div>` element that did not have a direct child `<div>` element.
+
++   5. Take any other nodes not handled by the above rules (such as comment, text, or processing instruction nodes), and drop them from the output.
+
+By building on this pattern, you can define your own transformations for tables of contents, renderings of text in HTML, or even optional renderings that take user input. You might give the user the option to toggle between original and regularized spellings. To do this, you could either create an alternate function, or you could add a second parameter to your function, called `$options`, which the function could examine for options like `map { "show-regularized-spellings": true() }` to drive your derived presentation logic for TEI `<choice>`, `<reg>`, and `<orig>` elements.12
+
+The examples above have focused on transforming to HTML, but the possible applications are hardly limited to this. In terms of formats, recursive typeswitch has been used to generate ebooks (EPUB), PDFs (via XSL-FO), plain text editions of TEI texts, and even XQuery modules.
+
+Think of recursive typeswitch as a technique for enriching or simplifying data, or creating derivative views to highlight patterns. Of course, recursive typeswitch isn't always the answer; certain transformations can be accomplished using techniques such as simple XPath or FLWOR expressions, recursive FLWOR expressions without typeswitch, and XQuery Update. You might have an XSLT stylesheet that performs the transformations you need, and there is no need to reinvent the wheel by adapting these stylesheets to XQuery. But if you find yourself having to learn or re-learn XSLT just to edit someone else's stylesheet, you might

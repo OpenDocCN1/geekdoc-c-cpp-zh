@@ -1,0 +1,11 @@
+XSLT as a language continues to evolve, just like XQuery. The latest version of XSLT, version 3.0, aims at processing streams of data, information that flows continuously like stock market tickers or large datasets that cannot be loaded into memory all at once.
+
+Learning both languages over the long run is probably a good idea, though some XQuery enthusiasts prefer to keep everything in XQuery. If you do learn XSLT along with XQuery, you'll benefit from the W3C's efforts to evolve the languages in tandem. Both XQuery and XSLT share a common foundation of XPath as well as a data model called the XQuery and XPath Data Model (XDM). We'll cover these topics in detail in a later chapter; by the time you finish reading this book, you'll find that learning XSLT comes very naturally. If you have XSLT that you need to work with and an XQuery processor that supports the latest edition of XQuery, version 3.1, you can actually invoke XSLT to transform XML from within your XQuery programs.
+
+# 1.5 A Great Digital Humanities Community
+
+Finally, there's another really compelling reason to learn XQuery: it's a gateway into a vibrant community of digital humanists. There's already a lot of XML in the digital humanities. The Office of Digital Humanities (ODH) at the National Endowment for the Humanities (NEH) has long supported XML-based projects in the humanities, funding many digital editions and other digital projects using the TEI and other XML schemas. Many key library standards—including Dublin Core (DC), and the EAD, MODS, and METS standards mentioned before—are either XML-based standards or expressible in XML. With all this XML floating around, it's no surprise that digital humanists have gravitated toward XQuery.
+
+However, we should candidly admit that the number of XQuery programmers overall is small. The Tiobe Index, which has tracked programming language popularity since 2001, currently ranks Java as first and Python as fourth, while XQuery is ranked somewhere north of number one hundred.18 XQuery has approximately 0.5 percent as many questions as Python does on Stack Overflow.
+
+The small number of XQuery users has its downsides. If you want a member of your computer science department to give you a hand with
