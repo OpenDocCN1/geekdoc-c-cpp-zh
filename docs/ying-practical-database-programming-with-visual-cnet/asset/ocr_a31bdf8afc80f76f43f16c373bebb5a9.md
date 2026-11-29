@@ -1,0 +1,19 @@
+Next we need to develop a Visual C# project to call this stored procedure to test the functionality of the stored procedure. To save time and space, we added a new form window into this project and named it SPForm.
+
+Open our project SQLSelectRTObject and select Project | Add Windows Form Item, enter SP Form.cs into the Name: box and click on the Add button to add this new form into our project. Enter “SPForm” into the name property as the name for this form.
+
+Enlarge the size of this SP Form by dragging the border of the form window, and then open the Size form window. We need to copy all controls on the Student form to our new SP form. On the opened Student form, select Edit|Select All and Edit|Copy items, and then open the SP form and select Edit|Paste to paste all controls we copied from the Student form.
+
+To save time, next we need to copy most codes from the Student code window to our new SP form code window. But first you need to add the SQL Server-related namespace System.Data.SqlClient to the namespace declaration section on this SP form code window. The only difference are the codes for the Select button Click method, cmdSelect_Click(). Don’t copy this piece of code since we need to develop new codes to test our stored procedure later. To copy all other codes, open the code window of the Student form, select those codes, copy, and then paste them to our new SP form code window. One point you need to note is that when you copy the codes for two methods, such as the constructor of the SP Form and the Back button Click, you must first open constructor or the Back method in the SP form, and only copy the body of those methods without including the header and ender of those methods.
+
+Now let’s develop the codes for our Select button Click method. Most codes are identical to those we developed for the Student form, such as the methods FindName() and FillCourseReader(). Open the Select button Click method by double-clicking on the Select button from the Designer window, and enter the code shown in Figure 5.137 into this method. Let’s discuss this piece of code step by step to see how it works.
+
++   A. The name of our stored procedure, “dbo.StudentCourseINTO”, must be declared first, and this name must be identical with the name we used when we created the stored procedure in the Server Explorer window.
+
++   B. All data components, including the Command, DataAdapter, DataTable, and DataReader objects, are declared here since we need to use them for this data query operation.
+
++   C. The method FindName() is called to get and display the matched student image file, and the returned name of the image file is stored in the local string variable strName.
+
++   D. The Command object is initialized with suitable properties by executing the user-defined method BuildCommand(). The CommandType property must be StoredProcedure to indicate that this query is to execute a stored procedure. The CommandText property must be equal to the name of our stored procedure, “dbo.StudentCourseINTO”, which is stored in a string variable strStudentCourse.
+
++   E. The input parameter to the stored procedure is the student name, which is obtained from the student combobox, and it should be added into the Parameters collection property of the Command object. You need to note that the nominal name @stdName must be identical with the input parameter name we defined in the parameter braces in our stored procedure dbo.StudentCourseINTO. The real parameter is entered by the user as the project runs. The finished Command object is assigned to the SelectCommand property of the DataAdapter, which will be used later to fetch the desired course_id from the StudentCourse table.

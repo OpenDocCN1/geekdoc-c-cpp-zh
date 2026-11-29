@@ -1,0 +1,11 @@
+![](bbox=[0.103, 0.102, 0.592, 0.353])
+
+Figure 6.59 Example of the data validation result.
+
+table. Of course, for regular database operations, one can insert multiple faculty members who have the identical faculty name into the database as long as their faculty IDs are different. Yes, that is true. However, the point is that in this application, we only use the faculty name, not the faculty ID, as the criterion to perform this SELECT query. This means that the query criterion is based on the faculty name, not faculty ID. Multiple records would be returned if the query contains multiple faculty members who have the same name, even they have the different faculty IDs.
+
+Click on the Back and Exit buttons from the Faculty Form and the Selection Form windows to close our project. It is highly recommended to delete those new inserted faculty records from our sample database CSE_DEPT since we want to keep our database neat and clean.
+
+A completed Visual C#.NET project SQLInsertRTOObject can be found at the folder DBProjects\Chapter 6 at the accompanying flip site (see Chapter 1). Basically, there is no significant difference between inserting data into the SQL Server, Microsoft Access, or the Oracle databases. The only differences are the configurations of the query strings such as the Connection string and the SELECT query string used in the Login Form, the SELECT query string used in the Faculty Form, and the INSERT query string and Parameter strings used in the Insert Faculty Form. All other coding is identical. We will show these differences and discuss how to insert data into the Microsoft Access 2007 database in Section 6.7 and into the Oracle database in Section 6.8.
+
+> One possible problem when you test your project by inserting more data into the Faculty table is that too many records are added into the database. To remove those unused records, you can open the Faculty table from the SQL Server Management Studio Express and then delete those records from the Faculty table

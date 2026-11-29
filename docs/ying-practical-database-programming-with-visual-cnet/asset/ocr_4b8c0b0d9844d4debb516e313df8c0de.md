@@ -1,0 +1,17 @@
++   • Automatically supports visual styles on Windows XP and the Windows Server 2003 family when the EnableVisualStyles method is called from the application's Main method.
+
+Refer to Figure 5.6 to get a relationship between the DataGridView and other data components. A more detailed description on how to use the DataGridView control to bind and display data in Visual C# will be provided in Section 5.5.
+
+# 5.2.1.3 BindingSource
+
+The BindingSource component has two functionalities. First, it provides a layer of indirection when binding the controls on a form in the data source. This is accomplished by binding the BindingSource component to your data source, and then binding the controls on your form to the BindingSource component. All further interactions with the data, including navigating, sorting, filtering, and updating, are accomplished with calls to the BindingSource component. Second, the BindingSource component can act as a strongly typed data source. Adding a type to the BindingSource component with the Add method creates a list of that type.
+
+Basically, the BindingSource control works as a bridge to connect the data bound controls on your Visual C# forms with your data source (DataSet). The BindingSource control can also be considered as a container object that holds all mapped data from the data source. As a data-driven project runs, the DataSet will be filled with data from the database by using a TableAdapter. Also the BindingSource will create a set of data that are mapped to those filled data in the DataSet. The BindingSource control can hold this set of mapped data and create a one-to-one connection between the DataSet and the BindingSource control can hold this set of mapped data and create a one-to-one connection between the DataSet and the BindingSource. This connection is very useful when you perform data binding between controls on the Visual C# form and data in the DataSet. Basically, you set up a connection between your controls on the Visual C# form and those mapped data in the BindingSource object. As your project runs and the data are needed to be reflected on the associated controls, a request to BindingSource is issued and the BindingSource control will control the data accessing to the data source (DataSet) and data updating in those controls. For instance, the DataGridView control will send a request to the BindingSource control when a column sorting action is performed, and the latter will communicate with the data source to complete this sorting.
+
+When performing a data binding in Visual Studio, you need to bind the data referenced by the BindingSource control to the DataSource property of your controls on the forms.
+
+# 5.2.1.4 BindingNavigator
+
+The BindingNavigator control allows the user to scan and browse all records stored in the data source (DataSet) one by one in sequence. The BindingNavigator component provides a standard UI with buttons and arrows to enable users to navigate to the first and the previous records as well as the next and the last records in the data source. It also provides textbox controls to display how many records existed in the current data table and the current displayed record's index.
+
+As shown in Figure 5.6, the BindingNavigator is also bound to the BindingSource component as other components are. When the user clicks on either the Previous or the Next button on the BindingNavigator UI, a request is sent to the BindingSource for the

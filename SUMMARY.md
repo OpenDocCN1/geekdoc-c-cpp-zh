@@ -2431,6 +2431,7 @@
 +   [XNA 3D 入门指南 第 [1] 页的标题和出版信息 - 第 39 页的作者](docs/xna-3d-primer-title-and-publication-information-from-p-1---a/README.md)
 +   [人文学者的 XQuery（人文学者的编程）](docs/xquery-for-humanists-coding-for-humanists/README.md)
 +   [Yaws 水相系统性质手册](docs/yaws-handbook-of-properties-for-aqueous-systems/README.md)
++   [Visual C.NET 数据库编程实践指南](docs/ying-practical-database-programming-with-visual-cnet/README.md)
 +   [跟我一起写 Makefile](docs/yiqixie-mkfl/README.md)
 +   [你可以学习 C++：编程是如此简单](docs/you-can-learn-c-programming-is-so-easy/README.md)
 +   [QTP/UFT 必备 VBScript 学习 第一部分](docs/you-must-learn-vbscript-for-qtpuft-part-1/README.md)
