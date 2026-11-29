@@ -1,0 +1,11 @@
+![](bbox=[0.13, 0.07, 0.9, 0.3])
+
+To interactively align images, after choosing **Interactively align images** from the menu, use the mouse to drag the test image close to the reference image. To rotate the test image, first press 2 on the keyboard and then move the mouse up/down or left/right to rotate the test image volume about an axis. If the axial slice is selected, image volume will be rotated about the z-axis, if coronal slice is selected, image volume will be rotated about the y-axis, and if the sagittal slice is selected, image volume will be rotated about the x-axis. To go back to the translation mode, press 1 on the keyboard. Translating the axial slice will translate test image volume with respect to x- and y-axes. Similarly, translating the coronal and sagittal slices will translate the test image volume with respect to yz-axes and xz-axes, respectively. To stop the interactive alignment, choose **Stop interactive alignment** from the menu (Fig. A.63b). The approximately aligned images can now be more accurately registered by selecting **Register images** from the menu (Fig. A.63a).
+
+In addition to the menu operations, the software provides a number of keyboard operations. To view the available keyboard operations, press **h** on the keyboard. The available commands will be printed to the command window.
+
+To go through axial, coronal, and sagittal slices at any time, press keys **a/A, c/C, and s/S**, respectively. To increase slice numbers use keys **a, c, and s** and use keys **A, C, and S** to decrease slice number.
+
+To zoom in/out of the displayed images, press key **z/Z**. To view the portion of an image slice that falls out of view due to image zooming, press **p** on the keyboard and then press the left mouse button and move the slice within its window with the motion of the mouse. To reset or undo the pan and zoom operations performed so far, press **r** on the keyboard.
+
+When image volumes in different modalities are displayed, intensities in one modality may be much higher than intensities in the other modality, creating an overlay that is dominated by one modality. To increase/decrease intensities in a modality, use keys **i, I, j, and J**. Use keys **i/I** to multiply/divide intensities

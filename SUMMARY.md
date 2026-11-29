@@ -2340,6 +2340,7 @@
 +   [双重截断数据的统计分析：R 语言应用（Wiley 概率与统计系列）](docs/the-statistical-analysis-of-doubly-truncated-data-with-appli/README.md)
 +   [STEM 档案：绝密：Hackster。案件002：计算机编程与网络安全](docs/the-stem-files-top-secret-hackster-case-002-computer-program/README.md)
 +   [龟兔赛跑：寓言（通过读者剧场培养流畅度）](docs/the-tortoise-and-the-hare-fables-building-fluency-through-re/README.md)
++   [图像配准理论与应用](docs/theory-and-applications-of-image-registration/README.md)
 +   [复杂度类理论](docs/theory-of-complexity-classes/README.md)
 +   [C++ 编程理论、实践与技术](docs/theory-practice-and-techniques-in-programming-with-c/README.md)
 +   [像程序员一样思考](docs/think-like-a-programmer-2012-by-v-anton-spraul/README.md)

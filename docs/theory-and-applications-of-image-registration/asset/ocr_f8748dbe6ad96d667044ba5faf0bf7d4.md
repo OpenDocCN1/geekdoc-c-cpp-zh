@@ -1,0 +1,3 @@
+![](bbox=[0.1, 0.1, 0.9, 0.7])
+
+Figure 5.16 (a) A reflectance image and (b) an infrared image of an area over Phoenix, Arizona. These images are courtesy of the US Geological Survey. Fifty points are detected in the reflectance image. Template matching has found correspondence to 24 of the points in the infrared image. Homologous points in the images are shown in (c) and (d) with the same color. (e and f) Registration of the images by the affine transformations obtained by the OLS and LMS estimators, respectively.

@@ -1,0 +1,15 @@
+sum of gradient magnitudes in a given orientation the number of pixels in that orientation is used, a more reliable estimation to the orientation will be obtained. Yu [30] used the orientation detection of Gorkani and Picard [28] to distinguish indoor images from outdoor images.
+
+Knowing that images that have rotational differences produce modulus Fourier transform images that are rotated with respect to each other by the same amount, De Castro and Morandi [31] used the rotational difference between the modulus Fourier transforms of two images as the rotational difference between the images.
+
+Noticing that when the modulus Fourier transforms of two images are rotated with respect to each other produce polar images that are translated with respect to each other, Reddy and Chatterji [32] used phase correlation to determine the translational difference between the polar quantization of modulus Fourier transform images and then from the obtained translation computed the rotational difference between the images.
+
+Neupauer and Powell [33, 34] used a modified Morlet wavelet to determine the orientation of an image. Morlet wavelet in its original form [35] is a complex-valued wavelet that has directionally dependent real and imaginary parts but has isotropic magnitude. Neupauer and Powell modified the Morlet wavelet to have directionally dependent real and imaginary parts and anisotropic magnitude. The authors showed that the orientation of an image determined by the anisotropic Morlet wavelet matches well with the orientation observed by humans. This wavelet model was later combined with a filtering method to detect both primary and secondary orientations in an image [36].
+
+Treating an image as a rigid body that is made up of pixels with masses that are equal to their intensities, the rigid body representing a nonsymmetric image has a unique axis known as the axis of minimum inertia [37, 38]. The axis of minimum inertia has been used as the orientation of an image to register images with rotational differences [39]. Since there are more pixels horizontally and vertically within a circular region than in any other direction, this method is also biased toward horizontal and vertical directions.
+
+To calculate the local orientation of a neighborhood, Bigün and Granlund [40] used intensities in the neighborhood and the axis of least gradient inertia as the local orientation of the neighborhood. In a similar procedure, van Vliet and Verbeek [41] calculated the square gradient matrix of a neighborhood, determined the eigenvalues and eigenvectors of the inertia matrix, and took the direction of the smaller eigenvector as the orientation of the neighborhood.
+
+Most recently, Yi et al. [42] used the Siamese networks [43] to learn various local orientations. Then, the orientation of a neighborhood was chosen from among learned orientations.
+
+A number of methods have tried to improve estimation of an image's local or global orientation by intensity smoothing. Intensity smoothing is effective

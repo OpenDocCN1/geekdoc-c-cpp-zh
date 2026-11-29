@@ -1,0 +1,15 @@
+surfaces including planar surface, cylindrical surface, and spherical surface are adopted to generate a mosaic. A planar surface model is used to create a mosaic in the following cases:
+
++   - Camera motion is pure rotation and the FOV of video sequence is less than 180° (Section 10.2.2.1). Note that the final mosaic will have a large distortion at the border of the mosaic when the FOV is larger than 120°.
++   - The camera motion is arbitrary, but the 3-D scene captured in the video sequence can be approximated by a planar surface (Section 10.2.2.2). In other words, the 3-D variation in the scene is (approximately) constrained to a plane.
++   - The camera has translational motion (or approximately translational motion) while viewing a 3-D scene (Section 10.2.2.3). The composition surface is still a planar surface. However, the transformation used to generate a mosaic is different from that of the previous cases, and it is no longer a pure homography; instead, the composite image will be parallel-perspective. For the sake of easy discussion, details are given in one of the application examples in Section 10.5.1, together with the procedure of image warping. In the case of parallel-perspective projection, because of the 3-D scene, a planar surface is chosen to be a composite plane. In general, a planar surface with arbitrary depth can be used; however, a surface with similar depth in the majority of the 3-D scene (e.g., ground surface in an aerial video) is often chosen to minimize the distortion.
+
+In addition to the planar compositing surface, cylindrical and spherical surfaces are adopted when FOV is large and distortions are severe when projecting the scene to a planar surface. Figure 10.8 illustrates the relation between the overlapping images, and the surface the images are projected to is planar, cylindrical, or spherical with a camera motion that is pure rotation.
+
+A cylindrical mosaic surface should be used when the camera motion is of pure rotation (Section 10.2.2.1), but its FOV is large, usually from 180° to 360°, along one direction (in practice usually around the vertical axis). The mosaic is rendered onto a cylinder. The radius of the cylindrical surface is often the same as the focal length of the camera; hence, the mosaic (particularly the center area) and input video frames have similar resolutions.
+
+A spherical mosaic surface should be used when the camera motion is of pure rotation, but the FOV is large in both directions, usually from 180° to 360°. Similar to cylindrical projection, the radius of the spherical surface is often the same as the focal length of the camera.
+
+# ### 10.4.2 Image Warping
+
+After a compositing surface is selected, the next issue is the coordinate transformation and resampling. This is also called image warping.

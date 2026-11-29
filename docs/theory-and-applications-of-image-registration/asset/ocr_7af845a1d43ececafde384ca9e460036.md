@@ -1,0 +1,15 @@
+difference between two very large images. An error of a single degree can result in displacement of a few to several pixels when registering the images.
+
+To determine the subdegree rotational difference between two images, assuming the minimum distance between two histograms when using the Euclidean norm is , find the fit a quadratic curve to [$(	heta-1), D(\theta-1)$, $\{D(\theta)$, $(\theta+1), D(\theta+1)$], find the location of the minimum in the curve, and use that as the rotational difference between the images with subdegree accuracy.
+
+The histograms of geometric gradient directions of images (a)–(f) in Fig. 2.8 are shown in Fig. 2.9. Computing the subdegree rotational difference between histogram (a) and histogram (b) by shifting histogram (b) over histogram (a) and finding the shift amount where the Euclidean distance between the histograms becomes minimum, we find the rotational difference of image (b) with respect to image (a) be $179.7^\circ$ or $-0.3^\circ$. Similarly, we find image (c) to be rotated with respect to image (a) by $0.2^\circ$, image (d) to be rotated with respect to image (a) by $0.1^\circ$, image (e) to be rotated with respect to image (a) by $90.0^\circ$, and image (f) to be rotated with respect to image (a) by $179.7^\circ$ or $-0.3^\circ$. Use of all bins in histograms of geometric gradient directions provides a more robust means of determining the rotational difference between two images when compared to the use of only histogram bins corresponding to the peak orientations.
+
+# 2.5 Performance Evaluation
+
+In this section, reliability, accuracy, and computational complexity of geometric gradients in image orientation detection are evaluated.
+
+# 2.5.1 Reliability
+
+To ascertain the ability of geometric gradients in determining the orientation of various types of images, experiments were carried out using aerial images (Fig. 2.10), close-range images captured from different camera views (Fig. 2.11), images with perspective differences (Fig. 2.12), images with radiometric as well as structural differences (Fig. 2.13), images with scale and rotational differences (Fig. 2.14), and images from different sensors (Fig. 2.15).
+
+Edges detected in the images in Figs 2.10–2.15 are shown in Figs 2.16–2.21, respectively. Edges in color images are obtained by the method outlined in [6, 10]. Peak tangent directions obtained from the edges in images (a) and (b) in Fig. 2.16 are $15^\circ$ and $19^\circ$, drawn with yellow lines in the images. By matching the gradient direction histograms of the images, image (b) is found to be rotated with respect to image (a) by $3.2^\circ$. The preferred orientations determined for these images by intensity gradients were both $0^\circ$, shown by purple lines in the images. Due to the horizontal and vertical preferences of intensity gradients, direction $0^\circ$ has been selected for both images.
