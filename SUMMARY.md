@@ -2358,6 +2358,7 @@
 +   [面向工业应用的有限数据物体检测器学习](docs/towards-learning-object-detectors-with-limited-data-for-indu/README.md)
 +   [迈向智能世界：物联网连接家居到城市](docs/towards-smart-world-homes-to-cities-using-internet-of-things/README.md)
 +   [培训工具包（考试 70-462）：Microsoft SQL Server 2012 数据库管理指南 (MCSA) (Microsoft Press 培训工具包)](docs/training-kit-exam-70-462-administering-microsoft-sql-server-/README.md)
++   [迁移和树：结构化操作语义学入门指南](docs/transitions-and-trees-an-introduction-to-structural-operatio/README.md)
 +   [图灵的愿景：计算机科学的诞生](docs/turings-vision-the-birth-of-computer-science-the-mit-press/README.md)
 +   [C# 与 Twilio 速查指南](docs/twilio-with-c-succinctly/README.md)
 +   [TypeScript 深度探究](docs/typescript-deep-dive/README.md)

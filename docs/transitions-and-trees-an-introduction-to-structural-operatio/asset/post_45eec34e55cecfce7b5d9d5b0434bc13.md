@@ -1,0 +1,319 @@
+
+- Strachey, C. 1966. Towards a formal semantics. pp. 198–220 in Formal Language Description Languages for Computer Programming. Amsterdam: North Holland.
+
+- Strachey, C. 1967. Fundamental Concepts in Programming Languages. Lecture Notes, International Summer School in Computer Programming, Copenhagen. Reprinted in Higher-Order and Symbolic Computation, 13(1/2), 1–49 (2000).
+
+- Tait, W. 1967. Intensional interpretations of functionals of finite type I. Journal of Symbolic Logic, 32(2), 198–212.
+
+- Tait, W. 1975. A realizability interpretation of the theory of species. pp. 240–251 in Parikh, R. (ed.), Logic Colloquium. Lecture Notes in Mathematics, vol. 453. Berlin: Springer-Verlag.
+
+- Tarski, A. 1935. Der Wahrheitsbegriff in den formalisierten Sprachen. Studia Philosophica, 1, 261–405.
+
+- Velleman, D. J. 2006. How to Prove It: A Structured Approach. Second edn. Cambridge: Cambridge University Press.
+
+- Walker, D. 1991. Pi-calculus semantics of object-oriented programming languages. pp. 532–547 in Ito, T., and Meyer, A. R. (eds), TACS. Lecture Notes in Computer Science, vol. 526. Berlin: Springer-Verlag.
+
+- Winskel, G. 1993. The Formal Semantics Of Programming Languages. Cambridge, MA: MIT Press.
+
+## Index
+
+- λ-calculus, 174, 248
+- abstraction, 174
+- application, 174
+- applied, 176
+- binding, 175
+- free variables, 175
+- operational semantics, 175
+- substitution, 176
+- variables, 174
+- λ-notation, 212
+- abstraction, 212
+- application, 212
+- conditional expression, 213
+- higher-order function, 213
+- partial function, 213
+- type of expression, 212
+- π-calculus
+- abstraction, conversion, 127
+- bound names, 125, 126, 131
+- free names, 125, 131
+- scope extrusion, 125
+- scope intrusion, 127
+- semantics, 129
+- labelled semantics, 130
+- reduction semantics, 129
+- structural congruence, 127
+- substitution, 129
+- abstract syntax, 27
+- actual parameter, 95, 104
+- algebraic semantics, 8
+- ALGOL 60, 5, 100, 211
+- call-by-name, 52
+- problems in, 102
+- alpha-conversion, 109, 127, 176
+- antisymmetric, 225
+- Ariane 5, 12
+- axiomatic semantics, 8
+- Backus, John, 5, 100, 173
+- base type, 188, 192
+- behaviour
+- global, 115
+- local, 114, 115
+- Berry, Gérard, 114
+- bisimulation semantics, 31, 32, 41
+- Bims, 28
+- big-step semantics of Stm, 45
+- example, 48
+- small-step semantics of Stm, 53
+- binding construct, 110
+- binding construct, 125
+- Bip, 79
+- semantics of Aexp, 83
+- semantics of Bexp, 83
+- semantics of Stm, 85
+- semantics of declarations, 84
+- bisimulation, 247
+- bisimulation equivalence, 70, 247
+- block, 80
+- Bondol, Gérard, 114
+- Bump, 94
+- Cab, 113
+- call-by-name, 100
+- call-by-reference, 96
+- call-by-value, 99
+- channel, 91
+- CCS, 7, 113
+- chain, 227
+- channel, 113
+- Chemical Abstract Machine, 114
+- Chemical Abstract Machine, 127
+- Church, Alonzo, 174
+- choice, 123
+- declaration, 142, 143
+- Coat, 134, 142
+- Cola, 161
+- communication
+- asynchronous, 119
+- synchronous, 115
+- complete partial order, 225
+- composite type, 189
+- composite element, 28
+- compositional, 35, 215, 218
+- example of a non-compositional rule, 36, 48
+- concurrency, 76
+- attempt at big-step semantics, 77
+- small-step semantics, 77
+- configuration, 30, 33
+- terminal, 30, 33
+- confusion-free, 202
+- connective, 18
+- and, 18
+- not, 18
+- or, 18
+- constant, 176
+- constant-folding problem, 211
+- continuous function, 228, 229
+- composition of, 236
+- example, 236
+- exp, 225
+- examples, 232
+- function space, 234
+- powerset, 232, 233
+- subset, 232
+- CSP, 113
+- de Bakker, Jaco, 247
+- de Bruijn index, 108
+- declaration, 142
+- class, 143, 146
+- methods, 147, 161
+- objects, 147, 161
+- procedures, 85
+- with parameters, 96
+- records, 134
+- variables, 84, 161
+- denotational semantics, 214
+- of a statement, 216
+- denotational semantics, 7, 211, 239
+- of Aexp, 214
+- of Bexp, 216
+- of Stm, 216
+- x Stm, 218
+- equational semantics with structural operational semantics, 10, 241
+- derivation tree, 34
+- construction of, 48-52
+- deterministic, 38, 61
+- domain theory, 91, 248
+- Emerald, 161
+- endofunction, 230
+- environment, 163
+- method environment, 163
+- object environment, 145
+- procedure environment, 82
+- record environment, 136
+- type environment, 199
+- variable environment, 80
+- variable environment, 81, 144, 154
+- environment-store model, 80
+- update notation, 81
+- environment-store model for objects, 144
+- equivalence relation, 22, 70
+- of big-step and small-step semantics, 55
+- equivalence relation, 22, 70
+- evaluation context, 156
+- fixed-point, 224, 230
+- theorem, 225, 229, 230
+- applications, 231
+- Flat, 177
+- big-step semantics, 178, 179
+- bounded variables, 202
+- closure, 178
+- free variables, 201
+- recursive closure, 178
+- small-step semantics, 180, 199, 201
+- for-loop, 71
+- for-loop, 95
+- formal parameter, 104
+- formation rule, 28
+- function, 22
+- partial, 23
+- total, 23
+- function space, 23
+- functional programming language, 171
+- functional programming language impure, 172
+- functional programming language pure, 171
+- generalized procedure name, 139
+- generalized variable, 137
+- Haskell, 174
+- Hasse diagram, 226, 233
+- immediate constituents, 28
+- imperative language, 171
+- initial algebra, 121
+- increasing sequence, 227
+- induction, 16
+- on the length of transition sequences, 55
+- interleaving, 163
+- Jensen, Jern, 103
+- Knuth, D. E., 5
+- Kozen, Dexter, 247
+- labelled transition system, 247
+- least upper bound, 227
+- least element, 228
+- least lower bound, 227
+- Lisp, 227
+- Lisp, 172, 173, 211
+- locations, 81
+- logic of programs, 246
+- logical relation, 206
+- loops forever
+- in the big-step semantics, 52
+- in the small-step semantics, 54
+- Mars Climate Orbiter, 13
+- McCarthy, John, 5
+- metavariable, 28
+- method
+- declaration, 146
+- environment, 146
+- method environment, 163
+- Milner, Robin, 123, 209
+- ML, 173, 177
+- OCaml, 172, 174
+- Standard ML, 172, 174
+- modal logic, 277
+- model, 247
+- monotone function, 228, 229
+- name clash, 107–109, 127, 129, 131, 176
+- Naur, Peter, 5, 100
+- new, 81
+- next, 81, 145
+- nondeterminism, 73
+- angles, 65, 75
+- bisimulation, 74
+- bounded, 74
+- demonic, 65, 75
+- small-step semantics, 75
+- not compositional, 218
+- object
+- declaration, 147
+- dynamically created, 143, 144
+- path expression, 143
+- sequence, 148
+- parameter
+- actual, 95, 104
+- formal, 95, 104
+- mechanism, 95
+- parameters, 94
+- narrow, 100
+- reference, 96
+- value, 99
+- Parrow, Joachim, 123
+- partial function
+- cpo, 234, 235
+- partial order, 225
+- execution, 226
+- Hasse diagram, 226
+- Pascal, 5, 6, 100, 172, 211
+- Pf, 121
+- polymorphic type, 205, 209
+- power
+- cpo, 232, 233
+- fixed-point, 245
+- prefix ordering, 227
+- premise, 32
+- procedure call, 80
+- dynamic scope rules
+- big-step semantics, 89
+- mixed scope rules
+- big-step semantics, 91
+- recursive, 90, 97, 98, 158
+- remove, 161, 162
+- static scope rules
+- big-step semantics, 93
+- small-step semantics, 159
+- procedure declaration
+- dynamic scope rules, 89
+- mixed scope rules, 90
+- static scope rules, 92
+- procedure environment, 25, 104
+- for big-step semantics, 85, 95, 104
+- for mixed scope rules, 89
+- for static scope rules, 90
+- for static scope rules, 92
+- process calculus, 113, 123
+- proof by
+- induction on the length of transition sequences, 61
+- proof by
+- induction on the length of transition sequences, 58
+- mathematical induction, 16
+- transition induction, 39, 56, 60
+- quantifier
+- existential, 18
+- universal, 18
+- record, 134, 135
+- recursive definition, 222, 224
+- define function, 224
+- definitions, 224
+- of EnvP, 91, 248
+- of function over N, 237, 240
+- of language, 222, 224, 236, 240
+- of set, 242
+- narrowing, 223
+- solution to, 223
+- recursively defined set, 91
+- referentially transparent, 172
+- reflexive, 22, 225
+- relation, 21
+- binary, 21
+- remainder, 114, 162
+- repeat-loop, 66
+- run-time stack, 154, 155, 163
+- Russell, Bertrand, 186
+- safe, 192
+- scope rules
+- according to the ALGOL 60 report, 103
+- dynamic, 86, 89, 159
+- big-step semantics, 89
+- exceptions, 88
+- mixed, 90
+- static, 86, 92, 158
+- Scott, Dana, 7, 80, 211, 247
+- SECD machine, 173
