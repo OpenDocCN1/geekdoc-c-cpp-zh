@@ -1,0 +1,74 @@
+level_changes:
+- line: 3020
+  before: 1
+  after: 2
+- line: 3035
+  before: 1
+  after: 2
+- line: 3104
+  before: 1
+  after: 2
+- line: 7633
+  before: 1
+  after: 2
+- line: 8315
+  before: 1
+  after: 1
+- line: 8323
+  before: 1
+  after: 1
+- line: 8325
+  before: 1
+  after: 2
+- line: 10189
+  before: 2
+  after: 1
+- line: 10521
+  before: 3
+  after: 2
+- line: 11875
+  before: 2
+  after: 1
+- line: 13704
+  before: 2
+  after: 1
+- line: 13796
+  before: 3
+  after: 2
+- line: 13890
+  before: 3
+  after: 2
+- line: 13909
+  before: 3
+  after: 2
+- line: 13966
+  before: 3
+  after: 2
+- line: 14003
+  before: 3
+  after: 2
+- line: 14007
+  before: 3
+  after: 2
+- line: 14013
+  before: 3
+  after: 2
+- line: 14020
+  before: 3
+  after: 2
+text_changes:
+- line: 10661
+  before: 注释
+  after: 示例
+- line: 10858
+  before: 11.5 注释：丢失卡片（Lost Card）
+  after: 11.5 注意：丢失卡片（Lost Card）
+- line: 10951
+  before: 11.6 注释：无效数据（Invalid Data）
+  after: 11.6 注意：无效数据（Invalid Data）
+- line: 11006
+  before: 11.7 注释：生成了缺失值
+  after: 11.7 注意：生成了缺失值
+- line: 11080
+  before: 11.8 注释：数值已转换为字符（或反之）
+  after: 11.8 注意：数值已转换为字符（或反之）

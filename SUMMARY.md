@@ -2311,6 +2311,7 @@
 +   [Linux 编程接口：Linux 和 UNIX 系统编程手册](docs/the-linux-programming-interface-a-linux-und-unix-system-prog/README.md)
 +   [冒险游戏编程入门指南：用 C#（及语言）编写复古文本冒险游戏](docs/the-little-book-of-adventure-game-programming-program-retro-/README.md)
 +   [指针小书：C 程序员的（编程小书系列）](docs/the-little-book-of-pointers-for-c-programmers-little-program/README.md)
++   [SAS 小书：入门指南，第五版](docs/the-little-sas-book-a-primer-fifth-edition/README.md)
 +   [SAS 入门指南：入门教程，第六版](docs/the-little-sas-book-a-primer-sixth-edition/README.md)
 +   [Enterprise Guide 4.2 的 SAS 小书 基于印本版本记录的描述。- 包括索引](docs/the-little-sas-book-for-enterprise-guide-42-description-base/README.md)
 +   [主持人生存指南：处理用户研究中的常见、棘手及棘手情况](docs/the-moderators-survival-guide-handling-common-tricky-and-sti/README.md)
