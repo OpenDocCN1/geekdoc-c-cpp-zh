@@ -1,0 +1,115 @@
+
+- R288 Den Abstand zwischen zwei Punkten berechnen 928
+- R289 Ein Balkendiagramm zeichnen 930
+- R290 Farbwerte mischen 934
+- R291 Eine Verkreiselung programmieren 938
+- R292 Eine 2D-Vektorgrafik manipulieren 941
+- R293 Geometrische Transformationen durchführen 946
+- R294 Eine Grafik scrollen 948
+- R295 Eine Bitmap erzeugen und als Datei speichern 949
+- R296 Eine Metafilegrafik erzeugen und speichern 950
+- R297 Einen Fenster-Screenshot erzeugen 952
+- R298 Einen Desktop-Screenshot realisieren 954
+- R299 Auf dem Windows-Desktop zeichnen 956
+- R300 Eine Grafik aus den Programmierressourcen laden 958
+- R301 Zwei Farbwerte miteinander vergleichen 961
+- R302 Einen Farbverlauf erzeugen 962
+- R303 Einen transparenten Stift erzeugen 963
+- R304 Texte gedreht ausgeben 964
+- R305 Text mit Schatten ausgeben 966
+- R306 Mehrzeiligen Text ausgeben 967
+- R307 Text mit Tabulatoren ausgeben 968
+- R308 Die installierten Schriftarten ermitteln 969
+- R309 Die JPEG-Kompression festlegen 971
+- R310 Eine Grafik maskieren 972
+- R311 Die Transparenz einer Grafik steuern 974
+- R312 Einfache GIF-Animationen wiedergeben 976
+- R313 Auf einzelne GIF-Frames zugreifen 978
+- R314 Aus animierten Gifs ein Bitmap-Strip erzeugen 980
+- R315 Flackernde Grafikausgaben vermeiden 981
+- R316 Einfache Grafikanimationen realisieren 983
+- R317 RGB-Grafiken manipulieren 985
+- R318 Einen Markierungsrahmen erzeugen 992
+- R319 Zeichenoperationen mit der Maus realisieren 994
+- R320 Ein Testbild programmieren 997
+
+## 13 Drucker/Drucken 1001
+
+- R321 Mit C# drucken 1001
+- R322 Den Windows Standard-Drucker ermitteln 1002
+- R323 Den Windows Standard-Drucker ändern 1003
+- R324 Die verfügbaren Drucker ermitteln 1004
+- R325 Einen Drucker auswählen 1005
+- R326 Papierformate und Seitenabmessungen bestimmen 1006
+- R327 Den physikalischen Druckbereich ermitteln 1008
+- R328 Die aktuelle Seitenausrichtung ermitteln 1009
+- R329 Testen ob es sich um einen Farbdrucker handelt 1009
+- R330 Die physische Druckauflösung abfragen 1010
+- R331 Prüfen, ob beidseitiger Druck möglich ist 1011
+- R332 Einen Informationsgerätetext erzeugen 1011
+- R333 Drucken mit Millimeter-Angaben 1013
+- R334 Die Seitenränder für den Druck festlegen 1014
+- R335 Einen Druckjobnamen vergeben 1016
+- R336 Die Anzahl der Kopien festlegen 1017
+- R337 Beidseitigen Druck realisieren 1017
+- R338 Bestimmte Seitenbereiche drucken 1018
+- R339 Den PageSetup-Dialog verwenden 1023
+- R340 Das Windows-Drucker-Fenster anzeigen 1026
+- R341 Eine Textdatei drucken 1027
+- R342 Den Inhalt einer TextBox drucken 1029
+- R343 Den Drucker umfassend konfigurieren 1031
+- R344 Mit Microsoft Word per OLE drucken 1041
+- R345 Ein Microsoft Word-Formular füllen und drucken 1044
+- R346 Mit Microsoft Access drucken 1048
+- R347 Die Drucker-Konfiguration anzeigen 1049
+- R348 Diverse Druckereigenschaften bestimmen 1051
+- R349 Dokumente mit dem Internet Explorer drucken 1052
+- R350 Einen Drucker anhalten 1054
+
+## 14 Dateien/Verzeichnisse 1057
+
+- R351 Mit den Dateidialogen auf eine Textdatei zugreifen 1057
+- R352 Alle Unterverzeichnisse auflisten 1061
+- R353 Alle Dateien auflisten 1062
+- R354 Die GetFileSystemInfos-Methode verwenden 1063
+- R355 Die Path-Klasse kennen lernen 1065
+- R356 Verzeichnis- und Datei-Informationen gewinnen 1066
+- R357 Änderungen im Dateisystem überwachen 1070
+- R358 Dateien rekursiv suchen 1073
+- R359 Eine sequenzielle Datei lesen und schreiben 1075
+- R360 Serialisierte Objekte in einer Datei ablegen 1078
+- R361 Den Inhalt einer ListView als Datei abspeichern 1082
+- R362 Den Verzeichnisinhalt in einer ListView anzeigen 1087
+- R363 Einen Verzeichnisbaum in eine TreeView einlesen 1090
+- R364 Eine Datei verschlüsseln 1092
+- R365 Eine Datei komprimieren 1095
+- R366 Die vorhandenen Laufwerke feststellen 1097
+- R367 Das Einlesen einer Datei mit ProgressBar anzeigen 1098
+- R368 Echte ZIP-Dateien erstellen 1100
+- R369 PDFs erstellen/exportieren 1102
+  - iTextSharp 1103
+  - PDFsharp 1104
+- R370 Eine CSV-Datei erstellen 1106
+- R371 Eine CSV-Datei mit LINQ lesen und auswerten 1109
+- R372 Einen korrekten Dateinamen erzeugen 1112
+
+## 15 XML 1113
+
+- R373 Ein DataSet in einen XML-String konvertieren 1113
+- R374 Ein DataSet in einer XML-Datei speichern 1117
+- R375 In Dokumenten mit dem XPathNavigator navigieren 1120
+- R376 In Dokumenten mit XElement/XDocument navigieren 1124
+- R377 In Dokumenten mit dem XPathNavigator suchen 1128
+- R378 Hierarchische Daten in einer TreeView darstellen 1131
+- R379 XML-Daten mit dem XmlReader lesen 1134
+- R380 XML-Daten mit LINQ to XML einlesen/filtern 1137
+- R381 XML-Daten mit dem XmlWriter erzeugen 1139
+- R382 XML-Dokumente mit LINQ to XML erzeugen 1141
+- R383 Verzeichnisstruktur als XML-Dokument sichern 1143
+- R384 Binäre Daten in einem XML-Dokument speichern 1145
+- R385 Objektstrukturen im XML-Format sichern 1148
+- R386 XML-Dokumente mit XSLT transformieren 1153
+- R387 XML-Dokumente mit LINQ transformieren 1155
+- R388 XML-Daten mit XmlDataDocument bearbeiten 1156
+- R389 XML-Daten in SQL Server-Tabellen speichern 1159
+- R390 XML-Dokumente in Webanwendungen anzeigen 1160
