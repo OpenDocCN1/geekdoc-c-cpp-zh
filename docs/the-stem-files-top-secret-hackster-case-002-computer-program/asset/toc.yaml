@@ -1,0 +1,11 @@
+level_changes:
+- line: 6
+  before: 3
+  after: 2
+- line: 10
+  before: 3
+  after: 2
+text_changes:
+- line: 6
+  before: 关于艺术家：D.C. London
+  after: 关于作者：D.C. London

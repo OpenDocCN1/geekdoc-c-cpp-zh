@@ -2337,6 +2337,7 @@
 +   [五个 Bug 的秘密（强力程序员）](docs/the-secret-of-the-five-bugs-power-coders/README.md)
 +   [软件工匠：专业主义、实用主义与自豪感（Robert C. Martin 系列）](docs/the-software-craftsman-professionalism-pragmatism-pride-robe/README.md)
 +   [双重截断数据的统计分析：R 语言应用（Wiley 概率与统计系列）](docs/the-statistical-analysis-of-doubly-truncated-data-with-appli/README.md)
++   [STEM 档案：绝密：Hackster。案件002：计算机编程与网络安全](docs/the-stem-files-top-secret-hackster-case-002-computer-program/README.md)
 +   [龟兔赛跑：寓言（通过读者剧场培养流畅度）](docs/the-tortoise-and-the-hare-fables-building-fluency-through-re/README.md)
 +   [复杂度类理论](docs/theory-of-complexity-classes/README.md)
 +   [像程序员一样思考：创意问题解决入门指南](docs/think-like-a-programmer-an-introduction-to-creative-problem-/README.md)
