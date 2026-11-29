@@ -2422,6 +2422,7 @@
 +   [WPF 程序员参考指南：CA 2010 和 .NET 4 的 Windows Presentation Foundation](docs/wpf-programmers-reference-windows-presentation-foundation-wi/README.md)
 +   [编写 C 编译器：从零构建真实的编程语言指南](docs/writing-a-c-compiler-build-a-real-programming-language-from-/README.md)
 +   [编写有效的业务规则：实用方法指南](docs/writing-effective-business-rules-a-practical-method/README.md)
++   [Wrox 跨平台 Android 和 iOS 移动开发三合一](docs/wrox-cross-platform-android-and-ios-mobile-development-three/README.md)
 +   [wxWidgets 跨平台 GUI 编程](docs/wx-xplat-gui-prog/README.md)
 +   [X86 反汇编：探索 C 语言、x86 汇编与机器码之间的关系](docs/x86-disassembly-exploring-the-relationship-between-c-x86-ass/README.md)
 +   [Xamarin：初学者的 Xamarin，C# .NET 和 Xamarin 第一个移动应用构建指南 - 第4版](docs/xamarin-xamarin-for-beginners-building-your-first-mobile-app/README.md)
