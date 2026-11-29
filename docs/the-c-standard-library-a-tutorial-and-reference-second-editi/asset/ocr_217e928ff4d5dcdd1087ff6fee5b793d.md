@@ -1,0 +1,5 @@
+only if you meet *all* these requirements. It might often be enough to fulfill requirements only partially so that some but not all behavior might work. Even some standard STL containers violate STL container requirements. For example, *forward_list*s do not provide `size()`, and arrays do not fulfill the general requirement that an STL container initialized with the default constructor is empty.
+
+# 6.13.2 Deriving from STL Types
+
+Another question is whether you can extend the behavior of STL types by deriving from them and adding behavior. However, usually that's not possible. For performance reasons, all the STL classes have no virtual functions and are therefore not provided for polymorphism through public inheritance. To add new behavior for containers, you should define a new class that internally uses STL classes or derives privately from them.

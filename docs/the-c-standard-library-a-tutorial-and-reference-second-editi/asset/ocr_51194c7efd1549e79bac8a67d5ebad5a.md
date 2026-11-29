@@ -1,0 +1,17 @@
+bytes. Conceptually, this does not differ from representations that use just 1 byte for locales where ISO-Latin-1 or even ASCII is sufficient. Multibyte representation is more compact than wide-character representation. Thus, the multibyte representation is normally used to store data outside of programs. Conversely, it is much easier to process characters of fixed size, so the wide-character representation is usually used inside programs.
+
+During a multibyte string, the same byte may represent a character or even just a part of the character. During iteration through a multibyte string, each byte is interpreted according to a current “shift state.” Depending on the value of the byte and the current shift state, a byte may represent a certain character or a change of the current shift state. A multibyte string always starts in a defined initial shift state. For example, in the initial shift state, the bytes may represent ISO-Latin-1 characters until an escape character is encountered. The character following the escape character identifies the new shift state. For example, that character may switch to a shift state in which the bytes are interpreted as Arabic characters until the next escape character is encountered.
+
+# ## 16.1.2 Different Character Sets
+
+The most important character sets are:
+
++   - **US-ASCII**, a 7-bit character set standardized since 1963 for teleprinters and other devices, so that the first 16 values are “nonprintable characters,” such as carriage-return, horizontal tab, backspace, or a bell. This character set serves as base for all other character sets, and usually the values between 0x20 and 0x7F have the same characters in all other character sets.
++   - **ISO-Latin-1** or **ISO-8859-1** (see _ISO Latin1_), an 8-bit character set, standardized since 1987 to provide all characters of the “Western European” languages. Also, this character set serves as base for all other character sets, and usually the values between 0x20 and 0x7F and from 0xA0 to 0xFF have the same characters in all other character sets.
++   - **ISO-Latin-9** or **ISO-8859-15** (see _ISO Latin9_), an 8-bit character set, standardized since 1999 to provide an improved version of all characters of the “Western Europe” languages by replacing some less common symbols with the euro sign and other special characters.
++   - **UCS-2**, a 16-bit fixed-sized character set, providing the 65,536 most important characters of the Universal Character Set and Unicode standards.
++   - **UTF-8** (see _[UTF8]_), a multibyte character-set using between one and four octets of 8 bits to represent all characters of the Universal Character Set and Unicode standards. It is widely used in the world of the World Wide Web.
++   - **UTF-16**, a multibyte character-set using between one and two code units of 16 bits to represent all characters of the Universal Character Set and Unicode standards.
++   - **UCS-4** or **UTF-32**, a 32-bit fixed-sized character set, providing all standardized characters of the Universal Character Set and Unicode standards.
+
+Note that UTF-16 and UTF-32 might have a byte order mark (BOM) at the beginning of the whole character sequence to mark whether big-endian (default) or little-endian byte order is used. Alternatively, you can explicitly specify UTF-16BE, UTF-16LE, UTF-32BE, or UTF-32LE.
