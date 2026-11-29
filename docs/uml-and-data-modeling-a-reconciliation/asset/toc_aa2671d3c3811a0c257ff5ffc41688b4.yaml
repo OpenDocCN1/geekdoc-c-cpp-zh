@@ -1,0 +1,104 @@
+level_changes:
+- line: 60
+  before: 2
+  after: 1
+- line: 110
+  before: 2
+  after: 1
+- line: 132
+  before: 2
+  after: 1
+- line: 143
+  before: 3
+  after: 2
+- line: 158
+  before: 3
+  after: 2
+- line: 166
+  before: 3
+  after: 2
+- line: 395
+  before: 2
+  after: 1
+- line: 524
+  before: 2
+  after: 3
+- line: 852
+  before: 2
+  after: 1
+- line: 856
+  before: 3
+  after: 2
+- line: 1197
+  before: 2
+  after: 3
+- line: 1213
+  before: 2
+  after: 3
+- line: 1349
+  before: 2
+  after: 1
+- line: 1353
+  before: 3
+  after: 2
+- line: 1387
+  before: 3
+  after: 2
+- line: 1391
+  before: 3
+  after: 2
+- line: 1401
+  before: 3
+  after: 2
+- line: 1423
+  before: 3
+  after: 2
+- line: 1427
+  before: 3
+  after: 2
+- line: 1435
+  before: 3
+  after: 2
+- line: 1577
+  before: 2
+  after: 1
+- line: 1818
+  before: 2
+  after: 1
+- line: 1870
+  before: 2
+  after: 1
+- line: 2144
+  before: 2
+  after: 3
+- line: 2175
+  before: 2
+  after: 3
+- line: 2492
+  before: 2
+  after: 3
+- line: 2895
+  before: 2
+  after: 3
+- line: 2897
+  before: 2
+  after: 1
+- line: 3178
+  before: 2
+  after: 1
+- line: 3298
+  before: 2
+  after: 1
+text_changes:
+- line: 1723
+  before: 图 5-5：方名称
+  after: 图 5-5：Party 名称
+- line: 1727
+  before: 表 5.3 联邦快递的名称
+  after: 表 5-3：联邦快递的名称
+- line: 1777
+  before: 图 5-6：方名称和标识符分配
+  after: 图 5-6：Party 名称和标识符分配
+- line: 2492
+  before: '表 B-10: Booch 模型元素'
+  after: '表 B-11: Booch 模型元素'

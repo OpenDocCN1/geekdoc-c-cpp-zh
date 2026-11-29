@@ -1,0 +1,7 @@
+![](bbox=[0.2, 0.1, 0.85, 0.48])
+
+# Figure 3-9: Projects
+
+Take note of a significant characteristic of the set of identifiers of **Constrained Project Assignment**: if each assignment is uniquely identified by the **Person** and the **Project**, no **Person** can work for the same **Project** twice. There can be no more than one instance of “Charlie” working on the “I-10 upgrade project.” If he leaves and wants later to return to the job, he is out of luck. This is exactly the constraint described above on UML’s *association class* described previously. (See page 65.)
+
+This may be exactly what the organization wants to say. Using natural identifiers allows this rule to be expressed, while surrogate object identifiers would not. If this is not the enterprise’s intent, of course, the model is incorrect. As an alternative, instances of **Open Project Assignment** are identified not only by the roles they play, but also by the values of the attribute “Scheduled Start Date”. Thus, if Charlie worked for one period that was scheduled to start on January 25, 2007, actually stopped working (“Actual Stop Date”) on June 15, 2007, and then returned to the project November 3, 2007, this would be no problem. Different dates on the two instances would keep the instances unique.

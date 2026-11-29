@@ -1,0 +1,13 @@
+# Namespaces
+
+UML is organized around the object-oriented concept of *namespace*, which refers to a collection of objects to be treated as a named group. The architecture of object-oriented programming is predicated on this concept. The problem with this, however—as described above in the section on relationships—is that it makes it extremely difficult to treat a subject/predicate/object as a logical unit, since the object class cannot be contained in the namespace that is the subject class. A “property” of the subject class is the *rolename* only, without the class that is being named. For example, in Figure 2-11, above, “an example of” can be a property of *Internal Organization*, but “an example of Internal Organization Type” cannot. Moreover, since in the object-oriented world, there can be no duplicate role names, there could not also be “an example of Internal Organization Class”, or some such—even though the total meaning of the predicate is *not* duplicated.
+
+Here is another place where the architectural entity/relationship modeler must part company from the object-oriented designer.
+
+# Object Oriented Design vs. Relational Database Design
+
+Given the conversion described above, it is certainly appropriate for an architectural entity/relationship model to provide a starting point for an object-oriented UML design, just as it can provide a starting point for relational database design. Indeed, the point of architectural modeling is that it is technology independent and can therefore serve as the starting point for any kind of design. The real differences are between the different approaches to design. In one sense, these are not the concern of this book, but it is worth discussing them to provide context.
+
+# Persistent Data
+
+At the technology level, one significant difference in point of view between the object-oriented design and database design camps is the fact that the latter are concerned with *storing* data. This means the structure of data is important, since it determines how to organize data that are relatively permanent. Object-orientation, on the other hand, originated in real-time systems, and it is thus primarily concerned only with the *manipulation* of data. Originally, the data describing the objects manipulated (chiefly fluid flows and the valves that controlled them) were not expected to survive the end of the program’s processing. Object-orientation became a force in commercial
