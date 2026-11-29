@@ -2362,6 +2362,7 @@
 +   [迁移和树：结构化操作语义学入门指南](docs/transitions-and-trees-an-introduction-to-structural-operatio/README.md)
 +   [图灵的愿景：计算机科学的诞生](docs/turings-vision-the-birth-of-computer-science-the-mit-press/README.md)
 +   [C# 与 Twilio 速查指南](docs/twilio-with-c-succinctly/README.md)
++   [类型与编程语言](docs/types-and-programming-languages-the-mit-press/README.md)
 +   [TypeScript 深度探究](docs/typescript-deep-dive/README.md)
 +   [TypeScript：JavaScript 开发指南](docs/typescript-javascript-development-guide/README.md)
 +   [UML 与数据建模：协调](docs/uml-and-data-modeling-a-reconciliation/README.md)

@@ -1,0 +1,13 @@
+will always have this slender form: since no evaluation rule has more than one premise, there is no way to construct a branching derivation tree. The terminology will make more sense when we consider derivations for other inductively defined relations, such as typing, where some of the rules do have multiple premises.
+
+The fact that an evaluation statement t --> t' is derivable iff there is a derivation tree with t --> t' as the label at its root is often useful when reasoning about properties of the evaluation relation. In particular, it leads directly to a proof technique called induction on derivations. The proof of the following theorem illustrates this technique.
+
+# 3.5.4 THEOREM [DETERMINACY OF ONE-STEP EVALUATION]: If t --> t' and t --> t'', then t' = t''.
+
+Proof: By induction on a derivation of t --> t'. At each step of the induction we assume the desired result for all smaller derivations, and proceed by a case analysis of the evaluation rule used at the root of the derivation. (Notice that the induction here is not on the length of an evaluation sequence: we are looking just at a single step of evaluation. We could just as well say that we are performing induction on the structure of t, since the structure of an "evaluation derivation" directly follows the structure of the term being reduced. Alternatively, we could just as well perform the induction on the derivation of t --> t' instead.)
+
+If the last rule used in the derivation of t --> t' is E-IF-TRUE, then we know that t has the form if t1 then t2 else t3, where t1 = true. But now it is obvious that the last rule in the derivation of t --> t'' cannot be E-IFALSE, since we cannot have both t1 = true and t1 = false. Moreover, the last rule in the second derivation cannot be E-IF either, since the premise of this rule demands that t1 --> t1' for some t1', but we have already observed that true does not evaluate to anything. So the last rule in the second derivation can only be E-IF-TRUE, and it immediately follows that t' = t''.
+
+Similarly, if the last rule used in the derivation of t --> t' is E-IF-FALSE, then the last rule in the derivation of t --> t'' must be the same and the result is immediate.
+
+Finally, if the last rule used in the derivation of t --> t' is E-IF, then the form of this rule tells us that t has the form if t1 then t2 else t3, where t1 --> t1' for some t1'. By the same reasoning as above, the last rule in the derivation of t --> t'' can only be E-IF, which tells us that t has the form if t1 then t2 else t3 (which we already know) and that t1 --> t1'' for some t1''. But now the induction hypothesis applies (since the derivations of t1 --> t1' and t1 --> t1'' are subderivations of the original derivations of t --> t' and
