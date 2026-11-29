@@ -1,0 +1,11 @@
+![](bbox=[0.106, 0.103, 0.906, 0.468])
+
+Farragut Runs by Vicksburg. Subtitled “On the Memorable 28th of June 1862,” this Confederate print depicts the bombardment of Vicksburg when the oceangoing USN ships passed above the city. Prominent on the horizon is the new Warren County Courthouse (left) and St. Paul’s Catholic Church (center) (U.S. Army Military History Institute).
+
+force, with the bluejackets overawed by the appearances of the vessels from their opposite squadrons. The blue-water tars marveled at the squat turtles of the Western Flotilla while the freshwater men marveled at the deep-water men-o’-war. The Confederates were not pleased to see either.
+
+Eliot Callender, a veteran USN participant, has left us a vivid description of what the days were like for the Federals early on during what he called “one of the greatest gatherings of the War”:
+
+The day was ushered in with the echoes of bugle calls, the rat-a-tat-tat of snare drums, the smoke of a thousand camp fires mingling with the morning air. Busy little steam tugs puffed and darted hither and yon across the river. Now and then, the strains of music would be wafted from the deck of one of the big men-of-war, whose frothing batteries were duplicated in the bosom of the river below. Gay colored signal flags would be run up to the mast-head of the admiral’s flag ship, and as quickly disappear, as if to exist in the presence of the magnificent Admiral ensign, which floated idly at the stern.... A cloud of black smoke away up the river preceded several additional transports, loaded to the guards with fresh troops. The cheers from the boats were answered with cheers from the shore, and so all day long and into the night, this never-ceasing panorama of life and bustle and beauty moved on.
+
+That evening, several newly arrived soldiers from the 5th (later 9th) Kentucky Regiment, including Pvt. John S. Jackman, were detailed for picket duty on the “steep and rugged bluffs” above the town. He was surprised to find that “though the day had been very hot, the wind swept down the river at night, cold and disagreeable.”

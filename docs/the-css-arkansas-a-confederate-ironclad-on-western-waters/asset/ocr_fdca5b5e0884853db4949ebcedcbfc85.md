@@ -1,0 +1,19 @@
+a few working-class riverfront citizens not already enlisted stepped forward and signed articles. Among these, as the casualty figures from the July 22 fight show, were a number of men from the 3rd Kentucky, as well as several additional Louisiana volunteers. Then, as Lt. Read later revealed, they went aboard the *Arkansas* "and saw the shot holes through the vessel's sides, and heard sailors' reports of the terrible effect of shell and splinters, and were made aware of the danger of the mortar shells that fell continuously around the ship." After that, "many found pretexts to go back to their commands; many took the 'shell fever' and went to the hospital."
+
+So it was that Brown's early recruiting successes failed and even he had problems with disciplining the soldiers who remained, some of whom may have been among the 46 leaving. Lt. Read, who had little use for such volunteers, related a story, which most likely occurred during the berthing shift on the 19th:
+
+We were engaged hauling the ship into a position near one of our batteries; but having but few sailors to haul on the wharf, we were progressing slowly, when Lieutenant Stevens, the executive officer, came on deck, and perceiving a crowd of volunteers sitting on deck playing cards, he said, rather sharply, "Come, volunteers, that won't do: get up from there and give us a pull." One of the players looked up at Lieutenant Stevens and replied, "Oh! Hell, we ain't no deck hands"; and eyeing the man sitting opposite him, was heard to say, "I go you two better."
+
+Just as Flag Officer Davis was getting off a message to RAdm. Farragut, Capt. E.B. Pike came aboard the *Benton* to report that the mortars had struck the *Arkansas* twice more.
+
+During the day, Lt. Col. Ellett, aboard the ram *Switzerland* anchored not too far from the mouth of the Yazoo River above, wrote to Flag Officer Davis inquiring whether "you have given my proposition your careful consideration." It was hoped that the *Arkansas* attack plan he had offered the previous day did not entail so much risk of failure as to prohibit the attempt. Again, the Federal ram chief asked for the favor of a reply, but he was again ignored. A copy of his message was also received by RAdm. Farragut, who undoubtedly viewed it with considerably more favor.
+
+All of the logbooks of the vessels anchored above and below Vicksburg report that this Sunday was among the hottest yet endured. Sickness continued to take a significant toll on Federal sailors, while ashore, troops of Brig. Gen. Williams were dying in significant numbers. This day alone, 10 men died in the 30th Massachusetts Infantry Regiment.
+
+Heat and disease reduced the number of men available to work the mortars of May-nadier and Pike and, consequently, the big guns were not worked between the hours of 11:00 A.M. and 6:00 P.M. It is not reported in Federal records, but there may have been another reason.
+
+Late in the afternoon, Flag Officer William F. Lynch arrived in Vicksburg from Jackson and was welcomed aboard. J. Thomas Scharf tells us that, after a meeting with the ram's weary captain, Cmdr. Brown's superior relieved him "for a few hours to enable him to go ashore and take a dinner and a sound sleep, of which he was in great need and which he had not had for more than week."
+
+It is difficult, given the suicidal orders he issued in early August, for credit to be given to the story about Capt. Lynch that historian next relates Capt. Brown, who apparently was not present, later confirmed that "in three days. we were again in condition to move and to menace at our will either fleet, thus compelling the enemy's entire force, in the terrible July heat, to keep up steam day and night."
+
+According to Scharf, once Brown was ashore, Flag Officer Lynch, in temporary command, though probably deferring to Lt. Stevens, ordered the *Arkansas* to depart "up the
