@@ -1,0 +1,2638 @@
+- pgno: 0
+  md: '# YAWS HANDBOOK OF PROPERTIES FOR AQUEOUS SYSTEMS
+
+
+    Water solubility, Henry''s law constant, activity coefficient at infinite dilution,
+    octanol-water partition coefficient, and bioconcentration factor. Gases and liquids.
+    Hydrocarbon, oxygen, nitrogen, sulfur, and halogen organics. Ag to Zn inorganics.
+    Coverage for 17,390 organics and 340 inorganics.
+
+
+    # CARL L. YAWS
+
+
+    PROFESSOR OF CHEMICAL ENGINEERING
+
+    LAMAR UNIVERSITY
+
+    BEAUMONT, TEXAS
+
+
+    2012'
+  merge: -1
+  img_proc: true
+- pgno: 1
+  md: '# # CONTENTS
+
+
+    +   Contributors....................................................................iv
+
+    +   Acknowledgements....................................................................iv
+
+    +   Disclaimer....................................................................iv
+
+
+    Chapter Table
+
+
+    +   1. Solubility of Organic Compounds in Water.................... Table 1
+
+    +   2. Solubility of Water in Organic Compounds.................... Table 2
+
+    +   3. Solubility of Inorganic Compounds in Water.................... Table 3
+
+    +   4. Solubility of Hydrocarbons in Salt Water.................... Table 5
+
+    +   5. Solubility of Organic Compounds in Water as a Function of Temperature....................
+    Table 5
+
+    +   6. Solubility of Water in Organic Compounds as a Function of Temperature....................
+    Table 6
+
+    +   7. Solubility of Inorganic Compounds in Water as a Function of Temperature....................
+    Table 7
+
+    +   8. Solubility of Gases in Water – Organic Compounds.................... Table
+    8
+
+    +   9. Solubility of Gases in Water – Inorganic Compounds....................
+    Table 9
+
+    +   10. Henry''s Law Constant for Organic Compounds in Water....................
+    Table 10
+
+    +   11. Henry''s Law Constant for Water in Organic Compounds....................
+    Table 11
+
+    +   12. Henry''s Law Constant for Gases in Water – Organic Compounds....................
+    Table 12
+
+    +   13. Henry''s Law Constant for Gases in Water – Inorganic Compounds....................
+    Table 13
+
+    +   14. Activity Coefficient at Infinite Dilution - Organic Compounds in Water
+    .. Table 14
+
+    +   15. Activity Coefficient at Infinite Dilution – Water in Organic Compounds
+    .. Table 15
+
+    +   16. Octanol-Water Partition Coefficient for Organic Compounds....................
+    Table 16
+
+    +   17. Bioconcentration Factor for Organic Compounds.................... Table
+    17
+
+
+    # References
+
+
+    # Appendix
+
+
+    +   A. Solubility of Water in Organic Compounds – Correlations....................Appendix
+    A
+
+    +   B. Solubility of Hydrocarbons in Salt Water – Correlations....................Appendix
+    B
+
+    +   C. Solubility of Organic Compounds in Water as a Function of Temperature –
+    Correlations....................Appendix C
+
+    +   D. Solubility of Water in Organic Compounds as a Function of Temperature –
+    Correlations....................Appendix D
+
+    +   E. Activity Coefficient at Infinite Dilution - Organic Compounds in Water
+    – Correlations....................Appendix E
+
+    +   F. Activity Coefficient at Infinite Dilution - Water in Organic Compounds
+    – Correlations....................Appendix F
+
+    +   G. Octanol-Water Partition Coefficient of Organic Compounds - Correlations....................Appendix
+    G'
+  merge: -1
+  img_proc: true
+- pgno: 2
+  md: '# Chapter 1
+
+
+    # Solubility of Organic Compounds in Water
+
+
+    Carl L. Yaws Lamar University, Beaumont, Texas
+
+
+    # Tabulation Results
+
+
+    The tabulation of values for solubility in water are given in Table 1. The tabulation
+    is arranged by carbon number (C, C2, C3, ....) to provide ease of use in quickly
+    locating the data by using the chemical formula. The compound name, CAS No (Chemical
+    Abstracts Registry Number), and molecular weight are provided in the adjacent
+    columns. The next several columns provide temperature, values, and code for solubility
+    of organic compounds in water. The code for the tabulation indicates the basis
+    for the values which involves both experimental data and estimates.
+
+
+    In preparing the tables, a literature search was conducted to identify data source
+    publications for organics (1-246). Both experimental values for the property under
+    consideration and parameter values for estimation of the property are included
+    in the source publications. The publications were screened and copies of appropriate
+    data were made. These data were then keyed into the computer to provide a database
+    of values for compounds for which experimental data are available. The database
+    also served as a basis to check the accuracy of the estimation methods. Upon completion
+    of data collection, estimation of the values for the remaining compounds was performed.
+    The numerous point values were processed using a computer program for minimum
+    deviation.
+
+
+    The excellent compilations by Horvath (64); Howard and Melay (65); Mackay, Shiu,
+    Ma, and Lee (100-101); Solubility Data Series (138-174); Stephenson et. al. (178-186);
+    Verschuuren (197); web sites (200-210); Yalkowsky (213-216); and Yaws (217-233,
+    245) were primarily used for solubility of organic compounds in water. Boiling
+    point temperatures were ascertained from data compilations by Yaws (240-246).
+
+
+    The estimates are primarily based on literature methods and empirical correlations
+    developed by the author. For organic compounds, experimental data available in
+    the literature are very limited for isomers; large molecules (C10 and higher);
+    and substituted organics containing halogens, nitrogen, oxygen, and sulfur. In
+    the absence of data, the estimates for isomers, large molecules, and substituted
+    organics should be considered as rough approximations useful for initial analysis.
+    If initial analysis is favorable, follow-up experimental determination is recommended.
+
+
+    Comparisons of correlation and experimental data values are shown in Figures 1-1
+    to 1-5 for representative substances. The graphs discloses favorable agreement
+    of correlation and data for the chemical families.
+
+
+    # Example
+
+
+    A chemical spill of hexane (C6H14) occurs into a body of water at ambient conditions
+    (25 C). Determine the concentration in water at saturation. Inspection of the
+    tabulation for solubility in water yields: S = 9.5 parts per million by weight,
+    ppm(wt)
+
+
+    # References
+
+
+    References are given in the section near the end of the book.'
+  merge: -1
+  img_proc: true
+- pgno: 3
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_3_0.png)
+
+
+    # Figure 1-1 Solubility of Alkanes in Water
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_3_1.png)
+
+
+    # Figure 1-2 Solubility of Alcohols in Water'
+  merge: -1
+  img_proc: true
+- pgno: 4
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_4_0.png)
+
+
+    # Figure 1-3 Solubility of Amines - primary in Water
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_4_1.png)
+
+
+    # Figure 1-4 Solubility of Mercaptans in Water'
+  merge: -1
+  img_proc: true
+- pgno: 5
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_5_0.png)
+
+
+    Figure 1-5 Solubility of Chloro1 Compounds (Monochloroalkanes) in Water'
+  merge: -1
+  img_proc: true
+- pgno: 6
+  md: '# Chapter 2
+
+
+    # Solubility of Water in Organic Compounds
+
+
+    Carl L. Yaws
+
+
+    Lamar University, Beaumont, Texas
+
+
+    # Tabulation Results
+
+
+    The tabulation of values for solubility of water are given in Table 2. The tabulation
+    is arranged by carbon number (C, C2, C3, ....) to provide ease of use in quickly
+    locating the data by using the chemical formula. The compound name, CAS No (Chemical
+    Abstracts Registry Number), and molecular weight are provided in the adjacent
+    columns. The next several columns provide temperature, values, and code for solubility
+    of organic compounds in water. The code for the tabulation indicates the basis
+    for the values which involves both experimental data and estimates.
+
+
+    In preparing the tables, a literature search was conducted to identify data source
+    publications for organics (1-246). Both experimental values for the property under
+    consideration and parameter values for estimation of the property are included
+    in the source publications. The publications were screened and copies of appropriate
+    data were made. These data were then keyed into the computer to provide a database
+    of values for compounds for which experimental data are available. The database
+    also served as a basis to check the accuracy of the estimation methods. Upon completion
+    of data collection, estimation of the values for the remaining compounds was performed.
+    The numerous point values were processed using a computer program for minimum
+    deviation.
+
+
+    The excellent compilations by Horvath (64); Solubility Data Series (138-174);
+    Stephenson et. al. (178-186); and Yaws (236-238) were primarily used for water
+    in organic compounds. Boiling point temperatures were ascertained from data compilations
+    by Yaws (240-246).
+
+
+    The estimates are primarily based on literature methods and empirical correlations
+    developed by the author. For organic compounds, experimental data available in
+    the literature are very limited for isomers; large molecules (C10 and higher);
+    and substituted organics containing halogens, nitrogen, oxygen, and sulfur. In
+    the absence of data, the estimates for isomers, large molecules, and substituted
+    organics should be considered as rough approximations useful for initial analysis.
+    If initial analysis is favorable, follow-up experimental determination is recommended.
+
+
+    Comparisons of correlation and experimental data values are shown in Figures 2-1
+    to 2-4 for representative substances. The graphs discloses favorable agreement
+    of correlation and data for the chemical families.
+
+
+    # Example
+
+
+    A water spill contacts hexane (C6H14) at ambient conditions (25 C). Determine
+    the concentration of water in the hexane at saturation.
+
+
+    Inspection of the tabulation for solubility of water yields:
+
+
+    S = 89.973 parts per million by weight, ppm(wt)
+
+
+    # References
+
+
+    References are given in the section near the end of the book.'
+  merge: -1
+  img_proc: true
+- pgno: 7
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_7_0.png)
+
+
+    # Figure 2-1 Solubility of Water in Alkanes
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_7_1.png)
+
+
+    # Figure 2-2 Solubility of Water in Ethers'
+  merge: -1
+  img_proc: true
+- pgno: 8
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_8_0.png)
+
+
+    # Figure 2-3 Solubility of Water in Amines – secondary (straight)
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_8_1.png)
+
+
+    # Figure 2-4 Solubility of Water in Chloro1 Compounds (Monochloroalkanes)'
+  merge: -1
+  img_proc: true
+- pgno: 9
+  md: '# # Chapter 3
+
+
+    # ## Solubility of Inorganic Compounds in Water
+
+
+    Carl L. Yaws
+
+    Lamar University, Beaumont, Texas
+
+
+    # ### Tabulation Results
+
+
+    The tabulation of values for solubility in water are given in Table 3. The tabulation
+    is arranged by alphabetical order (Ag, Al, B, ..., ...) to provide ease of use
+    in quickly locating the data by using the chemical formula. The compound name,
+    CAS No (Chemical Abstracts Registry Number), and solubility values are provided
+    in the adjacent columns. The last column provides the code for the tabulation.
+
+
+    In preparing the tabulation, a literature search was conducted to identify data
+    source publications for inorganics (248-267). These data were then keyed into
+    the computer to provide a database of values for compounds for which experimental
+    data are available. The excellent compilations by CRC (251); Krumgalz (253); Perry''s
+    (255); Sohnel and Novotny (258); and Solubility Data Series (259-264) were primarily
+    used for experimental data.
+
+
+    # ### Example
+
+
+    In an industrial operation, sodium hydroxide (NaOH) comes into contact with a
+    body of water at ambient conditions (25 C). Determine the concentration in water
+    at saturation.
+
+
+    Inspection of the tabulation for solubility in water yields:
+
+
+    S = 50.00 wt %
+
+
+    # ### References
+
+
+    References are given in the section near the end of the book.'
+  merge: -1
+  img_proc: true
+- pgno: 10
+  md: '# Chapter 4
+
+    Solubility of Hydrocarbons in Salt Water
+
+
+    Carl L. Yaws
+
+    Lamar University, Beaumont, Texas
+
+
+    # Tabulation Results
+
+
+    The results for solubility of organic compounds in salt water are given in Table
+    4. The tabulation is applicable for alkanes, benzenes, cyclopentanes, and cyclohexanes.
+
+    The results are based on a series expansion in salt concentration:
+
+
+    ```
+
+    log10 S = A + B X + C X^2
+
+    ```
+
+
+    +   where
+
+    +   S = solubility in salt water at 25 C, parts per million by weight, ppm (wt)
+
+    +   X = concentration of salt (NaCl) in water, mg of salt/kg of water
+
+    +   A, B, and C = regression coefficients
+
+
+    The tabulation is arranged by carbon number (C, C2, C3, .....) to provide ease
+    of use in quickly locating the data by using the chemical formula. The compound
+    name, CAS No (Chemical Abstracts Registry Number), and regression coefficients
+    are provided in the adjacent columns. The range of application is denoted by minimum
+    and maximum salt concentrations (XMIN and XMAX). Salt concentrations outside the
+    range of application should not be used. The next column provides the code for
+    the tabulation which is based on both experimental data and estimated values.
+    The last column provides values for solubility in sea water (NaCl concentration
+    of 34,472 mg salt/kg water).
+
+
+    In preparing the tabulation, a literature search was conducted to identify source
+    data publications for hydrocarbons (1-246, 268-281). Both experimental values
+    for the property under consideration and parameter values for estimation of the
+    property are included in the source publications. The publications were screened
+    and copies of appropriate data were made. These data were then keyed into the
+    computer to provide a database of values for compounds for which experimental
+    data are available. The database also served as a basis to check the accuracy
+    of the correlations. The numerous point values were processed using a computer
+    program for minimum deviation.
+
+
+    The excellent compilations by Howard and Meylan (65); Mackay, Shiu, and Ma (100-101);
+    McAuliffe (107); Price (124); Solubility Data Series (138-174); Verschueren (197);
+    Yalkowsky (213-216); and Yaws (217-233) were primarily used for experimental data
+    for solubility in water without salt. For solubility in water containing salt,
+    the compilations of CRC (268), Price (269); Solubility Data Series (270); Sutton
+    and Calder (271); and Yaws (273-276) were primarily used. Boiling point temperatures
+    were ascertained from data compilations by Yaws (276-281).
+
+
+    The estimates are primarily based on literature methods and empirical correlations
+    developed by the author. For hydrocarbons, experimental data available in the
+    literature are very limited for solubility in water containing salt. In the absence
+    of data, the estimates for solubility in salt water should be considered as rough
+    approximations useful for initial analysis. If initial analysis is favorable,
+    follow-up experimental determination is recommended.
+
+
+    Comparisons of correlation and experimental data values are given in Figures 4-1
+    to 4-3 for representative hydrocarbons. The graphs disclose favorable agreement
+    of correlation and data.
+
+
+    # Example
+
+
+    A chemical spill of pentane (C5H12) occurs into a body of water containing 34,472
+    mg of salt (NaCl) / kg of water. Determine the concentration in the salt water
+    at saturation.
+
+
+    Substitution of the regression coefficients from the table and salt concentration
+    into the equation for solubility in water yields:
+
+
+    ```
+
+    log10 S = 1.5855 - 4.4250E-06*34,472 + 2.2125E-12*34,472^2
+
+    S = 10^1.4409 = 22.262 parts per million by weight, ppm(wt)
+
+    ```
+
+
+    # References
+
+
+    References are given in the section near the end of the book.'
+  merge: -1
+  img_proc: true
+- pgno: 11
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_11_0.png)
+
+
+    Figure 4-1 Solubility of Pentane in Salt Water
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_11_1.png)
+
+
+    Figure 4-2 Solubility of Benzene in Salt Water'
+  merge: -1
+  img_proc: true
+- pgno: 12
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_12_0.png)
+
+
+    # Figure 4-3 Solubility of Toluene in Salt Water
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_12_1.png)
+
+
+    # Figure 4-4 Solubility of Methylcyclopentane in Salt Water'
+  merge: -1
+  img_proc: true
+- pgno: 13
+  md: '# Chapter 5
+
+
+    # Solubility of Organic Compounds in Water as a Function of Temperature
+
+
+    Carl L. Yaws Lamar University, Beaumont, Texas
+
+
+    # Tabulation Results
+
+
+    The results for solubility in water are given in Table 5. The equation for water
+    solubility as a function of temperature is given below:
+
+
+    log10 S = A + B / T + C log10 T (5)
+
+
+    where S = solubility in water, parts per million by weight, ppm(wt) T = temperature,
+    K A, B, and C = regression coefficients
+
+
+    The tabulation is arranged by carbon number (C, C2, C3, ..... ) to provide ease
+    of use in quickly locating data by using the chemical formula. The compound name,
+    CAS No (Chemical Abstracts Registry Number), and regression coefficients are provided
+    in the adjacent columns. The range of application is denoted by minimum and maximum
+    temperatures (TMIN and TMAX). Temperatures outside the range of application should
+    not be used. The next column provides the code for the tabulation which is based
+    on both experimental data and estimated values. The last several columns provide
+    values for solubility at representative temperatures.
+
+
+    In preparing the tables, a literature search was conducted to identify data source
+    publications (283-349) for experimental values for the property under consideration
+    and parameter values for the estimation of the property. These data were then
+    keyed into the computer to provide a database of experimental values. The database
+    also served as a basis to check the accuracy of the estimates.
+
+
+    Solubility values are primarily based on the compilations of Howard and Meylan
+    (334); Khwujijtaru; Adachi, and Matsuno (305); Mackay, Shiu, and Ma (335-336);
+    McAuliffe (283); Miller (284-285); Neely (286); Price (288); Solubility Data Series
+    (290-294, 307-323); Stephenson (324-328, 337-340); Tsonopoulos et al. (296-298);
+    and Yaws (345-346). Boiling point temperatures were ascertained from data compilations
+    by Yaws (347-349).
+
+
+    The estimates are primarily based on literature methods and empirical correlations
+    developed by the author. For organic compounds, experimental data available in
+    the literature are very limited for isomers, large molecules (C10 and higher),
+    and substituted organics (containing halogens, nitrogen, oxygen, and sulfur).
+    In the absence of data, the estimates for isomers, large molecules, and substituted
+    organics should be considered as rough approximations useful for initial analysis.
+    If initial analysis is favorable, follow-up experimental determination is recommended.
+
+
+    Comparisons of correlation and experimental data values are given in Figures 5-1
+    to 5-10 for representative compounds. The graphs disclose favorable agreement
+    of correlation and data.
+
+
+    # Example
+
+
+    In hydrocarbon processing, benzene (C6H6) comes into contact with water at 373.15
+    K (100 C). The organic and aqueous phases are subsequently separated. Estimate
+    the concentration of the benzene in water at this temperature.
+
+
+    Substitution of the coefficients and temperature into the correlation equation
+    yields:
+
+
+    log10 S = - 52.2434 + 2228.7597/373.15 + 19.4034* log10 (373.15) = 3.6324 S =
+    4291.79 ppm (wt)
+
+
+    # References
+
+
+    References are given in the section near the end of the book.'
+  merge: -1
+  img_proc: true
+- pgno: 14
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_14_0.png)
+
+
+    Figure 5-1 Solubility of Benzene in Water
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_14_1.png)
+
+
+    Figure 5-2 Solubility of Hexane in Water'
+  merge: -1
+  img_proc: true
+- pgno: 15
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_15_0.png)
+
+
+    Figure 5-3 Solubility of Decanoic Acid in Water
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_15_1.png)
+
+
+    Figure 5-4 Solubility of Hexyl Acetate in Water'
+  merge: -1
+  img_proc: true
+- pgno: 16
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_16_0.png)
+
+
+    # Figure 5-5 Solubility of Dibutyl Ether in Water
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_16_1.png)
+
+
+    # Figure 5-6 Solubility of 2-Octanone in Water'
+  merge: -1
+  img_proc: true
+- pgno: 17
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_17_0.png)
+
+
+    # Figure 5-7 Solubility of Dipropyl Amine in Water
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_17_1.png)
+
+
+    # Figure 5-8 Solubility of 2,6 Dimethylaniline in Water'
+  merge: -1
+  img_proc: true
+- pgno: 18
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_18_0.png)
+
+
+    # Figure 5-9 Solubility of 2-Ethylpyridine in Water
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_18_1.png)
+
+
+    # Figure 5-10 Solubility of Tetrachloroethylene in Water'
+  merge: -1
+  img_proc: true
+- pgno: 19
+  md: '# # Chapter 6
+
+    Solubility of Water in Organic Compounds as a Function of Temperature
+
+    Carl L. Yaws
+
+    Lamar University, Beaumont, Texas
+
+
+    # ## Tabulation Results
+
+
+    The results for solubility of water are given in Table 6. The equation for water
+    solubility as a function of temperature is given below:
+
+
+    log10 S = A + B / T + C log10 T (6)
+
+
+    +   - S = solubility of water, parts per million by weight, ppm(wt)
+
+    +   - T = temperature, K
+
+    +   - A, B, and C = regression coefficients
+
+
+    The tabulation is arranged by carbon number (C, C2, C3, ..... ) to provide ease
+    of use in quickly locating the tabulation data by using the chemical formula.
+    The compound name, CAS No (Chemical Abstracts Registry Number), and regression
+    coefficients are provided in the adjacent columns. The range of application is
+    denoted by minimum and maximum temperatures (TMIN and TMAX). Temperatures outside
+    the range of application should not be used. The next column provides the code
+    for the tabulation which is based on both experimental data and estimated values.
+    The last several columns provide values for solubility at representative temperatures.
+
+
+    In preparing the tables, a literature search was conducted to identify data source
+    publications (350-418) for experimental values for the property under consideration
+    and parameter values for the estimation of the property. These data were then
+    keyed into the computer to provide a database of experimental values. The database
+    also served as a basis to check the accuracy of the estimates.
+
+
+    Solubility values are primarily based on the compilations of citations of compilations
+    of Chen and Wagner (350-351); Goral et al. (354); Marche et al. (356); Neely et
+    al. (357); Solubility Data Series (360-373, 383-384, 390-399); Tsonopoulos et
+    al. (374-376); and Stephenson et. al. (402-404, 410-413). Boiling point temperatures
+    are from the compilations of Yaws (414-418).
+
+
+    The estimates are primarily based on literature methods and empirical correlations
+    developed by the author. For organic compounds, experimental data available in
+    the literature are very limited for isomers, large molecules (C10 and higher),
+    and substituted organics (containing halogens, nitrogen, oxygen, and sulfur).
+    In the absence of data, the estimates for isomers, large molecules, and substituted
+    organics should be considered as rough approximations useful for initial analysis.
+    If initial analysis is favorable, follow-up experimental determination is recommended.
+
+
+    Comparisons of correlation and experimental data values are given in Figures 6-1
+    to 6-8 for representative compounds. The graphs disclose favorable agreement of
+    correlation and data.
+
+
+    # ## Example
+
+
+    In hydrocarbon processing, water comes into contact with benzene (C6H6) at 373.15
+    K (100 C). The organic and aqueous phases are subsequently separated. Estimate
+    the concentration of the benzene in water at this temperature.
+
+
+    Substitution of the coefficients and temperature into the correlation equation
+    yields:
+
+    log10 S = - 14.7094 - 287.147/373.15 + 4.482* log10 (373.15)
+
+    = 3.76266
+
+    S = 5789.75 ppm (wt)
+
+
+    # ## References
+
+
+    References are given in the section near the end of the book.'
+  merge: -1
+  img_proc: true
+- pgno: 20
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_20_0.png)
+
+
+    Figure 6-1 Solubility of Water in Benzene
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_20_1.png)'
+  merge: -1
+  img_proc: true
+- pgno: 21
+  md: '# Figure 6-2 Solubility of Water in 3-Methylpentane
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_21_0.png)
+
+
+    # Figure 6-3 Solubility of Water in Isobutyl Acetate
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_21_1.png)'
+  merge: -1
+  img_proc: true
+- pgno: 22
+  md: '# Figure 6-4 Solubility of Water in Dibutyl Ether
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_22_0.png)
+
+
+    # Figure 6-5 Solubility of Water in Methyl Isopropyl Ketone
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_22_1.png)
+
+
+    # Figure 6-6 Solubility of Water in Diisobutylamine'
+  merge: -1
+  img_proc: true
+- pgno: 23
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_23_0.png)
+
+
+    # Figure 6-7 Solubility of Water in 2-Ethylpyridine
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_23_1.png)
+
+
+    # Figure 6-8 Solubility of Water in 1,2-Dichloroethane'
+  merge: -1
+  img_proc: true
+- pgno: 24
+  md: "# Chapter 7\n\n# Solubility of Inorganic Compounds in Water as a Function of\
+    \ Temperature\n\nCarl L. Yaws\nLamar University, Beaumont, Texas\n\n# Tabulation\
+    \ Results\n\nThe results for solubility in water are given in Table 7. The equation\
+    \ for water solubility as a function of temperature is given below:\n\n```\nlog10\
+    \ S = A + B / T + C log10 T      (7)\nwhere\nS = solubility in water, wt %\nT\
+    \ = temperature, K\nA, B, and C = regression coefficients\n```\n\nThe tabulation\
+    \ is arranged by alphabetical order (Ag, Al, B, ...... ) to provide ease of use\
+    \ in quickly locating the data by using the chemical formula. The compound name,\
+    \ CAS No (Chemical Abstracts Registry Number), and regression coefficients are\
+    \ provided in the adjacent columns. The range of application is denoted by minimum\
+    \ and maximum temperatures (TMIN and TMAX). Temperatures outside the range of\
+    \ application should not be used. The next column provides the code for the tabulation\
+    \ which is based on both experimental data and estimated values. The last several\
+    \ columns provide values for solubility at representative temperatures.\n\nIn\
+    \ preparing the tabulation, a literature search was conducted to identify data\
+    \ source publications for inorganics (419-439). These data were then keyed into\
+    \ the computer to provide a database of values for compounds for which experimental\
+    \ data are available. The excellent compilations by CRC (422); Krumgalz (424);\
+    \ Perry's (427); Sohnel and Novotny (430); and Solubility Data Series (431-436)\
+    \ were primarily used for experimental data.\n\nComparisons of correlation and\
+    \ experimental data values are given in Figures 7-1 to 7-8 for representative\
+    \ compounds. The graphs disclose favorable agreement of correlation and data.\n\
+    \n# Example\n\nIn chemical processing, sodium hydroxide (NaOH) comes into contact\
+    \ with water at 373.15 K (100 C). The chemical and aqueous phases are subsequently\
+    \ separated. Estimate the concentration of the sodium hydroxide in water at this\
+    \ temperature.\n\nSubstitution of the coefficients and temperature into the correlation\
+    \ equation yields:\n\n```\nlog10 S = - 47.8189 – 2530.1777/373.15 – 15.2187* log10\
+    \ (373.15)\n   = 1.8976\nS = 79 wt %\n```\n\n# References\n\nReferences are given\
+    \ in the section near the end of the book."
+  merge: -1
+  img_proc: true
+- pgno: 25
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_25_0.png)
+
+
+    # Figure 7-1 Solubility of Silver Nitrate in Water
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_25_1.png)
+
+
+    # Figure 7-2 Solubility of Barium Sulfide in Water'
+  merge: -1
+  img_proc: true
+- pgno: 26
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_26_0.png)
+
+
+    Figure 7-3 Solubility of Calcium Sulfate in Water
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_26_1.png)
+
+
+    Figure 7-4 Solubility of Potassium Nitrate in Water'
+  merge: -1
+  img_proc: true
+- pgno: 27
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_27_0.png)
+
+
+    # Figure 7-5 Solubility of Lithium Hydroxide in Water
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_27_1.png)
+
+
+    # Figure 7-6 Solubility of Sodium Chloride in Water'
+  merge: -1
+  img_proc: true
+- pgno: 28
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_28_0.png)
+
+
+    # Figure 7-7 Solubility of Sodium Hydroxide in Water
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_28_1.png)
+
+
+    # Figure 7-8 Solubility of Sodium Phosphate in Water'
+  merge: -1
+  img_proc: true
+- pgno: 29
+  md: '# Chapter 8
+
+
+    # Solubility of Gases in Water – Organic Compounds
+
+
+    Carl L. Yaws
+
+    Lamar University, Beaumont, Texas
+
+
+    # Tabulation Results
+
+
+    The results for solubility of gases in water are given in Table 8. For the tabulation,
+    the correlation for
+
+    water solubility as a function of temperature is based on the following equation:
+
+
+    ```
+
+    log10 S = A + B/T + C log10 T (8)
+
+    ```
+
+
+    where
+
+    S = solubility in water, parts per million by weight, ppm(wt)
+
+    T = temperature, K
+
+    A, B, and C = regression coefficients
+
+
+    The tabulation is arranged by carbon number (C, C2, C3, ..... ) to provide ease
+    of use in quickly
+
+    locating the tabulation data by using the chemical formula. The compound name,
+    CAS No (Chemical Abstracts
+
+    Registry Number), and regression coefficients are provided in the adjacent columns.
+    The range of
+
+    application is denoted by minimum and maximum temperatures (TMIN and TMAX). Temperatures
+    outside
+
+    the range of application should not be used. The next column provides the code
+    for the tabulation. The last
+
+    several columns provide values for solubility at representative temperatures.
+
+
+    In preparing the tabulation, a literature search was conducted to identify data
+    source publications
+
+    (440-459). The excellent compilations of CRC (443); Geriard (448-449); Solubility
+    Data Series (453-455);
+
+    and Wilhelm, Battino, and Wilcock (458) were primarily used for experimental data.
+
+
+    A comparison of calculated and data values is shown in Figure 8 for a representative
+    compound.
+
+    The graph discloses favorable agreement of equation and data.
+
+
+    # Example
+
+
+    In an industrial operation, propylene (C3H6) comes into contact with a body of
+    water at 310.95 K
+
+    (37.8 C). Estimate the concentration in water at this temperature.
+
+    Substitution of the regression coefficients from the table and temperature into
+    the equation for
+
+    solubility in water yields:
+
+
+    ```
+
+    log10 S = 86.7329 – 2694.674/310.95 – 30.416*log10(310.95)
+
+    = 2.2504
+
+    S = 178.01 parts per million by weight, ppm(wt)
+
+    ```
+
+
+    # References
+
+
+    References are given in the section near the end of the book.'
+  merge: -1
+  img_proc: true
+- pgno: 30
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_30_0.png)
+
+
+    Figure 8 Solubility of Propylene in Water'
+  merge: -1
+  img_proc: true
+- pgno: 31
+  md: '# Chapter 9
+
+
+    # Solubility of Gases in Water — Inorganic Compounds
+
+
+    Carl L. Yaws
+
+    Lamar University, Beaumont, Texas
+
+
+    # Tabulation Results
+
+
+    The results for solubility of gases in water are given in Table 9. For the tabulation,
+    the correlation for water solubility as a function of temperature is based on
+    the following equation:
+
+
+    ```
+
+    log10 S = A + B/T + C log10 T (9)
+
+    ```
+
+
+    +   where
+
+    +   S = solubility in water, parts per million by weight, ppm(wt)
+
+    +   T = temperature, K
+
+    +   A, B, and C = regression coefficients
+
+
+    The tabulation is arranged by alphabetical order (Ar, As, C, .... ) to provide
+    ease of use in quickly locating the tabulation data by using the chemical formula.
+    The compound name, CAS No (Chemical Abstracts Registry Number), and regression
+    coefficients are provided in the adjacent columns. The range of application is
+    denoted by minimum and maximum temperatures (TMIN and TMAX). Temperatures outside
+    the range of application should not be used. The next column provides the code
+    for the tabulation. The last several columns provide values for solubility at
+    representative temperatures.
+
+
+    In preparing the tabulation, a literature search was conducted to identify data
+    source publications (460–481). The excellent compilations of CRC (460); Gerrard
+    (463–464); Solubility Data Series (468–477); and Wilhelm, Battino, and Wilcock
+    (480) were primarily used for experimental data.
+
+
+    A comparison of calculated and data values is shown in Figure 9 for a representative
+    compound. The graph discloses favorable agreement of equation and data.
+
+
+    # Example
+
+
+    In an industrial operation, argon (Ar) comes into contact with a body of water
+    at 308.15 K (35 C). Estimate the concentration in water at this temperature.
+
+
+    Substitution of the regression coefficients from the table and temperature into
+    the equation for solubility in water yields:
+
+
+    ```
+
+    log10 S = 19.9986 – 145.4671/308.15 – 7.1773*log10(308.15)
+
+    = 1.6638
+
+    S = 46.115 parts per million by weight, ppm(wt)
+
+    ```
+
+
+    # References
+
+
+    References are given in the section near the end of the book.'
+  merge: -1
+  img_proc: true
+- pgno: 32
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_32_0.png)
+
+
+    Figure 9 Solubility of Argon in Water'
+  merge: -1
+  img_proc: true
+- pgno: 33
+  md: '# Chapter 10
+
+
+    # Henry''s Law Constant for Organic Compounds in Water
+
+
+    Carl L. Yaws
+
+    Lamar University, Beaumont, Texas
+
+
+    # Tabulation Results
+
+
+    The results for Henry''s law constant are given in Table 10. The tabulation is
+    arranged by carbon number (C, C2, C3, .... ) to provide ease of use in quickly
+    locating the data by using the chemical formula. The compound name, CAS No (Chemical
+    Abstracts Registry Number), and molecular weight are provided in the adjacent
+    columns. The next several columns provide values of Henry''s law constant for
+    organic compounds in water. The code is also given for the tabulation which is
+    based on both experimental data and estimated values.
+
+
+    In preparing the tables, a literature search was conducted to identify data source
+    publications for organics (1-246). Both experimental values for the property under
+    consideration and parameter values for estimation of the property are included
+    in the source publications. The publications were screened and copies of appropriate
+    data were made. These data were then keyed into the computer to provide a database
+    of values for compounds for which experimental data are available. The database
+    also served as a basis to check the accuracy of the estimation methods. Upon completion
+    of data collection, estimation of a values for the remaining compounds was performed.
+    The numerous point values were processed using a computer program for minimum
+    deviation.
+
+
+    Henry''s law constant can be determined from values for solubility, activity coefficient
+    at infinite dilution, and vapor pressure. For organic compounds in water, the
+    excellent compilations by Dechema Data Series (47-49); Horvath (64); Mackay, Shiu,
+    Ma, and Lee (100-101); Solubility Data Series (138-174); Stephenson et al. (178-186);
+    Verschueren (197); web sites (200-210); Yalkowsky (213-216); and Yaws (217-233,
+    245) were primarily used. Vapor pressure was ascertained from data compilations
+    by Yaws (244).
+
+
+    The estimates are primarily based on literature methods and empirical correlations
+    developed by the author. For organic compounds, experimental data available in
+    the literature are very limited for isomers; large molecules (C10 and higher);
+    and substituted organics containing halogens, nitrogen, oxygen, and sulfur. In
+    the absence of data, the estimates for isomers, large molecules, and substituted
+    organics should be considered as rough approximations useful for initial analysis.
+    If initial analysis is favorable, follow-up experimental determination is recommended.
+
+
+    # Example
+
+
+    Henry''s law constant for chloroform (CHCl3) in water is needed in an engineering
+    analysis of a system at ambient conditions (25 C). Estimate Henry''s law constant
+    for chloroform in water at ambient conditions.
+
+
+    Inspection of the tabulation yields:
+
+
+    H = 213.32 atm/mol fraction
+
+
+    # References
+
+
+    References are given in the section near the end of the book.'
+  merge: -1
+  img_proc: true
+- pgno: 34
+  md: '# Chapter 11
+
+
+    # Henry''s Law Constant for Water in Organic Compounds
+
+
+    Carl L. Yaws
+
+
+    Lamar University, Beaumont, Texas
+
+
+    # Tabulation Results
+
+
+    The results for Henry''s law constant are given in Table 11. The tabulation is
+    arranged by carbon number (C, C2, C3, .... ) to provide ease of use in quickly
+    locating the data by using the chemical formula. The compound name, CAS No (Chemical
+    Abstracts Register Number), and molecular weight are provided in the adjacent
+    columns. The next several columns provide values of Henry''s law constant for
+    water in organic compounds. The code is also given for the tabulation which is
+    based on both experimental data and estimated values.
+
+
+    In preparing the tables, a literature search was conducted to identify data source
+    publications for organics (1-246). Both experimental values for the property under
+    consideration and parameter values for estimation of the property are included
+    in the source publications. The publications were screened and copies of appropriate
+    data were made. These data were then keyed into the computer to provide a database
+    of values for compounds for which experimental data are available. The database
+    also served as a basis to check the accuracy of the estimation methods. Upon completion
+    of data collection, estimation of a values for the remaining compounds was performed.
+    The numerous point values were processed using a computer program for minimum
+    deviation.
+
+
+    Henry''s law constant can be determined from values for solubility, activity coefficient
+    at infinite dilution, and vapor pressure. For water in organic chemicals, the
+    excellent compilations by Dechema Data Series (47-49); Horvath (64); Solubility
+    Data Series (138-174); Stephenson et. al. (178-186); and Yaws (237-239) were primarily
+    used. Vapor pressure was ascertained from data calculations by Yaws (244).
+
+
+    The estimates are primarily based on literature methods and empirical correlations
+    developed by the author. For organic compounds, experimental data available in
+    the literature are very limited for isomers; large molecules (C10 and higher);
+    and substituted organics containing halogens, nitrogen, oxygen, and sulfur. In
+    the absence of data, the estimates for isomers, large molecules, and substituted
+    organics should be considered as rough approximations useful for initial analysis.
+    If initial analysis is favorable, follow-up experimental determination is recommended.
+
+
+    # Example
+
+
+    Henry''s law constant for water in chloroform (CHCl3) is needed in an engineering
+    analysis of a system at ambient conditions (25 C). Estimate Henry''s law constant
+    for water chloroform in water at ambient conditions.
+
+
+    Inspection of the tabulation yields:
+
+
+    H = 5.458 atm/mol fraction
+
+
+    # References
+
+
+    References are given in the section near the end of the book.'
+  merge: -1
+  img_proc: true
+- pgno: 35
+  md: '# Chapter 12
+
+
+    # Henry''s Law Constant for Gases in Water – Organic Compounds
+
+
+    Carl L. Yaws
+
+    Lamar University, Beaumont, Texas
+
+
+    # Tabulation Results
+
+
+    The results for Henry''s law constant for gases in water are presented in Table
+    12. For the tabulation, the correlation for Henry''s law constant as a function
+    of temperature is based on the following equation:
+
+
+    ```
+
+    log10 H = A + B/T + C log10 T (12)
+
+    ```
+
+
+    +   where
+
+    +   H = Henry''s law constant, atm/mol fraction
+
+    +   T = temperature, K
+
+    +   A, B, and C = regression coefficients
+
+
+    The tabulation is arranged by carbon number. The compound name, CAS No (Chemical
+    Abstracts Registry Number), and regression coefficients are provided in the adjacent
+    columns. The range of application is denoted by minimum and maximum temperatures
+    (TMIN and TMAX). Temperatures outside the range of application should not be used.
+    The next column provides the code for the tabulation. The last several columns
+    provide values for solubility at representative temperatures.
+
+
+    In preparing the tabulation, Henry''s law constant was primarily determined from
+    values for solubility of gases in water at a partial pressure of about one atmosphere.
+    A literature search was conducted to identify data source publications (440-459).
+    The excellent compilations of CRC (443); Gerand (448-449); Solubility Data Series
+    (453-455); and Wilhelm, Battino, and Wilcock (458) were primarily used for experimental
+    data for water solubility.
+
+
+    For water solubility used in determining Henry''s law constant, experimental data
+    available in the literature are very limited for gases in water, especially at
+    temperatures above ambient temperature. In the absence of an abundance of data,
+    the presented values are intended for use in initial analysis. If initial analysis
+    is favorable, follow-up experimental determination is recommended.
+
+
+    A graph of Henry''s law constant as a function of temperature is shown in Figure
+    12 for a representative compound.
+
+
+    # Example
+
+
+    In an industrial operation, propylene (C3H6) comes into contact with a body of
+    water at 310.95 K (37.8 C). Estimate Henry''s law constant at this temperature.
+    Substitution of the regression coefficients from the table and temperature into
+    the equation for solubility in water yields:
+
+
+    ```
+
+    log10 H = -80.3444 + 2693.615/310.95 + 30.409*log10(310.95)
+
+    = 4.118
+
+    H = 13,120.9 atm/mol fraction
+
+    ```
+
+
+    # References
+
+
+    References are given in the section near the end of the book.'
+  merge: -1
+  img_proc: true
+- pgno: 36
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_36_0.png)
+
+
+    Figure 12 Henry''s Law Constant for Propylene in Water'
+  merge: -1
+  img_proc: true
+- pgno: 37
+  md: '# Chapter 13
+
+
+    # Henry''s Law Constant for Gases in Water – Inorganic Compounds
+
+
+    Carl L. Yaws
+
+    Lamar University, Beaumont, Texas
+
+
+    # Tabulation Results
+
+
+    The results for Henry''s law constant for gases in water are presented in Table
+    13. For the tabulation, the correlation for Henry''s law constant as a function
+    of temperature is based on the following equation:
+
+
+    ```
+
+    log10 H = A + B/T + C log10 T (13)
+
+    ```
+
+
+    where
+
+    H = Henry''s law constant, atm/mol fraction
+
+    T = temperature, K
+
+    A, B, and C = regression coefficients
+
+
+    The tabulation is arranged by alphabetical Order (Ar, As, C, .... ) to provide
+    ease of use in quickly locating the data by using the chemical formula. The compound
+    name, CAS No (Chemical Abstracts Registry Number), and regression coefficients
+    are provided in the adjacent columns. The range of application is denoted by minimum
+    and maximum temperatures (TMIN and TMAX). Temperatures outside the range of application
+    should not be used. The next column provides the code for the tabulation. The
+    last several columns provide values for solubility at representative temperatures.
+
+
+    In preparing the tabulation, Henry''s law constant was primarily determined from
+    values for solubility of gases in water at a partial pressure of about one atmosphere.
+    A literature search was conducted to identify data source publications (460-481).
+    The excellent compilations of CRC (460); Gerrard (463-464); Solubility Data Series
+    (468-477); and Wilhelm, Battino, and Wilcock (480) were primarily used for experimental
+    data.
+
+
+    For water solubility used in determining Henry''s law constant, experimental data
+    available in the literature are very limited for gases in water, especially at
+    temperatures above ambient temperature. In the absence of an abundance of data,
+    the presented values are intended for use in initial analysis. If initial analysis
+    is favorable, follow-up experimental determination is recommended.
+
+
+    A graph of Henry''s law constant as a function of temperature is shown in Figure
+    13 for a representative compound.
+
+
+    # Example
+
+
+    In an industrial operation, argon (Ar) comes into contact with a body of water
+    at 308.15 K (35 C). Estimate Henry''s law constant at this temperature.
+
+
+    Substitution of the regression coefficients from the table and temperature into
+    the equation yields:
+
+
+    ```
+
+    log10 H = -13.6505 + 145.342/308.15 + 7.177*log10(308.15)
+
+    = 4.6889
+
+    H = 48849.8 atm/mol fraction
+
+    ```
+
+
+    # References
+
+
+    References are given in the section near the end of the book.'
+  merge: -1
+  img_proc: true
+- pgno: 38
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_38_0.png)
+
+
+    Figure 13 Henry''s Law Constant for Argon in Water'
+  merge: -1
+  img_proc: true
+- pgno: 39
+  md: '# Chapter 14
+
+
+    # Activity Coefficient at Infinite Dilution for Organic Compounds in Water
+
+
+    Carl L. Yaws
+
+    Lamar University, Beaumont, Texas
+
+
+    # Tabulation Results
+
+
+    The results for activity coefficient at infinite dilution are given in Table 14.
+    The tabulation is arranged by carbon number (C2, C3, .....) to provide ease of
+    use in quickly locating the data by using the chemical formula. The compound name,
+    CAS No (Chemical Abstracts Registry Number), molecular weight, boiling point,
+    and code are provided in the adjacent columns. The next several columns provide
+    the temperature, value for activity coefficient at infinite dilution, and code.
+    The code for the tabulation indicates the basis for the values which involves
+    both experimental data and estimates.
+
+
+    The activity coefficient at infinite dilution can be determined from liquid-liquid
+    and vapor-liquid equilibrium data. For liquid-liquid equilibrium with very low
+    solubility, it is ascertained from the reciprocal of mol fraction which is applicable
+    at the very low solubility. For vapor-liquid equilibrium, it may be ascertained
+    from the model for activity coefficient which best fits the data.
+
+
+    In preparing the tables, a literature search was conducted to identify data source
+    publications for organics (1-246). Both experimental values for the property under
+    consideration and parameter values for estimation of the property are included
+    in the source publications. The publications were screened and copies of appropriate
+    data were made. These data were then keyed into the computer to provide a database
+    of values for compounds for which experimental data are available. The database
+    also served as a basis to check the accuracy of the estimation methods. Upon completion
+    of data collection, estimation of the values for the remaining compounds was performed.
+    The numerous point values were processed using a computer program for minimum
+    deviation.
+
+
+    The excellent compilations by Dechema Data Series (47-49); Horvath (64); Mackay,
+    Shiu, Ma, and Lee (100-101); Solubility Data Series (138-174); Stephenson et.
+    al. (178-186); Verschueren (197); web sites (200-210); Yalkowsky (213-216); and
+    Yaws (217-233, 245) were primarily used for organic compounds in water. Boiling
+    point temperatures were ascertained from data compilations by Yaws (240-246).
+
+
+    The estimates are primarily based on literature methods and empirical correlations
+    developed by the author. For organic compounds, experimental data available in
+    the literature are very limited for isomers; large molecules (C10 and higher);
+    and substituted organics containing halogens, nitrogen, oxygen, and sulfur. In
+    the absence of data, the estimates for isomers, large molecules, and substituted
+    organics should be considered as rough approximations useful for initial analysis.
+    If initial analysis is favorable, follow-up experimental determination is recommended.
+
+
+    Comparisons of correlation and experimental data values are shown in Figures 14-1
+    to 14-12 for representative substances. The graphs disclose favorable agreement
+    of correlation and data for the chemical families.
+
+
+    # Example
+
+
+    The activity coefficient at infinite dilution for chloroform (CHCl3) in water
+    is needed in an engineering analysis of a system at ambient conditions (25 C).
+    Estimate activity coefficient at infinite dilution for chloroform in water at
+    ambient conditions.
+
+
+    Inspection of the tabulation yields:
+
+
+    ```
+
+    γ∞ = 848.78
+
+    ```
+
+
+    # References
+
+
+    References are given in the section near the end of the book.'
+  merge: -1
+  img_proc: true
+- pgno: 40
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_40_0.png)
+
+
+    # Figure 14-1 Activity Coefficient at Infinite Dilution of Alkanes in Water
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_40_1.png)
+
+
+    # Figure 14-2 Activity Coefficient at Infinite Dilution of Benzenes in Water'
+  merge: -1
+  img_proc: true
+- pgno: 41
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_41_0.png)
+
+
+    Figure 14-3 Activity Coefficient at Infinite Dilution of Acids (C1-C10) in Water
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_41_1.png)
+
+
+    Figure 14-4 Activity Coefficient at Infinite Dilution of Alcohols in Water'
+  merge: -1
+  img_proc: true
+- pgno: 42
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_42_0.png)
+
+
+    Figure 14-5 Activity Coefficient at Infinite Dilution of Aldehydes in Water
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_42_1.png)
+
+
+    Figure 14-6 Activity Coefficient at Infinite Dilution of Esters in Water'
+  merge: -1
+  img_proc: true
+- pgno: 43
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_43_0.png)
+
+
+    Figure 14-7 Activity Coefficient at Infinite Dilution of Amines - primary in Water
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_43_1.png)
+
+
+    Figure 14-8 Activity Coefficient at Infinite Dilution of Nitriles in Water'
+  merge: -1
+  img_proc: true
+- pgno: 44
+  md: 'equation data
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_44_0.png)
+
+
+    # Figure 14-9 Activity Coefficient at Infinite Dilution of Mercaptans in Water
+
+
+    equation data
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_44_1.png)
+
+
+    # Figure 14-10 Activity Coefficient at Infinite Dilution of Sulfides in Water'
+  merge: -1
+  img_proc: true
+- pgno: 45
+  md: '+   equation data
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_45_0.png)
+
+
+    # Figure 14-11 Activity Coefficient at Infinite Dilution of Bromo1 Compounds (Monobromoalkanes)
+    in Water
+
+
+    +   equation data
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_45_1.png)
+
+
+    # Figure 14-12 Activity Coefficient at Infinite Dilution of Chloro1 Compounds
+    (Monochloroalkanes) in Water'
+  merge: -1
+  img_proc: true
+- pgno: 46
+  md: '# Chapter 15
+
+
+    # Activity Coefficient at Infinite Dilution for Water in Organic Compounds
+
+
+    Carl L. Yaws
+
+    Lamar University, Beaumont, Texas
+
+
+    # Tabulation Results
+
+
+    The results for activity coefficient at infinite dilution are given in Table 15.
+    The tabulation is arranged by carbon number (C2, C3, .....) to provide ease of
+    use in quickly locating the data by using the chemical formula. The compound name,
+    CAS No (Chemical Abstracts Registry Number), molecular weight, boiling point,
+    and code are provided in the adjacent columns. The next several columns provide
+    the temperature, value for activity coefficient at infinite dilution, and code.
+    The code for the tabulation indicates the basis for the values which involves
+    both experimental data and estimates.
+
+
+    The activity coefficient at infinite dilution can be determined from liquid-liquid
+    and vapor-liquid equilibrium data. For liquid-liquid equilibrium with very low
+    solubility, it is ascertained from the reciprocal of mol fraction which is applicable
+    at the very low solubility. For vapor-liquid equilibrium, it may be ascertained
+    from the model for activity coefficient which best fits the data.
+
+
+    In preparing the tables, a literature search was conducted to identify data source
+    publications for organics (1-246). Both experimental values for the property under
+    consideration and parameter values for estimation of the property are included
+    in the source publications. The publications were screened and copies of appropriate
+    data were made. These data were then keyed to the computer to provide a database
+    of values for compounds for which experimental data are available. The database
+    also served as a basis to check the accuracy of the estimation methods. Upon completion
+    of data collection, estimation of the values for the remaining compounds was performed.
+    The numerous point values were processed using a computer program for minimum
+    deviation.
+
+
+    The excellent compilations by Dechema Data Series (47-49); Horvath (64); Solubility
+    Data Series (138-174); Stephenson et. al. (178-186); and Yaws (236-238) were primarily
+    used for water in organic chemicals. Boiling point temperatures were ascertained
+    from data compilations by Yaws (240-246).
+
+
+    The estimates are primarily based on literature methods and empirical correlations
+    developed by the author. For organic compounds, experimental data available in
+    the literature are very limited for isomers; large molecules (C10 and higher);
+    and substituted organics containing halogens, nitrogen, oxygen, and sulfur. In
+    the absence of data, the estimates for isomers, large molecules, and substituted
+    organics should be considered as rough approximations useful for initial analysis.
+    If initial analysis is favorable, follow-up experimental determination is recommended.
+
+
+    Comparisons of correlation and experimental data values are shown in Figures 15-1
+    to 15-7 for representative substances. The graphs disclose favorable agreement
+    of correlation and data for the chemical families.
+
+
+    # Example
+
+
+    The activity coefficient at infinite dilution for water in chloroform (CHCl3)
+    is needed in an engineering analysis of a system at ambient conditions (25 C).
+    Estimate activity coefficient at infinite dilution for water in chloroform at
+    ambient conditions.
+
+
+    Inspection of the tabulation yields:
+
+
+    ```
+
+    y° = 174.11
+
+    ```
+
+
+    # References
+
+
+    References are given in the section near the end of the book.'
+  merge: -1
+  img_proc: true
+- pgno: 47
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_47_0.png)
+
+
+    # Figure 15-1 Activity Coefficient at Infinite Dilution of Water in Alkanes
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_47_1.png)
+
+
+    # Figure 15-2 Activity Coefficient at Infinite Dilution of Water in Benzenes'
+  merge: -1
+  img_proc: true
+- pgno: 48
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_48_0.png)
+
+
+    # Figure 15-3 Activity Coefficient at Infinite Dilution of Water in Acids (C2-C10)
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_48_1.png)
+
+
+    # Figure 15-4 Activity Coefficient at Infinite Dilution of Water in Alcohols'
+  merge: -1
+  img_proc: true
+- pgno: 49
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_49_0.png)
+
+
+    Figure 15-5 Activity Coefficient at Infinite Dilution of Water in Aldehydes
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_49_1.png)
+
+
+    Figure 15-6 Activity Coefficient at Infinite Dilution of Water in Esters'
+  merge: -1
+  img_proc: true
+- pgno: 50
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_50_0.png)
+
+
+    Figure 15-7 Activity Coefficient at Infinite Dilution of Water in Chloro1 Compounds
+    (Monochloroalkanes)'
+  merge: -1
+  img_proc: true
+- pgno: 51
+  md: '# Chapter 16
+
+
+    # Octanol-Water Partition Coefficient for Organic Compounds
+
+
+    Carl L. Yaws Lamar University, Beaumont, Texas
+
+
+    # Tabulation Results
+
+
+    The results for octanol-water partition coefficient are given in Table 16. The
+    tabulation is arranged by carbon number (C, C2, C3, ......) to provide ease of
+    use in quickly locating the data by using the chemical formula. The compound name,
+    CAS No (Chemical Abstracts Registry Number), molecular weight, and boiling point
+    are provided in the adjacent columns. The next several columns provide values
+    for the octanol-water partition coefficient. The last column provides the code
+    for the values which are based on both experimental data and estimated values.
+
+
+    The octanol-water partition coefficient is an important parameter in ascertaining
+    the environmental fate of substances. It has special significance in indicating
+    the tendency of a compound to partition between an organic phase (such as fish
+    or organic content of soils) and an aqueous phase. Compounds with low Kow values
+    tend to have high solubility in water. On the other hand, if a compound tends
+    to partition into the organic phase, then Kow values will be high. For this condition,
+    the compound will partition into the fatty tissue of fish and will also bioaccumulate
+    in animals that consume fish.
+
+
+    In preparing the tabulation, a literature search was conducted to identify data
+    source publications (482-580). Both experimental values for the property under
+    consideration and parameter values for estimation of the property are included
+    in the source publications. The publications were screened and copies of appropriate
+    data were made. The numerous point values were processed using a computer program
+    for minimum deviation.
+
+
+    The excellent compilations by Abraham, Chadha, Whiting, and Mitchell (482); Hansch
+    and Leo (513); Howard and Meylan (519); Mackay, Shiu, Ma, and Lee (527-528); Sangster
+    (551, 570); Verschueren (568); and Yaws (579) were primarily used for experimental
+    data. Boiling point temperatures were ascertained from data compilations by Yaws
+    (574-580).
+
+
+    The estimates are primarily based on literature methods and empirical correlations
+    developed by the author. For organic compounds, experimental data available in
+    the literature are very limited for isomers, large molecules (C10 and higher),
+    and substituted organics containing halogens, nitrogen, oxygen, and sulfur. In
+    the absence of data, the estimates for isomers, large molecules, and substituted
+    organics should be considered as rough approximations useful for initial analysis.
+    If initial analysis is favorable, follow-up experimental determination is recommended.
+
+
+    Comparisons of correlation and experimental data values are given in Figures 16-1
+    to 16-16 for representative compounds. The graphs disclose favorable agreement
+    of correlation and data for the chemical families.
+
+
+    # Example
+
+
+    In an environmental analysis, the octanol-water partition coefficient for benzene
+    (C6H6) is needed. Determine the value for benzene.
+
+
+    ```
+
+    Inspection of the tabulation for octanol-water partition coefficient yields:
+
+    log10 Kow = 2.13
+
+    Kow = 10^2.13 = 135
+
+    ```
+
+
+    # References
+
+
+    References are given in the section near the end of the book.'
+  merge: -1
+  img_proc: true
+- pgno: 52
+  md: '— equation ■ data
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_52_0.png)
+
+
+    # Figure 16-1 Octanol-Water Partition Coefficient of Acetylenes
+
+
+    — equation ■ data
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_52_1.png)
+
+
+    # Figure 16-2 Octanol-Water Partition Coefficient of Alkanes'
+  merge: -1
+  img_proc: true
+- pgno: 53
+  md: '— equation ■ data
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_53_0.png)
+
+
+    # Figure 16-3 Octanol-Water Partition Coefficient of Benzenes
+
+
+    — equation ■ data
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_53_1.png)
+
+
+    # Figure 16-4 Octanol-Water Partition Coefficient of Olefins'
+  merge: -1
+  img_proc: true
+- pgno: 54
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_54_0.png)
+
+
+    Figure 16-5 Octanol-Water Partition Coefficient of Acids
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_54_1.png)
+
+
+    Figure 16-6 Octanol-Water Partition Coefficient of Alcohols'
+  merge: -1
+  img_proc: true
+- pgno: 55
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_55_0.png)
+
+
+    # Figure 16-7 Octanol-Water Partition Coefficient of Esters
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_55_1.png)
+
+
+    # Figure 16-8 Octanol-Water Partition Coefficient of Ketones'
+  merge: -1
+  img_proc: true
+- pgno: 56
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_56_0.png)
+
+
+    # Figure 16-9 Octanol-Water Partition Coefficient of Primary Amines
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_56_1.png)
+
+
+    # Figure 16-10 Octanol-Water Partition Coefficient of Primary Anilines'
+  merge: -1
+  img_proc: true
+- pgno: 57
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_57_0.png)
+
+
+    # Figure 16-11 Octanol-Water Partition Coefficient of Nitrites
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_57_1.png)
+
+
+    # Figure 16-12 Octanol-Water Partition Coefficient of Pyridines'
+  merge: -1
+  img_proc: true
+- pgno: 58
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_58_0.png)
+
+
+    # Figure 16-13 Octanol-Water Partition Coefficient of Mercaptans
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_58_1.png)
+
+
+    # Figure 16-14 Octanol-Water Partition Coefficient of Sulfides'
+  merge: -1
+  img_proc: true
+- pgno: 59
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_59_0.png)
+
+
+    # Figure 16-15 Octanol-Water Partition Coefficient of Monobromoalkanes
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_59_1.png)
+
+
+    # Figure 16-16 Octanol-Water Partition Coefficient of Monochloroalkanes'
+  merge: -1
+  img_proc: true
+- pgno: 60
+  md: '# Chapter 17
+
+
+    # Bioconcentration Factor for Organic Compounds
+
+
+    Carl L. Yaws
+
+    Lamar University, Beaumont, Texas
+
+
+    # Tabulation Results
+
+
+    The results for the bioconcentration factor are given in Table 17. The tabulation
+    is arranged by carbon number (C, C2, C3, .... ) to provide ease of use in quickly
+    locating the data by using the chemical formula. The compound name and CAS No.
+    (Chemical Abstracts Registry Number) are next provided. Values for the bioconcentration
+    factor are given in the adjacent columns. The next column provides the code for
+    the tabulation which involves both experimental data and estimates.
+
+
+    The estimates are primarily based on the boiling point method developed by Yaws
+    for property data values as a function of the boiling temperature of the compound
+    using the following equation:
+
+
+    ```
+
+    log10 BCF = A + B Tb (17-1)
+
+    ```
+
+
+    +   where
+
+    +   BCF = bioconcentration factor
+
+    +   Tb = boiling point temperature of compound, K
+
+    +   A and B = regression coefficients
+
+    +   A = -3.22 for benzenes (C6 to C9), -3.40 for ethers (C5 to C7), and -3.90
+    for phenols (C6 to C15)
+
+    +   B = 0.110 for benzenes (C6 to C9), ethers (C5 to C7), and phenols (C6 to C15)
+
+
+    The bioconcentration factor is the ratio of a compound''s concentration at equilibrium
+    in an organism and its concentration in water:
+
+
+    ```
+
+    BCF = concentration in living organism / concentration in water (17-2)
+
+    ```
+
+
+    The concentration in the organism tissue and water should be the same units (mg/kg).
+    The measurements for concentration must be made over a sufficient time to make
+    sure that equilibrium is attained. Flow-through systems should be used to insure
+    that the mean concentration is water is constant during the test.
+
+
+    The bioconcentration factor has special environmental significance since it represents
+    the tendency of a compound to partition into living aquatic organism. High values
+    to the bioconcentration factor indicate that the living organism will tend to
+    extract the compound from the aqueous phase and concentrate it in the fatty tissue.
+    Health hazards can result if the aquatic organism (such as fish containing the
+    fatty tissue) is consumed.
+
+
+    (581-624). In preparing the tabulation, a literature search was conducted to identify
+    data source publications for estimation of the property values under consideration
+    and parameter values for estimation of the property are included in the source
+    publications. The publications were screened and copies of appropriate data were
+    made. Upon completion of data collection, estimation of the values for the remaining
+    compounds was performed.
+
+
+    The excellent compilations by Deeb et al. (588); Lyman et al. (601), Mackay et
+    al. (603-604), Meylan et al. (606), Montgomery (607); Veith et al. (615-616);
+    Verschueren (617); and Yaws (623) were primarily used for experimental data. Boiling
+    point temperatures were ascertained from data compilations by Yaws (618-624).
+
+
+    Comparisons of correlation and experimental data values are given in Figures 17-1
+    to 17-3 for representative compounds. The graphs disclose favorable agreement
+    of correlation and data for the chemical families.
+
+
+    # Example
+
+
+    In an industrial operation, benzene (C6H6) is in contact with water at ambient
+    conditions. Determine the bioconcentration factor for benzene.
+
+
+    Inspection of the tabulation for bioconcentration factor yields:
+
+
+    ```
+
+    log10 BCF = 0.63
+
+    BCF = 10^0.63 = 4.27
+
+    ```
+
+
+    # References'
+  merge: -1
+  img_proc: true
+- pgno: 61
+  md: 'References are given in the section near end of the book.
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_61_0.png)
+
+
+    # Figure 17-1 Bioconcentration Factor for Benzenes
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_61_1.png)
+
+
+    # Figure 17-2 Bioconcentration Factor for Ethers'
+  merge: -1
+  img_proc: true
+- pgno: 62
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_62_0.png)
+
+
+    # Figure 17-3 Bioconcentration Factor for Phenols'
+  merge: -1
+  img_proc: true
+- pgno: 63
+  md: '# Index
+
+
+    activity coefficient at infinite dilution – organic compounds in water, Table
+    14
+
+    activity coefficient at infinite dilution – water in organic compounds in water,
+    Table 15
+
+    bioconcentration factor for organic compounds, Table 17
+
+    Henry''s law constant for gases in water – inorganic compounds, Table 13
+
+    Henry''s law constant for gases in water – organic compounds, Table 12
+
+    Henry''s law constant for organic compounds in water, Table 10
+
+    Henry''s law constant for water in organic compounds, Table 11
+
+    octanol-water partition coefficient for organic compounds, Table 16
+
+    solubility of hydrocarbons in salt water, Table 4
+
+    solubility of inorganic compounds in water, Table 3
+
+    solubility of organic compounds in water, Table 1
+
+    solubility of water in organic compounds, Table 2
+
+    solubility of inorganic compounds in water as a function of temperature, Table
+    7
+
+    solubility of organic compounds in water as a function of temperature, Table 5
+
+    solubility of water in organic compounds as a function of temperature, Table 6
+
+    solubility of gases in water – inorganic compounds, Table 9
+
+    solubility of gases in water – organic compounds, Table 8'
+  merge: -1
+  img_proc: true
+- pgno: 64
+  md: '# Appendix A
+
+
+    # Solubility of Water in Organic Compounds - Correlations
+
+
+    Carl L. Yaws
+
+    Lamar University, Beaumont, Texas
+
+
+    The correlations for solubility of water in organic compounds are given in Table
+    A. The correlations cover a wide variety of chemical families.
+
+
+    The correlations are based on the boiling point method as developed by Yaws for
+    water solubility as a function of the boiling point temperature of the compound
+    using the following equation:
+
+
+    ```
+
+    log10 S = A + B Tb (A-1)
+
+    ```
+
+
+    where S = water solubility at 25 C, parts per million by weight, ppm (wt) Tb =
+    boiling point temperature of compound, K A and B = regression coefficients
+
+
+    In preparing the tables, a literature search was conducted to identify data source
+    publications for organics (1-246). Both experimental values for the property under
+    consideration and parameter values for estimation of the property are included
+    in the source publications. The publications were screened and copies of appropriate
+    data were made. These data were then keyed into the computer to provide a database
+    of values for compounds for which experimental data are available. The database
+    also served as a basis to check the accuracy of the estimation methods. Upon completion
+    of data collection, estimation of the values for the remaining compounds was performed.
+    The numerous point values were processed using a computer program for minimum
+    deviation.
+
+
+    The excellent compilations of Horvath (64); Solubility Data Series (138-174);
+    Stephenson et al. (178-186); and Yaws (236-238) were primarily used for solubility
+    of water in organic chemicals. Boiling point temperatures were ascertained from
+    data compilations by Yaws (240-246).
+
+
+    For organic compounds, experimental data available in the literature are very
+    limited for isomers; large molecules (C10 and higher); and substituted organics
+    containing halogens, nitrogen, oxygen, and sulfur. In the absence of data, the
+    estimates for isomers, large molecules, and substituted organics should be considered
+    as rough approximations useful for initial analysis. If initial analysis is favorable,
+    follow-up experimental determination is recommended.
+
+
+    Comparisons of correlation and experimental data values are shown in Figures A-1
+    to A-44 for representative substances. The graphs discloses favorable agreement
+    of correlation and data for the chemical families.
+
+
+    # References
+
+
+    References are given in the section near the end of the book.'
+  merge: -1
+  img_proc: true
+- pgno: 65
+  md: '# Table A Solubility of Water in Organic Compounds – Correlations
+
+
+    | No | ID | Chemical Family | A | B | TEMIN | TEMAX | Formula | Example |
+
+    |---|---|---|---|---|---|---|---|---|
+
+    | 1 | 3 | alkane | 2.274 | -0.00387 | 300 | 500 | C6H14 | C6H14 hexane |
+
+    | 2 | 4 | benzene | 3.780 | -0.00272 | 350 | 600 | C6H6 | C6H10 ethylbenzene |
+
+    | 3 | 5 | cyclicC5 | 2.747 | -0.01050 | 300 | 630 | C5H10 | C6H12 methylcyclopentane
+    |
+
+    | 4 | 6 | cyclicC5= | 3.555 | -0.00272 | 300 | 500 | C5H8-2 | C7H12 1-ethylcyclopentene
+    |
+
+    | 5 | 7 | cyclicC5== | 3.712 | -0.00272 | 300 | 500 | C5H8-4 | C6H8 methylcyclopentadiene
+    |
+
+    | 6 | 8 | cyclicC6 | 2.730 | -0.00150 | 300 | 600 | C6H10 | C6H8 ethylcyclohexane
+    |
+
+    | 7 | 9 | cyclicC6== | 3.538 | -0.00272 | 300 | 500 | C6H8-2 | C7H12 1-methylcyclohexene
+    |
+
+    | 8 | 10 | cyclicC6== | 3.695 | -0.00272 | 300 | 500 | C6H8-4 | C6H8 1,4-cyclohexadiene
+    |
+
+    | 9 | 11 | deflin | 3.490 | -0.00272 | 300 | 600 | C6H10 | C6H12 1-hexene |
+
+    | 10 | 12 | deflin-d | 3.847 | -0.00272 | 300 | 500 | C6H10-1 | C6H12 1,5-hexadiene
+    |
+
+    | 11 | 13 | styrene | 3.957 | -0.00272 | 300 | 530 | C6H5-C4H4 | C9H10 styrene
+    |
+
+    | 12 | 14 | acid-C4-C10 | 14.180 | -0.02000 | 430 | 540 | CnH2nO2 | C4H8O2 butanoic
+    acid |
+
+    | 13 | 19.1 | alcohol (primary, straight) | 6.590 | -0.00400 | 400 | 550 | CnH2n+1O
+    | C6H14O 1-hexanol |
+
+    | 14 | 19.2 | alcohol (primary, branching) | 8.110 | -0.00800 | 400 | 550 | CnH2n+1O
+    | C6H14O 2-methyl-1-pentanol |
+
+    | 15 | 19.3 | alcohol (sec, straight and branching) | 8.500 | -0.00900 | 390 |
+    550 | CnH2n+1O | C6H14O 2-hexanol |
+
+    | 16 | 19.4 | alcohol (tert, straight and branching) | 8.500 | -0.00900 | 390
+    | 550 | CnH2n+1O | C6H14O 2-methyl-2-pentanol |
+
+    | 17 | 21.1 | alcohol-olefin (primary, straight) | 6.760 | -0.00400 | 390 | 550
+    | CnH2nO | C6H12O 1-hexen-3-ol |
+
+    | 18 | 21.2 | alcohol-olefin (branching) | 8.500 | -0.00900 | 390 | 550 | CnH2nO
+    | C6H12O 2-methyl-4-penten-3-ol |
+
+    | 19 | 22 | aldehyde | 8.060 | -0.00500 | 330 | 550 | CnH2nO | C6H12O hexanal
+    |
+
+    | 20 | 23 | aldehyde-olefin | 6.220 | -0.00500 | 380 | 550 | CnH2n-2O | C6H10O
+    2-hexenal |
+
+    | 21 | 24 | ester-C1 (formate) | 5.960 | -0.00500 | 330 | 550 | CnH2nO2 | C6H12O2
+    pentyl formate |
+
+    | 22 | 25 | ester-C2 (acetate) | 7.270 | -0.00800 | 330 | 550 | CnH2nO2 | C6H12O2
+    butyl acetate |
+
+    | 23 | 26 | ester-C3 (propanoate) | 7.120 | -0.00800 | 330 | 550 | CnH2nO2 | C6H12O2
+    propyl propanoate |
+
+    | 24 | 27 | ester-C4-C20 | 7.100 | -0.00800 | 330 | 550 | CnH2nO2 | C6H12O2 methyl
+    pentanoate |
+
+    | 25 | 28.1 | ester(olefin) | 7.550 | -0.00900 | 330 | 550 | CnH2n-2O | C6H10O2
+    ethyl 3-butenoate |
+
+    | 26 | 28.2 | ester(std-d)-olefin | 7.700 | -0.00900 | 330 | 550 | CnH2n-2O |
+    C6H10O2 vinyl butanoate |
+
+    | 27 | 29 | ether | 8.740 | -0.00900 | 350 | 550 | CnH2n+2O | C6H14O ethyl ether
+    |
+
+    | 28 | 30 | ketone | 7.390 | -0.00800 | 370 | 550 | CnH2nO | C6H12O 2-hexanone
+    |
+
+    | 29 | 32 | amine-cyclicC6 | 22.540 | -0.04000 | 415 | 550 | CnH2n+1N | C6H17N
+    cyclohexylethylamine |
+
+    | 30 | 33.1 | amine-primary (straight) | 9.450 | -0.00800 | 430 | 550 | CnH2n+3N
+    | C6H15N aniline |
+
+    | 31 | 33.2 | amine-primary (branching) | 8.840 | -0.00800 | 360 | 550 | CnH2n+3N
+    | C6H15N 2-aminooctane |
+
+    | 32 | 34.1 | amine-secondary (straight) | 8.800 | -0.00900 | 360 | 550 | CnH2n+3N
+    | C6H15N N-ethylhexamine |
+
+    | 33 | 34.2 | amine-secondary (branching) | 8.800 | -0.00900 | 360 | 550 | CnH2n+3N
+    | C6H15N ethylhexylamine |
+
+    | 34 | 35.1 | amine-tertiary (straight) | 8.240 | -0.00900 | 350 | 550 | CnH2n+3N
+    | C6H15N tripropylamine |
+
+    | 35 | 35.2 | amine-tertiary (branching) | 7.720 | -0.00900 | 370 | 550 | CnH2n+3N
+    | C6H15N N,N-dimethylbutylamine |
+
+    | 36 | 40 | nitrile-olefin | 7.860 | -0.00900 | 350 | 550 | CnH2n-1N | C7H11N
+    6-heptenenitrile |
+
+    | 37 | 41 | piperidine | 9.360 | -0.00900 | 380 | 500 | C5H11N | C7H15N 1-ethylpiperidine
+    |
+
+    | 38 | 42.1 | pyridine (substitution-single) | 9.300 | -0.00900 | 410 | 500 |
+    CnH2n+1N | C6H11N 2-propylpyridine |
+
+    | 39 | 42.2 | pyridine (substitution-multiple) | 9.620 | -0.00900 | 410 | 500
+    | CnH2n+1N | C6H11N 2,4,6-trimethylpyridine |
+
+    | 40 | 51 | bromo1 | 3.750 | -0.00272 | 300 | 570 | CnH2n+1Br | C5H11Br 1-bromopentane
+    |
+
+    | 41 | 53 | bromo2 | 3.900 | -0.00272 | 300 | 570 | CnH2n+1Br2 | C4H8Br2 1,4-dibromobutane
+    |
+
+    | 42 | 54 | chloro1 | 3.800 | -0.00272 | 300 | 570 | CnH2n+1Cl | C7H15Cl 1-chloropentane
+    |
+
+    | 43 | 55 | chloro1-olefin | 3.760 | -0.00272 | 300 | 570 | CnH2n-1Cl | C6H11Cl
+    2-chloro-1-octene |
+
+    | 44 | 56 | chloro2 | 3.830 | -0.00272 | 300 | 570 | CnH2n+2Cl2 | C5H10Cl2 1,2-dichloropentane
+    |
+
+
+    S - solubility of water at 25 C, parts per million, ppm(wt)
+
+    A and B - regression coefficients
+
+    T_B - boiling point temperature of compound, K
+
+    TEMAX - maximum temperature, K
+
+    TEMIN - minimum temperature, K'
+  merge: -1
+  img_proc: true
+- pgno: 66
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_66_0.png)
+
+
+    # Figure A-1 Solubility of Water in Alkanes
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_66_1.png)
+
+
+    # Figure A-2 Solubility of Water in Benzenes'
+  merge: -1
+  img_proc: true
+- pgno: 67
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_67_0.png)
+
+
+    # Figure A-3 Solubility of Water in Cyclopentanes
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_67_1.png)
+
+
+    # Figure A-4 Solubility of Water in Cyclopentenes'
+  merge: -1
+  img_proc: true
+- pgno: 68
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_68_0.png)
+
+
+    # Figure A-5 Solubility of Water in Cyclopentadienes
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_68_1.png)
+
+
+    # Figure A-6 Solubility of Water in Cyclohexanes'
+  merge: -1
+  img_proc: true
+- pgno: 69
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_69_0.png)
+
+
+    Figure A-7 Solubility of Water in Cyclohexenes
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_69_1.png)
+
+
+    Figure A-8 Solubility of Water in Cyclohexadienes'
+  merge: -1
+  img_proc: true
+- pgno: 70
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_70_0.png)
+
+
+    # Figure A-9 Solubility of Water in Olefins
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_70_1.png)
+
+
+    # Figure A-10 Solubility of Water in Diolefins'
+  merge: -1
+  img_proc: true
+- pgno: 71
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_71_0.png)
+
+
+    # Figure A-11 Solubility of Water in Styrenes
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_71_1.png)
+
+
+    # Figure A-12 Solubility of Water in Acids (C4-C10)'
+  merge: -1
+  img_proc: true
+- pgno: 72
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_72_0.png)
+
+
+    # Figure A-13 Solubility of Water in Primary Alcohols (straight)
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_72_1.png)
+
+
+    # Figure A-14 Solubility of Water in Primary Alcohols (branching)'
+  merge: -1
+  img_proc: true
+- pgno: 73
+  md: '— equation ■ data
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_73_0.png)
+
+
+    # Figure A-15 Solubility of Water in Secondary Alcohols
+
+
+    — equation ■ data
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_73_1.png)
+
+
+    # Figure A-16 Solubility of Water in Tertiary Alcohols'
+  merge: -1
+  img_proc: true
+- pgno: 74
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_74_0.png)
+
+
+    # Figure A-17 Solubility of Water in Alcohols – olefin (primary, straight)
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_74_1.png)
+
+
+    # Figure A-18 Solubility of Water in Alcohols – olefin (branching)'
+  merge: -1
+  img_proc: true
+- pgno: 75
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_75_0.png)
+
+
+    # Figure A-19 Solubility of Water in Aldehydes
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_75_1.png)
+
+
+    # Figure A-20 Solubility of Water in Aldehydes – olefin'
+  merge: -1
+  img_proc: true
+- pgno: 76
+  md: 'equation data
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_76_0.png)
+
+
+    # Figure A-21 Solubility of Water in Esters – C1 (Formate)
+
+
+    equation data
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_76_1.png)
+
+
+    # Figure A-22 Solubility of Water in Esters – C2 (Acetate)'
+  merge: -1
+  img_proc: true
+- pgno: 77
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_77_0.png)
+
+
+    # Figure A-23 Solubility of Water in Esters – C3 (Propanoate)
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_77_1.png)
+
+
+    # Figure A-24 Solubility of Water in Esters – C4 – C20'
+  merge: -1
+  img_proc: true
+- pgno: 78
+  md: '— equation   ■ data
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_78_0.png)
+
+
+    # Figure A-25 Solubility of Water in Esters (olefin)
+
+
+    — equation   ■ data
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_78_1.png)
+
+
+    # Figure A-26 Solubility of Water in Esters (sat''d) – olefin'
+  merge: -1
+  img_proc: true
+- pgno: 79
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_79_0.png)
+
+
+    # Figure A-27 Solubility of Water in Ethers
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_79_1.png)
+
+
+    # Figure A-28 Solubility of Water in Ketones'
+  merge: -1
+  img_proc: true
+- pgno: 80
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_80_0.png)
+
+
+    Figure A-29 Solubility of Water in Amines (cyclicC6)
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_80_1.png)
+
+
+    Figure A-30 Solubility of Water in Amines - primary (straight)'
+  merge: -1
+  img_proc: true
+- pgno: 81
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_81_0.png)
+
+
+    # Figure A-31 Solubility of Water in Amines - primary (branching)
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_81_1.png)
+
+
+    # Figure A-32 Solubility of Water in Amines - secondary (straight)'
+  merge: -1
+  img_proc: true
+- pgno: 82
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_82_0.png)
+
+
+    # Figure A-33 Solubility of Water in Amines - secondary (branching)
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_82_1.png)
+
+
+    # Figure A-34 Solubility of Water in Amines - tertiary (straight)'
+  merge: -1
+  img_proc: true
+- pgno: 83
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_83_0.png)
+
+
+    # Figure A-35 Solubility of Water in Nitiles
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_83_1.png)
+
+
+    # Figure A-36 Solubility of Water in Nitiles - olefin'
+  merge: -1
+  img_proc: true
+- pgno: 84
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_84_0.png)
+
+
+    Figure A-37 Solubility of Water in Piperidines
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_84_1.png)
+
+
+    Figure A-38 Solubility of Water in Pyridine (substitution-single)'
+  merge: -1
+  img_proc: true
+- pgno: 85
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_85_0.png)
+
+
+    # Figure A-39 Solubility of Water in Pyridine (substitution-multiple)
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_85_1.png)
+
+
+    # Figure A-40 Solubility of Water in Bromo1 Compounds (Mononbromoalkanes)'
+  merge: -1
+  img_proc: true
+- pgno: 86
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_86_0.png)
+
+
+    # Figure A-41 Solubility of Water in Bromo2 Compounds (Dibromoalkanes)
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_86_1.png)
+
+
+    # Figure A-42 Solubility of Water in Chloro1 Compounds (Monochloroalkanes)'
+  merge: -1
+  img_proc: true
+- pgno: 87
+  md: '![](img/ab0f4c4da1b76327ec5a11bd0de19059_87_0.png)
+
+
+    Figure A-43 Solubility of Water in Chloro1 – Olefin Compounds (Monochloroolefins)
+
+
+    ![](img/ab0f4c4da1b76327ec5a11bd0de19059_87_1.png)
+
+
+    Figure A-44 Solubility of Water in Chloro2 Compounds (Dichloroalkanes)'
+  merge: -1
+  img_proc: true

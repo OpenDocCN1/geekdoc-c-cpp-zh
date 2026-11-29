@@ -2429,6 +2429,7 @@
 +   [Xcode 4 入门指南](docs/xcode-4/README.md)
 +   [科学计算中的 XML](docs/xml-in-scientific-computing/README.md)
 +   [XNA 3D 入门指南 第 [1] 页的标题和出版信息 - 第 39 页的作者](docs/xna-3d-primer-title-and-publication-information-from-p-1---a/README.md)
++   [Yaws 水相系统性质手册](docs/yaws-handbook-of-properties-for-aqueous-systems/README.md)
 +   [跟我一起写 Makefile](docs/yiqixie-mkfl/README.md)
 +   [QTP/UFT 必备 VBScript 学习 第一部分](docs/you-must-learn-vbscript-for-qtpuft-part-1/README.md)
 +   [Zend framework 初学者指南；展示了如何使用 PHP 和 Zend framework 开发 Web 应用；涵盖 XML、Ajax 和 Web 服务；包含分步项目和代码示例](docs/zend-framework-a-beginners-guide-shows-how-to-develop-web-ap/README.md)
