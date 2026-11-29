@@ -1,0 +1,270 @@
+
+
+- flash memory, 453
+- flash partitions, 454
+- I2C controller, 453
+- I2C devices, 455
+- memory-mapped peripheral, 453
+- node named memory@20000000, 453
+- node names, 453
+- physical flash memory, 454
+- property value types, 456
+- soc node, 453
+- SPI peripheral, 453
+- devicetree status property, 455
+- Unprivileged level status
+
+## V
+
+- VDED execution scenario
+  - low-level code, 551
+  - priority ordering, 554-556
+  - scenario timing, 552, 553
+  - threads, 551
+- View Toolbar, 91
+- Virtual distributed event dispatcher (VDED), 532
+  - bus logic, 550
+  - event dispatching steps, 550
+  - execution scenario (see VDED execution scenario)
+  - ISR, 550
+- Virtual Filesystem Switch (VFS), 279
+- V-Model, 7
+- VS Code
+  - nRF Connect, 85, 96
+  - nRF Connect SD Extension, 86
+  - nRF Connect SDK project, 85
+  - terminal window, 97
+  - welcome page, 90
+- VS Code IDE, 85
+- vTaskStartScheduler()
+  - function, 142
+
+## W
+
+- Wait and signal synchronization, 38, 39
+- Welcome View, 90
+- west init command, 124
+- west tool
+  - command, 124
+  - multiple repositories management, 123
+  - Python 3, 124
+  - third-party projects, 124
+  - workspace, 123, 124
+- YAML file, 124
+- while() loop, 645
+- Wi-Fi, 380
+- Wi-Fi access point, 614
+- __wifi_args_to_params() function, 625
+- wifi_connect(), 627, 628
+- Wi-Fi connection, 634
+- Wi-Fi frames, 579
+  - control frames
+  - packets, 580
+  - null function packets, 580
+- Wi-Fi interface, 631
+- Wi-Fi management, 599
+- Wi-Fi protocols, 623
+- Wi-Fi protocol standards, 592
+- Wi-Fi scan operations, 587
+- WiFi_Setup() function, 635
+- Wi-Fi subcommands, 607
+- Wired Equivalent Privacy (WEP), 576
+- Wireless interfaces, 397
+- Wireless technologies, 26
+- Workqueues
+  - application-specific, 257
+  - definition, 256
+  - initialization, 257
+  - mechanism, 256
+  - offsetof() macro, 257
+  - project, 256
+  - response, 257
+  - scenario 1, 259–261
+  - scenario 2, 261, 262
+  - scenario 3, 263, 264, 266
+  - “work handler” function, 257
+
+## X
+
+- X-NUCLEO-IKS01A2 board, 497
+
+## Y
+
+- YAML data types, 467
+
+## Z
+
+- ZBus
+  - abstraction, 532
+  - API functions, 544
+  - application logic, 532
+  - architecture, 532, 533
+  - claiming and finishing channel, 545
+  - code reusability, 535
+  - iterating over channels, 547, 549
+  - limitations, 535
+  - Linux-based systems, 531
+  - many-to-many communication, 531
+  - message delivery rates and guarantees, 535, 536
+  - message delivery sequence guarantees, 536
+  - observer pattern, 531
+  - publishing and reading channel, 544, 545
+  - ZBus benchmarking, 535
+  - zbus_chan_const_msg function, 546
+- ZBus observer registration, 533
+- zbus_obs_set_enable() method, 533
+- ZBus programming
+  - application-dependent data structure, 537
+  - callback implementation, 539
+  - channel notification, 542
+  - data structure, 539
+  - helper macros, 541
+  - macros, 537
+  - parameters, 537
+  - return values, 542
+  - struct zbus_observer instance, 540, 541
+  - subscriber task, 542
+  - utility macros, 540
+  - zbus_channel structure, 538
+- ZBus usage scenario, 533, 534
+- Zephyr and network management administrative state, 380
+  - application layer APIs, 380
+  - BSD Sockets API, 381
+  - functions, testing status, 380
+  - IoT-oriented applications, 381
+  - network association status, 380
+  - operational state, 380
+  - PHY status, 380
+  - RFC 2863 standard, 379
+  - TCP/IP network-based application, 381
+  - transport and link layer APIs, 381
+- Zephyr application code, 393–396
+- Zephyr applications, 69, 71, 73, 74, 97, 101
+  - C and C++ compilers, 70
+  - CMake files, 71
+  - Microsoft VS Code, 69
+  - QEMU and Renode, 70
+  - Renode and QEMU, 69
+  - RTOS application, 70
+- Zephyr Bluetooth LE Controller, 343
+- Zephyr Bus Workqueue
+  - callback code, 568
+  - “delay” handlers, 568
+  - fast_handler_lis listener, 568
+  - ISR, 565
+  - listeners and subscribers, 568
+  - LOG_DBG, 570
+  - message structures, 565
+  - scheduling, 565
+  - sensor readings, 566
+  - subscriber observers, 569
+  - ZBus channels, 567
+- Zephyr convenience macros, 231, 235
+- Zephyr device model, 439
+- Zephyr documentation, 533
+- Zephyr file system API
+  - FATFS_MNTTP, 280
+  - fs_read(), 281
+  - fs_sync() function, 282
+  - fs_truncate() function, 282
+  - FS_TYPE_EXTERNAL_BASE, 279
+  - struct fs_file_t instance, 280
+  - bytes, 282
+  - file directories, 280
+  - flags, 280
+  - FS_FATFS, 280
+  - mount point, 279
+  - offset, 282
+  - return value, 282
+  - source path, 281
+- Zephyr framework, 102
+- Zephyr HTTP server module
+  - requirements, 386
+- Zephyr kernel mode thread, 133
+- Zephyr Mailbox object, 240
+- Zephyr mailbox scenarios, 251–256
+- Zephyr Message Queue API, 218, 220
+- Zephyr network application, 377
+- Zephyr networking framework, 378
+- Zephyr Network Interface Abstraction layer, 378
+- Zephyr Network Management
+  - API, 589
+- Zephyr/Nordic repositories, 565
+- Zephyr OS, 11
+  - framework, 27
+- Zephyr repository, 556
+- Zephyr repository ZBus, 556
+- Zephyr RTOS, 25, 77
+  - advantages, 1
+  - APIs, 28
+  - arguments, 14, 15
+  - ARM Cortex M devices, 26
+  - BLE (see Bluetooth Low Energy (BLE))
+  - by Linux Foundation, 15
+  - CLI tools, 28
+  - CMake, 28
+  - components, 51
+  - features, 12–14
+  - framework, 26
+  - framework components, 13, 14
+  - functional safety, 8
+  - IDE, 28
+  - Kconfig and devicetree, 2
+  - message queue implementation, 42
+  - modular, 11
+  - multitasking (multithreading), 26
+  - Nordic Semiconductor processors, 26, 27
+  - OSALs, 28
+  - pre-certified version, 5
+  - real-world real-time RTOS-based project, 1
+  - and security, 15–16
+  - setup and installation, 27
+  - source code tree, 347
+  - statement, 7
+  - timers, 52, 53
+  - timing, 52, 53
+  - wireless technologies, 26
+- Zephyr RTOS applications, 81, 82, 97
+  - device tree syntax, 98
+- Zephyr RTOS disk access API, 278, 279
+- Zephyr RTOS framework, 585
+- Zephyr RTOS mechanisms, 267
+- Zephyr RTOS programming, 98, 521
+- Zephyr SDK, 79
+- Zephyr SDK CLI
+  - Chocolatey website, 72
+  - CMake, 71, 73
+  - tools, 72
+  - virtual environment, 73
+- Zephyr SDK samples, 90
+- Zephyr's GPIO framework, 230
+- Zephyr's network stack
+  - network application, 376
+  - network device drivers, 377
+  - network protocols, 376
+- Zephyr OS stack implementation, 375
+- Zephyr's power management policy, 616
+- Zephyr ZBus Hello World
+  - accelerometer readings, 564
+  - ARG_UNUSED macro, 560
+  - channels, 558
+  - channels and observers information, 564
+  - CMakeLists.txt file, 557
+  - header files, 557
+  - infinite loop, 561
+  - iterator functions, 561
+  - listener callback function, 560
+  - LOG_INF, 564
+  - main() function, 562
+  - observer data iterator function, 562
+  - observers, 559
+  - string "Observers:", 562
+  - print_channel_data_iterator() function, 561
+  - prj.conf file, 557
+  - struct acc_msg variable acc1, 564
+  - subscriber task, 560
+  - threads and communications setting up, 557
+  - validator, 559
+  - validator method, 564
+  - version and build information, 558
+

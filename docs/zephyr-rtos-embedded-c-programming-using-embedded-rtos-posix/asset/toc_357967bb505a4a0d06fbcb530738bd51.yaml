@@ -1,0 +1,128 @@
+level_changes:
+- line: 256
+  before: 2
+  after: 1
+- line: 315
+  before: 2
+  after: 0
+- line: 972
+  before: 2
+  after: 1
+- line: 996
+  before: 2
+  after: 0
+- line: 1126
+  before: 2
+  after: 0
+- line: 1322
+  before: 2
+  after: 0
+- line: 1404
+  before: 2
+  after: 0
+- line: 1436
+  before: 2
+  after: 0
+- line: 1577
+  before: 2
+  after: 0
+- line: 1779
+  before: 2
+  after: 0
+- line: 1796
+  before: 2
+  after: 1
+- line: 1798
+  before: 3
+  after: 2
+- line: 1818
+  before: 3
+  after: 2
+- line: 1828
+  before: 3
+  after: 2
+- line: 1836
+  before: 3
+  after: 2
+- line: 2358
+  before: 2
+  after: 0
+- line: 2630
+  before: 2
+  after: 0
+- line: 4290
+  before: 2
+  after: 1
+- line: 4432
+  before: 2
+  after: 0
+- line: 5533
+  before: 2
+  after: 1
+- line: 6468
+  before: 2
+  after: 1
+- line: 6688
+  before: 2
+  after: 0
+- line: 6877
+  before: 2
+  after: 0
+- line: 7579
+  before: 2
+  after: 1
+- line: 8738
+  before: 2
+  after: 1
+- line: 9192
+  before: 2
+  after: 0
+- line: 9590
+  before: 2
+  after: 0
+- line: 10015
+  before: 2
+  after: 0
+- line: 10144
+  before: 2
+  after: 1
+- line: 10468
+  before: 2
+  after: 1
+- line: 10553
+  before: 2
+  after: 0
+- line: 11528
+  before: 2
+  after: 0
+- line: 11557
+  before: 2
+  after: 1
+- line: 11710
+  before: 2
+  after: 0
+- line: 12242
+  before: 2
+  after: 0
+- line: 12585
+  before: 2
+  after: 0
+- line: 2129
+  before: 1
+  after: 0
+text_changes:
+- line: 1577
+  before: 第3章 Zephyr RTOS应用开发环境和Zephyr应用构建原则
+  after: 第 3 章 Zephyr RTOS 应用开发环境和 Zephyr 应用构建原则
+- line: 5533
+  before: 第6章 在Zephyr应用程序中使用文件系统
+  after: 第 6 章 在 Zephyr 应用程序中使用文件系统
+- line: 9590
+  before: 第9章 了解并使用设备树，特别是SPI和I2C
+  after: 第 9 章 了解并使用设备树，特别是 SPI 和 I2C
+- line: 10553
+  before: 第11章 在应用程序开发中理解和使用Zephyr ZBus
+  after: 第 11 章 在应用程序开发中理解和使用 Zephyr ZBus
+- line: 1796
+  before: 第 4 章
+  after: 第 4 章 Zephyr RTOS 多线程

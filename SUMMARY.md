@@ -2436,5 +2436,6 @@
 +   [QTP/UFT 必备 VBScript 学习 第一部分](docs/you-must-learn-vbscript-for-qtpuft-part-1/README.md)
 +   [Zend framework 初学者指南；展示了如何使用 PHP 和 Zend framework 开发 Web 应用；涵盖 XML、Ajax 和 Web 服务；包含分步项目和代码示例](docs/zend-framework-a-beginners-guide-shows-how-to-develop-web-ap/README.md)
 +   [Zephyr RTOS 嵌入式 C 编程](docs/zephyr-rtos-embedded-c-programming/README.md)
++   [Zephyr RTOS 嵌入式 C 编程：使用嵌入式 RTOS POSIX API 2024](docs/zephyr-rtos-embedded-c-programming-using-embedded-rtos-posix/README.md)
 +   [ZX SPECTRUM 游戏代码俱乐部：20 个用于编程与学习的趣味游戏](docs/zx-spectrum-games-code-club-twenty-fun-games-to-code-and-lea/README.md)
 +   [编程笔记（Alexander Stepanov）](docs/编程笔记（Alexander_Stepanov）/README.md)
