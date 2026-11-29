@@ -1,0 +1,11 @@
+**End user** — A user of an application program. Typically, the term means that the person is not a computer programmer. A person who uses a computer as part of their daily life or daily work, but is not interested in computers *per se*.
+
+**End-user Programming (EUP)** — When end-users, who have not necessarily been taught how to write code in conventional programming languages, write computer **programs**. Examples include spreadsheet users who write formulas and macros. See also *extension languages*.
+
+**Example-based programming** — Myers' term for systems that support programming through the use of example data. This is different from conventional testing and debugging because the examples are used *during* the development of the code, not just after the code is completed. Another distinction is that this does not include systems where example code is edited by the users, since essentially all programming is performed by editing existing code. Others use the term **programming-by-example** for all example-based-programming systems.
+
+**Examples** — Data supplied to a program which the program operates on, but which *also* represents a wider class of data. Thus, the important features are that the program performs the operations on the examples, and that the examples can be **generalized** into variables.
+
+**Explanation-based learning** — A single example is generalized by using background knowledge to identify the important features. Sometimes called “explanation-based generalization.” Although the term was coined for systems with strong domain theories (from which the generalization can be deduced), some researchers use it when speaking of systems that have weak theories (i.e., the sort of generalization heuristics that many PBD systems use).
+
+**Extension Languages** — The language used by users to change the actions and/or user interface of a system. For example, AutoCad has an embedded Lisp language for extensions, and Microsoft Word for Windows has an embedded Basic language. Some extension languages use *program-*

@@ -2395,6 +2395,7 @@
 +   [Visual Studio 2010 和 .NET 4 六合一：Visual Studio, .NET, ASP.NET, VB.NET, C# 和 F#](docs/visual-studio-2010-and-net-4-six-in-one-visual-studio-net-as/README.md)
 +   [Visual Studio Code：Web 开发者的端到端编辑与调试工具](docs/visual-studio-code-end-to-end-editing-and-debugging-tools-fo/README.md)
 +   [Volere 需求规范模板](docs/volere-requirements-specification-template/README.md)
++   [看我做什么：演示式编程](docs/watch-what-i-do-programming-by-demonstration/README.md)
 +   [我们，程序员：从 Ada 到 AI 的代码编年史 (True Epub 版)](docs/we-programmers-a-chronicle-of-coders-from-ada-to-ai-for-true/README.md)
 +   [Web 应用开发指南：Ember.js 指南](docs/web-app-development-book-guide-to-emberjs/README.md)
 +   [Web 技术：TCP/IP、Web/Java 编程与云计算计算](docs/web-technologies-tcpip-webjava-programming-and-cloud-computi/README.md)

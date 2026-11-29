@@ -1,0 +1,13 @@
+(Aside: the screen shots in this chapter are from a recent HyperCard simulation of Pygmalion done on a Macintosh computer by Allen Cypher and myself. Therefore the window appearance differs slightly from the actual system.)
+
+The Pygmalion window consists of several parts:
+
++   - "menu" area – a menu of icons and operations on icons (a rather mixed bag actually—today the icons would be in a palette and the operations in pull-down menus). The icons are under the "opcodes" and "control" headings, and the operations are under the "icons" and "others" headings. This is the complete icon editor.
++   - "mouse value" area – Programmers could type a value here, and it would become "attached" to the mouse. It could then be deposited in icons.
++   - "remembered" area – When the system is "remembering," the last couple of operations performed are displayed here.
++   - "smalltalk" area – Smalltalk expressions could be typed and evaluated here.
++   - "mouse" area – Pygmalion was implemented on a computer having a three button mouse; this area displayed the meaning of each button in the different modes.
+
+Except for the menu, these parts are not really important. As I mention at the end, I would get rid of them all were I to reimplement the system today. But with these as our resources, let's define factorial.
+
+The entities with which one programs in Pygmalion are what I call "icons." An icon is a graphic entity that has meaning both as a visual image and as a machine object. Icons control the execution of computer programs, because they have code and data associated with them, as well as their images on the screen. This distinguishes icons from, say, lines and rectangles in a drawing program, which have no such semantics. Pygmalion is the origin of the concept of icons as it now appears in graphical user interfaces on personal computers. After completing my thesis, I joined Xerox's "Star" computer project. The first thing I did was recast the programmer-oriented icons of Pygmalion into office-oriented ones representing documents, folders, file cabinets, mail boxes, telephones, wastebaskets, etc. [Smith 82]. These icons have both data (e.g. document icons contain text) and behavior (e.g. when a document icon is dropped on a folder icon, the folder stores the document in the file system). This idea has subsequently been adopted by the entire personal computer and workstation industry.

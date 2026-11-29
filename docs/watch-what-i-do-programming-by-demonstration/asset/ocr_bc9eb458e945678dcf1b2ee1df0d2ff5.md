@@ -1,0 +1,13 @@
+# Pushing the generality of PBD
+
+The second use for the PBD Test Suite is to push the generality of PBD research. Generality is important because PBD technology is meant to allow users to automate their unique repetitive tasks that could not have been predicted by application designers. PBD systems must be general to handle the unexpected. Testing their systems against tasks from the suite will help researchers discover the merits and limitations of different PBD techniques.
+
+To ensure generality, some of the example tasks are designed to illustrate generic capabilities that are fundamental to any programming system. Here the detailed base functionality of a realistic computer system is not as important. Therefore some tasks list a generic base functionality that is simple enough for a PBD researcher to duplicate in its entirety. The intent is that a PBD system should be able to automate the task relying only on this stated functionality.
+
+Basically, researchers can use the tasks any way they please. For instance, researchers might pick an example that their system does not handle well and re-design their system to handle it better. When designing a new learning algorithm or user interface technique, researchers could scan through the suite and consider how each task might challenge the designs under consideration. If researchers were developing a taxonomy of tasks, they might test that it partitions the Test Suite in a useful way. By varying the base functionality and the task description, researchers can easily generate more examples that can be used to push the generality of their research.
+
+# Identifying generic PBD capabilities
+
+One way we hope the Test Suite will be used is to compare how well different PBD systems automate tasks from the suite. Researchers could analyze whether their system can do the task, or what skills and how much effort are required of the user. Those features that consistently contribute to success would be identified and collected into a robust list of generic PBD capabilities. The “Wrap in rounded rectangle” task, which appears later in this chapter with three analyses, is a good demonstration of this idea.
+
+In general, researchers doing analyses should try to stick as close as possible to the tasks and base functionalities stated in the Test Suite. One reason is that comparisons between different PBD techniques will be more meaningful if the assumptions of different analyses are the same. Another is that claims of gener-
