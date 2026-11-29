@@ -1,0 +1,3 @@
+This feat is accomplished by using software to code news stories automatically rather than have human coders read and code the stories.
+
+Another automated-coding project for this type of data is the Computational Event Data System (http://eventdata.parusanalytics.com), a descendent of an even older automated coding project, the Kansas Event Data System (KEDS). As KEDS and then as the Penn State Event Data Project, these data sets have been under construction since the early 1990s. Data sets covering specific areas—such as the Balkans, the Persian Gulf region, West Africa—and specific time periods are available.

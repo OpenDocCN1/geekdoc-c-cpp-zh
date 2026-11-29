@@ -1,0 +1,9 @@
+# MINOR SOURCES
+
+# National Electoral Commissions
+
+Campaign finance disclosure laws vary widely across countries, and not all nations have sites equivalent to the FEC in the United States. Sites that do provide detailed campaign finance information at the national level include the Electoral Commission in the United Kingdom (https://pefonline.electoralcommission.org.uk), which has data on donations and campaign expenditures going back to 2001 and data on loans back to 1987, covering political parties, certain elected officials and candidates, and other political groups; the Australian Electoral Commission (www.aec.gov.au), which has financial disclosure reports from political parties back to the 1996 elections and from large donors back to 1998; and Elections Canada, which has data back to 1993 for political parties and to 1997 for candidates (http://elections.ca).
+
+# NOTE
+
++   1. Comprehensive nationwide election returns at the county or precinct level before 2000 are difficult to come by from free sources. The range of data made available on the state secretaries' of state websites varies widely; data for some states is available all the way back to the nineteenth century, but other states have online data only for the most recent decade or two. Paid resources containing geographically detailed historical election data for the entire United States include the Interuniversity Consortium for Political and Social Research (ICPSR), in the United States Historical Election Returns Series; Dave Leip's Atlas of U.S. Presidential Elections (http://uselectionatlas.org); the CQ Voting and Elections Collection (http://library.cqpress.com/elections/); and the *America Votes* series, which has been published by the Governmental Affairs Institute and Congressional Quarterly since 1956.

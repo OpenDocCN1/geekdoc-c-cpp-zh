@@ -1,0 +1,5 @@
+# Citing Data
+
+ONE OF THE MAJOR CITATION STYLES—CHICAGO, APA, AND MLA—in their current editions provide explicit guidelines for citing data sets. For the one area in which they do provide explicit guidance—citing tables of data from an external source—they provide guidance that is far from ideal, many data librarians believe. These style guides recommend citing the source of the data only in a note on the table. A better way of citing data, some librarians have argued, would be to cite it along with textual sources in footnotes or bibliographies, where the data citations can easily be indexed and used by resources that take citations into account, such as Web of Science and Google Scholar. Citing the data only in a note on the table effectively hides the data citations from research tools that are limited to citations in the footnotes or bibliographies.¹
+
+Several organizations of data librarians and data users have been working to promote better standards for data citation. These include the Special Interest Group on Data Citation (SIGDC) of the International Association for Social Science Information Services and Technology (iASSIST, www.assistedata

@@ -1,0 +1,13 @@
+and graphs for basic users, in interactive interfaces with download options for intermediate users, and via an application programming interface for the most advanced users. It also provides extensive data on the environment, sustainability, and social cohesion, in addition to the standard economic and social indicators. Be aware, though, that it is possible to stumble into partially untranslated areas in CEPALSTAT, so some knowledge of Spanish can be helpful.
+
+United Nations Economic and Social Commission for Asia and the Pacific (UN ESCAP, www.unescap.org). ESCAP’s statistical database includes many common economic, financial, and socioeconomic indicators, but it is notable for the breadth of data on environmental issues. Many indicators are available covering such topics as emissions of carbon dioxide and other pollutants, water usage, and protections for endangered species. Health and education data are also well covered by this database.
+
+A fifth regional commission, the Economic and Social Commission for Western Asia (www.escwa.un.org), does not publish a statistical database, but some statistical information can be found in PDFs on its website.
+
+# National Statistical Agencies
+
+One of the most useful single web pages for general statistical information seeking is “Statistics—National Agencies and Compendia” (www.library.vanderbilt.edu/govdb/natstats.html), published by the Jean and Alexander Heard Library at Vanderbilt University. It contains links to the local equivalent of the Census Bureau and the Statistical Abstract, where available, for every country in the world, as well as notes about the languages in which information is available. If statistics are needed for a single country, and those statistics are not readily available in one of the other sources mentioned in this book, searching the data produced by the country’s national statistical agency is an excellent next step in one’s data search.
+
+# Open Knowledge Foundation
+
+The Open Knowledge Foundation (http://okfn.org), a not-for-profit group based in Cambridge, England, is responsible for multiple wide-ranging catalogs of freely available data sets. These include datacatalogs.org, a “catalog of catalogs” with links to more than three hundred sites containing open data, and PublicData.eu, which contains almost 20,000 data sets for countries in Europe. Because of the international nature of the Open Knowledge Foundation sites, some of the data may be available only with non-English-language metadata.
