@@ -1,0 +1,19 @@
+![](bbox=[0.3, 0.055, 0.68, 0.265])
+
+**Figure 0.18:** Subjects’ estimate of their ability (bottom scale) to correctly answer a question and actual performance in answering on the left scale. The responses of a person with perfect self-knowledge are given by the solid line. Adapted from Lichtenstein.[968]
+
+true or false), which they had to answer. They then had to rate their confidence that they had answered the question correctly. This process was repeated for a second statement, which differed from the first in having the opposite true/false status.
+
+The results showed that the more physics or music courses a subject had taken, the more confident they were about their own abilities. However, a subject’s greater confidence in being able to correctly answer a question, before seeing it, was not matched by a greater ability to provide the correct answer. In fact as subjects’ confidence increased, the accuracy of the calibration of their own ability went down. Once they had seen the question, and answered it, subjects were able to accurately calibrate their performance.
+
+Subjects did not learn from their previous performances (in answering questions). They could have used information on the discrepancy between their confidence levels before/after seeing previous questions to improve the accuracy of their confidence estimates on subsequent questions.
+
+The conclusion drawn by Glenberg and Epstein was that subjects’ overconfidence judgments were based on self-classification as an expert, within a domain, not the degree to which they comprehended the text.
+
+A study by Lichtenstein and Fischhoff[968] discovered a different kind of overconfidence effect. As the difficulty of a task increased, the accuracy of people’s estimates of their own ability to perform the task decreased. In this study subjects were asked general knowledge questions, with the questions divided into two groups, hard and easy. The results in Figure 0.18 show that subjects’ overestimated their ability (bottom scale) to correctly answer (actual performance, left scale) hard questions. On the other hand, they underestimated their ability to answer easy questions. The responses of a person with perfect self-knowledge are given by the solid line.
+
+These, and subsequent results, show that the skills and knowledge that constitute competence in a particular domain are the same skills needed to evaluate one’s (and other people’s) competence in that domain. People who do not have these skills and knowledge lack metacognition (the name given by cognitive psychologists to the ability of a person to accurately judge how well they are performing). In other words, the knowledge that underlies the ability to produce correct judgment is the same knowledge that underlies the ability to recognize correct judgment.
+
+Some very worrying results, about what overconfident people will do, were obtained in a study performed by Arkes, Dawes, and Christensen.[123] This study found that subjects used a formula that calculated the best decision in a probabilistic context (provided to them as part of the experiment) less when incentives were provided or the subjects thought they had domain expertise. This behavior even continued when the subjects were given feedback on the accuracy of their own decisions. The explanation, given by Arkes et al., was that when incentives were provided, people changed decision-making strategies in an attempt to beat the odds. Langer[820] calls this behavior the illusion of control.
+
+Developers overconfidence and their aversion to explicit errors can sometimes be seen in the handling

@@ -1,0 +1,56 @@
+
+Reading is a recent (last few thousand years) development in human history. Widespread literacy is even more recent (under 100 years). There has been insufficient time for the impact of comparative reading skills to have had any impact on our evolution, assuming that it has any impact. (It is not known if there is any correlation between reading skill and likelihood of passing on genes to future generation.) Without evolutionary pressure to create specialized visual word-recognition systems, the human word-recognition system must make use of cognitive processes designed for other purposes. Studies suggest that word recognition is distinct from object recognition and specialized processes, such as face recognition. A model that might be said to mimic the letter- and word-recognition processes in the brain is the Interactive Activation Model. [924]
+
+The psychology studies that include the use of character sequences (in most cases denoting words) are intended to uncover some aspect of the workings of the human mind. While the tasks that subjects are asked to perform are not directly related to source code comprehension, in some cases, it is possible to draw parallels. The commonly used tasks in the studies discussed here include the following:
+
+- **naming task** The naming task. Here subjects are presented with a word and the time taken to name that word is measured. This involves additional cognitive factors that do not occur during silent reading (e.g., controlling the muscles that produce sounds).
+
+- **lexical decision task** The lexical decision task. Here subjects are asked to indicate, usually by pressing the appropriate button, whether a sequence of letters is a word or nonword (where a word is a letter sequence that is the accepted representation of a spoken word in their native language).
+
+- **semantic categorization task** The semantic categorization task. Here subjects are presented with a word and asked to make a semantic decision (e.g., “is apple a fruit or a make of a car?”).
+
+The following is a list of those factors that have been found to have an effect on visual word recognition. Studies [18,576] investigating the interaction between these factors have found that there are a variety of behaviors, including additive behavior and parallel operation (such as the Stroop effect).
+
+- **age of acquisition** Age of acquisition. Words learned early in life are named more quickly and accurately than those learned later. [1540] Age of acquisition interacts with frequency in that children tend to learn the more common words first, although there are some exceptions (e.g., giant is a low-frequency word that is learned early).
+
+- Contextual variability. Some words tend to only occur in certain contexts (low-contextual variability), while others occur in many different contexts (high-contextual variability). For instance, in a study by Styers and Malmberg [1325] the words atom and afternoon occurred equally often; however, atom occurred in 354 different text samples while afternoon occurred in 1,025. This study found that words having high contextual variability were more difficult to recognize than those having low-contextual variability (for the same total frequency of occurrence).
+
+- Form-based priming (also known as orthographic priming). The form of a word might be thought to have a priming effect, for instance, CONTRAST shares the same initial six letters with CONTRACT. However, studies have failed to find any measurable effects.
+
+- **illusory conjunctions** Illusory conjunctions. These occur when words are presented almost simultaneously, as might happen when a developer is repeatedly paging through source on a display device; for instance, the letter sequences psychment and departmentary being read as psychology and department.
+
+- Length effects. There are several ways of measuring the length of a word; they tend to correlate with each other (e.g., the number of characters vs. number of syllables). Studies have shown that there is some effect on naming for words with five or more letters. Naming time also increases as the number of syllables in a word increases (also true for naming pictures of objects and numbers with more syllables). Some of this additional time includes preparing to voice the syllables.
+
+![](img/6ea6e31db55f4232776e312caa41a33e_712_0.png)
+
+Figure 792.2: Example of the different kinds of lexical neighborhoods for the English word RACE. Adapted from Peereman and Content.[1087]
+
+- Morphology. The stem-only model of word storage[1358] proposed that word stems are stored in memory, along with a list of rules for prefixes (e.g., re for performing something again) and suffixes (ed for the past tense), and their exceptions. The model requires that these affixes always be removed before lookup (of the stripped word). Recognition of words that look like they have a prefix (e.g., interest, result), but don't, has been found to take longer than words having no obvious prefix (e.g., crucial). Actual performance has been found to vary between different affixes. It is thought that failure to match the letter sequence without the prefix causes a reanalysis of the original word, which then succeeds. See Vannest.[1443] for an overview and recent experimental results.
+
+- Neighborhood effects. Words that differ by a single letter are known as orthographic neighbors. Some words have many orthographic neighbors—mine has 29 (pine, line, mane, etc.)—while others have few. Both the density of orthographic neighbors (how many there are) and their relative frequency (if a neighbor occurs more or less frequently in written texts) can affect visual word recognition. The spread of the neighbors for a particular word is the number of different letter positions that can be changed to yield a neighbor (e.g., clue has a spread of two—glue and club). The rime of neighbors can also be important; see Andrews[40] for a review.
+
+- Nonword conversion effect. A nonword is sometimes read as a word whose spelling it closely resembles.[1152] This effect is often seen in a semantic priming context (e.g., when proofreading prose).
+
+- Other factors. Some have been suggested to have an effect on word recognition including meaningfulness, concreteness, emotionality, and pronounceability.
+
+- Phonological neighborhood. Phonological neighborhood size has not been found to be a significant factor in processing of English words. However, the Japanese lexicon contains many homophones. For instance, there are many words pronounced as /koen/ (i.e., park, lecture, support, etc.). To discriminate homophones, Japanese readers depend on orthographic information (different Kanji compounds). A study by Kawakami[729] showed that phonological neighborhood size affected subjects' lexical decision response time for words written in Katakana.
+
+- Proper names. A number of recent studies[596] have suggested that the cognitive processing of various kinds of proper names (e.g., people’s names and names of landmarks) is different from other word categories.
+
+- Repetition priming. A word is identified more rapidly, and more accurately, on its second and subsequent occurrences than on its first occurrence. Repetition priming interacts with frequency in that the effect is stronger for low-frequency words than high-frequency ones. It is also affected by the number of items intervening between occurrences. It has been found to decay smoothly over the first three items for words, and one item for nonwords to a stable long-term value.[933]
+
+- Semantic priming. Recognition of a word is faster if it is immediately preceded by a word that has a semantically similar meaning,[1112] for instance, doctor preceded by the word nurse. The extent to which priming occurs depends on the extent to which word pairs are related, the frequency of the words, the age of the person, and individual differences.
+
+- Sentence context. The sentence “It is important to brush your teeth every” aids the recognition of the word day, the highly predictable ending, but not year which is not.
+
+- Syllable frequency. There has been a great deal of argument on the role played by syllables in word recognition. Many of the empirical findings against the role of syllables have been in studies using English; however, English is a language that has ambiguous and ill-defined syllable boundaries. Other languages, such as Spanish, have well-defined syllable boundaries. A study by Álvarez, Carreiras, and de Vega[24] using Spanish-speaking subjects found that syllable frequency played a much bigger role in word recognition than in English.
+
+- Word frequency. The number of times a person has been exposed to a word effects performance in a number of ways. High-frequency words tend to be recalled better, while low-frequency words tend to be better recognized (it is thought that this behavior may be caused by uncommon words having more distinctive features,[904,1252] or because they occur in fewer contexts.[1235]). It has also been shown,[577] that the attentional demands of a word-recognition task are greater for less frequent words. Accurate counts of the number of exposures an individual has had to a particular word are not available, so word-frequency measures are based on counts of their occurrence in large bodies of text. The so-called Brown corpus[791] is one well-known, and widely used, collection of English usage. (Although it is relatively small, one million words, by modern standards and its continued use has been questioned.[183]) The British National Corpus[836] (BNC) is more up-to-date (the second version was released in 2001) and contains more words (100 million words of spoken and written British English).
+
+- Word/nonword effects. Known words are responded to faster than nonwords. Nonwords whose letter sequence does not follow the frequency distribution of the native language are rejected more slowly than nonwords that do.
+
+## 1.4.1 Models of word recognition
+
+Several models have been proposed for describing how words are visually recognized.[671] One of the main issues has been whether orthography (letter sequences) are mapped directly to semantics, or whether they are first mapped to phonology (sound sequences) and from there to semantics. The following discussion uses the Triangle model.[554] (More encompassing models exist; for instance, the Dual Route Cascade model[263] is claimed by its authors to be the most successful of the existing computational models of reading. However, because C is not a spoken language the sophistication and complexity of these models is not required.)
+
+By the time they start to learn to read, children have already built up a large vocabulary of sounds that map to some meaning (phonology => semantics). This existing knowledge can be used when learning to read alphabetic scripts such as English (see Siok and Fletcher[577] for a study involving logographic, Chinese, reading acquisition). They simply have to learn to map letter sequences to the word sounds they already know (orthography => phonology => semantics). The direct mapping of sequences of letters to semantics (orthography => semantics) is much more difficult to learn. (This last statement is hotly contested to several

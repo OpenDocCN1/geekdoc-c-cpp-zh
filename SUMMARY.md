@@ -2315,6 +2315,7 @@
 +   [SAS 入门指南：入门教程，第六版](docs/the-little-sas-book-a-primer-sixth-edition/README.md)
 +   [Enterprise Guide 4.2 的 SAS 小书 基于印本版本记录的描述。- 包括索引](docs/the-little-sas-book-for-enterprise-guide-42-description-base/README.md)
 +   [主持人生存指南：处理用户研究中的常见、棘手及棘手情况](docs/the-moderators-survival-guide-handling-common-tricky-and-sti/README.md)
++   [新 C 标准](docs/the-new-c-standard/README.md)
 +   [非线性练习手册：混沌、分形、细胞自动机、遗传算法、基因表达编程、支持向量机、小波、隐马尔可夫模型以及基于 CC++、Java 和 Symbolic C++ 程序的模糊逻辑](docs/the-nonlinear-workbook-chaos-fractals-cellular-automata-gene/README.md)
 +   [Objective-C 语言入门指南](docs/the-objective-c-programming-language/README.md)
 +   [OpenCL™ C++ 1.0 规范](docs/the-opencltm-c-10-specification/README.md)

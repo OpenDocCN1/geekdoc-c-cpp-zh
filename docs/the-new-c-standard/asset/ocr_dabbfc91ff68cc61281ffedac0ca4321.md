@@ -1,0 +1,23 @@
+# Common Implementations
+
+Because of its iterative nature, a divide operation is expensive in terms of the number of transistors required to implement it (in hardware) and its execution time. Divide instructions are often the slowest operations (involving integer operands) on a processor (it can take up to 60 cycles on the HP-was DEC- Alpha 21064 and 46 cycles on the Intel Pentium). Internally it is often implemented as a sequence of steps, computing the quotient digit by digit using some recursive formula; combinational implementations replicate the hardware that performs the division step (up to n times, where n is the number of bits in the significand). Because it is an infrequently used operation processor designers often trade significant amounts of chip resources (transistors) against performance (greater performance requires greater numbers of transistors).
+
+Many low-cost processors do not contain a divide instruction. For different reasons most of the early versions of the commercial RISC processors did not include a divide instruction. What was provided were one or more simpler instructions that could be used to create a sequence of code capable of performing a divide operation. The length of the sequence is usually proportional to the number of bits in the narrowest operand.
+
+Dynamic profiling information of hydro2d (from the SPEC92)[190] found that 64% of the executed divide instructions had either a 0 for its numerator or a 1 for its denominator. Using value profiling techniques they were able to reduce the execution time of hydro2d by 15%, running on a HP-was DEC- Alpha 21064 processor; and were able to reduce the number of cycles executed by an Intel Pentium running some games’ programs by an estimated 5%.
+
+An alternative to performing a divide is to take the reciprocal and multiply. This technique was used by Cray for floating-point operands in the hardware implementation of some of their processors.[302] The Diab Data compiler[359] -Xee754-pedantic option enables developers to specify that the convert divide-to-multiply optimization should not be attempted. At least one processor vendor has proposed this optimization for integer operations.[25]
+
+A common optimization is to replace division by a constant divisor that is a power of 2 by the appropriate right shift, when the numerator value is known to be positive. A less well known optimization[1476] enables any division by a constant to be replaced by a multiply. The basic idea is to multiply by a kind of reciprocal of the divisor (this reciprocal value, on a 32-bit processor, has a value close to 2^32 / d) and to extract the most significant 32 bits of the product.
+
+Magenheimer, Peters, Pettis, and Zuras[898] describe an algorithm for obtaining sequences of shifts and adds that are equivalent to division by a constant.
+
+# Coding Guidelines
+
+Many developers are aware of the relatively poor performance of the divide operator and sometimes transform the expression to use another operator. The issue of a right-shift operator being used to divide by a power of two is discussed elsewhere, as is the issue of using a bitwise operator to perform an arithmetic operation. A divide by a floating constant might be rewritten as a multiply by its reciprocal x/5.0 becoming x*0.2. However, such a transformation does not yield numerically equivalent expressions unless the constants have an exact representation (in the floating-point representation used by the implementation executing the program).
+
+Testing code containing a division operator can require checking a number of special cases. It is possible for the left operand to be incorrect and still obtain the correct answer most of the time. For instance, if (x-1)/101 had been written instead of (xx-2)/101, the result would be correct for 99% of the values of x. A white-box testing strategy would use test cases that provide left operand values just less than and just greater than the value of the right operand, however, testing is not within the scope of these coding guidelines.
+
+# Usage
+
+Measurements by Oberman[1041] found that in a high percentage of cases division operations on floating-point operands repeat themselves (i.e., the same numerator and denominator values). The measurements were done using the SPECfp92 and NAS (Fortran-based) benchmarks.[80] Simulations using an infinite divide operand cache found a hit rate (i.e., cache lookup could return the result of the division) of 69.8%, while a cache containing 128 entries had a hit rate of 60.9%. A more detailed analysis by Citron, Feitelson, and

@@ -1,0 +1,23 @@
+# 6.2 Use of cognitive resources
+
+The cognitive resources available to developers are limited. An important aspect of usability is making the optimum use of the available cognitive resources of a reader. Overloading the available resources can lead to a significant increase in the number of errors made.
+
+Different people have different amounts of cognitive resources at their disposal. A general discussion of this issue is given elsewhere. This subsection discusses people's cognitive performance characteristics from the perspective of processing character sequences. While recognizing that differences exist, it does not discuss them further.
+
+A study by Hunt, Lunneborg, and Lewis[618] investigated various performance differences between subjects classified as either low verbal or high verbal. The Washington Pre-College Test was used to measure verbal ability (a test similar to the Scholastic Achievement Test, SAT). In a number of experiments there was a significant performance difference between low and high verbal subjects. In some cases, differences in performance were only significant when the tests involved existing well-learned patterns. For instance, high verbals performed significantly better than low verbals in remembering written sequences of syllables when the sequences followed English usage patterns; the performance difference was not very large when nonsense syllable sequences were used.
+
+# 6.2.1 Resource minimization
+
+Minimizing the amount of resources needed to accomplish some goal is an implicit, if not explicit, human aim in most situations. Studies have found that individuals and groups of people often minimize their use of resources implicitly, without conscious effort.
+
+In the context of this coding guideline resource minimization is a complex issue. The ways in which developers interact with identifiers can vary, as can the abilities (resources available) to individual developers, and management requirements target particular developers (e.g., having certain levels of experience with the source, or having particular cultural backgrounds).
+
+**Zipf's law** Zipf noticed a relationship between the frequency of occurrence of some construct, created by some operation performed by people, and the effort needed to perform them. He proposed an explanation based on the principle of least effort. What has become known as Zipf's law[1549] states a relationship between the rank and frequency of occurrence of some construct or behavior. Perhaps its most famous instantiation relates to words, r = C/f... where r is 1 for the most frequently occurring word, 2 for the second most frequently occurring, and so on. f is the number of times the word of rank r occurs; and C is a constant. According to this law, the second most common word occurs half as many times as the most commonly occurring word (in English this is *the*), the third most common occurs 2/3 times as often as the second most common, and so on.
+
+Zipf's law is a special case of a power law having an exponent of -1. Power laws have been found to provide a good approximation to many situations involving a cost/effort trade-off among different items that occur with varying degrees of frequency. Further empirical studies[1134] of word usage and theoretical analyses have refined and extended Zipf's original formulation.
+
+However, while it is possible to deduce an inverse power law relationship between frequency and rank (Zipf's law) from the principle of least effort, it cannot be assumed that any distribution following this law is driven by this principle. An analysis by Li[866] showed that words in randomly generated texts (each letter, including the space character, being randomly selected) exhibit a power law like frequency distribution.
+
+The relatively limited selection pressure on identifier spelling (the continued existence of source code does not depend on the spelling of the identifiers it contains and developers are rarely judged by the identifier spelling they create) does not necessarily mean that identifier spellings don't evolve. A study by Kirby[748] found that languages can evolve simply through the dynamics of learning, no selection of learners (i.e., killing off those that fail to reach some minimum fitness criteria) is needed.
+
+A plot of the rank against frequency of identifier spellings (see Figure 792.26) shows a good approximation to a straight line (the result expected from measuring behavior following a power law). Your author cannot

@@ -1,0 +1,17 @@
+![](bbox=[0.16, 0.05, 0.82, 0.25])
+
+Figure 0.5: Dynamic/static frequency of call instructions. Adapted from Davidson.[330]
+
++   • Application Specific Instruction-set Processors (ASIP). Note that the acronym ASIC is often heard, this refers to an Application Specific Integrated Circuit—a chip that may or may not contain an instruction-set processor. These processors are designed to execute a specific program. The general architecture of the processor is fixed, but the systems developer gets to make some of the performance/resource usage (transistors) trade-off decisions. These decisions can involve selecting the word length, number of registers, and selecting between various possible instructions.[89] The cost of retargeting a translator to such program-specific ASIPs has to be very low to make it worthwhile. Processor description driven code generators are starting to appear.[897] which take the description used to specify the processor characteristics and build a translator for it. While the market for ASICs exceeds $10 billion a year, the ASIP market is relatively small (but growing).
+
++   • Number crunchers. The quest for ever-better performance has led to a variety of designs that attempt to spread the load over more than one processor. Technical problems associated with finding sufficient work, in excess source code (which tends to have a serial rather than parallel form) to spread over more than one processor has limited the commercial viability of such designs. They have only proven cost effective in certain, application-specific domains where the computations have a natural mapping to multiple processors. The cost of the processor is often a significant percentage of the complete computing device. The market is small and the customers are likely to be individually known to the vendor.[1389] The use of clusters of low-price processors, as used in Beowulf, could see the demise of processors specifically designed for this market.[108]
+
+There are differences in processor characteristics within the domains just described. Processor design evolves over time and different vendors make different choices about the best way to use available resources (on chip transistors). For a detailed analysis of the issues involved for the Sun ULTRASPARC processor, see.[1532]
+
+The profile of the kinds of instructions generated for different processors can differ in both their static and dynamic characteristics, even within the same domain. This was shown quite dramatically in Davidson, Rabung, and Whalley[330] who measured static and dynamic instruction frequencies for nine different processors using the same translator (generating code for the different processors) on the same source files (see Figure 0.5). For a comparison of RISC processor instruction counts, based on the SPEC benchmarks, see McMahon and Lee.[935]
+
+The following are the lessons to be learned from the later discussions on processor details:
+
++   • Source code that makes the best use of one particular processor is unlikely to make the best use of any other processor.
+
++   • Making the best use of a particular processor requires knowledge of how it works and measurements of the program running on it. Without the feedback provided by the measurement of dynamic program behavior, it is almost impossible to tune a program to any host.
