@@ -1,0 +1,35 @@
+level_changes:
+- line: 69
+  before: 3
+  after: 2
+- line: 71
+  before: 4
+  after: 3
+- line: 80
+  before: 4
+  after: 3
+- line: 86
+  before: 4
+  after: 3
+- line: 132
+  before: 4
+  after: 3
+- line: 176
+  before: 4
+  after: 3
+- line: 204
+  before: 4
+  after: 3
+- line: 208
+  before: 5
+  after: 4
+- line: 292
+  before: 2
+  after: 3
+text_changes:
+- line: 368
+  before: 诗歌：**如果比分对你不利怎么办？**
+  after: 诗歌：如果比分对你不利怎么办？
+- line: 392
+  before: '*(兄弟约翰)*'
+  after: （兄弟约翰）
