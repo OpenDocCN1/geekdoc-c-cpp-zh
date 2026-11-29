@@ -1,0 +1,294 @@
+
+## C
+- Conformig, 324–332
+- generated test cases, 314t, 327, 327f–331f
+- input diagram and QML text files, 325–326
+- CQA files, 325–326
+- seventeen test cases generated from, 328f–331t
+- state machine diagram, 325f
+- test case by, 331t
+- traceability matrices, 332
+
+- control signal event, Door, 280f
+- decision tables, 48–51, 50t, 261, 262t, 263t
+- DFSM, 390f
+- event-based interactions, 179–181, 180f
+- EDPN, 132–140
+  - events and places, 141t
+  - populated relations, 142t
+  - single event placement, 143t
+  - transitions, 142f
+- end-of-track sensors, 178–179, 179f
+- events and states, 277f
+- execution table, 164f
+- state-machine diagram, 164f
+- failure state analysis, 181–188, 182t, 183t, 184, 186f
+- flowcharts, 19–22, 22f, 226t
+- FSM, 73–74, 157t, 264, 264f, 389f, 398–401
+  - full, 132, 134f
+- full-blown application, 402, 406
+- initial marking, 158f
+- JUnit export of test case, 285f
+- light beacon, 77–77, 178f
+- MISTA, uses, 413–417t
+- ModelerUn 2.5 tool, 398–401
+- Petri net, 105–113
+
+## S
+- sepp.med GmbH, 363–372
+  - abstract test cases by MBTsuite, 367–368
+  - concrete test cases by MBTsuite, 368–371
+  - EFSM, 346f
+  - generated test cases, 366–371, 368f, 368f–371f
+  - input, 363–365
+  - requirements, 364t, 371t
+  - safety devices, testing, 372f
+  - state diagram, 364f
+  - vendor-provided analysis, 371–372f
+  - weight filter with MBTassist, 366f
+- sequence diagram, 214–215, 215f
+- soap opera use case, 140t
+- statechart, 215, 215f
+- SysML diagram, 10, 106, 260f
+- system level problem, 260–267
+  - definition, 260–261
+  - models, 261–264
+  - VBA code, 264–267
+- test cases, 27–29, 28t, 29t, 30t, 51
+- TestCast MBT
+  - SUT modeling, 345, 346f
+  - test coverage and generation, 345–348
+- test data, 281f
+- TestOptimal, 294–298
+  - events and states, 295f
+  - FSM, 294, 295f
+  - ProMBT, 294
+  - sequence diagram, 296f
+  - test case, 297–298f
+- use cases, 202–213
+  - diagram, 213–214, 214f
+- VBA code, 264–267
+
+## G
+- GarageDoorImplementation, 403
+- GarageDoorModel class, 406
+- Garther Hypercube, Significance function, 282
+- Goal coverage, MISTA, 413
+
+## H
+- Graphical user interface (GUI), 65, 380, 397
+- Graphwalker, 418–421
+  - comments, 420–421
+  - overview, 418–419
+  - uses, 419–420
+- Hardware-in-the-loop test, 392–393
+- Harel, David, 104, 147–148, 151, 245
+- Hierarchic control state test cases (HTRC), 381
+
+## I
+- i-Logic corporation, 165
+- i-Logic decision tables, 39–40, 40t
+- Inhibitor arc, 88, 186
+- Input Begin, 385
+- InputData, 6
+- Inference premium
+  - activity diagram, 200f
+- Insurance premium
+  - BPMN, 223, 225, 225f
+  - Conformig, 305–316
+    - activity diagram, 306f
+    - Creator Input, 307–308f
+    - documentation, 308t
+    - generated test cases, 309–310
+    - structure diagram, 307f
+    - test coverage analysis, 310–316
+  - decision tables, 46–48, 47b, 48b; 253–258
+  - EDPN, 131
+  - flowcharts, 19, 21f
+  - FSM, 72–73, 73b, 258, 259f
+  - MBTsuite, 353–363
+    - abstract test cases, 360–361, 361f
+    - additional reductions, 357f
+    - age range multiplier, 355f
+    - analyze past fault classes, 357f
+    - concrete test cases, 362f, 362f
+    - coverage analysis, 362f–367f
+    - graph, 353–357, 354f–356f
+    - input, 353–357, 354f–355f
+    - MBTassist, 356f
+  - MBT tool vendors, 252–260
+  - object-oriented models, 199–201
+  - Petri net, 102–105
+  - RTT-MBT, 385–388
+    - activity diagram, 386f
+  - statecharts, 19f
+  - SWEDEN, 276
+  - test cases, 23–27, 27f
+    - abstract and actual, 24f–26f
+  - TestCast MBT
+    - SUT modeling, 341, 341f
+    - test coverage and generation, 341–345
+  - TestOptimal, 292
+  - unit level problem, 252–260
+    - definition, 252
+    - models, 252–259
+    - Vision-based applications code, 259–260
+    - VBA, 259–260
+
+## Y
+- Yest, 271–272
+  - calculation process, 272
+  - concretized test cases, 277
+  - decision tree for, 273f
+  - eligibility decision table for, 273f
+  - register client supplementary data, 272
+  - register client task, 272
+  - test selection criteria, 272
+  - test selection task, 272
+  - test selection tool, 272, 272f
+
+## I
+- Insurance program, 421–422
+- Intel Corp., 421
+- Interaction models, UML 2.5 diagrams, 192
+- Interactive execution, Petri net, 95
+- International Software Testing Qualification Board (ISTQB), 7, 231–239
+  - certification levels, 232–233
+  - learning objectives, 237–239p
+  - MBT syllabus, 233–239
+  - mission statement, 232
+  - organization, 231–232
+  - vision statement, 231
+- I/O device flowchart symbols, 15, 16f
+- Iron triangle, 243, 244f
+- ISTQB. See International Software Testing Qualification Board (ISTQB)
+- ISTQB® Certified Model-Based Tester, 232, 269, 351, 353, 372
+- ISTQB MB syllabus, 7, 233–239
+  - evaluation and deployment, 236–239, 237–239f
+  - implementation and execution, 236
+  - modeling, 234–235
+    - languages, MBT models, 234
+    - overview, 233–234
+    - activities and artifacts, 234
+    - objectives and motivations, 233
+    - software development lifecycle, 234
+  - test case generation, selection criteria, 235–236
+    - classification, 235
+    - implementation, 235
+
+## J
+- Java 5.0, 397
+- Java jar application, 412
+
+## K
+- Key Performance Indicator (KPI), 290
+
+## L
+- LEDT (limited entry decision tables), 36
+- Legardo, Bruno, 269
+- Light Beam Sensor, 177–178, 178f
+  - orthogonal region, 160–163
+- Limited entry decision tables (LEDT), 36
+- Linux-based software, 421
+
+## M
+- Marking set, Petri net, 82
+- Matrix representations, FSM, 57–58
+- MBTassist, 352
+  - input dialog box, 356, 356f
+  - variables in, 358f
+  - weigh filter with, 366f
+- MBTsuite, 352–353, 352f
+  - aberrant test cases
+    - Garage Door Controller, 367–368
+    - insurance premium, 360–361, 361f
+  - concrete test cases
+    - Garage Door Controller, 368–371
+    - insurance premium, 362, 362f
+  - generated
+    - keyword list, 368f
+    - test cases, 359f
+    - test script, 362f
+    - weight filter, 367f
+
+- MC/DC test cases. See Multiple condition/decision table coverage (MC/DC)
+- MEDT. See Modified Entry Decision Tables (MEDT)
+- Mega-states, 74
+- Minimalist flowchart symbols, 15, 16f
+- MISTA. See Model-Based Integration and System Test Automation (MISTA)
+- Model-Based Integration and System Test Automation (MISTA), 411–416
+  - communication, 415–416
+  - overview, 412–413
+    - capabilities, 412–413
+    - environment, 412
+    - learning curve, 413
+    - test coverage, tools, 412–413
+  - uses, 413–415
+    - Garage Door Controller, 413–414
+    - test code generated, 414–415
+    - test output generated, 415, 416f
+- Model-Based Testing (MBT), 3–15, 35, 339, 397, 402
+  - component RT-MBT, 378–385
+    - test case generation, 380–382
+    - test procedure generation, 382–385
+  - effectiveness, 13
+  - events, 4–6
+  - forms, 8
+  - implementation in organization, 241–250
+    - candidate MBT products, 245
+    - management, 248–249
+    - pilot projects, 246
+    - process change, 243–244
+    - success criteria, 245–246
+    - technology champions, 244–245
+    - tools, 249–250
+    - training and education, 246–247
+  - initial terminology, 3–4
+  - ISTQB, 7
+  - models, 7
+  - produces, 191, 218
+  - surveys, 12–13
+  - system level problem, 9–10
+  - test cases, 6
+    - execution, architecture, 6–7, 6f
+  - TestCast, 339–341
+    - testing services, 341
+  - tools, TestOptimal suite
+    - basicMBT, 290
+    - BDT/BDD, 291
+    - DataDesigner, 291
+    - enterpriseMBT, 290
+    - poMBT, 291
+    - model-based testing, 291
+    - SvMgr, 292
+    - test data designer, 291
+  - tool vendors. See Test vendors, MBT
+  - unit level problem, 8–9, 9f
+  - user applications, 13
+  - workflow, 395f
+- Model coverage driver approach, 383–384
+- Modeling language Conformiq, 302–303
+- Modeling/JUnit 2.5 tool, 397–402
+  - F-measure, 401–402
+  - Garage Door Controller, 398–401
+  - overview, 397–398
+- "modulo BaseRate", 385
+- Multiple condition/decision coverage (MC/DC)
+  - test cases, 380–381, 384
+- Mutual exclusion, Petri net, 91
+
+## N
+- NextDate function, 18–19, 18f, 19f, 41–43, 52
+- Nonigraphical representations
+  - EDPN, 121–123
+    - database representation, 121–123, 122f, 122e, 123e
+    - textual representation, 121
+  - Petri net, 84–86
+    - database, 85–86
+    - textual, 84–85
+
+## O
+- Object Constraint Language (OCL), 271, 279
+- Object Management Group, 147, 191, 221
+- Object-oriented models, 191–220
+  - advantages and limitation, 218–220, 218f–219f, 220f
