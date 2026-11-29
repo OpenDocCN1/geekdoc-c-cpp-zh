@@ -1,0 +1,349 @@
+
+## I
+- IDE (Integrated Development Environment), xxvi, 4, 514
+- if keyword, 49–53
+- if let syntax, 109–110
+- ignore attribute, 226–227
+- immutability, *See* mutability
+- impl keyword
+  - for defining associated functions, 95–96
+  - for defining methods, 92–94
+  - for implementing traits, 183–186
+- impl Trait syntax, 186–187, 188–189
+- indexing syntax, 133–135
+- indirection, 316–317
+- inherence, 374–375
+- input lifetimes, 202
+- input/output (I/O) library, 15
+- installation of Rust, 1–4
+- instance, 16, 84
+- integer data types, 36–38
+  - numeric operations with, 39
+  - signed, 36–37
+  - type suffixes of, 37
+  - unsigned, 36–37
+- integer overflow, 38
+- Integrated Development Environment (IDE), xxvi, 4, 514
+- integration tests, 228–232
+- interfaces, *See* traits
+- interior mutability, 330–336, 338, 368
+- invalidated variable, 66
+- io (input/output) library, 15
+- IpAddr type, 99–100
+- irrefutable patterns, 401–402
+- usize type
+  - architecture dependent size of, 37
+  - indexing collection with, 38
+- iterator adaptors, 279–281, 286–287
+- iterators, 276–289
+  - creating with iter method, 76
+  - enumerate method on, 76
+  - next method on, 281–283
+  - performance of, 287–289
+- iter method, 76
+
+## J
+- Johnson, Ralph, 372
+- JsonHandle type, 351
+
+## K
+- Kay, Alan, 371
+- keywords, 32, 495–498
+
+## L
+- Language Server Protocol, 514
+- last in, first out ordering, 60
+- lazy evaluation, 270, 276, 279
+- len method, 76
+- let keyword, 15–16
+- library crate, 7, 19, 111–113
+- license, 300–301
+- license identifier value, 301
+- lifetimes, 192–205
+  - annotation of, 196–204
+  - elision, 201–203
+- line feed, 462
+- linker, 2–3
+- lints, 513–514
+- Linux installation of Rust, 2–3
+- *Little Book of Rust* Macros, *The*, 448
+- lock, 363–365
+- loop keyword, 26–27, 54–55
+
+## M
+- macOS installation of Rust, 2–3
+- macro_export annotation, 447
+- macro_rules! macro, 446–448
+- macros, 446–455
+  - declarative, 446–448
+  - procedural, 449–455
+- main function, 5, 164
+- mangling, 425
+- map, *See* HashMap, *Or* type
+- match expression, 104–109
+  - exhaustiveness of, 108
+  - handling comparison results with, 23–24
+  - handling error values with, 158
+  - handling Result values with, 28
+- match guard, 413–415
+- memoization, 270
+- memory leak, 339, 345
+- message passing, 355–361
+- metaprogramming, 446
+- methods
+  - defined on enums, 101
+  - defined on structs, 92–95
+- method syntax, 93
+- M:N threading model, 349
+- mock object, 332–336
+- mod keyword, 115–119
+- modules, 112, 113–120, 127–128
+  - moving to other files, 127–128
+  - root, 115–116
+- module system, 112
+- module tree, 115
+- monomorphization, 181–182
+- move keyword, 275–276, 353–355
+- moving ownership, 64–66
+  - vs. borrowing, 70–75
+    - with function calls, 68
+    - with function return values, 68–70
+- multiple producer, single consumer (mpsc), 356, 360, 480
+- multiple trait bound syntax (+), 187, 500
+- multiplication, 39
+- mutability
+  - of references, 72–74
+  - of variables, 32–33
+- Mutex<T> type, 362–368, 480–481, 486
+- mut keyword
+  - making a reference mutable with, 72–74
+  - making a variable mutable with, 33
+- &mut T, 419–421, 500
+- mutual exclusion, 362
+
+## N
+- namespace, 63, 96, 98, 113
+- nested path, 126–127
+- never type (!), 440–441, 502
+- new function
+  - on HashMap<K, V>, 144–145
+  - on String, 137–138
+  - on Vec<T>, 132
+- new project setup, using cargo, 14
+- newtype pattern, 436–438
+- null, 101–104
+- numeric operations, 39
+
+## O
+- object, 372, 376. See also HashMap<K, V> type
+- object-oriented programming (OOP), 371–393
+- object-safe traits, 380–381, 389
+- operator overloading, 429–430
+- operators, 499–501
+- optimizations, 10
+- Option<T> enum, 101–104
+- Ordering type, 23–24
+- Ord trait, 509
+- orphan rule, 184, 436
+- output lifetimes, 202
+- overflow of integers, 38
+- ownership, 59–81
+  - and functions, 68–70
+  - rules, 61
+
+## P
+- package, 112–113
+- package section in Cargo.toml, 8, 300–301
+- panicking, 38
+- panic! macro, 152–153, 164–169
+- parallel programming, 347
+- parameters, 44–45
+- parentheses, (), 504
+  - for function parameters, 5, 15
+  - for tuples, 40–41
+- parent modules, 115, 117
+- parse method, 25
+- PartialEq trait, 508
+- PartialOrd trait, 509
+- paths, 112, 113, 115–127
+  - absolute, 115–116, 119
+  - nested, 126–127
+  - relative, 115–116, 119–120
+- PATH system variable, 2, 3, 308–309
+- patterns, 395–416
+  - binding to values with, 106–107
+  - in for loops, 398–399
+  - in function parameters, 400
+  - in let syntax, 109–110, 396–397
+  - in match statements, 399–400
+  - refutable vs. irrefutable, 401–402
+  - while let syntax, 398
+- let expressions, 104–107, 396
+- -pdp file extension, 7
+- pointer, 60, 311
+  - dangling, 74
+  - to data on the heap, 60–61
+  - raw, 419–420
+  - smart, 311–346
+
+## Q
+- question mark operator (?), 162–164, 501
+- quote crate, 451–454
+
+## R
+- race conditions, 73, 349
+- RAII (Resource Acquisition Is Initialization), 64
+- rand crate, 19–23
+- random number functionality, 19, 21–23
+- Range type, 57
+- raw identifiers, 497–498
+- raw pointers, 419–421
+- Rc<T> type, 326–330, 337–345
+- read_line method, 15–18
+- receiver, 356
+- recoverable errors, 151, 155–164
+- recursive types, 314–317
+- re-export, 124–125, 296–299
+- RefCell<T> type, 330–345
+- reference counting, 312, 326–330, 366–368
+- reference cycles, 339–345
+- references
+  - for accessing data from multiple places, 17
+  - and borrowing, 70–75
+  - dangling, 74–75
+  - dereferencing, 70
+  - mutability of, 72–74, 75
+  - rules of, 75
+- irrefutable patterns, 401–402
+- registry, 20, 293–302
+- relative path, 115–116, 119–120
+- release mode, 10, 38
+- release profiles, 292–293
+- remainder operator (%), 39, 500
+- request line, 462
+- request-response protocol, 458
+- Resource Acquisition Is Initialization (RAII), 64
+- Result<T, E> type, 17–18, 155–164
+  - expect method on, 17–18, 25, 159–160
+  - vs. panic!, 164–169
+  - in tests, 221
+  - type aliases for, 439–440
+  - unwrap method on, 159–160
+  - unwrap_or_else method on, 159, 245–246, 248
+- return keyword, 47
+- return values
+  - of functions, 47–48
+  - multiple using a tuple, 69–70
+- rev method, 57
+- ripgrep, 234, 308–309
+- RLS (Rust Language Server), xxvi, 514
+- root module, 115–116
+- .rs file extension, 5
+- running code, 5, 6–7, 9–10
+- runtime, 349
+- Rustaceans, 3–4
+- rustc, 3, 5, 6–7
+- rustfix, 512–513
+- rustfmt, xxvi, 6, 511–512
+- Rust Language Server (RLS), xxvi, 514
+- Rustonomicon, The, 135, 346, 369
+- rustup commands, 1–4
+  - doc, 4
+  - uninstall, 3
+  - update, 5
+
+## S
+- scalar data types, 36–40, 67–68
+- scope, 62, 112, 113
+- SCREAMING_SNAKE_CASE, 425
+- Self keyword, 380–381
+- self module, 115, 122, 127
+- self parameter, 92
+- Semantic Versioning (SemVer), 19–20, 302
+- semicolon (;), 6, 42, 501
+- Send trait, 368–369, 427, 473
+- sequence, 57
+- server, 458
+- shadowing, 25, 34–36
+- shallow copy, 66
+- shared-state concurrency, 361–368
+- should_panic attribute, 218–221
+- sibling modules, 115
+- signed integer types, 36–37
+- single quote ('), 501–502
+  - for characters, 39
+  - for lifetime parameter, 196
+- ?sized, 442–443
+- Sized trait, 441–443, 445
+- Sized type, 75–81
+- slice type, 81
+  - of array, 81
+  - string slices, 77–80
+- smart pointer, 311–346
+- smoke test, 43
+- Software Package Data Exchange (SPDX), 301
+- square brackets ([ ]), 505
+  - for array creation, 41
+  - in the array type, 42
+  - for element access, 42–43, 133–135
+- stack
+  - and the heap, 60–61
+  - last in, first out ordering, 60
+  - popping off of, 60
+  - pushing onto, 60
+- standard error (stderr), 260–262
+- standard output (stdout), 260–262
+- statements, 45–47
+- state objects, 383
+- state pattern, 382–393
+- statically typed, 98
+- static dispatch, 380
+- 'static lifetime, 204, 425, 473
+- static method, 16, 95–96
+- static variables, 425–426
+- status line, 463
+- std:: (standard error), 260–262
+- stdin function, 16
+- stdout (standard output), 260–262
+- &str (string slice type), 77–80
+- str (string slice type), 454
+- stream, 459
+- stringify macro, 454
+- string literal, 62
+  - form of string slice, 63
+  - of string slice type, 80–81
+- String slice type (&str), 77–80
+- String type, 62–63, 137–144
+  - as_bytes method on, 76
+  - bytes method on, 143–144
+  - chars method on, 143
+  - concatenation with +, 139–140
+  - from function on, 62–63, 140
+  - indexing into, 141–142
+  - internal structure of, 64–65, 141–142
+  - iterating over, 143–144
+  - len method on, 76
+  - new function on, 137–138
+  - parse method on, 25
+  - push method on, 139
+  - push_str method on, 63, 139
+  - slicing, 142–145
+  - trim method on, 25
+  - UTF-8 encoding of, 137
+- Strongly typed, 83–84
+- structs, 83–99
+  - defining, 83–84
+  - field init shorthand, 85
+  - fields, 84
+  - instantiating, 84–85
+  - making public, 120–121
+  - ownership of data, 87–88
+  - tuple, 86–87, 436–437
+  - unit-like, 87
+  - update syntax, 86
+- subtraction, 39
+- super keyword, 115, 119–120
+- supertraits, 434–436
+- symbols, 501–505
+- sync crate, 451–453
+- sync trait, 368–369, 427
