@@ -1,0 +1,278 @@
+
+- plots
+    - controlling axes 308-309
+    - line 302-305
+    - regression 293
+    - result format 313
+    - scatter 28-32, 306-307
+- previewing
+    - query results 78
+    - SAS code 158
+- PRINT procedure (List Data task) 43-56, 63-65, 250-251, 254-257
+- printing
+    - process flows 141
+    - reports 321
+- procedure titles in results 164-165, 321
+- procedures
+    - ANOVA (One-Way ANOVA task) 294-295
+    - CORR (Correlations task) 290-291
+    - FORMAT (Create Format task) 57-62, 194-197
+    - FREQ (One-Way Frequencies task) 22-28, 258-259
+    - FREQ (Table Analysis task) 260-261, 288-289
+    - GCHART (Bar Chart task) 298-299
+    - GCHART (Pie Chart task) 300-301
+    - GPlot (Line Plot task) 302-305
+    - GPlot (Scatter Plot task) 28-32, 306-307
+    - MEANS (Summary Statistics task) 262-265, 286-287
+    - PRINT (List Data task) 43-56, 63-65, 250-251, 254-257
+    - REG (Linear Regression task) 292-293
+    - SORT 228-229
+    - SQL (Append Table task) 242-243
+    - SQL (Query Builder) 202-221, 230-237, 240-241, 244-247, 328-329
+    - SUMMARY (Summary Statistics task) 262-265, 286-287
+    - TABULATE (Summary Tables task) 270-281
+    - UNIVARIATE (Distribution Analysis task) 284-285
+- process flows 4, 32-33, 134-135, 138-141
+- programs, SAS
+    - code template 159
+    - editing 158-159
+    - embedding in project 161
+    - inserting code in task 158-159
+    - item in project 139
+    - log 162
+    - options 165
+    - prompts in 334-335
+    - properties 160-161, 334-335
+    - running 158-161
+    - server for 159
+    - stopping 161
+    - viewing 137, 158-159
+    - writing 160-161
+- Project Log 162-163
+- Project Tree 4, 33, 134, 138-139
+- projects
+    - conditions 338-341
+    - definition 3, 138-139
+    - documenting 34-35
+    - saving 36-37, 139
+    - scheduling 156-157
+- Prompt Manager window 135-136, 326-327, 330-331, 336-337
+- prompts
+    - creating for data values 326-327
+    - creating for text values 336-337
+    - creating for variable names 330-331
+    - using in filters 328-329
+    - using in programs 334-335
+    - using in project conditions 338-341
+    - using in tasks 332-333
+- properties
+    - of columns 8-17, 87-89, 150-151, 174-175, 190-193, 198-199, 205, 217, 266-267
+    - of data tables 148-149
+    - of items in project 139
+    - of joins 124-126, 246-247
+    - of projects 157
+    - of SAS programs 160-161, 334-335
+    - of tasks 66-69, 313
+- protecting data 150
+- Q
+- QTR function 210-211
+- quantiles
+    - in Distribution Analysis 284-285
+    - in Summary Statistics 286-287
+    - in Summary Tables 272-273
+- queries
+    - computing new columns 80-86, 206-209
+    - filtering data 92-99, 118-123, 232-237, 328-329
+    - joining data tables 109-117, 123-128, 240-241, 244-247
+    - naming 203
+    - options 220-221
+    - order of columns 90-91, 204
+    - prompts in 328-329
+    - recoding values 218-219
+    - result name 203
+    - result type 102, 220-221
+    - selecting columns 78-79, 204-205
+    - sorting rows 100-102, 230-231
+    - summary groups 214-217
+- R
+- range statistic
+    - in Distribution Analysis 284-285
+    - in query 212-217
+    - in Summary Statistics 263, 286-287
+    - in Summary Tables 272-273
+- raw data files
+    - delimited 182-183
+    - fixed columns 184-185
+    - types 168
+- read-in formats
+    - in Data Grid 150-151, 176-177
+    - table of 152-153
+- read-only mode 150, 176
+- reading
+    - delimited raw data 182-183
+    - Excel files 180-181
+    - fixed columns raw data 184-185
+    - SAS data tables 40-43, 75-76, 170
+    - types of data 168-169
+- recoding values in a query 81, 218-219
+- refreshing
+    - query preview 86
+    - Server List window 173
+    - tasks 143
+- REG procedure (Linear Regression task) 292-293
+- regression, linear 292-293
+- renaming
+    - columns 150
+    - columns from Excel 181
+    - columns from raw data 183, 185
+    - items in a project 139
+    - process flows 140
+    - queries 202
+- reopening tasks 25-26, 46, 143
+- replacing values in a query 218-219
+- reports
+    - creating custom 318-321
+    - creating with a query 220-221
+    - cross-tabulations 260-261
+    - footnotes 164-165, 252-253
+    - frequency 22-28, 258-259
+    - grouping with formats 266-267
+    - list 43-56, 250-251
+    - list by group 254-255
+    - list with totals 256-257
+    - SAS report result format 318-321
+    - summary statistics 262-263
+    - summary tables 270-281
+    - titles 164-165, 252-253
+    - titles of procedures in 164-165, 321
+- resetting options 165
+- Resources pane 4-5, 134-136, 170-171, 326-327, 330-331, 336-337
+- restoring windows 4, 135, 165
+- results 138
+    - combining 318-321
+    - footnotes 164-165, 252-253
+    - format 68-70, 165, 312-313
+    - graph format 313
+    - queries 102, 202-203, 220-221
+    - saving 322-323
+    - style of 66-69, 165, 314-317
+    - titles 164-165, 252-253
+    - titles of procedures in 164-165, 321
+    - viewing 137
+- right join 241, 246-247
+- row number in list reports 51, 251, 255
+- rows
+    - appending in Data Grid 177
+    - definition 146
+    - deleting duplicates 229
+    - deleting from Data Grid 20, 177
+    - grouping in a report 254-255
+    - inserting in Data Grid 177
+    - selecting 92-99, 118-123, 224-227, 232-233, 236-237
+- RTF
+    - results 68-69, 312-313
+    - styles for 314-315
+- running
+    - projects 156-157
+    - projects with conditions 340-341
+    - SAS programs 158-161, 165
+    - tasks 143
+- S
+- SAS data engines 173
+- SAS Folders window 135-136
+- SAS listing (text) output 312-313
+- SAS log, viewing 162-163
+- SAS names 8, 147, 172, 174, 181, 183, 185
+- SAS Report result format 45, 68-69, 312-313, 318-321
+    - styles for 314-317
+- SAS/ACCESS 169
+    - Excel files 181
+- SASUSER library 7, 41-42, 170
+- saving
+    - data 186-187
+    - items in a project 139
+    - projects 36-37, 139
+    - results 220-221, 322-323
+    - SAS programs 160-161
+- Scatter Plot task 28-32, 306-307
+- scheduling projects 156-157
+- Schéffé's multiple comparison procedure 294-295
+- scientific notation format 154-155
+- selecting
+    - columns in a query 78-79, 204-205
+    - rows in a query 92-99, 118-123, 232-235
+- Server List window 135-136, 170-171, 173
+- server, SAS
+    - for data 41-42, 170
+    - for program 159, 161
+    - for task 143
+- Show Multiple 136
+- Show One 136
+- skewness 284-285
+- Sort Data task (SORT procedure) 228-229
+- sorting data values
+    - in a query 100-102, 230-231
+    - in Filter and Sort task 226-227
+    - in Sort Data task 228-229
+- space-delimited files
+    - exporting 186-187
+    - reading 168-169, 182-183
+- Spearmen correlation coefficients 290-291
+- splitting
+    - Project Log 163
+    - Resources pane 136
+    - workspace 137
+- spreadsheets 180-181, 186-187
+- SPSS files, importing 169
+- SQL procedure
+    - (Append Table task) 242-243
+    - (Query Builder) 202-221, 230-237, 240-241, 244-247, 328-329
+- stacking workspace 137
+- standard deviation
+    - in Distribution Analysis 284-285
+    - in query 212-217
+    - in Summary Statistics 263, 286-287
+    - in Summary Tables 272-273
+- standard error
+    - in Distribution Analysis 284-285
+    - in query 212-217
+    - in Summary Statistics 263, 286-287
+    - in Summary Tables 272-273
+- starting SAS Enterprise Guide 3
+- Stata files, importing 169
+- statistics
+    - analysis of variance 294-295
+    - association 288-289
+    - correlation 290-291
+    - descriptive 212-217, 262-263, 272-273, 284-287
+    - distribution 284-285
+    - functions 210-211
+    - multiple comparisons 294-295
+    - regression 292-293
+    - saving to a data table 264-265
+- stopping
+    - SAS programs 159, 161
+    - tasks 143
+- Style Manager 316-317
+- styles
+    - changing 66-69, 165, 314-315
+    - creating new 316-317
+- subsetting data tables 92-99, 118-123, 224-227, 232-237, 328-329
+- SUBSTR function 210-211
+- subtraction in expression editor 178-179, 206-207
+- summarized columns
+    - filtering 232-233
+    - groups 212-217
+    - in query 81-85, 212-215
+- Summary Statistics task (SUMMARY procedure) 262-265, 286-287
+- Summary Tables task 270-281
+    - box area properties 275
+    - class level properties 276-277
+    - data value properties 280-281
+    - heading properties 274-275
+    - table properties 278-279
+- sums
+    - function 210-211
+    - in List Data 256-257
+
+![](img/caa880643b9b1d677e94baf955919bde_383_0.png)
