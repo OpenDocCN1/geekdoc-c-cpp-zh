@@ -1,0 +1,5 @@
+There will be a knock-on effect from understanding lower-level memory, not least from when you are using performance counters to analyze performance of a server. Many of the metrics available should now make a lot more sense and, taken in concert with how .NET itself is behaving, will now better complement each other to give you a much fuller picture of the system's behavior.
+
+Stopping your education at the .NET level always leaves you open to that uncertainty about “what happens from this point?” Don’t get me wrong, abstractions are incredibly useful and, when the systems we’re working with are as complex as this, absolutely necessary. But it doesn’t hurt to have a deeper understanding.
+
+If you started this book with little or no knowledge of .NET memory management and you’ve made it this far, then you’ve finished with a pretty comprehensive understanding of the whole subject. And make no mistake, that’s a good thing, because what you do in code will affect how these systems behave, which will determine how your application performs. Understanding what goes on under the hood may change for ever how you write your code.

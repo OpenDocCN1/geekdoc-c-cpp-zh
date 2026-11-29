@@ -2364,6 +2364,7 @@
 +   [TypeScript 深度探究](docs/typescript-deep-dive/README.md)
 +   [TypeScript：JavaScript 开发指南](docs/typescript-javascript-development-guide/README.md)
 +   [UML 与数据建模：协调](docs/uml-and-data-modeling-a-reconciliation/README.md)
++   [NET 管理内部原理](docs/under-the-hood-of-net-management/README.md)
 +   [理解 Arduino：初学者指南，学习 Arduino 编程的实时洞解与技巧](docs/understanding-arduino-a-beginners-guide-with-realtime-insigh/README.md)
 +   [ECMAScript 6 入门指南](docs/understanding-ecmascript-6/README.md)
 +   [理解 ECMAScript 6：JavaScript 开发者权威指南](docs/understanding-ecmascript-6-the-definitive-guide-for-javascri/README.md)
