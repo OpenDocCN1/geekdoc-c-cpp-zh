@@ -2286,6 +2286,7 @@
 +   [描述逻辑手册：理论、实现与应用（第2版）](docs/the-description-logic-handbook-theory-implementation-and-app/README.md)
 +   [Cortex-M 处理器系列设计指南：教程方法](docs/the-designers-guide-to-the-cortex-m-processor-family-a-tutor/README.md)
 +   [发展性信息技术：提高政策一致性](docs/the-development-dimension-icts-for-development-improving-pol/README.md)
++   [散度定理与有限周长集](docs/the-divergence-theorem-and-sets-of-finite-perimeter/README.md)
 +   [学习设计模式最简单的方法：使用 .NET 6 模板的 C# 代码示例](docs/the-easiest-way-to-learn-design-patterns-with-c-code-samples/README.md)
 +   [奇幻角色扮演游戏的演变](docs/the-evolution-of-fantasy-role-playing-games/README.md)
 +   [C/C++ 游戏编程基础：基于单片机的目标开发使用指南](docs/the-fundamentals-of-cc-game-programming-using-target-based-d/README.md)
