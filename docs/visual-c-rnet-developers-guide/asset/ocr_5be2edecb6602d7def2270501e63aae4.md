@@ -1,0 +1,19 @@
+perform simple script processing, similar to the processing you might perform during an installation or update.
+
++   - Dialog-based applications normally act as utilities or an application that's too small to require a complete menuing system. This is also the most popular application type for testing small routines before you incorporate them into a larger application. Consequently, dialog-based applications represent the desktop application class you'll get to know best. We'll look at two types of dialog-based applications: utility and configuration.
+
++   - Single-document applications are representative of simple applications that work with their own data, like note takers or small database front ends. These applications also require a menuing system of some type. Even large applications can use the Single Document Interface (SDI) model. The important consideration is that a SDI application displays just one document at a time. We'll look at two SDI applications in this chapter. The first allows you to work with a single document type, while the second will work with more than one document type using more than one view.
+
++   - Multiple-document applications normally include larger applications like word processors and spreadsheets. When you think about it, they represent fringe area of C++ programming where you need to weigh the flexibility of C++ against the development speed offered by RAD programming environments like Visual Basic. A Multiple Document Interface (MDI) application can display more than one document at a time. This means that application development is much harder. We'll look at one example of an MDI application in this chapter.
+
++   - HTML-based applications work with data of some type (like single-document or multiple-document applications) but with an Internet twist. Instead of a standard editor, your user will see what amounts to a Web browser front end. We'll look at one example of an HTML-based application that uses an SDI format. You can also create MDI versions of HTML-based applications.
+
+**Note**
+
+Remember that we're talking about applications in this chapter. Visual C++ is capable of creating all kinds of different code. You can use it to create DLLs, ActiveX controls, ISAPI extensions, device drivers, background-executing programs like screen savers, and even extensions to Visual C++ itself. We're only talking about general applications in this chapter, but we'll cover many of these other possibilities as the book progresses.
+
+Visual C++ also creates two flavors of applications in this release: managed and unmanaged. An unmanaged application is one that uses the same processes and techniques that you've always used. It's the one that you'll spend the least amount of time learning. The managed application relies on the .NET Framework to perform certain tasks such as memory management. This new technology will compile to an intermediate language (IL) module instead of a native EXE, which means you'll need to have the .NET Framework installed on all client machines as well. We'll begin a discussion of managed code in this chapter, with more to follow as the book progresses.
+
+**Browser Alert**
+
+You may not think about the font you use to work on your machine, but using monospaced fonts all day can lead to eyestrain, bugs (as when, for example, you confuse an l and a 1), and other problems. Microsoft's choice of Courier New as its monospaced font hasn't been well received by many users. Fortunately, there are alternatives, some of which are free. Paul Neubauer's Web site at: http://home.bsu.edu/prn/monofont/ discusses how to use monospaced fonts on a typical Windows system and what replacement fonts are available should you decide you really don't like Courier. This Web site even includes reviews of the various fonts so that you can make a good choice the first time around.

@@ -1,0 +1,101 @@
+level_changes:
+- line: 131
+  before: 2
+  after: 1
+- line: 4657
+  before: 2
+  after: 1
+- line: 6336
+  before: 2
+  after: 1
+- line: 7677
+  before: 2
+  after: 1
+- line: 9499
+  before: 2
+  after: 1
+- line: 11903
+  before: 2
+  after: 1
+- line: 1648
+  before: 3
+  after: 2
+- line: 1650
+  before: 3
+  after: 2
+- line: 133
+  before: 3
+  after: 2
+- line: 145
+  before: 3
+  after: 2
+- line: 4659
+  before: 3
+  after: 2
+- line: 4670
+  before: 3
+  after: 2
+- line: 6338
+  before: 3
+  after: 2
+- line: 6349
+  before: 3
+  after: 2
+- line: 7679
+  before: 3
+  after: 2
+- line: 7691
+  before: 3
+  after: 2
+- line: 9501
+  before: 3
+  after: 2
+- line: 9512
+  before: 3
+  after: 2
+- line: 11905
+  before: 3
+  after: 2
+- line: 11912
+  before: 3
+  after: 2
+- line: 693
+  before: 2
+  after: 3
+- line: 3727
+  before: 2
+  after: 3
+- line: 5078
+  before: 2
+  after: 3
+- line: 8901
+  before: 2
+  after: 3
+text_changes:
+- line: 3047
+  before: 第5章：使用活动目录
+  after: 第 5 章：使用活动目录
+- line: 5404
+  before: 清单8-3
+  after: 清单 8-3
+- line: 6868
+  before: '图10-2: 使用设计器的简单ASP.NET设置'
+  after: '图 10-2: 使用设计器的简单ASP.NET设置'
+- line: 6874
+  before: '图10-3: 设计器的HTML选项卡显示设计器显示背后的代码。'
+  after: '图 10-3: 设计器的HTML选项卡显示设计器显示背后的代码。'
+- line: 6878
+  before: 清单10-3
+  after: 清单 10-3
+- line: 6932
+  before: '第11章: 使用互联网信息服务器 (IIS)'
+  after: 第 11 章：使用互联网信息服务器 (IIS)
+- line: 9841
+  before: '表 15-3:'
+  after: 表 15-3
+- line: 4729
+  before: 了解ADO
+  after: 了解 ADO
+- line: 6338
+  before: 目标：
+  after: 目标

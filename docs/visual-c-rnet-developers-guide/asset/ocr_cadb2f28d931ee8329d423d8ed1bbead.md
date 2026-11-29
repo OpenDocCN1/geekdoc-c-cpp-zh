@@ -1,0 +1,15 @@
+feature allows you to perform tasks like checking a user's application while it's still in an error state. Instead of trying to re-create an error condition, you can attach the debugger to the existing application and see the problem in a real world situation. Figure 1-3 shows the Processes dialog box you use to attach it to another process. You access it using the Debug | Processes command. Notice that the dialog displays all of your current processes for the workstation listed in the Machine field. You can choose a new machine and even select the protocol used to communicate with it.
+
+![](bbox=[0.203, 0.222, 0.62, 0.432])
+
+Figure 1-3: The Processes dialog box allows you to attach the debugger to an application that's already running on a local or remote machine.
+
+The ability to attach to a running application also comes into play with multiple- application debugging. You can set this feature up by starting multiple applications within the IDE or by attaching to existing applications. This feature is going to be very useful in a distributed application environment, because it allows you to see how an application reacts when multiple versions are running. For example, you could use this feature to verify that the database locking mechanism for an application works before you even place the application components on a test server.
+
+The new version of the debugger also allows you to perform more checks on your application. For example, you can perform runtime error checks. These checks help you look for problems such as stack pointer errors, local array overruns, stack corruption, uninitialized local variables, and data loss due to type casts. You'll also find that the new checks help you find buffer overrun problems—a difficult error to locate when it occurs during a call to another DLL.
+
+# HTML Editing Environment
+
+Visual Studio 6 included a language element called Visual InterDev. This product was supposed to make it easier to create Web sites. However, many developers complained that the tool relied too heavily on FrontPage and that it didn't provide enough in the way of generic editing features. One of the first things that many developers will notice about Visual Studio.NET is that Visual InterDev is missing—at least as a separate language.
+
+Visual InterDev is part of Visual Studio, and you can access the full power it provides from within Visual C++. (You won't see Visual InterDev mentioned because Microsoft has fully integrated it with the rest of Visual Studio as part of their Web-based application development emphasis.) What this means is that you, as a Visual C++ developer, will be able to include Web elements within your application with greater ease than ever before. In fact, Microsoft provides the following items for you to use within your applications.

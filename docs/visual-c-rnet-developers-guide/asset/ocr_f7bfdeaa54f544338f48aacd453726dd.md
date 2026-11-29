@@ -1,0 +1,15 @@
+The Message Check Results window will show the results of diagnostics the site performs on your SOAP message. You'll see error messages in places where the SOAP message doesn't contain required entries or the entry format is incorrect. When all of the error messages are gone, the SOAP message is ready for use. Of course, this still doesn't mean the SOAP message will do anything. The Web site doesn't check the validity of the data within the SOAP message. You can create a perfect SOAP message that still doesn't work because the server-side component expects the data in a different format or even requires other arguments.
+
+The second Web site is a generic SOAP listener. You can send a SOAP message to it using an application. The site will test the message much like the Message Check Results window of the SOAP Message Validation site. You'll find this Web site at http://www.soaptoolkit.com/soapvalidator/listener.aspx.
+
+# SOAP Fault Messages
+
+Sometimes a SOAP request will generate a fault message instead of the anticipated reply. The server may not have the means to answer your request, the request you generated may be incomplete, or bad communication may prevent your message from arriving in the same state as you sent it. There are many reasons that you may receive a SOAP fault message. However, you can generally categorize them into four general areas, as shown in Table 11-1.
+
+Table 11-1: Test SOAP Message
+
+| Message Type | Description |
+|---|---|
+| Client | The client generated a request that the server couldn't process for some reason. The most common problem is that the XML format of the SOAP message is incorrect (malformed). Another common problem involves the server not finding the requested component or the client not providing all of the information the server needs to process the message. If the client receives an error message of this type, it must recreate the message and fix the problems of the original. The server usually provides amplifying information if it can determine how the client request is malformed or otherwise in error. |
+| MustUnderstand | This error only occurs when you set the SOAP message mustUnderstand attribute to 1. The error occurs when the client sends a request that server can't understand or obey for some reason. The server may not understand a request when the client relies on capabilities of a version of SOAP that the server's listener doesn't provide. A server may not obey a client request due to security or other concerns. An upgrade of the listener or server side components can usually help in this situation. |
+| Server | The server couldn't process the message even though the request is valid. A server error can occur for a number of reasons. For example, the server could run out of resources for initializing the requested component. In a complex application environment, the server may rely on the processing of another server that's offline or otherwise inaccessible. The client should definitely resubmit the same request later when this error occurs. The server usually provides amplifying information if it can determine the precise server side error that occurred. |

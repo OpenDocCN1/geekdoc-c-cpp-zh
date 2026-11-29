@@ -1,0 +1,7 @@
+![](bbox=[0.22, 0.09, 0.55, 0.29])
+
+To perform a simple test, all you need to do is choose a provider and create an initialization string. Click Data Link and you'll see the Data Link Properties dialog box. The first step is to select a provider from the list on the Provider tab. Notice that one of the entries will allow you to test the provider for Active Directory. I'll be using the Microsoft OLE DB Provider for SQL Server provider for this example.
+
+Click Next and you'll see a list of connection items for the provider. To create a basic SQL Server connection, you'll need to choose a server, supply some type of username and password (or use Windows 2000 integrated security), and select a database from the list of databases available on the server. I chose to use the Northwind sample database that comes with SQL Server for demonstration purposes, but you could use any database desired. Click Test Connection to ensure you actually have a connection to the server, then click OK. Be sure you select the correct provider in the Alias for MSDASQL dialog box. In this case, I'll use the SQLOLEDB provider. Click OK to close the Alias for MSDASQL dialog box.
+
+At this point, you can run a test on the provider of your choice. Make sure you check both a provider to test and a series of tests to run. Click the Execute Selected Tests button. If the test is successful, all of the checked items will turn green. You'll also see a report similar to the one shown in Figure 7-3.

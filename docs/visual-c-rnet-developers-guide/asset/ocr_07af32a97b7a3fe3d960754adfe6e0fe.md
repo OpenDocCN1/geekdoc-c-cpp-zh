@@ -1,0 +1,20 @@
+setting for emergency-level filters. For example, you might want to send a message out to everyone that the server is going down due to a power failure.
+
+The second section of the Notifications tab contains five entries. These entries determine the filter environment—how it interacts with IIS. Microsoft calls this a filter connection because the connectivity determines the type of information the filter will see. The following list provides an overview of each entry.
+
++   - Secured Port Sessions Enables you to monitor events when a user has a secure connection. For example, if you plan to provide extra services to a registered user that an anonymous user doesn't get, you may want to check this option.
++   - Nonsecured Port Sessions Enables you to monitor events when a user doesn't have a secure connection to the server. That's the way most users will access your site if you have a general Web site on the Internet.
++   - Completion of Authentication Notifies the filter when the client completes authentication. You could use this setting to perform additional post-authentication checks or to begin preprocessing client requests. For example, you might need to verify that the server has the resources to respond to a client request before you begin processing it.
++   - Finished Processing Request Notifies the filter that the server has completed processing the client request, but hasn't begun creating the response message. You could use this option for data verification.
++   - Before Response Headers Are Sent The response header determines how the client will handle the response. For example, if you send a result code of 200, the client will assume the request was successful. Other responses force the client to provide authentication information, while other responses signify errors.
+
+The third section contains a list of notifications (events) that your filter will track. Every time the specified event happens, your filter will get called. However, there are two things that will affect when it gets called. If you set the priority of your filter to Low, then any High or Medium priority filters will get to react to the event first. In addition, your filter has to be set to monitor the event with the user's current security level. In other words, your filter won't get called at all if you set it to monitor nonsecured activity and the user is in secured mode.
+
+# Creating the Filter Shell
+
+At this point, you should have a better idea of how notifications work. Learning which notifications to use to start your ISAPI Filter is an essential part of building one. This section will show you how to build your own ISAPI filter. The process for starting the ISAPI filter is just about the same as the one for creating an extension. The following steps will help you create a program shell.
+
++   1. Create a new MFC ISAPI Extension DLL project. The example uses a name of NoLog. You'll see the ISAPI Extension Wizard dialog box. This same wizard works for both ISAPI Filters and ISAPI Extensions.
++   2. Select the Object Settings tab. You'll see a list of choices for your extension or filter. This is where you'll select the various characteristics for your ISA. You can choose to create a filter by checking the first checkbox or an extension by checking the second checkbox.
++   3. Check the "Generate a filter object" option, and clear the "Generate a server extension object" option. You'll want to provide a short, concise statement in the Filter Description field of what your ISA does. The description appears as a string that you can use within the DLL as needed. This description won't show up in the Properties dialog when someone opens it for your ISA, so you won't want to add some additional text to the version information for your DLL as well.
++   4. Type Classify some log entries for security reasons. in the Filter Description field.

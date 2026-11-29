@@ -1,0 +1,12 @@
+downside to static linking is that your application will be a lot bigger and waste a lot more memory when loaded. In addition, you'll need to relink your application any time you want to add a new feature to it, which can become quite a nuisance after a while.
+
++   6. Choose the Dialog Based option. Select User Interface Features. You'll see a dialog box similar to the one shown next. This dialog box helps you choose features for your application, such as an About dialog box and a system menu. You can also use the Dialog Title field to change the title bar entry for the dialog-based application. Notice that you must now choose the Thick Frame option to obtain a dialog-based application with resizing capability.
+
+![](bbox=[0.28, 0.265, 0.705, 0.495])
+
++   7. Type Sample Dialog Application in the Dialog Title field.
++   Tip It's helpful to look at the other entries on the other tabs. For example, the Advanced Features tab contains options such as ActiveX controls and automation. This is also the place you select context sensitive help for the application. You'll also find a new feature called Common Control Manifest. You must check this option if you want to use the new common controls provided with Windows XP. However, you can save memory, increase performance, and reduce application complexity by clearing this option when not needed. The Generated Classes tabs tell you the names of the files that Visual C++ creates when you finish the application. Older versions of the dialog-based application always used the same base class. However, now that Visual C++ .NET supports HTML dialogs, you'll find that you can choose between two base classes for your dialog-based applications (one standard and the other HTML-based).
+
++   8. Click Finish. Visual C++ will generate the required code for you. Notice that Visual C++ automatically displays the dialog resource for you. In addition, you'll see the Toolbox open so all you need to do is begin adding controls to the dialog box. Microsoft is trying to emphasize the "design first, code later" approach in its products by using this technique.
+
+Now it's time to get your dialog box designed. Figure 2-4 shows how I put my dialog together. I used the new Month Calendar Control entry found in the Toolbox. The current dialog box size is 200x300. I made the Calendar control itself 140x230 in size so that the numbers would be easy to see. Notice that the Calendar control immediately displays the current date, even though the application isn't active right now. That's because the ActiveX

@@ -1,0 +1,19 @@
+Of course, getting this information through an Internet connection isn't quite the same as getting it from the server to your workstation on the LAN, but there's a common solution to both problems that will reduce your workload. You can monitor your server from any location if you build the right type of components and install them the right way. All you really need is a counter, a DOM component, and an application that's built to access the remote component.
+
+Gaining access to the information you require isn't the only problem. A tool designed for Internet use also has to be small enough to download if necessary. If you plan to use a browser to access the component on the server, a download may very well be necessary. Using ATL-based COM components is probably the method of choice in such cases, since you'll want to create the smallest possible implementation without losing much in the way of component flexibility.
+
+Another potential problem for tools that can work on the Internet is security. You need to worry about three levels of security.
+
++   - The first security issue is unauthorized access. You don't want just anyone to be able to access your server to perform maintenance. Some people might perform maintenance of the unhealthly sort if you do allow them to gain access.
+
++   - The second security problem comes in the form of data transmission. Someone with a sniffer could learn your company's most sensitive secrets if you don't protect the flow of information from the remote workstation to the server and back. Encryption is one way to take care of the problem, but you'll also want to minimize the information you transfer from one place to another. In other words, you need to design your tool in such a way that it doesn't request any more information than necessary to get the job done.
+
++   - The third security problem is the tool itself. Allowing someone to remove an administrative-level tool from the work site is one sure way to invite them to take it apart to see how it works. Theoretically, someone could gain quite a bit of knowledge by looking at how a tool is put together and analyzing the methods it uses to garner information from your company's server.
+
+Fortunately, Microsoft provides answers to the first two problems as part of Internet Information Server (IIS). You can secure your Web site and require the user to log in using the same methodologies used for logging in to the local network. Since their name and password is encrypted (at least if you use the Windows 2000/XP specific security), there's little chance someone else will discover who they are. Once the user is logged in, you can establish a secure connection with them using certificates. This means that the data will be kept secure as well.
+
+The third problem isn't as easy to solve. You either have to trust the employee or you need to find a way to allow access without giving them the control. Using a Web page is one way to get around the problem. A Web page can act as a front end for the administrator, with all work being done on the server, rather than the client. This solution is limited because everything will get downloaded each time the administrator needs to do anything with the server from a remote terminal. The biggest problems with this solution are speed and flexibility.
+
+# Writing an MMC Snap-In
+
+Windows 2000/XP includes Microsoft Management Console (MMC). This utility allows you to add snap-ins to adjust its current feature set and add functionality. In this section, you'll learn how to build a simple MMC snap-in, which uses two new Windows 2000/XP functions to display and change the names of network servers you've installed. The GetComputerNameEx() function allows you to display the computer's NetBIOS and DNS

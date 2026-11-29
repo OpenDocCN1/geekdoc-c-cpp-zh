@@ -1,0 +1,3 @@
+Matt Wagner, my agent, deserves credit for helping me get the contract in the first place and taking care of all the details that most authors don't really consider. I always appreciate his help. It's good to know that someone wants to help.
+
+Finally, I would like to thank Ann Sellers, Timothy Madrid, Katie Conley, Carl Wikander, and the rest of the production staff at McGraw-Hill/Osborne for their assistance in bringing this book to print. I especially appreciate Ann's patience when things didn't go exceptionally well. Tim provided me with many thought-provoking messages and was always willing to talk with me when I needed help.

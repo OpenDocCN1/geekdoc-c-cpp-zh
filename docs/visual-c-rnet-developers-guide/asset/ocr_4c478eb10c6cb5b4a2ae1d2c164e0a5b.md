@@ -1,0 +1,19 @@
+Install-on-demand is an incredibly powerful new feature you can add to applications. It allows an application to install new features that it needs, when the user needs them. There will be less cause for hard drive bloat because the hard drive will contain only core features of an application. Using install-on-demand means that the installation program installs only the application pieces that are in use.
+
+Another problem that many developers have is that they create a very rich application, only to find out later that many users are completely unaware of all of the application's gizmos. In some cases, users ask for product updates for features that already exist in the application. Using the Microsoft Windows Installer SDK allows you to add "feature advertising" to your application. When an application detects that a user could benefit from a feature, it can ask whether the user would like to try the feature and if so, will perform the installation automatically.
+
+Finally, MSI provides a self-repair feature. When application damage occurs, the user normally needs to uninstall, then reinstall the application to get it working again. Unfortunately, this also means the user loses time resetting the application configuration. The MSI repair feature allows a user to choose the repair option from a Support Info dialog box to repair an application, rather than reinstall it. Windows automatically presents this dialog when the user selects the support information link in the Add/Remove Programs applet for that application.
+
+# An Overview of the MSI Installer SDK Contents
+
+Now that I've piqued your curiosity a bit, let's look at what the Microsoft Windows Installer SDK has to offer. The package includes the usual documentation. You'll also find sample code and a sample application you can use to learn more about this product. There are development tools, including a database validation tool that you can use to check the integrity of any installation database you create. The development tools also include a database authoring tool and some VBScript tools. Finally, you'll find a directory containing the redistributable files that you can use to make a user's machine MSI friendly.
+
+# An Overview of a Few Tools
+
+Let's look at some of the practical applications of this SDK (even if you don't want to create an MSI enabled application today). The following list provides a quick overview of some of the more important tools.
+
++   - MSIInfo You may wonder how to determine whether a problem with an MSI installation is the fault of the MSI file, the files contained in the CAB, or something like a version change. Considering that MSI is new technology, the version question is especially important, because you may find that your installation program works one day and not the next. The MSIInfo utility provided with the Microsoft Windows Installer SDK is the answer to this problem. It prints out information that you won't normally see about an MSI package, including the author of that package and the version number of MSI used to create it.
+
++   - MSIDB Another interesting tool, MSIDB, allows you to export and import MSI database elements. Everything MSI does to install your application is part of a database, so this is an important utility to know about if you want to create a canned installation program and then replace only small pieces with custom elements. This tool allows you to export and import information such as the summary that identifies the vendor.
+
+Note MSIDB opens the database file for exclusive use, which makes sense when you consider the work you're performing with it. Make sure you close MSIDB before you attempt to access the database with any other utility. Nothing bad will happen if you don't follow this rule, but the new utility won't be able to access the database and will report an error instead of opening it for you.

@@ -1,0 +1,19 @@
+display the Logging Options dialog box. The Logging Options dialog box allows you to choose where the logging output appears. As mentioned earlier, the default setting sends any log entries to the Output window. You can also choose to stop logging all events from all components that you currently have loaded or to place the log entries in a file. The "Log to debugger window" option is supposed to send the log entries to the debug window of your favorite programming language product, but support for this feature is flaky at best. You'll find that this option works best with the latest versions of Visual C++ and only marginally well with Visual Basic.
+
+The second level of logging is at the component level. Normally, ActiveX Control Test Container logs all component events, but that can lead to overload and make the detection of a specific event more difficult. It's important to select a specific set of events to monitor, in most cases, if you want to get optimal results. You must select the component that you want to work with before using the Control | Logging command to display the Control Logging Options dialog box.
+
+The Control Logging Options dialog box has three tabs. Each tab controls a major event-logging type. The first tab, Events, contains a list of all of the events that you component can fire. For example, when a user clicks the component, it normally fires an event.
+
+The second tab, Property Changes, contains a list of all the standard property changes, but not necessarily all of the properties that the component provides. In the case of the PButton1 control, you'll find that only the Caption, Enabled, and Font property changes get tracked. These logging events get fired only if an actual change takes place, not if the client requests the current value or the ability to change the property.
+
+The third tab, Property Edit Requests, contains a list of property edit requests. In this case, you'll find only the Caption and Enabled properties listed, since the Font property uses a special property page. The special property page handles the request event for a font change. A request event gets fired whenever the client requests the ability to edit the property, which generates the logging event. In other words, a request event log entry will appear even if no actual change takes place.
+
+The Property Edit Requests tab allows you to do something that the other logging options don't allow. The Always, Prompt, and Never options allow you to tell ActiveX Control Test Container what to do with edit requests. In most cases, you'll want to allow the component to accept changes normally. However, there are some situations when you may want the component to prompt you before it grants permission or to deny permission so that the property value remains constant during testing. Whichever option you choose, the edit request event will still get logged so that you can maintain a record of component activity.
+
+**Tip**
+
+You can load more than one ActiveX control at a time to see how two or more components interact. For example, you might have a visible component that relies on input from an invisible component like a timer. This capability is especially important when working with data-related components like those used to set the database and table source.
+
+# Testing Persistence
+
+Persistence is the ability of an ActiveX control to retain its values from one session to the next. In most cases, you want your component to retain any property values that the user sets. Read only properties, on the other hand, may change from session to session and therefore don't require persistence. It doesn't matter whether a property is persistent or not—you still have to ensure that it reacts as intended.

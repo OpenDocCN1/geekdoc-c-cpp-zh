@@ -1,0 +1,19 @@
+The corporate programmer is often engaged in creating a custom application. It's common for custom applications, especially database applications, to require specialized files. You'll likely need custom registry entries and a wealth of other custom settings as well. Creating a custom installation program that works on all the workstations in a corporate environment with little help from the programmer is quite an undertaking. Plan to spend a lot of time hand-tuning the installation program you create.
+
+Media is another place where most corporate installation programs differ from the other two categories. You still see shareware or shrink-wrap applications that come on floppies (albeit, not very often). Unless the company you're working for is living in the dark ages, you'll probably use a LAN for distribution purposes. Use the LAN to your benefit to create the application package. Select the most efficient storage method possible—a CD. You can create and test your installation program faster if you rely on a CD version of the package.
+
+Once you've packaged your application on the LAN, add an instruction to the main logon batch file for your server to install the program. The next time the user logs on, your logon batch file will check for the installed application. If it doesn't find the application, the batch file will call the installation program that you've placed on the LAN. Note that this technique works whether you use InstallShield or the Windows Installer.
+
+**Tip**
+
+The corporate setting is one place where using Universal Naming Convention (UNC) paths in place of standard drive identifiers comes in handy. Using a UNC path to the source directory ensures that everyone can access the required source files for your application without too much effort.
+
+The following list has some other packaging-related suggestions to consider. Just follow those that fit your programming style and organizational needs.
+
++   **Centralized common file storage** The standard procedure for distributing shareware or shrink-wrap applications is to place all of the files on the user's machine. As a corporate programmer, you can choose to keep common files like DLLs on the file server instead of the user machine. There are two benefits to this approach. First, you reduce the space the application requires on the user machine. Second, you reduce the time required to update custom DLLs should the user find an error in one. There are also two downsides to this approach. First, the user has to have a network connection. Second, you could end up increasing network traffic substantially during frequent DLL loading and unloading.
+
++   **Absolute preferences** A shareware or shrink-wrap application author can't assume anything about the application environment. You don't have that problem. All you need to worry about is the differences between the machines on your network. If you set all the machines up the same way, you can assume a default destination. Using UNC paths means you can assume an absolute source since the server path name won't change. You can assume a certain amount about the workstation if your network is small and all the machines have similar capabilities. In sum, all this means that you don't have to present the user with as many installation choices and can substantially reduce the complexity of the installation program.
+
++   **No configuration choices needed** Just about every shrink-wrap program offers you a choice between three installation configurations: Custom, Typical, and Compact. The Custom choice allows you to choose specific program elements; the Typical configuration is designed for desktop users; the Compact configuration is intended for people who use laptops. In most cases, you can limit your configuration options to two choices: Laptop and Desktop. In fact, you may want to use those terms to keep user confusion to a minimum.
+
+# Shareware
