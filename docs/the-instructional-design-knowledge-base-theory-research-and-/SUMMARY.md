@@ -1,0 +1,2 @@
++   [教学设计知识库：理论、研究与实践 Rita C. Richey、James D. Klein 等著 ｜ 销售方：Amazon.com Services LLC ｜ 2010年10月18日](README.md)
++   [教学设计知识库：理论、研究与实践 Rita C. Richey、James D. Klein 等著 ｜ 销售方：Amazon.com Services LLC ｜ 2010年10月18日](the-instructional-design-knowledge-base-theory-research-and-.md)

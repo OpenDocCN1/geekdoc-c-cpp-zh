@@ -2297,6 +2297,7 @@
 +   [快乐陷阱 [电子资源]：停止挣扎，开始生活](docs/the-happiness-trap-electronic-resource-stop-struggling-start/README.md)
 +   [Heston 模型及其在 Matlab 和 C# 中的扩展，附网站](docs/the-heston-model-and-its-extensions-in-matlab-and-c-website/README.md)
 +   [数据型公司：如何构建云端数据栈以探索与理解数据](docs/the-informed-company-how-to-build-a-cloud-based-data-stack-t/README.md)
++   [教学设计知识库：理论、研究与实践 Rita C. Richey、James D. Klein 等著 ｜ 销售方：Amazon.com Services LLC ｜ 2010年10月18日](docs/the-instructional-design-knowledge-base-theory-research-and-/README.md)
 +   [我们的互：大数据时代我们知得多却理解得更少](docs/the-internet-of-us-knowing-more-and-understanding-less-in-th/README.md)
 +   [iOS 6 开发者秘籍：[高级 iOS 6 开发者秘籍配套读；iOS 6、新 Objective-C 特性及更多]](docs/the-ios-6-developers-cookbook-companion-to-the-advanced-ios-/README.md)
 +   [Java EE 架构师手册（第二版）：如何成为成功的 Java EE 应用架构师](docs/the-java-ee-architects-handbook-second-edition-how-to-be-a-s/README.md)
