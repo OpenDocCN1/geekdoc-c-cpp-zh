@@ -1,0 +1,17 @@
+Visual Studio uses the same mechanism to utilize function values encapsulated in the product. A majority of the internal entities in the core services can be accessed through a COM-based automation object model. Just as is the case with Office applications, these entities can be used in macros that have their own user interfaces in Visual Studio — the Macro Explorer and the Macros IDE. Automation objects are not just used only for macros, but are heavily used in extensions, and as well as by add-ins and packages.
+
+Macros provide the easiest way to extend Visual Studio — you don't even need to install the VS SDK. You can automate repetitive tasks in a few minutes by using the macro recording capabilities of Visual Studio. You can use macros in a very similar way to using them with Microsoft Office applications.
+
+For a long time, while the .NET technology was not available, Visual Basic for Applications (VBA) was the programming language used for macro development. The .NET era introduced a new and really object-oriented Basic language (called Visual Basic .NET, or simply VB.NET) to the world, and Microsoft replaced the original VBA with a new version leveraging the constructs of VB.NET.
+
+Macros access the Visual Studio automation object model and easily combine Visual Studio commands and objects to establish the desired behavior. To become a professional macro developer, you must know the object model behind the macros, as well as a few dozen patterns about using those objects. Visual Studio comes with a few macro samples to help you take a flying start. The best way to learn macro programming is to record macros and view recording results. You can extend this knowledge by borrowing coding patterns from the samples.
+
+Although macros are great for task automation, they are not the right tools to create totally new functionality. When using macros, you should be aware of the fact that anyone can see the source code of your macro. Later in this chapter, you will learn more about macro development, and see a few samples.
+
+For simple tasks, macros are powerful enough, and you can even create forms with the macros. However, they do not let you extend the UI or the services of Visual Studio. Generally, this constraint is why developers look for other options like add-ins and packages.
+
+# Visual Studio Add-Ins
+
+Add-ins are much more powerful than macros for developing Visual Studio extensions because you can access the Visual Studio automation objects and add new UI elements to the IDE (such as tool windows, menu and toolbar commands, and so on). An add-in is actually a COM object implementing two COM interfaces. They can integrate into the IDE so that you actually do not know that they are implemented as add-ins when you use them. The functions you add with an add-in look as if they were part of the IDE. If you write a macro, anyone can see the code you have written. An add-in is a compiled (managed or native) binary, so you can use the same techniques for guarding intellectual property as for any other managed or native binaries.
+
+To deploy an add-in, simply create a setup project that produces an .msi file. Running this .msi file will do all the setup and registration tasks required for your add-in, and you can immediately start to use it with Visual Studio.

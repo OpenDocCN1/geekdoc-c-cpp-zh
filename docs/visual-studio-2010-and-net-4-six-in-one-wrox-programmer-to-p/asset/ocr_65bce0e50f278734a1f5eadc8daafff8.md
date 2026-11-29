@@ -1,0 +1,17 @@
+programming, asynchronous and symbolic computations, and many others. It also reshaped what professional developers must know about problem solving, mutability, function-based abstractions, and, with its functional foundation, it prompts for exploring new ways to computing.
+
+# F# AT FIRST GLANCE
+
+F# is strongly typed functional programming language for .NET that also provides a unique and effective combination of object-oriented and imperative features — a sort of “best-of-breeds” language.
+
+If you have a background in other .NET languages, the first question you may have when you first look at F# is about its support for object-oriented programming. While this chapter is primarily concerned with the basic functional aspects of F#, it is important to establish early in your language exploration that these functional core features sit on top of a small and well-defined object-oriented layer, inherent with the foundations of .NET.
+
+One clear distinction you will observe in this chapter is the use of the word object versus value. While every object is a value, and ultimately every value is an object, you will see the word object refer to instances of class types only, and value for instances of any other F# type. As you will see shortly, there are a host of F#-specific types (such as records, tuples, lists, arrays, and others) that get special treatment in F# — although ultimately they all will be compiled to .NET classes to make interoperability with other languages possible.
+
+There are several key characteristics of F# that stem from its functional origin. Understanding these will help you get up to speed with F# much quicker.
+
++   Immutability — Once values are created and assigned to names (bindings), they do not change, or change only rarely via marked constructs (such as assigning to reference cells). Those data structures that break immutability are mutable or imperative data structures, as are most (if not all) of the data structures you have dealt with in your past C# or VB programming. With F#, you should think about your data structures mostly as functional, and avoid mutation wherever possible. You will see plenty of examples of defining and using functional data structures in this chapter.
+
++   Functions as first-class values — The capability to pass functions or return them from other functions is the basic building block of functional, higher-level abstractions. You will learn about these abstractions in this chapter. You should think of higher-order functions and function values as a natural supplement to your coding that is now more readily available than ever before. In fact, as you will see shortly, these enable you to come up with better, more robust, and fundamentally simpler abstractions.
+
++   Algebraic data types — These enable you to differentiate a group of “shapes” within a given type. For example, you may want to express that binary trees are either nodes (one shape) that carry some value, or trees (the other shape) that have two sub-trees and a value. This often distills into a more natural recursive definition of your data type. Also, by enumerating the cases or shapes that your values can take, you can effectively control and limit the complexity of your functions that deal with these values. You will see plenty

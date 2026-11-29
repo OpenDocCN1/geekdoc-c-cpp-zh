@@ -2394,6 +2394,7 @@
 +   [Visual C# 编程指南（第六版）](docs/visual-c-how-to-program-global-edition-sixth-edition/README.md)
 +   [Visual C++.NET 开发者指南](docs/visual-c-rnet-developers-guide/README.md)
 +   [Visual Studio 2010 和 .NET 4 六合一：Visual Studio, .NET, ASP.NET, VB.NET, C# 和 F#](docs/visual-studio-2010-and-net-4-six-in-one-visual-studio-net-as/README.md)
++   [Visual Studio 2010 与 .NET 4 六合一 (Wrox Programmer to Programmer)](docs/visual-studio-2010-and-net-4-six-in-one-wrox-programmer-to-p/README.md)
 +   [Visual Studio Code：Web 开发者的端到端编辑与调试工具](docs/visual-studio-code-end-to-end-editing-and-debugging-tools-fo/README.md)
 +   [Volere 需求规范模板](docs/volere-requirements-specification-template/README.md)
 +   [看我做什么：演示式编程](docs/watch-what-i-do-programming-by-demonstration/README.md)
