@@ -1,0 +1,11 @@
+# Dajjal – the king who has no clothes
+
+with youth; he will strike him with a sword and cut him in two, then place the two pieces at the distance between an archer and his target. Then he will call him, and the young man will come running and laughing.
+
+At that point, Allah will send the Messiah, son of Mary, and he will descend to the white minaret in the east of Damascus, wearing two garments dyed with saffron, placing his hands on the wings of two angels. When he lowers his head, beads of perspiration will fall from it, and when he raises his head, beads like pearls will scatter from it. Every kafir who smells his fragrance will die, and his breath will reach as far as he can see. He will search for the Dajjal until he finds him at the gate of Ludd (the biblical Lydda, now known as Lod), where he will kill him.
+
+Then a people whom Allah has protected will come to Jesus son of Mary, and he will wipe their faces (i.e. wipe the traces of hardship from their faces) and tell them of their status in Paradise. At that time Allah will reveal to Jesus: “I have brought forth some of My servants whom no-one will be able to fight. Take My servants safely to al-Tur.”
+
+Then Allah will send Gog and Magog, and they will swarm down from every slope. The first of them will pass by the Lake of Tiberias, and will drink some of its water; the last of them will pass by it and say, “There used to be water here.” Jesus, the Prophet of Allah, and his Companions will be besieged until a bull’s head will be dearer to them than one hundred dinars are to you nowadays.
+
+Then Jesus and his Companions will pray to Allah, and He will send insects who will bite the people of Gog and Magog on their necks, so that in the morning they will all perish as one. Then Jesus and his Companions will come down and will not find any nook or cranny on earth which is free from their putrid stench. Jesus and his Companions will again pray to Allah, Who will send birds like the necks of camels; they will seize the bodies of Gog and Magog and throw them wherever Allah will. Then Allah will send rain which no house or tent will be able to keep out, and the earth will be cleansed, until it will look like a mirror. Then

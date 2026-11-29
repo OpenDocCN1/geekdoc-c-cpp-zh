@@ -1,0 +1,374 @@
+
+## Index
+
+- 788 initialization problem
+- 492 rel_ops
+- 1029 initializer_41
+- shared_ptr 992
+- match_results 1060
+- string 1040
+- Matrix 832
+- sub_match 1058
+- nested_exception 871
+- time_point 1014
+- packaged_task 1238
+- tuple 985
+- pair 983
+- unique_ptr 987
+- predefined 531
+- valarray 1170
+- prohibiting 531
+- >= promise 1237
+- container 902
+- regex 1057
+- duration 1012
+- regex_iterator 1067
+- greater-than-or-equal operator 41
+- regex_token_iterator 1068
+- greater_equal 966
+- semantics 510
+- iterator 959
+- ptg10564057
+- string 1039
+- pair 984
+- sub_match 1058
+- rel_ops 1029
+- time_point 1013
+- shared_ptr 992
+- tuple 985
+- string 1040
+- user-defined operator 575
+- sub_match 1058
+- valarray 1167, 1174
+- time_point 1014
+- weak_ptr 994
+- tuple 985
+- =*
+- valarray 1170
+- regex_iterator 1067
+- >>
+- regex_token_iterator 1068
+- bitset 979
+- ==
+- example, Season 1121, 1152
+- = and 41
+- input cin 247
+- bitset 980
+- input istream 93
+- container 902
+- money_get and 1139
+- duration 1012
+- num_get and 1133
+- equal operator 41
+- string 1042
+- equal_to 966
+- valarray 1170
+- equality without 892
+- >>=
+
+### Token
+- Index 1285
+- bitset 979
+- and auto 289
+- valarray 1167
+- block 157
+- ?
+- construction 299
+- :, arithmetic-if 275
+- grouping 39
+- regex 1052
+- initialization 456, 489, 492
+- ?:
+- initialization, () vs. 160
+- conditional expression 264, 275
+- initialization, Matrix 843
+- operator 275
+- initializer 41, 175, 202
+- [, regex 1052
+- list 162, 286
+- [&], lambda 294
+- list argument 319
+- [=], lambda 294
+- Matrix 832
+- ||
+- qualified 287, and 183
+- type of 289
+- -> and * and 553
+- unqualified 288
+- array 976
+- use of 159
+- array of 44
+- |
+- bitset 979
+- bit_or 966
+- container 900
+- bitset 979
+- design of 562
+- bitwise or operator 274
+- iterator or 258
+- lambda 294
+- regex 1052
+- map 910
+- valarray 1170
+- match_results 1060
+- |= Matrix 833
+- atomic<T> 1203
+- string 1041
+- bitset 979
+- subscript operator 50
+- or_eq 258
+- subscript operator 174
+- valarray 1167
+- valarray 1168
+- ||
+- \", double quote 143
+- bitor 258
+- \
+- logical or operator 260, 274
+- backslash 39, 143
+- logical_or 966
+- escape character 143
+- no order 531
+- string literal [177](#177)
+- valarray [1170](#1170)
+- \', single quote [143](#143)
+- }, regex [1052](#1052)
+- → and * and [] [553](#553)
+- ~
+- ], regex [1052](#1052)
+- bitset [979](#979)
+- ^
+- bitwise complement operator [274](#274)
+- bit_xor [966](#966)
+- compl 258
+- ptg10564057
+- bitset 979
+- destructor 63, 485
+- bitwise exclusive or operator 274
+- valarray 1170
+- regex 1052
+- 0
+- valarray 1170
+- = 65, 598
+- xor 258
+- constant-expression 269
+- ^=
+- false and 139
+- atomic<T> [1203](#)
+- null pointer [269](#)
+- bitset [979](#)
+- nullptr NULL [46](#)
+- valarray [1167](#)
+- [octal 145](#)
+- xor_eq [258](#)
+- octal digit [144](#)
+- —
+- [prefix 147](#) and suffix
+- 823 zero null
+- 174 underscore character
+- 155 0X _1, placeholders
+- 967 _2, placeholders
+- 967 hexadecimal 145
+- _2, placeholders
+- 967 hexadecimal digit
+- 144 {}, regex
+- 1052 0x prefix 147
+- {} 1, true and 139
+- ambiguity 286
+- 1286 Index
+
+### I
+### A
+- add_const 1023
+- adding
+- \a, alert 143
+- facet to locale 1117
+- a, file mode 1254
+- to container 963
+- %o a format 1256
+- to sequence 963
+- %o A format 1256
+- to standard library 866
+- ABA problem 1202
+- addition, pointer
+- 182 ABI and layout 211
+- add_lvalue_reference 1023
+- abort() 372, 443
+- add_reference 816
+- abs() 1163-1164
+- address 172
+- <cstdlib> 865
+- constant expression 267
+- valarray 1170
+- addressing, unit of 172
+- absence of initializer 161
+- address-of operator & 45, 172
+- abstract
+- add_rvalue_reference 1023
+- base class 598
+- add_volatile 1023
+- class 598
+- adjacent_difference() 1179
+- class 65
+- adjacent_find() 933
+- class and design 617
+- ADL 754
+- class constructor 598
+- – see argument-dependent lookup
+- class destructor 598
+- and template 754
+- class, use of 622
+- overaggressive 754
+- type 65
+- surprise 397
+- abstraction
+- adopt_lock_t 1225, 1227
+- data 11
+- advance(), iterator 959
+- elegant and efficient 9
+- advice 31
+- mechanisms 5
+- aggregate
+- access 571
+- array 202
+- , member 48
+- struct 202
+- control 453, 600
+- aggregate() 701
+- control and base class 605
+- aims
+- control and multiple inheritance 606
+- C++ design 12
+- control, using-declaration and 606
+- C++11 27
+- function 216
+- alert \a 143
+- Matrix 846
+- algorithm 102, 700
+- member 466
+- and iterator 927
+- namespace 403
+- and string 1044
+- operator, design of 562
+- complexity 931
+- range 964
+- container 103, 109, 411, 928
+- time, memory 1195
+- ptg10564057
+- container; iterator 953
+- to facet 1119
+- generalized numeric 1176
+- accessor 541
+- lifting and 701
+- accumulate() 701, 1177
+- modifying 935
+- acos(), valarray 1170
+- nonmodifying 932
+- acquire
+- set 947
+- mutex
+- standard library [109](https://example.com/109)
+- [operation 1199](https://example.com/1199)
+- [STL 927](https://example.com/927)
+- acquisition
+- <>
+- [863, 927](https://example.com/863)
+- RAII, resource [112](https://example.com/112)
+- alias
+- [resource 354](https://example.com/354)
+- namespace [406](https://example.com/406)
+- ad hoc concept [708](https://example.com/708)
+- reopen, namespace [398](https://example.com/398)
+- adapter
+- template
+- 694
+- container 887
+- template member 676
+- function 967
+- trait 788
+- iterator 960
+- type 167, 784
+- adaptors
+- typedef
+- 168
+- container 920
+- using
+- 83, 167
+- sequence 920
+- Index 1287
+- alignas, alignment 151
+- operator &, bitwise 274
+- aligned_storage 1025
+- operator &&, logical 260, 274
+- aligned_union 1025
+- and_eq, &= 258
+- alignment 151, 203
+- Annemarie 180
+- alignas 151
+- anonymous
+- alignof 151
+- union 213, 216
+- alignment_of 1022
+- union example 564
+- alignof, alignment 151
+- ANSI C++
+- 25 all, catch 370
+- any(), bitset 980
+- allocate array 281
+- Any a 500
+- allocate()
+- any_of() 932
+- allocator 997
+- append(), string 1044
+- allocator_traits 998
+- application operator 550
+- allocate_shared(), shared_ptr 992
+- apply()
+- allocation 63
+- Matrix 837
+- and deallocation 277, 556
+- valarray 1169
+- unit of 172
+- archetype 717
+- allocator 995
+- argc, main() argv 253
+- scoped 1000
+- argument
+- allocator
+- { } list 319
+- allocate() 997
+- array 318–319
+- construct() 997
+- array function 184
+- constructor 997
+- capture and 295
+- deallocate() 997
+- command-line 253
+- destroy() 997
+- deducing template 685, 687
+- max_size() 997
+- default 324
+- rebind
+- dependency on template 997
+- 746
+- allocator_arg_t, tuple 985
+- explicit template 686
+- allocator_traits
+- formal 315
+- allocate() 998
+- function 315
+- construct() 998
+- function template 686
+- deallocate() 998
+- int template 685
+- destroy() 998
+- lambda template 727
+- difference_type 998
+- list () 307
+- propagate_on_* 998
+- passing, function 315, 482
+- allocator_type 896
+- reference 191, 316
+- all_of() 932
+- rvalue reference 317
+- almost container

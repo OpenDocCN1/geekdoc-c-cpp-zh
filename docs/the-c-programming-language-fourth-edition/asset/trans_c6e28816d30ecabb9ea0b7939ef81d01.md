@@ -1,0 +1,349 @@
+
+
+## – E –
+
+- emplace_back()、容器 900
+- 用户自定义运算符 和 532
+- emplace_front()、list 907
+- 用户自定义类型 220
+- emplace_hint()、map 910
+- 枚举 218
+- Employee 示例 578
+- enum 50
+- 空
+- enum class 50、219
+- 基类优化 804
+- 对……使用 switch 219
+- 序列 954
+- 枚举量 218
+- 语句 226
+- 作为类内常量 506
+- string """ 177
+- 作用域 218
+- empty() 容器 898
+- 环境、<cfenv> 浮点 866
+- eof()、char_traits 1035
+- match_results 1060
+- epsilon() 1161
+- string 1040
+- eq()、char_traits 1035
+- eq_int_type()、char_traits 1035
+- Enable_if 与概念 799
+- 相等运算符 == 41
+- 与重载 801
+- equal() 934
+- 的实现 799
+- 不用 == 的相等性 892
+- enable_if 795、1025
+- Equality_comparable 714、716
+- 记法 797
+- equal_range() 126、945
+- 用法 797
+- equal_to 887
+- 封装，完全 482
+- == 966
+- encoding()、codecvt 1148
+- 方程，矩阵线性 849
+- end() 99、103、954
+- 等价迭代器 899
+- = 与 == 510
+- match_results 1060
+- 类型 210、673
+- value() 875
+- equivalent() error_category 877
+- error_condition 878
+- ERANGE 1163
+- 错误处理函数 346
+- erase() 99
+- 转义字符 \ 143
+- 容器 901
+- 基本操作 482、517、561
+- string 1044
+- std sort() 411
+- erase_after()、forward_list 908
+- 求值擦除，类型 733
+- 编译期 43
+- errc 条件 313
+- POSIX 880
+- 顺序 259
+- system_category() 880
+- 部分 967
+- errno 350、1163
+- 短路 229、260
+- <errno.h> 864
+- 事件，异步 348
+- 错误
+- 示例 1018
+- 检测，模板 674
+- 示例域 1163
+- 匿名联合 564
+- 异常与 345、348
+- Assert 361
+- 函数大小与 306
+- Assoc 550
+- 处理 54、251
+- Bases... 813
+- 处理，C 风格 1163
+- Buffer 685、724
+- 处理，层次化 350
+- cache 462
+- 处理，多级 350
+- calculator 242、399-400、431
+- 处理，传统 345
+- callC() 350
+- 库与 344
+- call_from_C() 350
+- 链接 421
+- Circular_buffer 603
+- 互斥量 1223
+- Clock 635
+- 名字查找 674
+- complex 542
+- 范围 1163
+- const Tuple 807
+- 运行时 55、344
+- Cowboy 629
+- 状态 346
+- Cvt_to_upper 1148
+- 语法 674
+- Date 470
+- 类型 674
+- eliminate_duplicates() 938
+- 值，返回一个 346
+- Employee 578
+- error_category 877
+- Expr 596
+- == 877
+- File_ptr 357
+- != 877
+- find_all() 104
+- < 877
+- find_last() 962
+- default_error_condition() 877
+- getNth 806
+- equivalent() 877
+- guarded_thread 1214
+- message() 877
+- Has_f 799
+- name() 877
+- Hello, World! 39
+- value() 877
+- Ival_box 614
+- error_code 875
+- Matrix 827
+- << 875
+- Matrix_ref 842
+- != 875
+- Money 1134
+- < 875
+- My_messages 1150
+- == 875
+- My_money_io 1137
+- assign() 875
+- My_punct 1129
+- clear() 875
+- 默认实参值的 457
+- 输入的 250
+- ec.category() 875
+- 运算符重载的 561
+- 的哈希 915
+- 用户自定义内存管理的 561
+- 映射 879
+- 并行 find() 1246
+- message() 875
+- printf() 809
+- =n() 875
+- Rand_int 130
+- 到 bool 875
+- Satellite 625
+- Season 1120
+- 规范 26、367
+- Season << 1121、1152
+- 规范，已弃用 1270
+- Season >> 1121、1152
+- 标准库 868
+- SI 单位 818
+- 透明性 378
+- Slice_iter 1173
+- 未捕获 372
+- sort() 333、684
+- 异常层次结构 870
+- split() 394
+- <exception> 372、864–865
+- Storable 632
+- exception_ptr 870
+- String [668](#668)
+- exceptions() [1132](#1132)
+- String I/O [568](#568)
+- 异常安全代码 [378](#378)
+- String_numput [1131](#1131)
+- exchange()、atomic<T> [1200](#1200)
+- Sync_queue [1232](#1232)
+- 异或运算符 ^，按位 [274](#274)
+- Tic_tac_toe [522](#522)
+- 习题 —— 参见 [www.stroustrup.com](http://www.stroustrup.com)
+- Tiny [543](#543)
+- 耗尽，自由存储 [283](#283)
+- Token 243
+- exit
+- Token_stream 247
+- 来自函数 310
+- Tracer 483
+- 循环 236
+- Tuple 802
+- exit() 443
+- Tuple get() 806
+- exp()、valarray 1170
+- Vec 97
+- expired()、weak_ptr 994
+- Vector 730
+- explicit
+- Window 635
+- 析构函数的调用 285
+- 示例与重点 7
+- 构造 487
+- 异常 55、344、347
+- 转换 457
+- ... 369
+- 析构 487
+- 与 << 1132
+- 限定 588
+- 与构造函数 356–357
+- 特化 693
+- 与析构函数 356
+- 模板实参 686
+- 与错误 345、348
+- 模板实例化 744
+- 与 main() 98
+- 类型转换 298
+- 与成员 357
+- explicit 与成员初始化 371
+- 构造函数 457、499
+- 与 new 357
+- 转换运算符 545
+- 与旧代码 349
+- 指数，大小 1161
+- 与递归函数 348
+- exponential_distribution 129、1187
+- 与子对象 357
+- 求幂与线程 374
+- ** 529
+- 与时间关键 349
+- vector 1170
+- 赋值与 381
+- export 26、156
+- atexit() 与 352
+- C 与 350
+- 已移除 1270
+- C 函数与 352
+- Expr 示例 596
+- 不能使用 349
+- expr() 1163
+- 捕获每一个 98
+- 表达式
+- 复制与 364
+- ?: 条件 264、275
+- 的副本 368
+- 地址常量 267
+- 的开销 351
+- const 在常量中 264
+- 完全 261
+- 保证 353
+- lambda 81、290
+- packaged_task 与 1238
+- 语句与 225
+- 传播 870
+- 扩展整数 [145](#)
+- qsort() 与 [352](#)
+- 扩展，正则表达式 [1057](#)
+- runtime_error [1116](#)
+- extent [1022](#)
+- 安全 [353](#)
+- extern [428](#)
+- 安全性，程度 [375](#)
+- extern [421](#)
+- 安全性，技术 [375](#)
+- 外部链接 [421](#)
+
+## F
+
+- 外部强加的布局 212
+- C++11 语言 28
+- extreme_value_distribution 1187
+- C++98 语言 26
+- 可移植性与 1267
+- femto 1018
+- 栅栏 atomic_signal_fence() 1206
+- F 后缀 147
+- atomic_thread_fence() 1206
+- %F 格式 1256
+- fetch_add()、atomic<T> 1203
+- %f 格式 1256
+- fetch_and()、atomic<T> 1203
+- \f，换页 143
+- fetch_or()、atomic<T> 1203
+- f 后缀 147
+- fetch_sub()、atomic<T> 1203
+- fabs() 1163
+- fetch_xor()、atomic<T> 1203
+- facet
+- 文件访问 1119
+- .C 425
+- _byname 1124
+- .c 425
+- 类别 1124-1125
+- .cc 425
+- 类别 1113
+- .cpp 425
+- 类 1118
+- .cxx 425
+- codecvt 1146
+- .h 424
+- collate 1126
+- 头文件 52、424
+- ctype 1143
+- .hh 425
+- 标识符 id 1119
+- 模式 a 1254
+- 的生命期 1119
+- 模式 b 1254
+- 区域设置与 1109、1113
+- 模式 r 1254
+- messages 1150
+- 模式 w [1254](url)
+- money_get [1138](url)
+- 模式 x [1254](url)
+- moneypunct [1135](url)
+- [124](url)
+- [122](url)
+- money_put [1137](url)
+- __FILE__ [340](url)
+- num punct [1129](url)
+- File_ptr [示例 357](url)
+- num_put [1130](url)
+- fill() [941](url)
+- put() 迭代器 1130
+- array 974
+- Season io，用户自定义 1120
+- fill_n() 941
+- 标准 1124
+- final 591
+- 添加到 locale 1117
+- 与性能 592
+- 的使用 1119
+- 类 592
+- 用户自定义 1123
+- 上下文关键字 593
+- facilities
+- 函数 307
+- 基本语言 4
+- finally() 358
+- 标准库 88、860
+- find() 103、933
+- C++11 的使用 8
+- char_traits 1035
+- 工厂 623
+- 示例，并行 1246
+- failed() 1132
+- map
+

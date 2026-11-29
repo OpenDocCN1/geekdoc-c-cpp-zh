@@ -1,0 +1,14 @@
+widely known as fascism. Even Facebook executive Benny Thomas, a CEO Global Planning ‘Lead’, said in comments secretly recorded by investigative journalism operation Project Veritas that Facebook is ‘too powerful’ and should be broken up:
+
+> I mean, we long in history has been the ruler of two billion people, but Mark Zuckerberg is … And he’s 36. That’s too much for a 36-year-old … You should not have power over two billion people. I just think that’s wrong.
+
+Thomas said Facebook-owned platforms like Instagram, Oculus, and WhatsApp needed to be separate companies. ‘It’s too much power when they’re all one together’. That’s the way the Cult likes it, however. We have an executive of a Cult organisation in Benny Thomas that doesn’t know there is a Cult such is the compartmentalisation. Thomas said that Facebook and Google ‘are no longer companies, they’re countries’. Actually they are more powerful than countries on the basis that if you control information you control perception and control human society.
+
+# I love your repression
+
+Another expression of this psychological trickery is for those who realise they are being pressured into compliance to eventually convince themselves to believe the official narratives to protect their self-respect from accepting the truth that they have succumbed to meek and subservient compliance. Such people become some of the most vehement defenders of the system. You can see them everywhere screaming abuse at those who prefer to think for themselves and by doing so reminding the compliers of their own capitulation to conformity. If you are talking dangerous nonsense you Convolved? Are you trying to convince me or yourself? It is a potent form of Stockholm syndrome which is defined as: ‘A psychological condition that occurs when a victim of abuse identifies and attaches, and bonds, positively with their abuser’. An example is hostage bonding and even ‘falling in love’ with their kidnappers. The syndrome has been observed in domestic violence, abused children, concentration camp inmates, prisoners of war and many and various Satanic orgs. These are some traits of Stockholm syndrome listed at goodtherapy.org:
+
++   - Positive regard towards perpetrators of abuse or captor [see ‘Covid’].
++   - Failure to cooperate with police and other government authorities when it comes to holding perpetrators of abuse or kidnapping accountable [or in the case of ‘Covid’ cooperating with the police to enforce and defend their captors’ demands].
++   - Little or no effort to escape [see ‘Covid’].
++   - Belief in the goodness of the perpetrators or kidnappers [see ‘Covid’].

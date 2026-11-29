@@ -1,0 +1,266 @@
+level_changes:
+- line: 3677
+  before: 1
+  after: 2
+- line: 5532
+  before: 1
+  after: 2
+- line: 13213
+  before: 1
+  after: 2
+- line: 13607
+  before: 1
+  after: 2
+- line: 15222
+  before: 1
+  after: 2
+- line: 15224
+  before: 1
+  after: 2
+- line: 15347
+  before: 1
+  after: 2
+- line: 16188
+  before: 1
+  after: 2
+- line: 16266
+  before: 1
+  after: 3
+- line: 17531
+  before: 1
+  after: 2
+- line: 17533
+  before: 1
+  after: 2
+- line: 17583
+  before: 1
+  after: 2
+- line: 17585
+  before: 1
+  after: 2
+- line: 17674
+  before: 1
+  after: 3
+- line: 17676
+  before: 1
+  after: 3
+- line: 18987
+  before: 1
+  after: 2
+- line: 22023
+  before: 1
+  after: 2
+- line: 22024
+  before: 1
+  after: 2
+- line: 22025
+  before: 1
+  after: 2
+- line: 25856
+  before: 1
+  after: 2
+- line: 31191
+  before: 1
+  after: 2
+- line: 31262
+  before: 1
+  after: 2
+- line: 32817
+  before: 1
+  after: 2
+- line: 33688
+  before: 1
+  after: 2
+- line: 33720
+  before: 1
+  after: 2
+- line: 35956
+  before: 1
+  after: 2
+- line: 40527
+  before: 1
+  after: 2
+- line: 40764
+  before: 1
+  after: 3
+- line: 40836
+  before: 1
+  after: 3
+- line: 40870
+  before: 1
+  after: 2
+- line: 40872
+  before: 1
+  after: 2
+- line: 40874
+  before: 1
+  after: 3
+- line: 40941
+  before: 1
+  after: 2
+- line: 41027
+  before: 1
+  after: 3
+- line: 49205
+  before: 1
+  after: 2
+- line: 57627
+  before: 1
+  after: 2
+- line: 57628
+  before: 1
+  after: 2
+- line: 58060
+  before: 1
+  after: 2
+- line: 59267
+  before: 1
+  after: 2
+- line: 60774
+  before: 1
+  after: 2
+- line: 60873
+  before: 1
+  after: 2
+- line: 67261
+  before: 1
+  after: 2
+- line: 67262
+  before: 1
+  after: 2
+- line: 71083
+  before: 1
+  after: 2
+- line: 71089
+  before: 1
+  after: 2
+- line: 71093
+  before: 1
+  after: 2
+- line: 71439
+  before: 1
+  after: 2
+- line: 71832
+  before: 1
+  after: 2
+- line: 71834
+  before: 1
+  after: 2
+- line: 71868
+  before: 1
+  after: 2
+- line: 72678
+  before: 1
+  after: 2
+- line: 72680
+  before: 1
+  after: 2
+- line: 72815
+  before: 1
+  after: 2
+- line: 73248
+  before: 1
+  after: 2
+- line: 73294
+  before: 1
+  after: 2
+- line: 76929
+  before: 1
+  after: 2
+text_changes:
+- line: 9602
+  before: 第8章
+  after: 第 8 章
+- line: 15222
+  before: 第12章
+  after: 第 12 章
+- line: 17533
+  before: 第13章
+  after: 第 13 章
+- line: 20004
+  before: 单一一定义规则
+  after: 单一定义规则
+- line: 23394
+  before: 第17章
+  after: 第 17 章
+- line: 24042
+  before: 第17章
+  after: 第 17 章
+- line: 31191
+  before: 第22章
+  after: 第 22 章
+- line: 31262
+  before: 第23章
+  after: 第 23 章
+- line: 38563
+  before: Quantitys
+  after: Quantities
+- line: 40872
+  before: 第30章
+  after: 第 30 章
+- line: 42397
+  before: '**31.3.2 构造函数、析构函数和赋值**'
+  after: 31.3.2 构造函数、析构函数和赋值
+- line: 42401
+  before: '**构造函数、析构函数和赋值**（续）'
+  after: 构造函数、析构函数和赋值（续）
+- line: 51310
+  before: regex_token_iterator ($iso.28.12.2)
+  after: regex_token_iterator (§iso.28.12.2)
+- line: 54580
+  before: '**collate<C> 刻面**（§iso.22.4.4.1）'
+  after: collate<C> 刻面（§iso.22.4.4.1）
+- line: 60812
+  before: 第42.4.7节
+  after: 第 42.4.7 节
+- line: 60916
+  before: 第42.5节 建议
+  after: 第 42.5 节 建议
+- line: 60930
+  before: 第43章：C标准库
+  after: 第 43 章：C 标准库
+- line: 67262
+  before: '**人与机器，语言**'
+  after: 人与机器，语言
+- line: 69300
+  before: <system\rror>
+  after: <system_error>
+- line: 69412
+  before: $ 字符，[**$**]
+  after: $ 字符，[$]
+- line: 69421
+  before: 成员，[**class** 675]
+  after: 成员，[class 675]
+- line: 69431
+  before: this-> [**required** 758]
+  after: this-> [required 758]
+- line: 69436
+  before: this， [**self-reference** 464]
+  after: this， [self-reference 464]
+- line: 71488
+  before: '**“Covid病毒”存在？好——证明它。呃——还在等着**'
+  after: “Covid病毒”存在？好——证明它。呃——还在等着
+- line: 71494
+  before: '**我们来假设一下**'
+  after: 我们来假设一下
+- line: 71906
+  before: '**新冠规则：重塑心智**'
+  after: 新冠规则：重塑心智
+- line: 71912
+  before: '**摧毁孩子——父母在哪里？**'
+  after: 摧毁孩子——父母在哪里？
+- line: 72233
+  before: '**亿万富翁“社会正义斗士”**'
+  after: 亿万富翁“社会正义斗士”
+- line: 72273
+  before: '**气候骗局**'
+  after: 气候骗局
+- line: 72503
+  before: '**基因自杀**'
+  after: 基因自杀
+- line: 72511
+  before: '**在愚昧中合格**'
+  after: 在愚昧中合格
+- line: 72815
+  before: 对上帝 的反叛是能量的断联
+  after: 对上帝的反叛是能量的断联

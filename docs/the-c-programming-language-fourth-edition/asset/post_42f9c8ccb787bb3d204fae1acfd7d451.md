@@ -1,0 +1,356 @@
+
+- order, vector<bool> 980
+- <bitset> 982
+- ptg10564057 863
+- pattern 145
+- bitwise position 978
+- and operator & 274
+- reference to 978
+- complement operator ~ 274
+- vector 274
+- exclusive or operator ^ 274
+- bitand, && 258
+- logical operators 274
+- bit_and & 966
+- logical operators, bit field and 275
+- bit-field
+- or operator | 274
+- : 212
+- bit_xor ^ 966
+- bitset and 977
+- blank, regex 1054
+- promotion 267
+- BLAS 1172
+- bit_or | 966
+- Blixen, Karen
+- 2
+- bitor, || 258
+- block 227, 1210
+- bits
+- {} 157
+- in char 1161
+- as function body, try 28,371
+- in float 1161
+- try 55,344
+- in int 1161
+- body
+- bitset 887,977
+- function 39, 307
+- ~ 979
+- loop 233
+
+## – B –
+
+- Index 1291
+- book
+- function call, difference from 1274
+- for beginner 37
+- function definition, difference from 1274
+- organization of 4
+- headers 416
+- structure of 4
+- initialization and goto, difference from 1276
+- **_Bool** 1278
+- **int implicit, difference from** 1277
+- **bool** 40, 139
+- **jump past initialization, difference from** 1276
+- **conversion to** 269
+- **linkage to** 428
+- **error_code** to 875
+- **locale** 1114
+- **hash** of 915
+- **macro, difference from** 1275
+- **nullptr** 140
+- programmer 19
+- promotion 267
+- sizeof, difference from 1273
+- shared_ptr conversion to 992
+- struct name, difference from 1276
+- unique_lock 1227
+- struct scope, difference from 1273, 1276
+- unique_ptr conversion to 987
+- void * assignment, difference from 1275
+- bottom-up construction 486
+- with Classes 22
+- branch, declaration on 229
+- with Classes language features 23
+- break 231, 236, 244, 252
+- with Classes standard library 25
+- case and 230
+- C# programmer 20
+- statement 252
+- .c file 425
+- broken_promise 883
+- .C file 425
+- bucket
+- %c format 1256
+- load 919
+- C++
+- unordered_map 920
+- and embedded systems 31
+- bucket(), unordered_map 920
+- and infrastructure 10, 30
+- bucket_count(), unordered_map 920
+- and libraries 31
+- bucket_size(), unordered_map 920
+- and operating systems 30
+- buffer memory 1005
+- and science 31
+- Buffer example 685, 724
+- and Web 30
+- built-in ANSI 25
+- array, T[n] 887
+- C and 9, 19
+- feature vs. technique 17
+- compatibility, C and 1271
+- type 47, 139
+- design aims 12
+- type, constructor for 301, 494
+- design of 9
+- type, move of 516
+- earliest 12
+- type, user-defined operator and 532
+- feature summary 1277
+- by value, return 517
+- general-purpose language 9
+- _byname facet 1124
+- history 21
+- byte 150
+- ideals 9
+- ptg10564057
+- ISO 25, 135
+- C
+- large program and 16
+- learning 17, 1271
+- learning C and 18
+- C 23
+- meaning 23
+- and C++ 9, 19
+- programmer 19
+- and C++ compatibility 1271
+- pronunciation 23
+- and C++ global locale 1154
+- pure 8
+- and C++, learning 18
+- standardization 25
+- and exception 350
+- teaching and 17
+- argument type, difference from 1274
+- timeline 22
+- array initializer, difference from 1276
+- tour of 37
+- compatibility 14
+- use of 9, 30
+- concepts in 708
+- C++-style thread support, C-style vs. 1192
+- const linkage, difference from 1276
+- declaration and definition, difference from 1275
+- C++0x, C++11 23, 27
+- difference from 1271
+- C++11
+- enum, difference from 1275
+- aims 27
+- function and exception 352
+- 1292 Index
+
+## I
+
+- C++0x 23, 27
+- every exception 98
+- C++98 28
+- throw and 344
+- facilities, use of 8
+- catch(...) 98
+- language features 28
+- category, facet 1124-1125
+- standard library 29
+- category, facet 1113
+- C++98 25
+- cauchy_distribution 1188
+- C++11 28
+- cbegin()
+- language features 26
+- iterator 899
+- standard library 26
+- match_results 1060
+- C11 1271
+- string 1044
+- C89 and C99 14,1271
+- unordered_map 920
+- C99, C89 and 14,1271
+- .cc file 425
+- cache memory 1193
+- <ccomplex> 866
+- cache example 462
+- <cctype> 864, 1034
+- calculator example 242,399-400,431
+- ceil() 1163
+- call
+- cend()
+- () function 315
+- iterator 899
+- by reference 191, 316
+- match_results 1060
+- by value 316
+- string 1044
+- function 315
+- unordered_map 920
+- of constructor 487
+- centi 1018
+- of destructor 487
+- cerr 91
+- of destructor, explicit 285
+- <cerrno> 864
+- operator () 80, 550
+- POSIX 880
+- callback 290, 615, 971
+- <cfenv> floating-point environment 866
+- callC() example 350
+- <cfloat> 865, 1163
+- call_from_C() example 350
+- change, incremental 1179
+- call_once()
+- char 40, 140, 144, 150
+- once_flag 1230
+- bits in 1161
+- throws system_error 868
+- character type 141
+- can't use exception 349
+- range of 141
+- capacity()
+- signed 140, 142
+- container 898
+- sizeof 150
+- string 1040
+- char*, specialization and 736
+- capture
+- char, unsigned 140, 142
+- and argument 295
+- char16_t 140
+- lambda 293
+- char32_t 140
+- list 81
+- character
+- ptg10564057
+- list, lambda 293
+- $ 155
+- carriage return \r 143
+- \, escape 143
+- [[carries_dependency]] 1200
+- %, format 1255
+- CAS, compare-and-swap 1202
+- _ underscore 155
+- case, declaration in 232
+- classification 1033, 1142, 1154
+- case and break 230
+- code conversion 1146
+- `<cassert>` 864
+- assert() 873
+- in name 155
+- cast
+- integer value 141
+- C-style 302
+- literal ' 143
+- deprecated C-style 1271
+- mask 1142
+- function-style 303
+- name 'U', universal 144
+- named 301
+- name \u, universal 179
+- catalog, message 1149
+- promotion 267
+- catch all 369
+- representation, converting 1146
+- catch 367
+- set 137
+- all 370
+- set, ASCII 143
+- clause 55, 344
+- set, large 144
+
+## C
+
+- set, larger 178
+- abstract 598
+- special 143
+- and design, abstract 617
+- string 864
+- base 578–579
+- thousands_sep() separator 1129
+- concept and 577
+- traits 1035
+- concrete 60
+- type 140, 1035
+- constructor, abstract 598
+- type char 141
+- conversion of pointer to 580
+- CHAR_BIT 1162
+- derived 578
+- char_traits 1035
+- design questions 523
+- assign() 1035
+- destructor, abstract 598
+- char_type 1035
+- forward reference to 571
+- compare() 1035
+- friend 572
+- copy() 1035
+- hierarchy 583
+- eof() 1035
+- hierarchy design 613
+- eq() 1035
+- invariant 484
+- eq_int_type() 1035
+- layout 579
+- find() 1035
+- member, constructor for 500
+- get_state() 1035
+- member of derived 581
+- int_type() 1035
+- member, private 453
+- length() 1035
+- member, public 453
+- lt() 1035
+- member, template argument 748
+- move() 1035
+- object, assignment of 507
+- not_eof() 1035
+- operations, set of 471
+- off_type 1035
+- override from virtual base 638
+- pos_type 1035
+- pointer to 580
+- state_type 1035
+- private member of base 581
+- to_char_type() 1035
+- repeated base 630
+- to_int_type() 1035
+- scope 157
+- char_traits<char> 1035
+- storage 167
+- char_type, char_traits [1035](index.html#1035)
+- template [78, 670](index.html#78,670)
+- check template [member 675](index.html#member675)
+- [sanity 363](index.html#sanity363)
+- use of abstract [622](index.html#622)
+- template [definition 717](index.html#definition717)
+- class [31, 48](index.html#31,48)
+- checked pointer [555](index.html#555)
+- ... [812](index.html#812)
+- checking [abstract 65](index.html#abstract65)
+- [concept 709](index.html#concept709)
+- abstract base 598
+- range 174, 543
+- and concept 449
+- type 13
+- and struct 454
+- ptg10564057
+- unit 818
+- base and derived 66
+- chi_squared_distribution 1188
+- concrete 470, 478
+- choice of default value 495
+- declaration 454
+- choosing
+- definition 454
+- default operation
