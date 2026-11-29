@@ -2288,6 +2288,7 @@
 +   [发展性信息技术：提高政策一致性](docs/the-development-dimension-icts-for-development-improving-pol/README.md)
 +   [散度定理与有限周长集](docs/the-divergence-theorem-and-sets-of-finite-perimeter/README.md)
 +   [学习设计模式最简单的方法：使用 .NET 6 模板的 C# 代码示例](docs/the-easiest-way-to-learn-design-patterns-with-c-code-samples/README.md)
++   [SAS 用户必备 PROC SQL 手册](docs/the-essential-proc-sql-handbook-for-sas-users/README.md)
 +   [奇幻角色扮演游戏的演变](docs/the-evolution-of-fantasy-role-playing-games/README.md)
 +   [C/C++ 游戏编程基础：基于单片机的目标开发使用指南](docs/the-fundamentals-of-cc-game-programming-using-target-based-d/README.md)
 +   [C/C++ 游戏编程基础：基于目标的开发使用指南](docs/the-fundamentals-of-cc-game-programming-using-targetbased-de/README.md)
