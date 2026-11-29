@@ -1,0 +1,11 @@
+directed to a different goal. In the Ignatian Spiritual Exercises, the objective is to become more attentive and responsive to God in order to serve God. In coaching, however, the objective is to become more attentive, open, and responsive to the desire and passions of the “authentic self” in order to serve the company.
+
+The first step in the “spiritual exercises of authentic selfhood” involves cultivating awareness of “body, mind, and spirit.” In group workshops and individual coaching sessions, coaches and facilitators often introduce meditation and mindfulness practices to develop employees’ physical and emotional self-awareness. Meditation and mindfulness are Buddhist spiritual practices that have been adapted to the corporate, secular context, a point that I will discuss in later chapters.
+
+Here’s an example of such an exercise from one off-site professional development workshop. Nicole, a coach in her fifties who is also a dharma teacher, leads the audience of one hundred in the following simple guided meditation:
+
+Just sit and settle in. [pause] Gently close your eyes. Take several deep breaths and settle into your chair and fully arrive.... Feel the soles of your feet on the floor. Feel your thighs and sit-bones against the chair. Notice your shoulders. Are they tensed up to your ears? Are they hunched towards your chest? Gently pull them down and open them. Notice your eyes. Soften them. Let the corners of your mouth melt down. Notice what it’s like to be here in this room.... Are you tired? Anxious? Distracted? Happy? No need to judge; just notice. [long pause] When you are ready, please open your eyes and bring your attention back to the room.
+
+In the meditation, Nicole takes us on a tour of our bodies, minds, and spirits. She invites us to “feel” and “notice” thoughts, emotions, and bodily sensations—parts of ourselves that, like Susan, we may have “shut down,” repressed, or ignored in order to fit in the work environment. “No need to judge; just notice,” Nicole reassures us.
+
+These meditation practices instill a nonjudgmental and detached state that allows participants to develop what coaches call a “third-person” gaze of the self. Through these practices, meditators bring to consciousness emotions and sensations that usually go unnoticed. Afterward, par-

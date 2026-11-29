@@ -1,0 +1,19 @@
+28. Neil Fligstein and Takjin Shin, “The Shareholder Value Society: A Review of the Changes in Working Conditions and Inequality in the United States, 1976 to 2000,” in Social Inequality, ed. Kathryn M. Neckerman (New York: Russell Sage Foundation, 2004), 401–32.
+
+29. Neil Fligstein and Orhan Sharone, “Work in the Postindustrial Economy of California,” in The State of California Labor, 2002, Working paper, Russell Sage Foundation, 2002.
+
+30. Arne L. Kalleberg, Good Jobs, Bad Jobs: The Rise of Polarized and Precarious Employment Systems in the United States, 1970s to 2000s (New York: Russell Sage Foundation, 2011).
+
+31. See Francis Green, Demanding Work: The Paradox of Job Quality in the Affluent Economy (Princeton, NJ: Princeton University Press, 2013); Karen Legge, “Human Resource Management,” in The Oxford Handbook of Work and Organization, ed. Stephen Ackroyd et al. (Oxford: Oxford University Press, 2005); Eileen Appelbaum et al., Manufacturing Advantage: Why High-Performance Systems Pay Off (Ithaca, NY: ILR / Cornell University Press, 2000).
+
+In practice, companies adopt a combination of strategies—often taking high-road strategies with their “core” skilled workers such as engineers, physicians, lawyers, and scientists—while taking low-road strategies with “peripheral” workers such as janitors and food-service workers, although skilled workers may also be contracted. For instance, at Google, highly skilled engineers are compensated handsomely and enjoy a panoply of perks, while janitors, Google maps drivers, and some skilled workers are subcontracted with no job security, retirement benefits, or sick leave.
+
+32. Kuhn and Lozano, “Expanding Workweek?”
+
+33. Green, Demanding Work.
+
+34. For instance, see William G. Ouchi, Theory Z: How American Business Can Meet the Japanese Challenge (Reading, MA: Addison-Wesley, 1981); Anthony G. Athos and R. T. Pascale, The Art of Japanese Management (New York: Simon and Schuster, 1981).
+
+35. Ouchi, Theory Z; Stephen R. Barley and Gideon Kunda, “Design and Devotion: Surges of Rational and Normative Ideologies of Control in Managerial Discourse,” Administrative Science Quarterly 37, no. 3 (1992): 363–99; Bruce E. Kaufman, “The Development of HRM in Historical and International Perspective,” in The Oxford Handbook of Human Resource Management, ed. Peter Boxall, John Purcell, and Patrick M. Wright (New York: Oxford University Press, 2009), doi:10.1093/oxfordhb/9780199299149.003.0012.
+
+36. Scholars in management or organizational behavior started focusing on spirituality in the 1990s. Spirituality in businesses, they’ve argued, contributes to organizational and individual performance. It makes employees more loyal and attached to their companies. But there are also scholars who are critical of spirituality in business, pointing out its potential to manipulate employees. See Ian I. Mitroff and Elizabeth A. Denton, A Spiritual Audit of Corporate America: A Hard Look at Spirituality, Religion, and Values in the Workplace (San Francisco: Jossey-Bass, 1999); Robert A. Giacalone and Carole L. Jurkiewicz, eds., Handbook of Workplace Spirituality and Organizational Performance (Armonk, NY: M. E. Sharpe, 2010); Arménio Rego and Miguel Pina e Cunha, “Workplace Spirituality and Organizational Commitment: An Empirical Study,” Journal of Organizational Change Management 21, 1 (February 2008): 53–75. For a more critical interpretation of spirituality in organizations, see Peter Case and Joonang Gosling, “The Spiritual Organization: Critical Reflections on the Instrumentality of Workplace Spirituality,” Journal of Management, Spirituality and Religion 7, 4 (2010): 257–82; Emma Bell and Scott Taylor, “The

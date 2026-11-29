@@ -2413,6 +2413,7 @@
 +   [C# Windows Runtime (开发者参考)](docs/windows-runtime-via-c-developer-reference/README.md)
 +   [无线网络与移动计算](docs/wireless-networks-and-mobile-computing/README.md)
 +   [渗透测试中的无线侦察](docs/wireless-reconnaissance-in-penetration-testing-c/README.md)
++   [工作 祈祷 代码：当工作在硅谷成为宗教](docs/work-pray-code-when-work-becomes-religion-in-silicon-valley/README.md)
 +   [C++ 语言标准 N4788 工作草案](docs/working-draft-standard-for-programming-language-c-n4788/README.md)
 +   [WPF 程序员参考指南：CA 2010 和 .NET 4 的 Windows Presentation Foundation](docs/wpf-programmers-reference-windows-presentation-foundation-wi/README.md)
 +   [编写 C 编译器：从零构建真实的编程语言指南](docs/writing-a-c-compiler-build-a-real-programming-language-from-/README.md)
