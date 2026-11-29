@@ -2383,6 +2383,7 @@
 +   [可行性泵中使用多参考向量与目标缩放的使用指南](docs/using-multiple-reference-vectors-and-objective-scaling-in-th/README.md)
 +   [OpenCL 使用指南：大规模并行计算机编程](docs/using-opencl-programming-massively-parallel-computers-advanc/README.md)
 +   [Swift Cocoa 和 Objective-C 使用指南](docs/using-swift-with-cocoa-and-objective-c/README.md)
++   [电子游戏行业入门指南（创意职业）](docs/video-games-an-introduction-to-the-industry-creative-careers/README.md)
 +   [Visual Basic 2005 简易教程](docs/visual-basic-2005-made-simple/README.md)
 +   [Visual C# 2010 程序编程 (第4版)](docs/visual-c-2010-how-to-program-4th-edition/README.md)
 +   [Visual C# 2010 编程指南 第4版(1-29).pdf](docs/visual-c-2010-how-to-program-4th-edition1-29pdf/README.md)

@@ -1,0 +1,242 @@
+
+## Picture Credits
+
+- microprocessors 89, 200
+- Microsoft 24, 31, 88
+- microsoft 21, 58, 59
+- Minecraft 191, 193
+- MMORPG 93
+- mobile devices 27–9, 32–3, 90–1, 93–4, 159–70, 197
+- Molyneux, Peter 40, 177–81
+- MOMA (Museum of Modern Art), New York 109
+- Monopoly City Streets 104
+- Monster Vocab 41
+- Moon 179
+- Mortal Kombat 129
+- motion sensing 83
+- multiplayer online battle arena (MOBA) games 43
+- munzee 102–4
+- narrative interventions 32
+- NEC PC consoles 27
+- Neopets 90–1
+- news stories 144–7
+- Nine Men’s Morris 18
+- Nintendo 24, 26, 27, 81, 83, 88, 185–7
+- Nvidia SLI 90
+- object oriented programming (OOP) 93, 97–8
+- Oculus Rift 30, 57, 80–2
+- online communities/hubs 31, 92, 108–11, 122, 132, 135, 159–70, 197
+- openworld games 42, 201
+- Ouya consoles 24, 89, 90, 175
+- Paper Soldier 151–2
+- Parallel Kingdom: Age of Ascension 104, 106
+- Parsons, Arthur 194–6
+- “Passing”, game of 15–16
+- paymium 166–7, 201
+- pay-to-play games 165–7, 171
+- personal computers (PC) 88, 89, 96–7
+- Ping-Pong 141
+- play 24–5, 44, 88–92
+- PlayStation 28, 29, 83, 120, 185–6
+- point cloud data 98, 201
+- politics 126, 129–31, 136–8, 140–1, 150–2
+- Pong 20–2
+- Populous 40, 177–8
+- portfolio links 21, 75
+- Pong 40, 177–8
+- producers 55, 89, 77, 200
+- processors roles 52, 56–9
+- production 67
+- programmers 52–3, 55, 64–7
+- progress costs 135
+- project management, roles 51–9
+- PvP, Arenas 148–9
+- PullAir 103
+- Pursuit, Jas 72–3
+- puzzle games 41, 107, 121–2
+
+- Quality Assurance (QA) teams 55, 59
+- racing games 46
+- Rail Rush 162
+- Rajis of India 141
+- ratings 88, 128, 129–33
+- Real Time Immersive 98
+- real-time strategy 40
+- recommended retail price (RRP) 33
+- recruitment 70–1, 75, 148–51
+- regulations 73, 129–34
+- religion 126, 136–41
+- religious games 46, 53–5, 65–6, 95–7, 117, 121–
+- resolution 80
+- resource management 56–7
+- resurrection mode 177–81
+- revenue 35, 158, 161, 164–7, 170, 174–81, 197
+- Robot Rage 163, 167
+- Road Rash 83
+- role-playing games 43, 44
+- roles, team work 50–9
+- Royal Game of Ur 14–15
+- Ryan, Joseph 120
+- Ryse: Son of Rome 95–6
+- sandbox games 42, 201
+- Saw, Stuart (The Stuplot) 35
+- Scandinavia: Nefatati 14
+- science and gaming 36–7
+- screens 80
+- scrum 56–61, 201
+- Second Life 108
+- Sega 24, 83, 185–6
+- Sentry Gun 155–6
+- Serious Sam: The First Encounter 113
+- Serrazina, Ricardo 87
+- Settlers of Catan 18
+- set-up of teams 51–5
+- sexual teams 128, 132, 143
+- The Shadowed Crown 74
+- Shockwave 162–3
+- side-scrolling games 44
+- simulation games 45, 46, 134
+- situationist theory 123
+- A Slower Speed of Light 36, 37
+- Small, Rob 159–60, 168, 170
+- smart devices 90–1
+- society 125–35
+- Sokobond 36, 37
+- Sony 24, 28, 29, 31, 74, 88, 185–6
+- Space Invaders 22
+- Spacewar! 20–1, 22
+- Spec Ops:War on Terrorism 138
+- sports sim games 46
+- sprint 56, 58–60, 201
+- Stanley, Karen 74–5
+- Star Wars 134
+- Steam 142, 57–8, 90, 92, 175, 177, 185
+- Strike Suit Zero 56–7
+- Super Mario 27, 67
+- survival games 16
+
+- Sword of islam 139
+- Syndicate 128–9
+- tablets 90–1
+- Taliban Hands 151–2
+- Team Fortress 17–18
+- team work 50–63, 75
+- technical managers 95–6
+- technology 77–99
+- television 23–35, 68–9
+- Tennis for Two 20–2
+- TerraTech 177–8
+- Tetris 137, 150–2
+- The Terminator Other 151–2
+- third person games 39
+- Thomas Was Alone (TWA) 114–16
+- Thorne, Malsara 70–1
+- three-dimensional artists 54, 62–3, 112, 121–2, 151–2
+- time management 58
+- Tori, Will du 62–3
+- touch screen devices 28, 32–3, 91, 143, 166, 171
+- transferable skills 62–6, 68–9, 75
+- transmedia 32, 36, 98, 183, 190, 193, 197
+- Tree Fu Tom 68–9
+- T5 2015: Train Simulator 44–5
+- Twentieth century Europe 18–19
+- type/typography 85
+- uncanny valley 46
+- Unreal Engine 93, 94
+- user interfaces (UI) 84–7
+- Video Standards Council (VSC) 130–1
+- violence 128–30, 132–4, 137, 140–7
+- virtual reality 60–1, 62–3, 103, 106–13, 201
+- visual effects (VFX) programmers 55, 64–7
+- visual processing units (VPU) 97
+- Volume 114–16
+- walled gardens 165
+- Warhammer 18, 19, 44
+- Warshaw, Matthew 121–2
+- War on Terrorism 138
+- waterfall project 56–7, 59
+- web engines 93, 94
+- Wei Qi 15
+- Wii 105
+- Whitaker, Luke 117–19
+- Williams, Alex 136, 162–9
+- Wonder Woman 195
+- work for hire 59
+- World of Warcraft (WoW) 111–12
+- writers 52
+- Xbox 31, 185–6
+- zero player game 21, 201
+- Zombality 161
+
+## Picture Credits
+
+- 01. The Walking Dead Season 2 (2015) / Telltale Games © 2015 Telltale, Incorporated. All Rights Reserved.
+- 11. Minecraft: Ziggurat (2015) / © Tiet Meijer
+- 12. The Royal Game of Ur / © Trustees of the British Museum
+- 13. Senet Game / © Trustees of the British Museum
+- 14. Wei Qi Go Ban (2015) / © Tim Dixon, Pentangle Puzzles and Games
+- 15. Hnefatafl (2015) / © Wlodzimierz, Mariusz Wlodarczyk
+- 16. The Wonder Years (2014) / © 2015 Triumph Studios. All Rights Reserved.
+- 17. Libro de los Juegos / (creative commons)
+- 18. Space Marine Centurion Squad (2014) / © Wermion, Kudriavtsev Evgeniy
+- 19. The Castle Doctrine (2014) / Placed in the public domain by Jason Rohrer
+- 110. Dishonored / Copyright Computer Laboratory, University of Cambridge. Reproduced by permission.
+- 111. Tennis for Two / © MEGA Museum of Electronic Games & Art
+- 112. Pong / © Atari, Inc.
+- 113. Donkey Kong / © Nintendo
+- 114. Nintendo Game Boy / © Nintendo
+- 115. Mario Kart 8 / © Nintendo
+- 116. Sony PS4 / © courtesy of SONY Computer Entertainment Europe Limited
+- 117. Gone Home (2013) / The Fullbright Company, 2013
+- 118. Candy Crush Soda Saga (2015) / © 2014 King.com Ltd
+- 119. Candy Crush Soda Saga (2015) / © 2014 King.com Ltd
+- 120. Dota 2 (logo) (2015) / © Valve Corporation. All Rights Reserved.
+- 121. Twitch TV logo (2015) / © 2015 Twitch Interactive, Inc.
+- 122. A Slower Speed of Light (2014) / © 2015 MIT Game Lab
+- 123. A Slower Speed of Light (2014) / © 2015 MIT Game Lab
+- 124. Sokobond (2014) / Alan Hazelden, Harry Lee & Ryan Roth
+- 125. Hitman: Absolution (elite edition, 2014) / © 2015 IO-Interactive. All Rights Reserved.
+- 126. Monaco (2015) / © 2015 ustwo studio Ltd. All Rights Reserved
+- 127. Monument Valley (2015) / © 2015 ustwo studio Ltd. All Rights Reserved
+- 128. Elite Dangerous (2014) / Elite © 1984 David Braben & Ian Bell. Elite: Dangerous © 1984-2015 Frontier Developments Plc. All rights reserved: Elite, the Elite logo, the Elite Dangerous logo, Frontier and the Frontier logo are registered trademarks of Frontier Developments Plc. All rights reserved.
+- 129. TS 2015: Train Simulator / © 2015 RailSimulator.com Limited / A Dovetail Games. All Rights Reserved.
+- 21. Lumino City (2015) / All Images Copyright State of Play Games Ltd.
+- 22. Strike Suit Zero (2013) / Born Ready Games Ltd.
+- 23. Fractured Space (2015) / Edge Case Games Ltd.
+- 24. Hitman: Absolution (elite edition, 2014) / © 2015 IO-Interactive. All Rights Reserved.
+- 25. Hitman: Absolution (elite edition, 2014) / © 2015 IO-Interactive. All Rights Reserved.
+- 26. Tree Fu Tom (2013) / © BBC and Fremantle MMX. Tree Fu Tom trademarks are used under licence: BBC and Fremantle.
+- 27. The Shadowed Crow, (2014) / Karen Stanley
+- 31. Hi-end water Cooled CPU / © Chillblast 2014
+- 32. Tablet companion apps, Tom Clancy's The Division (2015) / 2014 Ubisoft Entertainment. All Rights Reserved.
+- 33. Oculus Rift Gear VR (2015) / © 2015 Oculus VR, LLC
+- 3.4. Nintendo NES gamepad / © Nintendo
+- 35. Atari 2600 joystick controller / © Atari, Inc.
+- 3.6. Saitek xS2 Flight Control System / © MAD CATZ INTERACTIVE, INC. All Rights Reserved.
+- 37. Microsoft Kinect sensor of the Microsoft Corporation
+- 3.8. Rock Band specialty controller (2007) / © 2011 Harmonix music Systems, Inc.
+- 3.9. Dance Central (2010) / © 2011 Harmonix music Systems, Inc.
+- 3.10. Elite Dangerous HUD Interface (2014) / Elite © 1984 David Braben & Ian Bell. Elite: Dangerous © 1984-2015 Frontier Developments Plc. All rights reserved. Elite, the Elite logo, the Elite Dangerous logo, Frontier and the Frontier logo are registered trademarks of Frontier Developments Plc. All Rights Reserved.
+- 3.11. Ouya console and controller / © Ouya
+- 3.12. Chillblast gaming PC / © Chillblast 2014
+- 3.13. Flight HOTAS (throttle and joystick) (codenamed Warthog)
+- 3.14. Nvidia Shield (portable) controller and screen (2014) / © Nvidia Corporation
+- 3.16. Crysis 3. Jungle Patrol (2013) / © 2015 Crytek GmbH. All Rights Reserved.
+- 3.17. Ryse: Son of Rome (2014) / © 2015 Crytek GmbH. All Rights Reserved.
+- 3.18. Assassin's Creed, point cloud data (2014) / © 2015 Crytek GmbH. All Rights Reserved.
+- 3.19. Virtual Attain™. Serious Games using CRYENGINE / © 2015 RealTime Immersive
+- 4.1. A light in Chorus (2015) / Copyright 2014–15 Elliot Johnson and Matthew Worshaw, Broken Fence Games Limited
+- 4.2. Original Letterbox, Cranmore Pool / Copyright Michael Leek
+- 4.3. Cranmore Pool, Cranmore Pool / Copyright Michael Leek
+- 4.4. Parallel Kingdom: Age of Ascension (2013) / © 2014 PerBlue, Inc. All Rights Reserved.
+- 4.5. Google Ingress portal key (2012) / Google's Niantic Labs
+- 4.6. Google Ingress game map (2012) / Google's Niantic Labs
+- 4.7. Google Ingress Intel map (2012) / Google's Niantic Labs
+- 4.8. Bike Tag / Bike Tag (Colour Keepers) by Time Bec, Julian Cole, Bang & Lee (originally commissioned by The Playable City)
+- 4.9. Sony PS Vita AR Game FuZAR™ (2014) / Courtesy of SONY Computer Entertainment Europe Limited
+- 4.10. Sony PS Vita AR Play (2012) / Courtesy of SONY Computer Entertainment Limited
+- 4.11. Temera as Ziggs – explosive expert / © Matthew Price
+- 4.12. League of Life / © 2015 Linden Research, Inc. All Rights Reserved.
+- 4.13. Hx arpeggio (2008) / © Adam Bartholl All Rights Reserved. Courtesy DAM Gallery and XPO Gallery.
+- 4.14. Dust map (2011) / © Adam Bartholl. All Rights Reserved. Courtesy DAM Gallery and XPO Gallery.
+- 4.15. Dust: Crate installation, Sherbrooke Canada (2013) / © Adam Bartholl. All Rights Reserved. Courtesy DAM Gallery and XPO Gallery.

@@ -1,0 +1,11 @@
+![](bbox=[0.025, 0.035, 0.565, 0.275])
+
+3.17 - 3.18 Ryse: Son of Rome Point cloud data—data represented by a set of points within a coordinated system i.e. a 3D environment—can be utilized in real-time animation effects. Here the data from the ship’s sail is used to viscerally realize its destruction mid-combat.
+
+![](bbox=[0.025, 0.285, 0.565, 0.535])
+
+How would you describe the relationship between the games and the engine? What comes first, the technological breakthrough, or the implementation, or is it driven by a new narrative seeking to do something innovative? The relationship between game and engine can work in two ways. Firstly, developments in the engine are often driven by the needs of a particular project. This means you would usually see things developed in our internal games before anybody else gets hold of them. Secondly, we also have quite a few people who are on pure research (R&D—research and development), looking at issues like how we can better develop a shelling solution or an anti-aliasing solution. Also, we look at the technical rendering side, as we work quite closely with the leading hardware manufacturers: Microsoft on the DirectX side and also on the Sony panels. To some degree we can drive what the need is, and also try to be there when it’s available.
+
+How many people do you have in that continuous role of R&D? Is it always in flux, what size is the team? It is in constant flux. I would say that the average team has eight people, but it depends to some extent on what stage a project is at. When we come to the end of a project, as almost every developer does, we’ll redeploy people and put them onto other projects for those final tweaks or optimizations. So, it can change at that point.
+
+We have seen the release of the Xbox One and PS4. The PC market is always pushing forward and its technical development is far more fluid than the consoles and the hardware within them. How easy is it to work across platforms and what are the challenges or issues you face? The way our engine is designed, especially with regard to the current generational requirements, there is not that much difference. The changes that were necessary have actually improved the PC version. By the time you have a powerful graphics card, you also have a powerful CPU (central processing unit). On the new consoles, the balance is
