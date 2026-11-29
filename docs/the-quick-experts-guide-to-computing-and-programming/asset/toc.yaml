@@ -1,0 +1,86 @@
+level_changes:
+- line: 345
+  before: 2
+  after: 1
+- line: 353
+  before: 2
+  after: 1
+- line: 417
+  before: 2
+  after: 1
+- line: 465
+  before: 2
+  after: 1
+- line: 467
+  before: 3
+  after: 2
+- line: 633
+  before: 2
+  after: 1
+- line: 635
+  before: 3
+  after: 2
+- line: 852
+  before: 2
+  after: 3
+- line: 873
+  before: 2
+  after: 1
+- line: 877
+  before: 3
+  after: 2
+- line: 881
+  before: 3
+  after: 2
+- line: 907
+  before: 3
+  after: 2
+- line: 963
+  before: 3
+  after: 2
+- line: 967
+  before: 3
+  after: 2
+- line: 976
+  before: 3
+  after: 2
+- line: 990
+  before: 3
+  after: 2
+- line: 1079
+  before: 3
+  after: 1
+- line: 1085
+  before: 2
+  after: 1
+- line: 1105
+  before: 3
+  after: 2
+- line: 1111
+  before: 3
+  after: 2
+- line: 1125
+  before: 3
+  after: 2
+- line: 1158
+  before: 2
+  after: 1
+- line: 1205
+  before: 2
+  after: 1
+- line: 1265
+  before: 2
+  after: 1
+text_changes:
+- line: 417
+  before: 第4章
+  after: 第 4 章
+- line: 467
+  before: Python中的转义字符
+  after: Python 中的转义字符
+- line: 826
+  before: '*DIY 达人*'
+  after: DIY 达人
+- line: 1085
+  before: 第 6 章
+  after: 第 7 章
