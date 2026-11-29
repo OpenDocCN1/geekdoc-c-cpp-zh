@@ -2376,6 +2376,7 @@
 +   [Unity 游戏教程：使用 C# 从零开始制作 4 个完整的 Unity 游戏，第 3 版](docs/unity-games-by-tutorials-make-4-complete-unity-games-from-sc/README.md)
 +   [通用代数：基础与选题 (Chapman & Hall 纯数学与应用数学系列)](docs/universal-algebra-fundamentals-and-selected-topics-chapman-h/README.md)
 +   [Unix 编程：班加罗尔大学（BCA，第四学期）](docs/unix-programming-bangalore-university-bca-semester-iv/README.md)
++   [Unreal Engine C++ 终极开发者指南：通过创建完整动作游戏学习 C++ 和 Unreal Engine](docs/unreal-engine-c-the-ultimate-developers-handbook-learn-c-and/README.md)
 +   [加拿大电力系统低碳转型的环境影响揭示：多区域随机优化驱动的投入产出模型](docs/unveiling-environmental-implications-of-canadian-electricity/README.md)
 +   [Windows 和 Macintosh 的 JMP Student Edition 使用指南：JMP Student Edition 统计用户指南](docs/using-jmp-student-edition-for-windows-and-macintosh-the-user/README.md)
 +   [可行性泵中使用多参考向量与目标缩放的使用指南](docs/using-multiple-reference-vectors-and-objective-scaling-in-th/README.md)

@@ -1,0 +1,11 @@
+can hover over an individual arrow and click and drag to move the object in that particular direction. For example, if you click and drag while selecting the green arrow, the object will only move back and forth in the Y direction. If you look toward the center of the gizmo, lines protrude from the arrows to form squares which connect each pair of arrows. The square formed between the red and green arrows can be hovered over, resulting in both the red and the green arrows to highlight simultaneously. Clicking and dragging when this happens results in moving the object in both the X and Y directions at the same time. The object will move around in the world, but its elevation, or Z coordinate, will not change. While moving the object, you can glance over at its Location values in the Details panel and see its X and Y coordinate values changing but its Z coordinate will remain unchanged. You can use these squares at the center of the Translation Gizmo to select any pair of coordinate axes.
+
+If snapping is enabled, you will be moving the object around in the world by discrete increments. You can tell if snapping is enabled if the snapping icon for that object manipulation mode is highlighted at the top-right of the Viewport . It is usually best practice to keep snapping enabled. If you need very granular movement, lower the snapping value to 1 cm.
+
+![](bbox=[0.213, 0.573, 0.783, 0.663])
+
+# Figure 1.12: Enabling Snapping
+
+Next to each snap icon for each mode is a number icon with a dropdown arrow. For translation, this number signifies how many units the object will translate through space with each snapping increment. These are in Unreal units which are centimeters by default. For rotation, these values are in degrees, and for scale, these values represent a fraction of the original scale (i.e. scaling an object by 0.5 results in the object being half as big as its original size).
+
+The right-most icon at the top-right of the Viewport adjusts the camera speed. Raising this value will result in more rapid movement

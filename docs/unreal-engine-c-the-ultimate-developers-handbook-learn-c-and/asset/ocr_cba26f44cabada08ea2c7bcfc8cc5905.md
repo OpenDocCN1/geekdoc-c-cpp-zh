@@ -1,0 +1,11 @@
+Next we create a pointer variable called A_ptr . The data type for this variable is A* , which we refer to as“ A -star” or “ pointer to A .” To declare a variable of pointer type, you simply use the type with an asterisk ( * ) appended to it. We initialized this pointer variable with the address of a , using the address-of operator ( & ). We look at the value of this address by simply using cout and printing A_ptr to the screen.
+
+Next, we **dereference** the pointer using the dereference operator ( * ). Whenever this operator is placed directly before a pointer, the pointer is **dereferenced**. This means the variable in that memory address is accessed. Once dereferenced, we can call functions on the `a` object, which we do when we call `F` with the dot operator. We had to place parentheses around the dereferenced pointer first, because the dot operator takes precedence over the dereference operator. This means the compiler will attempt to apply the dot operator to `A_ptr` first before applying the dereference operator. By placing parentheses around `*A_ptr` , we ensure that the dereference takes place first (operations inside parentheses are always carried out first), then the dot operator is applied.
+
+Since dereferencing a pointer with the ( * ) operator requires that we place parentheses, the syntax looks a bit ugly. Since pointer dereferencing is so common, a more attractive way to access variables and functions in this way was created, and is known as **arrow notation** . We use arrow notation to access `SetIntData` , `SetFloatData` , and `PrintData` . A more attractive alternative for an operation in a programming language is known as **syntactic sugar** .
+
+Finally, we create a new pointer of type `A*` called `a_dyn` . Next, we create a new `A` object using the `new` keyword, and choose to construct it using the second constructor override, passing in initial values for `int_data` and `float_data` . Wait a minute, what’s this new keyword? And why did we use the `delete` keyword two lines later?
+
+# The new and delete Keywords
+
+In C++, there are two types of memory: memory on the **stack** and memory on the **heap** .

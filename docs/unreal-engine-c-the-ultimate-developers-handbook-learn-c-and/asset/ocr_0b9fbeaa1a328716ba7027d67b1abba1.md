@@ -1,0 +1,9 @@
+an FString called ActorName , then get the array element and access the hit Actor . We call the Actor function GetName to get that Actor 's name , and we store it in ActorName . We then use one of our debug macros we created earlier , printf_k . We supply a key , for which we use i , the current index for the array element. Then we provide a formatted string , using the escape sequence %d , to provide an integer , and %s , to provide a string. The integer is the array index , and the string is the FString ActorName , using the * overload , which returns a string of characters , which is what printf_k needs. The result will be that the hit Actor 's name will be printed to the screen. Press Play and have the Character face the cubes from the side of the cube set to ignore the Visibility Trace Channel.
+
+![](bbox=[0.17, 0.37, 0.83, 0.62])
+
+# Figure 10.18: Tracing Through Objects
+
+We see that the first element in the array , with index 0 , was a failed hit. This is because the line trace is first hitting the cube set to ignore the Visibility Trace Channel. Then , we see that we get an Actor 's name printed , Shape_Cube2_2 ( yours might be named differently). This is because the trace continued casting until it found something to hit (within the length of the line defined by Start and End ). Now we see the usefulness of the LineTraceMultiByChannel function! We can detect whether or not failed hits have occurred , and can continue casting through objects until a successful hit was achieved.
+
+There exist similar functions which trace for Object Types rather than Trace Channels. These can be found in the Unreal Engine

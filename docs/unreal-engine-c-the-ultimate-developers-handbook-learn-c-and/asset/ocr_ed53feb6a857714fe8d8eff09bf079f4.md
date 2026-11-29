@@ -1,0 +1,9 @@
+programming gameplay, you must know whether the changes you are applying to objects in code are relative to the world or to the objects themselves. Now that you understand changes to objects in the world, it's time to explore coordinate systems, how they work, and how vectors can be useful tools that describe geometrically significant attributes such as position in space.
+
+# Coordinate Systems and Vectors
+
+So what exactly do we mean when we say things like “Coordinate Axis/Axes?” What is a coordinate system anyway? Game developers work extensively in 2D and 3D space and consequently must understand how to organize objects geometrically. We will now go into detail about coordinate systems and how they allow us to organize objects in the world and quantify their locations. We will also explore the concept of vectors and how they can be used as tools to quantify phenomena that have a direction and magnitude, as well as describe positions in a coordinate system.
+
+# Coordinates
+
+Imagine yourself floating in space. Where you are, imagine a dot between your feet, and it’s labeled with the number 0. Now begin to float straight forward. You leave the dot labeled 0 behind to remain at its original location. That dot shows you where you started. Between your feet, you have your own dot with its own label. This label shows you how far away you have traveled from the dot labeled 0. When you reach 1 unit away (we can use feet, meters, or any other unit we like... let’s use feet for now), the dot between your feet shows a 1. The dot where you started still shows its 0. Let’s give the dot with the 0 its own name. Since this dot is where we originated from, we’ll call it the origin.
