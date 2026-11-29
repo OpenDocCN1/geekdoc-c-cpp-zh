@@ -1,0 +1,11 @@
+prefer codes or text. I suspect designers would prefer text because then the level is self-documenting (and I agree with the benefit of that!). The bottom line is, the game engine needs to know what to look for, so whatever you use as an identifier flag, just be consistent. I'm going to use ENTRY for the player's spawn point.
+
+Now, speaking of the exit tile, do we really need one? Not really. There is already a portal system built into the game, and it works well. So, to exit a level, you might still show the player a ladder going down but just set that tile to a portal. Now, regarding the portal X,Y fields, those will not be needed, just the filename. Why? Because the player spawn (ENTRY) will kick in as soon as a level is loaded. It is definitely reasonable to load a level and use those X,Y values to start the player at a specific location if your game would use such a feature.
+
+# **Positioning the Player**
+
+Now let's write some code to position the player. This means the level must be loaded before the player is positioned. So, we'll keep the existing player (Hero) creation code in place, but then make sure to set the player's position after loading the level and retrieving the “ENTRY” tile.
+
+What I mean by player is actually the scroll position, not the location of the hero sprite on the screen. The sprite stays near the center of the screen most of the time, while the level scrolls underneath like a background. It's the scroll position that must be set, with the player sprite over the top of that specific tile.
+
+I just thought of something. What if there's no player spawn flag anywhere in the level? What will happen to the player then? There are walls all through the dungeon levels so it will not do to just pick a fixed position or random location. What about just looking for a non-collidable tile and positioning the player there? No, I don't like accounting for conditions that should be assumed. We decide that our game will use a certain tile data flag to represent the player's spawn location, and if that is missing then the game needs to quit with an error message, just as if a sprite file is missing. Either way, it's up to you, but I'm going to opt for the error approach. But, it would be helpful to at least explain in the error message what is missing so a designer who is testing their level can easily fix it.

@@ -1,0 +1,7 @@
+![](bbox=[0.106, 0.096, 0.803, 0.467])
+
+Figure 6.7 Enabling the Show Tile #’s toggle causes the tile ID to be shown over every tile.
+
+filename prompt; it just saves the palette to the file tilemap.bmp, which is shown in Figure 6.9. This is usually the type of bitmap you would want to use in a game, where the tiles are arranged in the same order that they appear in the editor but with dimensions that are more friendly to game engines and graphics SDKs (some of which, like Direct3D, have a hard time using odd-shaped bitmaps, depending on the video card installed in the PC).
+
+The second option, Export Palette Bitmap, performs a similar service to the first option, but is used more for customizing the level editor than for exporting the palette for use in a game. The result is an image that looks exactly like the palette in the editor, which is what you see in the scrolling panel. If you want to add or change the tiles used in the editor, then you can modify this bitmap and import it back into the PictureBox control used by the editor for the palette (its name is picPalette). To replace the image, open the Properties window for the picPalette control and select a new image using the Image property, as shown in Figure 6.11.
