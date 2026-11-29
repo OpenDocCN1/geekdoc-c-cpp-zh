@@ -1,0 +1,12 @@
+# Forward
+
+Another book about C++ programming? Do we really need another book about C++ programming? Aren’t there enough books about C++ programming? Well as a long time programmer, I personally think there can never be enough books about C++ programming. In fact, I believe our poor performance in teaching novices how to program supports this notion. We have lots of books but how is it that we fail so miserably when we try to teach programming?
+
+One problem is that the institutions that teach programming have not changed their basic teaching approach in years. They certainly have not paid much attention to the data about teaching programming and in not paying attention they have missed some of the problems induced by the way we teach people to program. So, yes, one more book about programming.
+
+Another important aspect of the way that we program is that most of the people teaching others to program have not done a substantial amount of programming themselves.” This means they are teaching with a deficit before they even begin to teach programming. It cannot be assumed that a person teaching you to program actually KNOWS how to program and has done any substantial amount of programming. The author, for example, has over 40 years of programming experience. Few teachers, teaching programming in the university have anywhere near that much experience.
+
+Most of us “old heads” who learned to program in the day when computers were not so ubiquitous had to take a different approach to programming a computer. We had to somehow become the computer. We had to imagine that we were following the instruction in a computer program and that we could see what was happening in the program. That may sound as if it would be impossible; to imagine what a program does as it is running in this seemingly ultra-complex machine. The truth is that the complexity of the machine has nothing to do with learning to program. Because we are human beings and because WE invented programming languages so we could write programs we should be able to follow the instructions in a program in order to understand what the computer is doing. Unfortunately, this particular bit is missing from most classes in programming and
+
+* If the reader will be teaching programming it is suggested that they take a look at and obtain a copy of “Teaching Programming,” a new book by this author scheduled to be released in 2017.
+† Although we might want to revisit some of their experience through their braggadocio.

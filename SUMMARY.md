@@ -2343,6 +2343,7 @@
 +   [复杂度类理论](docs/theory-of-complexity-classes/README.md)
 +   [C++ 编程理论、实践与技术](docs/theory-practice-and-techniques-in-programming-with-c/README.md)
 +   [像程序员一样思考：创意问题解决入门指南](docs/think-like-a-programmer-an-introduction-to-creative-problem-/README.md)
++   [C++ 编程思想 第1部分](docs/thinking-c-part-i/README.md)
 +   [这土地是我们的土地：移民宣言](docs/this-land-is-our-land-an-immigrants-manifesto/README.md)
 +   [永恒之旅：穿越世界传奇之地的旅行](docs/timeless-journeys-travels-to-the-worlds-legendary-places/README.md)
 +   [C++ 入门指南](docs/tour-of-c-a/README.md)
