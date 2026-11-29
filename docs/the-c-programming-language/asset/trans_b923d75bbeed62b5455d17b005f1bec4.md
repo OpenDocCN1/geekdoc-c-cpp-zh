@@ -1,0 +1,442 @@
+
+
+引用 190
+
+## M
+
+- m_m 对比 823
+- ->m_shared_ptr 992
+- ->m_vs 823
+- 马基雅维利，尼科洛 448
+- 机器、语言与 9
+- 宏 336
+  - 替代方案 338
+  - 与 C 的区别 1275
+  - 预定义 870
+  - 模板与 750
+- magnitude_ratio、SI 1018
+- main() 39, 252, 441, 443
+  - 与初始化 442
+  - 参数 253
+  - argv argc 253
+  - 与异常 98
+- 维护者 437
+- make_error_code() 875
+- make_exception_ptr() 870
+- make_heap() 948
+- make_move_iterator() 964
+- make_pair() 127
+- make_pair、pair 984
+- make_ready_at_exit()、packaged_task 1238
+- make_shared()、shared_ptr 992
+- make_signed 1024
+- make_tuple() 127, 808
+- make_unique() 985
+- make_unique()、tuple 985
+- make_unsigned 1024
+- 管理、资源 13, 76, 112
+- 管理器对象 280
+- 尾数、大小 1161
+- 手册
+  - 重载解析 330
+  - 教程与 3
+- map 100, 909
+  - [ ] 910
+  - at() 910
+  - 构造函数 910
+  - emplace() 910
+  - emplace_hint() 910
+  - find() 910
+  - insert() 910
+  - key_comp() 910
+  - lower_bound() 910
+  - operator[] 893, 910
+  - 有序 886
+  - 表示 889
+  - 下标 910
+  - upper_bound() 910
+  - value_comp() 910
+- <map> 863
+- mapped_type、值 100
+- mapped_type 896
+- mapping_error_code 879
+- map_reduce 1249
+- 玛丽安 153
+- mark_count()、regex 1057
+- 掩码、字符 1142
+- 匹配
+  - $& 1061
+  - (? lazy 1056
+  - 标志 1062
+  - 贪婪 1053, 1056
+  - 惰性 1053, 1056
+- match_any 1062
+- match_continuous 1062
+- 匹配与子匹配 1060
+- match_flag_type、regex_constants 1062
+- match_not_bol 1062
+- match_not_bow 1062
+- match_not_eol 1062
+- match_not_eow 1062
+- match_not_null 1062
+- match_prev_avail 1062
+- match_results 1059
+  - == 1060
+  - [] 1060
+  - = 1060
+  - begin() 1060
+  - cbegin() 1060
+  - cend() 1060
+  - 构造函数 1060
+  - 析构函数 1060
+  - empty() 1060
+  - end() 1060
+  - get_allocator() 1060
+  - length() 1060
+  - max_size() 1060
+  - position() 1060
+  - prefix() 1060
+  - ready() 1060
+  - size() 1060
+  - str() 1060
+  - 下标 1060
+  - suffix() 1060
+  - swap() 1060
+- 数学的
+  - 函数 128
+  - 函数、标准 1163
+  - 函数、valarray 1170
+  - 函数、vector 1170
+  - 特殊函数 1164
+- <math.h> 865, 1163
+- Matrix 846
+  - {} 832
+  - [] 833
+  - * 837–839
+  - + 836–837
+  - += 836
+  - () 833, 846
+  - = 832
+  - {} 初始化 843
+  - 访问 846
+  - 与常量 682
+  - apply() 837, 846
+  - 算术 836
+  - column() 833, 846
+  - 示例 827
+  - 高斯消元 850
+  - 实现 840
+  - 线性方程 849
+  - 主元 851
+  - 要求 830
+  - row() 833, 846
+  - slice() 833, 841, 846
+  - 下标 833
+  - 模板 831
+  - 用途 828
+  - 零维 848
+- Matrix_ref 示例 842
+- Max Munch 258
+- max() 950, 1161
+  - duration 1012
+  - time_point 1014
+  - valarray 1169
+- maxbucket_count()、unordered_map 920
+- max_element() 950
+- max_exponent 1161
+- max_exponent10 1161
+- max_length()、codecvt 1148
+- max_load_factor()、unordered_map 919
+- max_size()、allocator 997
+- max_size() 997
+  - 容器 898
+  - match_results 1060
+- max_size()、string 1040
+- mbstate_t 1124
+  - state_type 1035
+- 含义
+  - C++ 23
+  - 预定义运算符 531
+  - 默认操作 519
+- 机制、抽象 5
+- 兆 1018
+- 成员
+  - ->*、指向 607
+  - ::*、指向 607
+  - .*、指向 607
+  - 访问 466
+  - 访问 48
+  - 访问运算符 202
+  - 访问运算符 -> 202
+  - 别名、模板 676
+  - 与非成员运算符 535
+  - 赋值必须是 531
+  - 类 48
+  - 类 469
+  - 类模板 675
+  - const 506
+  - 转换 676
+  - 类的构造函数 500
+  - 析构函数、基类与 486
+  - enum 506
+  - 与异常 357
+  - 友元与 532, 574
+  - 函数 451, 473
+  - 函数、const 461
+  - 函数、内联 460
+  - 函数、指向 607
+  - 函数、静态 467, 571
+  - 函数、模板 676
+  - 初始化、默认 501
+  - 初始化、与异常 371
+  - 初始化、顺序 501
+  - 初始化、引用 495
+  - 初始化、静态 506
+  - 初始化器 500–501
+  - 初始化器、类内 459
+  - 初始化器、lambda 296
+  - 名称、lambda 与 296
+  - nullptr、指向 607
+  - 基类的、私有 581
+  - 派生类的 581
+  - operator delete() 557
+  - operator() 必须是 531
+  - operator-> 必须是 531
+  - operator[] 必须是 531
+  - operator= 必须是 557
+  - operator new() 557
+  - 指向 607, 609
+  - 私有类 453
+  - 受保护 603–604
+  - 公有类 453
+  - 静态 467, 557
+  - struct 202
+  - 模板 670
+  - 模板默认 675
+  - 模板静态 676
+  - 模板模板 678
+  - 类型 469
+  - 类型、模板 677
+  - typedef、模板 676
+  - 类型、容器 896
+  - union 215
+  - using 与 593
+  - using、模板 676
+  - void *、指向 607
+- 逐成员
+  - 复制 453, 482, 519
+  - 默认 519
+  - 初始化 489
+  - 移动 519
+- memory() 210
+- mem_fn() 969
+- mem_fun、已弃用 967
+- mem_fun_ref()、已弃用 967
+- 内存
+  - 访问时间 1195
+  - 缓冲区 1005
+  - 缓存 1193
+  - 动态 277
+  - 位置 1193
+  - 管理、用户定义示例 561
+  - 模型 1193
+  - 模型、宽松 1199
+  - 顺序 1195
+  - 表示 379
+  - 未初始化 1005
+- <memory> 112, 863, 1005
+  - unique_ptr 987
+- memory_order 1199
+- merge() 946
+  - list 907
+- mersenne_twister_engine 1183
+- 消息
+  - 目录 1149
+  - 区域设置敏感 1149
+  - 队列 922
+- message() 1149
+  - error_category 877
+  - error_code 875
+- messages
+  - close() 1150
+  - facet 1150
+  - get() 1150
+  - open() 1150
+- messages_base 1149
+- 元编程 779
+  - 与编程 781
+  - 模板 779
+  - 何时使用 794
+- 方法 586
+- 微 1088
+- 微秒、duration 1012
+- 毫 1018
+- 毫秒、duration 1012
+- min() 950, 1161
+  - duration 1012
+  - time_point 1014
+  - valarray 1169
+- min_element() 950
+- min_exponent 1161
+- min_exponent10 1161
+- minmax() 950
+- minmax_element() 950
+- mismatch() 1184
+- 减 - 966
+- 分钟、duration 1012
+- 混合模式算术 525
+- 混入 639
+- MKS 单位 819
+- 模型、内存 1193
+- modf() 1163
+- 可修改左值 165
+- 修改 locale 1118
+- 修改算法 935
+- 模 57, 589, 587
+  - 缺乏 583
+- 模式与接口 399
+- 模运算符 % 40
+- 模 % 966
+- 货币
+  - 金额、格式 1134–1135
+  - 金额、输入 1138
+  - 金额、输出 1137
+  - 金额、标点 1135
+  - 货币格式 1137
+- Money 示例 1134
+- money_base 1135
+- money_get
+  - 与 >> 1139
+  - facet 1138
+  - get() 1138
+- moneypunct
+  - curr_symbol() 1136
+  - decimal_point() 1136
+  - facet 1135
+- money_put、frac_digits() 1135
+- moneypunct
+  - grouping() 1136
+  - negative_sign() 1136
+  - neg_format() 1136
+  - pattern 1136
+  - pos_format() 1136
+  - thousands_sep() 1136
+- money_put
+  - 与 << 1138
+  - facet 1137
+  - put() 1138
+- 可移动 166
+- Movable 716
+- 移动 75, 514
+  - 与抛出 507
+  - 赋值 75, 482, 515
+  - 通过复制 516
+  - 通过 *swap()* 515
+  - 构造函数 75, 482, 515
+  - 复制与 507
+  - 迭代器 964
+  - 逐成员 519
+  - 内置类型的 516
+  - *swap()* 与 *move()* 75, 195, 516, 936, 1028
+  - char_traits 1035
+  - static_cast 与 194
+  - *swap()* 与 516
+- move_backward() 936
+- 已移动状态 507
+- *move_if_noexcept()* 1028
+- *mt19937* 1184
+- *mt19937_64* 1184
+- 勉强应付 347
+- 多参数概念 714
+- 多字节字符编码 1146
+- 多维
+  - 数组 1172, 1175
+  - 数组、传递 185
+- 多级
+  - 错误处理 350
+  - 编程 779
+- *multi_prop* 操作 893
+- multimap 有序 886
+- 多个
+  - 参数、重载解析 329
+  - 头文件 435
+  - 实现类 624
+  - 继承 24, 583, 624
+  - 继承、访问控制与 606
+  - 继承歧义解析 627
+  - 实例化 744
+  - 接口 624
+  - 锁 1228
+  - 实例化点 752
+- multiplies * 966
+- 乘法运算符 * 40
+- *multi_set* 操作 893
+- multiset 有序 886
+- 必须包含、标准头文件 866
+- 可变性 461
+  - 通过缩进 463
+- 可变 463
+  - lambda 296
+- 互斥量
+  - 获取 1220
+  - 与条件变量 1219
+  - 释放 1220
+- *mutex* 117
+  - 与死锁 1223
+  - 与 *recursive_mutex* 1221
+  - 构造函数 1221
+  - 析构函数 1221
+  - 错误 1223
+  - lock() 1221
+  - native_handle() 1221
+  - 抛出 *system_error* 868
+  - *try_lock()* 1221
+  - unlock() 1221
+- *mutex*、unique_lock 117, 865
+- 相互引用 571
+- *My_messages* 示例 1150
+- *My_money_Io* 示例 1137
+- *My_punct* 示例 1129
+
+## N
+
+- \n 39
+- %*n 格式 1256
+- \n、*newline* 143
+- *arith* error_code 875
+- 裸
+  - delete 64
+  - new 64
+- 名称 155
+  - 绑定 746
+  - 绑定、*template* 745
+  - 选择时的字符 155
+  - 类 390
+  - 声明、*struct* 205
+  - 依赖 746
+  - 消歧 205
+  - 隐藏 157
+  - 长度 155
+  - 定位 1114–1115
+  - 长 *namespace* 406
+  - 查找错误 674
+  - 查找、*namespace* 395, 533
+  - *namespace* 限定 392
+  - 模板的、*template* 与 748
+  - 类型的、*typename* 与 747
+  - 限定 589
+  - 遮蔽 158
+  - 短 *namespace* 406
+  - 字符串、*locale* 1116
+  - *template* 与依赖 748
+  - *template* 参数局部 748
+  - *typename* 与依赖 747
+- *name()* error_category 877
+- 命名
+  - 转换 301
+  - lambda 297
+- 名称
+  - 函数参数 308
+  - 保留 155
+- 命名空间
+

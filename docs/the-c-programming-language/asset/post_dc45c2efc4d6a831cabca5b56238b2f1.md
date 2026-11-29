@@ -1,0 +1,332 @@
+
+## Index
+
+- data
+  - abstraction 11
+  - member, template 675
+  - race 115, 1197
+  - race, avoiding 1197
+  - race, initialization and 443
+  - race, static variable 314
+- data struct 454
+- data[]
+  - array 976
+  - string 1041
+- Date example 470
+- __DATE__ 340
+- DBL_MIN_EXP 1162
+- d(count), duration 1010
+- D&E 10, 22
+- deadlock 118
+  - in order 1223
+  - deadlock array 281
+- deallocate()
+  - allocator 997
+    - allocator_traits 998
+- deallocation 63
+  - allocation and 277, 556
+  - debugging 454
+- obca 1018
+- decay 1023
+  - array 1023
+  - general 145
+- decimal_point() 1129
+  - moneypunct 1136
+- declaration 40, 151, 153
+  - and definition, difference from C 1275
+  - and definition, namespace member 400
+  - class 454
+  - enum class 221
+  - function 305, 307
+  - in case 232
+  - in condition 232
+  - in for statement 235
+  - interface 51
+  - on branch 229
+  - point of 158
+  - statement 227
+  - struct name 205
+- using 393
+  - declarations, keeping consistent 424
+- declarator operator 46, 154
+- decltype 165
+  - auto 163
+- decimal 1027
+- decrement
+  - increment and 554
+  - operator-- 42, 276
+- deducing template argument 685, 687
+- deduction
+  - reference 688
+    - rvalue-reference 688
+- deep copy 511
+- default
+  - argument 324
+  - argument value, example of 457
+  - comparison 891
+  - constructor 61, 493
+  - constructor and copy 509
+  - initialization 161
+  - initialization union 216
+  - initializer 159
+  - member initialization 501
+  - memberwise 519
+  - operation, choosing 523
+  - operation, generate 517
+  - operation, invariant and 520
+  - operation, using 520
+  - operator, meaning of 519
+  - template argument 728
+  - underlying type 219, 223
+  - value 473, 490
+  - value, choice of 495
+- default 231, 244
+  - = 518, 524
+- default_error_condition() 877
+  - error_category 877
+- default_random_engine 1183
+- defer_lock 1227, 1229
+- #define 336
+- define a template 669
+- definition 152
+  - check, template 717
+  - class 454
+  - conditional 795-296
+  - context of template 746
+  - difference from C declaration and 1275
+  - function 307
+  - implementation 51
+  - in-class 460
+  - namespace member declaration and 400
+  - of constant, in-class 506
+  - of virtual function 586
+  - point of 204, 748
+  - using directive and 408
+- degree of exception safety 375
+- deleted
+  - checking, ::type 784
+  - type checking 784
+- Delayed 785
+- delays, shared_ptr 991
+- delegating constructor 502-503
+- delegation 554
+- delete element from sequence 938
+- delete
+  - = 524
+  - a function 524
+  - an operation 77
+  - and operator delete() 556
+  - conversion 524
+  - destructor and 488
+  - double 279
+  - free-store allocation 525
+  - make 64
+  - narrow 285
+  - nullptr 279
+  - operator 63, 277
+  - placement 283
+  - premature 279
+  - stack allocation 525
+  - vs. missing = 525
+- delete[], operator 282
+- delete() 282
+  - nullptr 282
+- delete[] operator 282
+- deleter 987
+- denorm_min() 1161
+- dependency
+  - hardware 136
+  - on template argument 746
+- dependent
+  - name 746
+  - name, template and 748
+  - name, typename and 747
+- deprecated
+  - auto_ptr 1270
+  - bind1st() 967
+  - C-style cast 1271
+  - exception specification 1270
+  - feature 1270
+  - mem_fun() 967
+  - mem_fun_ref() 967
+- deque
+  - double-ended queue 886
+  - operation 893
+- <deque> 863
+- dereference operator -> 552
+- dereferencing operator * 172
+- derivation, overloading and 693
+- derived
+  - class 578
+  - class 579
+  - class, base and 66
+  - class, member of 581
+  - to base conversion 580
+- design
+  - abstract class and 617
+  - aims, C++ 12
+  - class hierarchy 613
+  - criteria, locate 1111
+  - critique 616, 622
+  - ideals 10
+  - of [] 562
+  - of access operator 562
+  - of C++ 9
+  - questions, class 523
+  - standard library 860-861
+- destroy()
+  - allocator 997
+  - array, of traits 998
+- destruction
+  - explicit 487
+  - order 487
+  - top-down 486
+- destructive read 194
+- destructor 63, 482
+  - 63, 485
+  - abstract class 598
+  - and copy 486
+  - and delete 488
+  - and pin(), thread 1215
+  - and resource 485
+  - and scope 488
+  - and throw 354
+  - atexit() and 444
+  - base and member 486
+  - call of 487
+  - conditional 1231
+  - constructor and 24, 483, 485, 500, 582
+  - container 896
+  - exception and 356
+  - explicit call of 285
+  - future 1241
+  - match_results 1060
+  - mutex 1221
+  - packaged_task 1238
+  - pair 983
+  - promise 1237
+  - RAII constructor 486
+  - shared_ptr 992
+  - string 1039
+  - thread 1210, 1213
+  - timed_mutex 1224
+  - tuple 985
+  - unique_lock 1227
+  - unique_ptr 987
+  - virtual 70, 486, 598, 619
+  - weak_ptr 994
+- detach(), thread 1210, 1215
+- diagnostics 864
+- dictionary - see map
+- difference
+  - from C 1271
+  - from C argument type 1274
+  - from C array initializer 1276
+  - from C const linkage 1276
+  - from C declaration and definition 1275
+  - from C `enum` 1275
+  - from C `function` `call` 1274
+  - from C `function` definition 1274
+  - from C `initialization` `and` `goto` 1276
+  - from C `int` `implicit` 1277
+  - from C `jump` `past` `initialization` 1276
+  - from C `macro` 1275
+  - from C `sizeof` 1273
+  - from C `struct` `name` 1276
+  - from C `struct` `scope` 1273, 1276
+  - from C `void` `as` `assignment` 1275
+  - silent 1273
+  - difference, type 896
+  - allocator_traits 998
+  - iterator_traits 957
+  - of pointer 788
+- digit
+  - 0, octal 144
+  - 0X, hexadecimal 144
+  - [[::digit]] 1054
+  - digit, regex 1054
+  - [[::digit]], digit 1054
+  - digits 1161
+  - digits10 1161
+- direct
+  - initialization, initializer_list and 498
+  - directed acyclic graph 583
+  - directive, template instantiation 744
+- disambiguation
+  - []-list constructor 496
+  - name 205
+- discard_block_engine 1184
+- discovering a concept 704
+- discrete_distribution 1188
+- discriminated_union 217
+- distance(), iterator 957
+- distribution, random 129
+- distributions
+  - Bernoulli 1187
+  - normal 1188
+  - Poisson 1187
+  - sampling 1188
+  - uniform 1186
+- div() 1164
+- <=castlib> 865
+- divide operator / 40
+- divides / 966
+- div_t 1164
+- do statement 236, 250
+- do_compare(), collate 1126
+- do_hash(), collate 1126
+- domain error 1163
+- dominance 638
+- dot product 1179
+- do_transform(), collate 1126
+- double
+  - delete 279
+  - quote " 176
+  - quote ' 143
+  - double 40, 146
+  - sizeof 150
+- doubly checked locking 1203
+- doubly-ended queue, deque 886
+- doubly-linked list 886
+- do/undo 483
+- duck typing 700
+- duration 123
+  - %= 1011
+  - % 1012
+  - < 1012
+  - <= 1012
+  - *= 1011
+  - / 1012
+  - ++ 1011
+  - > 1012
+  - /= 1011
+  - + 1011-1012
+  - - 1011-1012
+  - -= 1011
+  - -- 1011
+  - = 1010
+  - >= 1012
+  - > 1012
+  - += 1011
+  - *= 1012
+  - == 1012
+  - constructor 1010
+  - d.count() 1010
+  - duration_cast() 1012
+  - hours 1012
+  - max() 1012
+  - microseconds 1012
+  - milliseconds 1012
+  - min() 1012
+  - minutes 1012
+  - nanoseconds 1012
+  - seconds 1012
+  - time_point 1013
+  - zero() 1012
+- duration_cast, duration 1012
+- dynamic
+  - memory 277
+  - store 63
+- dynamic_cast 298
+  - throws_bad_cast 868
+- dynamic_pointer_cast(), shared_ptr 992

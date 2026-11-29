@@ -1,0 +1,343 @@
+
+## 1342 Index
+
+- element access 806
+- example 802
+- get() example 806
+- index 806
+- layout 804
+- list 802
+- use 804
+- tuple 127, 815, 984
+  - `<` 985
+  - `>` 985
+  - `>=` 985
+  - `=` 985
+  - `==` 985
+  - `<` 985
+  - `<=` 985
+  - `<<` 817
+- allocator_arg_t 985
+- constructor 985
+- forward_as_tuple() 985
+- get() 985
+- make_tuple() 985
+- swap() 985
+- tie() 985
+- tuple_cat 985
+- tuple_element 985
+- tuple_size 985
+- uses_allocator 985
+- `<tuple>` 863
+- tuple_cat, tuple 985
+- tuple_element, array 977
+- tuple_element, tuple 985
+- tuple_element, pair 984
+- tuple_size, array 977
+- tuple_size, pair 984
+- tuple_size, tuple 985
+- Turning compile-time ... 780
+- tutorial and manual 3
+- two-level programming 779
+- type 40, 138
+  - abstract 65
+  - alias 167, 784
+  - argument, template 722
+  - arithmetic 139
+  - atomic 1200
+  - base 1260
+  - built-in 47, 139
+  - char, character 141
+  - character 140, 1035
+  - check, function argument 315
+  - check, return value 309
+  - checking 13
+  - checking, compile-time 13
+  - checking, delayed 784
+  - checking, static 13
+  - checking, template 672
+  - class user-defined 450
+  - closure 297
+  - concrete 60, 470
+  - constructor for built-in 301, 494
+  - conversion 543
+  - conversion, ambiguous 546
+  - conversion, constructor and 538, 543
+  - conversion, explicit 298
+  - conversion, for argument 315
+  - conversion, implicit 150, 267, 544, 575
+  - conversion operator 543
+  - conversion, return value 309
+  - conversion, unions and 214
+  - conversion, user-defined 535, 575, 678
+  - default underlying 219, 223
+  - enum class underlying 219
+  - enum underlying 223
+  - enumeration 220
+  - equivalence 673
+  - error 734
+  - error 674
+  - floating-point 139, 146
+  - function 124, 781
+  - function, constexpr 786
+  - function, trait 788
+  - function, using 784
+  - fundamental 40, 138
+  - incomplete 40, 139
+  - input of user-defined 94
+  - integer 139, 144
+  - integral 139
+  - literal 264-265
+  - literal of user-defined 540
+  - member 469
+  - move of built-in 516
+  - of () 40
+  - of integer literal 146
+  - of integer literal, implementation dependency 146
+  - of lambda 297
+  - of overloading function 596
+  - of string literal 176
+  - ordered 707
+  - output of user-defined 94
+  - parameterized 78
+  - polymorphic 66, 587
+  - predicate 785
+  - regular 786
+  - result 258
+  - return 307-308
+  - reuse of concrete 478
+  - safe, template 666
+  - safety, compile-time 264
+  - safety, template 780
+  - signed 144
+  - size of 40
+  - standard layout 211
+  - tag 217
+  - template member 677
+  - trivial 211
+  - trivially copyable 211
+  - typename and name of 747
+  - unsigned 144
+  - user-defined 139, 201
+  - user-defined operator and built-in 532
+  - value 478
+
+- ::type
+  - convention 784
+  - delayed checking 784
+
+- typedef
+  - alias 168
+  - template and 694
+  - template member 676
+  - type-field 583
+  - typeid() throws bad_typeid 868
+  - type_index and type_info 1030
+  - typeindex, hash of 915
+  - `<typeindex>` 863
+  - type_info, type_index and 1030
+  - `<typeinfo>` 865
+  - typename 78, 105
+
+- ---
+  - 812
+  - and class 668
+  - and dependent name 747
+  - and name of type 747
+  - and template parameter 747
+  - type-rich programming 13
+  - types
+  - container member 896
+  - user-defined 47
+  - type-safe
+  - linkage 420
+  - thread-support 1192
+
+- `<type_traits>` 126, 863
+- typical operations 471
+- typing, duck 700
+
+### U
+
+- U prefix 147
+- U suffix 147
+- U, universal character name 144
+- %u format 1256
+- u' prefix 147
+- u" prefix 147
+- Uu, regex 1054
+- \u, regex 1054
+- u suffix 147
+- u, universal character name 179
+- u16string 1037
+  - basic_string<char16_t> 1037
+  - hash of 915
+- u32string 1037
+  - basic_string<char32_t> 887
+- u8' prefix 147
+- unary
+  - * 172
+  - operator, user-defined 530
+- uncaught exception 372
+- uncaught_exception() 872
+- #undef 339
+- undefined
+  - behavior 136
+  - enum class conversion 221
+  - enum conversion 223
+- underflow, stack 922
+- underlying
+  - type, default 219, 223
+  - type, enum 223
+  - type, enum class 219
+- underlying_type 1025
+- underscore character, _ 155
+- unexpected handler 367
+- Unicode 1146
+  - literal 179
+- uniform
+  - distributions 1186
+  - initialization 492
+- uniform_int_distribution 129, 1186
+- uniform_real_distribution 1186
+- uninitialized
+  - memory 1005
+  - variable 161, 490
+- uninitialized_copy() 941
+- uninitialized_copy_n() 941
+- uninitialized_fill() 377, 941
+- uninitialized_fill_n() 941
+- union example, anonymous 564
+- union
+  - 201, 213
+  - and class 215
+  - and struct 213
+  - anonymous 213, 216
+  - copy 215
+  - default initialization 216
+  - discriminated 217
+  - member 215
+  - tagged 217
+  - unnamed 213
+- unions and type conversion 214
+- unique() 937
+  - list 907
+- unique_copy() 102, 937
+- unique_lock 117, 119
+  - bool 1227
+  - constructor 1227
+  - destructor 1227
+  - lock() 1227
+  - lock_guard and 1225
+  - mutex() 1227
+  - owns_lock() 1227
+  - release() 1227
+  - swap() 1227
+  - try_lock() 1227
+  - try_lock_for() 1227
+  - try_lock_until() 1227
+  - unlock() 1227
+- unique_ptr 71, 112
+  - `<` 987
+  - `<=` 987
+  - `>` 987
+  - `>=` 987
+  - `!=` 987
+  - `==` 987
+  - array 988
+  - constructor 987
+  - conversion to bool 987
+  - destructor 987
+  - get() 987
+  - get_deleter() 987
+  - hash of 915
+  - `<memory>` 987
+  - nullptr 987
+  - owner 987
+  - release() 987
+  - reset() 987
+  - swap() 987
+- unit
+  - checking 818
+  - of addressing 172
+  - of allocation 172
+  - of compilation 419
+  - translation 420
+- Unit 819
+  - literal 822
+- universal
+  - character name \u 179
+  - character name \U 144
+  - initialization 492
+- UNIX 15
+- unlock()
+  - mutex 1221
+  - timed_mutex 1224
+  - unique_lock 1227
+- unnamed
+  - argument 308
+  - enum 224
+  - namespace 415, 423
+  - union 213
+- unordered
+  - associative container 887, 913
+  - container 909
+- unordered_map 100, 914
+  - begin() 920
+  - bucket() 920
+  - bucket 920
+  - bucket_count() 920
+  - bucket_size() 920
+  - cbegin() 920
+  - cend() 920
+  - constructor 915
+  - empty() 920
+  - end() 920
+  - hashed 887
+  - hash_function() 919
+  - key_eq() 919
+  - load_factor() 919
+  - max_bucket_count() 920
+  - max_load_factor() 919
+  - operation 893
+  - rehash() 919
+  - representation 919
+  - reserve() 919
+  - `<unordered_map>` 863
+- unordered_multimap
+  - hashed 887
+  - operation 893
+- unordered_multiset
+  - hashed 887
+  - operation 893
+- unordered_set
+  - hashed 887
+  - operation 893
+  - `<unordered_set>` 863
+- unpredictable_shared_ptr 991
+- unqualified() 288
+- unshift() codecvt 1148
+- unsigned
+  - char 140, 142
+  - integer conversion, signed 268
+  - type 144
+- unspecified 136
+- unused function argument 308
+- unwinding, stack 364, 865
+- upper_bound() 945
+- upper_bound 945
+  - map 910
+- use
+  - enable_if 797
+  - of() 156
+  - of abstract class 622
+  - of auto 160, 163
+  - of C++ 9, 30
+  - of C++11 facilities 8
+  - of facet 1119
+  - of headers 439
+  - of initializer_list 497
+  - of specialization 743
+  - Tuple 804
+- use_count(), weak_ptr 994
+- used function only, instantiate 743

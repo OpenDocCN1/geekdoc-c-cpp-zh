@@ -1,0 +1,443 @@
+
+## 1338 索引
+
+## I
+
+- stoll() 1042
+- stoul() 1042
+- stoull() 1042
+- 下标访问 1041
+- substr() 1048
+- swap() 1041
+- 抛出 length_error 868
+- 抛出 out_of_range 868
+- to_string() 1042
+- to_wstring()
+- `<string>` 90, 864, 1035-1036
+- `<string.h>` 864
+- String_numput 示例 1131
+- 强保证 353
+- Stroustrup 1065
+- struct 47, 201
+  - 聚合体 202
+  - 与 class 206, 454
+  - 数组 207
+  - class 和 454
+  - 数据 454
+  - 初始化器 202
+  - 布局 203
+  - 成员 202
+  - 名称声明 205
+  - 名称，与 C 的区别 1276
+  - 命名空间 205
+  - 作用域，与 C 的区别 1273, 1276
+  - 联合体 和 213
+- structure 202
+  - 初始化 202
+  - 逻辑程序 420
+  - 书籍的 4
+  - 操作 203
+  - 物理程序 419-420
+  - 大小 203
+- student_t_distribution 1188
+- 风格，编程 10
+- 子数组 1168, 1172, 1174-1175
+- 子类 578-579
+- 超类和 66
+- 子匹配
+  - `$1` 1061
+  - `$ii` 1061
+- sub_match
+  - > 1058
+  - >= 1058
+  - = 1058
+  - == 1058
+  - < 1058
+  - <= 1058
+  - != 1058
+  - compare() 1058
+  - length() 1058
+  - str() 1058
+- 子匹配，matches 和 1060
+- 子对象，异常和 357
+- 下标
+  - match_results 1060
+  - Matrix 833
+  - 运算符 [] 174
+  - 运算符[] 50
+- 下标访问
+  - 逗号运算符和 183
+  - 容器 900
+  - map 910
+  - 用户定义的 550
+  - valarray 1168
+  - string 1041
+- valarray 的子集 1168
+- 替换
+  - 失败 691
+  - 格式 1061
+- substitution_failure 800
+- substr(), string 1048
+- subtraction_point 182
+- subtract_with_carry_engine 1183
+- 后缀
+  - `$` 1061
+  - `_and` 823
+  - `__copy` 938
+  - F 147
+  - f 147
+  - if 930
+  - i 147
+  - L 147
+  - 字面量 147, 558
+  - LL 147
+  - L 147
+  - 返回类型 308
+  - u 147
+  - U 147
+- suffix(), match_results 1060
+- sum() 701
+- valarray 1169
+- 超类 578-579
+- 和子类 66
+- 支持，运行时 15
+- 惊喜，ADE 397
+- swap() 195, 382, 738, 942, 1029
+  - 和复制 514
+  - 和移动 516
+  - 和 move() 516
+  - 数组 974
+  - 容器 902
+  - match_results 1060
+  - 通过...移动 515
+  - packaged_task 1238
+  - pair 983
+  - promise 1237
+  - shared_ptr 992
+  - string 1041
+  - thread 1210
+  - tuple 985
+  - unique_lock 1227
+  - unique_ptr 987
+  - weak_ptr 994
+- swap_ranges() 942
+- switch 244
+  - 和枚举 231
+  - 和 if 230
+  - 编译时 791
+  - 在枚举上 219
+  - 语句 43, 230
+  - 符号常量 264
+- 对称运算符 839
+- 同步，volatile 和 1207
+- Sync_queue 示例 1232
+- 同义词
+  - 参见 typedef
+  - 参见 using
+- 语法
+  - 错误 674
+  - 初始化 159
+- 系统，语言库 15
+- system_category() 877
+- system_category(), err 880
+- system_clock 1016
+- system_error 877
+  - async() 抛出 868
+  - call_once() 抛出 868
+  - code() 878
+  - condition_variable 抛出 868
+  - mutex 抛出 868
+  - packaged_task 抛出 868
+  - what() 878
+  - `<system_error>` 864
+  - `<system_error>` 874
+- 系统编程 10, 16
+  - 向...传递数据 116
+  - 从...返回结果 116
+  - 共享数据 1235
+- 基于任务的并发
+- 教学和 C++ 17
+- 技术，内置异常 vs. 17
+- 异常安全的技术 375
+- 模板
+  - 字面量运算符 560
+  - 参数，模板和 748
+  - 和单独编译 26
+  - 和通用编程 665
+  - 和继承 673
+  - 和宏 750
+  - 和模板名称 748
+  - 和命名空间 753
+  - 和嵌套 680
+  - 和模板参数 748
+  - 和 typedef 694
+  - 和 using 694
+  - 实参 722
+  - 实参，类成员 748
+  - 实参，推导 685, 687
+  - 实参，默认 728
+  - 实参，依赖于 746
+  - 实参，显式 686
+  - 实参，函数 686
+  - 实参，int 685
+  - 实参，lambda 727
+  - 实参局部名称 748
+  - 实参，内联 671
+  - 作为模板参数 727
+  - 基类 756
+  - 优点 721
+  - 78, 670
+  - 复制赋值和 679
+  - 复制构造和 679
+  - 数据成员 675
+  - 定义一个 669
+  - 定义钩子 717
+  - 定义，上下文 746
+  - 错误检测 674
+  - 函数 79, 670, 684
+  - 函数，虚 679
+  - 包含 695
+  - 实例化 671, 742
+  - 实例化，上下文 746
+  - 实例化指令 744
+  - 实例化，显式 744
+  - 链接 697
+  - 字面量类型实参 724
+  - Matrix 831
+    - 成员 670
+    - 成员别名 676
+    - 成员类 675
+    - 成员函数 676
+    - 成员模板 678
+    - 成员类型 677
+    - 成员 typedef 676
+    - 成员 using 676
+  - 元编程 779
+  - 名称绑定 745
+  - 嵌套模板 678
+  - 作为实参的操作 725
+  - 重载，函数 689
+  - 参数 727
+    - 参数，非类型 724
+    - 参数包 812
+    - 参数，模板作为 727
+    - 参数，typename 和 747
+  - 性能 780
+  - 指针实参 724
+  - 主要 735
+  - 目的 699
+  - 引用 688
+  - 要求 704
+  - 需求 672
+  - 源代码 695
+  - 特化 671, 730
+    - 静态成员 676
+  - 字符串实参 724
+  - this 和 466
+  - 图灵完备 780
+  - 类型实参 722
+  - 类型检查 672
+  - 类型安全 666
+  - 类型安全性 780
+  - 值实参 724
+  - 可变参数 809, 812
+
+## T
+
+- \t，水平制表符 143
+- 制表符
+  - \t，水平 143
+  - \v，垂直 143
+- 表格，哈希 100, 887
+- 标签
+  - 分发 124, 957
+- 类型
+  - 带标签的联合体 217
+- tan(), valarray 1170
+- tanh() 1163
+- valarray 1170
+- task 1191, 1209
+  - 和线程 115
+  - 通信 120
+  - 启动器，async() 1245
+- 临时对象 191
+  - 消除 853
+  - 生命周期 261
+  - 对象 167, 261
+  - 引用和 191
+  - 存储 167
+  - 值 261
+  - 可变参数 261
+- tera 1018
+- 终止程序 346
+- terminate() 372, 872
+- terminate_handler 372
+- 终止 347
+  - 程序 443
+- test(), bitset 980
+- test_and_set(), atomic_flag 1205
+- 测试 1180
+  - 前置条件 359
+- `<tgmath>` 1278
+- 美元字符，$$ 1061
+- this 571
+  - 和模板 466
+  - 链接 466
+  - 需要 this-> 758
+  - this，自引用 464
+- this_thread
+  - get_id() 1217
+  - sleep_for() 1217
+  - sleep_until() 1217
+  - yield() 1217
+- thousands_sep() 1136
+- thread 1136
+  - 分隔字符 1129
+  - 线程 1191, 1209
+  - 支持，C 风格 vs. C++ 风格 1192
+  - 支持，POSIX 1192
+- thread 1210
+  - 构造函数 1210, 1212
+  - 析构函数 1210, 1213
+  - 析构函数和 join() 1215
+  - detach() 1210, 1215
+  - 异常和 374
+  - get_id() 1210
+  - hardware_concurrency() 1210
+  - id 1210-1211
+  - 身份 1211
+  - join() 1210, 1214
+  - joinable() 1210
+  - native_handle() 1210
+  - native_handle_type 1210
+  - packaged_task 1211
+  - 传递 1217
+  - swap() 1210
+  - task 和 115
+- `<thread>` 115, 865
+- thread::id，哈希 915
+- thread_local 1218
+- 线程支持，类型安全 1192
+- throw 363, 369
+  - 和 catch 444
+  - 复制和 364, 507
+  - 析构函数和 354
+  - 移动和 507
+  - 规范 367
+- throw, with_nested() 871
+- 井字棋示例 522
+- tie(), tuple 985
+- 时间 123
+  - 常量 894
+  - 关键，异常和 349
+  - 线性 894
+  - 对数 894
+  - 内存访问 1195
+  - 二次 894
+  - 特性 1016
+  - TIME 340
+- timed_mutex
+  - 和 recursive_timed_mutex 1224
+  - 构造函数 1224
+  - 析构函数 1224
+  - lock() 1224
+  - native_handle() 1224
+  - native_handle_type 1224
+  - try_lock() 1224
+  - try_lock_for() 1224
+  - try_lock_until() 1224
+  - unlock() 1224
+- time_point 1223
+  - 时钟 865
+  - 比较 1223
+  - time_point 1014
+  - += 1014
+  - > 1014
+  - >= 1014
+  - = 1013
+  - == 1014
+  - <= 1014
+  - < 1014
+  - << 1014
+  - + 1014
+  - 构造函数 1013
+  - 持续时间 1013
+  - max() 1014
+  - min() 1014
+  - time_point_cast() 1014
+  - time_since_epoch() 1013
+  - time_point_cast(), time_point 1014
+  - time_since_epoch(), time_point 1013
+- timing_clock 118
+- Tiny 示例 543
+- tininess_before 1161
+- T() 内置数组 887
+- to() 转换 730
+  - to_char_type(), char_traits 1035
+  - to_int_type(), char_traits 1035
+- 标记 224
+- Token 示例 243
+- Token_stream 示例 247
+- tolower() 1034
+  - ctype 1144
+- top()
+  - priority_queue 的 923
+  - stack 的 920
+- 自顶向下销毁 486
+- to_string()
+  - bitset 980
+  - string 1042
+- 全序 892
+- totally_ordered 710, 716
+- to_time_t(), time_point 1015
+- to_ulong(), bitset 980
+- to_ullong(), bitset 980
+- toupper() 1034
+  - ctype 1144
+- C++ 之旅 37
+- to_wstring(), string
+- Tracer 示例 483
+- 传统层次结构 614
+- 特性 788
+  - 别名 788
+  - 类型函数 788
+- 特性集
+  - 字符 1025
+  - 概述 789
+  - 时间 1016
+- transform() 935
+  - collate 1126-1127
+  - regex_traits 1070
+- transform_primary(), regex_traits 1070
+- 过渡和 using 指令 416
+- translation(), regex_traits 1070
+- translate_nocase(), regex_traits 1070
+- 透明函数对象 378
+- 透明异常 378
+- 陷阱 161
+- treat_as_floating_point 1016
+- 平凡类型 211
+- 平凡可拷贝类型 211
+- true
+  - 和 1 139
+  - true_type 和 800
+- true_type 800
+- true_type 和 true 800
+- 真正随机数 1185
+- 截断 270
+- 截取 270
+- try
+  - 块 55, 344
+  - 作为函数体 98, 371
+- try_block 378
+- try_lock() 1229
+  - timed_mutex 1221
+  - try_lock(), timed_mutex 1224
+  - try_lock(), unique_lock 1224
+  - try_lock_for(), timed_mutex 1224
+  - try_lock_for(), unique_lock 1227
+  - try_lock_until(), timed_mutex 1224
+  - try_lock_until(), unique_lock 1227
+  - try_to_lock_t 1227
+- Tuple
+  - 和栈 804

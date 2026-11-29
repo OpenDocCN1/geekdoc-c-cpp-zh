@@ -1,0 +1,449 @@
+
+
+- is_reference 1019
+- is_rvalue_reference 1018
+- is_same 1022
+- is_scalar 1019
+- is_signed 1020, 1161
+- is_sorted() 942
+- isspace 区域设置 1154
+- isspace() 1034
+- isupper 区域设置 1154
+- isupper() 1034
+- is_specialized 1161
+- is_standard_layout 1020
+- is_steady_clock 1015
+- istream >> 输入 93
+- <istream> 864
+- istream_iterator 106
+- is_trivial 1020
+- is_trivially_assignable 1021
+- is_trivially_constructible 1021
+- is_trivially_copy_assignable 1021
+- is_trivially_copy_constructible 1021
+- is_trivially_default_constructible 1021
+- is_trivially_destructible 1021
+- is_trivially_move_assignable 1021
+- is_trivially_move_constructible 1021
+- is_union 1018
+- is_unsigned 1020
+- isupper() 1034
+  - 区域设置 1154
+- is_void 1018
+- is_volatile 1020
+- isdigit() 1034
+  - 区域设置 1154
+- 迭代
+  - 编译时 793
+  - 语句 233
+- 迭代器 953
+  - `+` 959
+  - `-` 959
+  - `->` 959
+  - `-=` 959
+  - `<` 959
+  - `[]` 959
+  - `=` 959
+  - `+=` 959
+  - `>=` 959
+  - `++` 959
+  - `>` 959
+  - 适配器 960
+  - advance() 959
+  - 算法与 927
+  - 算法容器 953
+  - 与 I/O 106
+
+- begin() 899
+- 双向 955
+- cbegin() 899
+- cend() 899
+- crbegin() 899
+- crend() 899
+- distance() 959
+- end() 899
+- fpos() 1130
+- 前向 955
+- 通用性与 929
+- 实现 105
+- 输入 955
+- 失效 898
+- 移动 964
+- next() 959
+- 操作 959
+- 输出 959
+- prev() 959
+- 随机访问 955
+- rbegin() 899
+- rend() 899
+- STL 954
+- 字符串 1044
+- valarray 1173
+- 迭代器 99, 106, 896, 958
+  - <iterator> 125, 896
+  - 范围 for 896
+  - iterator_category 125
+  - iterator_traits 957
+    - difference_type 957
+    - iterator_category 957
+    - 指针 957
+    - 引用 957
+    - 值类型 957
+  - iterator_type 125
+  - iter_swap() 942
+  - itoa() 322
+  - ival_box 示例 614
+  - ival_slider 636
+
+## J
+
+- Java 程序员 20
+- JIS 1146
+- join() 115
+  - 线程 1210, 1214
+  - 线程析构函数与 1215
+- joinable(); 线程 1210
+- 跳过初始化，与 C 的差异 1276
+
+## K
+
+- 保持一致的声明 424
+- 键与值 100
+- key_comp(), map 910
+- key_compare 896
+- key_eq(), unordered_map 919
+- key_equal 896
+- key_type 896
+- 关键字 156
+  - final，上下文关键字 593
+  - override，上下文关键字 590
+- 千 1018
+- knuth_b 1184
+
+## L
+
+- L_prefix 147
+- L_prefix 147
+- L_suffix 147
+- L_宽字符字面量 144
+- L_regex 1054
+- L_regex 1054
+- L_suffix 147
+- 标签 226
+  - 作用域 238
+- labs() 1164
+- 缺少
+  - 缺少初始化器 490
+  - 缺少模块化 585
+- 拉盖尔多项式 1164
+- lambda
+  - [] 294
+  - [=] 294
+  - [&] 294
+  - 替代方案 291
+  - 与 for 循环 292
+  - 与函数对象 291
+  - 与全局名称 295
+  - 与局部类 291
+  - 与成员名称 296
+  - 与命名空间名称 295
+  - 捕获列表 293
+  - 闭包 291
+  - 表达式 81, 290
+  - 实现 290
+  - 引入符 293
+  - 生命周期 295
+  - mutable 296
+  - 命名 297
+  - operator() 296
+  - 递归 296
+  - static 296
+  - 模板参数 727
+  - this 296
+  - 类型 297
+- 语言
+  - 与库 87
+  - C++ 通用 9
+  - 基本设施 4
+  - 特性，带类的 C 23
+  - 特性，C++11 28
+  - 特性，C++98 26
+  - 高级 15
+  - 混合 12
+  - 库 15
+  - 低级 15
+  - 人与机器 9
+  - 编程风格 17
+  - 脚本 16
+  - 支持 865-866
+  - 支持头文件 866
+- 大
+  - 字符集 144
+  - 程序 433, 437
+  - 程序与 C++ 16
+  - 更大的字符集 178
+- largest_int 1161
+- launch，async() 122
+- launch::async, async() 1245
+- launch::deferred, async() 1245
+- launcher，async() 任务 1245
+- 布局
+  - ABI 211
+  - 数组 183, 1172
+  - 类 579
+  - 外部强制的 212
+  - 对象 151
+  - 结构体 203
+  - 元组 804
+  - 类型，标准 211
+  - 虚基类 633
+- 惰性
+  - 惰性匹配 1053, 1056
+  - 匹配，(? 1056
+- ldexp() 1163
+- ldiv() 1164
+- ldiv_t 1164
+- 泄漏，资源 76, 112
+- 泄漏的对象 279
+- 学习
+  - C++ 17, 1271
+  - C 和 C++ 18
+- 勒让德多项式 1164
+- 长度
+  - 名称的长度 155
+  - valarray 1169
+- length() 1035
+  - char_traits 1035
+  - codecvt 1148
+  - match_results 1060
+  - regex_traits 1070
+  - sub_match 1058
+- length_error，string 抛出 868
+- 小于 887
+  - < 966
+- less_equal<> 966
+- 小于运算符 < 41
+- 小于或等于运算符 <= 41
+- 字母 ['a','b'] 1054
+- 词法记号 255
+- 字典序 949
+- lexicographical_compare() 949
+- 库，C++ 与 31
+- 库 9
+  - 算法，标准 109
+  - 与错误 344
+  - 带类的 C 标准 25
+  - C++11 标准 29
+  - C++98 标准 26
+  - 容器，标准 101
+  - 设施，标准 88, 860
+  - 理想 111
+  - 语言与 87
+  - 非标准 88
+  - 标准 6, 88, 111, 416
+  - 标准 – 参见标准库
+  - 系统，语言 15
+- 生命周期，对象 481
+- 生命周期 482
+  - lambda 295
+  - 刻面的生命周期 1119
+  - 区域设置的生命周期 1130
+  - 对象的生命周期 166
+  - 临时对象的生命周期 261
+- 提升与算法 701
+- 限制，数值 1160
+- <limits> 124, 131, 865, 1160
+- limits.h 865, 1162
+- __LINE__ 340
+- 线性
+  - 方程，矩阵 849
+  - 时间 894
+- linear_congruential_engine 1183
+- 链接
+  - 与命名空间 430
+  - 与指向函数的指针 430
+  - C/C++ 与 422
+  - 错误 422
+  - 外部 421
+  - inline 与 422
+  - 内部 421
+  - 无 422
+  - 模板 697
+  - 到 C 428
+  - 类型安全 420
+- 链接器 38, 420
+- 列表
+
+- () 162, 286
+  - () 参数 307
+  - 参数，() 319
+  - 捕获 81
+  - forward_list 单向链接 886
+  - 初始化器 162
+  - 容器的 863
+  - 运算符函数的 529
+  - 操作 802
+  - 类型 803, 901
+- 列表 98, 906
+  - {-} 列表
+  - 构造函数 495
+  - 构造函数消歧 496
+- 列表
+  - 双向链接 886
+  - emplace_front() 907
+  - merge() 907
+  - 操作 893, 907
+  - pop_front() 907
+  - push_front() 907
+  - remove() 907
+  - remove_if() 907
+  - 表示 889
+  - reverse() 907
+  - sort() 907
+  - splice() 907
+  - unique() 907
+- <list> 862
+- 字面量
+  - ; 字符 143
+  - " 字符串 39, 176
+  - 浮点 146
+  - 不可变，字符串 176
+  - 整数类型的实现依赖 146
+  - 整数 145, 218
+  - L 宽字符 144
+  - 用户定义类型的 540
+  - 运算符 558
+  - 运算符，模板 560
+  - 前缀 147
+  - 原始字符串 128, 177
+  - 后缀 147, 558
+  - 类型 264-265
+  - 类型参数，模板 724
+  - 整数类型 146
+  - 字符串类型 176
+  - Unicode 179
+  - 单位 822
+  - 用户定义 822
+  - 字面量，用户定义 558
+- L_LIT 147
+- l 后缀 147
+- fabs() 1164
+- fdiv() 1164
+- 负载桶 919
+- load(), atomic<T> 1200
+- 加载器 420
+- load_factor(), unordered_map 919
+- 局部
+  - 局部类，lambda 与 291
+  - 货币符号 1136
+  - 名称，模板参数 748
+  - 作用域 157
+  - static 314
+  - 变量 314
+  - 变量，初始化 314
+- 区域设置
+  - 向区域设置添加刻面 1117
+  - 与刻面 1109, 1113
+  - 与 iostream 1114, 1123
+  - C 1114
+  - C 和 C++ 全局 1154
+  - 类 1112
+  - 经典 C 1114
+  - 概念 1109
+  - 构造函数 1116
+  - 文化偏好 1109
+  - 设计标准 1111
+  - imbue() iostream 1111
+  - 是不可变的 1118
+  - isalnum() 1154
+  - isalpha() 1154
+  - isblank() 1154
+  - iscntrl() 1154
+  - isdigit() 1154
+  - isgraph() 1154
+  - islower() 1154
+  - isprint() 1154
+  - ispunct() 1154
+  - isspace() 1154
+  - isupper() 1154
+  - isxdigit() 1154
+  - 生命周期 1130
+  - 修改 1118
+  - 名称 1114-1115
+  - 名称字符串 1116
+  - 首选 1114
+  - 字符串 1127
+  - 用于字符串比较 1118
+- <locale> 864, 1124
+- locale::facet 1149
+- 区域设置敏感消息
+- local_iterator 896
+- 局部性 437
+- 对象创建本地化 623
+- 位置，内存 1193
+- 锁 1192
+  - 与 RAII 118
+  - mutex 1221
+  - timed_mutex 1224
+  - unique_lock 1227
+  - weak_ptr 994
+- lock() 118, 1229
+  - 与 RAII 118
+  - mutex 1221
+  - timed_mutex 1224
+  - unique_lock 1227
+  - weak_ptr 994
+- 可锁定对象 1227
+- lock_guard 与 unique_lock 1225
+- lock_guard<M> 1225
+- 锁定 357
+  - 双重检查 1203
+- 锁，多个 1228
+- 对数 1163
+  - log10() 1163
+    - valarray 1170
+- 对数时间 894
+- 逻辑
+  - 与运算符 && 260, 274
+  - const，物理与 462
+  - 非运算符 ! 274
+  - 运算符，按位 274
+  - 或运算符 || 260, 274
+  - 程序结构 420
+- logical_and && 966
+- logical_not ! 966
+- logical_or || 966
+- lognormal_distribution 1188
+- 长
+  - 函数 306
+  - 命名空间名称 406
+- long double 146
+  - double，sizeof 150
+- long long 144
+- long long
+  - long，sizeof 150
+  - sizeof 150
+- longjmp() 865, 1264
+- 查找
+  - 参数依赖 395, 754
+  - 基类 756
+  - 错误 674
+  - 友元 573
+  - 命名空间名称 395, 533
+- 查找，classname()，regex_traits 1070
+- 查找，collatename()，regex_traits 1070
+- 循环 233
+  - 循环体 233
+  - car 236
+  - lambda 与 for 292
+  - 合并 853
+  - 语句 252
+- 小写，regex 1054
+- lower_bound() 945
+  - map 910
+- 低级语言 15
+- lR(), char_traits 1035
+- 左值 163-166, 375
+  - 可修改 165
+
+
