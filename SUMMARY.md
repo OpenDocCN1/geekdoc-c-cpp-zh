@@ -2381,6 +2381,7 @@
 +   [加拿大电力系统低碳转型的环境影响揭示：多区域随机优化驱动的投入产出模型](docs/unveiling-environmental-implications-of-canadian-electricity/README.md)
 +   [Windows 和 Macintosh 的 JMP Student Edition 使用指南：JMP Student Edition 统计用户指南](docs/using-jmp-student-edition-for-windows-and-macintosh-the-user/README.md)
 +   [可行性泵中使用多参考向量与目标缩放的使用指南](docs/using-multiple-reference-vectors-and-objective-scaling-in-th/README.md)
++   [OpenCL 使用指南：大规模并行计算机编程](docs/using-opencl-programming-massively-parallel-computers-advanc/README.md)
 +   [Swift Cocoa 和 Objective-C 使用指南](docs/using-swift-with-cocoa-and-objective-c/README.md)
 +   [Visual Basic 2005 简易教程](docs/visual-basic-2005-made-simple/README.md)
 +   [Visual C# 2010 程序编程 (第4版)](docs/visual-c-2010-how-to-program-4th-edition/README.md)
