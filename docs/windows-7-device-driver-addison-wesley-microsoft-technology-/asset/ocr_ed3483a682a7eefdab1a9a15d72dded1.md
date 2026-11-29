@@ -1,0 +1,7 @@
+![](bbox=[0.26, 0.16, 0.84, 0.4])
+
+# Figure 1.1 Abstract Data Type
+
+For an abstract data type, we have therefore defined a set of behaviors, and a range of values that the abstract data type can assume. Using the data type does not involve knowing the implementation details. Representation is specified to define how values will be represented in memory. We call these representations class member variables in VB.NET or C#. The algorithm or programs specify how the operations are implemented. We call these programs member functions in VB.NET or C#. The semantics specify what results would be returned for any possible input value for each member function. The syntax specifies the VB.NET or C# operator symbols or function names, the number and types of all the operands, and the return values of the member functions. We are therefore creating our own data object (abstract data type) for the software to work with and use. This is opposed to only using the data types predefined by the compiler, such as integer, character, and so on. These abstract data types or objects, as defined in Grady Booch's book Object-Oriented Analysis and Design with Applications, Third Edition (2007), are as follows: “an object represents an individual, identifiable item, unit, or entity, either real or abstract, with a well-defined role in the problem domain.”
+
+Another classic book relating to objects is Design Patterns (Gamma 1995). This books points out the elements of reusable object-oriented software.

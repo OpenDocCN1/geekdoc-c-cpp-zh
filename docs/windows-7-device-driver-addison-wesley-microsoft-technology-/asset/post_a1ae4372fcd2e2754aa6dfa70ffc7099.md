@@ -1,0 +1,326 @@
+
+- WDF, 13–14
+- WMI exporting information from drivers to other components, 172–173
+- Consup.cpp source file, 95, 108
+- Consup.h source file, 95
+- concurrency
+  - managing in Windows drivers, 22–23
+  - UMDF and, 69
+- Configure method, device callback objects, 105–106
+- context. See object context
+- control device objects, for legacy (NT 4.0-style) drivers, 193
+- control objects
+  - in KMDF, 138–139
+  - overview of, 135
+  - in UMDF, 52
+- counted UNICODE strings, KMDF security and, 181
+- create requests
+  - CreateRequest method, IWDFDevice, 62
+  - driver callback, 47–48
+  - files, 235–237
+  - filter drivers, 55
+  - flow of I/O control requests, 56–57
+  - UMDF drivers handling, 53–55
+- CreateInstance method, IClassFactory
+  - creating driver callback object, 96
+  - defined, 82, 96
+  - implementing, 122
+  - UMDF driver functionality, 87
+- CreateInstance method, of device callback object, 101–102
+- CreateIoQueue method, IWdfDevice, 109
+- CreatePreallocatedWdfMemory method, IWdfDriver, 61, 63–64
+- CreateRequest method, IWDFDevice, 62
+- CreateWdfMemory method, IWdfDriver, 63–64
+- CUnknown class, 123
+- CUnknown method, IUnknown, 95
+
+### D
+- data providers, registering drivers as WMI data provider, 254–255
+- data types, abstract data types vs., 8–9
+
+- Data Types (Cleaveland), 8
+- DDIs (device-driver interfaces)
+  - C-language, 129
+  - driver frameworks, 25
+  - in KMDF drivers, 183
+  - in WDM drivers, 14–15
+- debugger extensions
+  - for KMDF drivers, 204–205
+  - for UMDF drivers, 75
+  - for WDF drivers, 37
+  - in WinDbg, 201
+- debugging
+  - driver verification, 198
+  - drivers, 198–200
+  - hardware, node drivers, 200–201
+  - manual and routines for, 203
+  - PreFast tool for, 196–197
+  - registry settings and, 201–203
+  - SDV (Static Driver Verifier) tool, 197
+  - symbols file and, 203
+  - trace logging and, 198
+  - WinDbg applied to Toaster example, 205–208
+  - WinDbg commands, 200–201
+  - WPP tracing and, 205
+- defaults
+  - configuring default I/O queue, 232–233
+  - execution level in KMDF, 177
+  - safe defaults in KMDF security, 180
+  - synchronization scope in KMDF, 238
+- design
+  - WDF component functions for, 13
+  - WDF goals, 14–15
+- Design Patterns (Gamma), 9
+- DestinationDirs section, INF file, 76
+- device callback object
+  - overview of, 100–106
+  - Skeleton driver, UMDF, 96–100
+- device driver architecture overview objects, 7–12
+- WDF. See WDF (Windows Driver Foundation)
+- device I/O requests
+  - code for creating queues for device I/O control requests, 297–298
+  - code for finding manual requests, 304–308
+  - code for handling, 290–301
+  - KMDF, 150
+  - UMDF drivers, 56–57
+  - WDF architecture, 25–26
+- device objects (DOs), KMDF
+  - bus drivers and PDOs, 135, 137–138
+  - filter drivers and FDOs, 135–136
+  - function drivers and functional device objects, 135–137
+  - legacy drivers and control device objects, 138–139
+  - overview of, 135–136
+  - power-down and removal of FDOs, 168–169
+  - power-down and removal of PDOs, 169–170
+  - startup sequence for FDOs, 165–166
+  - startup sequence for PDOs, 166–167
+- device property store, UMDF, 50–51
+- device property store for FDOs, 50–51
+- KMDF synchronization, 175, 238
+- UMDF synchronization, 69–70
+- WDF architecture, 23
+- device usage model, KMD driver samples listed by, 213–215
+- Device.cpp, adding device-specific code to, 109
+- device-driver interfaces. See DDIs (device-driver interfaces)
+- devices
+  - control device objects in. See control device objects
+  - creating device interface, 231–232
+  - enumeration and startup in KMDF, 164
+  - enumeration and startup in UMDF, 71–72
+  - filters. See filter DOs (filter device objects)
+  - functional device objects. See FDOs (functional device objects)
+  - initializing device context area, 229–231
+  - KMDF supported, 129–131
+  - physical device objects. See PDOs (physical device objects)
+- device objects
+  - power-down and removal in KMDF, 168–170
+  - power-down and removal in UMDF, 72–75
+  - safe naming techniques, 181
+  - setting attributes, 231, 241
+  - startup sequence for, 165, 166–167
+  - support for device interrupts, 274
+  - support in WDF, 15–16
+  - supported in User Mode, 42
+  - surprise removal sequence in KMDF, 170–172
+- DIFx (Driver Install Frameworks), 14
+- digital signatures, 193–194
+- direct memory access (DMA), 42
+- Dirs, optional files in builds, 184
+- dispatch execution level, KMD synchronization, 178
+- dispatch type
+  - handling WMI requests, 255–256
+  - I/O queues, 58–59, 153–154
+  - KMDF supported, 291–292
+- DLL_PROCESS_ATTACH, 91–92
+- DLL_PROCESS_DETACH, 91–92
+- DllInitialize function, UMDF defined, 49
+- driver functionality, 84–86
+  - implementing UMDF driver infrastructure, 121–122
+  - overview of, 93–95
+- DLLMain entry point as driver export main point, 91–92
+  - implementing UMDF driver infrastructure, 121
+  - UMDF driver functionality and, 84–86
+- DLLs (dynamic-link libraries) in KMDF driver package, 190
+  - UMDF as, 33, 82–83
+  - UMDF driver functionality and, 84–85
+  - WDF debugger extensions in, 37
+  - WMI providers and, 253
+- DMA (direct memory access), 42
+- DMF. See KMDF (Kernel Mode Driver Framework)
+- DOs. See device objects (DOs)
+- down device object, I/O requests, 52
+- DPC, deferred processing of interrupts, 281
+- driver callback object creating, 98–100
+  - implementing UMDF driver with class factory, 122
+  - UMDF functions supporting COM, 96–100
+- driver framework, WDF, 25–32
+- driver host process, in Windows kernel, 32
+- driver information, web sites for, 323–330
+- Driver Install Frameworks (DIFx), 14
+- driver manager
+  - in UMDF driver architecture, 43–44, 83–84
+  - in Windows kernel, 33
+- driver model, KMDF, 129–131
+- driver model, UMDF, 43–45
+- driver model, WDF
+  - functions of, 13–14
+  - overview of, 16–17
+  - support for Windows 7, 15–16
+- driver roles, KMDF, 135–136
+- driver signing, WDF, 14
+- driver.cpp file
+  - adding device-specific code to, 109
+  - creating driver callback object, 98
+- DriverEntry object
+  - creating, 225–227
+  - in KMDF drivers, 132
+- dynamic binding, in KMDF, 208
+- dynamic testing, in KMDF, 196
+- dynamic-link libraries. See DLLs (dynamic-link libraries)
+
+### E
+- Echo driver, UMDF, 42, 88
+- enumeration
+  - KMDF devices, 164
+  - UMDF devices, 71–72
+- ERROR_CANCELLED, I/O requests, 65
+- errors, detecting with PREfast utility, 34–35
+- ETW (Event Tracing for Windows)
+  - defined, 14
+  - Kernel Mode Tracing using, 36–37
+  - UMDF drivers using, 75
+- events
+  - drivers implementing callback interfaces for important, 47–49
+  - driver's WMI events are not being received, 267
+  - firing WMI events, 260–265
+  - KMDF object model, 139–141
+  - trace events, 269–271
+  - WDF object model, 18
+  - WMI system event log, 269
+- EvtCleanupCallback routine, 147, 239–240
+- EvtDestroyCallback routine, 147
+- EvtDevicePrepareHardware, 283
+- EvtDeviceReleaseHardware, 283
+- EvtDriverDeviceAdd callback
+  - managing power policy, 248–249
+  - Plug and Play support and, 227
+  - registering callbacks, 243
+- EvtInterruptDisable callback, 277
+- EvtInterruptDpc callback, 281–282
+- EvtInterruptEnable callback, 276–277
+- EvtInterruptIsr callback, 279–281
+- EvtIo* callback, 132
+- execution levels, KMDF
+  - interaction with synchronization scope, 179–180
+  - overview, 177–178
+  - setting, 239
+- Exports.def file, 107
+- extensions. See debugger extensions
+
+### F
+- Failure field, HRESULT, 114–115
+- FAILED macro, HRESULT, 115–117
+- FDOs (functional device objects)
+  - overview of, 135–137
+  - power-down and removal, 168–169, 250
+  - startup sequence for, 165–166
+- features
+  - KMDF driver, 215–216
+  - UMDF driver, 49–51
+- fields, HRESULT, 114–115
+- file close request, I/O requests in KMDF, 235–237
+- file create request, I/O requests in KMDF, 235–237
+- filter DOs (filter device objects)
+  - overview of, 135–136
+  - power managed queues and, 152–153
+- filter drivers
+  - cleanup, shutdown, and close in, 55
+  - KMDF supporting creation of, 29
+  - UMDF drivers identifying themselves as, 55
+- flags, WDK, 186
+- frameworks, WDF
+  - component functions for, 13–14
+  - verifier, 36
+- free builds, types of builds, 185
+- functional device objects. See FDOs (functional device objects)
+- function drivers
+  - KMDF, 29, 135–137
+  - UMDF, 55
+- FxDeviceInit, 102–105
+- FxWdfDriver, 118
+
+### G
+- GetDefaultIoTarget method, IWDFDevice, 61–62
+- globally unique identifiers. See GUIDs (globally unique identifiers)
+- GUIDs (globally unique identifiers)
+  - guids.exe, 258
+  - used by COM, 112–113
+  - WMI and, 172
+
+### H
+- HAL (Hardware Abstraction Layer), 2
+- hardware resources
+  - code for mapping, 284–288
+  - code for unmapping, 288–289
+  - mapping, 283–284
+- hierarchical arrangement
+  - of KMDF objects, 141–144
+  - of objects, 18
+- host process, UMDF driver architecture, 43–45, 82–84
+- HRESULT
+  - overview of, 114–116
+  - testing for simple success or failure, 117
+
+### I
+- IClassFactory interface, UMDF
+  - defined, 82
+  - driver support for, 49, 85–87
+  - Implementing UMDF driver infrastructure, 122
+  - methods
+    - IDeviceInitialize interface, 109
+- IDriverEntry interface, UMDF
+  - device enumeration and startup, 72
+  - driver support for, 48–50, 85–87
+  - methods, 48
+  - Skeleton driver, 90–91
+- IDWFX interfaces, UMDF, 46–47
+- IFileCallbackCleanup interface, UMDF
+  - defined, 48
+  - device callback object, 105
+  - handling cleanup and close in function drivers, 55
+  - handling cleanup request, 53–55
+- IFileCallbackClose interface, UMDF
+  - defined, 48
+  - device callback object, 105
+  - handling cleanup and close in function drivers, 55
+  - handling cleanup request, 53–55
+- IFR (in-flight recorder), 36
+- IFRs (in-flight recorder), 36
+- IIDs (interface IDs)
+  - implementing QueryInterface, 125
+  - used by COM, 112–113
+- ImpersonateCallback interface, UMDF, 50
+- Impersonate method, IWDFIoRequest, 50
+- impersonation, UMDF driver, 50
+- INF files
+  - creating device interface, 231
+  - for KMDF drivers, 190–193
+  - specifying maximum impersonation level of UMDF driver, 50
+  - for UMDF drivers, 76–77
+  - using Skeleton driver as basis for development, 108
+  - for WDF drivers, 14
+- in-flight recorder (IFR), 36
+- in-flight requests, suspending, 160
+- inheritance, software using, 10–11
+- Initialize method
+  - adding device-specific code to Device.cpp, 109
+  - device callback object, 102–105
+- installation
+  - KMDF drivers, 190–193
+  - in Toaster example, 194–196
+  - UMDF drivers, 76–77
+  - WDF drivers, 14
+- integrated I/O queuing and cancellation, WDF, 22–25, 117
+- interface (IIDs)
+  - implementing QueryInterface, 125
+  - used by COM, 112–113

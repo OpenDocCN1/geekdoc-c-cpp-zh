@@ -2406,6 +2406,7 @@
 +   [为什么学习 C：使用 C23 深入了解现代系统底层机制](docs/why-learn-c-go-behind-the-curtain-of-modern-systems-with-c23/README.md)
 +   [Wicked Cool Shell 脚本：Linux、Mac OS X 和 Unix 系统的 101 个脚本](docs/wicked-cool-shell-scripts-101-scripts-for-linux-mac-os-x-and/README.md)
 +   [Window C/C++：分步指南视觉 C++ 编程](docs/window-cc-a-step-by-step-guide-visual-c-programming/README.md)
++   [Windows 7 设备驱动程序](docs/windows-7-device-driver-addison-wesley-microsoft-technology-/README.md)
 +   [XAML 和 C# Windows 8 Metro 应用实战](docs/windows-8-metro-apps-with-xaml-and-c-unleashed/README.md)
 +   [Windows 内部原理第1卷：系统架构、进程、线程、内存管理等（开发者参考）](docs/windows-internals-part-1-system-architecture-processes-threa/README.md)
 +   [iPhone 开发者 的 Windows Phone 7 (Developer's Library)](docs/windows-phone-7-for-iphone-developers-developers-library/README.md)
