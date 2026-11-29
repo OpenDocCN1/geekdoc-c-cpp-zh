@@ -2401,6 +2401,7 @@
 +   [我们，程序员：从 Ada 到 AI 的代码编年史 (True Epub 版)](docs/we-programmers-a-chronicle-of-coders-from-ada-to-ai-for-true/README.md)
 +   [Web 应用开发指南：Ember.js 指南](docs/web-app-development-book-guide-to-emberjs/README.md)
 +   [Web工程进展与趋势：构建信息技术的新维度（信息技术与Web工程进展（Aitwe））](docs/web-engineering-advancements-and-trends-building-new-dimensi/README.md)
++   [Web 编程：循序渐进指南](docs/web-programming-step-by-step/README.md)
 +   [Web 技术：计算机科学视角](docs/web-technologies-a-computer-science-perspective-2-downloads/README.md)
 +   [Web 技术：TCP/IP、Web/Java 编程与云计算计算](docs/web-technologies-tcpip-webjava-programming-and-cloud-computi/README.md)
 +   [如何思考会思考的机器：当代顶尖思想者论机器智能时代（Edge Question 系列）](docs/what-to-think-about-machines-that-think-todays-leading-think/README.md)
