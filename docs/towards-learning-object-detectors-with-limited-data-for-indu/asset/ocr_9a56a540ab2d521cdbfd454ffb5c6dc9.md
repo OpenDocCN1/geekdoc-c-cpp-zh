@@ -1,0 +1,9 @@
+The contrastive losses and data augmentations complement each other by introducing perturbations in the feature space, allowing the network to explore more examples. The data augmentation may shift an object beyond the decision boundary, mimicking the effect of a new domain during inference. However, in experiments, it is observed that strong augmentations can sometimes destabilize training on the novel task. Conversely, the contrastive losses help attract these distant features together by enforcing semantic consistency, resulting in smoother training and higher average precision.
+
+# ## B.4 Experimental Evaluations
+
+The evaluation of the proposed ZDA-FSOD necessitates a dataset encompassing multiple domains. Given the specific nature of this problem, the most appropriate publicly available datasets for evaluation are T-LESS [Hod17], PASCAL-VOC [Eve10], and ExDark [Loh19]. The investigation focuses on two domain gaps: (T-Less Synthetic → Real) and (PASCAL-VOC → ExDark).
+
+# ### B.4.1 Implementation Details
+
+For a fair quantitative comparison, all models are meta-trained on the base task for 5 epochs using an SGD optimizer with the default parameters as specified in Attention-RPN [Fan20], and a batch size of 8. The base learning rate is set to 0.004 for the first 3 epochs and 0.0004 for the subsequent 2 epochs. During meta-testing, 6k iterations are performed with a learning rate of 0.001. The shorter side of the query image is resized to 600 pixels, and the longer side is resized to 1000. Additionally, each support image is cropped around the target object with a 16-pixel image context, zero-padded, and then resized to 320 × 320.

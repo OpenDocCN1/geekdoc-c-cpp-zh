@@ -1,0 +1,11 @@
+# Pooling Layer
+
+The final stage of a CNN is usually a pooling layer that spatially downsamples the output activation maps, reducing the parameters and computation needed to process the input. Analogous to the convolutional layer, the pooling operation involves a sliding window with a predefined window size and stride across the whole input region, computing a single output for each patch. However, the pooling layer has no learnable parameters calculating the average or maximum value of patch elements in the pooling window, referred to as average pooling or maximum pooling, respectively.
+
+The benefits of a pooling layer are twofold. First, it enables learning translations invariant representations because most pooled activation map values remain unchanged even if the input marginally shifts. This means the network learns to identify the feature representation of the same object regardless of its location in the input region. Second, the resulting condensed activation map gives the subsequent layer fewer inputs by assembling a summary of statistics of each neighborhood area across the input region, which improves computational efficiency and expedites training. As a result, it becomes possible to build deeper CNNs by stacking additional layers. Expanding the receptive field allows combining earlier low-level features into increasingly higher-level features to learn robust hierarchical visual concepts.
+
+# 2.1.3 Deep Feature Extractors
+
+# VGG Networks
+
+In 2015, the VGG [Sim14] network was introduced as one of the first deep architectures for image classification and object detection tasks. The network utilizes small 3 × 3 convolution filters to build models with varying depths. The core idea is that by using smaller filters, the network could capture larger receptive fields while reducing the number of parameters and converging faster. The VGG architecture includes convolutional layers ranging from eight to sixteen, three fully connected layers, and a softmax layer. The most

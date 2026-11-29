@@ -2354,6 +2354,7 @@
 +   [C++ 入门指南](docs/tour-of-c-a/README.md)
 +   [C++ 入门指南 (C++ 深度解析系列)](docs/tour-of-c-a-c-in-depth-series/README.md)
 +   [结合软计算与统计学迈向高级数据分析](docs/towards-advanced-data-analysis-by-combining-soft-computing-a/README.md)
++   [面向工业应用的有限数据物体检测器学习](docs/towards-learning-object-detectors-with-limited-data-for-indu/README.md)
 +   [迈向智能世界：物联网连接家居到城市](docs/towards-smart-world-homes-to-cities-using-internet-of-things/README.md)
 +   [图灵的愿景：计算机科学的诞生](docs/turings-vision-the-birth-of-computer-science-the-mit-press/README.md)
 +   [C# 与 Twilio 速查指南](docs/twilio-with-c-succinctly/README.md)

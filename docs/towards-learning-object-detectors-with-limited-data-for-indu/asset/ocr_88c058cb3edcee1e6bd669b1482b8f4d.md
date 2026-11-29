@@ -1,0 +1,5 @@
+# Acknowledgements
+
+I am indebted to Prof. Jürgen Beyerer, Dr. Ing. Eduardo Monari, Dr. Ing. Matthias Kayser, Dr. Ing. Robin Gruna, and all my fellow PhDs and colleagues at Robert Bosch Corporate Research for their invaluable guidance and expertise. Your commitment to excellence and dedication to nurturing intellectual curiosity has impacted my academic and professional development. I am grateful for the countless hours spent providing feedback and pushing me to think critically, allowing me to refine my ideas and contribute meaningfully to my field.
+
+To all who have contributed to this endeavor, whether big or small, know that your impact on my life has been immeasurable. Your kindness, encouragement, and belief in me have given me the strength to reach this milestone, and I aspire to pay it forward to those who set forth on their paths of exploration.

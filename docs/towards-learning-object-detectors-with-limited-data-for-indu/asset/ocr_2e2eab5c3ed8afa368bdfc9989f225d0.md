@@ -1,0 +1,9 @@
+reducing the computational and memory requirements of the system. FSRN introduces four novel components, including a multi-way support training strategy, multi-scale feature fusion, multi-scale data augmentation, and a weighted class feature prototyping approach. Compared to the current state-of-the-art one-stage meta detectors, FSRN provides an embedded-friendly solution with significantly reduced parameters, Floating Point Operations Per Second (FLOPs), and inference time.
+
++   • The Zero-Shot Domain Adaptive FSOD (ZDA-FSOD) [Gui22a] presents a framework to tackle the proposed problem, identifying new objects in a target domain using only limited data from a source domain. ZDA-FSOD proposes a new contrastive loss function and feature-level augmentations to encourage the learning of domain-agnostic class-specific feature embeddings that are less sensitive to the potential domain shifts. This approach is presented in the appendix of this dissertation.
+
+Extensive experiments are conducted for two well-established publicly available datasets and ablation studies are conducted for each approach to illustrate the improved detection performance and the different design choices. Different from most FSOD and G-FSOD works, the results over multiple runs with different seeds are provided to validate the robustness of the proposed model. The proposed methods achieve state-of-the-art results for G-FSOD and one-stage meta-learning based FSOD.
+
+# 1.3 Dissertation Structure
+
+The subsequent sections of the thesis are organized as follows. In Chapter 2, the fundamental theoretical principles underpinning this research are presented. This includes an exploration of the foundational concepts and models in deep learning. Additionally, a thorough review of deep learning-based

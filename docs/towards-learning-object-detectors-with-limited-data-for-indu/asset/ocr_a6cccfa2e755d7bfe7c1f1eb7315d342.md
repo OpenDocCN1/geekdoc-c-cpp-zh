@@ -1,0 +1,9 @@
+![](bbox=[0.105, 0.105, 0.845, 0.335])
+
+Figure 2.2: Example of a convolutional operation on an open source RGB image.
+
+semantic segmentation. Specifically, a CNN typically comprises a convolutional layer, a normalization layer, a pooling layer, and an activation function. CNNs provide three essential advantages over the traditional FCNNs [Pri23]. First, they handle high dimensional data effectively because they use sparse connections rather than fully dense connections, which results in fewer parameters and computations. This is realized by using a kernel size smaller than the input. For instance, an image of size 256 × 256 × 3, a 2D convolutional layer with 128 kernels of size 5 × 5 would require ((5 × 5 × 3) + 1) × 128 = 9,728 parameters only. Second, it shares parameters across the given input, promoting translation equivariance, which means that shifting or moving an object in the input will cause its representation to move in the output by the same amount. This means that for each pixel location, merely a single set of parameters is learned. While the computational runtime stays unaffected, the model’s storage requirements are further reduced to the kernel size. Third, CNNs employ a vital subsampling in which the most prominent pixels are transferred to the next layer while the others are dropped. Hence, it outputs a fixed-size output matrix promoting rotation and translation invariance.
+
+# Convolutional Layer
+
+The convolutional layer is the fundamental building block of a CNN that convolves the kernel with the given input image or feature map. Given a 2D input image X ∈ R<sup>W×H</sup> and a 2D filter, or kernel K ∈ R<sup>k×k</sup>, the output
