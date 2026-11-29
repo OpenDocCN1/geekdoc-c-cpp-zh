@@ -1,0 +1,80 @@
+level_changes:
+- line: 139
+  before: 2
+  after: 1
+- line: 141
+  before: 3
+  after: 2
+- line: 855
+  before: 2
+  after: 1
+- line: 857
+  before: 3
+  after: 2
+- line: 979
+  before: 1
+  after: 2
+- line: 991
+  before: 1
+  after: 2
+- line: 1019
+  before: 1
+  after: 2
+- line: 1031
+  before: 1
+  after: 2
+- line: 2793
+  before: 2
+  after: 1
+text_changes:
+- line: 1067
+  before: ActiveMatrix环境和管理
+  after: ActiveMatrix 环境和管理
+- line: 1603
+  before: '图 11-10: 订阅流程的 ActiveMatrix 设计'
+  after: 图 11-10：订阅流程的 ActiveMatrix 设计
+- line: 1636
+  before: '图 11-12: 第三方异步入-出模式'
+  after: 图 11-12：第三方异步入-出模式
+- line: 1656
+  before: '图 11-13: 投递报纸流程'
+  after: 图 11-13：投递报纸流程
+- line: 1662
+  before: '图 11-14: 在当前 SCA 表示法中尝试表示仅输出模式的不当尝试'
+  after: 图 11-14：在当前 SCA 表示法中尝试表示仅输出模式的不当尝试
+- line: 1666
+  before: '图 11-15: 仅输出服务提供方的 SCA 近似'
+  after: 图 11-15：仅输出服务提供方的 SCA 近似
+- line: 1676
+  before: '图 11-16: 仅输出服务消费者的 SCA 近似'
+  after: 图 11-16：仅输出服务消费者的 SCA 近似
+- line: 1870
+  before: '表 13-1: 随 TIBCO ActiveMatrix Service Bus 提供的策略集'
+  after: 表 13-1：随 TIBCO ActiveMatrix Service Bus 提供的策略集
+- line: 1899
+  before: '清单 13-1: Samples\\AuthorizationByRole\\AllOperationsAllowedForRole.policysets'
+  after: 清单 13-1：Samples\\AuthorizationByRole\\AllOperationsAllowedForRole.policysets
+- line: 3027
+  before: 图19-9：细化查询进程模型
+  after: 图 19-9：细化查询进程模型
+- line: 3031
+  before: 图19-10：细化查询结果
+  after: 图 19-10：细化查询结果
+- line: 3047
+  before: 图19-11：细化架构模式
+  after: 图 19-11：细化架构模式
+- line: 3057
+  before: 图19-12：参考架构映射
+  after: 图 19-12：参考架构映射
+- line: 3067
+  before: 图19-13：细化后的解决方案映射
+  after: 图 19-13：细化后的解决方案映射
+- line: 3089
+  before: 图19-14：应用参考架构后的成员验证服务
+  after: 图 19-14：应用参考架构后的成员验证服务
+- line: 3110
+  before: 图19-15：细化的成员验证架构模式
+  after: 图 19-15：细化的成员验证架构模式
+- line: 3117
+  before: 图19-16：细化映射—本地数据库变体
+  after: 图 19-16：细化映射—本地数据库变体
