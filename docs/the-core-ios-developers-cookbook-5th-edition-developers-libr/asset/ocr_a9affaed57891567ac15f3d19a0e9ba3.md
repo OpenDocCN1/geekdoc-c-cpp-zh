@@ -1,0 +1,11 @@
+# Documents and Data Sharing
+
+Under iOS, applications can share information and data as well as move control from one application to another, using a variety of system features. Each application has access to a common system pasteboard that enables copying and pasting across apps. The apps can request a number of system-supplied “actions” to apply to a document, such as printing, tweeting, or posting to Facebook. Apps can declare custom URL schemes that can be embedded in text and web pages. This chapter introduces the ways you can integrate documents and data sharing between applications. You’ll see how to add these features to your applications and use them smartly to make your app a cooperative citizen of the iOS ecosystem.
+
+# Recipe: Working with Uniform Type Identifiers
+
+Uniform Type Identifiers (UTIs) represent a central component of iOS information sharing. You can think of them as the next generation of MIME types. UTIs are strings that identify resource types such as images and text. UTIs specify what kind of information is being used for common data objects. They do this without relying on older indicators, such as file extensions, MIME types, or file-type metadata such as OSTypes. UTIs replace these items with a newer and more flexible technology.
+
+UTIs use a reverse-domain-style naming convention. Common Apple-derived identifiers look like this: public.html and public.jpeg. These refer, respectively, to HTML source text and JPEG images, which are both specialized types of information.
+
+Inheritance plays an important role with UTIs. UTIs use an OO-like system of inheritance, where child UTIs have an “is-a” relationship to parents. Children inherit all attributes of their parents but add further specificity of the kind of data they represent. That’s because each UTI can assume a more general or more specific role, as needed. Take the JPEG UTI, for example. A JPEG image (public.jpeg) is an image (public.image), which is in turn a kind of data (public.data), which is a kind of user-viewable (or listenable) content (public.content),

@@ -2275,6 +2275,7 @@
 +   [算法宪法：真值校验、编程与公式化（深度技术）](docs/the-constitution-of-algorithms-ground-truthing-programming-f/README.md)
 +   [iOS 6 核心开发者秘籍 (第4版) (开发者库)](docs/the-core-ios-6-developers-cookbook-4th-edition-developers-li/README.md)
 +   [iOS 6 核心开发者秘籍：程序员核心食方 (开发者库)](docs/the-core-ios-6-developers-cookbook-core-recipes-for-programm/README.md)
++   [iOS 核心开发者秘籍（第 5 版）（开发者文库）：程序员核心配方（开发者文库）](docs/the-core-ios-developers-cookbook-5th-edition-developers-libr/README.md)
 +   [CS 侦探：关于犯罪、阴谋与计算的算法故事](docs/the-cs-detective-an-algorithmic-tale-of-crime-conspiracy-and/README.md)
 +   [CSS 入门指南 (Peachpit 口袋指南)](docs/the-css-pocket-guide-peachpit-pocket-guide/README.md)
 +   [CUDA C++ 编程初学者指南：通过步进详解与实际应用解锁 GPU 计算潜力](docs/the-cuda-c-programming-beginners-guide-unlock-the-potential-/README.md)
