@@ -1,3 +1,0 @@
-# Reasons to Use the Document
-
-The benefit of adding this intermediate step of storing output in the document is the additional flexibility that it offers. By storing ODS output for later replay, you can adopt the philosophy of “save everything now, and worry about the details of actual output production later.” This approach will let you come up to speed on ODS quickly. Store output in the document now, and you can always come back to replay when you have found the right format for your work. With the document, you can experiment with different destinations, formats, and styles until you find the one that suits you. Furthermore, you can do this as many times as needed without running the original analysis. Your output will be there waiting for you.

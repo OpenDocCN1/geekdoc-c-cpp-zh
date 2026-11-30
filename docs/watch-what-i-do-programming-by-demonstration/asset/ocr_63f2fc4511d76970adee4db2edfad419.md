@@ -1,5 +1,0 @@
-for more general programs, we have designed representations of control constructs such as explicit loops and conditionals. We are also extending the language to include representations of other objects, such as dialog boxes, windows and menus. Because we would like the visual language to include representations of utilities that users may add to the system, we have designed a simple declarative language for specifying the graphical representations of operations. This enables the visual language to be extended easily. Finally, in order to allow the user to change or update a script, we are designing a graphical editor for the visual language.
-
-# Acknowledgments
-
-This work is supported by NSF grant number IRI-9020089. The first author is also funded by a grant from the Fannie and John Hertz Foundation.

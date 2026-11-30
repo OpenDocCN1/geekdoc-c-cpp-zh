@@ -1,9 +1,0 @@
-apply to the rib cage and the thoracic spine, the cervical spine, as well as, the limb joints. By daily repeated regimes of reprogramming of the muscles and the joints, it is possible to begin to modify these entrenched programs.
-
-In the entheogenic state it is possible to program in positive system activity. Under these conditions the net effect of stretchings and muscle exercises can be a positive system: excitation and reinforcement of the new patterns. During the entheogenic state it has been noticed that the activities of the negative systems are attenuated and thus allow a greater range of movement and joint stretching than without the entheogen. It has also been noticed that it is possible to contract the desired muscles more fully in this state than during the usual state. Caution must be observed, however, because it is now possible to contract muscles to the point where muscles, joint capsules, ligaments, and tendons can be strained leaving residual, unpleasant local pains after the primary entheogenic state is ended.
-
-By looking at the body image in a mirror while exercising in the entheogenic state it is possible to detect the supra-self-metaprograms for the body image—both the positive and the negative ones. You can see the negative metaprogram, for example, as the projection of an aged and crippled body assumed to be too old to be capable of changing the body image. A positive projected metaprogram might be that of an athletic young figure, for example.
-
-![](bbox=[0.112, 0.582, 0.423, 0.915])
-
-Certain kinds of negative attenuation and zeroing-out metaprograms are connected with pelvic movements. If there is a

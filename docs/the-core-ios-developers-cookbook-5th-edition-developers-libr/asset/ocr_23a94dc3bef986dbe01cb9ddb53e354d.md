@@ -1,9 +1,0 @@
-![](bbox=[0.15, 0.1, 0.9, 0.49])
-
-Figure 6-5 Otherwise identical, these two text fields produce different results upon becoming first responder. The top field (left image) presents a standard keyboard. The solid-color view assigned to the bottom field’s inputView property (right image) replaces the system keyboard.
-
-Because the purple view offers no interactive elements, there’s not much you can do. You cannot enter text; you cannot dismiss the “keyboard.” You can only marvel at the functionality of displaying a custom view. Reselect the top text field to switch back to the standard keyboard.
-
-For the most part, custom input views are not used for text input in real-life coding. Although input views play an important role in other design patterns, especially gaming, their utility for text is fairly limited. That’s because the inputAccessoryView property expands keyboard options without sacrificing built-in keys. Further, the range of keyboard options now includes numeric and decimal entry (added in iOS 4.1). These were the prevailing requirements for designing custom keyboards in early iOS releases.
-
-Where do custom input views make sense when working with text? For those willing to spend time and effort developing their own keyboards, taking into account the various platforms and orientations, not to mention Shift modifier keys, input views provide complete control over the user experience. You create a fully customized skinny input element that replaces the system keyboard with a look and feel uniquely suited to your design. This requires a huge amount of work, at many levels.

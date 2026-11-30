@@ -1,2 +1,0 @@
-+   [Python 量化金融：投资管理、交易与金融工程实用指南（Chapman and Hall／CRC 金融数学丛书）](README.md)
-+   [Python 量化金融：投资管理、交易与金融工程实用指南（Chapman and Hall／CRC 金融数学丛书）](quantitative-finance-with-python-a-practical-guide-to-invest.md)

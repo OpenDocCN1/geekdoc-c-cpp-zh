@@ -1,7 +1,0 @@
-![](bbox=[0.135, 0.105, 0.875, 0.525])
-
-Fig. 3. The membership functions of (a) the position error (b) the position error rate (c) the linear velocity after manual tuning
-
-# 4. Sewing fabrics with curved edges through a Genetic-based approach
-
-Real fabric pieces used for cloth making consist of edges with arbitrary curvature. This fact gave an impetus to tackle the problem of robot-handling fabrics with curved edges. To robot-sew fabrics of different shapes and materials is a rather difficult task that requires system flexibility and good quality of the final product. To compensate for ensuring high machine-hour rates, a high throughput is vital if product costs are to be kept low. To enhance system flexibility and its efficiency to handle various fabrics, fuzzy logic and visual servoing control has been employed. Curved edges pose additional difficulties in robot handling compared to straight edges, owing to the fact that up-to-date robots present limitations in their movements. The current industrial robots can only be programmed to perform straight or circular motions using internal commands. Sewing a fabric with arbitrary curvatures is a complicated task and can only be performed by approximating the curve with movements along straight-line segments (Zacharia et al., 2006). The robot makes a straight-line motion along the sewing line and a rotation around the needle-point simultaneously. This motion results in a smooth stitch that resembles the stitch produced by human operators.

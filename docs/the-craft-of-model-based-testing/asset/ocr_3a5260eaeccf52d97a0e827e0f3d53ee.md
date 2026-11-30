@@ -1,9 +1,0 @@
-# Chapter 3
-
-# Decision Tables
-
-Decision tables have been used to represent and analyze complex logical relationships for decades. Their rigorous formulation supports analyses of a crude form of completeness, and absolute forms of redundancy and consistency. In addition, they can support compilation under specific circumstances [CODASYL 1978]. They are ideal for describing situations in which a number of combinations of actions are taken under varying sets of conditions. Decision tables also form a skeleton to guide requirements elicitation between customers and developers. Some of the basic decision table terms are illustrated in Table 3.1.
-
-# 3.1 Definition and Notation
-
-A decision table has four portions: the part to the left of the bold vertical line is the stub portion; to the right is the entry portion. The part above the bold horizontal line is the condition portion, and below is the action portion. Thus, we can refer to the condition stub, the condition entries, the action stub, and the action entries. A column in the entry portion is a rule. Rules indicate which actions, if any, are taken for the circumstances indicated in the rules portion of the rule. In the decision table in Table 3.1, when conditions c1, c2, and c3 are all true, actions a1 and a2 occur (rule 1). When c1 and c2 are both true and c3 is false, actions a1 and a3 occur (rule 2). When we have binary conditions (true/false, yes/no, 0/1), the condition portion of a decision table is a truth table (from propositional logic) that has been rotated 90°. This structure guarantees that we consider every possible combination of condition values. Decision tables are deliberately declarative (as opposed to imperative); no particular order is implied by the conditions, selected actions do not occur in any particular order, and rules can be written in any order.

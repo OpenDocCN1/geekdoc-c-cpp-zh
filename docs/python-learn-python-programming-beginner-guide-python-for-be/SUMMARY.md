@@ -1,2 +1,0 @@
-+   [Python：学习 Python 编程 – 初学者指南 (Python 初学者,HTML,PHP, C,Java,Ruby,SQL 书籍 1)](README.md)
-+   [Python：学习 Python 编程 – 初学者指南 (Python 初学者,HTML,PHP, C,Java,Ruby,SQL 书籍 1)](python-learn-python-programming-beginner-guide-python-for-be_0.md)

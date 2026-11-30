@@ -1,9 +1,0 @@
-The proactor in our Web server example uses a Win32 completion port as its completion event queue. Similarly, it uses the Win32 `GetQueuedCompletionStatus()` function [Sol98] as its asynchronous event demultiplexer to remove completion events from a completion port.
-
-+   The concrete completion handler then processes the completion results it receives. If the completion handler returns a result to its caller, two situations are possible. First, the completion handler that processes the results of the asynchronous operations also can be the initiator that invoked the operation originally. In this case the completion handler need not perform additional work to return the result to its caller, because it is the caller.
-
-Second, a remote application or an application internal component may have requested the asynchronous operation. In this case, the completion handler can invoke an asynchronous write operation on its transport handle to return results to the remote application.
-
-In response to an HTTP GET request from a remote Web browser, an HTTP handler might instruct the Windows NT operating system to transmit a large file across a network by calling `WriteFile()` asynchronously. After the operating system completes the asynchronous operation successfully the resulting completion event indicates the number of bytes transferred to the HTTP handler. The entire file may not be transferred in one `WriteFile()` operation due to transport-layer flow control. In this case the HTTP handler can invoke another asynchronous `WriteFile()` operation at the appropriate file offset.
-
-+   After the completion handler finishes its processing it can invoke other asynchronous operations, in which case the whole cycle outlined in this section begins again.

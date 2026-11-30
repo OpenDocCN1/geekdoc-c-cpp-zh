@@ -1,1 +1,0 @@
-Digitized by the Internet Archive in 2022 with funding from Amateur Radio Digital Communications, Grant 151

@@ -1,3 +1,0 @@
-DOM access works as expected in most cases, although there are often complications when working with `<script>` and `<style>` elements. Since these elements contain scripting and stylistic information, respectively, they are often treated differently in browsers than other elements.
-
-Perhaps the most important thing to understand about the DOM is how it affects overall performance. DOM manipulations are some of the most expensive operations that can be done in JavaScript, with `NodeList` objects being particularly troublesome. `NodeList` objects are “live,” meaning that a query is run every time the object is accessed. Because of these issues, it is best to minimize the number of DOM manipulations.

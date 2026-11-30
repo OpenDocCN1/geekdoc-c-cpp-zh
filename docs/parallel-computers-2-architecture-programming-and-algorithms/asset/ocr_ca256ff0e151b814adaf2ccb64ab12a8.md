@@ -1,5 +1,0 @@
-![](bbox=[0.13, 0.1, 0.85, 0.65])
-
-FIGURE 2.5 Architectural block diagram of a CRAY X-MP/2, showing the two cpus, memory and principal data paths. The various letters are Cray's abbreviations for various registers in the machine (i.e. A, B, S, T and V). These are followed by a decimal number showing the number of registers. The 64 represents the length of register in bits, sn, st, vm and vl are other registers, see text. The ending 'F' designates floating-point operations.
-
-registers must be made directly with common memory and three 64-bit data paths are provided for this purpose. Two of the paths transfer input arguments from common memory to the vector registers and the third transfers the result from the vector register to common memory. Because the data paths are separate, two input arguments and one result can be transferred per clock

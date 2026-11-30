@@ -1,4 +1,0 @@
-
-# 威利最终用户许可协议
-
-请访问 www.wiley.com/go/eula 以获取威利电子书 EULA。

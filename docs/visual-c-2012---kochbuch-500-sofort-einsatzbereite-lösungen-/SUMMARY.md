@@ -1,2 +1,0 @@
-+   [Visual C# 2012 秘籍 [500 即用解决方案；语言、技术、OOP、GUI 和 Web 编程；开发 Windows 应用商店应用]](README.md)
-+   [Visual C# 2012 秘籍 [500 即用解决方案；语言、技术、OOP、GUI 和 Web 编程；开发 Windows 应用商店应用]](visual-c-2012---kochbuch-500-sofort-einsatzbereite-lösungen-.md)

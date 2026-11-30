@@ -1,1 +1,0 @@
-using OPNET are its (1) simulation of real-life network scenarios by using commercially available network components, (2) reusable and modifying network scenarios, and (3) facilities to insert real-time data from other compatible software.

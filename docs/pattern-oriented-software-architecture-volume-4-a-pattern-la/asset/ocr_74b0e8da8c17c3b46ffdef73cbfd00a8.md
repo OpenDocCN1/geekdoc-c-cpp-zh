@@ -1,3 +1,0 @@
-![](bbox=[0.1, 0.09, 0.91, 0.46])
-
-Template Method (453) is an alternative to STRATEGY that provides an equally feasible solution to support the variation of functional behavior in a class. STRATEGY resolves the problem via delegation, Template Method by inheritance. However, in accordance with the 'Scandinavian school of object-orientation,' the architecture directives for designing the warehouse management process control system favour delegation over inheritance in the case in which a relationship between classes is not purely structural. STRATEGY was therefore preferred over Template Method in the design of the warehouse topology domain object.

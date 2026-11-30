@@ -1,8 +1,0 @@
-![](bbox=[0.09, 0.08, 0.91, 0.41])
-
-Figure 7.3
-CDP recipients, 1961–1973.
-
-Whereas participation in the exam in 1965 had jumped by more than 300 percent from the previous year (possibly in anticipation of the imposition of these requirements), applications for the session in 1966 dropped by almost 85 percent. Of the eighty-eight scheduled examination sites, twelve were dropped for lack of attendance. A major controversy erupted within the data processing community, particularly in DPMA-oriented publications such as Datamation and Computerworld.
-
-Advocates of the academic requirements argued that such requirements not only elevated the status and legitimacy of the CDP but also were standard for most other professions, including law, medicine, engineering, and accounting. Opponents claimed that the specific course requirements were ambiguous, meaningless, and irrelevant. The DPMA Committee for Certification, which administered the CDP program, was flooded with letters from disgruntled applicants requesting special dispensation. Each case had to be individually evaluated.53 In 1966 only 1,005 candidates were approved to sit for the exam. In 1967, this number dropped to 646. This posed not only financial difficulties for the DPMA but presented a grave threat to the perceived legitimacy of the entire CDP program as well. Faced with the imminent collapse of their membership support, the DPMA admitted that “the established

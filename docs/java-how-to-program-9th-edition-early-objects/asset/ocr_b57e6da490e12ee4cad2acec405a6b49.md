@@ -1,5 +1,0 @@
-# # Java
-
-# ## HOW TO PROGRAM
-
-# NINTH EDITION

@@ -1,7 +1,0 @@
-ing to get an answer based on faith. It is not the same as a doctor’s answer. We should never hold ourselves out as doctors. If someone comes to me about a health issue, I can help them by saying kind, soothing words, but at the same time I tell them that they need to keep following their prescribed medical treatment to the letter.
-
-**BERGOGLIO:** For that, God gives us the instruments.
-
-**SKORKA:** That reminds me of an old story. There was a flood, and a man was stuck on the roof of his house yelling for help. Almost immediately, a canoe came by to rescue him, but he refused to get in. “I am going to stay here because G-d’s going to help me,” he said to the oarsman. Later on a firefighter’s lifeboat came by to save him and again he refused to get in. “No way—I’m staying here because G-d will save me,” he repeated. Then, a police helicopter came to the rescue but he refused to climb aboard saying the same thing, “G-d will save me” In the end, the man dies and when he gets to heaven, he complains to G-d, “Why don’t you help me? You let me die!” At that point, G-d gets furious with the man. “What do you mean I did not help you? I sent a canoe, a lifeboat and a helicopter and you did not take any of them!”
-
-**BERGOGLIO:** Very good, Rabbi. I would like to take up again the issue of leadership. I maintain that the leadership from a congregation cannot be equated to the leadership of an NGO (Non-Governmental Or-

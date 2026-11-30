@@ -1,7 +1,0 @@
-# APPENDIX B
-
-# Getting Started with the Survey Documentation and Analysis Software
-
-SURVEY DOCUMENTATION AND ANALYSIS (SDA) IS OPEN-source software that is used for online dissemination of data from many surveys and censuses, including the U.S. Decennial Census, the American Community Survey, and the Current Population Survey, all of which are collected by the U.S. Census Bureau and distributed through the Integrated Public Use Microdata Series (IPUMS). SDA is also used to disseminate data from large ongoing research projects such as the General Social Survey and the American National Election Study (see chapter 23). SDA allows users to do many types of statistical analyses (regressions, correlations, etc.) on data sets without downloading the data or using a desktop statistical program such as SPSS or Stata. For reference librarians, its most useful feature is its ability to make custom tables, called “crosstabulations” in statistics jargon.
-
-Only website administrators can load data sets into SDA, so you can analyze a data set with SDA only if an organization such as IPUMS or the Interuniversity Consortium for Political and Social Research (ICPSR) has that data set up for SDA access. Look on these organizations’ websites for links that say something such as “Analyze data online” or “Analyze data using SDA.”

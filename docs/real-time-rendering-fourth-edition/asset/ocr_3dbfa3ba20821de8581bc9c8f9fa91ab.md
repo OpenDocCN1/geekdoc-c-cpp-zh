@@ -1,5 +1,0 @@
-![](bbox=[0.143, 0.113, 0.871, 0.663])
-
-Figure 12.25. Image processing using pixel shaders. The original image in the upper left is processed in various ways. The upper right shows a Gaussian difference operation, the lower left edge detection, and lower right a composite of the edge detection blended with the original image. [Images courtesy of NVIDIA Corporation.]
-
-thermal imaging [734], reproduces film grain [1273] and chromatic aberration [539], perform edge detection [156, 506, 1218], generate heat shimmer [1273] and ripples [58], posterize an image [58], help render clouds [90], and perform a huge number of other operations [156, 539, 814, 1216, 1217, 1289]. Section 15.2.3 presents a few image processing techniques used for non-photorealistic rendering. See Figure 12.8 for but a few examples. These each use a color image as the only input.

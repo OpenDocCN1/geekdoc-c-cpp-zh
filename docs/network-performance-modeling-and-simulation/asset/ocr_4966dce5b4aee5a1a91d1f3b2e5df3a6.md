@@ -1,7 +1,0 @@
-seen, both aggregation procedures give a considerable saving in execution times in passing from PS to HS. This saving increases in relation to an increase in the size and use of the aggregate subnetworks. For example, if we consider four stations in the polling, and in the aggregate model the submodel \( S_l^0 \) is represented with an IS node, the saving is of a factor 5, 7, 11 for \( OL = 0.2, 0.5, 0.8 \), respectively; while if, in the original model there are 20 stations the saving is 8, 10, 15 for \( OL=0.2, 0.5, 0.8 \), respectively. The greatest saving is for the aggregation that uses an IS node, while when there is an aggregate node FIFO with server vacation and \( k \)-limited service discipline, the saving is less since the management cost of such nodes in the simulation is high.
-
-![](bbox=[0.18, 0.33, 0.83, 0.64])
-
-FIGURE 8.10. Comparison of aggregations in terms of CPU time saving.
-
-On the other hand, for the error introduced by the aggregation procedure we observe better performances for the second type of definition of the aggregate node, i.e., HS2, see Figures 8.8-8.9. Also, the approximation error increases as network utilization increases. This error is related to the estimate of the probability of losing the packets due to the finite capacity of the buffers in the station. In the analytical solution this value is always very low, while in the simulation this probability is not negligible and increases as network utilization increases. Thus as network utilization increases so too does the approximation error.

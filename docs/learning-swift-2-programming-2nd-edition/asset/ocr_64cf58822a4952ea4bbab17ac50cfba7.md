@@ -1,1 +1,0 @@
-cannot assign 'property1' in 'self'

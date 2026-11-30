@@ -1,9 +1,0 @@
-![](bbox=[0.28, 0.1, 0.72, 0.38])
-
-FIGURE 1.1 The history of computer arithmetic speed since 1950, showing an increase of a factor of 10 in 5 years.
-
-arithmetic computing speed every five years. This sensational increase in computer speed has been made possible by combining the technological improvements in the performance of the hardware components with the introduction of ever greater parallelism at all levels of the computer architecture.
-
-The first generation of electronic digital computers in the 1950s used electronic valves as their switching components with gate delay times† of approximately 1 μs. These were replaced about 1960 by the discrete germanium transistor (gate delay time of approximately 0.3 μs) in such second-generation machines as the IBM 7090. Bipolar planar integrated circuits (ics) on silicon, at the level of small-scale integration (ssi), with a few gates per chip and gate delay time of about 10 ns, were introduced in about 1965 and gradually improved until around 1975 gate delay times of slightly less than 1 ns were reliably possible. Although about five to ten times slower, much greater packing densities are possible with the alternative metal oxide silicon (mos) semiconductor technology. By the beginning of the 1980s microprocessors, with a speed and capacity about equal to the first-generation valve computers, were available on a single chip of silicon a few millimetres
-
-† The gate delay time is the time taken for a signal to travel from the input of one logic gate to the input of the next logic gate (see e.g. Turn 1974 p 147). The figures are only intended to show the order of magnitude of the delay time.

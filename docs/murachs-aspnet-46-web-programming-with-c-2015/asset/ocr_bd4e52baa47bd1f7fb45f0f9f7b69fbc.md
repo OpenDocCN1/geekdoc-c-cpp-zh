@@ -1,7 +1,0 @@
-# How individual user account authentication works
-
-To help you understand how individual user account authorization works, figure 20-2 shows a typical series of exchanges that occur between a web browser and a server when a user attempts to access a page that uses individual user accounts. The authentication process begins when a user requests the page. When the server receives the request, it checks to see if the user has already been authenticated. To do that, it looks for an authentication cookie in the request for the page. If it doesn't find the cookie, it redirects the browser to the login page.
-
-Next, the user enters a user name and password and posts the login page back to the server. Then, if the user name and password are found in the database, which means they are valid, the server creates an authentication cookie and redirects the browser back to the original page. As a result, when the browser requests the original page, it sends the cookie back to the server. This time, the server sees that the user has been authenticated and the requested page is sent back to the browser.
-
-By default, the authentication cookie is sent as a session cookie. In that case, the user is authenticated only for that session. However, you also can specify that the cookie be sent as a persistent cookie. Then, the user will be authenticated automatically for future sessions, until the cookie expires.

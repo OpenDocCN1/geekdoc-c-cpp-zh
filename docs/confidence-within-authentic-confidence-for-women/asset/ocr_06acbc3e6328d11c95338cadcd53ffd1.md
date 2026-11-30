@@ -1,3 +1,0 @@
-# # 214
-
-# # ADJUSTABLE LYE JACK

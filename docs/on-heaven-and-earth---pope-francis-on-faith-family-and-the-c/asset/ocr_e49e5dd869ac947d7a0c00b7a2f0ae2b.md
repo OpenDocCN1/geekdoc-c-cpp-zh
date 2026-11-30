@@ -1,7 +1,0 @@
-care and attention, relief, etc. Therefore, the integral religious man is called to be a just man, to bring justice to others. In this aspect, the justice of religion, or religious justice, creates culture. The culture made by a woman or a man that worships the living God is not the same culture made by the idolater. John Paul II had a very bold phrase: a faith that does not produce culture is not a true faith. He emphasized this: creating culture. Today, for example, we have idolatrous cultures in our society: consumerism, relativism, and hedonism are examples of this.
-
-**SKORKA:** Worship only makes sense when it is practiced with others; if not, it is not worship. What and whom exactly are we worshipping? This is an essential question. That is why I always say that priests and rabbis have to get their hands dirty. Religious services are only part of what makes up a religion. A sanctuary that is not filled with life and does not help people to sustain their lives is a part of the pagan culture.
-
-**BERGOGLIO:** I do not have any doubt that we must get our hands dirty. Today, priests no longer wear their cassocks. But a recently ordained priest used to do it and some other priests criticized him. So he asked a wise priest: “Is it wrong that I wear my cassock?” The wise priest answered him: “The problem is not if you wear a cassock or not, but rather if you roll up its sleeves when you have to work for the good of others.”
-
-**SKORKA:** Religions are dynamic and in order not to become outdated they must be in permanent contact

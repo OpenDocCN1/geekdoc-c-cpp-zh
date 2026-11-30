@@ -1,3 +1,0 @@
-```
-<Grid Style="{StaticResource PageStyle}">
-```

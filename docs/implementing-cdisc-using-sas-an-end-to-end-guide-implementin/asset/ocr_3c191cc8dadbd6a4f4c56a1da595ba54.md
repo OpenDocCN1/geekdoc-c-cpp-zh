@@ -1,5 +1,0 @@
-![](bbox=[0.19, 0.185, 0.71, 0.53])
-
-JMP Clinical comes pre-installed with CDISC-compliant study data. These data are from a large clinical trial conducted in the 1980s for a cardiovascular drug called nicardipine, which was subsequently approved to treat hypertension. This pivotal trial randomized more than 900 subjects with subarachnoid hemorrhages, approximately half of whom were randomized to receive nicardipine, while the other half received a placebo. In this chapter, this study is used to demonstrate the tools that JMP Clinical can provide, including the required variable check.
-
-Selecting Check Required Variables creates the window shown in the following screenshot. From here, you have the ability to load your own SAS dataset of required variables and to change the output directory from the process. For this exercise, we use the default values.

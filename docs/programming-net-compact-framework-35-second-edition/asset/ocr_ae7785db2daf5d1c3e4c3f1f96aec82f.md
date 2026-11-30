@@ -1,9 +1,0 @@
-# # Mobile Phone Programming
-
-This chapter reviews the two main Application Programming Interfaces (APIs) for Windows Mobile: Win32 and the .NET Compact Framework. Managed code memory management is explored in great detail.
-
-THIS DEVICE FAMILY boasts many different names: “cell phone” in the United States, “mobile” in Europe, “Handy” in Germany, and “converged device” among some industry pundits. Each falls short in describing the extent of what devices in this category can do. To call them “phones” is like calling a PC a “data entry terminal.” These terms capture one aspect of their respective devices, yet no single term can begin to express what is possible. Just as people are continually pushing the frontiers of PC uses, so too are new uses for cell phones continually being found. We have no doubt that some readers of this book are contemplating even more new ways to make use of such devices.
-
-Among the many interesting qualities of mobile phones is that they are personal devices. Some might consider a laptop to be personal, since many people carry one wherever they go. And yet, far more people carry a mobile phone wherever they go. Walk down a city street, sit in a coffee shop, cruise a shopping mall; in each of these places, almost everyone has a mobile phone in hand or close by. These devices are used to communicate (by voice or text), to plan (in a calendar or task list), and to enjoy media (music, pictures, or video).
-
-If you are new to Windows Mobile application development and are coming from the world of developing for Windows on desktop and server systems, you will encounter many familiar things. For example, the same

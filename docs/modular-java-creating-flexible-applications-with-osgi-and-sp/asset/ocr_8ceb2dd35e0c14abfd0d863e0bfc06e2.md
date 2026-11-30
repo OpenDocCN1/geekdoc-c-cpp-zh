@@ -1,3 +1,0 @@
-# What About Tomcat?
-
-If instead of Jetty you were to choose Tomcat as the web server, you would configure it in much the same way. You'd still need to create a fragment. But instead of being hosted by the bundle whose name is org.springframework.osgi.jetty.start.osgi, the Tomcat configuration fragment should be hosted by the bundle whose symbolic name is org.springframework.osgi.catalina.start.osgi. And instead of etc/jetty.xml, Tomcat's configuration should be in conf/server.xml (within the fragment). The conf/server.xml file should be a standard Tomcat configuration file.

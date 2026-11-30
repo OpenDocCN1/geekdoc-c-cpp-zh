@@ -1,4 +1,0 @@
-```
-func didBeginContact(contact: SKPhysicsContact) {
-}
-```

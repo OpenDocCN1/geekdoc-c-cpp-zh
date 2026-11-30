@@ -1,3 +1,0 @@
-```
-int result = await calculateValueAsync(...);
-```

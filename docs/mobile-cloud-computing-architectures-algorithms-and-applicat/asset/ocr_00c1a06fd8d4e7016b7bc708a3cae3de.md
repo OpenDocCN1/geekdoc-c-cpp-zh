@@ -1,7 +1,0 @@
-# # Author
-
-![](bbox=[0.108, 0.203, 0.345, 0.363])
-
-Dr. Debashis De earned his MTech from the University of Calcutta, Kolkata, West Bengal, India in 2002 and his PhD (engineering) from Jadavpur University, Kolkata, West Bengal, India in 2005. He is a senior member of the IEEE and member of the International Union of Radio Science. He previously worked as R&D engineer for Telekomics. Presently, Dr. De is the head of department and associate professor in the Department of Computer Science and Engineering of the West Bengal University of Technology, India and also adjunct research fellow at the University of Western Australia, Australia. He was awarded the prestigious
-
-gious Boyscast Fellowship by the Department of Science and Technology, Government of India, to work at the Herriot-Watt University, Scotland, UK. During 2008–2009, Dr. De received the Endeavour Fellowship Award from DEST, Australia, to work at the University of Western Australia. He also received the Young Scientist award both in 2005 at New Delhi and in 2011 at Istanbul, Turkey, from the International Union of Radio Science, Belgium. His research interests include location and handoff management, mobile cloud computing, traffic forecasting, green mobile networks, and low-power nanodevice designing for mobile applications. He has published in more than 60 peer-reviewed international journals, 50 conference papers, 2 research monographs, and 10 books. He can be reached at dr.debashis.de@gmail.com.

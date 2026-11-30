@@ -1,9 +1,0 @@
-![](bbox=[0.1, 0.1, 0.85, 0.32])
-
-Figure 7.1: An overview of the proposed FSRN architecture. The MSWT generates multi-way tasks with multiple positive and negative classes per training episode, increasing foreground anchor sampling and improving discriminability. The MSF module, on top of the FPN, enables a wide receptive field that covers the entire anchor area after fusion. During meta-testing, the introduced MSDA scheme enriches the scale-space, enhancing discriminability for novel classes. Improved class prototypes are achieved through the proposed GP technique.
-
-# 7.2.1 Architecture Overview
-
-The proposed FSRN model, illustrated in Figure 7.1, extends the well-known one-stage RetinaNet [Lin18] architecture to operate as a dense meta-detector. FSRN consists of two branches: one branch handles the query images, while the other handles the support images. Both branches share a backbone comprising a ResNet-50 with an FPN. In the support branch, the backbone is followed by a RoI-pooling operation to extract relevant feature maps from the support images. Global Average Pooling (GAP) is then applied, averaging across the shots dimension to obtain class prototypes. Subsequently, the MSF module combines the query features and class prototypes before passing them through the classification subnet, while the localization subnet only utilizes the query features.
-
-In the context of FSOD, we observe that relying solely on the focal loss ($\mathcal{L}_F$) as the training objective similar to RetinaNet [Lin18] is insufficient for the backbone to acquire robust disentangled representations for the novel categories. To improve discriminability and ensure stable training, we leverage a max-margin loss inspired by [Li21]. The objective of this loss is to minimize the

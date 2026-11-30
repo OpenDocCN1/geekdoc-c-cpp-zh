@@ -1,7 +1,0 @@
-This rule is particularly important when interacting with people who may not share your cultural background. Do not make assumptions about what you see. Continue to check what you see against what you hear and feel. This is called calibration, a sort of fine-tuning process that helps you get in sync during communication. Think of this process similarly to how you might think of each instrument of an orchestra tuning to one pitch. Tuning allows the instruments to play together in harmony. In interactions, calibration or tuning allows each person to follow the pitch or cue for better communication.
-
-# Rapport
-
-You may recall the presupposition, “The meaning of your communication is the response you get.” When there is misunderstanding or resistance, the likely reason is lack of rapport. The goal in creating rapport is not wholesale agreement of everything that is being communicated but rather to show the other person you understand what he or she is trying to communicate.
-
-You have no doubt shared a conversation that just flowed or met someone and felt you had known each other for years. If so, then you understand rapport. It is the difference between a conversation that feels awkward or uncomfortable and one that does not. When you notice the conversation is uncomfortable, use the pillars of NLP, as well as the individual’s output channels, to begin building rapport.

@@ -1,9 +1,0 @@
-We will now show a linear-recursive version of the algorithm. Firstly, the size of the problem is the length of the list (n). The base case occurs when the list contains one element, where the output is the input list since it is obviously sorted. In addition, the algorithm can also return an empty list if the input is empty. Thus, the method can return a if n <= 1.
-
-For the recursive case we can decompose the problem by reducing its size by a unit, where the main idea is to discard the smallest element from the list. This can be done in two ways. Firstly, the element can be swapped with the first one on the list. This naturally does not change the result (the sorted list), but allows us to discard the first element of the list after having swapped the elements. Therefore, if the input list is [7, 5, 3, 8, 4], it can be modified to [3, 5, 7, 8, 4] by swapping the 3 and the 7. In that case, the input to the subproblem of size n - 1 would be [5, 7, 8, 4], and a recursive diagram with this particular example could be:
-
-![](bbox=[0.17, 0.41, 0.83, 0.54])
-
-In order to solve the original problem, the recursive rule must concatenate the discarded smallest element ([3]) with the output list of the subproblem (note that the results are sorted lists). Listing 4.13 shows an implementation of the method that uses the function min to determine the smallest value in a list, the method index that returns the location of an element in a list, and the + operator to concatenate lists. An important detail regarding this algorithm is that it needs to make a new copy of the input list (in line 5) in order to not alter it when calling the method. In particular, without this copy the method would swap the first and smallest elements of the list.
-
-Another possibility for reducing the size of the problem consists of discarding the smallest element of the list directly, by calling the remove method. In this case, the recursive diagram would be:

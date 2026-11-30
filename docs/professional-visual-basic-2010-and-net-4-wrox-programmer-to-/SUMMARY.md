@@ -1,2 +1,0 @@
-+   [Visual Basic 2010 和 .NET 4 高级指南 (Wrox Programmer to Programmer)](README.md)
-+   [Visual Basic 2010 和 .NET 4 高级指南 (Wrox Programmer to Programmer)](professional-visual-basic-2010-and-net-4-wrox-programmer-to-.md)

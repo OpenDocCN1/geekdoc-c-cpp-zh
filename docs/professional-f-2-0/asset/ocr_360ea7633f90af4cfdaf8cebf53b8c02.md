@@ -1,6 +1,0 @@
-subscription, may be throttled by priority, or may provide limited access based on security roles.
-All these scenarios are possible by building services. And those services can also be built in F#.
-
-# SUMMARY
-
-This chapter leverages the powerful capabilities of F# to build rich, dynamic, and responsive Silverlight applications. Currently the tools are limited for F# Silverlight Application templates, but a C# or VB Silverlight Application template can be used to delegate all the important code to an F# Silverlight Library. Because Microsoft has implemented the FSharp.Core.dll (the F# runtime) for Silverlight, F# code can run in a multitude of browsers on multiple operating systems including Macintosh OS, Firefox, and Google Chrome browsers. Silverlight is a flexible application framework for both public Web applications and for Enterprise applications. Because Silverlight is a client-side technology, it can be easily deployed on any web server, including Linux and UNIX-based systems. As long as the users have installed the Silverlight plug-in in their browser, they can take advantage of all the power it offers. That is why Silverlight has been used for everything from the broadcast of the Olympics to real-time dashboards for financial advisors. Together F# and Silverlight make a powerful pair.

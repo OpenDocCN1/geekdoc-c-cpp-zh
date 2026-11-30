@@ -1,7 +1,0 @@
-laundry, and the dog.” Then, start working on how to get to the desired outcome. For example, would using a rewards system work? Are the children getting up early enough to let the dog out? Would the children help with the laundry if you stopped doing their laundry for them? Choose a plan to work toward your outcome and fine tune it until you consistently get the outcome you want.
-
-The pillars of NLP form the building blocks for successful communication. As you begin noticing your own responses and the responses of others, you will more easily build rapport. It is impossible to positively lead, influence, or connect with others without first building rapport. Practice using these skills until they become natural for you. Do not worry if it feels awkward at first. Remember that learning a new skill occurs in four phases: subconscious incompetence (where you do not have the skill or even an awareness of the skill deficit), conscious incompetence (an awareness of the skill deficit), conscious competence (awareness and emerging skill development), and subconscious competence (the skill is mastered and feels like second nature).
-
-As you work toward subconscious competence by becoming a master communicator, know you are building the foundation for ongoing success in your personal and professional life.
-
-As you continue to build communication skills, remember the pillars of NLP. This might take time and practice. It does not matter if you do not remember the names of each of the pillars in the beginning. What is most important is to

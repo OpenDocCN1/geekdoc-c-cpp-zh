@@ -1,8 +1,0 @@
-drug pushers, and girls caught in prostitution. It ended up being a large protest, where non-Catholics gathered, who did not share my faith, but who shared the love for their brother. I am not entering into politics, I am entering the flesh of my brother, who was placed on the mincing machine, in a slave factory. It is true that some also take advantage of this to introduce politics; that is why it is important to discern how to act in those circumstances.
-
-> SKORKA: As Isaiah said, Do not "[turn] your back on your own flesh."106
-
-> BERGOLIO: The translation that I use is “Do not be ashamed of the flesh of your brother.” The religious relationship involves a commitment, not an escape. There was a period in Catholic Spirituality that existed that was called _fuga mundi_107, now the concept is completely different—it is necessary to engage the world, but always from the religious experience. You recently mentioned that when a phenomenon occurs in one religion, it also tends to happen in another. The problem is serious when the spiritual is reduced to the ideological, and the religious experience loses strength and leaves an emptiness, turning to the world of ideas to fill itself. The other risk is to do charity work for its own benefit, acting as an NGO instead of acting from
-
-106 Isaiah 58:7
-107 Ed. Note: Latin for “escape from the world” or search for a completely isolated, mystical life.

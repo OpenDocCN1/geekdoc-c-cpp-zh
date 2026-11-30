@@ -1,3 +1,0 @@
-f) Adding the Tuning GroupBox, the radio station Label and the AM/FM RadioButtons. Add a GroupBox to the Form. Set its Text to Tuning and its Size to 120, 70. Add a Label to the GroupBox. Set its AutoSize to False, its Size to 40, 44, its BackColor to Black, its ForeColor to Silver, its Font to 12pt bold and its TextAlign to MiddleCenter. Set its Text to 92.9. Place the Label as shown in the figure. Add two RadioButtons to the GroupBox. Set the Text of one to AM and of the other to FM.
-
-g) Adding the image. Add a PictureBox to the Form. Set its SizeMode to StretchImage and its Size to 35, 70. Set the Image property to MusicNote.gif (located in this chapter's examples folder).

@@ -1,5 +1,0 @@
-![](bbox=[0.273, 0.088, 0.717, 0.386])
-
-# FIGURE 19-9
-
-These two latter cases can be corrected through the context menu. If you right-click on a missing package (or on the npm node itself), then an option to Install Missing npm Package(s) is available. Selecting that option will download the package and the version will appear to the right of the package name. If the package is no longer in the `package.json` file, a right-click on the package will show an Uninstall npm Package(s) option in the context menu. Choosing that option will uninstall the package, removing it from the npm node. There is a third way to install npm packages, which is to use the command-line interface. Along with supporting all of the dependency types, the command-line interface also allows you to install a package globally. To start, right-click on the project or solution in the Solution Explorer and select the Open Node.js Interactive Window option. This can also be done through the View . Other Windows . Node.js Interactive Window menu option. Figure 19-10 shows what the initial window looks like.

@@ -1,7 +1,0 @@
-+   B.1 Left: The framework utilized for the proposed ZDA-FSOD task during the novel task training (meta-testing) phase is represented. The network receives the novel source data X_N^s after applying query and support level augmentations. Right: Examples of the support and query images during the meta-testing phase (upper) and the inference stage (lower). The support images used during inference are the same ones utilized during the meta-testing and belong to the source domain.
-
-+   B.2 A depiction of different Domain Adaptations (DAs) implemented on a query image originating from a T-Less source domain image to perform Domain Randomization (DR).
-
-+   B.3 A depiction of the proposed Contrastive Foreground-Class Embedding (CFCE) contrastive loss is presented. The primary objective is to maximize the similarity between the features of the foreground query proposals, denoted as z_q^f, and the positive support class prototype c^+. Simultaneously, the goal is to minimize the similarity between z_q^f and the negative support prototype c^-. Furthermore, the utilization of augmented features, represented as (.)', complements the CFCE loss, promoting the learning of robust cross-domain features.
-
-+   B.4 Qualitative results comprising the three model variants meta-trained on source, MDTS-Aug, and MDTS using the 10-shot setting on the T-Less dataset.

@@ -1,7 +1,0 @@
-# # AN OVERVIEW OF TECHNIQUES FOR BANDWIDTH OPTIMIZATION
-
-# ## 3.1 INTRODUCTION
-
-As mentioned in Chapter 2, mobile data traverses through a variety of different networks as information is exchanged between a mobile device and a server located in a data center connected to the Internet. Each of these networks are supported and managed by network operators. Each network operator tries to maintain the maximum quality of experience of users accessing different data services on their network, while managing costs and improving its own profitability. There are three main challenges that any network operator faces as traffic increases: (i) how to get the maximum bandwidth out of its existing network that may be getting congested, (ii) how to reduce its cost of operations as the data growth happens, and (iii) how to make more money and profit from the data flowing on the network.
-
-This chapter looks at the first challenge—the task of getting more data through a network with a limited capacity—and discusses the various techniques that can be used to address the challenge. The techniques are presented in the context of a simplified model of a computer communication network. They can then be mapped onto the special cases for applying within different segments of the networks that may be congested for mobile data. In the first section of this chapter, we introduce that idealized model of the

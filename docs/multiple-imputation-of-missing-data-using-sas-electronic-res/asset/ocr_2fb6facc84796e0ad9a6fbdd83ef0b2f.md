@@ -1,5 +1,0 @@
-# 7.4 Summary
-
-Chapter 7 has illustrated applications of multiple imputation to two case studies. In the first case study, we compare design-adjusted logistic regression results from a complete case analysis with the same design-adjusted logistic regression results from a multiply imputed HRS 2006 data set. The comparison investigates the impact of doing nothing about missing data versus using multiple imputation to deal with missing data problems in a complex sample design data set.
-
-The second case study presents multiple imputation of missing data and subsequent analysis of longitudinal observations on seizures and the impact of treatment during a clinical trial. We present these case studies to provide practical guidance for analysts dealing with similar complex missing data problems in their daily work.

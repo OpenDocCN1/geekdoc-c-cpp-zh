@@ -1,8 +1,0 @@
-the online archive goes into how you can use your own data types in resource files.) By using the Open With menu item, you can use the XML Editor instead.
-
-> NOTE
-> The context menu for the Solution, Project, and Folder nodes contains the Open Folder in File Explorer item. This enables you to open File Explorer (Windows Explorer) quickly to the location of the selected item, saving you the hassle of having to navigate to where your solution is located, and then find the appropriate subfolder.
-
-# Adding Projects and Items
-
-The most common activities carried out in the Solution Explorer are the addition, removal, and renaming of projects and items. To add a new project to an existing solution, select Add . New Project from the context menu off the Solution node. This invokes the dialog in Figure 2-8. Project templates can be sorted and searched from this dialog, and the pane on the right side displays information about the selected project, such as the type of project and its description. As well, the light-weight installer means that a template you're looking for might be in a workflow that has not already been installed. To relaunch the installer and add a desired workload, there is an Open Visual Studio Installer link that will start that process for you. Chapter 11, “Project and Item Templates,” covers creating your own Project and Item templates, including setting these properties.

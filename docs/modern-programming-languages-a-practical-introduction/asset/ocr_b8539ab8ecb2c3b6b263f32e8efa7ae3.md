@@ -1,3 +1,0 @@
-been added to Java in the form of generics. Development of the SWI-Prolog system has also been significant, and it now conforms more closely to the ISO standard. The first edition avoided introducing the cut construct in Prolog; this edition does introduce it, in a limited way, and uses it in several examples and exercises.
-
-The Web site for the book is at http://www.webber-labs.com/mpl.html. Materials there include a full set of slides for each chapter, useful links for downloading and installing free language systems, and all the larger code examples from the text and exercises. There are also instructions for contacting the author to report defects and for accessing additional instructors-only materials.

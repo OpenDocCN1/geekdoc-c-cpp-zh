@@ -1,3 +1,0 @@
-The purpose of the game is to guess the location of a hidden treasure. The player makes a guess by pressing one of the four buttons. If they guess correctly, they gain $10. Otherwise, they lose $5. The game ends after 10 rounds. Follow the comments shown in the program’s source code to write the missing code and complete the program.
-
-See the Chapter 12 Resources and Review Guide at http://nostarch.com/smallbasic/ for more resources, review questions, and practice exercises for teachers and students.

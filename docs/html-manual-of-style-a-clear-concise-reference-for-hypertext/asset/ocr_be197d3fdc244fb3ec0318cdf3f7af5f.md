@@ -1,7 +1,0 @@
-solicitations—come from and what tools are used to create them. The answer is: from email marketing services.³ Constant Contact is one of the more popular email marketing services. A Constant Contact customer creates and maintains a database of email recipients with the service and composes formatted emails using Constant Contact’s web-based editor and online templates. Constant Contact charges a monthly fee for its service based on the number of recipient email addresses. Constant Contact’s approach is to build an email as a series of sections or blocks. Rather than bringing the entire email message into the editor, only one block is edited at a time. The editor has many of the same features as other WYSIWYG editors, including a button for directly editing a block’s HTML content. Figure 4.23 shows the beginning of the editing process for a newsletter, with the introductory paragraph being edited. The section being edited
-
-![](bbox=[0.303, 0.443, 0.702, 0.755])
-
-Figure 4.23: Editing an HTML email using Constant Contact
-
-3. Spammers do not use commercial email marketing services. They use custom spamming software that directly connects to outgoing email servers. Such spamming software is installed by Internet worms and other malware on the ordinary computers of unsuspecting users.

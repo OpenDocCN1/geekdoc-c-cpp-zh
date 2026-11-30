@@ -1,9 +1,0 @@
-# Memory Management
-
-Your application can allocate and free dynamic memory using any ANSI C compiler's malloc() and free() functions, respectively. However, using malloc() and free() in an embedded real-time system is dangerous because, eventually, you might not be able to obtain a single contiguous memory area due to fragmentation. Fragmentation is the development of a large number of separate free areas (i.e., the total free memory is fragmented into small, non-contiguous pieces). Execution time of malloc() and free() are also generally nondeterministic because of the algorithms used to locate a contiguous block of free memory.
-
-µC/OS-II provides an alternative to malloc() and free() by allowing your application to obtain fixed-sized memory blocks from a partition made of a contiguous memory area, as illustrated in Figure 12.1. All memory blocks are the same size, and the partition contains an integral number of blocks. Allocation and deallocation of these memory blocks is done in constant time and is deterministic.
-
-As shown in Figure 12.2, more than one memory partition can exist, so your application can obtain memory blocks of different sizes. However, a specific memory block must be returned to the partition from which it came. This type of memory management is not subject to fragmentation.
-
-To enable µC/OS-II memory management services, you must set configuration constants in OS_CFG.H. Specifically, Table 12.1 shows which services are compiled based on the value of configuration constants found in OS_CFG.H. You should note that none of the memory management services are enabled when OS_MEM_EN is set to 0. To enable specific features (i.e. service) listed in Table 12.1, simply set the configuration constant to 1. You will notice that OSMemCreate(), OSMemGet() and OSMemPut() cannot be individually disabled like the other services. That's because they are always needed when you enable µC/OS-II memory management.

@@ -1,7 +1,0 @@
-class statements and makes them more concise. Although dataclasses were designed for classes that mainly store data, they can still be used as regular classes. A downside, however, is that the use of multiple inheritance can be more difficult with dataclasses than with regular classes.
-
-The __slots__ class variable optimizes both memory usage and attribute access speeds. It comes with some limitations, however, such as, but not limited to, the inability to dynamically create attributes after initialization and increased complexity when using multiple inheritance.
-
-You can combine related class statements and save them as Python files. These class libraries then can be imported in other programs as modules. IDEs like Spyder will prompt users with the proper class names, arguments, methods, and documentation, removing the need to see all of the class definition code.
-
-There's a lot more to OOP than what we've covered here; it is the entire jungle, after all. If you think your projects would benefit from OOP and want to explore the topic further, you can find the official Python tutorial on classes at https://docs.python.org/3/tutorial/classes.html, the official dataclass documentation at https://docs.python.org/3/library/dataclasses.html, and the PEP 557 dataclass enhancement proposal at https://www.python.org/dev/peps/pep-0557/.

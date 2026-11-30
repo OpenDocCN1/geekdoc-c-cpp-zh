@@ -1,3 +1,0 @@
-```
-IWrapper<object> storedObjectWrapper = stringWrapper;
-```

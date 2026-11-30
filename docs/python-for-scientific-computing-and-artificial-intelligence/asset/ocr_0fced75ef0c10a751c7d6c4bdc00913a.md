@@ -1,9 +1,0 @@
-# The IDLE Integrated Development Learning Environment
-
-**Python** is currently the most popular programming language in the world; it is open source and freely available, which makes it the ideal package to support the learning of A-Level (High-School) Mathematics, to solve real-world problems in Scientific Computing and to grapple with Artificial Intelligence. Python is a high-level language developed by Guido van Rossum and first released in 1991. Python 2.0 was released in 2000 but was discontinued as version 2.7.18 in 2020. Python 3.0 was first released in 2008, and the latest version of Python, version 3.11.0 was released in October 2022.
-
-Note that all of the Python programs that accompany the book will be available through GitHub, where readers can download all Python and notebook files. This means that the book should not go out of date, as any changes in Python can be relayed using those media.
-
-In this chapter, the reader is first shown how to use Python as a powerful calculator—all readers should have used a calculator at school and I have found this approach to be popular with my students. Next, simple programming constructs are discussed. Functions are defined—the reader can think of this as adding buttons to your Python calculator. For and while loops are covered next by means of simple examples and if, then, else constructs round off the section. Finally, the reader is shown how to plot simple fractals (images repeated on ever reduced scales) using the turtle module. In this way, readers are able to understand programming constructs by plotting simple pictures.
-
-The chapter ends with some simple exercises and a short bibliography for further reading.

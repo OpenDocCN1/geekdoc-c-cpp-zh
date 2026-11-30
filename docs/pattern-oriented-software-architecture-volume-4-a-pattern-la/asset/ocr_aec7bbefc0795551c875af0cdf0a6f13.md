@@ -1,7 +1,0 @@
-Clients initially issue their requests to the first object in the ‘chain of responsibility.’ As the request passes through the chain, each object checks whether or not it can execute the request. If it can, the object performs its processing and returns any results. If it cannot, the object forwards the request to the request handling interface of its successor in the chain, if there is one, otherwise it returns an error.
-
-♦♦♦
-
-A CHAIN OF RESPONSIBILITY frees clients from knowing the ‘right’ object that will process each request they issue. This flexibility allows dynamic composition of arbitrary request-dispatching chains without modifications in either the clients or existing objects in the chain. The longer a Chain of Responsibility becomes, however, the more overhead is incurred due to the increased number of hops that requests make before an object processes them. In addition—and perhaps more significantly—clients have no assurance that the chain contains an object that handles the requests they issue.
-
-To specify a CHAIN OF RESPONSIBILITY, provide all objects with a reference to a potential successor object and a common EXPLICIT INTERFACE (281) to receive client requests. This interface is invoked on each object until one of them decides it is qualified to process the request and return the results. If the objects do not have a common EXPLICIT INTERFACE, use an OBJECT ADAPTER (438) to bring them into conformance.

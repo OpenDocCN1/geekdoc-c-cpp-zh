@@ -1,3 +1,0 @@
-![](bbox=[0.1, 0.1, 0.9, 0.7])
-
-Figure 5.13 (a) Registration using the affine transformation obtained by RANSAC and the homologous points shown in Fig. 5.12e. Registration using the homologous points shown in Fig. 5.12e and the parameters of the affine transformation obtained by (b) ordinary least squares, (c) weighted least squares, (d) least median of squares, (e) least trimmed squares when using 25% smallest residuals, and (f) rank estimator with the scoring function shown in Fig. 5.11 using $\alpha = 0.25$, $\beta = 0.50$, and $\gamma = 0.75$.

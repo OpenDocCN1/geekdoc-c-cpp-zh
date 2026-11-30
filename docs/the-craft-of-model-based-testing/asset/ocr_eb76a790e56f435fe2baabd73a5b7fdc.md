@@ -1,1 +1,0 @@
-# # The Craft of Model-Based Testing

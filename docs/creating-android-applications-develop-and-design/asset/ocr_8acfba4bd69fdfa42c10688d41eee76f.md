@@ -1,3 +1,0 @@
-# # 4
-
-# ACQUIRING DATA

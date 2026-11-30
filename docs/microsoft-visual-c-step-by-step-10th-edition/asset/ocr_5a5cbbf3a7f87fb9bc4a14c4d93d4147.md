@@ -1,6 +1,0 @@
-```
-class DerivedSubClass : DerivedClass
-{
-    ...
-}
-```

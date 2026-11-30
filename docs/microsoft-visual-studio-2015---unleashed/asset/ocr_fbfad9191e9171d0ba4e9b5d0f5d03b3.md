@@ -1,1 +1,0 @@
-https://github.com/MSOpenTech/winstore-jscompat.git

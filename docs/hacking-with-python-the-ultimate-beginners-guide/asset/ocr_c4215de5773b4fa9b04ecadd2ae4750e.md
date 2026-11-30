@@ -1,7 +1,0 @@
-# Conclusion
-
-At this point, you may have had some idea on how you can make your own computer system and network more secure – simply performing some of the codes that are given in this book as an example will give you the idea that there are just too many exploits out there that are available to criminal hackers and are used to compromise targeted computers. However, your new knowledge can prevent you from falling victim to these hackers and allow you to think ten steps ahead. Since you already are done reading a beginner’s guide to hacking with Python, the only next steps that you need to do is to hone your skills by improving open-source scripts and creating your own programs that you can share to other people that are interested in information security.
-
-Now that you have better knowledge about how criminal hackers hack using Python, you can fine tune that knowledge into developing programs that will mitigate these attacks. Take note that the hacking tools that were discussed here are also tools that can help you discover your own vulnerabilities that hackers can exploit. Since you are capable of using the same programming language that many sophisticated hackers use nowadays, you have the opportunity to stop them with better scripts and programs that you can also share to your network.
-
-If you have enjoyed reading this book and you believe that you have become a better hacker because of it, please take the time to share this book to fellow hackers and tell other readers about it on Amazon.com. I am excited to hear from you soon!

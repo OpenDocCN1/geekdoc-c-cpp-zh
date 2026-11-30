@@ -1,1 +1,0 @@
-For further study and to learn advanced Matplotlib features, check out the tutorials and user guide at the official website (https://matplotlib.org/) and at Real Python (https://realpython.com/python-matplotlib-guide/). You can find useful cheat sheets at https://matplotlib.org/cheatsheets/.

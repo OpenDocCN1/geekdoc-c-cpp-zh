@@ -1,7 +1,0 @@
-drin91 had already stopped handing out death sentences. And even if the opposite were true, they would not have been able to carry it out on Passover. And even if some well-known Jews had said at the time that Jesus was not the son of G-d, what right does anyone have, so many generations later, to blame their descendants?
-
-**BERGOGLIO:** Indeed, you cannot speak about a people that killed God, but I do not want to pass over something that we started to talk about. You said that in Argentina there was also—and there is—ecclesiastic anti-Semitism. I did not have the experience of John Paul II, who at school, had Jews as half of his classmates, but I have and have had Jewish friends. Maybe one of them was called “the Russian,” as we used to call [Jews] when we were children. I never had any problems with any of them. There are, as there were, anti-Semitic Catholics, but not with the virulence of the ’30s, when there were some churchmen who took that line. Today the policy of the Argentinean Church is clear: interreligious dialogue. One has to say that the pioneers in this direction were Cardinals Jorge Mejía and Antonio Quarracino.
-
-**SKORKA:** Mejia did a lot of work with Marshall Meyer. Together they founded the Instituto Superior
-
-91 That was the name in ancient Israel for an assembly of wise men composed of twenty-three judges in each Jewish city. The Great Sanhedrin was a supreme court with seventy-one members of the people of Israel.

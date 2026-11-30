@@ -1,3 +1,0 @@
-# Asymmetric Path Issue
-
-In the first scenario let's suppose one of the no-man's-land systems (a user workstation) between the firewall and the internal core router needs to send traffic to a system located on the internal network. The destination IP is determined to be non-local, so the workstation sends the packet to its default route (the internal core router) in the forward direction (Stage 1). The packet is sent to the destination inside the network by the core router, and on the return path the core router sends the reply directly to the workstation (Stage 2). Everything was symmetric and handled properly; no problems here:

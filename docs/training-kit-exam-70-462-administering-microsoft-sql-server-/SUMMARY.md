@@ -1,2 +1,0 @@
-+   [培训工具包（考试 70-462）：Microsoft SQL Server 2012 数据库管理指南 (MCSA) (Microsoft Press 培训工具包)](README.md)
-+   [培训工具包（考试 70-462）：Microsoft SQL Server 2012 数据库管理指南 (MCSA) (Microsoft Press 培训工具包)](training-kit-exam-70-462-administering-microsoft-sql-server-.md)

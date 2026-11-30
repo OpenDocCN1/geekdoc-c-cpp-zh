@@ -1,9 +1,0 @@
-Python's built-in os, pathlib, and shutil modules include useful high-level methods for working with files and folders. These methods execute without warning, however, so you'll need to be careful when moving, renaming, or deleting data.
-
-Python has other built-in tools for working with human-readable text files. To read a file, you first must open it as a file object using the open() function. Methods such as read() and readlines() can then be called on this object. To write to a file, you must open it in write mode and then call methods like write() and writelines(). To add data to an existing file without overwriting its contents, you must open it in append mode.
-
-You should always close files when you're through with them to release system resources and protect the file from being accidentally overwritten. You can manually close files using the close() method, or automatically by opening the file using a with statement.
-
-More complex data, such as Python dictionaries and lists, can be saved in binary format using the pickle module, or as human-readable strings using the json module. The shelf module helps you to store and access pickled objects in a shelf file, which is a persistent, dictionary-like object that assigns each pickled object a unique key name. Using the JSON format is faster and more secure than pickling, but not all Python objects and data types can be stored with JSON.
-
-Although it's important to understand the basic tools for file and folder management with Python, if much of your work involves data stored on disk, you'll want to read about the Python Data Analysis Library, otherwise known as pandas. This library contains high-level tools for moving data from disk into Python data structures and back again. Many file formats are accommodated, including Excel, CSV, TXT, SQL, HTML, JSON, Pickle, and HDF5. We look at pandas in Chapters 15 and 20.

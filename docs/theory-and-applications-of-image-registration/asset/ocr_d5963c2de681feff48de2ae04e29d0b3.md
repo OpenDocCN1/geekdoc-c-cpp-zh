@@ -1,9 +1,0 @@
-![](bbox=[0.1, 0.11, 0.85, 0.38])
-
-Figure 11.9 (a and b) GeoEye satellite images of Lake Onuma in Sendai, Japan, captured before and after the tsunami of 2011. These images are courtesy of Google. There are 97 homologous lines in the images, producing the registration and fusion results shown in (c) and (d), respectively.
-
-and 389 lines are detected in the after image. Correspondence has been found between 97 of the lines by the described method, producing the registration and fusion results shown in Fig. 11.9c and d. The registration RMSE in this example is 1.16 pixels.
-
-Another example demonstrating registration of the before and after tsunami images is given in Fig. 11.10. These images show the Yamamoto Town near Sendai, Japan, before and after the tsunami of 2011. These are Digital Globe and GeoEye images of the area and are courtesy of Google. The after image is covered by seawater due to the tsunami; however, some roads, bridges, and city structures remain above water and are visible. Overall, 166 lines are detected in the before image and 136 lines are detected in the after image.
-
-Many of the lines represent edges of man-made structures that are not affected by the tsunami. Some lines belonging to small buildings are displaced due to the force of the tsunami. Overall, 34 homologous lines are found in the images, producing the registration and fusion results depicted in Fig. 11.10c and d. The registration RMSE in this example is 1.25 pixels. The main structures such as roads, bridges, and boundaries of agricultural fields have kept their geometric integrity and, therefore, are registered accurately. Changes have occurred across the scene, which appear in red or light blue in the fused image.

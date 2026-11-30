@@ -1,8 +1,0 @@
-+   22.4 One-Sided Limits and Continuity ▶ 1034
-+   CHAPTER 22 REVIEW ▶ 1046
-+   CHAPTER 22 TEST ▶ 1047
-
-+   APPENDIX A The Metric System ▶ 1048
-+   ANSWERS TO ODD-NUMBERED EXERCISES ▶ 1058
-+   INDEX OF APPLICATIONS ▶ 1150
-+   INDEX ▶ 1153

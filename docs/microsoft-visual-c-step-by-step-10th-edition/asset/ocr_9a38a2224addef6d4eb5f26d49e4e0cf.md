@@ -1,3 +1,0 @@
-```
-Console.WriteLine(Utils.Sum());
-```

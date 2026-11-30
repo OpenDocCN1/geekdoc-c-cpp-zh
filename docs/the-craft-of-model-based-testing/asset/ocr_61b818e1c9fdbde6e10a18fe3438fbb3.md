@@ -1,1 +1,0 @@
-To my wife, Carol, our daughters, Kirsten and Katia, and the grandchildren from A to Z: Abbie, Gillian, Hope, Max, Nora, Vivian, and Zoe.

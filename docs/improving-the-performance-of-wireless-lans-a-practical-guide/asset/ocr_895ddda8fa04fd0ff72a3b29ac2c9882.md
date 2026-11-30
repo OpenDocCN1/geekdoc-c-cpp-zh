@@ -1,1 +1,0 @@
-4. Verification of OPNET results: Verify the OPNET results presented in the “Simulation Results” section using another simulator (e.g., ns-2).

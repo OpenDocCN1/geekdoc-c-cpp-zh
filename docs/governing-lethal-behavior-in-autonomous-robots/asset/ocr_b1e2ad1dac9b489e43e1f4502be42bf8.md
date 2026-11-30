@@ -1,7 +1,0 @@
-![](bbox=[0.126, 0.096, 0.876, 0.413])
-
-FIGURE P.1 Predator unmanned aerial vehicle. (Super Nova Images/Alamy.)
-
-not they directly participate. Wars unfortunately will continue and derivative technology from these ideas will be used. If your robotics research is of significance and it is published openly, it will be put to use in military systems by someone, somewhere, someday. Researchers are not immune from contributing to military applications by simply accepting funds from the Department of Defense. To ensure proper usage of this technology, proactive management by all parties concerned is necessary. Complete relinquishment of robotics research as proposed by Bill Joy is the only alternative [Joy 00], but one I do not personally favor.
-
-I remain active in my research for the DOD in battlefield applications of robotics for both the Army and Navy regarding the deployment of teams of robots, but it remains a personal goal that these systems and other related military research products will ultimately be ethically restrained by methods such as those described in this book, so they abide by the internationally agreed upon Laws of War. I also hope that this volume will spur others into not only considering this problem, but to help ensure that warfare is conducted justly even with the advent of autonomous robots, if international societies so deem it fit, and that those who step beyond those ethical bounds whoever they may be are successfully prosecuted for their

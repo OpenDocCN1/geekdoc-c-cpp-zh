@@ -1,1 +1,0 @@
-Problem 9.11 Extend the syntax of Coat with the object expression self. The intended interpretation of a method call call self m occurring in the body of a method is that the method named m within the same object is invoked. Modify the semantics such that all methods within an object are able to call each other in this way.

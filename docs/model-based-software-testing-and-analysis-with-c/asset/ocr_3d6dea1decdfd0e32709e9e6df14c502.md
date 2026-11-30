@@ -1,5 +1,0 @@
-![](bbox=[0.1, 0.11, 0.9, 0.63])
-
-Figure 7.1. Client/server: true FSM.
-
-and Listen, and the client executes socket. There are several runs where the client socket action is interleaved between different server actions. We know that all of these runs have to be equivalent because the client and server do not even begin to interact until the client's connect action. Before that, the order of the interleaving of client and server actions cannot make any difference. Indeed, all of these runs reach the same state. There are several other runs where the server executes Close before the client connects. Nothing interesting can happen after that, so these runs end in dead states. In the usual case where we want to see what happens after the client and server connect, we could replace all of the runs in Figure 7.2 by a single run without losing any useful information.

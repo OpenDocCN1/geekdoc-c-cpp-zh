@@ -1,7 +1,0 @@
-FIGURE 27.5 The NFL section at ESPN.com.
-
-![](bbox=[0.305, 0.115, 0.845, 0.475])
-
-In both examples, you see navigation elements at the top of the page (including some sub-navigation elements), a large area in the middle of the page for the featured item graphic, a rectangle on the right side containing links to top stories at the moment, and a second rectangle under the top stories links for the display of an advertisement. The only difference between the MLB section and the NFL section is the color scheme: The MLB section is part of a predominantly blue color scheme, whereas the NFL section is predominantly green. However, in both sections, you know that if you want to read the popular news stories, you look to the right of the page. If you want to navigate to another section in the site to the site’s main page, you look to a navigational element in the top left of the page.
-
-These consistent elements help ensure your users will be able to navigate throughout your content with confidence. From a maintenance perspective, the consistent structural template enables you to reuse pieces of the code. This code reuse typically happens through dynamic server-side programming outside the scope of this book, but in general it means that instead of copying and pasting the same HTML and JavaScript over and over, that client-side code only exists in one place and is applied dynamically to the content. Therefore, instead of making changes to thousands of files, you would only need to make a change once.

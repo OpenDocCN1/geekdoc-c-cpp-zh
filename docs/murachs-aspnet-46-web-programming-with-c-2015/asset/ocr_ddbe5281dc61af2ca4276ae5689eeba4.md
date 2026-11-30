@@ -1,5 +1,0 @@
-# How to define the parameters
-
-If you specify one or more parameters when you create a SELECT statement with the Query Builder, the next dialog box lets you define those parameters as shown in figure 13-10. Here, the list box on the left side of the dialog box lists each of the parameters you created in the Query Builder. To define the source for one of these parameters, you select the parameter in this list box. Then, you can use the controls on the right side of the dialog box to select the parameter's source.
-
-In this example, the source of the CategoryID parameter is set to the SelectedValue property of the control named ddlCategory. When I selected the ddlCategory control, the SelectedValue property was selected by default. If you want to use a different property as the source for a parameter, however, you can click the Show Advanced Properties link to display a list of the parameter properties. Then, you can set the PropertyName property to the control property you want to use.

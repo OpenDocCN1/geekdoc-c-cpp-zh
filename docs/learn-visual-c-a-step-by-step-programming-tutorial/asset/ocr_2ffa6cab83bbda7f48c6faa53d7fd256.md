@@ -1,7 +1,0 @@
-# # Installing and Using the Downloadable Solution Files
-
-If you purchased this directly from our website you received an email with a special and individualized internet download link where you could download the compressed Program Solution Files. If you purchased this book through a 3rd Party Book Store like Amazon.com, the solutions files for this tutorial are included in a compressed ZIP file that is available for download directly from our website (after registration) at: http://www.kidwaresoftware.com/learnvcs-registration.html
-
-Complete the online web form at the webpage above with your name, shipping address, email address, the exact title of this book, date of purchase, online or physical store name, and your order confirmation number from that store. We also ask you to include the last 4 digits of your credit card so we can match it to the credit card that was used to purchase this tutorial. After we receive all this information we will email you a download link for the Source Code Solution Files associated with this book.
-
-**Warning:** If you purchased this book “used” or “second hand” you are not licensed or entitled to download the Program Solution Files. However, you can purchase the Digital Download Version of this book at a highly discounted price which allows you access to the digital source code solutions files required for completing this tutorial.

@@ -1,3 +1,0 @@
-# PROFESSIONAL
-
-# Android™ Sensor Programming

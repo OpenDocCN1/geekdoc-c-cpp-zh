@@ -1,7 +1,0 @@
-![](bbox=[0.14, 0.11, 0.84, 0.31])
-
-Figure 8.4: Empirical distribution of prices.
-
-We can create a continuous distribution $F_P(p)$ for any $p$ by finding the largest $\hat{p}_t < p$ and setting $F_P(p)$ equal to this value, creating a step function. The function $F_P(p)$ is sometimes called a quantile distribution, and is a form of *nonparametric* distribution, since we are not fitting the distribution to any known parametric form. The good news is that it will perfectly match the data, which means that we will accurately represent the extreme tails that occur with electricity prices. The downside is that we require a good dataset to create these distributions, and we have to retain the dataset to compute the distribution, rather than just storing a small number of parameters as we would if we fit a parametric model for the distribution.
-
-We can sample from this distribution by generating a random variable $U$ that is uniformly distributed between 0 and 1. Let's say we generate $U = 0.70$. Then we want to find the price $p^{70}$ that corresponds to $F_P(p^{70}) = 0.70$, as illustrated in Figure 8.4. We write this mathematically by defining the inverse function $F_P^{-1}(u)$ which returns the price $p$ that produces $F_P(p) = u$. We can sample repeatedly from our price distribution by just sampling the uniform random variable $U$ and then observing a price $p = F_P^{-1}(U)$.

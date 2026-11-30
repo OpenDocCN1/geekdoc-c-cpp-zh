@@ -1,4 +1,0 @@
-+   12. Al-Haj, A., Odeh, A.: Robust and Blind Watermarking of Relational Database Systems. Journal of Computer Science (4)12, 1024-1029 (2008)
-+   13. Farfoura, M.E., Hong, S.J., Lai, J.L., Run, R.S., Chen, R.J., Khan, M.K.: A Blind Reversible Method for Watermarking Relational Databases Based on a Time-Stamping. Expert Systems with Applications 39, 3185-3196 (2012)
-+   14. Bhattacharya, S., Cortesi, A.: A Generic Distortion Free Watermarking Technique for Relational Databases. Proc. Fifth International Conference on Information Systems Security, pp. 252-264, India (2009)
-+   15. Schneier, B.: Applied Cryptography. John Wiley & Sons, Second edition (1996)

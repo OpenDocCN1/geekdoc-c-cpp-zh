@@ -1,9 +1,0 @@
-+   > **Import selected stored procedures and functions into the entity model:** While the entity data store supports the inclusion of stored procedures and functions, they need to be imported as functions in order to be accessible through the model. If you select this option, the stored procedures and functions that you choose in this dialog will automatically be imported into the model.
-
-+   > **Model Namespace:** This enables you to specify the namespace in which all the classes related to the model will be created. By default, the model exists in its own namespace (which defaults to the name of the model entered in the Add New Item dialog) rather than the default namespace of the project to avoid conflict with existing classes with the same names in the project.
-
-Select all the tables in the database to be included in the model. Clicking the Finish button in this screen creates an Entity Framework model that maps to the database. You might get prompted with a security warning about running a text template. The reason is that the generation of the classes used by Entity Framework is accomplished through a T4 Template. Visual Studio will prompt you for confirmation before running a template unless you have previously disabled that warning. See Chapter 43, “Code Generation with T4,” in the online archive for more information about T4 Templates. Once generated, you can view the model in the Entity Framework designer, adjust it per your requirements, and tidy it up as per your tastes (or standards) to make it ideal for querying in your code.
-
-# The Entity Framework Designer
-
-After the Entity Framework model has been generated, it opens in the Entity Framework designer, as shown in Figure 27-5.

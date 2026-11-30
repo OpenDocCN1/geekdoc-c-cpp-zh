@@ -1,3 +1,0 @@
-# NORMAL FLOAT AUTO REAL DEGREE HP
-
-![](bbox=[0.28, 0.12, 0.72, 0.35])

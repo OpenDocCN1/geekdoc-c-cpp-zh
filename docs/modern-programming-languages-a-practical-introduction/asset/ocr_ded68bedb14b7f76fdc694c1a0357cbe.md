@@ -1,7 +1,0 @@
-![](bbox=[0.16, 0.14, 0.42, 0.83])
-
-# Chapter 13 A First Look at Java
-
-# 13.1 Introduction
-
-This chapter is an introduction to the Java programming language. By the end of the chapter, you should be able to write simple expressions, statements, methods, and class definitions in Java. This chapter also gives an elementary introduction to the object-oriented style of programming. In this chapter and throughout the book, Java is used to illustrate some of the concepts of object-oriented programming languages and of imperative programming languages in general. Java is currently a very popular language, especially for the development of Web-based applications. With all this popularity, a brief reminder may be in order: this book's interest is purely linguistic. It will not cover the large and rapidly growing Java API, which supports (among other things) the creation of active Web pages. It will rarely even create complete Java programs. Nevertheless, if you find that Java appeals to you, this should provide a good starting point for your own further study and experimentation with the language. This chapter was designed for readers who have not seen an imperative or object-oriented language before.

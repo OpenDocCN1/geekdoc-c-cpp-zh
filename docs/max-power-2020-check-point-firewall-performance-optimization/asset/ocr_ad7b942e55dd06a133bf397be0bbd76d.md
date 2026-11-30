@@ -1,9 +1,0 @@
-policy rule with an action of “Inspect” to “Any”, for the reasons described here: sk101486: Non-HTTPS traffic (FTP/S, SMTP/S and more) are matched to HTTPS Inspection Policy and performs CPAS.
-
-# Other HTTPS Inspection Performance Recommendations
-
-Following are other general recommendations for minimizing the performance impact and delay experienced by users when HTTPS Inspection is active:
-
-+   1. Ensure that AES-NI is being properly detected and utilized on the firewall as specified in the Chapter 9 section “3DES vs. AES & AES New Instructions (AES-NI)”. The pkx1ld process can take advantage of the AES-NI capability which can improve AES-based operations 4-10X. When considering a new firewall that will implement HTTPS Inspection, choose firewall hardware containing a processor architecture that supports AES-NI. Generally speaking appliance model numbers 5600 and higher support AES-NI, except the 12200 model and the obsolete Power-1 9000/11000 series. The 3100 and 3200 appliance models also support AES-NI.
-
-+   2. If your firewall supports AES-NI, use the new cipher_util tool to configure what it calls “SSL Inspection” (HTTPS Inspection) to enable algorithms supporting Galois Counter Mode (GCM), and ensure that the GCM-based algorithms are listed first in the “Enabled” list. After GCM-capable suites at the top of the list, locate any other acceptable AES-based suites right below the GCM ones. GCM-capable cipher suites can leverage AES-NI much more effectively than the standard AES-based cipher suites. Cipher suites utilizing RC4 or 3DES are much slower should always be last, assuming they are enabled at all. When enabling or setting priority for the various cipher suites, pay attention to the bit length of the various algorithms being enabled or prioritized to ensure they meet your organization’s data security standards. These cipher changes can be made “on the fly” without the need to reboot the firewall. For more information about

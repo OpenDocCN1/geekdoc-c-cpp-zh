@@ -1,3 +1,0 @@
-```
-`NotifyPropertyChanged("SubTotal");`
-```

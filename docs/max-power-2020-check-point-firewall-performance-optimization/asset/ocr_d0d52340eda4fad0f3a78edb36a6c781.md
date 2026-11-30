@@ -1,5 +1,0 @@
-![](bbox=[0.145, 0.105, 0.79, 0.525])
-
-# Figure 5-60: Cluster Member Recovery Setting
-
-This setting ensures that if the higher-priority cluster member experiences constant failures (say from flaky hardware or a power issue), the cluster will not continually flap back and forth. If “Switch to higher priority Cluster Member” is set, ClusterXL will always try to ensure the higher-priority member (as configured on the “Cluster Members” screen) is in an active state. This concept is similar to the “Preempt” option in VRRP clustering. Unfortunately in this case the higher-priority member will always assert itself and try to remain active at all times, but as it experiences constant problems the cluster continuously flaps back and forth. With the recommended “Maintain current active cluster member” set, the most stable member will become active while the unstable member continues to go down over and over again, but does so harmlessly from the standby state.

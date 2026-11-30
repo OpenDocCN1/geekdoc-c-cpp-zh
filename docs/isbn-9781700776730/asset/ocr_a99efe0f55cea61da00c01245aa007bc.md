@@ -1,2 +1,0 @@
-Inline Functions
-Const Modifier

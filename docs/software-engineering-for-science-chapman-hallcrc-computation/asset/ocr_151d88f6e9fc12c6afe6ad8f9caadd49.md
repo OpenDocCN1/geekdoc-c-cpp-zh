@@ -1,3 +1,0 @@
-tional operator faults was least effective. Further, among the six MRs used in this study, additive and multiplicative MRs were most effective in identifying faults in all the categories.
-
-This study showed that certain MRs are more effective in identifying faults. In the future we plan to investigate this further and develop techniques to automatically prioritize the most effective MRs for testing a given program. We plan to add this functionality to MrPred. We also plan to incorporate information about fault categories when making this prioritization. Further, we plan to investigate techniques to automatically generate initial and follow-up test cases for given MRs so that the fault findings effectiveness can be further improved.

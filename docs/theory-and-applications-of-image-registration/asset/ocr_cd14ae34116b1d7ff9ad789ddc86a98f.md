@@ -1,7 +1,0 @@
-![](bbox=[0.1, 0.11, 0.85, 0.52])
-
-Figure 11.11 (a) A Landsat 5 reflectance image of an area over Phoenix, Arizona, and (b) a thermal IR image of the same area. These images are courtesy of the US Geological Survey. Overall, 55 homologous lines are obtained in the images, producing the registration and fusion results shown in (c) and (d), respectively.
-
-short, the described method has been able to find correspondence between 48 of the lines. Registration of the images with the obtained homologous lines is depicted in Fig. 11.12c. The registration RMSE in this example is 1.19 pixels. Fusion of the images is depicted in Fig. 11.12d, showing no major changes in the scene during the 20-year period.
-
-Multitemporal image registration is achieved by detecting lines in images and determining correspondence between the lines. Line correspondence is made faster by grouping the lines into subsets using spatial information about the regions on the two sides of each line. Line grouping reduces the number of line combinations that must be tested to find a sufficient number of homologous lines, enabling registration of the images. An earlier version of the method described in this chapter uses line endpoints to find initial homologous lines in the images [3]. Line grouping is found to speed up determination of the initial homologous lines by a factor of up to 100, depending on the number of lines in the images.

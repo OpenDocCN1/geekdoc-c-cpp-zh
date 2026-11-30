@@ -1,1 +1,0 @@
-This book is dedicated to my wife, Yan Wang, and to my daughter, Susan (Xue) Bai.

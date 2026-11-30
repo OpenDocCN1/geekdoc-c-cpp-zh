@@ -1,4 +1,0 @@
-```
-return ResultPack(procID, result);
-}
-```

@@ -1,1 +1,0 @@
-this topic, visit the SharePoint Developer Center at https://msdn.microsoft.com/en-us/library/office/jj162979.aspx.

@@ -1,9 +1,0 @@
-![](bbox=[0.35, 0.1, 0.65, 0.28])
-
-Figure 12.21 An instance and solution to the traveling salesman problem.
-
-a specific square, such that it visits every square only once. Implement a backtracking algorithm that provides one knight’s tour, and test it for n = 5 and n = 6. Besides n, the method will receive the coordinates of an initial square on the chessboard. Finally, it is not necessary to search for a “closed” tour that ends at a square that is one move away from the initial square.
-
-Exercise 12.6 — The “traveling salesman problem” is a classical discrete optimization problem. Given n cities, the goal is to find the shortest path that visits each one exactly once and returns to the starting city. Figure 12.21 shows the shortest path for 10 cities. Implement a backtracking algorithm that solves the problem. Assume that the locations of the cities are specified in a text file, where each line contains the x and y coordinates of the cities on a two-dimensional map. The file can be read with the loadtxt method from the NumPy package. The starting city will be the one specified in the first line of the file. In addition, consider Euclidean distances between cities (the salesman travels from one city to another by following a straight line). These can be computed, for example, with the method dist in the SciPy package. In particular, the recursive backtracking method should receive a matrix of distances between the cities (their locations are not necessary when using this distance matrix). Finally, test the code for n <= 10.
-
-Exercise 12.7 — The following problem is known as “tug of war.” Given a nonempty set of n numbers, where n is even, the goal consists of dividing it into two subsets of n/2 elements in order to minimize the absolute difference between the sum of the numbers in each subset. For

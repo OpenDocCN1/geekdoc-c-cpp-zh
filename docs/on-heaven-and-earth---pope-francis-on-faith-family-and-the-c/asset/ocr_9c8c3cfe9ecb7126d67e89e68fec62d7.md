@@ -1,6 +1,0 @@
-ideas. There are those that defend the DAIA's leadership during that time, but there are also inescapable truths—on one hand there are the enormous number of the victims' family members who criticize the DAIA and on the other Meyer proved everything that could be done and that the authorities did not do. His positive results prove the failure of the community's leadership.
-
-BERGOGLIO: In the case of the Catholic Church it is more complicated because of the historic relationship that was maintained with the State. The Church always preferred from the beginning to lobby rather than make public declarations, although there were some, and right after the coup. In the book 97 that was edited to mark the twenty-fifth anniversary of the document “Church and National Community,” in the third chapter it speaks about human rights, 98 and it mentions the declarations from May 1976. There were bishops who realized immediately what had happened; the case in point was that of Bishop Zazpe, who learned that the mayor of Santa Fe was savagely tortured and responded swiftly. Others who also realized immediately and fought were very worthy men like Hesayne, Jorge Novak, Jaime de Nevares. There were also Meth-
-
-97 Church and Democracy in Argentina, Conferencia Episcopal Argentina, Buenos Aires, 2006
-98 Pages 625-728

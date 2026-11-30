@@ -1,5 +1,0 @@
-# Figure 4.23 Time Trends of Systolic and Diastolic Blood Pressures by Study Site Identifier
-
-![](bbox=[0.05, 0.13, 0.86, 0.78])
-
-In Figure 4.23 on page 158, we can easily attribute the very large dip for blood pressures at Visit 13 to Site 05. Though the label presents subject 51002 as the individual responsible for this outcome, this can be somewhat misleading. Because both Tabs use the same data table, JMP computes the summary statistics (here, the means) directly, based on the selected option within Graph Builder (the platform used to create each figure) and using Study Site Identifier as an overlay on VS Treatment Time Trends Tab. To identify which subjects may contribute to this unusual finding, switch to the VS Subjective Time Trends Tab and use the Data Filter to subset to data for site 05. Right-click in the plots and go Add > Points; hovering over the points provides

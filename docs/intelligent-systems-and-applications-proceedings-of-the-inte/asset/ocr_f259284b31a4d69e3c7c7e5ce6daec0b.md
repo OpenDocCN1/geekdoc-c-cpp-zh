@@ -1,3 +1,0 @@
-model based on subtractive clustering for road header performance prediction", Elsevier Science, pp. 111–120, 2013.
-26.Mohammad Ilyas and Imad Mahgoub, “Handbook of Sensor Networks: Compact Wireless and Wired Sensing Systems”, CRC PRESS, 2005.
-27.Song Mao, Chenglin Zhao, Zheng Zhou, and Yabin Ye, “An Improved Fuzzy Unequal Clustering Algorithm for Wireless Sensor Network”, Springer Science and Business Media, pp. 206–214, 2013.

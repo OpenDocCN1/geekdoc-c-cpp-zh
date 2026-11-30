@@ -1,5 +1,0 @@
-# Figure 3.18 Scatterplot Matrix of Manually Entered Risk Indicators
-
-![](bbox=[0.056, 0.13, 0.856, 0.66])
-
-The y-axis is the Mahalanobis distance of each site from the multivariate mean or centroid. Smaller distances indicate sites that are closer to the centroid. Based on the reference line, six sites are considered extreme based on these seven covariates; this is in contrast to the 14 sites with red severity for **Overall Risk Indicator Manually Entered**. Performing hierarchical clustering and generating a heat map as described in Section 2.6.1.1 can provide insight into how individual covariates may contribute to outlier status. Other multivariate outlier analyses are possible from the red triangle menu: **Jacknife Distances** or **T Square**, which provide similar displays to Figure 3.19 on page 103.

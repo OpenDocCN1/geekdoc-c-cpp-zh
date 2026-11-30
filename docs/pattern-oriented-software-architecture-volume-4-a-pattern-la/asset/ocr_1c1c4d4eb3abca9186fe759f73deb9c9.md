@@ -1,9 +1,0 @@
-When a consumer thread running in the pool of RequestHandlers attempts to get a client request from an empty RequestQueue, the queue's get_request method atomically releases the monitor lock and the thread suspends itself on the not-empty monitor condition. It remains suspended until the RequestQueue is no longer empty, which happens when a ConnectionHandler running in the producer thread puts a client request into the queue.
-
-Monitor OBJECT simplifies our ORB's Half-Sync/Half-Async concurrency design by providing a concise programming model for sharing the RequestQueue among cooperating threads in which object synchronization corresponds to method invocation. The synchronized put_request and get_request methods use the RequestQueue's monitor conditions to determine the circumstances under which they should suspend or resume their execution.
-
-# 6.8 Interchangeable Internal ORB Mechanisms
-
-Communication middleware is often required to support a wide range of application requirements in an equally wide range of operational environments. To satisfy these different requirements and environments, an ORB may therefore need to support multiple implementations of its internal mechanisms. Examples of such mechanisms include alternative concurrency models, event and request demultiplexers, connection managers and data transports, and (de)marshalling schemes.
-
-One way to support multiple implementations of an ORB's internal mechanisms is to configure the ORB statically at compile time using preprocessor macros and conditional compilation. For example, as/dev/epoll and the WaitForMultipleObjects function are only available on specific operating systems, ORB source code written in C or C++ can be interspersed with #if ... #elif ... #else ... #endif conditional compilation blocks. The value of macros examined by the preprocessor can then be used to choose the appropriate event demultiplexer mechanisms during compilation.

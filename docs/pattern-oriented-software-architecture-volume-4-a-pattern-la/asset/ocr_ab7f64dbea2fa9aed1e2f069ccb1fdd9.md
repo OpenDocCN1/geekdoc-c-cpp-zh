@@ -1,3 +1,0 @@
-The WRAPPER FACADE pattern provides object-oriented and semantically meaningful access to a low-level API that offers a whole set of non-object oriented functions, such as an operating system or graphical user interface library. The goal of WRAPPER FACADE is to simplify access to a low-level API, thereby ensuring robust access and platform independence. In some ways WRAPPER FACADE is thus similar to OBJECT ADAPTER, but in addition to their different levels of scope, WRAPPER FACADE encapsulates the low-level API, whereas OBJECT ADAPTER still allows access to the adaptee's interface directly.
-
-![](bbox=[0.29, 0.3, 0.83, 0.76])

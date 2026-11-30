@@ -1,9 +1,0 @@
-(closed) terms over some equational theory. Thus, it is shown how transition-system spaces can be used to provide equational theories with operational semantics.
-
-Example 3.2.1 (Operational semantics) An illustration of what is involved is given by considering the equational theory T1 = (Σ1, E1) of Example 2.2.5. As shown in Example 2.2.11, each closed term over this theory is derivably equal to a closed term of the form s^n(0) for some natural number m. These terms s^m(0) can be transformed into a transition system as follows: the term 0 is a terminating state, and there is a transition from state s^(m+1)(0) to state s^m(0) for each natural number n. For simplicity, just one label is considered here, denoted 1. In this way, the state s^m(0) is characterized by having a sequence of exactly m transitions to a terminating state. Figure 3.8 shows the transition system induced by closed term s^m(0).
-
-![](bbox=[0.35, 0.46, 0.65, 0.64])
-
-Fig. 3.8. The transition system corresponding to closed Σ1-terms s^2(0).
-
-The general idea is to define transition systems for all closed Σ1-terms of theory T1 such that two closed terms, i.e., states, are bisimilar exactly when these terms are derivably equal in the equational theory. The desired transition-system space can be constructed in the following way: any transition for a certain closed term led by a certain function symbol is derived from the transitions of the arguments of the function symbol. The same holds for the termination predicate: whether or not a term is a terminating state is derived from the termination of the arguments of the leading function symbol. In other words, transitions and termination are determined based on the structure of terms. Since the transition-systems framework has an operational flavor, the

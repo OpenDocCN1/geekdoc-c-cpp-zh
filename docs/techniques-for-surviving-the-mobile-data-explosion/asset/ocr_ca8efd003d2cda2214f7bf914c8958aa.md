@@ -1,7 +1,0 @@
-# CHAPTER 8
-
-# ENTERPRISE-ORIENTED DATA MONETIZATION SERVICES
-
-In this chapter, we look at the data monetization services that a mobile network operator can offer to the other set of its users, namely, the enterprises. In the ecosystem description as discussed in Chapter 2, an enterprise is an organization that has several individual members, and these individuals all access the data services through the mobile network operator. Such an enterprise could be a business. For example, a bank or a car dealership would be an enterprise. They could also be local government (e.g., city employees or police department) or a national government agency or a not-for-profit organization. An enterprise usually has its own enterprise IT infrastructure, consisting primarily of data centers and services that are intended for its employees. The enterprise may negotiate group agreements for its employees with the mobile network operator to offer special plans or deals for them.
-
-We begin this chapter with an overview of the model for enterprise access and how the mobile network operator may offer services to an enterprise. We also examine how a competing approach to providing the same services may be offered by a competing application service provider. Then we discuss the differentiators that a mobile network operator may have compared to the application service provider, followed by an overview of some services that can be provided to the enterprise.

@@ -1,3 +1,0 @@
-# BEGINNING
-
-# iPad™ Application Development

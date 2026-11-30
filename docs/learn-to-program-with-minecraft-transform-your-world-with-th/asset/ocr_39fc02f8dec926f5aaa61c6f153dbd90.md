@@ -1,1 +1,0 @@
-Whatever you choose to do with programming in the future, I sincerely wish you the best of luck. For me, programming has been an amazing hobby that luckily turned into a full-time job. If we ever meet in person, make sure we give each other a high five!

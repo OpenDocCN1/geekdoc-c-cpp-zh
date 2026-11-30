@@ -1,3 +1,0 @@
-```
-public event PropertyChangedEventHandler PropertyChanged;
-```

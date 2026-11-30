@@ -1,1 +1,0 @@
-If you now check the contents of your MongoDB database, you will find the 2 record's inserted into the MongoDB database.

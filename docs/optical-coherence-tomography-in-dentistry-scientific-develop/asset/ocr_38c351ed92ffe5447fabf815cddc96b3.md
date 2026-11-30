@@ -1,3 +1,0 @@
-![](bbox=[0.306, 0.122, 0.686, 0.805])
-
-FIGURE 10.3 (A) Stereomicroscopic image (×6.5 magnification) of porcine jaw incisors after 24-hour storage in 10% formalin solution. (B) SD-OCT and (C) SS-OCT images obtained in the region corresponding to the line in (A). (D) Same as in (C), showing an expanded image highlighting the gingival sulcus, where the white dashed line was drawn as a guide. CD = calculus deposition, DEJ = dentin-enamel junction, G = gingival tissues. The arrows show the interface between free gingiva and tooth surface. Scale bars are 1 mm (B and C) and 500 μm (D). Reprinted with permission from (Mota et al. 2012a) © John Wiley & Sons – Books.

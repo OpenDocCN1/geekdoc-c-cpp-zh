@@ -1,3 +1,0 @@
-Chapter 22 ("A System-Wide Macro Facility Based on Aggregate Events") extends the notion of high-level events and shows the advantages that can result from using a hierarchy of high-level events.
-
-The final two chapters describe input techniques for improving the communication between the user and the PBD System. Chapter 23 ("Making Programming Accessible to Visual Problem Solvers") discusses "graphical annotations" as a useful input technique for people who think visually. Chapter 24 ("Using Voice Input to Disambiguate Intent") discusses how voice commands offer a less disruptive way for users to interact with PBD systems.

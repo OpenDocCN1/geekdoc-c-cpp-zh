@@ -1,5 +1,0 @@
-# Professional:
-
-# Financial:
-
-# Spiritual:

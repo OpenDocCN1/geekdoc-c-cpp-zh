@@ -1,2 +1,0 @@
-+   [Visual Studio 2010 与 .NET 4 六合一 (Wrox Programmer to Programmer)](README.md)
-+   [Visual Studio 2010 与 .NET 4 六合一 (Wrox Programmer to Programmer)](visual-studio-2010-and-net-4-six-in-one-wrox-programmer-to-p.md)

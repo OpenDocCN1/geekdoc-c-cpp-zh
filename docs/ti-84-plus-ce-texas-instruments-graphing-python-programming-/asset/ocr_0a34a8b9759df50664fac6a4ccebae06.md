@@ -1,3 +1,0 @@
-# Cabri Jr. App
-
-The Cabri Jr. App allows you to draw, transform, manipulate, measure, name and erase all your geometrical constructions, as many times as you want. With the app, you can transfer your Cabri Jr figure files from your calculator into your computer and export your Cabri Geometry II Plus figure files from your computer to your calculator. Cabri Jr is preloaded in graphing calculators such as the TI-84 Plus CE Graphing Calculator.

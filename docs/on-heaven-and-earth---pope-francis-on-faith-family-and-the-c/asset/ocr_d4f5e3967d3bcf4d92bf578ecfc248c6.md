@@ -1,7 +1,0 @@
-tradition29 teaches us that the Talmud30 says that the world is sustained by the presence of thirty-six righteous men. However, as soon as any of them believe themselves to be righteous, they no longer are.
-
-> BERGOGLIO: A natural distress comes over me when these phenomenal healers appear, even when revelations appear and visions; these things put me on the defensive. God is not a sort of Andrei51 that sends messages all the time. It is different when a believer says that he is feeling something. Nevertheless, one has to admit that throughout history prophesies have existed and continue to exist. A place has to be left for someone whom God has chosen as a prophet, with the characteristics of a prophet. These, however, are not the people that normally say they bring a note from heaven. I have had to denounce many cases in Buenos Aires, because they are more common and frequent than one would believe. To think that what you or I feel as spiritual consolation when we pray is a prophecy or a revelation for the entire world would be very naïve. At times, there are things that people feel,
-
-29 Hasidicism is a Jewish movement born in Eastern Europe in the eighteenth century. It has a very rich mystical content and it helps revitalize the faith of its members through canticles, dances, and traditions.
-50 Babylonian Talmud, Sanhedrin, 97, b
-51 Ed. Note: Andreani is the largest Argentinean express mail carrier.

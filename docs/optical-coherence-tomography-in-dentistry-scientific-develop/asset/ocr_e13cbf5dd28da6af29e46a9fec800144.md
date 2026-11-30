@@ -1,8 +1,0 @@
-# TABLE 7.1 (Continued) Studies Using OCT-images in Primary Teeth
-
-| Study | Clinical or laboratorial | Aim | OCT | Results |
-| :--- | :--- | :--- | :--- | :--- |
-| Murayama et al. 2018 | Laboratory evaluation of 18 primary teeth | Examination of the effects of a coating filler on changes in the structure of artificially demineralized tooth enamel | TD-OCT (1310 nm) | OCT was successfully used to track remineralization and test the ability of a coating material to inhibit demineralization |
-| Thomas et al. 2021 | Laboratory evaluation of 36 primary teeth | Identification of remineralizing efficacy of Fluoride Varnish | SS-OCT (1325 nm, axial resolution 12 µm) | SS-OCT images showed demineralization and an outer growth layer in post-remineralization |
-| Bakhsk et al. 2021 | Laboratory evaluation of 40 primary teeth Class-V cavities were prepared on the buccal and lingual surfaces of each tooth | Assessing microleakage upon composite restorations in primary teeth | CP-OCT (1310 nm, axial resolution 12 µm) | OCT was able to demonstrate interfacial microleakage and no loss of interfacial adaptation |
-| Al Tuwirqi et al. 2021 | Laboratory evaluation of 30 primary molars with a standardized round class-V cavity on the buccal surface | Evaluating of the internal adaptation of pulp capping materials when used as indirect pulp capping | CP-OCT (1310 nm, axial resolution 12 µm) | OCT showed the internal adaptation of the tested dental pulp capping materials non-destructively |

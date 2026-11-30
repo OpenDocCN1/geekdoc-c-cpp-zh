@@ -1,1 +1,0 @@
-Question: If you specify PIA-less deployment, when you deploy an application that uses a COM component, is it still necessary to deploy the COM component, too?

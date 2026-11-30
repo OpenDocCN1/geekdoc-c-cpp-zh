@@ -1,9 +1,0 @@
-For many, video games are now part of day-to-day life, but the contexts in which they are found are changing. Video games are again moving on, their boundaries only constrained by data connection or battery life. Gaming is becoming a far more collective experience, not only found online or in MMO, but one which inhabits the world around us, equal to our virtual connected lives.
-
-# PHYSICAL GAMING ENVIRONMENTS
-
-Real world, adventure-based gaming began to emerge in mid-nineteenth-century England with the birth of letterboxing. This is a form of treasure hunt where weatherproof boxes are hidden in the countryside and hikers (players), guided by written coordinates and instructions, embark on an orienteering exercise cross country, using a map and a compass. Hikers would leave a postcard addressed to themselves or to a friend, in the box, and take one that had been left by a prior visitor. They would then post it onto the unknown recipient, hence “Letterboxing.” The pursuit continues with thousands of hidden boxes on Dartmoor, Devon (UK), alone.
-
-# Real World Applications
-
-As we grow older, opportunities to express youthful behavior through collective play become fewer. Common amongst many communities since the birth of civilization, people have sought to engage each other in unifying gaming events. The catalytic effect of mobile technology is presenting new opportunities for collective experiences through games. The revolution in mobile technology, and the subsequent app explosion, have seen the desire to be outward-bound rekindled. Some of the main proponents of this physical and digital culture have been geocaching, munzee, and dead drops, which

@@ -1,7 +1,0 @@
-![](bbox=[0.13, 0.1, 0.86, 0.45])
-
-FIGURE 3.51 A photograph of an array board from the mini-DAP, showing the technology used. The large square packages are lsi gate array chips containing 16 processors. (Photograph courtesy of AMT Ltd.)
-
-neighbour connectivity with optional wrap-around is implemented between processing elements and row and column highways connect pes to bits in the mcu and the hcu (host connection unit). Indeed, the mini-DAP is source-code compatible with its predecessor, in both DAP FORTRAN and APAL (DAP assembler) languages.
-
-The implementation of the prototype mini-DAP is in ttl and cmos components, with the array of processing elements being implemented in 4 x 4 subarrays contained in a customised National 6224 gate array. This uses cmos technology and the chips are packaged in 120 pin-grid array packages. The development of this chip, coupled with the advance in memory technology over the last five to ten years, has brought about a substantial reduction in the number of chip packages in the mini-DAP system. The main-frame DAP used on average five packages per re, whereas the mini-DAP uses one gate array and eight memory chips (1 Mbyte option) for a 4 x 4 subarray. This order of magnitude reduction in parts, combined with the smaller array size, allows the machine to be packaged in an office environment pedestal cabinet, dissipating less than 1 kW of power. Figures 3.50 and 3.51, respectively, show the physical size of the mini-DAP and the technology used.

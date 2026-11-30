@@ -1,9 +1,0 @@
-# GENERAL SCIENTISTS NEEDED
-
-THE PERSONS WHO CAN UNDERSTAND AND ABSORB this kind of theory need understand over a broad intellectual and emotional front. They need understanding and training in depth in multiple fields of human endeavor. General scientists can probably understand it best. The scientists to whom I have presented this theory, evidenced an immediate understanding and an immediate grasping of the basic fundamentals and consequence of the theory.
-
-A second group who have no difficulty with the computer aspects of the theory but who may have difficulty with the subjective aspects is that large group of young people who have become immersed in computer use and programming. A few of this group may have the necessary biological and psychoanalytic background to understand this viewpoint. Additional training in self-analysis itself may be given to these few. Classically trained psychoanalytic scientists may find this theory useful with further study of computer programming aspects.
-
-For purposes of this discussion, a general scientist is a person trained in the scientific method and trained in watching one's own mind operate and correcting one's scientific as well as philosophical and pragmatic errors as a result of such observations. In a sense, general scientists are scientists who are willing to study more than just one narrow specialty in an attempt to grasp as much knowledge as they can under the circumstances from other fields than their own. General scientists have a grasp of symbolic logic and of mathematics that they apply to problems other than their scientific specialty.
-
-As with most insights into the innermost realities, advantages of this viewpoint cannot be seen directly until this way of thinking is absorbed into your mind. Those in the psychoanalytic group may have difficulties because few of them are trained in the general purpose types of thinking involved in general purpose computers.

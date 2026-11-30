@@ -1,5 +1,0 @@
-# Warning about Renaming Output Objects
-
-After renaming documents and then folders, the next logical step in detail would seem to be renaming output objects. Although this is technically permissible, for the purposes of this chapter, it is better to leave output objects alone. When working with the output of SAS procedures, renaming breaks the association between the standard names for those tables and your work. For example, if you rename the ParameterEstimates#1 object to something shorter, such as Params#1, someone who views your document might not realize that your object Params#1 is actually the ParameterEstimates#1 output from the REG procedure. Deprived of this connection, they might not be able to discern the origin of your output or fully make use of the standard names of those tables.
-
-The most important reason not to rename output objects is that the standard names are well documented, whereas somebody reading your code would have to work harder to discern the purpose of your renamed table. Therefore, it is recommended that you limit yourself to renaming only documents and folders that you create, leaving folders created by SAS alone.

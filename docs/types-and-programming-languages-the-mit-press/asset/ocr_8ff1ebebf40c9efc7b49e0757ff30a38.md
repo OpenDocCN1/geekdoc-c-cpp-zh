@@ -1,3 +1,0 @@
-# PART I
-
-# Untyped Systems

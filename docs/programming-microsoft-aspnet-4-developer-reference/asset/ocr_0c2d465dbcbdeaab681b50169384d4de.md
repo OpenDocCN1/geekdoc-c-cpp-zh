@@ -1,3 +1,0 @@
-obtain incredibly powerful results. Writing a control is a matter of defining an appropriate object model and providing an effective rendering algorithm. Aside from these two points, other equally important aspects of control development are containment, naming, and integration with the engine that supplies state management.
-
-In this chapter, we've built a few ASP.NET controls with different capabilities, from simple components capable of rendering an HTML tree to controls with rich support for data binding and templates.

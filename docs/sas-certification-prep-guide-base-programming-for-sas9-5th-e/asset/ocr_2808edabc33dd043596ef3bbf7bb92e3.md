@@ -1,1 +1,0 @@
-# SAS Certification Prep Guide: Base Programming for SAS 9, Fifth Edition

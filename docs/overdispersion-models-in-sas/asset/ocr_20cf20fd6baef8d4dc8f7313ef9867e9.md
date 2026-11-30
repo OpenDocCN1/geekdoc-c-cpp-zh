@@ -1,1 +1,0 @@
-Morel, Jorge, and Nagaraj Neerajal. Overdispersion Models in SAS®. Copyright © 2011, SAS Institute Inc., Cary, North Carolina, USA: ALL RIGHTS RESERVED. For additional SAS resources, visit support.sas.com/publishing.

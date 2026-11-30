@@ -1,7 +1,0 @@
-# The difference between customization and style sheet themes
-
-When you use themes, you should realize that ASP.NET provides for two different types of themes, although they're created the same way. The difference between these themes is how they're applied. If, for example, you use the theme attribute of the pages element in the web.config file to apply a theme to all pages, as shown at the top of Figure 10-3, the theme becomes a customization theme. If you use the styleSheetTheme attribute, the theme becomes a style sheet theme.
-
-As the summary in this figure shows, the styles of a customization theme are applied after any styles specified outside the theme. Similarly, its control attributes are applied after the attributes specified by individual controls. Because of that, you can't override the styles or attributes that are applied by a customization theme. To say that another way, the styles and attributes in a customization theme always override the other styles and attributes For this reason, customization themes are commonly used to apply the unique formatting of a theme.
-
-In contrast, the styles and attributes in a style sheet theme are applied before the styles specified by any external, internal, or inline styles and before the attributes specified by individual controls. That means that you can override the styles that are applied by a style sheet theme.

@@ -1,3 +1,0 @@
-(Beizer, 1995). Besides the use of composition, techniques discussed in Section 12.5 originate from Spec Explorer (Weenes et al., in press). The test execution algorithm described in Section 12.5.2 is a special case of the algorithm described in Chapter 16. (See also Chapter 17 in this connection.)
-
-The book by Utting and Legeard (2006) describes several other model-based testing tools, both commercial and noncommercial.

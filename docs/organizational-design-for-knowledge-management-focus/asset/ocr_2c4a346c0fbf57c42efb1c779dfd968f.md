@@ -1,3 +1,0 @@
-the primary researcher, by verifying the pertinence and consistency of the data codification by a double codification process.
-
-As regards the internal and external validity of the case study, account was taken of the aforementioned methodological criteria to neutralize the criticisms often leveled at the single case study in terms of its validity beyond that single context, in accordance with the recommendations of Yin [YIN 94]. Note that, in the singular case study, the use of theory helps improve the external validity, in the view of Yin [YIN 03a].

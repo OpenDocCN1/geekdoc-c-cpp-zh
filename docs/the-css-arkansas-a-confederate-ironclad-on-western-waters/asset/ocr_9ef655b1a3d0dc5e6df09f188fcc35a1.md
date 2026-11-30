@@ -1,9 +1,0 @@
-the introduction of heavy rifled cannon far superior to the smoothbores then common; and armored vessels. Initially, it was hoped that these could be purchased overseas. Together these three elements would constitute a technical surprise that Mallory hoped would reverse the South's waterborne inadequacies.³
-
-Within a month of the formation of the Confederacy, the government of the U.S. changed as well. President Abraham Lincoln (1809–1865) came into office and appointed his cabinet, including the Connecticut politician and one-time Office of Clothing and Provisions chief Gideon Welles (1802–1878) as head of the Navy Department, with Gustavus V. Fox (1821–1883) as his assistant. It fell to these men to enhance the Federal fleet and use it to support the U.S. Army and simultaneously strangle the nautical commerce of the South.
-
-As in the South, Union leadership also sought to support a ground war. The U.S. Navy strategy, employing conventional wooden warships in larger and larger numbers, was initially quite conventional, though an emphasis upon ironclad vessels would come. The Northern
-
-![](bbox=[0.1, 0.38, 0.91, 0.78])
-
-Gosport Naval Base. Located at Portsmouth, Virginia, across the Elizabeth River from Norfolk, this huge facility was partially destroyed by exiting Federal forces on April 20, 1861 to prevent its navy yard and fleet elements from falling into the hands of Confederate-leaning state militia. Coming a day after President Lincoln issued a blockade proclamation aimed at closing Southern ports and technically before Virginia was out of the Union, this Northern disaster netted the South the base, the towns of Norfolk and Portsmouth, and nearly every heavy cannon it would deploy on the Atlantic coast and western rivers during the remainder of the year, including several that made their way aboard the CSS Arkansas (Frank Leslie, The Soldier in Our Civil War).

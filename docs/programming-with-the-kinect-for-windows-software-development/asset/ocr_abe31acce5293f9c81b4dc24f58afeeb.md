@@ -1,1 +1,0 @@
-In this case, every gesture must be realized immediately after the previous one (given a specified epsilon). The name of the new gesture is produced by combining the names of the nested gestures separated by a ">" symbol, so you can deduce from the name the order in which the gestures were produced.

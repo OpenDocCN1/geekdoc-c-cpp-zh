@@ -1,5 +1,0 @@
-![](bbox=[0.17, 0.09, 0.83, 0.4])
-
-# FIGURE 37-3
-
-Here you can define the name of the service (useful for being able to know what functionality the service is related to as you manage it through the Azure portal), the location in which the service will be created, the resource group into which the service will be placed, the name of the app service plan, and the pricing tier that you will use for the service. The different tiers provide different build speeds, depending on the complexity of the projects being built. When all of this information is configured to suit your needs, click on the OK button on the Configure Continuous Delivery dialog to start the creation of the pipeline. You will see output similar to what is shown in Figure 37-4 if your creation process is successful. The most common reason for failure, at least in my experience, is that the creation process doesn’t like it if your repository contains any spaces it in. So take that into consideration as you name your repository.

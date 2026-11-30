@@ -1,9 +1,0 @@
-# THE C# PLAYER'S GUIDE
-
-# FIFTH EDITION
-
-RB WHITAKER
-
-C# 10 .NET 6
-
-![](bbox=[0.15, 0.4, 0.9, 0.9])

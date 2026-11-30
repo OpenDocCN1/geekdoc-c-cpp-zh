@@ -1,1 +1,0 @@
-periods. Comparing this policy with the previous policies, should the central manager employ this strategy?

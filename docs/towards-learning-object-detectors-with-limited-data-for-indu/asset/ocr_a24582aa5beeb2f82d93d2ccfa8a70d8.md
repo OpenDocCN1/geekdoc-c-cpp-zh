@@ -1,9 +1,0 @@
-# Acknowledgements
-
-I am filled with an overwhelming sense of gratitude as this life-changing journey is coming to an end. This Ph.D. would not have been possible without the guidance, support, and love of numerous individuals who have significantly shaped my academic and personal growth. I extend my heartfelt appreciation to each and every one of you.
-
-First, I express my deepest gratitude to God for granting me strength, guidance, and support throughout this pursuit. Your blessings and grace have been my guiding light, giving me the perseverance to overcome challenges, keep moving forward, and find solace in moments of doubt.
-
-To my family, Medhat Fahmy, Hoda Riad, Sameh Medhat, Riad Nasr, Ragaa Luka, who have been my unwavering support pillars, I cannot express how grateful I am for your love and sacrifices, which have paved the way for me to be who I am today. Also, to my nephew Mourad and his wonderful mother, Mariam Botros.
-
-I extend my sincere appreciation to my friends: Mark Magdy, George Bassem, Kirolos Sami, Fady Aziz, Marina Hani, Sandra Henry, Clara Sameh, Botros Malati, Thomas Zaki, Emanuella Medhat, Mina Alfred, John Philipp, Sara Ghattas, Daniel Riad, Mina Saleeb, Nardeen Michel, Nader Yosif, Carol Shahir, Mariam Riad, Mireille Nawar, Andrew Kamal, Nardine Sameh, Mina Naguir, Sandy Khouzam, Youssef Eskaros, Mirna Samir, Carla Wassef, Sherif Abdulatif, Youssef Ghally, Monika Markos, Fady Farid, Laura Ashraf, Ramez Ramsis, Rana Mabrouk, Micheal Masloub, Mirna Magdy, and all who have stood by me throughout this journey. Your friendship, support, laughter, and encouragement have made this experience memorable. Thank you for understanding and sharing both my hardships and joys.

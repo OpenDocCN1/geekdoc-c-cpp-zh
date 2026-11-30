@@ -1,7 +1,0 @@
-it by switching the angry voice to the voice of Alvin the Chipmunk. If the image is an angry face, you can distort or blur the face by making it fuzzy and far away so it is not so close and disturbing. Likewise, to enjoy more of the good feelings experienced in a past event, you need only turn up your representations of that event.
-
-Now, think about a time you felt very cold or very hot. Remember a time when you felt physical pain. Thinking of a time when you were cold, you might feel how much your fingers or toes hurt. Now, imagine being held or touched by a loved one. You can make the memory more real by recalling how he or she smelled, the texture of the skin or clothing, and the firmness or lightness of touch. The memory, well crafted, can be calming and soothing. Again, fine tuning modalities gives you immediate access to your most resourceful state. You can create a clear internal representation of an experience just by maximizing your sense modes; the feelings associated with that experience are now yours to enjoy.
-
-# Using the Swish Pattern to Make Behavioral Changes
-
-People have all the resources they need. The Swish pattern is another NLP strategy for providing access to those resources. This easy-to-use pattern can immediately result in positive behavioral changes and improved self-esteem. Making these changes is as simple as creating a future self who has already dealt with the problem or feeling. The future self-image

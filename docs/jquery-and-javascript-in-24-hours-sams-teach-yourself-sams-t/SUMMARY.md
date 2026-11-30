@@ -1,2 +1,0 @@
-+   [jQuery 和 JavaScript 24小时自学教程 (Sams Teach Yourself in 24 Hours)](README.md)
-+   [jQuery 和 JavaScript 24小时自学教程 (Sams Teach Yourself in 24 Hours)](jquery-and-javascript-in-24-hours-sams-teach-yourself-sams-t.md)

@@ -1,9 +1,0 @@
-![](bbox=[0.1, 0.11, 0.85, 0.23])
-
-Figure 5.2: The gradient update process for vanilla A-GEM [Chaudhry19a] and the proposed CFA is visualized. Figure 5.2a illustrates the gradient update for the novel task using A-GEM, where the novel task gradient is projected orthogonally to the base task gradient. In Figure 5.2b, the solution for the proposed constraint is depicted, where the base task gradient is projected to a right angle to the novel task gradient. Finally, Figure 5.2c showcases the final gradient update for the CFA algorithm.
-
-# ## 5.2.2 Methodology
-
-In the context of G-FSOD, A-GEM as a finetuning approach offers improved regularization to the learning process, effectively preventing early overfitting. However, relying solely on the mentioned constraint may hinder knowledge transfer between tasks for two main reasons. First, the base gradient is only backpropagated when a violation occurs, resulting in limited influence during finetuning when learning the novel classes. Second, orthogonally projecting the novel gradient is overly restrictive for promoting diverse feature learning in the novel task.
-
-Motivated by the observations above, it is proposed to minimize the angle between $g_b$ and $g_n$, instead of always orthogonally projecting $g_n$, in case of a violation. The CFA algorithm is derived from a joint optimization problem that considers both tasks, including an additional constraint to account for the performance on base categories. In CFA, the backpropagated gradients are influenced by both the novel and base gradients rather than relying solely on the novel gradient. The scheme is illustrated in Figure 5.1. If a violation occurs, $g_n$ is projected orthogonally onto $\tilde{g}_n$ with respect to $g_b$, while $g_b$ is, in turn, projected orthogonally onto $\tilde{g}_b$ with respect to $g_n$.

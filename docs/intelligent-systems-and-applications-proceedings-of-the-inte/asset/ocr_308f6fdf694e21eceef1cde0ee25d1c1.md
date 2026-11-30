@@ -1,9 +1,0 @@
-# 3 Multi-Agent System based Three-level Smart Grid Architecture
-
-In this work, we proposed a multi-agent system (MAS) based three levels smart grid architecture which shown in Figure 1. The architecture is divide into three levels including Micro-Grid Level (MGL), Coordination Control Level (CCL) and Smart Grid Level (SGL). In the layered architecture, we can monitor and manage whole power loads and power generators for optimize the usage of renewable energy resources. Based on the architecture, we develop a simulator that using the Java Agent DEvelopment Framework (JADE) [JADE] as the simulation platform of multi-agent system. JADE is a software framework that has the ability to realize a distributed multi-agent system in the smart grid environment. On the other hand, we use the Matlab/Simulink [MATLAB] to develop the simulation environment including the power loads, energy storages, and power generators. We describe each of these in detail as the following.
-
-![](bbox=[0.156, 0.375, 0.866, 0.645])
-
-Fig. 1. MAS-based Smart Grid Architecture
-
-+   - Micro-Grid Level: The Micro-Grid Level (MGL) that is responsible for monitoring and gathering the usage information from power loads, energy storages, and power generators. The MGL has two parts, the multi-agent system and the simulation environment. First, we use the Matlab/Simulink to develop the simulation environment just like the real micro grid. The simulation environment include power load simulator, energy storage simulator, and power generator simulator that generate the power load data, storage capacity and power generation data. When the simulations is over, the data of the simulation environment are sent to the corresponding agents that is Load Agent (LA), Storage Agent

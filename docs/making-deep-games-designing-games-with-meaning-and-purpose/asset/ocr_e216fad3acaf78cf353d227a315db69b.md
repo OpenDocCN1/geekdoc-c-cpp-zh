@@ -1,8 +1,0 @@
-+   - An aesthetic approach always incorporates the creative process and orients the patient to the styles, design, and techniques in art-making expression and communication, including performance and exhibition.
-+   - A recreational approach develops arts structures and rituals for increasing enjoyment and enhancing socialization.
-+   - A rehabilitative approach facilitates identifying, adapting to, and practicing new patterns of behavior through the arts medium.
-+   - A psychotherapeutic approach uses the arts in relationship and facilitating identifying and integrating one's biopsychosocial, spiritual, and cultural aspects of self and others to make meaning and create change (Figure 8.1).
-
-The creative arts therapist understands and can direct the interventions along this continuum (see Figure 8.1) to intentionally assist patients in achieving their health outcome. Interventions are typically a combination of approaches within one session. The patient's health goal, the length of treatment, and context directly influence the approach to an intervention, as does the patient's willingness to enter into the creative process and develop the therapeutic relationship. Resistance by the patient may be encountered depending on numerous factors, including, but not limited to, age, cognition, personality, disease, attachment issues, and comfort using expressive media. As of now, deep games as therapy might speak most strongly to a
-
-![](bbox=[0.05, 0.6, 0.95, 0.95])

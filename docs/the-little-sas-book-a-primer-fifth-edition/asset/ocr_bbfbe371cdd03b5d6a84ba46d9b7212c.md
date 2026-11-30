@@ -1,7 +1,0 @@
-**Changing column headings** By default, Viewtable uses variable labels for column headings, or, if a variable does not have a label, the variable name is displayed. Sometimes you may want to see the actual variable names instead of the labels. To do this, click the Viewtable window to make it active, then select **View ▶ Column Names** from the menu bar. Here is the MODELS SAS data set showing the column (also called variable) names instead of the labels.
-
-![](bbox=[0.247, 0.268, 0.765, 0.423])
-
-**Column options** If you right-click a column heading, several options will appear in the pop-up menu. You can control colors, fonts, and view the column attributes. You can choose to sort the data by the values in the column. If you are not in edit mode, then you are given the option of creating a new data set containing the sorted data. You can also hide or hold columns. If you choose to hide a column, the data will not be visible in the current Viewtable session. To unhide a column, select **Data ▶ Hide/Unhide** from the menu bar to open the Hide/Unhide window. In this window you can change the visibility of all columns. When you choose to hold a column, it and every column to the left of it will always be visible, even when you scroll to the right.
-
-![](bbox=[0.247, 0.545, 0.765, 0.709])

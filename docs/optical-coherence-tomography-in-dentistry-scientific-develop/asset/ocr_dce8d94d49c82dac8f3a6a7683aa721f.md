@@ -1,9 +1,0 @@
-![](bbox=[0.123, 0.123, 0.875, 0.463])
-
-FIGURE 5.5 OCT images after sealant application. The arrows indicate the presence of bubbles (A–C) in the sealant region and gap (D) in the sealant–tooth interface. Reprinted with permission from (Braz et al., 2011) © Elsevier Science & Technology Journals.
-
-in the refractive index compared to air. In that example, no defects were detected.
-
-Conversely to the results of Figure 5.4, Figure 5.5 shows unwanted defects after the sealant application. The bubbles on the surface or internally in the sealant region are seen in Figures 5.5A–C. In contrast, Figure 5.5D shows a gap between the sealant and the tooth structure (indicated by the arrow). Finally, Figure 5.6 shows that sealant penetration is incomplete, and a direct comparison with a stereomicroscopic image (Figure 5.6A), is shown, where a bubble located at the tooth–sealant interface, into the fissure, can be observed. This feature was also clearly observed in the OCT image of Figure 5.6B. The comparison with the stereomicroscopic demonstrates the ability of OCT in detecting sealing defects, so an OCT handheld device could be a valuable tool for clinical imaging of posterior teeth.
-
-The results in this section showed how the OCT is a powerful imaging tool for analyzing the structure of pit-and-fissure sealants and the subjacent enamel substrate, able to provide images of fissures, bubbles and failures in the adaptation of sealants. Its use can undoubtedly aid in monitoring sealant application and long-term retention. More recent research on this subject has been published by Oancea et al. (2015). Further in vivo studies are still required to potentialize the technique for clinical application.

@@ -1,9 +1,0 @@
-Whenever a client calls a method on the modal object whose behavior is state-dependent, the object delegates the request to the internal method referenced by the data structure that represents the current state. Upon creation, the modal object should be associated with the data structure that represents its initial state. When the modal object changes its state, the data structure it uses is exchanged so that it behaves correctly in the new state.
-
-♦♦♦♦
-
-The encapsulation of state-dependent behavior in internal methods allows the modal object to share data and context information among different modes with maximal performance and minimal resource use. The use of data structures to resolve the state-specific methods simplifies the configuration and evolution of the object's state machine.
-
-The data structure holding the method references can be a record-like data structure with named fields, such as a C++ struct. Alternatively, a dictionary object can be used to locate the private method reference that corresponds to each history-sensitive public method. In effect, this configuration emulates the normal polymorphic method lookup mechanism, such as a C++ vtable, with a little added customization, evolution, and intelligence. Where only a single public method is state-dependent, no intermediate data structure is needed to represent the mode: a single method reference will suffice. Global, module, or class-wide variables can hold the single instance of the data structure or method reference required for each mode.
-
-The method references may be actual method references, such as member function pointers in C++ or delegates in C#, or they may be symbolic method names that are resolved using reflection, executed by calling a Dynamic Invocation Interface (288). This latter option is only cost-effective for dynamic languages or for highly configurable objects where the state machine can be specified externally to the class.

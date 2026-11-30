@@ -1,9 +1,0 @@
-The third and fourth chapters explore in depth the heart of the functional style. They are core to Miranda (and functional) programming and will probably appear quite new to a programmer only familiar with an imperative programming language. In Chapter 3, the list aggregate type is introduced as the most fundamental Miranda data structure and various styles of recursive programming using lists are investigated. The chapter ends with the design of a program similar to the UNIX utility grep, which is used in subsequent chapters to highlight the expressive power of new features. Chapter 4 introduces the important concept of partial application and demonstrates that functions can be treated as data. It also shows how recursive solutions to programming tasks can be generalized to facilitate control structure abstraction.
-
-Chapter 5 explores two important concepts: controlling the availability of identifiers and functions; and lazy evaluation. The former is essential for any production programming since it gives the ability to make blocks of code private to other blocks of code—thereby facilitating safer and more reusable software. The latter provides an important mechanism for combining functions and structuring programs.
-
-The next two chapters explore the relationship between data and process by showing Miranda's powerful facilities to create new types and data structures, and to encapsulate a type and its associated operations into a single abstraction.
-
-Chapter 8 introduces the programmer to file handling and interactive programming, and Chapter 9 provides tools for medium to large-scale program construction.
-
-It is recommended that the main body of the book is studied sequentially, and that the reader should attempt the exercises as they are encountered. The exercises serve both as a review of the student's current knowledge and also as a commentary on the text; sample solutions are given at the end of the book.

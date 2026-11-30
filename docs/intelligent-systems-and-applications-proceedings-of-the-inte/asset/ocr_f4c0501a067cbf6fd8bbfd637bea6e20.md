@@ -1,9 +1,0 @@
-A summary report shows the statistics to demonstrate how effective the quality assurance of academic publication after FCU adopts Turnitin [16]. The total number of reports by semester is depicted in Figure 1. The trend is moving upward. There are two indicators, including Originality Report Volume and Originality Report Growth Rate. Originality Report Volume shows how many Originality Reports are generated based on the reports submitted to Turnitin in an academic year. The Original Report Volume is 2.69 per student at FCU in 2012/2013, higher than the median of 2.24 at similar institutions. Originality Report Growth Rate shows how quickly Turnitin is adopted at an institution. Originality Report Growth Rate of 50 percent or above is common in the first years of use and then slows down as the institution reaches a more mature adoption level. The Originality Report Growth Rate is +88.8% for FCU, also higher than the median at 46.1% at similar institutions.
-
-![](bbox=[0.255, 0.312, 0.745, 0.572])
-
-Figure 1. The number of reports submitted to Turnitin by semester.
-
-# 5 Conclusion
-
-To assure the quality of academic publication on campus, FCU adopts Internet software, Turnitin. FCU go through three different phases to try, introduce, and then apply Turnitin. The statistics shows that the implementation is effective. The numbers of papers with heavy plagiarism have been reduced. Further, the Originality Report Volume (showing that the number of Originality Reports are generated based on the reports submitted to Turnitin in an academic year) is higher than the median of those of the similar institutions. In addition, Originality Report Growth Rate (showing how quickly Turnitin is adopted at an institution) is much higher than the median at similar institutions.

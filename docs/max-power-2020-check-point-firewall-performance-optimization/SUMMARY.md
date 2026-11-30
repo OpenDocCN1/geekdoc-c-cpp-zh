@@ -1,2 +1,0 @@
-+   [Max Power 2020：Check Point 防火墙性能优化：Dameon D. Welch-Abernathy（又名 PhoneBoy）序言](README.md)
-+   [Max Power 2020：Check Point 防火墙性能优化：Dameon D. Welch-Abernathy（又名 PhoneBoy）序言](max-power-2020-check-point-firewall-performance-optimization.md)

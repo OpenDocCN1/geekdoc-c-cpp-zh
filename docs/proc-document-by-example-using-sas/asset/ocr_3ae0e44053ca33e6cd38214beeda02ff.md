@@ -1,5 +1,0 @@
-# Life Before ODS Document
-
-Suppose your boss wants a summary of last week’s results for the company’s intranet site, and wants them displayed using the company’s style standards. To reproduce this output, you try to find the analysis data set that was used to create the original results. You might need to search among many similarly named data sets in order to find the right one. Then, you need to find the version of the code that created the published results. You hope that this is the latest version of your code, but it might not be. Although you can re-run the process, you feel concerned about spending valuable time duplicating existing work.
-
-Your boss arrives at your cubicle and asks whether you are ready. “Just a few more minutes,” you timidly reply, wishing that you had been ready earlier.

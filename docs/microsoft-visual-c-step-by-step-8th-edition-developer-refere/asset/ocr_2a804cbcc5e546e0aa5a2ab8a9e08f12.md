@@ -1,3 +1,0 @@
-```
-calculatedValue = addValues(leftHandSide, rightHandSide);
-```

@@ -1,5 +1,0 @@
-![](bbox=[0.25, 0.08, 0.78, 0.3])
-
-The other phase is to generate and insert escape points in YPRA. Fig. 2 illustrates the method that generates and inserts escape points rule between source point and destination points. The label of S, D and E stands for source, destination and escape point. First, four escape points named E1 to E4 are generated at line where locates S. A point cross X and Y coordination that would be identified an escape point. The same procedures also apply on destination line where label D obtains three escape points called E5 to E7. Once escape points generate successfully between source and destination points, a retrace module base on line probe router algorithm is performed to find out routing path between source and destination points.
-
-![](bbox=[0.22, 0.49, 0.76, 0.89])

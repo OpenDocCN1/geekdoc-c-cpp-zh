@@ -1,5 +1,0 @@
-The second column in the first row is much simpler and contains a single Image server control. This control displays the image that's associated with the selected product.
-
-The second row contains a div element that spans all twelves columns of the row. Then, that element contains two form groups. The first form group contains a label, a text box control, and two validation controls that will test that the text box contains a value and that it ranges from 1 to 500.
-
-The second form group contains two button controls. Here, the OnClick property for the Add to Cart button names the event handler that will be executed when the button is clicked. In contrast, the Go to Cart button uses the PostBackUrl property to indicate that the Cart.aspx page should be requested when that button is clicked. Since its CausesValidation property is set to False, the validation controls for the txtQuantity text box won't be executed when the Go to Cart button is clicked.

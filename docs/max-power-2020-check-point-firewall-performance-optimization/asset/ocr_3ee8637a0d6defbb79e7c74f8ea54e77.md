@@ -1,7 +1,0 @@
-Answer: Prominent CheckMates user Heiko Ankenbrand has assembled an absolutely phenomenal ClusterXL reference “cheat sheet” that you can access at Checkmates here: R80.30 cheat sheet — ClusterXL.
-
-# A Final Option: The ccp_analyzer Tool
-
-If you’ve reached the end of this chapter, and still want to dive deeper into the inner workings of ClusterXL in a quest to solve a particularly tough problem, you may want to check out the ccp_analyzer utility built into Gaia. This tool does not appear to be officially documented by Check Point, but can be used to view and analyze the CCP traffic emanating from the firewall you run it on, as well as CCP traffic arriving from other members. A beautiful Wireshark-like decode of every bit of the CCP packets is provided, and contains a wealth of information about each cluster member’s state and tantalizing clues to the inner workings of ClusterXL. When the ccp_analyzer tool is terminated with CNTRL-C, a quick statistical summary of the number and type of packets received during the capture session is also provided.
-
-Keep in mind however that if CCP encryption is enabled, no decode will be provided and all received CCP packets will be identified as “Unknown”. Execute the expert mode command cphaconf ccp_encrypt off prior to using the ccp_analyzer tool, and be sure to turn CCP encryption back on with cphaconf ccp_encrypt on when you are done!

@@ -1,3 +1,0 @@
-![](bbox=[0.145, 0.095, 0.865, 0.465])
-
-The User either interacts with the Librarian, the user request, return or renews a book. The Librarian will search for the book if the book is available in the Library then issue it to the user. A Transection will be created and added to the Event Manager. Event Manager will support add transaction and send return request interface. Once the book is overdue then the event manager will send an indication to the student that the book needs to be returned. When the book is renewed then the library state is not changed but the Transection detail is renewed at the Event Manager.
