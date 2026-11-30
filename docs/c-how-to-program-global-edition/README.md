@@ -1,4 +1,4 @@
-# C 如何编程 全球版
+# C 语言编程指南
 
 > 原文：[C How to Program, Global Edition]()
 > 
